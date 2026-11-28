@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 import numpy as np
 
 SITE, OUT = sys.argv[1], sys.argv[2]
-BASE = 'https://honglifecalc.com'
+BASE = os.environ.get('SIM_BASE', 'https://honglifecalc.com')
 SKIP_TAGS = {'script', 'style', 'noscript', 'svg', 'nav', 'header', 'footer', 'template', 'button', 'select', 'option'}
 
 
@@ -43,7 +43,7 @@ for sm in ['sitemap.xml'] + [f for f in os.listdir(SITE) if f.startswith('sitema
     if os.path.isfile(fp):
         locs += re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', open(fp, encoding='utf-8').read())
 NL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'noindex_list.txt')
-if os.path.isfile(NL):
+if os.path.isfile(NL) and BASE == 'https://honglifecalc.com':
     locs += [BASE + l.strip() for l in open(NL, encoding='utf-8') if l.startswith('/')]
 # 유사도 문턱 때문에 검색 제외해 둔 페이지(hl-sim-hold 표시)도 다시 재서, 좋아지면 풀리게 한다
 for d, _, fs in os.walk(SITE):
