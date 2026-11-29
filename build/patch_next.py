@@ -73,7 +73,7 @@ def title(p):
         m = re.search(r'<title>(.*?)</title>', s, re.S)
         t = html.unescape(m.group(1)).strip() if m else p.rsplit('/', 1)[-1]
         t = re.split(r'\s+[|–—]\s+|\s+\(|\s*[:：]\s+', t)[0].strip()
-        titles[p] = t[:48].rstrip() + ('…' if len(t) > 48 else '')
+        titles[p] = t[:48].rstrip(' &·-,') + ('…' if len(t) > 48 else '')
     return titles[p]
 
 done = 0
