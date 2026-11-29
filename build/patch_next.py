@@ -33,17 +33,36 @@ def natkey(p):
 
 GEN = {'calculator', 'converter', 'free', 'online', 'calculate', 'calculates', 'your', 'with', 'from', 'this', 'that',
        'how', 'what', 'and', 'the', 'for', 'use', 'enter', 'get', 'see', 'into', 'are', 'you', 'can', 'its', 'per'}
+KO_GEN = {'계산기', '계산', '홍라이프', '계산하기', '무료', '바로', '한눈에', '정리', '방법', '얼마', '기준', '자동'}
 def toks(p):
     s = open(file_of(p), encoding='utf-8', errors='ignore').read(12000)
     t = re.search(r'<title>(.*?)</title>', s, re.S)
     d = re.search(r'<meta name="description" content="([^"]*)"', s)
     txt = html.unescape((t.group(1) if t else '') + ' ' + (d.group(1) if d else '') + ' ' + p.rsplit('/', 1)[-1].replace('-', ' '))
     w = {x for x in re.findall(r'\w{3,}', txt.lower()) if not x.isdigit()}
+    if p.startswith('/ko/'):
+        w |= {x for x in re.findall(r'[가-힣]{2,}', txt)}
+        w -= KO_GEN
     return w - GEN - STOP
 
 sm = open(os.path.join(root, 'sitemap.xml'), encoding='utf-8').read()
 pages = [path_of(u.strip()) for u in re.findall(r'<loc>([^<]+)</loc>', sm)]
 pages = [p for p in pages if p.endswith('.html') and not p.endswith('/index.html') and p.count('/') >= 2 and os.path.isfile(file_of(p))]
+ko_root = os.path.join(root, 'ko')
+for dp, dn, fn in os.walk(ko_root):
+    rel = os.path.relpath(dp, root).replace(os.sep, '/')
+    if any(x in rel.split('/') for x in ('today', 'embed', 'assets', 'widget')):
+        continue
+    for f in fn:
+        if not f.endswith('.html') or f == 'index.html':
+            continue
+        q = '/' + rel + '/' + f
+        if q in pages:
+            continue
+        head = open(os.path.join(dp, f), encoding='utf-8', errors='ignore').read(6000)
+        if 'http-equiv="refresh"' in head.lower() or '<title>' not in head:
+            continue
+        pages.append(q)
 groups = collections.defaultdict(list)
 for p in pages:
     groups[p.rsplit('/', 1)[0]].append(p)
@@ -70,12 +89,20 @@ for folder, mem in groups.items():
         if 'class="hl-next"' in s:
             continue
         a = s.find('id="out"')
-        if a < 0:
+        b = s.find('</section>', a) if a >= 0 else -1
+        if b >= 0:
+            b += len('</section>')
+        elif p.startswith('/ko/'):
+            # 한국어 페이지는 결과 칸 모양이 제각각 → 자주 묻는 질문 바로 앞, 없으면 계산기 목록·바닥글 앞
+            b = -1
+            for mk in ('<section class="card faq"', '<nav class="calc-index"', '<footer'):
+                b = s.find(mk)
+                if b >= 0:
+                    break
+            if b < 0:
+                continue
+        else:
             continue
-        b = s.find('</section>', a)
-        if b < 0:
-            continue
-        b += len('</section>')
         dist = lambda j: min((j - i) % n, (i - j) % n)
         cands = sorted((q for q in range(n) if q != i), key=lambda j: (-len(T[p] & T[mem[j]]) / (len(T[p] | T[mem[j]]) or 1), dist(j)))
         picks = [mem[j] for j in cands[:N]]
