@@ -66,6 +66,8 @@ jobs:
       - name: Trust theme for non-Korean pages (light, no grass/mascot) + English publisher name
         continue-on-error: true
         run: python3 build/patch_pro.py _site
+      - name: Share card (small brand)
+        run: python3 build/patch_sharecard.py _site
       - name: Search-term titles for re-released pages (build/kw/titles.json)
         continue-on-error: true
         run: python3 build/patch_kw.py _site
