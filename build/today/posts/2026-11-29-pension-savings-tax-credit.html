@@ -1,0 +1,67 @@
+<!--meta {"title": "연금저축 세액공제, 12월 31일 전에 얼마 넣으면 얼마 돌려받을까 (2026 연말정산)", "desc": "연금저축·IRP는 합쳐서 900만 원까지 세액공제돼요. 총급여 5,500만 원 이하면 16.5%(최대 148만 5천 원), 넘으면 13.2%(최대 118만 8천 원). 남은 한 달 동안 넣을 금액별 환급액 표와 바로 계산해 보는 계산기.", "h1": "<b>연금저축 세액공제</b>, 12월 31일 전에 얼마 넣으면 얼마 돌려받을까", "lead": "\"연금저축 900만 원 넣으면 148만 원 돌려받는다\"는 얘기, 연말만 되면 들리죠. 그런데 모두에게 148만 원이 돌아오는 건 아니에요. 내 연봉과 이미 낸 세금에 따라 실제로 얼마나 돌려받는지 계산해 봤어요.", "calc": "/ko/pen.html", "calc_label": "연금저축·IRP 세액공제 계산기"} -->
+<section class="card"><h2 id="s1">한도와 공제율, 딱 두 줄로</h2>
+<ul>
+<li>연금저축은 <b>600만 원</b>까지, IRP를 합치면 <b>900만 원</b>까지 세액공제 대상이에요.</li>
+<li>총급여 <b>5,500만 원 이하</b>(종합소득만 있으면 4,500만 원 이하)는 <b>16.5%</b>, 그보다 많으면 <b>13.2%</b>를 돌려받아요(지방소득세 포함).</li>
+</ul>
+<div class="scroll"><table><tr><th>올해 넣은 금액</th><th class="r">총급여 5,500만 이하 (16.5%)</th><th class="r">5,500만 초과 (13.2%)</th></tr>
+<tr><td>300만 원</td><td class="r">49만 5천 원</td><td class="r">39만 6천 원</td></tr>
+<tr><td>600만 원 (연금저축만)</td><td class="r">99만 원</td><td class="r">79만 2천 원</td></tr>
+<tr class="hl"><td>900만 원 (연금저축+IRP)</td><td class="r">148만 5천 원</td><td class="r">118만 8천 원</td></tr></table></div>
+<p class="note">연금저축만 900만 원을 넣으면 600만 원까지만 인정돼요. 나머지 300만 원은 IRP로 넣어야 해요.</p>
+</section>
+
+<section class="card"><h2 id="s2">148만 원을 다 못 받는 경우</h2>
+<p>세액공제는 "이미 낼 세금에서 빼 주는 것"이라, <b>결정세액보다 많이 돌려받을 수는 없어요.</b> 예를 들어 연봉 3,000만 원인 1인 가구는 결정세액이 보통 수십만 원대라서, 900만 원을 넣어도 148만 원이 아니라 결정세액만큼만 줄어요.</p>
+<div class="ex"><p class="t">예시 · 결정세액에 따라 실제로 줄어드는 세금 (900만 원 납입, 16.5%)</p>
+<div class="scroll"><table><tr><th>연금 넣기 전 결정세액</th><th class="r">공제 가능액</th><th class="r">실제 효과</th></tr>
+<tr><td>40만 원</td><td class="r">148만 5천 원</td><td class="r">40만 원 (나머지는 사라짐)</td></tr>
+<tr><td>100만 원</td><td class="r">148만 5천 원</td><td class="r">100만 원</td></tr>
+<tr class="hl"><td>200만 원</td><td class="r">148만 5천 원</td><td class="r">148만 5천 원 (전부)</td></tr></table></div>
+<p class="res">결정세액이 공제액보다 적다면, 넣는 금액을 줄여도 돌려받는 돈은 같아요.</p></div>
+<p>그래서 막판에 큰돈을 넣기 전에, 홈택스 '연말정산 미리보기'나 작년 원천징수영수증의 결정세액을 먼저 보는 게 좋아요.</p>
+</section>
+
+<section class="card"><h2 id="s3">내 숫자로 바로 계산해 보기</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">올해 총급여 (원)<input id="psG" type="number" inputmode="numeric" value="45000000" step="1000000" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">올해 연금저축에 넣은(넣을) 금액 (원)<input id="psP" type="number" inputmode="numeric" value="6000000" step="100000" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">올해 IRP에 넣은(넣을) 금액 (원)<input id="psI" type="number" inputmode="numeric" value="3000000" step="100000" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">연금 넣기 전 예상 결정세액 (모르면 비워 두세요)<input id="psT" type="number" inputmode="numeric" placeholder="예: 1200000" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="psOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var G=document.getElementById('psG'),P=document.getElementById('psP'),I=document.getElementById('psI'),T=document.getElementById('psT'),O=document.getElementById('psOut');
+function w(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function run(){var g=+G.value||0,p=Math.max(0,+P.value||0),i=Math.max(0,+I.value||0);var pc=Math.min(p,6000000),tot=Math.min(pc+i,9000000);var r=g<=55000000?0.165:0.132;var cr=tot*r;var t=T.value===''?null:Math.max(0,+T.value);var real=t===null?cr:Math.min(cr,t);
+var msg='공제 대상 금액 <b>'+w(tot)+'</b> × '+(r*100).toFixed(1)+'% = <b>'+w(cr)+'</b>';
+if(p>6000000)msg+='<br>연금저축은 600만 원까지만 인정돼요. '+w(p-6000000)+'은 IRP로 옮겨 넣는 게 좋아요.';
+if(pc+i>9000000)msg+='<br>합계가 900만 원을 넘어서 '+w(pc+i-9000000)+'은 공제가 안 돼요.';
+if(t!==null)msg+='<br>결정세액 '+w(t)+' 기준 실제로 줄어드는 세금: <b>'+w(real)+'</b>'+(cr>t?' (결정세액보다 많이 넣은 만큼은 효과 없음)':'');
+var left=Math.max(0,9000000-tot);if(left>0)msg+='<br>한도까지 <b>'+w(left)+'</b> 더 넣을 수 있어요 → 최대 '+w(left*r)+' 추가 환급';
+O.innerHTML=msg}
+[G,P,I,T].forEach(function(e){e.addEventListener('input',run)});run()})();
+</script>
+<p class="note">근로소득만 있는 경우 기준이에요. 정확한 결정세액은 홈택스 연말정산 미리보기에서 확인할 수 있어요.</p>
+</section>
+
+<section class="card"><h2 id="s4">막판 납입 전에 알아 둘 것</h2>
+<ul>
+<li><b>12월 31일 영업 마감 전에 입금이 끝나야</b> 올해 공제로 인정돼요. 금융사마다 마감 시각이 달라서, 30일까지 넣어 두는 게 안전해요.</li>
+<li>공제받은 돈을 <b>55세 전에 빼면 16.5% 기타소득세</b>를 다시 내야 해요. 당장 쓸 돈은 넣지 않는 게 좋아요.</li>
+<li>ISA 만기 자금을 연금계좌로 옮기면 옮긴 금액의 10%(최대 300만 원)를 추가로 공제받을 수 있어요.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details class="faq"><summary>연금저축 900만 원 넣으면 무조건 148만 원 돌려받나요?</summary><div>총급여 5,500만 원 이하이고 결정세액이 148만 5천 원 이상일 때만 그래요. 총급여가 그보다 많으면 최대 118만 8천 원이고, 결정세액이 적으면 그만큼만 줄어요.</div></details>
+<details class="faq"><summary>연금저축만 900만 원 넣어도 되나요?</summary><div>넣을 수는 있지만 세액공제는 600만 원까지만 돼요. 900만 원을 다 공제받으려면 300만 원 이상을 IRP에 넣어야 해요.</div></details>
+<details class="faq"><summary>12월 31일이 휴일이면 어떻게 하나요?</summary><div>금융사 영업 마감 시각 기준으로 입금이 끝나야 해요. 연말엔 미리 넣어 두는 게 안전해요.</div></details>
+</section>
+
+<section class="card" id="src"><h2>출처</h2>
+<ul><li>조세특례제한법·소득세법 제59조의3(연금계좌 세액공제, 2026년 귀속)</li>
+<li><a href="https://www.imaeil.com/page/view/2026101310071052561" rel="nofollow noopener" target="_blank">매일신문 — 연금저축·IRP 세액공제 2026</a></li>
+<li>국세청 홈택스 — 연말정산 미리보기</li></ul>
+<p class="note">이 글은 계산 예시이고 세무 상담을 대신하지 않아요. 개인 상황은 국세청(126)이나 세무 전문가에게 확인해 주세요.</p>
+</section>
