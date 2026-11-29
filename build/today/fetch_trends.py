@@ -20,5 +20,22 @@ for topic, q in [('경제', 'https://news.google.com/rss/headlines/section/topic
     if not x: continue
     for it in list(ET.fromstring(x).iter('item'))[:25]:
         out['news'].append({'topic': topic, 'title': it.findtext('title'), 'link': it.findtext('link'), 'date': it.findtext('pubDate')})
+# 미국판 (Today's Math US): 구글 트렌드 미국 + 구글 뉴스 미국 비즈니스·세금·금리·월급
+out['us_trends'] = []; out['us_news'] = []
+t = get('https://trends.google.com/trending/rss?geo=US')
+if t:
+    ns = {'ht': 'https://trends.google.com/trending/rss'}
+    for it in ET.fromstring(t).iter('item'):
+        g = lambda tag: (it.find(tag, ns).text if it.find(tag, ns) is not None else '')
+        out['us_trends'].append({'q': it.findtext('title'), 'traffic': g('ht:approx_traffic'), 'date': it.findtext('pubDate'),
+                                 'news': [n.findtext('ht:news_item_title', namespaces=ns) for n in it.findall('ht:news_item', ns)][:3]})
+for topic, q in [('business', 'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en'),
+                 ('tax·benefits', 'https://news.google.com/rss/search?q=IRS+OR+tax+OR+%22Social+Security%22+OR+Medicare+when:2d&hl=en-US&gl=US&ceid=US:en'),
+                 ('rates·housing', 'https://news.google.com/rss/search?q=mortgage+rates+OR+%22Fed%22+OR+%22interest+rates%22+when:2d&hl=en-US&gl=US&ceid=US:en'),
+                 ('pay·jobs', 'https://news.google.com/rss/search?q=%22minimum+wage%22+OR+paycheck+OR+401k+OR+%22stimulus%22+when:2d&hl=en-US&gl=US&ceid=US:en')]:
+    x = get(q)
+    if not x: continue
+    for it in list(ET.fromstring(x).iter('item'))[:25]:
+        out['us_news'].append({'topic': topic, 'title': it.findtext('title'), 'link': it.findtext('link'), 'date': it.findtext('pubDate')})
 json.dump(out, open(sys.argv[1] if len(sys.argv) > 1 else 'trends.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('trends', len(out['trends']), 'news', len(out['news']))
+print('trends', len(out['trends']), 'news', len(out['news']), 'us_trends', len(out['us_trends']), 'us_news', len(out['us_news']))

@@ -76,6 +76,9 @@ jobs:
         run: python3 build/patch_newpages.py _site
       - name: 오늘의 계산 글 (build/today/posts → /ko/today/)
         run: python3 build/today/gen_today.py _site
+      - name: Today's Math US (build/today/posts_us → /us/today/)
+        continue-on-error: true
+        run: python3 build/today/gen_today_us.py _site
       - name: Korean space pages (science tile + science list)
         continue-on-error: true
         run: python3 build/patch_ko_space.py _site

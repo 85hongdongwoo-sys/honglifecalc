@@ -1,9 +1,11 @@
 """검색어 인기 확인 (구글 자동완성 기준) — 앞글자 몇 자만 쳐도 뜨는지 + 함께 뜨는 연관 검색어.
 점수 0~1: 1에 가까울수록 짧게 쳐도 뜨는 = 많이 찾는 검색어. 0이면 끝까지 쳐도 안 뜸(검색 적음).
+미국판은 환경변수 KW_LANG=us (영어·미국 자동완성).
 사용: python3 kwcheck.py out.json "검색어1" "검색어2" ..."""
-import json, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.parse, urllib.request
+HL, GL = ('en', 'us') if os.environ.get('KW_LANG') == 'us' else ('ko', 'kr')
 def sugg(q):
-    u = 'https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=' + urllib.parse.quote(q)
+    u = 'https://suggestqueries.google.com/complete/search?client=firefox&hl=' + HL + '&gl=' + GL + '&q=' + urllib.parse.quote(q)
     for t in range(3):
         try:
             r = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=15).read().decode('utf-8', 'ignore'))[1]
