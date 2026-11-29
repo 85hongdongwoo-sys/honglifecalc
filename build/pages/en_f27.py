@@ -236,7 +236,7 @@ s = re.sub(r'<section class="panel" data-calc="krsev">.*?</section>',
            TOP + '<section class="panel">' + FORM + '<div class="card res" id="out" aria-live="polite"></div></section>', s, count=1, flags=re.S)
 s = re.sub(r'<section class="card help">.*?</section>', lambda m: '<section class="card help">' + ART + '</section>', s, count=1, flags=re.S)
 s = s.replace('<script src="../g.js"></script>', '<script src="../g.js"></script>\n' + JS, 1)
-s = s.replace('</body>', '<script src="/assets/hl-views.js?v=3" defer data-target="#examples" data-lang="en"></script></body>', 1)
+s = s.replace('</body>', '<script src="/assets/hl-views.js?v=4" defer data-target="#examples" data-lang="en"></script></body>', 1)
 assert 'data-calc' not in s and 'id="figures"' in s and 'Korea F-2-7' in s
 out = os.path.join(OUT, 'en', SLUG)
 open(out, 'w', encoding='utf-8').write(s)

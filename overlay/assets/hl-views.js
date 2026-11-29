@@ -26,8 +26,28 @@
     s = (s || '').trim();
     if (!s || s.indexOf('%') >= 0 || !/\d/.test(s)) return null;
     if (/[−-]\s*[$€£¥₩]?\s*\d/.test(s)) return null; // deductions shown as negatives: keep in table only
-    var n = parseFloat(s.replace(/[^0-9.]/g, ''));
+    var t = s.replace(/[^0-9.,]/g, ''), d = decOf(t);
+    t = d ? t.split(d === ',' ? '.' : ',').join('').replace(d, '.') : t.replace(/[.,]/g, '');
+    var n = parseFloat(t);
     return isFinite(n) ? n : null;
+  }
+  // Decimal separator: "1.012,50 €" (de/fr/es-ES) vs "$1,012.50" (en/es-MX). DEC is guessed per table.
+  var DEC = '.';
+  function decOf(t) {
+    var c = t.lastIndexOf(','), p = t.lastIndexOf('.');
+    if (c >= 0 && p >= 0) return c > p ? ',' : '.';
+    if (c < 0 && p < 0) return '';
+    var ch = c >= 0 ? ',' : '.';
+    if (t.split(ch).length > 2) return '';
+    return t.length - t.lastIndexOf(ch) - 1 !== 3 ? ch : (ch === DEC ? ch : '');
+  }
+  function guessDec(texts) {
+    var all = texts.join(' ');
+    if (/\d\.\d{3},\d/.test(all)) return ',';
+    if (/\d,\d{3}\.\d/.test(all)) return '.';
+    if (/\d,\d{1,2}(?!\d)/.test(all)) return ',';
+    if (/\d\.\d{1,2}(?!\d)/.test(all)) return '.';
+    try { return (1.5).toLocaleString(document.documentElement.lang || 'en').replace(/[0-9\u0660-\u0669]/g, '').charAt(0) === ',' ? ',' : '.'; } catch (e) { return '.'; }
   }
 
   function cellsOf(tr) { return Array.prototype.map.call(tr.children, function (c) { return c.textContent.trim(); }); }
@@ -37,6 +57,7 @@
     var heads = head ? cellsOf(head) : [];
     var rows = Array.prototype.map.call(table.querySelectorAll('tbody tr'), cellsOf);
     if (rows.length < 2) return null;
+    DEC = guessDec([].concat.apply([], rows.map(function (r) { return r.slice(1); })));
     var ncol = Math.max.apply(null, rows.map(function (r) { return r.length; }));
     var num = [];
     for (var c = 1; c < ncol; c++) {
