@@ -1,0 +1,88 @@
+<!--meta {"title": "2027 COLA Increase: How Much Your Social Security Check Goes Up (3.6%) After Medicare", "desc": "The 2027 COLA is 3.6%. A $2,000 benefit rises about $72, but Medicare Part B goes from $202.90 to $209.40, so the net raise is about $65.50. Table by benefit amount, December 2026 payment dates and a quick calculator.", "h1": "2027 COLA increase: how much will <b>your Social Security check</b> go up?", "lead": "Social Security benefits rise 3.6% in January 2027. But if Medicare Part B comes out of your check, the premium goes up too. Here is what actually lands in your bank account, worked out for common benefit amounts.", "calc": "/us/social-security-calculator.html", "calc_label": "Social Security benefit calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The <b>2027 cost-of-living adjustment (COLA) is 3.6%</b>. It applies to Social Security and SSI.</li>
+<li>Social Security checks go up <b>starting with the January 2027 payment</b>. SSI recipients see the increase on <b>December 31, 2026</b>.</li>
+<li>SSA says the average retirement benefit goes up about <b>$75 a month</b>.</li>
+<li>The Medicare Part B standard premium rises from <b>$202.90 to $209.40</b> a month (+$6.50), so most people on Medicare keep a little less than the full 3.6%.</li>
+</ul>
+<div class="formula">Net monthly raise ≈ current benefit × 3.6% − $6.50 (if Part B is deducted from your check)</div>
+<div class="scroll"><table class="tbl"><tr><th>Benefit before COLA</th><th class="r">After 3.6% COLA</th><th class="r">Raise</th><th class="r">Net raise after Part B</th></tr>
+<tr><td>$1,000</td><td class="r">$1,036</td><td class="r">+$36</td><td class="r">+$29.50</td></tr>
+<tr><td>$1,500</td><td class="r">$1,554</td><td class="r">+$54</td><td class="r">+$47.50</td></tr>
+<tr class="hl"><td>$2,000</td><td class="r">$2,072</td><td class="r">+$72</td><td class="r">+$65.50</td></tr>
+<tr><td>$2,500</td><td class="r">$2,590</td><td class="r">+$90</td><td class="r">+$83.50</td></tr>
+<tr><td>$3,000</td><td class="r">$3,108</td><td class="r">+$108</td><td class="r">+$101.50</td></tr>
+<tr><td>$4,000</td><td class="r">$4,144</td><td class="r">+$144</td><td class="r">+$137.50</td></tr></table></div>
+<p class="note">"Benefit" here means your monthly amount before Medicare is taken out. SSA rounds benefits down to the dime and the payment down to the whole dollar, so your letter may differ by a few cents to a dollar.</p>
+</section>
+
+<section class="card"><h2 id="s2">What hits your bank account</h2>
+<p>If Part B is deducted from your check, the deposit you actually see changes by the raise minus the premium increase. For example, someone with a $2,000 benefit:</p>
+<div class="ex"><p class="t">Example · $2,000 benefit, standard Part B premium deducted</p>
+<div class="scroll"><table class="tbl"><tr><th></th><th class="r">2026</th><th class="r">2027</th></tr>
+<tr><td>Benefit before Medicare</td><td class="r">$2,000.00</td><td class="r">$2,072.00</td></tr>
+<tr><td>Medicare Part B premium</td><td class="r">−$202.90</td><td class="r">−$209.40</td></tr>
+<tr class="hl"><td>Deposit</td><td class="r">$1,797.10</td><td class="r">$1,862.60</td></tr></table></div>
+<p class="res">The deposit goes up about $65.50 a month, or about $786 over 2027.</p></div>
+<p>Your exact 2027 amount is in the COLA notice in your my Social Security account (Message Center). SSA sends these out from late November.</p>
+</section>
+
+<section class="card"><h2 id="s3">Try your own number</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Current monthly benefit before Medicare ($)<input id="colaB" type="number" inputmode="decimal" value="2000" step="10" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Is Medicare Part B taken out of your check?<select id="colaM" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="1">Yes, standard premium</option><option value="0">No</option></select></label>
+<label style="display:grid;gap:4px">COLA (%)<input id="colaR" type="number" inputmode="decimal" value="3.6" step="0.1" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="colaOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var B=document.getElementById('colaB'),M=document.getElementById('colaM'),R=document.getElementById('colaR'),O=document.getElementById('colaOut');
+function u(x){return (x<0?'−$':'$')+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function run(){var b=Math.max(0,+B.value||0),r=(+R.value||0)/100,m=M.value==='1';
+if(b<=0){O.innerHTML='Enter your current monthly benefit.';return}
+var nb=b*(1+r),raise=nb-b,p6=m?202.9:0,p7=m?209.4:0,d6=b-p6,d7=nb-p7;
+var h='2027 benefit: <b>'+u(nb)+'</b> (raise '+u(raise)+' a month)';
+if(m)h+='<br>Part B premium: $202.90 → $209.40 (+$6.50)';
+h+='<br>Monthly deposit: '+u(d6)+' → <b>'+u(d7)+'</b>';
+h+='<br>Net change: <b>'+u(d7-d6)+' a month</b>, about '+u((d7-d6)*12)+' for 2027';
+O.innerHTML=h}
+[B,M,R].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Estimate only. It does not include IRMAA surcharges, Part D or Medicare Advantage premiums, tax withholding, or SSA rounding.</p>
+</section>
+
+<section class="card"><h2 id="s4">December 2026 Social Security payment schedule</h2>
+<p>December checks are still 2026 amounts. The raise shows up in January (or December 31 for SSI).</p>
+<div class="scroll"><table class="tbl"><tr><th>Date</th><th>Who gets paid</th></tr>
+<tr><td>Tue, Dec 1</td><td>SSI (December payment)</td></tr>
+<tr><td>Thu, Dec 3</td><td>Started benefits before May 1997, or get both Social Security and SSI</td></tr>
+<tr><td>Wed, Dec 9</td><td>Birthday on the 1st–10th</td></tr>
+<tr><td>Wed, Dec 16</td><td>Birthday on the 11th–20th</td></tr>
+<tr><td>Wed, Dec 23</td><td>Birthday on the 21st–31st</td></tr>
+<tr class="hl"><td>Thu, Dec 31</td><td>SSI January 2027 payment (paid early because Jan 1 is a holiday), first check with the 3.6% COLA</td></tr></table></div>
+<p class="note">Because SSI gets paid twice in December, there is no SSI payment in January 2027. That is not a missed check.</p>
+</section>
+
+<section class="card"><h2 id="s5">Things to keep in mind</h2>
+<ul>
+<li><b>Higher incomes pay more for Part B.</b> If you pay an IRMAA surcharge, your premium increase is bigger than $6.50.</li>
+<li><b>The taxable maximum also rises</b>, from $184,500 to $192,300 in 2027. That matters if you are still working with high wages.</li>
+<li><b>Taxes on benefits</b> can change too, since a bigger benefit can push more of it into taxable income.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>What is the 2027 COLA increase for Social Security?</summary><div>It is 3.6%, announced by the Social Security Administration on October 14, 2026. It starts with January 2027 Social Security payments and the December 31, 2026 SSI payment.</div></details>
+<details class="faq"><summary>How much will the average Social Security check go up in 2027?</summary><div>SSA says the average retirement benefit rises about $75 a month. After the $6.50 Medicare Part B increase, the average person with Part B deducted keeps roughly $68 of that.</div></details>
+<details class="faq"><summary>Does the 2027 COLA apply to SSI and Social Security disability?</summary><div>Yes. The 3.6% COLA applies to SSI and to Social Security disability (SSDI) as well as retirement and survivor benefits.</div></details>
+<details class="faq"><summary>Why did my December 2026 payment not include the raise?</summary><div>The COLA starts with benefits for December, which are paid in January. December's payment is still the 2026 amount. SSI is the exception: the January 2027 SSI payment arrives early on December 31, 2026, with the increase.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.ssa.gov/news/en/press/releases/2026-10-14.html" rel="nofollow noopener" target="_blank">Social Security Administration: Social Security Announces 3.6 Percent Benefit Increase for 2027 (Oct 14, 2026)</a></li>
+<li><a href="https://www.ssa.gov/news/en/mip/2026-10-01-f.html" rel="nofollow noopener" target="_blank">SSA: COLA 2027 (taxable maximum $192,300)</a></li>
+<li><a href="https://www.moaa.org/content/publications-and-media/news-articles/2026-news-articles/benefits/what-youll-pay-for-medicare-part-b-in-2027/" rel="nofollow noopener" target="_blank">MOAA: What You'll Pay for Medicare Part B in 2027 (CMS figures, Nov 2026)</a></li>
+<li><a href="https://www.ssa.gov/pubs/EN-05-10031-2026.pdf" rel="nofollow noopener" target="_blank">SSA: Schedule of Social Security Benefit Payments 2026</a></li>
+<li>All table amounts calculated directly from the official 3.6% COLA and Part B premiums.</li></ul>
+<p class="note">This is an example calculation, not financial or tax advice. Check your COLA notice in my Social Security for your exact amount.</p>
+</section>
