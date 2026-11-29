@@ -60,6 +60,14 @@ def tables():
 
 
 TAX_FAQ = [
+    ("How much tax will I pay in 2027?",
+     "It depends on your taxable income and filing status. With only the standard deduction, a single "
+     "filer earning $75,000 pays about $7,389.50 of federal income tax for 2027, and a married couple "
+     "filing jointly on $150,000 pays about $14,779. Both are a few hundred dollars less than with the 2026 brackets."),
+    ("What are the 2027 tax brackets for married filing jointly?",
+     "10% up to $25,600, 12% up to $104,050, 22% up to $218,250, 24% up to $416,650, 32% up to $529,100, "
+     "35% up to $793,650 and 37% above that (taxable income, IRS Rev. Proc. 2026-35). "
+     "The 2027 standard deduction for joint filers is $33,200."),
     ("Will a raise push all my income into a higher tax bracket?",
      "No. Brackets are marginal, so only the dollars above a threshold are taxed at the higher rate. "
      "A single filer with $110,125 of taxable income in 2027 crosses the 24% line by $1,000 and pays "
@@ -87,6 +95,19 @@ TAX_BODY = f"""
 {tables()}
 </section>
 <section class="card help" id="examples"><h2>Worked examples with the 2027 brackets</h2>
+<h3 id="salary-table">How much federal tax will I pay in 2027? Common salaries</h3>
+<p>Gross salary minus the 2027 standard deduction ($16,600 single, $33,200 married filing jointly), no other deductions or credits, worked out with this calculator's 2027 brackets:</p>
+<div class="tblwrap"><table class="tbl"><thead><tr><th>Filing status · salary</th><th>2027 federal tax</th><th>Top bracket</th><th>vs. 2026</th></tr></thead><tbody>
+<tr><td class="hl-rng">Single · $50,000<small>taxable $33,400</small></td><td><b>$3,752</b></td><td>12%</td><td>$68 less</td></tr>
+<tr><td class="hl-rng">Single · $75,000<small>taxable $58,400</small></td><td><b>$7,389.50</b></td><td>22%</td><td>$280.50 less</td></tr>
+<tr><td class="hl-rng">Single · $100,000<small>taxable $83,400</small></td><td><b>$12,889.50</b></td><td>22%</td><td>$280.50 less</td></tr>
+<tr><td class="hl-rng">Single · $150,000<small>taxable $133,400</small></td><td><b>$24,375</b></td><td>24%</td><td>$359 less</td></tr>
+<tr><td class="hl-rng">Married jointly · $100,000<small>taxable $66,800</small></td><td><b>$7,504</b></td><td>12%</td><td>$136 less</td></tr>
+<tr><td class="hl-rng">Married jointly · $150,000<small>taxable $116,800</small></td><td><b>$14,779</b></td><td>22%</td><td>$561 less</td></tr>
+<tr><td class="hl-rng">Married jointly · $200,000<small>taxable $166,800</small></td><td><b>$25,779</b></td><td>22%</td><td>$561 less</td></tr>
+<tr><td class="hl-rng">Married jointly · $300,000<small>taxable $266,800</small></td><td><b>$48,750</b></td><td>24%</td><td>$718 less</td></tr>
+</tbody></table></div>
+<p>To get your own number, choose your filing status above, pick "Gross income − deductions" and type your salary.</p>
 <div class="hl-ex"><p><b>Single, $100,000 salary, standard deduction</b></p>
 <p>Taxable income = $100,000 − $16,600 = $83,400. Tax = $1,280 (10%) + $4,707 (12%) + $6,902.50 (22% on $31,375) = <b>$12,889.50</b>. Effective rate on salary: 12.9%. In 2026 the same salary owed $13,170, so 2027 saves about $280.</p></div>
 <div class="hl-ex"><p><b>Married filing jointly, $120,000 taxable income</b></p>
@@ -114,7 +135,7 @@ TAX_BODY = f"""
 
 TAX_TOC = [("brackets", "2027 vs 2026 brackets & standard deduction"),
            ("tables", "Bracket tables by filing status"),
-           ("examples", "Worked examples"),
+           ("examples", "Tax on common salaries & worked examples"),
            ("marginal", "Marginal vs. effective rate"),
            ("lower", "Ways to lower taxable income"),
            ("how", "How the brackets work & OBBBA changes"),
@@ -185,7 +206,7 @@ SLOPE_BODY = _slope_tables() + """
 
 PAGES = {
     "us/2027-tax-brackets.html": {
-        "byline": ("Hong Life Calculators", "November 10, 2026",
+        "byline": ("Hong Life Calculators", "November 29, 2026",
                    "IRS Rev. Proc. 2026-35 &amp; Rev. Proc. 2025-32"),
         "toc": TAX_TOC, "body": TAX_BODY, "faq": TAX_FAQ,
         "ids": [('<article class="card help"><h2>How the 2027 tax brackets work',
@@ -196,6 +217,8 @@ PAGES = {
         "after_body": '<article class="card help" id="how">',
         "faq_anchor": "<h3>Sources</h3>",
         "views": ("#out", "en"),
+        "title": "2027 Federal Tax Brackets Calculator – Single &amp; Married Jointly",
+        "desc": "2027 IRS tax brackets calculator for single and married filing jointly: 10% to $12,800 single, $16,600 standard deduction. $75,000 single pays $7,389.50.",
     },
     "en/math/slope-calculator.html": {
         "byline": ("Hong Life Calculators", "November 22, 2026",
@@ -225,6 +248,15 @@ def patch(path, cfg):
         if a not in t:
             print("  anchor missing:", a[:50]); return False
         t = t.replace(a, b, 1)
+    if cfg.get("title"):
+        ti = cfg["title"]
+        t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{ti}</title>", t, count=1, flags=re.S)
+        for pr in ('property="og:title"', 'name="twitter:title"'):
+            t = re.sub(r'(<meta %s content=")[^"]*' % pr, lambda m: m.group(1) + ti, t, count=1)
+    if cfg.get("desc"):
+        de = cfg["desc"]
+        for pr in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+            t = re.sub(r'(<meta %s content=")[^"]*' % pr, lambda m: m.group(1) + de, t, count=1)
     who, date, src = cfg["byline"]
     top = (MARK + f'<div class="hl-by"><span>By <b>{who}</b></span><span>Last checked <b>{date}</b></span>'
            f'<span>Source: {src}</span></div>'
