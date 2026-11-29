@@ -67,6 +67,7 @@ jobs:
         continue-on-error: true
         run: python3 build/patch_pro.py _site
       - name: Share card (small brand)
+        continue-on-error: true
         run: python3 build/patch_sharecard.py _site
       - name: Search-term titles for re-released pages (build/kw/titles.json)
         continue-on-error: true
