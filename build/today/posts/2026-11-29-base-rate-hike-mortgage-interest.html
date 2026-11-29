@@ -1,0 +1,76 @@
+<!--meta {"title": "기준금리 인상 3.25%, 주담대 이자 얼마나 늘까 | 대출 이자 계산·고정금리 변동금리 비교", "desc": "한국은행이 기준금리를 3.00%에서 3.25%로 올렸어요. 대출금리가 0.25%p 오르면 1억 원당 이자가 연 25만 원, 한 달에 약 2만 원 늘어요. 대출 금액별 이자 증가 표와 바로 계산해 보는 주담대 이자 계산기.", "h1": "<b>기준금리 인상</b>, 내 주담대 이자는 한 달에 얼마나 늘까", "lead": "11월 26일 한국은행이 기준금리를 연 3.25%로 올렸어요. 올해 세 번째 인상이에요. \"그래서 내 대출 이자는 얼마나 오르는데?\"가 제일 궁금하실 텐데, 대출 금액별로 직접 계산해 봤어요.", "calc": "/ko/loan-calculator.html", "calc_label": "대출 이자 계산기"} -->
+<section class="card"><h2 id="s1">결론: 0.25%p 오르면 1억 원당 한 달 약 2만 원</h2>
+<ul>
+<li>한국은행 기준금리: <b>연 3.00% → 3.25%</b> (0.25%p 인상, 2026년 11월 26일)</li>
+<li>내 대출금리도 0.25%p 오른다고 하면, <b>대출 1억 원당 이자가 1년에 25만 원, 한 달에 약 2만 833원</b> 늘어요.</li>
+<li>기준금리가 오른다고 내 대출금리가 바로, 같은 폭으로 오르는 건 아니에요. 변동금리는 약정한 <b>금리 변경 주기</b>가 돌아올 때 바뀌어요.</li>
+</ul>
+<div class="formula">늘어나는 월 이자 ≈ 대출 잔액 × 오른 금리(%p) ÷ 100 ÷ 12</div>
+<div class="scroll"><table><tr><th>대출 잔액</th><th class="r">0.25%p 오를 때</th><th class="r">0.5%p 오를 때</th><th class="r">0.75%p 오를 때</th></tr>
+<tr><td>1억 원</td><td class="r">월 2만 833원</td><td class="r">월 4만 1,667원</td><td class="r">월 6만 2,500원</td></tr>
+<tr><td>2억 원</td><td class="r">월 4만 1,667원</td><td class="r">월 8만 3,333원</td><td class="r">월 12만 5,000원</td></tr>
+<tr class="hl"><td>3억 원</td><td class="r">월 6만 2,500원</td><td class="r">월 12만 5,000원</td><td class="r">월 18만 7,500원</td></tr>
+<tr><td>5억 원</td><td class="r">월 10만 4,167원</td><td class="r">월 20만 8,333원</td><td class="r">월 31만 2,500원</td></tr></table></div>
+<p class="note">이자만 내는 경우(만기일시상환) 기준이에요. 원금을 같이 갚는 경우는 아래 표를 보세요.</p>
+</section>
+
+<section class="card"><h2 id="s2">원리금균등상환이면 월 상환액은 얼마나 늘까</h2>
+<p>원금과 이자를 같이 갚는 주담대는 금리가 오르면 남은 기간에 맞춰 월 상환액을 다시 계산해요. 원금이 조금씩 줄어드는 만큼, 늘어나는 금액은 이자만 내는 경우보다 조금 작아요.</p>
+<div class="ex"><p class="t">예시 · 대출 3억 원, 남은 기간 30년, 지금 금리 연 4.0%라고 가정</p>
+<div class="scroll"><table><tr><th>대출금리</th><th class="r">월 상환액</th><th class="r">지금보다</th><th class="r">30년 총이자</th></tr>
+<tr><td>4.00% (지금)</td><td class="r">143만 2,246원</td><td class="r">-</td><td class="r">2억 1,561만 원</td></tr>
+<tr class="hl"><td>4.25% (+0.25%p)</td><td class="r">147만 5,820원</td><td class="r">+4만 3,574원</td><td class="r">2억 3,130만 원</td></tr>
+<tr><td>4.50% (+0.5%p)</td><td class="r">152만 56원</td><td class="r">+8만 7,810원</td><td class="r">2억 4,722만 원</td></tr>
+<tr><td>4.75% (+0.75%p)</td><td class="r">156만 4,942원</td><td class="r">+13만 2,696원</td><td class="r">2억 6,338만 원</td></tr>
+<tr><td>5.00% (+1.0%p)</td><td class="r">161만 465원</td><td class="r">+17만 8,219원</td><td class="r">2억 7,977만 원</td></tr></table></div>
+<p class="res">0.25%p만 올라도 30년 동안 내는 이자는 약 1,570만 원 늘어나요.</p></div>
+<p class="note">연 4.0%는 계산을 위한 가정이에요. 내 대출의 실제 금리는 은행 앱이나 대출 약정서에서 확인해 주세요.</p>
+</section>
+
+<section class="card"><h2 id="s3">내 대출로 바로 계산해 보기</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">남은 대출 원금 (원)<input id="brhP" type="number" inputmode="numeric" value="300000000" step="10000000" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">지금 대출금리 (연 %)<input id="brhR" type="number" inputmode="decimal" value="4.0" step="0.05" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">오를 것 같은 폭 (%p)<input id="brhD" type="number" inputmode="decimal" value="0.25" step="0.05" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">남은 대출 기간 (년)<input id="brhN" type="number" inputmode="numeric" value="30" step="1" min="1" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="brhOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var P=document.getElementById('brhP'),R=document.getElementById('brhR'),D=document.getElementById('brhD'),N=document.getElementById('brhN'),O=document.getElementById('brhOut');
+function w(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function pmt(p,r,n){var i=r/1200;return i===0?p/n:p*i/(1-Math.pow(1+i,-n))}
+function run(){var p=Math.max(0,+P.value||0),r=Math.max(0,+R.value||0),d=+D.value||0,y=Math.max(1,Math.round(+N.value||1)),n=y*12;var r2=Math.max(0,r+d);
+if(p<=0){O.innerHTML='남은 대출 원금을 넣어 주세요.';return}
+var i1=p*r/1200,i2=p*r2/1200,m1=pmt(p,r,n),m2=pmt(p,r2,n);
+var msg='<b>이자만 내는 경우</b><br>월 이자 '+w(i1)+' → <b>'+w(i2)+'</b> (월 '+(i2>=i1?'+':'−')+w(Math.abs(i2-i1))+', 1년 '+(i2>=i1?'+':'−')+w(Math.abs(i2-i1)*12)+')';
+msg+='<br><br><b>원리금균등상환 ('+y+'년)</b><br>월 상환액 '+w(m1)+' → <b>'+w(m2)+'</b> (월 '+(m2>=m1?'+':'−')+w(Math.abs(m2-m1))+')';
+msg+='<br>남은 기간 총이자 '+w(m1*n-p)+' → '+w(m2*n-p)+' ('+(m2>=m1?'+':'−')+w(Math.abs(m2-m1)*n)+')';
+O.innerHTML=msg}
+[P,R,D,N].forEach(function(e){e.addEventListener('input',run)});run()})();
+</script>
+<p class="note">남은 원금과 기간을 그대로 두고 새 금리로 다시 계산한 값이에요. 실제로는 은행의 금리 변경 시점과 계산 방식에 따라 조금 달라질 수 있어요.</p>
+</section>
+
+<section class="card"><h2 id="s4">고정금리 변동금리, 지금 어떻게 볼까</h2>
+<ul>
+<li><b>변동금리</b>는 코픽스 같은 기준금리에 은행 가산금리를 더해 정해지고, 약정한 주기(보통 6개월이나 12개월)마다 바뀌어요. 금리가 오르는 시기엔 이자가 따라 올라요.</li>
+<li><b>고정금리(혼합형 포함)</b>는 정해진 기간 동안 금리가 안 바뀌어요. 처음 금리가 변동보다 높을 수 있지만, 앞으로 더 오를 걱정은 덜 수 있어요.</li>
+<li>한국은행은 결정문에서 "추가 인상의 시기 등을 결정해 나갈 것"이라고 밝혔어요. 금리가 더 오를 가능성을 열어 둔 셈이라, 변동금리 대출이 크다면 위 계산기로 0.5%p, 0.75%p까지 넣어 보세요.</li>
+<li>고정금리로 갈아탈 땐 <b>중도상환수수료</b>와 새 대출 금리를 함께 따져야 해요. 남은 기간이 짧으면 갈아타도 이득이 작을 수 있어요.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details class="faq"><summary>기준금리 인상되면 기존 주담대 이자도 바로 오르나요?</summary><div>변동금리라면 다음 금리 변경일에 그동안 오른 기준(코픽스 등)이 반영돼요. 고정금리 기간 중이라면 그 기간이 끝날 때까지는 바뀌지 않아요.</div></details>
+<details class="faq"><summary>대출 이자 계산 공식이 어떻게 되나요?</summary><div>이자만 내는 경우 한 달 이자 = 대출 잔액 × 연 금리 ÷ 12예요. 원리금균등상환은 월 상환액 = 원금 × 월금리 ÷ (1 − (1 + 월금리)<sup>−개월 수</sup>)로 계산해요. 위 계산기가 두 가지를 모두 보여 줘요.</div></details>
+<details class="faq"><summary>기준금리 0.25%p 오르면 대출금리도 똑같이 0.25%p 오르나요?</summary><div>꼭 그렇지는 않아요. 대출금리는 은행의 자금 조달 비용과 가산금리에 따라 정해져서, 기준금리보다 더 오르거나 덜 오를 수 있어요. 그래서 계산기에 오를 폭을 직접 넣게 했어요.</div></details>
+<details class="faq"><summary>고정금리와 변동금리 중 어느 쪽이 유리한가요?</summary><div>앞으로 금리가 어떻게 될지에 따라 달라서 정답은 없어요. 매달 상환액이 흔들리면 생활이 어려운 경우라면 고정금리가 마음이 편하고, 곧 갚을 계획이라면 변동금리가 나을 수도 있어요.</div></details>
+</section>
+
+<section class="card" id="src"><h2>출처</h2>
+<ul><li>한국은행 금융통화위원회 — 2026년 11월 26일 통화정책방향 결정문 (기준금리 연 3.25%)</li>
+<li><a href="https://www.news1.kr/economy/trend/6366779" rel="nofollow noopener" target="_blank">뉴스1 — 한국은행 금융통화위원회 11월 통화정책방향 결정문</a></li>
+<li><a href="https://www.mydaily.co.kr/page/view/2026112615380200767" rel="nofollow noopener" target="_blank">마이데일리 — 금리 3.25%로 올렸는데…금통위 '6개월 뒤'는 더 높았다</a></li>
+<li>표의 월 상환액·이자는 원리금균등상환 공식으로 직접 계산했어요.</li></ul>
+<p class="note">이 글은 계산 예시이고 금융 상담을 대신하지 않아요. 실제 금리와 상환액은 거래하는 은행에 확인해 주세요.</p>
+</section>
