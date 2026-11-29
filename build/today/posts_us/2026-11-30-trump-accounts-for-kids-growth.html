@@ -1,0 +1,80 @@
+<!--meta {"title": "Trump Accounts for Kids: What $1,000 Could Grow To by 18 (Eligibility, trumpaccounts.gov, Dell $250)", "desc": "A $1,000 Trump Account seed at 7% grows to about $3,380 by 18; add $100 a month and it's about $44,000. Eligibility, the $5,000 limit and Dell's $250.", "h1": "<b>Trump Accounts for kids</b>: what $1,000 could grow to by age 18", "lead": "Michael Dell says more than 90% of the 25 million Trump Accounts his family funded are still unclaimed. If you have a child, that is free money sitting there. Here is who qualifies, how much it could grow to, and a calculator to try your own numbers.", "calc": "/us/trump-account-calculator.html", "calc_label": "Trump Account calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>A <b>Trump Account</b> is a tax-advantaged investment account for a child. The money goes into low-cost funds that track the S&amp;P 500 or a similar U.S. stock index.</li>
+<li>Kids who are U.S. citizens with a Social Security number and are <b>born from 2025 through 2028</b> can get a one-time <b>$1,000</b> deposit from the Treasury. A parent has to elect it.</li>
+<li>Family and others can add up to <b>$5,000 a year</b> in total. Employers can put in up to $2,500 of that.</li>
+<li>Michael and Susan Dell pledged <b>$6.25 billion</b>, or <b>$250 each for 25 million children</b>. On November 28, 2026, Dell said over 90% of those accounts are still unclaimed.</li>
+</ul>
+<div class="formula">Balance at 18 ≈ seed × (1 + r)<sup>18</sup> + yearly deposit × ((1 + r)<sup>18</sup> − 1) ÷ r</div>
+<div class="scroll"><table class="tbl"><tr><th>What goes in</th><th class="r">You put in</th><th class="r">At 5% a year</th><th class="r">At 7% a year</th></tr>
+<tr><td>$1,000 seed only</td><td class="r">$0</td><td class="r">$2,407</td><td class="r">$3,380</td></tr>
+<tr><td>$1,000 seed + $250 Dell gift</td><td class="r">$0</td><td class="r">$3,008</td><td class="r">$4,225</td></tr>
+<tr><td>$1,000 + $50 a month ($600/yr)</td><td class="r">$10,800</td><td class="r">$19,286</td><td class="r">$23,779</td></tr>
+<tr class="hl"><td>$1,000 + $100 a month ($1,200/yr)</td><td class="r">$21,600</td><td class="r">$36,165</td><td class="r">$44,179</td></tr>
+<tr><td>$1,000 + $2,500 a year</td><td class="r">$45,000</td><td class="r">$72,738</td><td class="r">$88,378</td></tr>
+<tr><td>$1,000 + $5,000 a year (the max)</td><td class="r">$90,000</td><td class="r">$143,069</td><td class="r">$173,375</td></tr></table></div>
+<p class="note">18 years, one deposit at the end of each year, returns compounded yearly. 5% and 7% are assumptions, not promises. Stock funds can lose money, and fees reduce the result.</p>
+</section>
+
+<section class="card"><h2 id="s2">Trump Accounts eligibility, in plain English</h2>
+<div class="scroll"><table class="tbl"><tr><th>Question</th><th>Answer</th></tr>
+<tr><td>Who can have an account?</td><td>A child who has not turned 18 by the end of the year the election is made. A parent or guardian usually opens it.</td></tr>
+<tr class="hl"><td>Who gets the $1,000 seed?</td><td>Born in 2025, 2026, 2027 or 2028, U.S. citizen, has a Social Security number, and a parent elects it</td></tr>
+<tr><td>How much can others add?</td><td>Up to $5,000 a year in total (indexed for inflation after 2027). Employer money up to $2,500 counts toward it.</td></tr>
+<tr><td>When could deposits start?</td><td>No contributions before July 4, 2026</td></tr>
+<tr><td>When can the child take money out?</td><td>Generally not before January 1 of the year they turn 18. After that, it works much like a traditional IRA.</td></tr>
+<tr><td>How do you sign up?</td><td>IRS Form 4547 (Trump Account Election) or through trumpaccounts.gov</td></tr></table></div>
+<p class="note">Business Insider reports Treasury began automatic enrollment last month for eligible kids without an active account. Activating the account is still on the parent.</p>
+</section>
+
+<section class="card"><h2 id="s3">Try your own numbers</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Starting money (seed + gifts, $)<input id="tacS" type="number" inputmode="decimal" value="1000" step="50" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">You add each month ($)<input id="tacM" type="number" inputmode="decimal" value="100" step="10" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Child's age now (years)<input id="tacA" type="number" inputmode="numeric" value="0" step="1" min="0" max="17" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Yearly return (%)<input id="tacR" type="number" inputmode="decimal" value="7" step="0.5" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="tacOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var S=document.getElementById('tacS'),M=document.getElementById('tacM'),A=document.getElementById('tacA'),R=document.getElementById('tacR'),O=document.getElementById('tacOut');
+function u(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function run(){var s=Math.max(0,+S.value||0),m=Math.max(0,+M.value||0),a=Math.min(17,Math.max(0,Math.round(+A.value||0))),r=(+R.value||0)/100;
+var y=18-a,yr=Math.min(m*12,5000),b=s;
+for(var i=0;i<y;i++){b=b*(1+r)+yr}
+var put=yr*y;
+var h='Years until 18: <b>'+y+'</b>';
+h+='<br>Estimated balance at 18: <b>'+u(b)+'</b>';
+h+='<br>You put in: '+u(put)+' · Seed and gifts: '+u(s);
+h+='<br>Growth: '+u(b-put-s);
+if(m*12>5000)h+='<br>Yearly deposits capped at the $5,000 limit.';
+O.innerHTML=h}
+[S,M,A,R].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Estimate only. It treats monthly deposits as one deposit at the end of each year and ignores fees, taxes and inflation.</p>
+</section>
+
+<section class="card"><h2 id="s4">Things to keep in mind</h2>
+<ul>
+<li><b>Unclaimed money doesn't grow for your child.</b> Dell said that at 10,000 activations a day, it would take nearly 7 years to activate them all. Check trumpaccounts.gov if your child might qualify.</li>
+<li><b>The $1,000 seed is only for births in 2025–2028.</b> Older kids can still have an account, but they don't get the Treasury deposit.</li>
+<li><b>Investments are limited</b> to index funds of mostly U.S. stocks. That keeps costs low, but the balance will rise and fall with the market.</li>
+<li><b>Compare with a 529 plan</b> if the goal is college. A 529 can be tax-free for education; a Trump Account turns into an IRA-like account at 18.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>What are Trump Accounts for kids?</summary><div>They are investment accounts for children created by the 2025 tax law (IRC section 530A). Money is invested in U.S. stock index funds and generally stays locked until the year the child turns 18.</div></details>
+<details class="faq"><summary>Who is eligible for the $1,000 Trump Account deposit?</summary><div>A U.S. citizen child with a Social Security number, born in 2025, 2026, 2027 or 2028, whose parent or guardian elects the pilot contribution on Form 4547 or at trumpaccounts.gov.</div></details>
+<details class="faq"><summary>What is the Trump Accounts Dell $250?</summary><div>Michael and Susan Dell pledged $6.25 billion in December 2025, which works out to $250 each for 25 million children. Dell said on November 28, 2026 that more than 90% of those accounts are still unclaimed.</div></details>
+<details class="faq"><summary>How much can I put in a Trump Account each year?</summary><div>Up to $5,000 a year from all people combined, with employer contributions up to $2,500 counting toward that. The limit is indexed for inflation after 2027.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.irs.gov/newsroom/treasury-irs-issue-guidance-on-trump-accounts-established-under-the-working-families-tax-cuts-notice-announces-upcoming-regulations" rel="nofollow noopener" target="_blank">IRS: Treasury, IRS issue guidance on Trump Accounts (IR-2025-117, Dec 2, 2025)</a></li>
+<li><a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-for-trump-accounts-contribution-pilot-program-treasury-department-to-deposit-1000-into-the-account-of-each-eligible-child" rel="nofollow noopener" target="_blank">IRS: Proposed regulations for the $1,000 pilot program (IR-2026-31, Mar 6, 2026)</a></li>
+<li><a href="https://www.irs.gov/instructions/i4547" rel="nofollow noopener" target="_blank">IRS: Instructions for Form 4547, Trump Account Election(s)</a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/michael-dell-says-over-90-170936938.html" rel="nofollow noopener" target="_blank">Business Insider via Yahoo: Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed (Nov 29, 2026)</a></li>
+<li>All table amounts calculated directly with the compound growth formula above.</li></ul>
+<p class="note">This is an example calculation, not financial or tax advice. Check trumpaccounts.gov or the IRS for your child's eligibility.</p>
+</section>
