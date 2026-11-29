@@ -1,0 +1,23 @@
+name: 검색어 인기 확인
+on:
+  workflow_dispatch:
+    inputs:
+      kws:
+        description: '검색어들 (| 로 구분)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p out
+          IFS='|' read -ra K <<< "${{ github.event.inputs.kws }}"
+          python3 build/today/kwcheck.py out/kwcheck.json "${K[@]}"
+      - run: |
+          cd out && git init -q && git checkout -q -b data-kwcheck
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add -A && git commit -qm "kwcheck $(date -u +%FT%H%M)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-kwcheck
