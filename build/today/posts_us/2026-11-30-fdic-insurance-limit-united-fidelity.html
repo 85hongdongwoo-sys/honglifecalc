@@ -1,0 +1,78 @@
+<!--meta {"title": "FDIC Insurance Limit: Is Your Money Covered? ($250,000 per Account, Joint Accounts, United Fidelity Bank Failure)", "desc": "FDIC covers $250,000 per depositor, per bank, per ownership category; a joint account for two, $500,000. Check your deposits after the United Fidelity Bank failure.", "h1": "<b>FDIC insurance limit</b>: how much of your money is covered?", "lead": "United Fidelity Bank in Evansville, Indiana, was closed on Friday, the biggest U.S. bank failure since 2024. First Citizens took over its branches and most deposits. If you have more than $250,000 in one bank, now is a good time to check how much is really insured. Here is how the limit works, with a calculator.", "calc": "/us/cd-calculator.html", "calc_label": "CD calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The FDIC insures <b>$250,000 per depositor, per insured bank, per ownership category</b>.</li>
+<li>"Ownership category" is the key. Your single accounts, your share of joint accounts, your IRA deposits and your trust accounts are each insured <b>separately</b>.</li>
+<li>A joint account for two people is covered up to <b>$500,000</b> ($250,000 per co-owner).</li>
+<li>Only <b>deposits</b> are covered: checking, savings, money market deposit accounts and CDs. Stocks, bonds, mutual funds, crypto and annuities are not, even if you bought them at a bank.</li>
+</ul>
+<div class="formula">Insured = min(single, $250K) + min(joint, $250K × owners) + min(IRA, $250K) + min(trust, $250K × beneficiaries, max 5)</div>
+<div class="scroll"><table class="tbl"><tr><th>Deposits at one bank</th><th class="r">Total</th><th class="r">Insured</th><th class="r">Not insured</th></tr>
+<tr><td>Single account</td><td class="r">$180,000</td><td class="r">$180,000</td><td class="r">$0</td></tr>
+<tr class="hl"><td>Single account</td><td class="r">$400,000</td><td class="r">$250,000</td><td class="r">$150,000</td></tr>
+<tr><td>Single $250,000 + joint (2 owners) $500,000</td><td class="r">$750,000</td><td class="r">$750,000</td><td class="r">$0</td></tr>
+<tr><td>Single $300,000 + IRA CD $200,000</td><td class="r">$500,000</td><td class="r">$450,000</td><td class="r">$50,000</td></tr>
+<tr><td>Joint account (2 owners) only</td><td class="r">$600,000</td><td class="r">$500,000</td><td class="r">$100,000</td></tr>
+<tr><td>Revocable trust, 1 owner, 3 beneficiaries</td><td class="r">$1,500,000</td><td class="r">$750,000</td><td class="r">$750,000</td></tr></table></div>
+<p class="note">Assumes equal shares in joint accounts and that every account is at the same bank. Accounts at different FDIC-insured banks are insured separately.</p>
+</section>
+
+<section class="card"><h2 id="s2">What happened at United Fidelity Bank</h2>
+<div class="scroll"><table class="tbl"><tr><th>Item</th><th>Detail</th></tr>
+<tr><td>Who closed it</td><td>The Office of the Comptroller of the Currency (OCC), which named the FDIC as receiver</td></tr>
+<tr><td>Where</td><td>United Fidelity Bank, fsb, Evansville, Indiana. 22 branches in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands</td></tr>
+<tr><td>Size</td><td>About $5.9 billion in assets and $5.4 billion in deposits as of Sept. 30</td></tr>
+<tr class="hl"><td>Who took over</td><td>First-Citizens Bank &amp; Trust Company (Raleigh, N.C.) assumed substantially all deposits and bought substantially all assets</td></tr>
+<tr><td>Cost to the Deposit Insurance Fund</td><td>Estimated $1.83 billion</td></tr>
+<tr><td>What customers do now</td><td>Accounts move over automatically. Branches reopen as First Citizens branches. Keep using your debit card, checks and ATM, and keep making loan payments.</td></tr></table></div>
+<p class="note">If you banked there, you don't need to open a new account. The FDIC has a call line for these customers: 1-866-431-1725.</p>
+</section>
+
+<section class="card"><h2 id="s3">Check your own deposits</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Single accounts in your name ($)<input id="fdcS" type="number" inputmode="decimal" value="400000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Joint accounts, total balance ($)<input id="fdcJ" type="number" inputmode="decimal" value="0" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Number of co-owners on the joint accounts<input id="fdcN" type="number" inputmode="numeric" value="2" step="1" min="2" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">IRA deposits (CDs, savings) at this bank ($)<input id="fdcI" type="number" inputmode="decimal" value="0" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="fdcOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var S=document.getElementById('fdcS'),J=document.getElementById('fdcJ'),N=document.getElementById('fdcN'),I=document.getElementById('fdcI'),O=document.getElementById('fdcOut');
+var L=250000;function u(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function run(){var s=Math.max(0,+S.value||0),j=Math.max(0,+J.value||0),n=Math.max(2,Math.round(+N.value||2)),i=Math.max(0,+I.value||0);
+var tot=s+j+i;if(tot<=0){O.innerHTML='Enter at least one balance.';return}
+var is=Math.min(s,L),ij=Math.min(j,L*n),ii=Math.min(i,L),ins=is+ij+ii,un=tot-ins;
+var h='Total at this bank: '+u(tot);
+h+='<br>Insured: <b>'+u(ins)+'</b> (single '+u(is)+', joint '+u(ij)+', IRA '+u(ii)+')';
+h+='<br>Not insured: <b>'+u(un)+'</b>';
+if(un>0)h+='<br>To cover it, spread '+u(un)+' across other FDIC-insured banks (up to $250,000 per category at each).';else h+='<br>Everything here is within the limits.';
+O.innerHTML=h}
+[S,J,N,I].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Estimate only. It assumes equal shares in joint accounts, that each co-owner has no other joint deposits at the same bank, and that all accounts are at one bank. Use the FDIC's EDIE tool for an official check.</p>
+</section>
+
+<section class="card"><h2 id="s4">Things to keep in mind</h2>
+<ul>
+<li><b>Different branches are the same bank.</b> Opening a second account at another branch of the same bank does not add coverage.</li>
+<li><b>Joint means your share.</b> Each co-owner's share of all joint accounts at one bank is insured up to $250,000 in total, not per account.</li>
+<li><b>Trust accounts</b> are insured up to $250,000 per beneficiary, for up to five beneficiaries. That's a cap of $1.25 million per owner, per bank.</li>
+<li><b>Credit unions</b> aren't FDIC-insured. Federally insured credit unions are covered by the NCUA, with the same $250,000 standard limit.</li>
+<li><b>Bank merger?</b> If your bank merges with another bank where you also have money, your deposits from the acquired bank stay separately insured for at least six months.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>Frequently asked questions</h2>
+<details class="faq"><summary>What is the FDIC insurance limit for a joint account?</summary><div>$250,000 per co-owner. A joint account with two owners is covered up to $500,000, and three owners up to $750,000. This is on top of each owner's single accounts.</div></details>
+<details class="faq"><summary>Is the FDIC insurance limit per account or per bank?</summary><div>Per bank, per ownership category. Five savings accounts in your name at one bank share one $250,000 limit. The same money split across two different banks gets $250,000 at each.</div></details>
+<details class="faq"><summary>Did United Fidelity Bank customers lose money?</summary><div>First Citizens assumed substantially all of the deposits, and the accounts transferred automatically. Customers can keep using their cards and checks. If you had a very large balance, call the FDIC line or check with First Citizens about your specific accounts.</div></details>
+<details class="faq"><summary>What is the FDIC insurance limit in 2026?</summary><div>Still $250,000 per depositor, per bank, per ownership category. Congress has not raised the standard limit since 2010.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes" rel="nofollow noopener" target="_blank">FDIC — First-Citizens Bank &amp; Trust Company Assumes Substantially All Deposits of United Fidelity Bank, fsb, Evansville, Indiana</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/fdic-takes-over-failed-united-134727318.html" rel="nofollow noopener" target="_blank">LiveNOW from FOX via Yahoo Finance — FDIC takes over failed United Fidelity Bank (Nov. 28, 2026)</a></li>
+<li>FDIC — Understanding Deposit Insurance; 12 CFR Part 330 (deposit insurance coverage rules)</li>
+<li>Table and calculator figures were computed directly from those rules.</li></ul>
+<p class="note">This is an example for illustration, not financial or legal advice. Confirm your coverage with your bank or the FDIC.</p>
+</section>
