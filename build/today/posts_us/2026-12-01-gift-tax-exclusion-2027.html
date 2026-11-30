@@ -1,0 +1,82 @@
+<!--meta {"title": "Gift Tax Exclusion 2027: $20,000 Annual Limit ($40,000 for Married Couples) and $15.48 Million Lifetime Exemption", "desc": "The 2027 annual gift tax exclusion is $20,000 per person ($40,000 for a married couple), up from $19,000. The lifetime exemption rises to $15.48 million. See when you owe tax.", "h1": "<b>Gift tax exclusion 2027</b>: how much can you give tax-free?", "lead": "The IRS raised the annual gift tax exclusion to $20,000 for 2027. That's $1,000 more per person than 2026. The lifetime exemption also goes up, to $15.48 million. Here is what the new numbers mean, when you need to file Form 709, and a quick calculator.", "calc": "/us/gift-tax-calculator.html", "calc_label": "Gift tax calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The <b>annual gift tax exclusion for 2027 is $20,000</b> per recipient. It was $19,000 in 2026.</li>
+<li>A married couple can give <b>$40,000 per recipient</b> in 2027 by splitting gifts.</li>
+<li>The <b>lifetime gift and estate tax exemption for 2027 is $15.48 million</b> per person, up from $15 million in 2026.</li>
+<li>Give more than $20,000 to one person and you file <b>Form 709</b>. You still owe <b>no tax</b> until your lifetime gifts pass $15.48 million.</li>
+<li>Gifts to a spouse who is not a U.S. citizen: up to <b>$201,000</b> a year in 2027 (up from $194,000).</li>
+</ul>
+<div class="formula">Taxable gift = gift to one person − $20,000 (2027). It reduces your $15.48M lifetime exemption. Tax is due only after that is used up.</div>
+<div class="scroll"><table class="tbl"><tr><th>Gift in 2027</th><th class="r">Over the annual limit</th><th class="r">Form 709?</th><th class="r">Tax due</th></tr>
+<tr><td>$15,000 to your son</td><td class="r">$0</td><td class="r">No</td><td class="r">$0</td></tr>
+<tr><td>$30,000 to your daughter (single giver)</td><td class="r">$10,000</td><td class="r">Yes</td><td class="r">$0</td></tr>
+<tr class="hl"><td>$40,000 to one child, married couple splitting</td><td class="r">$0</td><td class="r">Yes (to elect splitting)</td><td class="r">$0</td></tr>
+<tr><td>$50,000 each to 3 grandkids (single giver)</td><td class="r">$90,000</td><td class="r">Yes</td><td class="r">$0</td></tr>
+<tr><td>$100,000 into a 529 plan (5-year election)</td><td class="r">$0</td><td class="r">Yes</td><td class="r">$0</td></tr>
+<tr><td>$1,000,000 to one child (single giver)</td><td class="r">$980,000</td><td class="r">Yes</td><td class="r">$0 ($14.5M exemption left)</td></tr></table></div>
+<p class="note">Assumes no earlier taxable gifts. The 529 row uses the election to spread a lump sum over five years ($20,000 × 5).</p>
+</section>
+
+<section class="card"><h2 id="s2">2026 vs 2027 gift tax limits</h2>
+<div class="scroll"><table class="tbl"><tr><th>Limit</th><th class="r">2026</th><th class="r">2027</th></tr>
+<tr class="hl"><td>Annual exclusion, per recipient</td><td class="r">$19,000</td><td class="r">$20,000</td></tr>
+<tr><td>Married couple splitting gifts</td><td class="r">$38,000</td><td class="r">$40,000</td></tr>
+<tr><td>Lifetime gift and estate exemption</td><td class="r">$15,000,000</td><td class="r">$15,480,000</td></tr>
+<tr><td>Married couple lifetime (both spouses)</td><td class="r">$30,000,000</td><td class="r">$30,960,000</td></tr>
+<tr><td>Gifts to a non-citizen spouse</td><td class="r">$194,000</td><td class="r">$201,000</td></tr></table></div>
+<p class="note">Timing tip: a gift made by Dec. 31, 2026 uses the 2026 limit of $19,000. A second gift on or after Jan. 1, 2027 gets a fresh $20,000.</p>
+</section>
+
+<section class="card"><h2 id="s3">Check your own gifts</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Gift to each person ($)<input id="gtxG" type="number" inputmode="decimal" value="30000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Number of people you give to<input id="gtxN" type="number" inputmode="numeric" value="1" step="1" min="1" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Who is giving<select id="gtxS" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="1">Just me</option><option value="2">Married couple, splitting gifts</option></select></label>
+<label style="display:grid;gap:4px">Year of the gift<select id="gtxY" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="2027">2027</option><option value="2026">2026</option></select></label>
+<div id="gtxOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var G=document.getElementById('gtxG'),N=document.getElementById('gtxN'),S=document.getElementById('gtxS'),Y=document.getElementById('gtxY'),O=document.getElementById('gtxOut');
+function u(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function run(){var g=Math.max(0,+G.value||0),n=Math.max(1,Math.round(+N.value||1)),d=+S.value||1,y=+Y.value||2027;
+var ex=y==2027?20000:19000,life=y==2027?15480000:15000000;
+if(g<=0){O.innerHTML='Enter a gift amount.';return}
+var per=g/d,over=Math.max(0,per-ex)*n,tax=Math.max(0,over-life)*0.4,left=Math.max(0,life-over);
+var h='Tax-free limit per person: <b>'+u(ex*d)+'</b>'+(d==2?' (two givers)':'');
+h+='<br>Total given: '+u(g*n);
+h+='<br>Over the annual limit'+(d==2?', per spouse':'')+': <b>'+u(over)+'</b>';
+h+='<br>Form 709 needed: <b>'+((over>0||d==2)?'Yes':'No')+'</b>';
+h+='<br>Lifetime exemption left'+(d==2?', per spouse':'')+': '+u(left);
+h+='<br>Gift tax due now: <b>'+u(tax)+'</b>';
+if(over>0&&tax==0)h+='<br>No tax. The extra just counts against your lifetime exemption.';
+O.innerHTML=h}
+[G,N,S,Y].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Estimate only. It assumes you made no earlier taxable gifts and uses a flat 40% on anything above the lifetime exemption (the top gift tax rate). Real returns use a graduated table.</p>
+</section>
+
+<section class="card"><h2 id="s4">Things to keep in mind</h2>
+<ul>
+<li><b>The limit is per recipient, per year.</b> You can give $20,000 to each of your kids, grandkids and friends in 2027. There's no cap on how many people.</li>
+<li><b>The giver files, not the receiver.</b> The person who gets the gift doesn't pay tax or report it on their federal return.</li>
+<li><b>Some gifts don't count at all.</b> Tuition paid straight to a school and medical bills paid straight to a provider are excluded with no dollar limit. So are gifts to a U.S.-citizen spouse.</li>
+<li><b>Gift splitting needs Form 709</b>, even when each spouse's half stays under $20,000.</li>
+<li><b>Form 709 is due April 15, 2028</b> for 2027 gifts. A tax-return extension also extends Form 709.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>Frequently asked questions</h2>
+<details class="faq"><summary>What is the annual gift tax exclusion for 2027?</summary><div>$20,000 per recipient, up from $19,000 in 2026. A married couple splitting gifts can give $40,000 to each person.</div></details>
+<details class="faq"><summary>What is the lifetime gift tax exclusion for 2027?</summary><div>$15.48 million per person, up from $15 million in 2026. A married couple can shelter $30.96 million together. Gifts above the annual exclusion use up part of this amount.</div></details>
+<details class="faq"><summary>Do I pay tax if I give more than $20,000?</summary><div>Almost never. You file Form 709 to report it, and the amount over $20,000 is subtracted from your $15.48 million lifetime exemption. Tax is owed only after your lifetime total goes past that.</div></details>
+<details class="faq"><summary>Is the gift tax exclusion per person or per couple?</summary><div>Per giver, per recipient. Each spouse has their own $20,000 for each recipient, which is why a couple can give $40,000 to one child.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts" rel="nofollow noopener" target="_blank">IRS — IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133, Nov. 5, 2026)</a></li>
+<li><a href="https://www.journalofaccountancy.com/news/2026/nov/irs-announces-inflation-adjustments-for-tax-year-2027/" rel="nofollow noopener" target="_blank">Journal of Accountancy — IRS announces inflation adjustments for tax year 2027 (Nov. 5, 2026)</a></li>
+<li>IRS Revenue Procedure 2026-35; Internal Revenue Code sections 2503 (annual exclusion), 2513 (gift splitting), 2010 (basic exclusion amount)</li>
+<li>Table and calculator figures were computed directly from those limits.</li></ul>
+<p class="note">This is an example for illustration, not financial or tax advice. Talk to a tax professional before making large gifts.</p>
+</section>
