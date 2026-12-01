@@ -8,7 +8,8 @@ TAG = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="pr
        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">'
        '<link rel="stylesheet" href="/assets/hl-pro.css?v=7" id="hl-pro">'
        '<script src="/assets/hl-palette.js?v=1" defer></script>')
-MOTION = '<script src="/assets/hl-motion.js?v=2" defer></script>'  # 메인(첫 화면)만
+MOTION = '<script src="/assets/hl-motion.js?v=3" defer></script>'  # 메인(첫 화면)만 — 2026-12-02 나라별 메인도
+HUBS = set('us uk ca au nz ie sg za ng ph in ae en de at ch fr be es mx arg cl co it pt br nl se dk no pl ru tr vn id my jp tw hk zh hi ar eg'.split())
 SKIP_TOP = {'assets', 'embed'}   # 2026-11-28: 한국어(/ko/)도 같은 디자인
 LANG = re.compile(r'<html[^>]*\blang="([^"]*)"', re.I)
 n = 0
@@ -25,7 +26,7 @@ for dp, dn, fn in os.walk(root):
         if not m or 'id="hl-pro"' in s or '</head>' not in s:
             continue
         s = s.replace('</head>', TAG + '</head>', 1)
-        if f == 'index.html' and rel in ('.', 'ko'):
+        if f == 'index.html' and (rel in ('.', 'ko') or rel in HUBS):
             s = s.replace('</body>', MOTION + '</body>', 1)
         if m.group(1).lower().startswith('ko'):
             open(p, 'w', encoding='utf-8').write(s); n += 1
