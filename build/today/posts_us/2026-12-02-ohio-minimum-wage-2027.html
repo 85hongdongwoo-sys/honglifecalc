@@ -1,0 +1,81 @@
+<!--meta {"title": "Ohio Minimum Wage 2027: $11.40 Per Hour, $5.70 for Tipped Workers (Increase Starts Jan. 1)", "desc": "Ohio's minimum wage rises to $11.40 an hour on Jan. 1, 2027, up from $11.00. Tipped workers get $5.70. Full-time, that's $23,712 a year, $832 more than 2026.", "h1": "<b>Ohio minimum wage 2027</b>: $11.40 per hour starting Jan. 1", "lead": "Ohio's minimum wage goes up 40 cents an hour on January 1, 2027. The new rate is $11.40 for most workers and $5.70 plus tips for tipped workers. Here is what the increase means for your paycheck, who it covers, and a quick calculator for your own hours.", "calc": "/us/hourly-to-salary-calculator.html", "calc_label": "Hourly to salary calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The <b>Ohio minimum wage for 2027 is $11.40 per hour</b>. It was $11.00 in 2026.</li>
+<li>The <b>tipped minimum wage is $5.70 per hour</b> plus tips, up from $5.50. Tips must bring you up to at least $11.40 an hour.</li>
+<li>The new rates start <b>January 1, 2027</b>.</li>
+<li>They apply to employers with annual gross receipts of <b>$419,000 or more</b>. Smaller employers, and workers under 16, follow the federal minimum of <b>$7.25</b>.</li>
+<li>Full-time at $11.40 (40 hours a week, 52 weeks) works out to <b>$23,712 a year</b>. That's <b>$832 more</b> than at the 2026 rate.</li>
+</ul>
+<div class="formula">Yearly pay before taxes = hourly wage × hours per week × 52</div>
+<div class="scroll"><table class="tbl"><tr><th>Hours per week</th><th class="r">Weekly pay (2027)</th><th class="r">Yearly pay (2027)</th><th class="r">Yearly pay (2026)</th><th class="r">Raise per year</th></tr>
+<tr><td>20 hours</td><td class="r">$228.00</td><td class="r">$11,856</td><td class="r">$11,440</td><td class="r">$416</td></tr>
+<tr><td>25 hours</td><td class="r">$285.00</td><td class="r">$14,820</td><td class="r">$14,300</td><td class="r">$520</td></tr>
+<tr><td>30 hours</td><td class="r">$342.00</td><td class="r">$17,784</td><td class="r">$17,160</td><td class="r">$624</td></tr>
+<tr><td>32 hours</td><td class="r">$364.80</td><td class="r">$18,970</td><td class="r">$18,304</td><td class="r">$666</td></tr>
+<tr class="hl"><td>40 hours (full-time)</td><td class="r">$456.00</td><td class="r">$23,712</td><td class="r">$22,880</td><td class="r">$832</td></tr></table></div>
+<p class="note">Gross pay before taxes, at the non-tipped minimum, with no overtime and no unpaid weeks. Yearly figures are rounded to the nearest dollar.</p>
+</section>
+
+<section class="card"><h2 id="s2">Ohio minimum wage 2026 vs 2027</h2>
+<div class="scroll"><table class="tbl"><tr><th>Rate</th><th class="r">2026</th><th class="r">2027</th></tr>
+<tr class="hl"><td>Non-tipped workers, per hour</td><td class="r">$11.00</td><td class="r">$11.40</td></tr>
+<tr><td>Tipped workers, per hour (plus tips)</td><td class="r">$5.50</td><td class="r">$5.70</td></tr>
+<tr><td>Small employers and workers under 16</td><td class="r">$7.25</td><td class="r">$7.25</td></tr>
+<tr><td>Overtime after 40 hours, at minimum wage</td><td class="r">$16.50</td><td class="r">$17.10</td></tr></table></div>
+<p class="note">Why it goes up every year: Ohio's constitution ties the minimum wage to inflation. The state adjusts it each fall using the consumer price index, and the new rate starts the next January 1. The 2027 rate is about 3.6% higher than 2026.</p>
+</section>
+
+<section class="card"><h2 id="s3">Check your own pay</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Your hourly wage in 2027 ($)<input id="ohmW" type="number" inputmode="decimal" value="11.40" step="0.05" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Hours per week<input id="ohmH" type="number" inputmode="decimal" value="40" step="1" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Weeks worked per year<input id="ohmK" type="number" inputmode="numeric" value="52" step="1" min="0" max="52" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Type of job<select id="ohmT" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="n">Non-tipped</option><option value="t">Tipped (wage before tips)</option></select></label>
+<div id="ohmOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var W=document.getElementById('ohmW'),H=document.getElementById('ohmH'),K=document.getElementById('ohmK'),T=document.getElementById('ohmT'),O=document.getElementById('ohmOut');
+function u(x,d){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function run(){var w=Math.max(0,+W.value||0),h=Math.max(0,+H.value||0),k=Math.min(52,Math.max(0,+K.value||0)),t=T.value=='t';
+var min=t?5.70:11.40,old=t?5.50:11.00;
+if(w<=0||h<=0||k<=0){O.innerHTML='Enter your wage, hours and weeks.';return}
+var reg=Math.min(h,40),ot=Math.max(0,h-40);
+var otRate=t?(11.40*1.5-(11.40-w)):w*1.5;
+var wk=w*reg+otRate*ot,yr=wk*k;
+var h2='Weekly pay before taxes: <b>'+u(wk,2)+'</b>';
+if(ot>0)h2+='<br>Includes '+ot+' overtime hours at '+u(otRate,2)+'/hour';
+h2+='<br>Yearly pay before taxes: <b>'+u(yr,0)+'</b>';
+if(w<min-1e-9)h2+='<br><b>Below the 2027 Ohio minimum of '+u(min,2)+'.</b> Covered employers must pay at least that from Jan. 1, 2027.';
+else if(w<=min+1e-9){var gain=(min-old)*reg*k+(t?0:(min-old)*1.5*ot*k);h2+='<br>That is the 2027 minimum. Compared with 2026 ('+u(old,2)+'), you earn about <b>'+u(gain,0)+'</b> more a year.';}
+if(t)h2+='<br>Tips must bring your average to at least $11.40/hour, or your employer makes up the difference.';
+O.innerHTML=h2}
+[W,H,K,T].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Estimate of gross pay only. It does not take out federal, Ohio or local income tax, Social Security or Medicare. For tipped overtime it uses the common rule: 1.5 × $11.40 minus the tip credit.</p>
+</section>
+
+<section class="card"><h2 id="s4">Things to keep in mind</h2>
+<ul>
+<li><b>The $419,000 rule.</b> The $11.40 rate covers employers with gross receipts of $419,000 or more a year. Smaller businesses can pay the federal $7.25, unless the federal law covers them another way.</li>
+<li><b>Tipped workers.</b> Your employer can pay $5.70 an hour only if tips make up the rest. If your tips plus wage average less than $11.40 an hour, the employer must pay the gap.</li>
+<li><b>Overtime.</b> Hours over 40 in a week are paid at 1.5 times your regular rate. At the new minimum, that's $17.10 an hour.</li>
+<li><b>Check your first January paycheck.</b> The raise applies to hours worked on or after Jan. 1, 2027. A pay period that spans New Year's can mix both rates.</li>
+<li><b>Look for the poster.</b> Ohio employers must post the 2027 minimum wage notice where workers can see it.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>Frequently asked questions</h2>
+<details class="faq"><summary>What will the Ohio minimum wage be in 2027?</summary><div>$11.40 per hour for non-tipped workers and $5.70 per hour plus tips for tipped workers, starting January 1, 2027.</div></details>
+<details class="faq"><summary>How much is the Ohio minimum wage increase in 2027?</summary><div>40 cents an hour, from $11.00 to $11.40 (about 3.6%). Tipped workers get 20 cents more, from $5.50 to $5.70. A full-time worker earns about $832 more a year.</div></details>
+<details class="faq"><summary>What is $11.40 an hour per year?</summary><div>About $23,712 a year before taxes, if you work 40 hours a week for 52 weeks. At 30 hours a week it's about $17,784.</div></details>
+<details class="faq"><summary>Does the Ohio minimum wage apply to everyone?</summary><div>No. Workers under 16 and employees of businesses with less than $419,000 in yearly gross receipts get the federal minimum of $7.25 instead.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://dam.assets.ohio.gov/image/upload/com.ohio.gov/DICO/WageAndHour/2027_Minumum_Wage_Poster.pdf" rel="nofollow noopener" target="_blank">Ohio Department of Commerce — 2027 Minimum Wage Poster (rev. 9/30/26)</a></li>
+<li><a href="https://www.cleveland19.com/2026/09/30/ohio-will-raise-minimum-wage-2027/" rel="nofollow noopener" target="_blank">Cleveland 19 News — Ohio will raise minimum wage in 2027 (Sept. 30, 2026)</a></li>
+<li>Ohio Constitution, Article II, Section 34a (yearly inflation adjustment); Fair Labor Standards Act (federal $7.25 minimum and overtime)</li>
+<li>Table and calculator figures were computed directly from those rates.</li></ul>
+<p class="note">This is an example for illustration, not legal, financial or tax advice. For questions about your pay, contact the Ohio Department of Commerce, Wage and Hour Bureau.</p>
+</section>
