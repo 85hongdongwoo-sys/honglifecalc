@@ -49,3 +49,11 @@ calculator or checked today against an official / primary source that you cite o
   figures left out because they could not be verified, pages remaining.
 
 Never: invent numbers, copy text from other sites, add third-party logos, touch `pkg/` or `tpkg/`.
+
+## Thin pages added 2026-12-02 (queue items with "reason": "thin<250")
+- Source: `build/thin_pages.json` — indexable pages (sim.json keep list) with fewer than 250 words of their own text.
+- Pages with no Search Console impressions in 90 days may be held out of search (listed in `build/noindex_list.txt`
+  under the "# 5. 얇은 페이지" block) until enriched. When you finish enriching such a page, delete its line from
+  `build/noindex_list.txt` in the same commit so it returns to search.
+- Japanese/Chinese pages can show a low word count only because they have no spaces; if the page already has a real
+  article (several sections, examples, FAQ, sources), mark it done with note "already rich".
