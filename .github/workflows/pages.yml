@@ -76,6 +76,9 @@ jobs:
         run: python3 build/patch_kw.py _site
       - name: New pages (sitemap + hub links)
         run: python3 build/patch_newpages.py _site
+      - name: 나라별 메인·분야 페이지의 '전체 계산기' 긴 목록을 분야별로 접기
+        continue-on-error: true
+        run: python3 build/patch_hub_fold.py _site
       - name: 오늘의 계산 글 (build/today/posts → /ko/today/)
         run: python3 build/today/gen_today.py _site
       - name: Today's Math US (build/today/posts_us → /us/today/)
