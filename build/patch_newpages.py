@@ -17,5 +17,22 @@ for p in pages:
             if m:
                 h = h[:m.end()] + f'<li><a href="{p["url"]}">{p["label"]}</a></li>' + h[m.end():]
                 open(hp, 'w', encoding='utf-8').write(h)
+# optional: "from" pages get a callout link to the new page (above the guide article)
+for p in pages:
+    if not p.get('from') or not os.path.isfile(os.path.join(root, p['url'].lstrip('/'))):
+        continue
+    for f in p['from']:
+        fp = os.path.join(root, f.lstrip('/'))
+        if not os.path.isfile(fp):
+            continue
+        h = open(fp, encoding='utf-8').read()
+        if 'data-np="' + p['url'] + '"' in h:
+            continue
+        box = ('<a class="hl-np" data-np="' + p['url'] + '" href="' + p['url'] + '" style="display:block;box-sizing:border-box;max-width:100%;margin:14px 0;padding:14px 16px;'
+               'border-radius:14px;background:linear-gradient(135deg,#1E3A8A,#4338CA 60%,#6D28D9);color:#fff;text-decoration:none;line-height:1.5;overflow-wrap:anywhere">' + p['callout'] + '</a>')
+        for anc in ('<article class="card help"', '</main>'):
+            if anc in h:
+                h = h.replace(anc, box + anc, 1); break
+        open(fp, 'w', encoding='utf-8').write(h)
 open(sm, 'w', encoding='utf-8').write(s)
 print('new pages in sitemap:', add)

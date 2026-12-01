@@ -142,5 +142,20 @@
   "hub": "/ko/index.html",
   "after": "/ko/index.html",
   "label": "그래프 계산기"
+ },
+ {
+  "url": "/us/2027-paycheck-calculator.html",
+  "hub": "/us/index.html",
+  "after": "/us/paycheck-calculator.html",
+  "label": "Paycheck calculator 2027",
+  "from": [
+   "/us/paycheck-calculator.html",
+   "/us/bonus-tax-calculator.html",
+   "/us/2027-tax-brackets.html",
+   "/us/2027-pay-changes.html",
+   "/us/fica-tax-calculator.html",
+   "/us/hourly-to-salary-calculator.html"
+  ],
+  "callout": "💵 <b>New for 2027:</b> see your take-home pay with the 2027 brackets, $16,600 standard deduction and $192,300 Social Security cap — 2026 vs 2027 side by side →"
  }
 ]
