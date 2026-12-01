@@ -27,6 +27,8 @@ jobs:
           if [ -d overlay ]; then cp -r overlay/. _site/; echo "overlay: $(find overlay -type f | wc -l)"; fi
       - name: 대만 勞退 등급표 1~24등급 채우기
         run: python3 build/patch_tw_pg.py _site
+      - name: 나이 계산기 일수 빌림 오류 (1월 31일생 → -2일) 고치기
+        run: python3 build/patch_age_borrow.py _site
       - name: 소수점 쉼표 나라 입력값 읽기 (2,098 → 2.098)
         run: python3 build/patch_num_comma.py _site
       - name: EV charger data (data-ev branch)
