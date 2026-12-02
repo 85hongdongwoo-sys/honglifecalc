@@ -37,6 +37,12 @@ jobs:
         run: python3 build/patch_root_calc.py _site
       - name: 분수 계산기 음수 부호 오류 고치기
         run: python3 build/patch_frac_sign.py _site
+      - name: 독일 순수입 계산기 세금 등급 V 계산 고치기 (PAP 2026)
+        run: python3 build/patch_de_stkl5.py _site
+      - name: 스웨덴 실수령액 계산기 공영방송 수신료(public service-avgift) 반영
+        run: python3 build/patch_se_psavg.py _site
+      - name: 빚 상환 계산기 TAEG·effektiver Jahreszins를 실효 월 이율로 환산
+        run: python3 build/patch_taeg_eff.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
