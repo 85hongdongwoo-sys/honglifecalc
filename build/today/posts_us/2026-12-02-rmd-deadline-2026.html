@@ -1,0 +1,83 @@
+<!--meta {"title": "RMD Deadline December 31, 2026: How Much You Must Withdraw and the 25% Penalty", "desc": "Your 2026 RMD is due Dec 31. $500,000 at age 73 means $18,868 (balance ÷ 26.5). Miss it and the penalty is 25% (10% if fixed). Who must act, plus a calculator", "h1": "RMD deadline: what you must take out by <b>December 31, 2026</b>", "lead": "If you are 73 or older, you probably have a required minimum distribution (RMD) due by December 31. Miss it and the IRS can charge a 25% penalty on the amount you didn't take. Here is who has to act this month, how the amount is figured, and a quick calculator.", "calc": "/us/rmd-calculator.html", "calc_label": "RMD calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The <b>RMD deadline is December 31, 2026</b> for anyone who already had to start RMDs, including people who took their first one by April 1, 2026.</li>
+<li>If you <b>turned 73 in 2026</b> (born in 1953), your first RMD can wait until <b>April 1, 2027</b>. But then you take two in 2027.</li>
+<li>Your RMD = <b>account balance on December 31, 2025 ÷ the IRS factor</b> for the age you reach in 2026.</li>
+<li>Miss it and the penalty (an excise tax) is <b>25%</b> of the shortfall, cut to <b>10%</b> if you fix it within two years.</li>
+</ul>
+<div class="formula">2026 RMD = Dec 31, 2025 balance ÷ Uniform Lifetime Table factor for your 2026 age</div>
+<div class="ex"><p class="t">Example · 2026 RMD by balance and age (Uniform Lifetime Table)</p>
+<div class="scroll"><table class="tbl"><tr><th>Balance on Dec 31, 2025</th><th class="r">Age in 2026</th><th class="r">IRS factor</th><th class="r">2026 RMD</th><th class="r">Penalty if missed (25%)</th></tr>
+<tr><td>$250,000</td><td class="r">73</td><td class="r">26.5</td><td class="r">$9,433.96</td><td class="r">$2,358.49</td></tr>
+<tr class="hl"><td>$500,000</td><td class="r">73</td><td class="r">26.5</td><td class="r">$18,867.92</td><td class="r">$4,716.98</td></tr>
+<tr><td>$500,000</td><td class="r">75</td><td class="r">24.6</td><td class="r">$20,325.20</td><td class="r">$5,081.30</td></tr>
+<tr><td>$750,000</td><td class="r">78</td><td class="r">22.0</td><td class="r">$34,090.91</td><td class="r">$8,522.73</td></tr>
+<tr><td>$1,000,000</td><td class="r">80</td><td class="r">20.2</td><td class="r">$49,504.95</td><td class="r">$12,376.24</td></tr>
+<tr><td>$400,000</td><td class="r">85</td><td class="r">16.0</td><td class="r">$25,000.00</td><td class="r">$6,250.00</td></tr></table></div>
+<p class="res">With $500,000 in a traditional IRA at age 73, you must withdraw about $18,868 by December 31. Skip it and the penalty could be $4,717.</p></div>
+<p class="note">If you fix a missed RMD within the two-year correction window, the penalty drops to 10% (for example, $1,886.79 instead of $4,716.98 on the $500,000 row).</p>
+</section>
+
+<section class="card"><h2 id="s2">Who has to take an RMD by December 31, 2026?</h2>
+<div class="scroll"><table class="tbl"><tr><th>Your situation</th><th>Deadline</th></tr>
+<tr><td>Born in 1952 or earlier (age 74+ in 2026)</td><td>Dec 31, 2026</td></tr>
+<tr class="hl"><td>Turned 73 in 2025 and took your first RMD by April 1, 2026</td><td>Your second RMD is due Dec 31, 2026</td></tr>
+<tr><td>Turning 73 in 2026 (born in 1953)</td><td>First RMD by April 1, 2027 (or Dec 31, 2026 to avoid two in one year)</td></tr>
+<tr><td>Born in 1960 or later</td><td>RMDs start at 75 under SECURE 2.0</td></tr>
+<tr><td>Roth IRA owner</td><td>No RMD while you are alive</td></tr></table></div>
+<p class="note">Still working? Many 401(k) plans let you delay RMDs from that employer's plan until you retire, unless you own more than 5% of the company. This does not apply to IRAs.</p>
+</section>
+
+<section class="card"><h2 id="s3">RMD calculator for 2026</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Account balance on Dec 31, 2025 ($)<input id="rmdB" type="number" inputmode="decimal" value="500000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Age you reach in 2026<input id="rmdA" type="number" inputmode="numeric" value="73" step="1" min="72" max="100" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Already withdrawn in 2026 ($)<input id="rmdW" type="number" inputmode="decimal" value="0" step="100" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="rmdOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var B=document.getElementById('rmdB'),A=document.getElementById('rmdA'),W=document.getElementById('rmdW'),O=document.getElementById('rmdOut');
+var F={72:27.4,73:26.5,74:25.5,75:24.6,76:23.7,77:22.9,78:22.0,79:21.1,80:20.2,81:19.4,82:18.5,83:17.7,84:16.8,85:16.0,86:15.2,87:14.4,88:13.7,89:12.9,90:12.2,91:11.5,92:10.8,93:10.1,94:9.5,95:8.9,96:8.4,97:7.8,98:7.3,99:6.8,100:6.4};
+function u(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function run(){var b=Math.max(0,+B.value||0),a=Math.floor(+A.value||0),w=Math.max(0,+W.value||0);
+if(b<=0){O.innerHTML='Enter your December 31, 2025 balance.';return}
+if(!a){O.innerHTML='Enter the age you reach in 2026.';return}
+if(a<73){O.innerHTML='Under 73 in 2026: no RMD is required for 2026.';return}
+if(a>100){O.innerHTML='This quick tool covers ages 73 to 100. Use the full RMD calculator for older ages.';return}
+var f=F[a],r=b/f,left=Math.max(0,r-w);
+var h='IRS factor at '+a+': <b>'+f.toFixed(1)+'</b><br>2026 RMD: <b>'+u(r)+'</b> ('+(r/b*100).toFixed(2)+'% of the balance)';
+if(a===73)h+='<br>First RMD year: you may wait until April 1, 2027, but then two RMDs are due in 2027.';
+h+='<br>Still to withdraw by Dec 31: <b>'+u(left)+'</b>';
+if(left>0)h+='<br>Penalty if not taken: '+u(left*.25)+' (or '+u(left*.10)+' if corrected in time)';
+else h+='<br>You have met your 2026 RMD.';
+O.innerHTML=h}
+[B,A,W].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Uses the IRS Uniform Lifetime Table. If your spouse is your only beneficiary and is more than 10 years younger, the Joint Life table gives a smaller RMD. Inherited IRAs use different rules.</p>
+</section>
+
+<section class="card"><h2 id="s4">Things to keep in mind</h2>
+<ul>
+<li><b>Don't wait until December 31.</b> Banks and brokers often need several business days to process a withdrawal, and many set their own earlier cutoff.</li>
+<li><b>IRAs vs. 401(k)s.</b> You figure the RMD for each account. RMDs from several traditional IRAs can be taken from any one of them, but a 401(k) RMD must come out of that 401(k). Your IRA withdrawal does not cover your 401(k) RMD.</li>
+<li><b>RMDs are taxable income.</b> They count toward your adjusted gross income, which can affect taxes on Social Security and Medicare IRMAA surcharges two years later.</li>
+<li><b>Charity option.</b> A qualified charitable distribution (QCD) sent straight from an IRA to a charity can count toward your RMD and stays out of taxable income.</li>
+<li><b>Missed one?</b> Take the missed amount as soon as you can and file Form 5329. You can ask the IRS to waive the penalty for reasonable error.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>What is the RMD deadline for 2026?</summary><div>December 31, 2026, for anyone already taking RMDs. If you turn 73 in 2026, your first RMD can wait until April 1, 2027, but your 2027 RMD is still due December 31, 2027.</div></details>
+<details class="faq"><summary>What is the RMD deadline for the first year?</summary><div>April 1 of the year after you reach RMD age. For IRAs, that means April 1, 2027 if you turn 73 in 2026. Delaying puts two taxable withdrawals in the same year.</div></details>
+<details class="faq"><summary>What happens if I miss my RMD deadline?</summary><div>The IRS can charge a 25% excise tax on the amount you did not take. It drops to 10% if you take the missed amount within the correction window, and you can request a waiver on Form 5329.</div></details>
+<details class="faq"><summary>Is the RMD deadline December 31 for inherited IRAs too?</summary><div>Annual RMDs from inherited IRAs are also due by December 31, but the amount and timing depend on who the beneficiary is and when the owner died. Most non-spouse heirs must also empty the account within 10 years.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds" rel="nofollow noopener" target="_blank">IRS: Retirement topics, Required minimum distributions (RMDs)</a></li>
+<li><a href="https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFR6f8c3724b50e44d/section-1.401(a)(9)-9" rel="nofollow noopener" target="_blank">26 CFR 1.401(a)(9)-9: Uniform Lifetime Table</a></li>
+<li><a href="https://www.irs.gov/node/141271" rel="nofollow noopener" target="_blank">IRS: Year-end RMD reminder, first-year April 1 rule and 25%/10% excise tax</a></li>
+<li>All table amounts calculated directly from the IRS Uniform Lifetime Table.</li></ul>
+<p class="note">This is an example calculation, not financial or tax advice. Your plan administrator or IRA custodian can confirm your exact RMD.</p>
+</section>
