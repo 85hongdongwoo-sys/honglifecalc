@@ -31,6 +31,12 @@ jobs:
         run: python3 build/patch_age_borrow.py _site
       - name: 소수점 쉼표 나라 입력값 읽기 (2,098 → 2.098)
         run: python3 build/patch_num_comma.py _site
+      - name: 콜롬비아 대출 금리 E.A.(실효 연이율)를 월 이율로 바르게 환산
+        run: python3 build/patch_co_ea.py _site
+      - name: 제곱근·거듭제곱 계산기 (√0, 1.000 천 단위 입력, 음수 밑 표기) 고치기
+        run: python3 build/patch_root_calc.py _site
+      - name: 분수 계산기 음수 부호 오류 고치기
+        run: python3 build/patch_frac_sign.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |

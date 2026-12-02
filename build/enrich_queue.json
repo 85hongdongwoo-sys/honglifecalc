@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/au/salary-sacrifice-calculator.html",
-   "chars": 924,
-   "impr28": 6
-  },
-  {
-   "path": "/ca/donation-tax-credit-calculator.html",
-   "chars": 821,
-   "impr28": 6
-  },
-  {
-   "path": "/co/calculadora-pago-de-deudas.html",
-   "chars": 548,
-   "impr28": 6
-  },
-  {
-   "path": "/de/gewerbesteuer-rechner.html",
-   "chars": 785,
-   "impr28": 6
-  },
-  {
-   "path": "/de/root-exponent-calculator.html",
-   "chars": 596,
-   "impr28": 6
-  },
-  {
-   "path": "/es/calculadora-presupuesto-50-30-20.html",
-   "chars": 503,
-   "impr28": 6
-  },
-  {
-   "path": "/it/calcolo-inflazione.html",
-   "chars": 570,
-   "impr28": 6
-  },
-  {
-   "path": "/pl/fraction-calculator.html",
-   "chars": 471,
-   "impr28": 6
-  },
-  {
    "path": "/se/salary-after-tax-calculator.html",
    "chars": 909,
    "impr28": 6
@@ -2679,6 +2639,54 @@
   "/us/child-tax-credit-calculator.html",
   "/us/dependent-care-fsa-calculator.html",
   "/hi/age-calculator.html",
-  "/au/electricity-cost-calculator.html"
+  "/au/electricity-cost-calculator.html",
+  {
+   "path": "/au/salary-sacrifice-calculator.html",
+   "chars": 924,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/ca/donation-tax-credit-calculator.html",
+   "chars": 821,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/co/calculadora-pago-de-deudas.html",
+   "chars": 548,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/de/gewerbesteuer-rechner.html",
+   "chars": 785,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/de/root-exponent-calculator.html",
+   "chars": 596,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/es/calculadora-presupuesto-50-30-20.html",
+   "chars": 503,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/it/calcolo-inflazione.html",
+   "chars": 570,
+   "impr28": 6,
+   "done": "2026-12-02"
+  },
+  {
+   "path": "/pl/fraction-calculator.html",
+   "chars": 471,
+   "impr28": 6,
+   "done": "2026-12-02"
+  }
  ]
 }
