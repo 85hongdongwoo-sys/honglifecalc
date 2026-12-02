@@ -1,0 +1,83 @@
+<!--meta {"title": "Medicare Part B Premium 2027: $209.40 + IRMAA Income Limits Chart (Open Enrollment Ends Dec 7)", "desc": "The 2027 Medicare Part B premium is $209.40 a month ($2,512.80 a year) and the deductible is $292. Above $112,000 MAGI ($224,000 joint) you pay $293.10 to $711.80. Full IRMAA chart and calculator.", "h1": "<b>Medicare Part B premium 2027</b>: what you'll pay, with the IRMAA income limits", "lead": "CMS has set the 2027 Part B numbers, and Medicare open enrollment ends Monday, December 7. Here is the standard premium, the full IRMAA chart by income, and a quick calculator to see your own monthly and yearly cost.", "calc": "/us/social-security-calculator.html", "calc_label": "Social Security benefit calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>The <b>2027 standard Part B premium is $209.40 a month</b>, up $6.50 from $202.90 in 2026. That is $2,512.80 for the year.</li>
+<li>The <b>2027 Part B deductible is $292</b>.</li>
+<li>If your 2025 modified adjusted gross income (MAGI) was <b>above $112,000</b> (single) or <b>$224,000</b> (married filing jointly), you pay more. This extra charge is called <b>IRMAA</b>.</li>
+<li><b>Medicare open enrollment ends December 7, 2026.</b> Plan changes you make by then start January 1, 2027.</li>
+</ul>
+<div class="formula">Your monthly Part B premium = $209.40 + IRMAA for your income bracket</div>
+</section>
+
+<section class="card"><h2 id="s2">2027 Medicare Part B IRMAA chart (income limits)</h2>
+<p>IRMAA is based on your tax return from two years earlier. For 2027, that means your <b>2025</b> MAGI.</p>
+<div class="scroll"><table class="tbl"><tr><th>Single MAGI (2025)</th><th>Joint MAGI (2025)</th><th class="r">Monthly premium</th><th class="r">Per year</th></tr>
+<tr class="hl"><td>$112,000 or less</td><td>$224,000 or less</td><td class="r">$209.40</td><td class="r">$2,512.80</td></tr>
+<tr><td>$112,001 – $141,000</td><td>$224,001 – $282,000</td><td class="r">$293.10</td><td class="r">$3,517.20</td></tr>
+<tr><td>$141,001 – $177,000</td><td>$282,001 – $354,000</td><td class="r">$418.80</td><td class="r">$5,025.60</td></tr>
+<tr><td>$177,001 – $212,000</td><td>$354,001 – $424,000</td><td class="r">$544.40</td><td class="r">$6,532.80</td></tr>
+<tr><td>$212,001 – $499,999</td><td>$424,001 – $749,999</td><td class="r">$670.00</td><td class="r">$8,040.00</td></tr>
+<tr><td>$500,000 or more</td><td>$750,000 or more</td><td class="r">$711.80</td><td class="r">$8,541.60</td></tr></table></div>
+<p class="note">Married filing separately and lived with your spouse at any time in the year: $209.40 at $112,000 or less, $670.00 above $112,000 and under $388,000, and $711.80 at $388,000 or more. If you lived apart all year, use the single column.</p>
+</section>
+
+<section class="card"><h2 id="s3">What IRMAA adds up to in a year</h2>
+<p>The brackets are cliffs. Going $1 over a limit puts you in the next tier for the whole year.</p>
+<div class="ex"><p class="t">Example · Extra cost per person compared with the standard premium</p>
+<div class="scroll"><table class="tbl"><tr><th>Monthly premium</th><th class="r">Extra per month</th><th class="r">Extra per year</th><th class="r">Couple, both on Medicare</th></tr>
+<tr><td>$293.10</td><td class="r">+$83.70</td><td class="r">+$1,004.40</td><td class="r">+$2,008.80</td></tr>
+<tr><td>$418.80</td><td class="r">+$209.40</td><td class="r">+$2,512.80</td><td class="r">+$5,025.60</td></tr>
+<tr class="hl"><td>$544.40</td><td class="r">+$335.00</td><td class="r">+$4,020.00</td><td class="r">+$8,040.00</td></tr>
+<tr><td>$670.00</td><td class="r">+$460.60</td><td class="r">+$5,527.20</td><td class="r">+$11,054.40</td></tr>
+<tr><td>$711.80</td><td class="r">+$502.40</td><td class="r">+$6,028.80</td><td class="r">+$12,057.60</td></tr></table></div>
+<p class="res">A single person with $112,500 of MAGI pays $1,004.40 more in 2027 than someone with $112,000.</p></div>
+</section>
+
+<section class="card"><h2 id="s4">Find your 2027 Part B premium</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">How you filed your 2025 tax return<select id="pb27F" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="s">Single / head of household</option><option value="j">Married filing jointly</option><option value="m">Married filing separately (lived with spouse)</option></select></label>
+<label style="display:grid;gap:4px">2025 MAGI ($)<input id="pb27I" type="number" inputmode="decimal" value="120000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">People in your household on Part B<select id="pb27P" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="1">1</option><option value="2">2</option></select></label>
+<div id="pb27Out" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var F=document.getElementById('pb27F'),I=document.getElementById('pb27I'),P=document.getElementById('pb27P'),O=document.getElementById('pb27Out');
+var S=[[112000,209.4],[141000,293.1],[177000,418.8],[212000,544.4],[499999.99,670],[Infinity,711.8]];
+var J=[[224000,209.4],[282000,293.1],[354000,418.8],[424000,544.4],[749999.99,670],[Infinity,711.8]];
+var M=[[112000,209.4],[387999.99,670],[Infinity,711.8]];
+function u(x){return '$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function run(){var f=F.value,inc=Math.max(0,+I.value||0),n=+P.value||1,t=f==='j'?J:(f==='m'?M:S),p=209.4;
+for(var k=0;k<t.length;k++){if(inc<=t[k][0]){p=t[k][1];break}}
+var extra=p-209.4,h='Your 2027 Part B premium: <b>'+u(p)+' a month</b> per person';
+h+='<br>Per year: '+u(p*12)+(n===2?' each, <b>'+u(p*24)+'</b> for both of you':'');
+h+=extra>0?'<br>IRMAA: +'+u(extra)+' a month, +'+u(extra*12*n)+' a year for your household':'<br>No IRMAA. You pay the standard premium.';
+if(!(+I.value))h+='<br><span style="font-size:14px">Enter your 2025 MAGI to check for IRMAA.</span>';
+O.innerHTML=h}
+[F,I,P].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Uses the CMS 2027 brackets. For a married couple filing jointly, both spouses on Part B pay the same tier. This does not include the Part D IRMAA, which is charged separately.</p>
+</section>
+
+<section class="card"><h2 id="s5">Things to keep in mind before December 7</h2>
+<ul>
+<li><b>Open enrollment does not change your Part B premium.</b> It is for switching Medicare Advantage or Part D drug plans. Those plan premiums are on top of Part B.</li>
+<li><b>Life-changing events can lower IRMAA.</b> If your income dropped because of retirement, marriage, divorce, or a spouse's death, you can ask SSA to use a newer year with Form SSA-44.</li>
+<li><b>MAGI is not just salary.</b> It is your adjusted gross income plus tax-exempt interest, so muni bond interest, Roth conversions, and big capital gains can push you over a line.</li>
+<li><b>Most people pay through Social Security.</b> If the premium is deducted from your check, the $6.50 increase comes out of your 2027 COLA raise.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>What is the Medicare Part B premium for 2027?</summary><div>The standard premium is $209.40 a month, up from $202.90 in 2026. The annual Part B deductible is $292. CMS published both in its notice for calendar year 2027.</div></details>
+<details class="faq"><summary>What are the 2027 Medicare Part B IRMAA income limits?</summary><div>IRMAA starts above $112,000 of 2025 MAGI for single filers and above $224,000 for joint filers. The top tier, $711.80 a month, starts at $500,000 single or $750,000 joint.</div></details>
+<details class="faq"><summary>When does Medicare open enrollment end?</summary><div>The annual open enrollment period runs from October 15 to December 7. For 2027 coverage, the last day is Monday, December 7, 2026. Changes take effect January 1, 2027.</div></details>
+<details class="faq"><summary>Which year's income is used for 2027 IRMAA?</summary><div>Social Security normally uses the tax return from two years before, so 2027 premiums are based on 2025 MAGI. If that return is not available, it may use 2024 and adjust later.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://public-inspection.federalregister.gov/2026-23601.pdf" rel="nofollow noopener" target="_blank">CMS: Medicare Part B Monthly Actuarial Rates, Premium Rates, and Annual Deductible Beginning January 1, 2027 (CMS-8094-N)</a></li>
+<li><a href="https://www.moaa.org/content/publications-and-media/news-articles/2026-news-articles/benefits/what-youll-pay-for-medicare-part-b-in-2027/" rel="nofollow noopener" target="_blank">MOAA: What You'll Pay for Medicare Part B in 2027</a></li>
+<li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" rel="nofollow noopener" target="_blank">CMS: 2026 Medicare Parts A &amp; B Premiums and Deductibles ($202.90)</a></li>
+<li>Yearly and couple amounts calculated directly from the CMS monthly premiums.</li></ul>
+<p class="note">This is an example calculation, not financial or tax advice. Your exact premium is on your Social Security or Medicare premium notice.</p>
+</section>
