@@ -1,0 +1,80 @@
+<!--meta {"title": "Child Tax Credit 2027: $2,300 per Child ($1,800 Refundable), Income Limits & Calculator", "desc": "The child tax credit is $2,200 per child on the 2026 return you file in 2027 ($1,700 refundable) and $2,300 for tax year 2027 ($1,800 refundable). Phase-out starts at $200,000, or $400,000 joint.", "h1": "<b>Child tax credit 2027</b>: amount, income limit, and what you'll actually get", "lead": "\"Child tax credit 2027\" can mean two things: the 2026 return you file in early 2027, or tax year 2027 itself. The IRS has now set both. Here are the amounts, the income limits and phase-out, a quick table, and a calculator for your own family.", "calc": "/us/child-tax-credit-calculator.html", "calc_label": "Child tax credit calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li><b>Filing in 2027 (tax year 2026):</b> up to <b>$2,200 per child</b> under 17. Up to <b>$1,700</b> of it is refundable.</li>
+<li><b>Tax year 2027</b> (the return you file in 2028): up to <b>$2,300 per child</b>, with up to <b>$1,800</b> refundable. Both went up $100.</li>
+<li><b>Income limit:</b> you get the full credit if your modified AGI is <b>$200,000 or less</b> (<b>$400,000</b> married filing jointly). Above that, it shrinks by $50 for each $1,000.</li>
+<li>You need at least <b>$2,500 of earned income</b> to get the refundable part, and the child and you (or your spouse, if joint) need valid Social Security numbers.</li>
+</ul>
+<div class="formula">Credit = (children × $2,200 or $2,300) − $50 for every $1,000 (or part) of MAGI over $200,000 / $400,000</div>
+</section>
+
+<section class="card"><h2 id="s2">Child tax credit amounts by year</h2>
+<div class="scroll"><table class="tbl"><tr><th>Tax year</th><th>You file in</th><th class="r">Max per child</th><th class="r">Max refundable</th></tr>
+<tr><td>2025</td><td>2026</td><td class="r">$2,200</td><td class="r">$1,700</td></tr>
+<tr class="hl"><td>2026</td><td>2027</td><td class="r">$2,200</td><td class="r">$1,700</td></tr>
+<tr><td>2027</td><td>2028</td><td class="r">$2,300</td><td class="r">$1,800</td></tr></table></div>
+<p class="note">The $200,000 and $400,000 phase-out thresholds are not adjusted for inflation. They are the same every year. Dependents who don't qualify (for example, a 17-year-old) may get the $500 credit for other dependents instead.</p>
+</section>
+
+<section class="card"><h2 id="s3">What families get: examples</h2>
+<div class="ex"><p class="t">Example · Total credit and the most that can be refunded, tax year 2026 vs 2027</p>
+<div class="scroll"><table class="tbl"><tr><th>Family</th><th class="r">2026 credit</th><th class="r">2026 refundable up to</th><th class="r">2027 credit</th></tr>
+<tr class="hl"><td>Married, 1 child, $60,000</td><td class="r">$2,200</td><td class="r">$1,700</td><td class="r">$2,300</td></tr>
+<tr><td>Married, 2 kids, $90,000</td><td class="r">$4,400</td><td class="r">$3,400</td><td class="r">$4,600</td></tr>
+<tr><td>Single parent, 2 kids, $15,000 wages</td><td class="r">$4,400</td><td class="r">$1,875</td><td class="r">$4,600</td></tr>
+<tr><td>Single, 1 child, $215,000</td><td class="r">$1,450</td><td class="r">$1,450</td><td class="r">$1,550</td></tr>
+<tr><td>Married, 2 kids, $430,000</td><td class="r">$2,900</td><td class="r">$2,900</td><td class="r">$3,100</td></tr></table></div>
+<p class="res">The single parent earning $15,000 is limited by the earned income rule: 15% × ($15,000 − $2,500) = $1,875 can be refunded. The rest only helps if they owe income tax.</p></div>
+<p class="note">"Refundable up to" is the most you could get back even if you owe no income tax. If you owe tax, the credit cuts that tax first.</p>
+</section>
+
+<section class="card"><h2 id="s4">Child tax credit calculator</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Tax year<select id="ctc27Y" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="2026">2026 (file in 2027)</option><option value="2027">2027 (file in 2028)</option></select></label>
+<label style="display:grid;gap:4px">Filing status<select id="ctc27F" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="j">Married filing jointly</option><option value="s">Single / head of household</option></select></label>
+<label style="display:grid;gap:4px">Children under 17<input id="ctc27N" type="number" inputmode="numeric" value="2" step="1" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Modified AGI ($)<input id="ctc27I" type="number" inputmode="decimal" value="90000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="ctc27Out" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var Y=document.getElementById('ctc27Y'),F=document.getElementById('ctc27F'),N=document.getElementById('ctc27N'),I=document.getElementById('ctc27I'),O=document.getElementById('ctc27Out');
+function u(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function run(){var y=Y.value,per=y==='2027'?2300:2200,ref=y==='2027'?1800:1700,th=F.value==='j'?400000:200000;
+var n=Math.max(0,Math.floor(+N.value||0)),inc=Math.max(0,+I.value||0);
+if(n===0){O.innerHTML='Enter how many children under 17 you have.';return}
+var full=n*per,cut=Math.ceil(Math.max(0,inc-th)/1000)*50,c=Math.max(0,full-cut);
+var r=Math.min(n*ref,Math.max(0,inc-2500)*0.15,c);
+var h='Your '+y+' child tax credit: <b>'+u(c)+'</b>';
+h+=cut>0?'<br>Full credit '+u(full)+', reduced by '+u(Math.min(cut,full))+' because your income is over '+u(th):'<br>Your income is under '+u(th)+', so you get the full amount.';
+h+='<br>Refundable part (if you owe little or no tax): up to <b>'+u(r)+'</b>';
+h+='<br><span style="font-size:14px">The refund estimate assumes your MAGI is all earned income (wages or self-employment).</span>';
+O.innerHTML=h}
+[Y,F,N,I].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">For most families, MAGI is the adjusted gross income on Form 1040. Families with 3 or more children and low earnings may get a bigger refund through the Social Security tax method on Schedule 8812.</p>
+</section>
+
+<section class="card"><h2 id="s5">Things to watch for</h2>
+<ul>
+<li><b>No monthly payments.</b> The credit comes as part of your tax refund or lowers what you owe. There is no 2027 child tax credit payment schedule like the 2021 advance checks.</li>
+<li><b>Refunds come later.</b> By law, the IRS can't send refunds that include the refundable child tax credit or EITC before mid-February. Filing early in January won't change that.</li>
+<li><b>Age is checked on December 31.</b> A child who turns 17 on or before the last day of the year doesn't count for that year.</li>
+<li><b>Social Security numbers are required.</b> An ITIN is not enough for the child. On a joint return, at least one spouse needs an SSN valid for work.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>What is the child tax credit amount for 2027?</summary><div>For tax year 2027 it is $2,300 per child, with up to $1,800 refundable. On the 2026 return you file in 2027, it is $2,200 per child, with up to $1,700 refundable.</div></details>
+<details class="faq"><summary>What is the child tax credit 2027 income limit?</summary><div>The full credit goes to people with MAGI up to $200,000, or $400,000 if married filing jointly. Above that, the credit drops $50 for each $1,000 of extra income until it's gone.</div></details>
+<details class="faq"><summary>How does the child tax credit phase out?</summary><div>Take your MAGI over the threshold, round up to the next $1,000, and multiply by 5%. A married couple with two kids and $430,000 loses $1,500, so they get $2,900 for 2026.</div></details>
+<details class="faq"><summary>Is there a child tax credit 2027 payment schedule?</summary><div>No. There are no advance monthly payments. You claim it on Schedule 8812 with your Form 1040, and refunds that include it start going out after mid-February.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts" rel="nofollow noopener" target="_blank">IRS: Tax inflation adjustments for tax year 2027 (IR-2026-133, $2,300 / $1,800)</a></li>
+<li><a href="https://www.irs.gov/credits-deductions/individuals/child-tax-credit" rel="nofollow noopener" target="_blank">IRS: Child Tax Credit (2026: $2,200 / $1,700, $200,000 / $400,000, SSN rules)</a></li>
+<li><a href="https://kpmg.com/us/en/taxnewsflash/news/2026/11/rev-proc-2026-35-inflation-adjustments-2027.html" rel="nofollow noopener" target="_blank">KPMG: Rev. Proc. 2026-35, inflation adjustments for 2027</a></li>
+<li>Internal Revenue Code section 24 (phase-out of $50 per $1,000; 15% of earned income over $2,500). Table and calculator figures calculated directly.</li></ul>
+<p class="note">This is an example calculation, not financial or tax advice. Your exact credit is figured on Schedule 8812 or by your tax software.</p>
+</section>
