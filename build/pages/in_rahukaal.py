@@ -134,28 +134,43 @@ draw();timer=setInterval(()=>{if(document.visibilityState==='visible')draw()},60
 
 FAQ = [
  ("What time is Rahu Kaal today?",
-  "It depends on your city, because it is worked out from local sunrise and sunset. Pick your city above: the page splits today's daylight into eight equal parts and shows the part that belongs to Rahu for today's weekday, with a countdown."),
+  "It depends on your city, because it is worked out from local sunrise and sunset. Pick your city above: the page splits today's daylight into eight equal parts and shows the part that belongs to Rahu for today's weekday, with a live countdown."),
  ("How is Rahu Kaal calculated?",
   "Take the time from sunrise to sunset and divide it into eight equal parts. Rahu Kaal is the 8th part on Sunday, the 2nd on Monday, the 7th on Tuesday, the 5th on Wednesday, the 6th on Thursday, the 4th on Friday and the 3rd on Saturday. With sunrise at 6:00 AM and sunset at 6:00 PM each part is 90 minutes."),
+ ("How long is Rahu Kaal?",
+  "One eighth of the daytime. In Delhi that is about 78 minutes in December and January, when days are short, and about 104–105 minutes in June and July, when days are long. It is exactly 90 minutes only when the day is exactly 12 hours."),
  ("Is Rahu Kaal the same in every city?",
-  "No. Sunrise in Kolkata is around an hour earlier than in Mumbai on the same day, so Rahu Kaal moves with it. That is why a single all-India time can be off by 30 minutes or more."),
+  "No. On 15 December 2026, for example, Rahu Kaal starts at 1:56 PM in Guwahati but at 3:18 PM in Mumbai, because the sun rises and sets about an hour later in the west of India. An all-India time can be off by 30 minutes or more."),
+ ("Is there a Rahu Kaal at night?",
+  "The Rahu Kaal most people follow is only in the daytime, between sunrise and sunset. Some traditions also mark a night period, but daily panchangs and this page show the daytime Rahu Kaal."),
+ ("What should you avoid during Rahu Kaal?",
+  "Traditionally people avoid starting something new – a journey, a business deal, a purchase of property, gold or a vehicle, a griha pravesh or an important application. Work that is already under way and daily routine are generally treated as fine."),
+ ("Can I travel during Rahu Kaal?",
+  "Many families avoid starting a journey during Rahu Kaal. If you must leave, some people start a little before it begins. Choghadiya is also commonly used to pick a travel time – Char and Labh are considered good for travel."),
  ("What are Yamaganda and Gulika Kaal?",
   "They are two more periods taken from the same eight parts of the day. Yamaganda is traditionally avoided for starting important work; Gulika Kaal is said to make things repeat, so some avoid it for sad events and prefer it for things they want more of."),
  ("What is Choghadiya?",
   "Choghadiya divides the day (sunrise to sunset) and the night (sunset to the next sunrise) into eight parts each. Amrit, Shubh, Labh and Char are considered good; Udveg, Rog and Kaal are avoided. It is widely used in Gujarat and Rajasthan to pick a time for travel, buying and starting work."),
  ("What is Abhijit Muhurat?",
-  "It is the 8th of 15 equal parts of the daytime – roughly 24 minutes either side of local noon – and is traditionally treated as an auspicious window."),
+  "It is the 8th of 15 equal parts of the daytime – roughly 24 minutes either side of local noon – and is traditionally treated as an auspicious window for most work. Many traditions do not use it on Wednesdays."),
  ("Why does the night Choghadiya go past midnight?",
   "Because the Hindu day runs from sunrise to sunrise. Night Choghadiya covers sunset until the next morning's sunrise, so the last slots fall after midnight on the calendar."),
+ ("Why is my panchang one or two minutes different?",
+  "Panchangs differ slightly in how they define sunrise (first edge of the sun or its centre) and in the exact place they use for a city. This page uses the first visible edge of the sun with normal atmospheric refraction for the coordinates of the city you choose."),
+ ("What is Rahu Kaal called in other languages?",
+  "Rahu Kalam or Rahukalam in Tamil, Telugu, Kannada and Malayalam, Rahu Kaal or Rahukaal in Hindi and Marathi, and Rahu Kaal in Gujarati and Bengali. They all mean the same period."),
 ]
 
-ART = '''<p><b>In short:</b> choose your city and the clock fills in today's <b>Rahu Kaal</b> (outer red band), the eight <b>day and night Choghadiya</b> (coloured ring) and the sun's path. The white hand shows the time now in IST, and the countdown tells you when Rahu Kaal starts or ends.</p>
+ART = '''<p><b>In short:</b> choose your city and the clock fills in today's <b>Rahu Kaal</b> (outer red band), the eight <b>day and night Choghadiya</b> (coloured ring) and the sun's path. The white hand shows the time now in IST, and the countdown tells you when Rahu Kaal starts or ends. Below the clock you get Yamaganda, Gulika Kaal, Abhijit Muhurat and this week's Rahu Kaal.</p>
+<h2 id="what">What is Rahu Kaal?</h2>
+<p>Rahu Kaal (also written <b>Rahu Kalam</b>, <b>Rahukaal</b> or <b>Raahu Kaalam</b>) is a daily period of about an hour and a half that many Hindu families treat as inauspicious for starting new work. In Vedic astrology Rahu is a shadow planet – one of the two points where the paths of the Sun and the Moon cross – and each part of the day is linked to a planet. The part linked to Rahu is the one people avoid. It is followed especially closely in South India, but checked all over the country before journeys, purchases, ceremonies and important applications.</p>
 <h2 id="how">How the timings are worked out</h2>
 <ul><li><b>Daytime</b> = sunset − sunrise for your city and date. <b>One part</b> = daytime ÷ 8.</li>
 <li><b>Rahu Kaal</b> = the weekday's part: Sun 8th · Mon 2nd · Tue 7th · Wed 5th · Thu 6th · Fri 4th · Sat 3rd.</li>
 <li><b>Yamaganda</b>: Sun 5th · Mon 4th · Tue 3rd · Wed 2nd · Thu 1st · Fri 7th · Sat 6th. <b>Gulika</b>: Sun 7th · Mon 6th · Tue 5th · Wed 4th · Thu 3rd · Fri 2nd · Sat 1st.</li>
 <li><b>Night Choghadiya</b> uses the night (sunset → next sunrise) ÷ 8.</li>
 <li><b>Abhijit Muhurat</b> = 8th of 15 equal parts of the daytime.</li></ul>
+<p>An easy way to remember the weekday order is the old line "<b>M</b>other <b>S</b>aw <b>F</b>ather <b>W</b>earing <b>T</b>he <b>T</b>urban <b>S</b>uitably" – Monday 2nd, Saturday 3rd, Friday 4th, Wednesday 5th, Thursday 6th, Tuesday 7th, Sunday 8th.</p>
 <h3 id="table">Rahu Kaal by weekday (sunrise 6:00 AM, sunset 6:00 PM)</h3>
 ''' + table(['Weekday', 'Part of the day', 'Rahu Kaal', 'Yamaganda', 'Gulika Kaal'], [
     ['Monday', '2nd', '7:30 – 9:00 AM', '10:30 AM – 12:00 PM', '1:30 – 3:00 PM'],
@@ -166,8 +181,34 @@ ART = '''<p><b>In short:</b> choose your city and the clock fills in today's <b>
     ['Saturday', '3rd', '9:00 – 10:30 AM', '1:30 – 3:00 PM', '6:00 – 7:30 AM'],
     ['Sunday', '8th', '4:30 – 6:00 PM', '12:00 – 1:30 PM', '3:00 – 4:30 PM'],
 ]) + '''
-<p>Real days are rarely exactly 12 hours, so the live clock above uses your city's actual sunrise and sunset. In Delhi in December the day is only about 10½ hours long, so each part is about 80 minutes; in June it is about 14 hours, so each part is about 105 minutes.</p>
-<h3 id="chog">Choghadiya meanings</h3>
+<p>Real days are rarely exactly 12 hours, so the live clock above uses your city's actual sunrise and sunset.</p>
+<h3 id="cities">Same day, different cities (Tuesday 15 December 2026)</h3>
+''' + table(['City', 'Sunrise', 'Sunset', 'Rahu Kaal'], [
+    ['Guwahati', '6:03 AM', '4:33 PM', '1:56 – 3:15 PM'],
+    ['Kolkata', '6:09 AM', '4:54 PM', '2:13 – 3:34 PM'],
+    ['Delhi', '7:06 AM', '5:26 PM', '2:51 – 4:09 PM'],
+    ['Chennai', '6:23 AM', '5:45 PM', '2:54 – 4:20 PM'],
+    ['Hyderabad', '6:38 AM', '5:44 PM', '2:58 – 4:21 PM'],
+    ['Bengaluru', '6:34 AM', '5:56 PM', '3:05 – 4:30 PM'],
+    ['Ahmedabad', '7:13 AM', '5:57 PM', '3:16 – 4:36 PM'],
+    ['Mumbai', '7:04 AM', '6:03 PM', '3:18 – 4:41 PM'],
+]) + '''
+<p>All of India uses one clock (IST), but the sun reaches the north-east more than an hour before it reaches the west coast. That is why Rahu Kaal in Guwahati and Mumbai can be over an hour apart on the same day.</p>
+<h3 id="months">How long Rahu Kaal lasts through the year (Delhi, 1st of each month in 2027)</h3>
+''' + table(['Month', 'Sunrise', 'Sunset', 'Length of Rahu Kaal'], [
+    ['January', '7:14 AM', '5:35 PM', '78 min'], ['February', '7:09 AM', '6:00 PM', '81 min'], ['March', '6:47 AM', '6:21 PM', '87 min'],
+    ['April', '6:12 AM', '6:39 PM', '93 min'], ['May', '5:41 AM', '6:56 PM', '99 min'], ['June', '5:24 AM', '7:14 PM', '104 min'],
+    ['July', '5:27 AM', '7:23 PM', '105 min'], ['August', '5:43 AM', '7:13 PM', '101 min'], ['September', '5:59 AM', '6:44 PM', '96 min'],
+    ['October', '6:14 AM', '6:08 PM', '89 min'], ['November', '6:33 AM', '5:37 PM', '83 min'], ['December', '6:56 AM', '5:24 PM', '78 min'],
+]) + '''
+<h2 id="compare">Rahu Kaal, Yamaganda and Gulika compared</h2>
+''' + table(['Period', 'Linked to', 'Traditional view', 'Often avoided for'], [
+    ['Rahu Kaal', 'Rahu', 'Inauspicious for new beginnings', 'Journeys, deals, purchases, ceremonies, applications'],
+    ['Yamaganda', 'Yama', 'Inauspicious', 'Starting important work, travel'],
+    ['Gulika Kaal', 'Gulika (son of Saturn)', 'Whatever you start tends to repeat', 'Funerals and sad events; some choose it for good things they want again'],
+    ['Abhijit Muhurat', 'Midday', 'Auspicious window', 'Used to start work when no other muhurat is available'],
+]) + '''
+<h2 id="chog">Choghadiya: meanings and how to use it</h2>
 ''' + table(['Choghadiya', 'Ruled by', 'Traditionally good for'], [
     ['Amrit', 'Moon', 'Best for all work'],
     ['Shubh', 'Jupiter', 'Ceremonies, marriage, worship'],
@@ -177,10 +218,21 @@ ART = '''<p><b>In short:</b> choose your city and the clock fills in today's <b>
     ['Rog', 'Mars', 'Avoid'],
     ['Kaal', 'Saturn', 'Avoid (except work meant to earn wealth)'],
 ]) + '''
+<ul><li><b>Travel:</b> pick Char, Labh or Amrit and make sure it does not overlap Rahu Kaal.</li>
+<li><b>Opening a shop or signing a deal:</b> Labh or Amrit.</li>
+<li><b>Puja, engagement or naming ceremony:</b> Shubh or Amrit.</li>
+<li><b>If two systems disagree</b> – for example a good Choghadiya that falls inside Rahu Kaal – most families give Rahu Kaal priority and wait until it ends.</li></ul>
+<h2 id="names">Rahu Kaal in Indian languages</h2>
+''' + table(['Language', 'Name', 'Often searched as'], [
+    ['Hindi', 'राहु काल', 'aaj ka rahu kaal'], ['Marathi', 'राहू काळ', 'rahu kaal aaj'], ['Gujarati', 'રાહુ કાળ', 'aaj nu choghadiya'],
+    ['Tamil', 'இராகு காலம்', 'indraya rahu kalam'], ['Telugu', 'రాహుకాలం', 'ee roju rahukalam'], ['Kannada', 'ರಾಹುಕಾಲ', 'indina rahukala'],
+    ['Malayalam', 'രാഹുകാലം', 'innathe rahukalam'], ['Bengali', 'রাহুকাল', 'aajker rahukal'],
+]) + '''
 ''' + faq_html(FAQ, heading='FAQ').replace('<h2 style="margin-top:22px">FAQ</h2>', '<h2 id="faq" style="margin-top:22px">FAQ</h2>') + f'''
-<p class="note">Sources (checked {DATE_EN}): <a href="https://www.drikpanchang.com/tutorials/muhurat/daily/choghadiya-muhurat.html" rel="nofollow">Drik Panchang – Choghadiya tables</a>; <a href="https://hindutone.com/astrology/rahu-kalam-yamagandam-gulika-kalam-explained/" rel="nofollow">Rahu Kalam, Yamagandam and Gulika weekday tables</a>; <a href="https://gml.noaa.gov/grad/solcalc/calcdetails.html" rel="nofollow">NOAA solar calculation details</a>. These are traditional timings, shown for cultural and religious reference only.</p>'''
+<p class="note">Sources (checked {DATE_EN}): <a href="https://www.drikpanchang.com/tutorials/muhurat/daily/choghadiya-muhurat.html" rel="nofollow">Drik Panchang – Choghadiya tables</a>; <a href="https://hindutone.com/astrology/rahu-kalam-yamagandam-gulika-kalam-explained/" rel="nofollow">Rahu Kalam, Yamagandam and Gulika weekday tables</a>; <a href="https://gml.noaa.gov/grad/solcalc/calcdetails.html" rel="nofollow">NOAA solar calculation details</a>. City and month tables were calculated with the same formulas as the live clock. These are traditional timings, shown for cultural and religious reference only.</p>'''
 
-TOC = [('form', 'Live clock'), ('how', 'How it works'), ('table', 'Weekday table'), ('chog', 'Choghadiya meanings'), ('faq', 'FAQ')]
+TOC = [('form', 'Live clock'), ('what', 'What is Rahu Kaal'), ('how', 'How it works'), ('table', 'Weekday table'), ('cities', 'City comparison'),
+       ('months', 'Length by month'), ('compare', 'Rahu, Yamaganda, Gulika'), ('chog', 'Choghadiya'), ('names', 'Names in Indian languages'), ('faq', 'FAQ')]
 
 
 def main():
@@ -217,7 +269,7 @@ def main():
     s = re.sub(r'<article class="card help">.*?</article>', lambda m: '<article class="card help">' + TBL_CSS + ART + '</article>', s, count=1, flags=re.S)
     s = re.sub(r"<script>\n\(function\(\)\{'use strict';.*?</script>", lambda m: JS, s, count=1, flags=re.S)
     s = re.sub(r'<script src="/assets/hl-viz\.js[^"]*" defer></script>', '', s)
-    assert 'RAHU=[8,2,7,5,6,4,3]' in s and 'id="city"' in s and 'id="chog"' in s and 'noindex' not in s
+    assert 'RAHU=[8,2,7,5,6,4,3]' in s and 'id="city"' in s and 'id="chog"' in s and 'id="names"' in s and 'noindex' not in s
     out = os.path.join(OUT, PATH.lstrip('/'))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(s)

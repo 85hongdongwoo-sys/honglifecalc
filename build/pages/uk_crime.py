@@ -137,18 +137,30 @@ run();
 FAQ = [
  ("How do I check the crime rate for a postcode?",
   "Type the postcode above. The page asks the police data service for every crime reported within one mile of that point in the chosen month and shows the total, the crime types, the streets with the most reports and the last three months."),
+ ("Is there a free crime map for my area?",
+  "Yes – this page is one. It uses the same street-level data the police publish on data.police.uk for England, Wales and Northern Ireland, and draws it on a radar map around your postcode so you can see where reports cluster."),
+ ("Can I see crimes on my street?",
+  "You can see crimes recorded 'on or near' your street. To protect victims, each crime is moved to the nearest of a list of anonymous map points, so a dot marks the street area, not a particular house. Look at the 'Streets with the most reports' list under the map."),
  ("Is this the crime rate per 1,000 people?",
   "No. It is the number of crimes reported within a one-mile circle. City centres look high because many people visit, shop and go out there without living there, so compare similar kinds of places – one high street with another, one housing estate with another."),
+ ("How do I know if an area is safe?",
+  "No single number can say that. Look at several months, compare with two or three nearby postcodes of the same kind, look at the types of crime rather than the total, and visit at different times of day. Busy shopping streets always show more theft and shoplifting than the quiet roads behind them."),
  ("Why is the latest month two months ago?",
   "Each police force checks its records before publishing, so data.police.uk usually releases a month's crimes about six to eight weeks after it ends. The month list above shows every month that is available."),
  ("Why are there no crimes for my postcode?",
   "Either very little was reported, or the force has not supplied that month. Police Scotland does not publish street-level data on data.police.uk, and Greater Manchester Police data has been missing for long periods. Try another month or a postcode in England, Wales or Northern Ireland."),
- ("Are the dots exact addresses?",
-  "No. To protect victims, each crime is moved to the nearest of a list of anonymous map points – usually the middle of a street or a public place. Treat a dot as 'on or near this street', not as a particular house."),
+ ("How big is a one-mile radius?",
+  "About 1.6 km in every direction – a circle roughly 3.2 km across, or about 8 square kilometres. In a city that usually covers the centre and several neighbourhoods around it; in a village it often takes in the whole village and some countryside."),
+ ("Why is anti-social behaviour on a crime map?",
+  "Anti-social behaviour reports – noise, rowdy groups, neighbour disputes – are published alongside crimes because they matter to people choosing where to live. Many of them are not crimes in law, which is why they are shown as their own category."),
  ("What does 'Violence and sexual offences' include?",
   "It is one police category covering offences against the person – from common assault and harassment to serious violence and sexual offences. It is often the biggest category in town centres."),
+ ("How accurate is police crime data?",
+  "It shows crimes recorded by the police, not every crime that happens – some are never reported. Locations are approximate by design, and outcomes are updated over time, so a case listed as 'Under investigation' may change later."),
  ("Can I use this before moving house?",
   "Yes, as one clue among several. Look at several months, compare with nearby areas, visit at different times of day and read the local police neighbourhood page. This page shows reported crime only; it is not a safety rating."),
+ ("How do I report a crime?",
+  "Call 999 in an emergency or if someone is in danger. For anything else call 101 or report online to your local police force. To report anonymously you can call Crimestoppers on 0800 555 111."),
 ]
 
 ART = '''<p><b>In short:</b> enter a postcode and watch the radar fill up with every crime reported to the police within <b>one mile</b> in the latest month – one coloured dot per crime. Tap a crime type to see only those dots, then check the streets with the most reports, the three-month trend and what happened to each case.</p>
@@ -158,6 +170,10 @@ ART = '''<p><b>In short:</b> enter a postcode and watch the radar fill up with e
 <li><b>About … a day</b> = crimes in the month ÷ days in the month.</li>
 <li><b>Change</b> = (this month − previous month) ÷ previous month.</li>
 <li><b>Status</b>: the latest outcome the force has recorded for each crime, such as "Under investigation" or "Investigation complete; no suspect identified".</li></ul>
+<h3 id="map">How to read the radar map</h3>
+<ul><li>The white dot in the middle is your postcode. The dashed rings are ¼, ½ and ¾ of a mile; the outer ring is one mile.</li>
+<li>North is at the top. Each coloured dot is one crime, coloured by type – tap a type above the bars to show only that type.</li>
+<li>Several crimes at the same anonymous point are spread out slightly so you can see how many there are.</li></ul>
 <h3 id="examples">Examples: city centres in September 2026</h3>
 ''' + table(['Postcode (area)', 'Crimes within 1 mile', 'Most common type'], [
     ['SW1A 1AA (Westminster, London)', '2,929', 'Other theft (541)'],
@@ -168,20 +184,59 @@ ART = '''<p><b>In short:</b> enter a postcode and watch the radar fill up with e
     ['NE1 8QH (Newcastle)', '1,067', 'Anti-social behaviour & violence (260 each)'],
 ]) + '''
 <p>Busy centres always score high because of shops, nightlife and commuters. A quiet residential street a few miles away will usually show far fewer dots.</p>
-<h3 id="types">The crime types in plain words</h3>
-<ul><li><b>Anti-social behaviour</b> – nuisance such as noise, rowdy groups or neighbour disputes.</li>
-<li><b>Other theft</b> – thefts that are not shoplifting, burglary, vehicle or bicycle theft, for example from a bag left on a table.</li>
-<li><b>Theft from the person</b> – taking something directly from someone without force, such as pickpocketing.</li>
-<li><b>Vehicle crime</b> – theft of or from a vehicle, and interfering with one.</li>
-<li><b>Public order</b> – behaviour that causes fear, alarm or distress.</li></ul>
-<h3>Checking an area before you move</h3>
-<ul><li>Look at three or more months – one month can be unusual.</li>
+<h3 id="westminster">One area in detail: Westminster (SW1A 1AA), September 2026</h3>
+''' + table(['Crime type', 'Reports', 'Share'], [
+    ['Other theft', '541', '18%'], ['Violence & sexual offences', '501', '17%'], ['Theft from the person', '472', '16%'],
+    ['Anti-social behaviour', '412', '14%'], ['Shoplifting', '403', '14%'], ['Public order', '164', '6%'], ['Drugs', '138', '5%'],
+    ['Vehicle crime', '92', '3%'], ['Robbery', '77', '3%'], ['Burglary', '52', '2%'], ['Bicycle theft', '30', '1%'],
+    ['Other crime', '27', '1%'], ['Possession of weapons', '16', '1%'], ['Criminal damage & arson', '4', '0%'],
+]) + '''
+<p>In a tourist centre like this, thefts from bags and pockets lead the list. Burglary – the crime most home-buyers worry about – is only about 2% of reports.</p>
+<h2 id="types">All 14 crime types in plain words</h2>
+''' + table(['Police category', 'What it covers'], [
+    ['Anti-social behaviour', 'Nuisance such as noise, rowdy groups, neighbour disputes and littering'],
+    ['Violence and sexual offences', 'Assault, harassment, threats and sexual offences'],
+    ['Other theft', 'Thefts not in another group, e.g. from a bag left on a table or a garden shed'],
+    ['Theft from the person', 'Taking something directly from someone without force, such as pickpocketing'],
+    ['Shoplifting', 'Theft from shops and stalls'],
+    ['Burglary', 'Entering a home or business to steal'],
+    ['Robbery', 'Taking property with force or the threat of force'],
+    ['Vehicle crime', 'Theft of or from a vehicle, and interfering with one'],
+    ['Bicycle theft', 'Theft of a bicycle'],
+    ['Criminal damage and arson', 'Deliberately damaging or setting fire to property'],
+    ['Drugs', 'Possession, supply and production of illegal drugs'],
+    ['Public order', 'Behaviour that causes fear, alarm or distress'],
+    ['Possession of weapons', 'Carrying a knife, firearm or other weapon'],
+    ['Other crime', 'Everything else, such as fraud reported to local police'],
+]) + '''
+<h2 id="outcomes">What the case outcomes mean</h2>
+''' + table(['Outcome shown', 'Meaning'], [
+    ['Under investigation', 'The police are still working on it'],
+    ['Investigation complete; no suspect identified', 'The case is closed because nobody could be identified'],
+    ['Unable to prosecute suspect', 'A suspect was found but the case could not go to court, e.g. the victim did not support action'],
+    ['Awaiting court outcome', 'Someone has been charged and the court has not decided yet'],
+    ['Local resolution', 'Dealt with informally, for example an apology or repair agreed by the victim'],
+    ['Offender given a caution', 'A formal warning instead of court'],
+    ['Status update unavailable', 'The force has not sent an outcome'],
+    ['No outcome listed', 'Usually anti-social behaviour, which has no outcome in this data'],
+]) + '''
+<h2 id="safe">Checking an area before you move</h2>
+<ol><li>Look at three or more months – one month can be unusual (use the month list above).</li>
 <li>Compare with two or three nearby postcodes of the same kind.</li>
-<li>Look at the type, not only the total: shoplifting near a retail park says little about a quiet street behind it.</li></ul>
+<li>Look at the <b>type</b>, not only the total: shoplifting near a retail park says little about a quiet street behind it. For a home, burglary, vehicle crime and anti-social behaviour usually matter most.</li>
+<li>Check the 'Streets with the most reports' list – are the reports on your street or on a busy road nearby?</li>
+<li>Visit in the evening and at the weekend, and read the local police neighbourhood team's page.</li></ol>
+<h2 id="missing">Why some areas show no crimes</h2>
+<ul><li><b>Scotland</b>: Police Scotland does not publish street-level crime on data.police.uk.</li>
+<li><b>Greater Manchester</b>: Greater Manchester Police data has been missing for long periods, so many Manchester postcodes show zero.</li>
+<li><b>The newest month</b>: if one force is late, its area can be empty for that month – choose an earlier month.</li></ul>
+<h2 id="report">Reporting a crime</h2>
+<p>Call <b>999</b> in an emergency or if someone is in danger. For anything else call <b>101</b> or use your local force's online form. To report anonymously, call <b>Crimestoppers on 0800 555 111</b>.</p>
 ''' + faq_html(FAQ, heading='FAQ').replace('<h2 style="margin-top:22px">FAQ</h2>', '<h2 id="faq" style="margin-top:22px">FAQ</h2>') + f'''
-<p class="note">Sources (checked {DATE_EN}): <a href="https://data.police.uk/docs/" rel="nofollow">data.police.uk API (Open Government Licence v3.0)</a>; <a href="https://data.police.uk/about/" rel="nofollow">data.police.uk – about the data and location anonymisation</a>; <a href="https://postcodes.io/" rel="nofollow">postcodes.io (Open Government Licence)</a>. Example figures were taken from data.police.uk for September 2026. See also: <a href="/uk/washing-drying-forecast.html">Washing drying forecast by postcode</a>.</p>'''
+<p class="note">Sources (checked {DATE_EN}): <a href="https://data.police.uk/docs/" rel="nofollow">data.police.uk API (Open Government Licence v3.0)</a>; <a href="https://data.police.uk/about/" rel="nofollow">data.police.uk – about the data, outcomes and location anonymisation</a>; <a href="https://postcodes.io/" rel="nofollow">postcodes.io (Open Government Licence)</a>. Example figures were taken from data.police.uk for September 2026. See also: <a href="/uk/washing-drying-forecast.html">Washing drying forecast by postcode</a>.</p>'''
 
-TOC = [('form', 'Crime map'), ('how', 'How it works'), ('examples', 'Examples'), ('types', 'Crime types'), ('faq', 'FAQ')]
+TOC = [('form', 'Crime map'), ('how', 'How it works'), ('map', 'Reading the map'), ('examples', 'City examples'), ('westminster', 'One area in detail'),
+       ('types', 'Crime types'), ('outcomes', 'Outcomes'), ('safe', 'Before you move'), ('missing', 'Missing data'), ('faq', 'FAQ')]
 
 
 def main():
