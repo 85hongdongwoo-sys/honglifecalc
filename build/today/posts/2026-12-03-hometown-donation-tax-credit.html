@@ -1,0 +1,89 @@
+<!--meta {"title": "고향사랑기부제 세액공제 한도·환급 | 10만 원 기부하면 10만 원 돌려받아요", "desc": "고향사랑기부제 세액공제는 10만 원까지 전액, 10만~20만 원은 44%, 20만 원 초과는 16.5%예요. 10만 원 기부 시 세액공제 10만 원+답례품 3만 원. 한도 2,000만 원, 12월 31일까지. 환급 계산기.", "h1": "<b>고향사랑기부제 세액공제</b>: 10만 원 전액 환급, 한도와 방법", "lead": "고향사랑기부제는 10만 원까지 기부하면 연말정산 때 10만 원을 그대로 돌려받고, 기부액의 30%까지 답례품도 받는 제도예요. 2026년분으로 공제받으려면 12월 31일까지 기부해야 해요. 금액별 세액공제와 한도, 신청 방법을 정리하고 바로 계산해 볼게요.", "calc": "/ko/yearend/donation.html", "calc_label": "기부금 세액공제 계산기"} -->
+<section class="card"><h2 id="s1">결론: 10만 원까지는 전액, 그 위는 44%와 16.5%</h2>
+<ul>
+<li><b>고향사랑기부제 세액공제</b>는 기부금 <b>10만 원까지 100%</b>, <b>10만 원 초과~20만 원은 44%</b>, <b>20만 원 초과분은 16.5%</b>예요(지방소득세 포함).</li>
+<li><b>10만 원</b>을 기부하면 세금이 <b>10만 원</b> 줄고, 답례품을 <b>3만 원어치</b>까지 받아요. 사실상 13만 원의 혜택이에요.</li>
+<li><b>한도</b>는 1명당 1년에 <b>2,000만 원</b>까지 기부할 수 있어요. 주민등록상 사는 곳(시·군·구와 그 광역시·도)에는 기부할 수 없어요.</li>
+<li><b>2026년분 연말정산</b>에 넣으려면 <b>2026년 12월 31일까지</b> 기부해야 해요.</li>
+</ul>
+<div class="formula">세액공제 = 10만 원까지 × 100% + (10만~20만 원 부분) × 44% + (20만 원 초과분) × 16.5%</div>
+<div class="ex"><p class="t">예시 · 기부금액별 세액공제와 답례품 (2026년 기부분, 지방소득세 포함)</p>
+<div class="scroll"><table><tr><th>기부금</th><th class="r">세액공제 합계</th><th class="r">답례품 (30%)</th><th class="r">혜택 합계</th></tr>
+<tr class="hl"><td>10만 원</td><td class="r">10만 원</td><td class="r">3만 원</td><td class="r">13만 원</td></tr>
+<tr><td>20만 원</td><td class="r">14만 4,000원</td><td class="r">6만 원</td><td class="r">20만 4,000원</td></tr>
+<tr><td>30만 원</td><td class="r">16만 500원</td><td class="r">9만 원</td><td class="r">25만 500원</td></tr>
+<tr><td>50만 원</td><td class="r">19만 3,500원</td><td class="r">15만 원</td><td class="r">34만 3,500원</td></tr>
+<tr><td>100만 원</td><td class="r">27만 6,000원</td><td class="r">30만 원</td><td class="r">57만 6,000원</td></tr></table></div>
+<p class="note">세액공제는 낼 세금이 그만큼 있을 때 다 받을 수 있어요. 답례품은 지자체가 정한 범위에서 기부액의 30% 안으로 고를 수 있어요.</p>
+</div>
+</section>
+
+<section class="card"><h2 id="s2">10만 원이 가장 이득인 이유</h2>
+<p>10만 원까지는 낸 돈을 세금으로 전부 돌려받고, 답례품 3만 원이 덤이에요. 그래서 처음 해 보는 분은 <b>딱 10만 원</b>이 가장 깔끔해요.</p>
+<p>20만 원까지 늘리면 추가 10만 원에서 세액공제 4만 4,000원과 답례품 3만 원을 받아 <b>7만 4,000원</b>이 돌아와요. 실제 부담은 20만 원을 내고 20만 4,000원을 받는 셈이라 아직 손해가 아니에요. <b>20만 원을 넘기면</b> 넘은 부분은 16.5%만 공제돼서, 답례품을 합쳐도 내는 돈보다 돌아오는 게 적어요. 그때부터는 정말 돕고 싶은 지역에 하는 기부라고 생각하면 돼요.</p>
+<div class="res">계산 방법(국세): 10만 원 이하분 × 100/110, 10만~20만 원 부분 × 40%, 20만 원 초과분 × 15%. 여기에 지방소득세 10%가 함께 줄어서 합계가 100%, 44%, 16.5%가 돼요.</div>
+</section>
+
+<section class="card"><h2 id="s3">내 고향사랑기부제 세액공제 계산기</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">2026년 고향사랑기부금 합계 (원)<input id="hdtD" type="number" inputmode="numeric" value="100000" step="10000" min="0" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">결정세액 (원, 모르면 비워 두세요)<input id="hdtT" type="number" inputmode="numeric" placeholder="예: 1200000" step="10000" min="0" style="padding:10px;border:1px solid #E5E7EB;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<div id="hdtOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var D=document.getElementById('hdtD'),T=document.getElementById('hdtT'),O=document.getElementById('hdtOut');
+function w(x){return Math.round(x).toLocaleString('ko-KR')+'원'}
+function run(){var d=Math.max(0,+D.value||0);
+if(d<=0){O.innerHTML='기부한 금액을 넣어 주세요.';return}
+var over=d>2e7,b=Math.min(d,2e7);
+var n=Math.min(b,1e5)*100/110+Math.min(Math.max(b-1e5,0),1e5)*0.4+Math.max(b-2e5,0)*0.15,l=n*0.1,tot=n+l,g=b*0.3;
+var h='세액공제(국세) '+w(n)+' + 지방소득세 '+w(l)+'<br>줄어드는 세금 합계 <b>'+w(tot)+'</b><br>받을 수 있는 답례품 최대 <b>'+w(g)+'</b>어치<br>세금 혜택과 답례품을 합치면 <b>'+w(tot+g)+'</b>';
+if(over)h+='<br>1년 기부 한도는 2,000만 원이라 2,000만 원까지만 계산했어요.';
+var t=T.value===''?NaN:+T.value;
+if(!isNaN(t)&&t>=0&&n>t){h+='<br>결정세액이 '+w(t)+'이라서 국세 세액공제는 '+w(t)+'까지만 받을 수 있어요. 남는 '+w(n-t)+'은 돌려받지 못해요.'}
+O.innerHTML=h}
+[D,T].forEach(function(x){x.addEventListener('input',run);x.addEventListener('change',run)});run()})();
+</script>
+<p class="note">결정세액은 작년 원천징수영수증이나 홈택스 연말정산 미리보기에서 볼 수 있어요. 카드·보험료·의료비 같은 다른 공제를 먼저 빼고 남은 세금 안에서 공제돼요.</p>
+</section>
+
+<section class="card"><h2 id="s4">세액공제 받는 방법</h2>
+<div class="steps"><ol>
+<li><b>기부하기</b>: '고향사랑e음' 누리집·앱이나 농협 창구에서 주소지가 아닌 지자체를 골라 기부해요. 12월 31일까지 해야 2026년분이에요.</li>
+<li><b>답례품 고르기</b>: 기부할 때 받는 포인트로 그 지역 답례품을 골라요. 기부액의 30%까지예요.</li>
+<li><b>직장인 연말정산</b>: 고향사랑e음으로 한 기부는 연말정산 간소화 자료로 넘어가요. 2027년 1월 간소화 자료에서 기부금 항목을 확인하세요.</li>
+<li><b>사업자·프리랜서</b>: 2027년 5월 종합소득세 신고 때 기부금 세액공제로 넣어요. 빠뜨렸다면 5년 안에 경정청구로 돌려받을 수 있어요.</li>
+</ol></div>
+</section>
+
+<section class="card"><h2 id="s5">2027년부터 일부 지역은 공제율이 오를 예정이에요</h2>
+<p>정부의 2026년 세제개편안에는 <b>비수도권 우대지역</b>에 기부하면 10만~20만 원 구간을 <b>44% → 55%</b>, 20만 원 초과분을 <b>16.5% → 27.5%</b>로 올리는 내용이 들어 있어요. 2027년 1월 1일 이후 기부분부터이고, 어느 지역이 우대지역인지는 시행령으로 정해질 예정이에요.</p>
+<div class="scroll"><table><tr><th>우대지역에 기부할 때</th><th class="r">2026년 기부분</th><th class="r">2027년 기부분 (개편안)</th></tr>
+<tr><td>20만 원 기부</td><td class="r">14만 4,000원</td><td class="r">15만 5,000원</td></tr>
+<tr class="hl"><td>50만 원 기부</td><td class="r">19만 3,500원</td><td class="r">23만 7,500원</td></tr></table></div>
+<p class="note">10만 원까지 전액 공제는 그대로예요. 이번 12월에 하는 기부는 지금 공제율(44%, 16.5%)로 계산돼요.</p>
+</section>
+
+<section class="card"><h2 id="s6">주의할 점</h2>
+<ul>
+<li><b>내 주소지에는 안 돼요</b>: 주민등록상 사는 시·군·구와 그 광역시·도에는 기부할 수 없어요. 서울에 살면 서울 자치구 전부가 안 돼요.</li>
+<li><b>세금을 안 내면 환급도 없어요</b>: 세액공제는 낼 세금에서 빼는 거라 결정세액이 0원이면 돌려받을 게 없어요. 답례품은 그대로 받아요.</li>
+<li><b>12월 31일 지나면 내년 몫</b>: 1월에 기부하면 2027년분 연말정산(2028년 1월)에 들어가요.</li>
+<li><b>본인 이름으로</b>: 고향사랑기부금은 기부한 본인만 공제받아요. 부모님 이름으로 기부하면 부모님 공제가 돼요.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details class="faq"><summary>고향사랑기부제 세액공제 한도는 얼마인가요?</summary><div>1명이 1년에 기부할 수 있는 한도는 2,000만 원이에요. 공제는 10만 원까지 100%, 10만~20만 원 44%, 20만 원 초과분 16.5%로 계산돼요.</div></details>
+<details class="faq"><summary>고향사랑기부제 10만 원 하면 정말 10만 원 다 돌려받나요?</summary><div>네. 결정세액이 10만 원 이상이면 국세 9만 909원과 지방소득세 9,091원이 줄어 합계 10만 원을 돌려받아요. 답례품 3만 원어치는 따로 받아요.</div></details>
+<details class="faq"><summary>고향사랑기부제 세액공제 환급은 언제 받나요?</summary><div>직장인은 2027년 1~2월 연말정산을 거쳐 보통 2~3월 월급과 함께 받아요. 종합소득세 신고 대상이면 5월 신고 뒤에 환급돼요.</div></details>
+<details class="faq"><summary>고향사랑기부제 세액공제가 안 되는 경우는요?</summary><div>주소지 지자체에 기부하려 한 경우(아예 접수가 안 돼요), 결정세액이 없는 경우, 다른 사람 이름으로 기부한 경우예요. 간소화 자료에 안 보이면 고향사랑e음에서 기부금 영수증을 받아 회사에 내면 돼요.</div></details>
+</section>
+
+<section class="card" id="src"><h2>출처</h2>
+<ul><li><a href="https://news.seoul.go.kr/gov/archives/572559" rel="nofollow noopener" target="_blank">서울특별시: 고향사랑기부제 안내 (기부한도 2,000만 원, 공제율, 답례품 30%)</a></li>
+<li><a href="https://www.korea.kr/news/policyNewsView.do?newsId=148969910" rel="nofollow noopener" target="_blank">대한민국 정책브리핑: 고향사랑기부 세액공제 개편 (2026년 8월, 2027년 기부분부터)</a></li>
+<li>조세특례제한법 제58조(고향사랑 기부금에 대한 세액공제)</li>
+<li>표와 계산기 숫자는 위 공제율로 직접 계산했어요.</li></ul>
+<p class="note">이 글은 이해를 돕기 위한 예시이며 세무 상담을 대신하지 않아요. 정확한 금액은 홈택스 연말정산 미리보기나 회사 급여 담당자에게 확인하세요.</p>
+</section>

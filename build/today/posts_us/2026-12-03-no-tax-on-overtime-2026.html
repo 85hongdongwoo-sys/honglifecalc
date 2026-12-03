@@ -1,0 +1,100 @@
+<!--meta {"title": "No Tax on Overtime 2026: Rules, Income Limit & Calculator (Up to $12,500 Deduction)", "desc": "No tax on overtime lets you deduct the extra half of time-and-a-half pay: up to $12,500 ($25,000 joint). It phases out above $150,000 MAGI ($300,000 joint). See what you save.", "h1": "<b>No tax on overtime 2026</b>: rules, income limit and what you save", "lead": "The no tax on overtime deduction is back for 2026, and this year your W-2 will show the amount for you. But it doesn't make all overtime tax-free. Only the extra \"half\" of time-and-a-half counts, and it still pays Social Security and Medicare. Here are the rules, the income limit, real examples and a quick calculator.", "calc": "/us/no-tax-on-overtime-calculator.html", "calc_label": "No tax on overtime calculator"} -->
+<section class="card"><h2 id="s1">The short answer</h2>
+<ul>
+<li>You can deduct <b>qualified overtime pay</b>: the part above your regular rate. With time-and-a-half, that's the <b>extra 0.5×</b>, or about <b>one third</b> of your overtime pay.</li>
+<li>The deduction is capped at <b>$12,500 a year</b>, or <b>$25,000</b> if you're married filing jointly.</li>
+<li>It shrinks by <b>$100 for each $1,000</b> of modified AGI over <b>$150,000</b> ($300,000 joint). Single filers lose it fully at $275,000.</li>
+<li>It works for tax years <b>2025 through 2028</b>. You get it whether you itemize or take the standard deduction.</li>
+<li>It cuts <b>federal income tax only</b>. Social Security and Medicare are still taken out of your overtime.</li>
+</ul>
+<div class="formula">Qualified overtime = (overtime rate − regular rate) × overtime hours<br>Tax saved ≈ qualified overtime (up to the cap) × your tax bracket</div>
+<div class="ex"><p class="t">Example · 50 weeks of overtime at time-and-a-half, income under $150,000</p>
+<div class="scroll"><table class="tbl"><tr><th>Hourly rate / OT hours a week</th><th class="r">Total OT pay</th><th class="r">Deduction</th><th class="r">Saved at 12%</th><th class="r">Saved at 22%</th></tr>
+<tr><td>$20 / 5 hours</td><td class="r">$7,500</td><td class="r">$2,500</td><td class="r">$300</td><td class="r">$550</td></tr>
+<tr class="hl"><td>$25 / 5 hours</td><td class="r">$9,375</td><td class="r">$3,125</td><td class="r">$375</td><td class="r">$688</td></tr>
+<tr><td>$30 / 8 hours</td><td class="r">$18,000</td><td class="r">$6,000</td><td class="r">$720</td><td class="r">$1,320</td></tr>
+<tr><td>$35 / 10 hours</td><td class="r">$26,250</td><td class="r">$8,750</td><td class="r">$1,050</td><td class="r">$1,925</td></tr>
+<tr><td>$60 / 10 hours</td><td class="r">$45,000</td><td class="r">$12,500 (cap)</td><td class="r">$1,500</td><td class="r">$2,750</td></tr></table></div>
+<p class="note">Savings are federal income tax only, figured at one bracket rate. Your real number depends on your whole return.</p>
+</div>
+</section>
+
+<section class="card"><h2 id="s2">No tax on overtime rules: who qualifies</h2>
+<ul>
+<li><b>FLSA overtime only.</b> The pay must be overtime required by the Fair Labor Standards Act, usually hours over 40 in a week. Most salaried "exempt" workers don't qualify.</li>
+<li><b>Only the premium counts.</b> If your employer pays double time, you still deduct only the half-time part the FLSA requires. Overtime paid only because of a union contract or a state daily-overtime law doesn't count by itself.</li>
+<li><b>Valid Social Security number</b> on the return.</li>
+<li><b>Married? File jointly.</b> Married filing separately can't claim it.</li>
+<li><b>Claim it on Schedule 1-A</b> with your Form 1040.</li>
+</ul>
+</section>
+
+<section class="card"><h2 id="s3">No tax on overtime calculator</h2>
+<div style="display:grid;gap:10px">
+<label style="display:grid;gap:4px">Regular hourly rate ($)<input id="ntoR" type="number" inputmode="decimal" value="25" step="0.5" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Overtime hours in 2026 (total)<input id="ntoH" type="number" inputmode="decimal" value="250" step="10" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Modified AGI ($, leave blank if under $150,000)<input id="ntoM" type="number" inputmode="numeric" placeholder="e.g. 90000" step="1000" min="0" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"></label>
+<label style="display:grid;gap:4px">Filing status and tax bracket<select id="ntoS" style="padding:10px;border:1px solid #E3E7EE;border-radius:10px;font-size:16px;max-width:100%;box-sizing:border-box"><option value="s12">Single · 12% bracket</option><option value="s22" selected>Single · 22% bracket</option><option value="s24">Single · 24% bracket</option><option value="j12">Married joint · 12% bracket</option><option value="j22">Married joint · 22% bracket</option><option value="j24">Married joint · 24% bracket</option></select></label>
+<div id="ntoOut" style="background:#EEF2FF;border-radius:12px;padding:14px;line-height:1.7"></div>
+</div>
+<script>
+(function(){var R=document.getElementById('ntoR'),H=document.getElementById('ntoH'),M=document.getElementById('ntoM'),S=document.getElementById('ntoS'),O=document.getElementById('ntoOut');
+function u(x){return '$'+Math.round(x).toLocaleString('en-US')}
+function run(){var r=Math.max(0,+R.value||0),h=Math.max(0,+H.value||0),j=S.value.charAt(0)=='j',rate=(+S.value.slice(1))/100;
+if(r<=0||h<=0){O.innerHTML='Enter your hourly rate and overtime hours.';return}
+var cap=j?25000:12500,floor=j?300000:150000;
+var q=0.5*r*h,tot=1.5*r*h,d=Math.min(q,cap);
+var m=M.value===''?0:Math.max(0,+M.value||0),cut=Math.max(0,m-floor)/1000*100,ded=Math.max(0,d-cut);
+var t='Total overtime pay: '+u(tot)+'<br>Qualified overtime (the extra half): '+u(q);
+if(q>cap)t+='<br>Capped at '+u(cap);
+if(cut>0)t+='<br>Income phase-out reduces it by '+u(Math.min(cut,d));
+t+='<br>Your deduction: <b>'+u(ded)+'</b><br>Estimated federal tax saved: <b>'+u(ded*rate)+'</b>';
+if(ded<=0)t+='<br>Your income is above the limit, so the deduction is gone.';
+O.innerHTML=t}
+[R,H,M,S].forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run()})();
+</script>
+<p class="note">Assumes time-and-a-half FLSA overtime. The phase-out is figured as $100 per $1,000 over the limit. Social Security, Medicare and state tax are not included.</p>
+</section>
+
+<section class="card"><h2 id="s4">No tax on overtime income limit</h2>
+<div class="scroll"><table class="tbl"><tr><th>Single filer MAGI</th><th class="r">Max deduction left</th></tr>
+<tr><td>$150,000 or less</td><td class="r">$12,500</td></tr>
+<tr><td>$175,000</td><td class="r">$10,000</td></tr>
+<tr class="hl"><td>$200,000</td><td class="r">$7,500</td></tr>
+<tr><td>$250,000</td><td class="r">$2,500</td></tr>
+<tr><td>$275,000 or more</td><td class="r">$0</td></tr></table></div>
+<p>For married couples filing jointly, the same pattern starts at $300,000 and the cap is $25,000, so it's gone at $550,000. The limit only bites if your qualified overtime is near the cap. Someone with $3,000 of qualified overtime and $200,000 MAGI still keeps all $3,000.</p>
+</section>
+
+<section class="card"><h2 id="s5">What's new for 2026: look for code TT on your W-2</h2>
+<p>For 2025, employers didn't have to report qualified overtime separately, so many workers had to work it out from pay stubs. Starting with tax year 2026, employers must report it on <b>Form W-2, box 12, code TT</b>. You'll see it on the W-2 you get in January 2027, and the IRS says only amounts reported this way can be deducted.</p>
+<ul>
+<li>Check that the box 12 code TT number looks right before you file. It should be about one third of your time-and-a-half overtime pay.</li>
+<li>If it's missing or wrong, ask your payroll department for a corrected W-2.</li>
+</ul>
+</section>
+
+<section class="card"><h2 id="s6">Things to keep in mind</h2>
+<ul>
+<li><b>Your paycheck may not change.</b> Federal tax may still be withheld from overtime. You get the benefit when you file, as a bigger refund or smaller bill.</li>
+<li><b>FICA still applies.</b> Social Security and Medicare (7.65% for most employees) are still owed on all overtime pay.</li>
+<li><b>State taxes vary.</b> Some states follow the federal deduction and many don't. Check your state's rules.</li>
+<li><b>Lower income, smaller savings.</b> If you owe little federal income tax, a deduction saves little. A deduction is not a credit.</li>
+</ul>
+</section>
+
+<section class="card" id="faq"><h2>Frequently asked questions</h2>
+<details class="faq"><summary>Is all overtime tax-free in 2026?</summary><div>No. Only the part above your regular rate is deductible, which is the extra half of time-and-a-half. Your regular rate for overtime hours is still taxed, and Social Security and Medicare apply to all of it.</div></details>
+<details class="faq"><summary>What is the no tax on overtime limit?</summary><div>The deduction is capped at $12,500 per year ($25,000 married filing jointly). It's reduced by $100 for every $1,000 of modified AGI over $150,000 ($300,000 joint).</div></details>
+<details class="faq"><summary>Do I need to itemize to get the overtime deduction?</summary><div>No. You can claim it with the standard deduction. You report it on Schedule 1-A with your Form 1040.</div></details>
+<details class="faq"><summary>How long does no tax on overtime last?</summary><div>It applies to tax years 2025 through 2028. Under current law, no deduction is allowed for tax years starting after December 31, 2028.</div></details>
+</section>
+
+<section class="card" id="src"><h2>Sources</h2>
+<ul><li><a href="https://www.irs.gov/newsroom/what-to-know-about-the-no-tax-on-overtime-deduction" rel="nofollow noopener" target="_blank">IRS — What to know about the No Tax on Overtime deduction</a></li>
+<li><a href="https://www.irs.gov/pub/taxpros/fs-2026-13.pdf" rel="nofollow noopener" target="_blank">IRS Fact Sheet FS-2026-13 — Qualified overtime compensation Q&amp;A (W-2 box 12, code TT)</a></li>
+<li><a href="https://www.irs.gov/newsroom/working-families-tax-cuts-tax-deductions-for-working-americans-and-seniors" rel="nofollow noopener" target="_blank">IRS — Working Families Tax Cuts: deductions for working Americans and seniors</a></li>
+<li><a href="https://uscode.house.gov/us/usc/t26/s225/" rel="nofollow noopener" target="_blank">26 U.S. Code § 225 — Qualified overtime compensation (cap, phase-out, end date)</a></li>
+<li>Table and calculator figures were computed directly from those rules.</li></ul>
+<p class="note">This is an example for illustration, not financial or tax advice. For your situation, check the Schedule 1-A instructions or talk to a tax professional.</p>
+</section>
