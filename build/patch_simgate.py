@@ -9,6 +9,8 @@ B = 'https://honglifecalc.com'
 try:
     d = json.load(open(simf, encoding='utf-8'))
     keep = set(d['keep']); drop = set(d.get('drop', []))
+    _nf = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sim', 'new_exempt.txt')
+    NEW = {l.strip() for l in open(_nf) if l.strip().startswith('/')} - drop if os.path.isfile(_nf) else set()  # 새 페이지: 다음 측정 전까지 색인 허용
 except Exception as e:
     print('simgate: no keep list, skipped', e); sys.exit(0)
 if len(keep) < 50:
@@ -28,14 +30,14 @@ for dd, _, fs in os.walk(root):
         s = open(f, encoding='utf-8', errors='ignore').read()
         if 'http-equiv="refresh"' in s.lower() or '<head' not in s:
             continue
-        if u in keep or rel in keep or (u.startswith(('/ko/today/', '/us/today/')) and u not in drop):
+        if u in keep or rel in keep or (u.startswith(('/ko/today/', '/us/today/')) and u not in drop) or u in NEW:
             kept += 1; continue   # 오늘의 계산 새 글은 측정 전이어도 검색에 둔다
         s2 = ROB.sub('', s)
         s2 = re.sub(r'(<head[^>]*>)', r'\1<meta name="robots" content="noindex,follow"><meta name="hl-sim-hold" content="1">', s2, count=1)
         open(f, 'w', encoding='utf-8').write(s2); held += 1
 def keep_url(loc):
     p = loc[len(B):] if loc.startswith(B) else loc
-    return (p or '/') in keep or (p + 'index.html') in keep or (p.startswith(('/ko/today/', '/us/today/')) and p not in drop)
+    return (p or '/') in keep or (p + 'index.html') in keep or (p.startswith(('/ko/today/', '/us/today/')) and p not in drop) or p in NEW
 for fn in os.listdir(root):
     fp = os.path.join(root, fn)
     if fn.startswith('sitemap') and fn.endswith('.xml'):

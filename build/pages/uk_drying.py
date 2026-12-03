@@ -133,7 +133,7 @@ ART = '''<p><b>In short:</b> type your postcode and the page shows the next 48 h
 <li>Wind matters more than sunshine: a grey, breezy day can beat a still, sunny one.</li>
 <li>Bring washing in before dusk, when humidity rises again.</li></ul>
 ''' + faq_html(FAQ, heading='FAQ').replace('<h2 style="margin-top:22px">FAQ</h2>', '<h2 id="faq" style="margin-top:22px">FAQ</h2>') + f'''
-<p class="note">Sources (checked {DATE_EN}): <a href="https://api.met.no/" rel="nofollow">MET Norway Weather API – Locationforecast (CC BY 4.0)</a>; <a href="https://postcodes.io/" rel="nofollow">postcodes.io (Open Government Licence)</a>; <a href="https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026" rel="nofollow">Ofgem: price cap 1 Oct – 31 Dec 2026</a>; Penman, H.L. (1948) Natural evaporation from open water, bare soil and grass. See also: <a href="/uk/electricity-cost-calculator.html">Electricity cost calculator</a>.</p>'''
+<p class="note">Sources (checked {DATE_EN}): <a href="https://api.met.no/" rel="nofollow">MET Norway Weather API – Locationforecast (CC BY 4.0)</a>; <a href="https://postcodes.io/" rel="nofollow">postcodes.io (Open Government Licence)</a>; <a href="https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-october-and-31-december-2026" rel="nofollow">Ofgem: price cap 1 Oct – 31 Dec 2026</a>; Penman, H.L. (1948) Natural evaporation from open water, bare soil and grass. See also: <a href="/uk/electricity-cost-calculator.html">Electricity cost calculator</a> · <a href="/uk/crime-rate-by-postcode.html">Crime rate by postcode</a>.</p>'''
 
 TOC = [('form', 'Calculator'), ('how', 'How it works'), ('examples', 'Examples'), ('cost', 'Dryer cost'), ('faq', 'FAQ')]
 

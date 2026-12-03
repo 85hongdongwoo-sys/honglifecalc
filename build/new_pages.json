@@ -163,5 +163,11 @@
   "hub": "/ko/index.html",
   "after": "/ko/index.html",
   "label": "채점 계산기 (점수·등급 바로 계산)"
+ },
+ {
+  "url": "/uk/crime-rate-by-postcode.html",
+  "hub": "/uk/index.html",
+  "after": "/uk/washing-drying-forecast.html",
+  "label": "Crime Rate by Postcode (crime near me map)"
  }
 ]
