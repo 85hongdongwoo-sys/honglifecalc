@@ -43,6 +43,12 @@ jobs:
         run: python3 build/patch_se_psavg.py _site
       - name: 빚 상환 계산기 TAEG·effektiver Jahreszins를 실효 월 이율로 환산
         run: python3 build/patch_taeg_eff.py _site
+      - name: 저축 목표 계산기 개월 수 반올림·0년·이미 목표 달성 경우 고치기
+        run: python3 build/patch_savings_goal.py _site
+      - name: 영국 소득세 itax 45% 구간 시작점(£125,140) 고치기
+        run: python3 build/patch_uk_itax.py _site
+      - name: 대출 계산기 기간 0개월일 때 ∞ 표시 막기
+        run: python3 build/patch_loan_n0.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
