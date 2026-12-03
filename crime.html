@@ -34,14 +34,14 @@
 .cr-loc button,.cr-chip{border:1px solid #C7CCF5;background:#fff;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:40px;color:#1E1B4B}
 .cr-loc button.pri{background:#4F46E5;border-color:#4F46E5;color:#fff;font-weight:700}
 .cr-live{display:inline-flex;gap:6px;flex-wrap:wrap;font-size:12.5px;font-weight:700;color:#3730A3;background:#EEF0FF;border:1px solid #D9DCFB;border-radius:999px;padding:3px 11px;margin:0 0 12px;max-width:100%}
-.cr-hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;align-items:center;background:linear-gradient(135deg,#1E1B4B,#312E81 60%,#4338CA);border-radius:20px;padding:16px;color:#fff}
-.cr-radar{position:relative;width:100%;max-width:300px;aspect-ratio:1;margin:0 auto}
+.cr-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;justify-items:center;text-align:center;background:linear-gradient(135deg,#1E1B4B,#312E81 60%,#4338CA);border-radius:20px;padding:16px;color:#fff}
+.cr-radar{position:relative;width:100%;max-width:330px;aspect-ratio:1;margin:0 auto}
 .cr-radar svg{position:absolute;inset:0;width:100%;height:100%}
 .cr-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(165,180,252,.0) 0deg,rgba(165,180,252,.0) 300deg,rgba(165,180,252,.45) 360deg);animation:crspin 4s linear infinite;pointer-events:none}
 @keyframes crspin{to{transform:rotate(360deg)}}
 .cr-dot{opacity:0;animation:crpop .5s ease-out forwards}
-@keyframes crpop{0%{opacity:0;r:9}60%{opacity:1}100%{opacity:.9}}
-.cr-big b{display:block;font-size:44px;line-height:1.05;letter-spacing:-.02em}
+@keyframes crpop{0%{opacity:0;r:9}60%{opacity:1}100%{opacity:.85}}
+.cr-big{width:100%}.cr-big b{display:block;font-size:44px;line-height:1.05;letter-spacing:-.02em}
 .cr-big .lab{font-size:14px;color:#C7D2FE}
 .cr-big .chg{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.14)}
 .cr-kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
@@ -70,7 +70,7 @@
 .cr-err{background-color:#FFF4E5;border:1px solid #F5D9A8;border-radius:10px;padding:10px 12px;font-size:14px}
 .cr-src{font-size:12.5px;color:#6e6e73;margin-top:12px}
 .cr-load{display:flex;align-items:center;gap:10px;color:#3730A3}.cr-load i{width:18px;height:18px;border:3px solid #C7D2FE;border-top-color:#4F46E5;border-radius:50%;animation:crspin .8s linear infinite}
-@media(max-width:640px){.cr-hero{grid-template-columns:minmax(0,1fr)}.cr-big{text-align:center}.cr-bar{grid-template-columns:minmax(0,120px) minmax(0,1fr) 40px}}
+@media(max-width:640px){.cr-kpi{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cr-bar{grid-template-columns:minmax(0,120px) minmax(0,1fr) 40px}}
 @media(prefers-reduced-motion:reduce){.cr-sweep,.cr-dot,.cr-bar em,.cr-trend i{animation:none!important;opacity:1}}
 </style><style id="hl-deep-css">.hl-by{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#6e6e73;margin:6px 2px 12px}.hl-by b{color:#1d1d1f;font-weight:600}.hl-toc{padding:14px 18px}.hl-toc summary{font-weight:600;cursor:pointer;font-size:15px}.hl-toc ol{margin:10px 0 2px;padding-left:20px;columns:2;column-gap:28px}.hl-toc li{margin:3px 0;break-inside:avoid;font-size:14px}.hl-toc a{text-decoration:none}@media (max-width:560px){.hl-toc ol{columns:1}}</style></head>
 <body>
@@ -136,15 +136,15 @@ async function run(){const id=++busy;$('out').innerHTML='<p class="cr-load"><i><
   data={m:ms,cur:res[0],hist:res.map((r,k)=>({m:ms[k],n:r.err?null:r.length}))};filt='';if(id===busy)draw()}
  catch(e){if(id===busy)$('out').innerHTML='<p class="cr-err">'+esc(e.message)+'. Check the postcode and try again.</p>'}}
 function radar(list){const S=300,C=S/2,R=C-12,mile=1609.34;let g='<svg viewBox="0 0 '+S+' '+S+'" role="img" aria-label="Map of crimes within 1 mile"><defs><radialGradient id="crbg"><stop offset="0" stop-color="#312E81"/><stop offset="1" stop-color="#1E1B4B"/></radialGradient></defs>';
- g+='<circle cx="'+C+'" cy="'+C+'" r="'+R+'" fill="url(#crbg)" stroke="#818CF8" stroke-opacity=".6"/>';
+ g+='<circle cx="'+C+'" cy="'+C+'" r="'+R+'" fill="url(#crbg)" stroke="#A5B4FC" stroke-width="2" stroke-opacity=".9"/>';
  [.25,.5,.75].forEach(f=>{g+='<circle cx="'+C+'" cy="'+C+'" r="'+R*f+'" fill="none" stroke="#A5B4FC" stroke-opacity=".25" stroke-dasharray="3 4"/>'});
  g+='<line x1="'+C+'" y1="12" x2="'+C+'" y2="'+(S-12)+'" stroke="#A5B4FC" stroke-opacity=".18"/><line x1="12" y1="'+C+'" x2="'+(S-12)+'" y2="'+C+'" stroke="#A5B4FC" stroke-opacity=".18"/>';
  g+='<text x="'+(C+4)+'" y="'+(C-R*.5+12)+'" fill="#C7D2FE" font-size="10">½ mile</text><text x="'+(C+4)+'" y="24" fill="#C7D2FE" font-size="10">1 mile</text><text x="'+(C-4)+'" y="10" fill="#E0E7FF" font-size="11" text-anchor="end">N</text>';
- const seen={};list.forEach(c=>{const la=+c.location.latitude,lo=+c.location.longitude,d=Math.min(dist(pos.lat,pos.lon,la,lo),mile),b=bearing(pos.lat,pos.lon,la,lo);
+ const rr=list.length>1500?2:list.length>600?2.6:3.4;const seen={};list.forEach(c=>{const la=+c.location.latitude,lo=+c.location.longitude,d=Math.min(dist(pos.lat,pos.lon,la,lo),mile),b=bearing(pos.lat,pos.lon,la,lo);
   const key=la+','+lo;seen[key]=(seen[key]||0)+1;const j=seen[key]>1?Math.min(seen[key],6)*1.3:0;
   const x=C+Math.sin(b)*d/mile*R+(j?Math.cos(seen[key])*j:0),y=C-Math.cos(b)*d/mile*R+(j?Math.sin(seen[key])*j:0);
   const deg=((b*180/Math.PI)+360)%360,delay=(deg/360*4).toFixed(2);
-  g+='<circle class="cr-dot" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="3.2" fill="'+cat(c.category)[1]+'" style="animation-delay:'+delay+'s"><title>'+esc(cat(c.category)[0]+' · '+c.location.street.name)+'</title></circle>'});
+  g+='<circle class="cr-dot" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+rr+'" fill="'+cat(c.category)[1]+'" style="animation-delay:'+delay+'s"><title>'+esc(cat(c.category)[0]+' · '+c.location.street.name)+'</title></circle>'});
  g+='<circle cx="'+C+'" cy="'+C+'" r="6" fill="#fff"/><circle cx="'+C+'" cy="'+C+'" r="12" fill="none" stroke="#fff" stroke-opacity=".5"><animate attributeName="r" values="6;20;6" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0;.7" dur="2.4s" repeatCount="indefinite"/></circle></svg>';
  return '<div class="cr-radar">'+g+'<div class="cr-sweep"></div></div>'}
 function draw(){const all=data.cur,list=filt?all.filter(c=>c.category===filt):all,n=all.length,prev=data.hist[1]&&data.hist[1].n;
