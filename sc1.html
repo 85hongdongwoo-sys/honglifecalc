@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2FHDE6TGQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N2FHDE6TGQ');</script>
+<!--hl:early--><script>!function(){if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("hl-embed");try{(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}catch(e){}}}()</script><!--/hl:early--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3029906673973335" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--hl:pre--><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><!--/hl:pre--><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="only light">
+<title>온라인 공학용 계산기 무료 | 카시오 fx-991처럼 쓰는 공학계산기 (분수·로그·삼각함수·방정식)</title>
+<meta name="description" content="설치 없이 바로 쓰는 무료 온라인 공학용 계산기예요. 카시오 fx-991·570 같은 자판에 수식이 교과서처럼 보이고, 분수·로그·삼각함수(DEG·RAD)·nCr·근의 공식·연립방정식·표준편차·진법 변환, 변수 저장과 계산 기록, 공식집까지 한 화면에서 써요.">
+<link rel="canonical" href="https://honglifecalc.com/ko/sci-calc.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="홍라이프 계산기">
+<meta property="og:title" content="온라인 공학용 계산기 무료 | 카시오 fx-991처럼 쓰는 공학계산기 (분수·로그·삼각함수·방정식)">
+<meta property="og:description" content="설치 없이 바로 쓰는 무료 온라인 공학용 계산기예요. 카시오 fx-991·570 같은 자판에 수식이 교과서처럼 보이고, 분수·로그·삼각함수(DEG·RAD)·nCr·근의 공식·연립방정식·표준편차·진법 변환, 변수 저장과 계산 기록, 공식집까지 한 화면에서 써요.">
+<meta property="og:url" content="https://honglifecalc.com/ko/sci-calc.html">
+<meta name="theme-color" content="#244419">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light;
+  --navy:#0B1F3F;--paper:#fff;--ink:#2F343B;--head:#14233D;--muted:#5F6875;--line:#E1E5EC;--soft:#F3F5F9;
+  --btn:#12305C;--gold:#B8862B;--gold-l:#C9A04A;--gold-soft:#FBF4E6;
+  --f:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#0B1F3F linear-gradient(180deg,#0F2A52 0,#0C2347 600px,#0A1E3E 100%) fixed;color:var(--ink);font:16px/1.7 var(--f);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--btn)}
+.brandbar{background:#081833;border-bottom:1px solid rgba(255,255,255,.08)}
+.brandbar .in{max-width:900px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;color:#fff;text-decoration:none;white-space:nowrap}
+.logo i{width:26px;height:26px;border-radius:6px;background:var(--gold);display:grid;place-items:center;font-style:normal;font-size:14px;color:#0B1F3F;font-weight:800}
+.brandbar .meta{font-size:12.5px;white-space:nowrap}.brandbar .meta a{color:#DCE4F2;text-decoration:none;margin-left:10px}
+@media(max-width:520px){.brandbar .meta{display:none}}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 56px}
+header.top{padding:28px 0 20px;color:#fff}
+h1{margin:0;font-weight:800;font-size:clamp(25px,5vw,34px);letter-spacing:-.025em;line-height:1.3;text-wrap:balance}
+h1 b{color:var(--gold-l)}
+header.top p{margin:8px 0 0;color:#C9D5EE;max-width:640px}
+.card{background:var(--paper);border-radius:14px;padding:20px;margin:0 0 14px;box-shadow:0 1px 0 rgba(255,255,255,.04)}
+h2{font-size:19px;margin:0 0 12px;letter-spacing:-.015em;color:var(--head)}
+h2 small{font-size:13px;color:var(--muted);font-weight:500;margin-left:6px}
+h3{font-size:16px;margin:16px 0 6px;color:var(--head)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 14px}
+.f label,.f .lb{display:block;font-size:14px;font-weight:600;margin-bottom:4px;color:var(--head)}
+.f small{display:block;color:var(--muted);font-size:12.6px;line-height:1.5;margin-top:3px}
+.f input,.f select{width:100%;font:inherit;font-size:16px;padding:9px 10px;border:1px solid #CFD6E0;border-radius:9px;background:#fff;color:var(--ink);min-height:44px}
+.f input:focus,.f select:focus{outline:2px solid var(--gold-l);outline-offset:1px}
+.seg{display:flex;gap:6px}
+.seg label{flex:1;margin:0;font-weight:500;position:relative;min-width:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;padding:9px 6px;border:1.5px solid #CFD6E0;border-radius:9px;background:#fff;cursor:pointer;min-height:44px;font-size:14.5px}
+.seg input:checked+span{border-color:var(--btn);background:#EAF0F8;color:var(--btn);font-weight:700}
+.seg input:focus-visible+span{outline:2px solid var(--gold-l)}
+details.opt{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+details.opt summary{cursor:pointer;font-weight:700;color:var(--head);list-style:none;display:flex;align-items:center;gap:8px}
+details.opt summary::-webkit-details-marker{display:none}
+details.opt summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--gold-soft);color:var(--gold);font-weight:800}
+details.opt[open] summary::before{content:"−"}
+details.opt summary em{font-style:normal;font-weight:500;font-size:13px;color:var(--muted)}
+details.opt .grid{margin-top:12px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{font:inherit;font-weight:700;font-size:16px;padding:12px 22px;border-radius:10px;border:0;background:var(--btn);color:#fff;cursor:pointer;min-height:48px}
+.btn:hover{background:#0D2647}
+.btn.gold{background:var(--gold);color:#fff}.btn.gold:hover{background:#A27522}
+.btn.ghost{background:#fff;color:var(--btn);border:1.5px solid var(--btn)}
+.err{color:#B3261E;font-weight:700;margin:10px 0 0}
+.note{font-size:13.5px;color:var(--muted);line-height:1.65}
+.hero-res{background:linear-gradient(160deg,#0B1F3F,#163763);color:#fff;border-radius:14px;padding:22px 20px;margin-bottom:16px}
+.hero-res .k{font-size:14px;color:#C9D5EE}
+.hero-res .big{font-size:clamp(30px,7vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1.2;margin:4px 0 6px;font-variant-numeric:tabular-nums}
+.hero-res .big b{color:var(--gold-l)}
+.hero-res .sub{color:#E3E9F5;font-size:15px}
+.prog{margin-top:16px}
+.prog .bar{height:14px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden;position:relative}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#C9A04A,#E8C27A);border-radius:99px}
+.prog .lbl{display:flex;justify-content:space-between;font-size:13px;color:#C9D5EE;margin-top:6px;gap:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;background:#fff;position:relative}
+.stat::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--gold)}
+.stat span{display:block;font-size:13.5px;color:var(--muted)}
+.stat b{display:block;font-size:28px;line-height:1.25;font-weight:800;color:var(--head);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat b small{font-size:15px;font-weight:700;margin-left:2px}
+.stat em{display:block;font-style:normal;font-size:13px;color:var(--muted);line-height:1.5;margin-top:2px}
+@media(max-width:430px){.stats{grid-template-columns:1fr 1fr}.stat{padding:12px 10px 10px 13px}.stat b{font-size:22px}.stat b small{font-size:13px}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14233D;color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;z-index:9;max-width:calc(100% - 32px);text-align:center}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);font-size:13px;white-space:nowrap}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.faq details{border-top:1px solid var(--line);padding:10px 0}
+.faq details:first-of-type{border-top:0}
+.faq summary{cursor:pointer;font-weight:700;color:var(--head)}
+.faq p{margin:6px 0 0}
+.calc-index{margin-top:28px;background:var(--paper);border-radius:14px;padding:20px 22px}.calc-index h2{font-size:17px;margin:0 0 12px;color:#2F343B}.ci-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.ci-grid b{font-size:13.5px;color:var(--btn)}.ci-grid ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}.ci-grid a{color:#2C3A4F;text-decoration:none;font-size:14px}.ci-grid a:hover,.ci-grid a[aria-current]{color:var(--gold);text-decoration:underline}@media (max-width:900px){.ci-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:640px){.ci-grid{grid-template-columns:1fr 1fr}}
+footer.site{margin-top:14px;background:var(--paper);border-radius:14px;padding:16px 20px;font-size:13px;color:var(--muted);line-height:1.7}
+footer.site div+div{margin-top:4px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tabs button{font:inherit;font-size:14.5px;font-weight:600;padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.07);color:#DCE4F2;cursor:pointer;min-height:40px}
+.tabs button[aria-selected="true"]{background:#fff;border-color:#fff;color:var(--btn)}
+.tabs button:focus-visible{outline:2px solid var(--gold-l);outline-offset:2px}
+.q{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:17px;font-weight:600;color:var(--head)}
+.q input,.q select{font:inherit;font-size:17px;font-weight:600;width:140px;max-width:100%;padding:8px 10px;border:1px solid #CFD6E0;border-radius:9px;min-height:46px;color:var(--ink);background:#fff;text-align:right;font-variant-numeric:tabular-nums}
+.q select{text-align:left;width:auto}
+.q input:focus{outline:2px solid var(--gold-l);outline-offset:1px}
+.q+.q{margin-top:12px}
+@media(max-width:430px){.q input{width:120px}}
+.out{margin-top:16px;background:linear-gradient(160deg,#0B1F3F,#163763);color:#fff;border-radius:12px;padding:16px 18px}
+.out .k{font-size:13.5px;color:#C9D5EE}
+.out .v{font-size:clamp(26px,6vw,36px);font-weight:800;letter-spacing:-.02em;line-height:1.25;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.out .v b{color:var(--gold-l)}
+.out .fx{font-size:14px;color:#E3E9F5;margin-top:4px;overflow-wrap:anywhere}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:10px}
+.mini div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.mini span{display:block;font-size:12.5px;color:var(--muted)}
+.mini b{font-size:18px;font-variant-numeric:tabular-nums;color:var(--head)}
+.sub2{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.sub2 h3{margin:0 0 10px}
+.ex{background:var(--gold-soft);border-radius:10px;padding:12px 14px;font-size:14.5px;margin-top:14px}
+.ex b{color:#8A6418}
+.shares{width:100%;margin-top:12px}
+.shares td:last-child,.shares th:last-child,.shares td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.15;margin:0 3px;font-variant-numeric:tabular-nums;text-align:center}
+.frac>span{padding:0 4px}
+.frac>span:first-child{border-bottom:1.5px solid currentColor}
+.out .v .frac{font-size:.78em}
+.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+.steps{margin-top:16px;border:1px solid var(--line);border-radius:12px;padding:14px 16px 6px;background:#fff}
+.steps h3{margin:0 0 6px;font-size:15.5px;display:flex;align-items:center;gap:8px}
+.steps h3::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--gold)}
+.steps ol{margin:0;padding-left:22px}
+.steps li{margin:0 0 10px;line-height:1.9;overflow-wrap:anywhere}
+.steps li::marker{color:var(--gold);font-weight:800}
+.steps .eq{display:inline-block;background:var(--soft);border-radius:8px;padding:2px 8px;margin:2px 0}
+.erro{font-size:17px!important;color:#FFD9D4!important;font-weight:700}
+.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px}
+.rel a{display:block;padding:12px 14px 12px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--head);font-weight:700;position:relative;background:#fff}
+.rel a::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;background:var(--gold)}
+.rel a span{display:block;font-weight:500;font-size:13px;color:var(--muted);line-height:1.5}
+.rel a:hover{border-color:var(--btn)}
+.expl p{margin:0 0 10px}
+.expl ul{margin:0 0 10px;padding-left:20px}
+.ta{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #CFD6E0;border-radius:9px;min-height:96px;color:var(--ink);background:#fff;resize:vertical}
+.ta:focus{outline:2px solid var(--gold-l);outline-offset:1px}
+.q input.wide{width:220px;text-align:left}
+@media(max-width:430px){.q input.wide{width:100%}}
+.mini b span.ov{display:inline;font-size:inherit;color:inherit}
+.scr{background:linear-gradient(160deg,#0B1F3F,#163763);border-radius:14px;padding:12px 14px 14px;color:#fff}
+.ind{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:36px}
+.seg.ang{gap:4px}
+.seg.ang span{min-height:32px;padding:4px 12px;font-size:13px;font-weight:700;border-color:rgba(255,255,255,.3);background:transparent;color:#C9D5EE}
+.seg.ang input:checked+span{background:var(--gold);border-color:var(--gold);color:#fff}
+.mem{font-size:12.5px;font-weight:800;color:#0B1F3F;background:var(--gold-l);border-radius:6px;padding:2px 8px}
+.ansv{font-size:12.5px;color:#9FB0CF;margin-left:auto;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ex{display:block;width:100%;margin-top:8px;font:inherit;font-size:22px;font-weight:600;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff;font-variant-numeric:tabular-nums;letter-spacing:.01em;min-height:52px}
+.ex::placeholder{color:#8EA0C2;font-size:15px;font-weight:500}
+.ex:focus{outline:2px solid var(--gold-l);outline-offset:1px}
+.res{text-align:right;font-size:clamp(26px,6vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.3;margin-top:8px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;min-height:1.3em}
+.res.pre{color:#8EA0C2;font-size:clamp(20px,4.5vw,26px);font-weight:600}
+.res.err{color:#FFD9D4;font-size:18px;font-weight:700}
+.res b{color:var(--gold-l)}
+.pads{display:grid;grid-template-columns:6fr 5fr;gap:12px;margin-top:14px}
+@media(max-width:760px){.pads{grid-template-columns:1fr}}
+.kp{display:grid;gap:6px}
+.kp.fn{grid-template-columns:repeat(6,minmax(0,1fr))}
+.kp.num{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kp button{font:inherit;font-size:15px;font-weight:700;min-height:44px;border-radius:9px;border:1px solid #D4DAE3;background:var(--soft);color:var(--head);cursor:pointer;padding:4px 2px;line-height:1.1;touch-action:manipulation;white-space:nowrap;overflow:hidden}
+.kp.fn button{font-size:14px}
+.kp button:hover{border-color:var(--btn)}
+.kp button:active{transform:translateY(1px)}
+.kp button:focus-visible{outline:2px solid var(--gold-l);outline-offset:1px}
+.kp.num button{font-size:19px;min-height:50px;background:#fff}
+.kp button.op{background:#EAF0F8;color:var(--btn)}
+.kp button.eq{background:var(--btn);color:#fff;border-color:var(--btn)}
+.kp button.eq:hover{background:#0D2647}
+.kp button.clr{background:var(--gold);color:#fff;border-color:var(--gold)}
+.kp button.m{background:#fff;color:#8A6418;font-size:13px}
+.kp button sup{font-size:.7em}
+@media(max-width:430px){.kp{gap:5px}.kp.fn button{font-size:12.5px;min-height:42px}.kp.num button{font-size:18px;min-height:48px}}
+.hh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hh h3{margin:0}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:13.5px}
+.hist{list-style:none;margin:10px 0 0;padding:0;max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.hist li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hist li:first-child{border-top:0}
+.hist button{font:inherit;background:none;border:0;padding:4px 2px;cursor:pointer;color:var(--ink);text-align:left;overflow-wrap:anywhere;min-height:32px}
+.hist button.r{font-weight:800;color:var(--btn);text-align:right;flex-shrink:0;max-width:50%}
+.hist button:hover{text-decoration:underline}
+.hist .empty{color:var(--muted);font-size:14px;padding:10px}
+.bt td{font-variant-numeric:tabular-nums;overflow-wrap:anywhere;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.bt td:first-child{font-family:var(--f);white-space:nowrap;font-weight:700;color:var(--head)}
+.seg.ang label{flex:0 0 auto}
+.seg.ang span{white-space:nowrap}
+</style>
+
+<!--hl:head-->
+<link rel="manifest" href="/ko/manifest.webmanifest">
+<meta property="og:image" content="https://honglifecalc.com/assets/og/sci-calc.png"><meta property="og:image:type" content="image/png"><!--hl:img--><!--/hl:img-->
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="공학용 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://honglifecalc.com/assets/og/sci-calc.png">
+<style id="hl-sw-css">.hl-rel{box-sizing:border-box;margin:28px 0 0;padding:18px 18px 16px;background:#fff;border:1px solid #E3E7EE;border-top:3px solid #B8862B;border-radius:14px;color:#12305C;text-align:start;max-width:100%;overflow:hidden;clear:both;font-family:inherit}body>.hl-rel{width:min(1080px,calc(100% - 32px));margin:28px auto 0}.hl-rel *{box-sizing:border-box}.hl-rel .hl-rel-t{margin:0 0 12px;padding:0;border:0;background:none;font-size:17px;line-height:1.35;font-weight:800;color:#12305C;letter-spacing:-.01em;text-transform:none;display:flex;align-items:center;gap:8px;font-family:inherit}.hl-rel .hl-rel-t:before{content:"";width:8px;height:8px;border-radius:50%;background:#B8862B;flex:none}.hl-rel ul.hl-rel-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px}.hl-rel ul.hl-rel-l li{margin:0;padding:0;border:0;min-width:0;display:block}.hl-rel ul.hl-rel-l li:before{content:none}.hl-rel a.hl-rel-a{display:block;height:100%;padding:11px 13px;border-radius:10px;background:#F7F8FB;border:1px solid #E3E7EE;text-decoration:none;color:#12305C;transition:border-color .15s,background-color .15s}.hl-rel a.hl-rel-a:hover{border-color:#B8862B;background:#FBF7EE}.hl-rel a.hl-rel-a:focus-visible{outline:3px solid #B8862B;outline-offset:2px}.hl-rel a.hl-rel-a b{display:block;font-size:15px;font-weight:800;line-height:1.35;color:#12305C;overflow-wrap:anywhere;word-break:keep-all}.hl-rel a.hl-rel-a b:after{content:" \2192";color:#B8862B;font-weight:700}html[dir=rtl] .hl-rel a.hl-rel-a b:after{content:" \2190"}.hl-rel a.hl-rel-a span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px;font-size:13px;line-height:1.45;color:#5B6B82;font-weight:500}@media (max-width:640px){.hl-rel{padding:14px 12px 12px;margin-top:22px}}@media print{.hl-rel{display:none!important}}html.hl-embed ins.adsbygoogle,html.hl-embed .adsbygoogle,html.hl-embed .google-auto-placed,html.hl-embed [id^="aswift"],html.hl-embed [id^="google_ads"],html.hl-embed .ad-slot,html.hl-embed [data-ad],html.hl-embed div.ad,html.hl-embed #adCoupang,html.hl-embed nav.calc-index,html.hl-embed .hl-rel,html.hl-embed .hl-share,html.hl-embed .hl-share-fab,html.hl-embed .hl-chip,html.hl-embed .hl-embed-row,html.hl-embed footer,html.hl-embed .brandbar,html.hl-embed .crumb{display:none!important}html.hl-embed body{padding-bottom:0!important}</style>
+<script src="/ko/assets/app.js" defer></script>
+<!--/hl:head--><!--hl:theme--><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&amp;display=swap"><link rel="stylesheet" href="/ko/assets/hl-theme.css"><script src="/ko/assets/hl-extras.js" defer></script><!--/hl:theme--><!--hl:brand--><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"><style>a.logo img.hl-mark{width:28px;height:28px;flex:none;display:inline-block;vertical-align:middle;border-radius:6.5px;box-shadow:0 0 0 1px rgba(201,162,78,.55);background:#1C3518}</style><!--/hl:brand--><!--hl:alt--><link rel="alternate" hreflang="en" href="https://honglifecalc.com/en/scientific-calculator.html"><link rel="alternate" hreflang="ko" href="https://honglifecalc.com/ko/sci-calc.html"><link rel="alternate" hreflang="ja" href="https://honglifecalc.com/jp/scientific-calculator.html"><link rel="alternate" hreflang="zh-Hans" href="https://honglifecalc.com/zh/scientific-calculator.html"><link rel="alternate" hreflang="zh-Hant" href="https://honglifecalc.com/tw/scientific-calculator.html"><link rel="alternate" hreflang="de" href="https://honglifecalc.com/de/scientific-calculator.html"><link rel="alternate" hreflang="fr" href="https://honglifecalc.com/fr/scientific-calculator.html"><link rel="alternate" hreflang="es" href="https://honglifecalc.com/es/scientific-calculator.html"><link rel="alternate" hreflang="pt-BR" href="https://honglifecalc.com/pt/scientific-calculator.html"><link rel="alternate" hreflang="it" href="https://honglifecalc.com/it/scientific-calculator.html"><link rel="alternate" hreflang="nl" href="https://honglifecalc.com/nl/scientific-calculator.html"><link rel="alternate" hreflang="pl" href="https://honglifecalc.com/pl/scientific-calculator.html"><link rel="alternate" hreflang="ru" href="https://honglifecalc.com/ru/scientific-calculator.html"><link rel="alternate" hreflang="vi" href="https://honglifecalc.com/vn/scientific-calculator.html"><link rel="alternate" hreflang="id" href="https://honglifecalc.com/id/scientific-calculator.html"><link rel="alternate" hreflang="hi" href="https://honglifecalc.com/hi/scientific-calculator.html"><link rel="alternate" hreflang="ar" href="https://honglifecalc.com/ar/scientific-calculator.html"><link rel="alternate" hreflang="x-default" href="https://honglifecalc.com/en/scientific-calculator.html"><!--/hl:alt-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "온라인 공학용 계산기", "url": "https://honglifecalc.com/ko/sci-calc.html", "description": "설치 없이 바로 쓰는 무료 온라인 공학용 계산기예요. 카시오 fx-991·570 같은 자판에 수식이 교과서처럼 보이고, 분수·로그·삼각함수(DEG·RAD)·nCr·근의 공식·연립방정식·표준편차·진법 변환, 변수 저장과 계산 기록, 공식집까지 한 화면에서 써요.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "ko-KR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["삼각함수(DEG·RAD·GRA)", "로그·지수", "분수 결과", "순열·조합", "2·3차 방정식", "연립방정식", "f(x)=0 풀기", "통계 표준편차", "진법 변환", "변수·기록·공식집"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홍라이프 계산기", "item": "https://honglifecalc.com/ko/"}, {"@type": "ListItem", "position": 2, "name": "온라인 공학용 계산기", "item": "https://honglifecalc.com/ko/sci-calc.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "온라인 공학용 계산기는 무료인가요?", "acceptedAnswer": {"@type": "Answer", "text": "네, 무료예요. 회원가입이나 설치 없이 브라우저에서 바로 쓰고, 계산은 모두 내 기기 안에서 해요. 입력한 수식은 서버로 보내지 않아요."}}, {"@type": "Question", "name": "휴대폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 휴대폰·태블릿·PC 어디서나 같은 자판이 나와요. 휴대폰에서는 계산기가 위에, 기록·변수·공식집이 아래에 보여요. 홈 화면에 추가해 두면 앱처럼 쓸 수 있어요."}}, {"@type": "Question", "name": "sin 30이 0.5가 아니라 이상한 값이 나와요.", "acceptedAnswer": {"@type": "Answer", "text": "각도 단위를 확인하세요. DEG(도)에서는 sin(30) = 0.5지만, RAD(라디안)에서는 30라디안으로 계산해 -0.988…이 나와요. 계산기 위쪽 DEG·RAD·GRA 버튼으로 바꿀 수 있어요."}}, {"@type": "Question", "name": "분수는 어떻게 입력하고, 결과를 분수로 보려면요?", "acceptedAnswer": {"@type": "Answer", "text": "3/4처럼 나눗셈으로 입력하거나 분수 버튼(▭/▭)을 쓰면 돼요. 결과 아래에 분수가 함께 나오고, S⇔D 버튼을 누르면 큰 결과가 분수와 소수로 바뀌어요. 예: 1/3 + 1/4 = 7/12."}}, {"@type": "Question", "name": "log와 ln은 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "log는 밑이 10인 상용로그, ln은 밑이 e(약 2.71828)인 자연로그예요. log(100) = 2, ln(e) = 1이에요. 다른 밑은 log(8, 2) = 3처럼 쉼표 뒤에 밑을 넣어요."}}, {"@type": "Question", "name": "10의 거듭제곱(지수 표기)은 어떻게 입력하나요?", "acceptedAnswer": {"@type": "Answer", "text": "×10ˣ 버튼을 쓰거나 6.02E23처럼 E를 넣으면 돼요. 6.02E23 = 6.02 × 10²³이에요. 결과가 아주 크거나 작으면 자동으로 지수 표기로 보여 줘요."}}, {"@type": "Question", "name": "-3^2는 왜 9가 아니라 -9인가요?", "acceptedAnswer": {"@type": "Answer", "text": "거듭제곱(^)이 부호(−)보다 먼저 계산되기 때문이에요. -3^2 = -(3^2) = -9이고, (-3)의 제곱을 원하면 (-3)^2처럼 괄호를 써야 9가 나와요. 카시오 계산기도 같은 규칙을 따라요."}}, {"@type": "Question", "name": "nCr과 nPr은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "SHIFT를 누른 뒤 ÷(nCr) 또는 ×(nPr)를 누르면 nCr( 이 들어가요. nCr(10,3) = 120, nPr(10,3) = 720처럼 쉼표로 두 수를 넣어요."}}, {"@type": "Question", "name": "2차·3차 방정식은 어떻게 푸나요?", "acceptedAnswer": {"@type": "Answer", "text": "아래 '방정식' 탭에서 계수 a, b, c(3차는 d까지)를 넣으면 근을 바로 보여 줘요. 허근(복소수 근)도 a ± bi 꼴로 나와요. 근의 공식 풀이 과정도 함께 보여 줘요."}}, {"@type": "Question", "name": "연립방정식도 풀 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. '연립방정식' 탭에서 2원(x, y) 또는 3원(x, y, z) 1차 연립방정식의 계수를 넣으면 해를 구해요. 해가 없거나 무수히 많으면 그렇게 알려 줘요."}}, {"@type": "Question", "name": "표준편차는 표본(n−1)과 모집단(n) 중 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "둘 다 보여 줘요. 카시오에서 σx는 모집단(n으로 나눔), sx는 표본(n−1로 나눔) 표준편차예요. 시험 문제에서 '표본'이라고 하면 sx를 쓰세요."}}, {"@type": "Question", "name": "변수(A, B, X …)는 어떻게 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "오른쪽 '변수' 탭에 값을 넣거나, 계산한 뒤 STO를 누르고 변수를 고르면 저장돼요. 그 다음 수식에 A, B처럼 쓰면 저장한 값으로 계산해요. 바로 앞 결과는 Ans로 불러와요."}}, {"@type": "Question", "name": "기사·기능사 시험장에서 이 계산기를 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 국가기술자격 시험장에서는 휴대폰과 온라인 계산기를 쓸 수 없고, 큐넷(Q-net)이 공지한 허용 기종의 실물 공학용 계산기만 가져갈 수 있어요. 이 계산기는 공부할 때 풀이를 확인하는 용도로 쓰세요."}}]}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"><style id="sc-css">
+.sc-wrap{--sc-bg:#1E1B4B;--sc-key:#2E2A63;--sc-key2:#3B3680;--sc-acc:#6366F1;--sc-sh:#FBBF24;--sc-al:#F472B6;max-width:1180px;margin:0 auto}
+.sc-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:16px;align-items:start}
+@media(max-width:960px){.sc-grid{grid-template-columns:minmax(0,1fr)}}
+.sc-calc{background:linear-gradient(160deg,#1E1B4B,#2A2470 60%,#312E81);border-radius:26px;padding:14px;box-shadow:0 18px 40px rgba(30,27,75,.35);color:#E0E7FF;min-width:0}
+.sc-modes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.sc-chip{border:1px solid rgba(165,180,252,.45);background:transparent;color:#C7D2FE;border-radius:999px;padding:4px 11px;font:600 12.5px/1.4 var(--f,inherit);cursor:pointer}
+.sc-chip.on{background:#A5B4FC;color:#1E1B4B;border-color:#A5B4FC}
+.sc-st{margin-left:auto;font:700 11.5px/1 var(--f,inherit);letter-spacing:.06em;color:#A5B4FC}
+.sc-st b{color:var(--sc-sh)}.sc-st i{color:var(--sc-al);font-style:normal}
+.sc-screen{background:linear-gradient(180deg,#EEF2FF,#E0E7FF);border-radius:16px;padding:10px 12px;color:#1E1B4B;min-height:150px;display:grid;grid-template-rows:auto 1fr auto;gap:4px;box-shadow:inset 0 2px 6px rgba(30,27,75,.18)}
+.sc-in{width:100%;border:0;background:transparent;font:600 17px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#1E1B4B;outline:none;padding:2px 0}
+.sc-in::placeholder{color:#6B7280;font-weight:400}
+.sc-tex{min-height:40px;overflow-x:auto;overflow-y:hidden;font-size:18px;color:#312E81;-webkit-overflow-scrolling:touch}
+.sc-tex .katex-display{margin:2px 0}
+.sc-res{text-align:right;font:800 32px/1.15 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#1E1B4B;overflow-x:auto;white-space:nowrap}
+.sc-res.err{font-size:16px;color:#BE123C;font-family:inherit}
+.sc-alt{text-align:right;font-size:13px;color:#4338CA;min-height:18px;overflow-wrap:anywhere}
+.sc-keys{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-top:12px}
+.sc-keys.num{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:10px}
+.sc-k{position:relative;border:0;border-radius:12px;background:var(--sc-key);color:#fff;font:700 15px/1 var(--f,inherit);padding:20px 2px 9px;cursor:pointer;min-width:0;box-shadow:0 3px 0 rgba(0,0,0,.35);transition:transform .05s,background .15s;touch-action:manipulation}
+.sc-k:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.35)}
+.sc-k small{position:absolute;top:4px;left:0;right:0;font-size:10px;font-weight:700;color:var(--sc-sh);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px}
+.sc-k small i{color:var(--sc-al);font-style:normal;margin-left:3px}
+.sc-keys.num .sc-k{background:#E0E7FF;color:#1E1B4B;font-size:20px;padding:18px 2px 10px}
+.sc-keys.num .sc-k small{color:#7C3AED}
+.sc-k.op{background:#C7D2FE!important}
+.sc-k.del{background:#818CF8!important;color:#fff!important}
+.sc-k.ac{background:#7C3AED!important;color:#fff!important}
+.sc-k.eq{background:#4F46E5!important;color:#fff!important}
+.sc-k.sh{background:#FBBF24;color:#1E1B4B}.sc-k.al{background:#F472B6;color:#1E1B4B}
+.sc-k.dark{background:#16133A}
+.sc-wrap.shift .sc-k[data-s] {box-shadow:0 0 0 2px var(--sc-sh) inset,0 3px 0 rgba(0,0,0,.35)}
+.sc-wrap.alpha .sc-k[data-a] {box-shadow:0 0 0 2px var(--sc-al) inset,0 3px 0 rgba(0,0,0,.35)}
+.sc-side{background:#fff;border:1px solid #E0E3F5;border-radius:20px;overflow:hidden;min-width:0}
+.sc-tabs{display:flex;border-bottom:1px solid #E6E8FB}
+.sc-tabs button{flex:1;border:0;background:#F7F8FF;padding:11px 6px;font:700 14px/1.2 var(--f,inherit);color:#5B6B82;cursor:pointer}
+.sc-tabs button[aria-selected=true]{background:#fff;color:#3730A3;box-shadow:inset 0 -3px 0 #6366F1}
+.sc-pane{padding:12px;max-height:520px;overflow:auto}
+.sc-hist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sc-hist li{border:1px solid #E6E8FB;border-radius:10px;padding:8px 10px;cursor:pointer;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;overflow-wrap:anywhere}
+.sc-hist li b{display:block;text-align:right;color:#3730A3;font-size:15px}
+.sc-hist li:hover{background:#F5F6FF}
+.sc-var{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:6px 8px;align-items:center}
+.sc-var label{font:italic 700 17px/1 Georgia,serif;color:#3730A3}
+.sc-var input{min-width:0;border:1px solid #D9DCFB;border-radius:8px;padding:7px 9px;font:15px ui-monospace,Menlo,monospace}
+.sc-var button{border:1px solid #D9DCFB;background:#F7F8FF;border-radius:8px;padding:6px 9px;font-size:12.5px;cursor:pointer;color:#3730A3}
+.sc-f{border:1px solid #E6E8FB;border-radius:14px;padding:10px 12px;margin-bottom:10px}
+.sc-f h4{margin:0 0 4px;font-size:14.5px;color:#1E1B4B}
+.sc-f .tx{overflow-x:auto;font-size:15px}
+.sc-f p{margin:4px 0;font-size:12.5px;color:#5B6B82}
+.sc-f button{margin-top:4px;border:0;background:#EEF0FF;color:#3730A3;border-radius:8px;padding:6px 10px;font-weight:700;font-size:12.5px;cursor:pointer}
+.sc-fsearch{width:100%;border:1px solid #D9DCFB;border-radius:10px;padding:8px 10px;margin-bottom:10px;font:inherit}
+.sc-tools{margin-top:18px}
+.sc-ttabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.sc-ttabs button{border:1px solid #C7CCF5;background:#fff;border-radius:999px;padding:7px 14px;font:700 14px/1.2 var(--f,inherit);color:#3730A3;cursor:pointer}
+.sc-ttabs button[aria-selected=true]{background:#4F46E5;color:#fff;border-color:#4F46E5}
+.sc-tp{background:#fff;border:1px solid #E0E3F5;border-radius:20px;padding:16px}
+.sc-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.sc-row input,.sc-row select,.sc-tp textarea{border:1px solid #D9DCFB;border-radius:9px;padding:8px 10px;font:15px ui-monospace,Menlo,monospace;min-width:0;max-width:100%}
+.sc-row input{width:90px}
+.sc-tp textarea{width:100%;min-height:80px;box-sizing:border-box}
+.sc-out{background:#F5F6FF;border:1px solid #E0E3F5;border-radius:12px;padding:10px 12px;margin-top:10px;overflow-x:auto}
+.sc-out table{border-collapse:collapse;width:100%;font-size:14.5px}.sc-out td{padding:5px 6px;border-bottom:1px solid #E6E8FB}.sc-out td:last-child{text-align:right;font-family:ui-monospace,Menlo,monospace;font-weight:700;color:#1E1B4B}
+.sc-go{border:0;background:#4F46E5;color:#fff;border-radius:10px;padding:9px 16px;font-weight:800;cursor:pointer}
+.sc-help h2{scroll-margin-top:70px}.sc-help .scroll{overflow-x:auto}.sc-help table{border-collapse:collapse;width:100%;font-size:14.5px}
+.sc-help th,.sc-help td{border-bottom:1px solid #E6E8FB;padding:8px 6px;text-align:left;vertical-align:top}.sc-help th{background:#F5F6FF;color:#1E1B4B}
+.sc-help code{background:#F1F2FD;border-radius:5px;padding:1px 5px;font-size:.92em}
+.sc-by{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#5B6B82;margin:4px 0 12px}
+@media(max-width:520px){.sc-keys{gap:5px}.sc-k{font-size:13.5px;padding:18px 1px 8px;border-radius:10px}.sc-k small{font-size:9px}.sc-keys.num .sc-k{font-size:18px}.sc-res{font-size:26px}}
+</style></head>
+<body>
+<div class="brandbar"><div class="in"><a class="logo" href="/ko/"><img class="hl-mark" src="/assets/brand/symbol-small.svg" width="28" height="28" alt="">홍라이프 계산기</a><span class="meta"><a href="fraction.html">분수 계산기</a><a href="root-power.html">제곱근·지수</a><a href="percent.html">퍼센트 계산기</a></span></div></div>
+<div class="wrap"><header class="top"><h1><b>온라인 공학용 계산기</b></h1><p>카시오 공학용 계산기처럼 누르면 수식이 교과서처럼 보이고 답이 바로 나와요. 분수·로그·삼각함수부터 방정식·연립방정식·표준편차·진법까지, 설치 없이 무료로 써요.</p></header><div class="sc-wrap" id="sc"><div class="sc-grid"><section class="sc-calc" aria-label="온라인 공학용 계산기"><div class="sc-modes"><button type="button" class="sc-chip on" data-ang="deg">DEG</button><button type="button" class="sc-chip" data-ang="rad">RAD</button><button type="button" class="sc-chip" data-ang="grad">GRA</button><button type="button" class="sc-chip" id="scFrac" aria-pressed="false">분수로 보기</button><span class="sc-st" id="scSt">DEG</span></div><div class="sc-screen"><input class="sc-in" id="scIn" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="수식을 입력하세요: 2sin(30)+√(16)" aria-label="수식 입력"><div class="sc-tex" id="scTex" aria-hidden="true"></div><div><div class="sc-res" id="scRes">0</div><div class="sc-alt" id="scAlt"></div></div></div><div class="sc-keys fn"><button type="button" class="sc-k sh" data-v="#shift" aria-label="SHIFT">SHIFT</button><button type="button" class="sc-k al" data-v="#alpha" aria-label="ALPHA">ALPHA</button><button type="button" class="sc-k dark" data-v="#left" aria-label="◀">◀</button><button type="button" class="sc-k dark" data-v="#right" aria-label="▶">▶</button><button type="button" class="sc-k dark" data-v="#mode" aria-label="MODE">MODE</button><button type="button" class="sc-k dark" data-v="#hist" aria-label="기록">기록</button><button type="button" class="sc-k " data-v="/" data-s="#mixed" aria-label="▭/▭"><small>a b/c</small>▭/▭</button><button type="button" class="sc-k " data-v="sqrt(" data-s="cbrt(" aria-label="√▭"><small>∛▭</small>√▭</button><button type="button" class="sc-k " data-v="^2" data-s="^3" aria-label="x²"><small>x³</small>x²</button><button type="button" class="sc-k " data-v="^" data-s="nthRoot(" aria-label="xʸ"><small>ʸ√x</small>xʸ</button><button type="button" class="sc-k " data-v="log10(" data-s="10^(" aria-label="log"><small>10ˣ</small>log</button><button type="button" class="sc-k " data-v="ln(" data-s="e^(" aria-label="ln"><small>eˣ</small>ln</button><button type="button" class="sc-k " data-v="-" data-a="A" aria-label="(−)"><small>∠<i>A</i></small>(−)</button><button type="button" class="sc-k " data-v="log(" data-s="^(-1)" data-a="B" aria-label="log▭"><small>x⁻¹<i>B</i></small>log▭</button><button type="button" class="sc-k " data-v="sinh(" data-s="cosh(" data-a="C" aria-label="hyp"><small>cosh<i>C</i></small>hyp</button><button type="button" class="sc-k " data-v="sin(" data-s="asin(" data-a="D" aria-label="sin"><small>sin⁻¹<i>D</i></small>sin</button><button type="button" class="sc-k " data-v="cos(" data-s="acos(" data-a="E" aria-label="cos"><small>cos⁻¹<i>E</i></small>cos</button><button type="button" class="sc-k " data-v="tan(" data-s="atan(" data-a="F" aria-label="tan"><small>tan⁻¹<i>F</i></small>tan</button><button type="button" class="sc-k " data-v="#sto" data-s="#rcl" aria-label="STO"><small>RCL</small>STO</button><button type="button" class="sc-k " data-v="!" data-s="%" aria-label="x!"><small>%</small>x!</button><button type="button" class="sc-k " data-v="(" data-s="abs(" aria-label="("><small>Abs</small>(</button><button type="button" class="sc-k " data-v=")" data-s="," data-a="X" aria-label=")"><small>,<i>X</i></small>)</button><button type="button" class="sc-k " data-v="#sd" data-s="pi" data-a="Y" aria-label="S⇔D"><small>π<i>Y</i></small>S⇔D</button><button type="button" class="sc-k " data-v="#mplus" data-s="#mminus" data-a="M" aria-label="M+"><small>M−<i>M</i></small>M+</button></div><div class="sc-keys num"><button type="button" class="sc-k " data-v="7" aria-label="7">7</button><button type="button" class="sc-k " data-v="8" aria-label="8">8</button><button type="button" class="sc-k " data-v="9" aria-label="9">9</button><button type="button" class="sc-k del" data-v="#del" aria-label="DEL"><small>INS</small>DEL</button><button type="button" class="sc-k ac" data-v="#ac" aria-label="AC"><small>OFF</small>AC</button><button type="button" class="sc-k " data-v="4" data-s="gcd(" aria-label="4"><small>GCD</small>4</button><button type="button" class="sc-k " data-v="5" data-s="lcm(" aria-label="5"><small>LCM</small>5</button><button type="button" class="sc-k " data-v="6" data-s="random()" aria-label="6"><small>Ran#</small>6</button><button type="button" class="sc-k op" data-v="×" data-s="nPr(" aria-label="×"><small>nPr</small>×</button><button type="button" class="sc-k op" data-v="÷" data-s="nCr(" aria-label="÷"><small>nCr</small>÷</button><button type="button" class="sc-k " data-v="1" aria-label="1">1</button><button type="button" class="sc-k " data-v="2" aria-label="2">2</button><button type="button" class="sc-k " data-v="3" aria-label="3">3</button><button type="button" class="sc-k op" data-v="+" aria-label="+"><small>Pol</small>+</button><button type="button" class="sc-k op" data-v="−" aria-label="−"><small>Rec</small>−</button><button type="button" class="sc-k " data-v="0" data-s="round(" aria-label="0"><small>Rnd</small>0</button><button type="button" class="sc-k " data-v="." aria-label=".">.</button><button type="button" class="sc-k " data-v="E" data-s="pi" data-a="e" aria-label="×10ˣ"><small>π<i>e</i></small>×10ˣ</button><button type="button" class="sc-k " data-v="Ans" data-s="PreAns" aria-label="Ans"><small>PreAns</small>Ans</button><button type="button" class="sc-k eq" data-v="#eq" aria-label="=">=</button></div></section><aside class="sc-side"><div class="sc-tabs" role="tablist"><button role="tab" aria-selected="true" data-p="h">기록</button><button role="tab" aria-selected="false" data-p="v">변수</button><button role="tab" aria-selected="false" data-p="f">공식집</button></div><div class="sc-pane" id="scP-h"><ul class="sc-hist" id="scHist"><li style="cursor:default;color:#5B6B82;font-family:inherit">계산하면 여기에 기록이 쌓여요. 누르면 다시 불러와요.</li></ul></div><div class="sc-pane" id="scP-v" hidden><div class="sc-var" id="scVars"></div><p style="font-size:12.5px;color:#5B6B82;margin:10px 0 0">값을 넣으면 수식에서 A, B, X처럼 쓸 수 있어요. 결과를 저장하려면 STO를 누르고 변수 버튼을 누르세요.</p></div><div class="sc-pane" id="scP-f" hidden><input class="sc-fsearch" id="scFq" placeholder="공식 찾기 (예: 넓이, 로그)" aria-label="공식 찾기"><div class="sc-f" data-n="근의 공식 (2차 방정식)"><h4>근의 공식 (2차 방정식)</h4><div class="tx" data-tex="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}"></div><p>A=a, B=b, C=c 로 넣고 계산해요. 아래 방정식 탭에서 두 근을 한 번에 볼 수도 있어요.</p><button type="button" data-ex="(-B+sqrt(B^2-4*A*C))/(2*A)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="피타고라스 정리"><h4>피타고라스 정리</h4><div class="tx" data-tex="c=\sqrt{a^2+b^2}"></div><p>직각삼각형 빗변. A, B에 두 변을 넣어요.</p><button type="button" data-ex="sqrt(A^2+B^2)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="삼각형 넓이 (두 변과 끼인각)"><h4>삼각형 넓이 (두 변과 끼인각)</h4><div class="tx" data-tex="S=\tfrac12 ab\sin C"></div><p>A, B = 두 변, C = 끼인각(도). DEG 모드에서 쓰세요.</p><button type="button" data-ex="1/2*A*B*sin(C)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="헤론의 공식"><h4>헤론의 공식</h4><div class="tx" data-tex="S=\sqrt{s(s-a)(s-b)(s-c)},\ s=\tfrac{a+b+c}{2}"></div><p>세 변 A, B, C로 넓이를 구해요.</p><button type="button" data-ex="sqrt(((A+B+C)/2)*((A+B+C)/2-A)*((A+B+C)/2-B)*((A+B+C)/2-C))">계산기로 불러오기 →</button></div><div class="sc-f" data-n="코사인 법칙"><h4>코사인 법칙</h4><div class="tx" data-tex="c^2=a^2+b^2-2ab\cos C"></div><p>두 변 A, B와 끼인각 C(도)로 나머지 변.</p><button type="button" data-ex="sqrt(A^2+B^2-2*A*B*cos(C))">계산기로 불러오기 →</button></div><div class="sc-f" data-n="삼각형 중선"><h4>삼각형 중선</h4><div class="tx" data-tex="m=\tfrac12\sqrt{2a^2+2c^2-b^2}"></div><p>변 b에 그은 중선의 길이 (A=a, B=b, C=c).</p><button type="button" data-ex="1/2*sqrt(2*A^2+2*C^2-B^2)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="원의 넓이·둘레"><h4>원의 넓이·둘레</h4><div class="tx" data-tex="S=\pi r^2,\ L=2\pi r"></div><p>A = 반지름. 둘레는 2*pi*A.</p><button type="button" data-ex="pi*A^2">계산기로 불러오기 →</button></div><div class="sc-f" data-n="구의 부피·겉넓이"><h4>구의 부피·겉넓이</h4><div class="tx" data-tex="V=\tfrac43\pi r^3,\ S=4\pi r^2"></div><p>A = 반지름.</p><button type="button" data-ex="4/3*pi*A^3">계산기로 불러오기 →</button></div><div class="sc-f" data-n="두 점 사이 거리"><h4>두 점 사이 거리</h4><div class="tx" data-tex="d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"></div><p>(A, B)와 (C, D) 두 점.</p><button type="button" data-ex="sqrt((C-A)^2+(D-B)^2)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="등차수열의 합"><h4>등차수열의 합</h4><div class="tx" data-tex="S_n=\tfrac{n\{2a+(n-1)d\}}{2}"></div><p>A = 항 수 n, B = 첫째항 a, C = 공차 d.</p><button type="button" data-ex="A*(2*B+(A-1)*C)/2">계산기로 불러오기 →</button></div><div class="sc-f" data-n="등비수열의 합"><h4>등비수열의 합</h4><div class="tx" data-tex="S_n=\frac{a(r^n-1)}{r-1}"></div><p>A = 항 수 n, B = 첫째항 a, C = 공비 r (r≠1).</p><button type="button" data-ex="B*(C^A-1)/(C-1)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="로그의 밑 변환"><h4>로그의 밑 변환</h4><div class="tx" data-tex="\log_a b=\frac{\log b}{\log a}"></div><p>A = 밑, B = 진수. log(B, A)로 바로 써도 돼요.</p><button type="button" data-ex="log10(B)/log10(A)">계산기로 불러오기 →</button></div><div class="sc-f" data-n="복리 원리합계"><h4>복리 원리합계</h4><div class="tx" data-tex="S=P\left(1+\tfrac{r}{100}\right)^n"></div><p>A = 원금, B = 연이율(%), C = 기간(년).</p><button type="button" data-ex="A*(1+B/100)^C">계산기로 불러오기 →</button></div><div class="sc-f" data-n="옴의 법칙·전력"><h4>옴의 법칙·전력</h4><div class="tx" data-tex="V=IR,\ P=VI=I^2R"></div><p>A = 전류 I, B = 저항 R → 전압 V.</p><button type="button" data-ex="A*B">계산기로 불러오기 →</button></div><div class="sc-f" data-n="운동에너지"><h4>운동에너지</h4><div class="tx" data-tex="E_k=\tfrac12 mv^2"></div><p>A = 질량(kg), B = 속력(m/s) → J.</p><button type="button" data-ex="1/2*A*B^2">계산기로 불러오기 →</button></div><div class="sc-f" data-n="호도법 ↔ 육십분법"><h4>호도법 ↔ 육십분법</h4><div class="tx" data-tex="\theta_{rad}=\theta^\circ\times\frac{\pi}{180}"></div><p>A = 도 → 라디안.</p><button type="button" data-ex="A*pi/180">계산기로 불러오기 →</button></div></div></aside></div><div class="sc-tools" id="tools"><div class="sc-ttabs" role="tablist"><button role="tab" aria-selected="true" data-t="eq">방정식 (2·3차)</button><button role="tab" aria-selected="false" data-t="sys">연립방정식</button><button role="tab" aria-selected="false" data-t="solve">f(x)=0 풀기</button><button role="tab" aria-selected="false" data-t="stat">통계</button><button role="tab" aria-selected="false" data-t="base">진법 변환</button></div><div class="sc-tp" id="scT-eq"><div class="sc-row"><select id="eqDeg"><option value="2">2차: ax²+bx+c=0</option><option value="3">3차: ax³+bx²+cx+d=0</option></select></div><div class="sc-row">a <input id="eqA" value="1"> b <input id="eqB" value="-3"> c <input id="eqC" value="2"> <span id="eqDw" hidden>d <input id="eqD" value="0"></span> <button type="button" class="sc-go" id="eqGo">풀기</button></div><div class="sc-out" id="eqOut"></div></div><div class="sc-tp" id="scT-sys" hidden><div class="sc-row"><select id="syN"><option value="2">2원 (x, y)</option><option value="3">3원 (x, y, z)</option></select><button type="button" class="sc-go" id="syGo">풀기</button></div><div id="syGrid"></div><div class="sc-out" id="syOut"></div></div><div class="sc-tp" id="scT-solve" hidden><div class="sc-row">f(x) = <input id="soF" style="width:260px" value="x^3-2x-5"> 시작값 <input id="soX0" value="2" style="width:70px"> <button type="button" class="sc-go" id="soGo">근 찾기</button></div><div class="sc-out" id="soOut"></div></div><div class="sc-tp" id="scT-stat" hidden><label for="stIn" style="font-weight:700;font-size:14px">자료 (쉼표·띄어쓰기·줄바꿈으로 구분)</label><textarea id="stIn">72 85 90 66 78 85 93</textarea><div class="sc-row"><button type="button" class="sc-go" id="stGo">계산</button></div><div class="sc-out" id="stOut"></div></div><div class="sc-tp" id="scT-base" hidden><div class="sc-row"><select id="bsFrom"><option value="10">10진수</option><option value="2">2진수</option><option value="8">8진수</option><option value="16">16진수</option></select><input id="bsIn" value="255" style="width:200px"><button type="button" class="sc-go" id="bsGo">변환</button></div><div class="sc-out" id="bsOut"></div></div></div></div><script src="https://cdn.jsdelivr.net/npm/mathjs@12.4.1/lib/browser/math.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script>
+(function(){'use strict';
+const $=id=>document.getElementById(id),W=$('sc'),IN=$('scIn');
+let ang='deg',shift=0,alpha=0,frac=0,sto=0,rcl=0,ans=0,preAns=0,mem=0,hist=[];
+const VARS=['A','B','C','D','E','F','X','Y','M'];let vars={};VARS.forEach(k=>vars[k]=0);
+try{const s=JSON.parse(localStorage.getItem('hl-sci')||'{}');if(s.v)Object.assign(vars,s.v);if(s.h)hist=s.h.slice(0,40);if(s.a)ang=s.a;if(s.ans!=null)ans=s.ans}catch(e){}
+function save(){try{localStorage.setItem('hl-sci',JSON.stringify({v:vars,h:hist.slice(0,40),a:ang,ans}))}catch(e){}}
+const M=math.create(math.all);
+const toR=x=>ang==='deg'?x*Math.PI/180:ang==='grad'?x*Math.PI/200:x, frR=x=>ang==='deg'?x*180/Math.PI:ang==='grad'?x*200/Math.PI:x;
+const clean=x=>Math.abs(x)<1e-14?0:x;
+M.import({sin:x=>clean(Math.sin(toR(x))),cos:x=>clean(Math.cos(toR(x))),tan:x=>{const r=toR(x);if(Math.abs(Math.cos(r))<1e-14)throw new Error('tan 값이 정의되지 않아요 (90° 등)');return clean(Math.tan(r))},
+ asin:x=>frR(Math.asin(x)),acos:x=>frR(Math.acos(x)),atan:x=>frR(Math.atan(x)),
+ ln:x=>Math.log(x),nPr:(n,r)=>M.permutations(n,r),nCr:(n,r)=>M.combinations(n,r)},{override:true});
+function prep(s){return s.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/∛/g,'cbrt')
+ .replace(/(\d|\))E(-?\d)/g,'$1e$2').replace(/(\d)E/g,'$1*10^').replace(/%/g,'/100')}
+function scope(){const o={Ans:ans,PreAns:preAns};VARS.forEach(k=>o[k]=+vars[k]||0);return o}
+function fmt(v){if(typeof v==='number'){if(!isFinite(v))throw new Error('계산할 수 없어요 (0으로 나누기 등)');if(v!==0&&(Math.abs(v)>=1e12||Math.abs(v)<1e-9)){return v.toExponential(9).replace(/\.?0+e/,'e').replace('e+','×10^').replace('e','×10^')}return String(+v.toPrecision(12))}
+ if(v&&v.isComplex)return M.format(v,{precision:10}).replace(/\*/g,'');return M.format(v,{precision:12})}
+function fracOf(v){if(typeof v!=='number'||!isFinite(v)||Number.isInteger(v))return '';try{const f=M.fraction(v);if(f.d>1&&f.d<=100000&&Math.abs(f.s*f.n/f.d-v)<1e-12){const n=f.s*f.n,d=f.d,w=Math.trunc(n/d),r=Math.abs(n%d);return n+'/'+d+(Math.abs(n)>d?'  (대분수 '+w+' '+r+'/'+d+')':'')}}catch(e){}return ''}
+function tex(s){if(!window.katex){$('scTex').textContent='';return}try{const t=M.parse(prep(s)).toTex({parenthesis:'auto',implicit:'hide'}).replace(/\\mathrm\{log10\}/g,'\\log').replace(/\\mathrm\{ln\}/g,'\\ln');katex.render(t,$('scTex'),{throwOnError:false,displayMode:true})}catch(e){$('scTex').textContent=''}}
+let last=null;
+function preview(){const s=IN.value.trim();tex(s);if(!s){$('scRes').textContent=fmt(ans);$('scRes').className='sc-res';$('scAlt').textContent='';return}
+ try{const v=M.evaluate(prep(s),scope());last=v;$('scRes').className='sc-res';$('scRes').textContent=(frac&&fracOf(v)?fracOf(v).split('  ')[0]:fmt(v));const f=fracOf(v);$('scAlt').textContent=frac?(typeof v==='number'?'소수 '+fmt(v):''):(f?'분수 '+f:'')}
+ catch(e){last=null;$('scRes').className='sc-res err';$('scRes').textContent='… 수식을 이어서 입력하세요';$('scAlt').textContent=''}}
+function equals(){const s=IN.value.trim();if(!s)return;try{const v=M.evaluate(prep(s),scope());if(typeof v==='number'&&!isFinite(v))throw new Error('계산할 수 없어요 (0으로 나누기 등)');preAns=ans;ans=typeof v==='number'?v:(v&&v.isComplex?v:Number(v));
+ hist.unshift({e:s,r:fmt(v)});hist=hist.slice(0,40);save();drawHist();$('scRes').className='sc-res';$('scRes').textContent=frac&&fracOf(v)?fracOf(v).split('  ')[0]:fmt(v);$('scAlt').textContent=(fracOf(v)?'분수 '+fracOf(v)+' · ':'')+'= Ans';justEq=1}
+ catch(e){$('scRes').className='sc-res err';$('scRes').textContent='오류: '+(e.message||'').replace(/Undefined symbol (\w+)/,'알 수 없는 기호 $1').replace(/Unexpected.*|Parenthesis.*/,'괄호나 수식을 확인하세요').slice(0,60)}}
+let justEq=0;
+function ins(t){if(justEq&&/^[0-9.(a-zA-Z√∛]/.test(t)&&!/^Ans/.test(t)){IN.value=''}else if(justEq&&/^[+\-×÷^!%−,)]/.test(t)&&!IN.value){IN.value='Ans'}justEq=0;
+ const a=IN.selectionStart??IN.value.length,b=IN.selectionEnd??a;IN.value=IN.value.slice(0,a)+t+IN.value.slice(b);const p=a+t.length;IN.setSelectionRange(p,p);preview()}
+function setMods(){W.classList.toggle('shift',!!shift);W.classList.toggle('alpha',!!alpha||!!sto||!!rcl);$('scSt').innerHTML=(shift?'<b>S</b> ':'')+(alpha?'<i>A</i> ':'')+(sto?'<i>STO→</i> ':'')+(rcl?'<i>RCL→</i> ':'')+ang.toUpperCase()+(frac?' · FRAC':'')}
+function press(btn){const v=btn.dataset.v,s=btn.dataset.s,a=btn.dataset.a;
+ if((sto||rcl)&&a&&VARS.includes(a)){if(sto){vars[a]=typeof ans==='number'?ans:0;save();drawVars();$('scAlt').textContent=fmt(ans)+' → '+a+' 저장'}else ins(a);sto=rcl=0;setMods();return}
+ if(alpha&&a){alpha=0;setMods();ins(a);return}
+ if(shift&&s){shift=0;setMods();if(s[0]==='#')return act(s);if(s==='PreAns')return ins('PreAns');return ins(s)}
+ shift=0;alpha=0;setMods();if(v[0]==='#')return act(v);ins(v)}
+function act(c){switch(c){case'#shift':shift=!shift;alpha=0;break;case'#alpha':alpha=!alpha;shift=0;break;
+ case'#left':{const p=Math.max(0,(IN.selectionStart||0)-1);IN.setSelectionRange(p,p);IN.focus();break}case'#right':{const p=Math.min(IN.value.length,(IN.selectionStart||0)+1);IN.setSelectionRange(p,p);IN.focus();break}
+ case'#mode':{const o=['deg','rad','grad'];setAng(o[(o.indexOf(ang)+1)%3]);break}case'#sd':frac=!frac;$('scFrac').classList.toggle('on',!!frac);preview();break;
+ case'#hist':tab('h');document.querySelector('.sc-side').scrollIntoView({behavior:'smooth',block:'nearest'});break;
+ case'#mixed':ins('/');break;case'#del':{const a=IN.selectionStart??IN.value.length,b=IN.selectionEnd??a;if(a!==b){IN.value=IN.value.slice(0,a)+IN.value.slice(b);IN.setSelectionRange(a,a)}else if(a>0){const m=IN.value.slice(0,a).match(/(sqrt|cbrt|nthRoot|log10|log|ln|sinh|cosh|asin|acos|atan|sin|cos|tan|abs|gcd|lcm|nPr|nCr|round)\($|PreAns$|Ans$|pi$/);const k=m?m[0].length:1;IN.value=IN.value.slice(0,a-k)+IN.value.slice(a);IN.setSelectionRange(a-k,a-k)}preview();break}
+ case'#ac':IN.value='';justEq=0;preview();break;case'#eq':equals();break;case'#sto':sto=1;rcl=0;break;case'#rcl':rcl=1;sto=0;break;
+ case'#mplus':case'#mminus':{if(IN.value.trim())equals();if(typeof ans==='number'){vars.M=(+vars.M||0)+(c==='#mplus'?ans:-ans);save();drawVars();$('scAlt').textContent='M = '+fmt(vars.M)}break}}
+ setMods()}
+document.querySelectorAll('.sc-k').forEach(b=>b.addEventListener('click',()=>press(b)));
+function setAng(a){ang=a;document.querySelectorAll('[data-ang]').forEach(x=>x.classList.toggle('on',x.dataset.ang===a));save();setMods();preview()}
+document.querySelectorAll('[data-ang]').forEach(b=>b.addEventListener('click',()=>setAng(b.dataset.ang)));
+$('scFrac').addEventListener('click',()=>act('#sd'));
+IN.addEventListener('input',()=>{justEq=0;preview()});
+IN.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();equals()}else if(e.key==='Escape'){IN.value='';preview()}});
+function drawHist(){const u=$('scHist');if(!hist.length)return;u.innerHTML=hist.map((h,i)=>'<li data-i="'+i+'">'+h.e.replace(/</g,'&lt;')+'<b>= '+h.r+'</b></li>').join('');u.querySelectorAll('li').forEach(li=>li.addEventListener('click',()=>{IN.value=hist[+li.dataset.i].e;justEq=0;preview();IN.focus()}))}
+function drawVars(){$('scVars').innerHTML=VARS.map(k=>'<label for="v'+k+'">'+k+' =</label><input id="v'+k+'" value="'+(+vars[k]||0)+'" inputmode="decimal"><button type="button" data-ins="'+k+'">넣기</button>').join('')+'<label>Ans</label><input value="'+fmt(ans)+'" readonly><span></span>';
+ VARS.forEach(k=>$('v'+k).addEventListener('input',e=>{const x=Number(e.target.value);if(!isNaN(x)){vars[k]=x;save();preview()}}));$('scVars').querySelectorAll('[data-ins]').forEach(b=>b.addEventListener('click',()=>ins(b.dataset.ins)))}
+function tab(p){document.querySelectorAll('.sc-tabs [role=tab]').forEach(t=>t.setAttribute('aria-selected',t.dataset.p===p));['h','v','f'].forEach(x=>$('scP-'+x).hidden=x!==p);if(p==='v')drawVars();if(p==='f')texForms()}
+document.querySelectorAll('.sc-tabs [role=tab]').forEach(t=>t.addEventListener('click',()=>tab(t.dataset.p)));
+let fDone=0;function texForms(){if(fDone||!window.katex)return;fDone=1;document.querySelectorAll('.sc-f .tx').forEach(d=>{try{katex.render(d.dataset.tex,d,{throwOnError:false,displayMode:true})}catch(e){}})}
+document.querySelectorAll('.sc-f button').forEach(b=>b.addEventListener('click',()=>{IN.value=b.dataset.ex;justEq=0;preview();IN.focus();$('sc').scrollIntoView({behavior:'smooth',block:'start'})}));
+$('scFq').addEventListener('input',e=>{const q=e.target.value.trim();document.querySelectorAll('.sc-f').forEach(f=>f.hidden=q&&!f.textContent.includes(q)&&!f.dataset.n.includes(q))});
+document.addEventListener('keydown',e=>{if(document.activeElement===IN||/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;const r=$('sc').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+ if(/^[0-9.+\-*/^()!%,]$/.test(e.key)){e.preventDefault();ins(e.key==='*'?'×':e.key==='/'?'÷':e.key)}else if(e.key==='Enter'){e.preventDefault();equals()}else if(e.key==='Backspace'){e.preventDefault();act('#del')}else if(e.key==='Escape'){act('#ac')}});
+// 도구
+document.querySelectorAll('.sc-ttabs [role=tab]').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.sc-ttabs [role=tab]').forEach(x=>x.setAttribute('aria-selected',x===t));['eq','sys','solve','stat','base'].forEach(k=>$('scT-'+k).hidden=k!==t.dataset.t)}));
+const num=id=>{const v=M.evaluate(prep($(id).value||'0'),scope());return typeof v==='number'?v:Number(v)};
+const tb=rows=>'<table>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('')+'</table>';
+const cf=z=>{if(typeof z==='number')return fmt(z)+(fracOf(z)?' <small style="color:#5B6B82;font-weight:400">('+fracOf(z).split('  ')[0]+')</small>':'');const re=+z.re.toPrecision(10),im=+z.im.toPrecision(10);if(Math.abs(im)<1e-12)return fmt(re);return fmt(re)+(im<0?' − ':' + ')+fmt(Math.abs(im))+'i'};
+$('eqDeg').addEventListener('change',e=>{$('eqDw').hidden=e.target.value!=='3';$('eqA').value='1';$('eqB').value=e.target.value==='3'?'-6':'-3';$('eqC').value=e.target.value==='3'?'11':'2';$('eqD').value='-6';$('eqGo').click()});
+$('eqGo').addEventListener('click',()=>{try{const a=num('eqA'),b=num('eqB'),c=num('eqC');if(!a)throw new Error('a는 0이 아니어야 해요');let rows=[];
+ if($('eqDeg').value==='2'){const D=b*b-4*a*c;rows.push(['판별식 D = b² − 4ac',fmt(D)+(D>0?' (서로 다른 두 실근)':D===0?' (중근)':' (서로 다른 두 허근)')]);
+  if(D>=0){const s=Math.sqrt(D);rows.push(['x₁ = (−b + √D) / 2a',cf((-b+s)/(2*a))],['x₂ = (−b − √D) / 2a',cf((-b-s)/(2*a))])}else{const re=-b/(2*a),im=Math.sqrt(-D)/(2*a);rows.push(['x₁',fmt(re)+' + '+fmt(Math.abs(im))+'i'],['x₂',fmt(re)+' − '+fmt(Math.abs(im))+'i'])}
+  rows.push(['두 근의 합 −b/a',cf(-b/a)],['두 근의 곱 c/a',cf(c/a)],['꼭짓점 (−b/2a, …)','('+fmt(-b/(2*a))+', '+fmt(c-b*b/(4*a))+')'])}
+ else{const d=num('eqD');const r=M.polynomialRoot(d,c,b,a);r.forEach((z,i)=>rows.push(['x'+(i+1),cf(z)]))}
+ $('eqOut').innerHTML=tb(rows)}catch(e){$('eqOut').textContent=e.message}});
+function syGrid(){const n=+$('syN').value,V=['x','y','z'];const def=n===2?[[2,1,5],[1,-1,1]]:[[1,1,1,6],[2,-1,1,3],[1,2,-1,2]];let h='';for(let i=0;i<n;i++){h+='<div class="sc-row">';for(let j=0;j<n;j++)h+='<input id="sy'+i+j+'" value="'+def[i][j]+'" style="width:64px"> '+V[j]+(j<n-1?' +':' =');h+=' <input id="sy'+i+'r" value="'+def[i][n]+'" style="width:70px"></div>'}$('syGrid').innerHTML=h}
+$('syN').addEventListener('change',()=>{syGrid();$('syGo').click()});syGrid();
+$('syGo').addEventListener('click',()=>{try{const n=+$('syN').value,A=[],B=[];for(let i=0;i<n;i++){A.push([]);for(let j=0;j<n;j++)A[i].push(num('sy'+i+j));B.push([num('sy'+i+'r')])}
+ const det=M.det(A);if(Math.abs(det)<1e-12){$('syOut').innerHTML='계수 행렬식이 0이라 해가 하나로 정해지지 않아요 (해가 없거나 무수히 많아요).';return}
+ const x=M.lusolve(A,B);$('syOut').innerHTML=tb([['행렬식 det',fmt(det)]].concat(x.map((r,i)=>[['x','y','z'][i],cf(+r[0])])))}catch(e){$('syOut').textContent=e.message}});
+$('soGo').addEventListener('click',()=>{try{const f=M.compile(prep($('soF').value));const F=x=>{const o=scope();o.x=x;return f.evaluate(o)};let x=num('soX0'),ok=0;
+ for(let i=0;i<100;i++){const y=F(x),h=1e-7*(Math.abs(x)+1),d=(F(x+h)-F(x-h))/(2*h);if(!isFinite(y)||!isFinite(d)||d===0)break;const nx=x-y/d;if(Math.abs(nx-x)<1e-13*(Math.abs(x)+1)){x=nx;ok=1;break}x=nx}
+ $('soOut').innerHTML=ok?tb([['x',cf(x)],['f(x) 확인',fmt(F(x))]]):'근을 찾지 못했어요. 시작값을 바꿔 보세요.'}catch(e){$('soOut').textContent='수식을 확인하세요 (예: x^2-2)'}});
+$('stGo').addEventListener('click',()=>{const d=$('stIn').value.split(/[\s,;]+/).filter(Boolean).map(Number).filter(x=>!isNaN(x));if(!d.length){$('stOut').textContent='숫자를 넣어 주세요';return}
+ const n=d.length,s=d.reduce((a,b)=>a+b,0),m=s/n,ss=d.reduce((a,b)=>a+(b-m)**2,0),srt=[...d].sort((a,b)=>a-b),med=n%2?srt[(n-1)/2]:(srt[n/2-1]+srt[n/2])/2;
+ const cnt={};d.forEach(x=>cnt[x]=(cnt[x]||0)+1);const mx=Math.max(...Object.values(cnt)),mode=mx>1?Object.keys(cnt).filter(k=>cnt[k]===mx).join(', '):'없음';
+ $('stOut').innerHTML=tb([['개수 n',n],['합계 Σx',fmt(s)],['평균 x̄',fmt(m)],['중앙값',fmt(med)],['최빈값',mode],['모분산 σ²',fmt(ss/n)],['모표준편차 σx',fmt(Math.sqrt(ss/n))],['표본분산 s²',n>1?fmt(ss/(n-1)):'–'],['표본표준편차 sx',n>1?fmt(Math.sqrt(ss/(n-1))):'–'],['최솟값 · 최댓값',fmt(srt[0])+' · '+fmt(srt[n-1])],['제곱합 Σx²',fmt(d.reduce((a,b)=>a+b*b,0))]])});
+$('bsGo').addEventListener('click',()=>{try{const b=+$('bsFrom').value,t=$('bsIn').value.trim().replace(/^0[xbo]/i,'').toLowerCase();if(!t)throw 0;const neg=t[0]==='-',body=neg?t.slice(1):t;const dig='0123456789abcdef'.slice(0,b);if(![...body].every(c=>dig.includes(c)))throw new Error(b+'진수에 쓸 수 없는 글자가 있어요');
+ let v=0n;for(const c of body)v=v*BigInt(b)+BigInt(dig.indexOf(c));if(neg)v=-v;const g=(x,r)=>(x<0n?'-':'')+(x<0n?-x:x).toString(r).toUpperCase();
+ $('bsOut').innerHTML=tb([['2진수 (BIN)',g(v,2)],['8진수 (OCT)',g(v,8)],['10진수 (DEC)',g(v,10)],['16진수 (HEX)',g(v,16)]])}catch(e){$('bsOut').textContent=e&&e.message?e.message:'수를 넣어 주세요'}});
+setAng(ang);drawHist();preview();$('eqGo').click();$('syGo').click();$('stGo').click();$('bsGo').click();$('soGo').click();
+window.addEventListener('load',()=>{preview();if(!$('scP-f').hidden)texForms()});
+})();
+</script><section class="card sc-help"><div class="sc-by"><span>작성 <b>홍라이프 계산기</b></span><span>확인 <b>2026년 12월 4일</b></span><span>계산 엔진 <b>math.js</b> · 수식 표시 <b>KaTeX</b></span></div>
+<p><b>한 줄 요약:</b> 이 <b>온라인 공학용 계산기</b>는 카시오 fx-991·fx-570과 비슷한 자판에, 입력한 수식이 교과서처럼 그대로 보여요. 분수·로그·삼각함수·순열조합은 자판으로, 2·3차 방정식·연립방정식·f(x)=0·통계·진법 변환은 아래 탭으로 바로 풀 수 있어요. 오른쪽에서 계산 기록, 변수(A~F, X, Y, M), 공식 16개를 불러 써요.</p>
+<h2 id="feat">온라인 공학계산기로 할 수 있는 것</h2>
+<div class="scroll"><table><thead><tr><th>기능</th><th>입력 예</th><th>결과</th></tr></thead><tbody>
+<tr><td>삼각함수 (도)</td><td><code>sin(30)+cos(60)</code></td><td>1</td></tr>
+<tr><td>역삼각함수</td><td>SHIFT → sin⁻¹ <code>asin(0.5)</code></td><td>30</td></tr>
+<tr><td>상용로그 · 자연로그</td><td><code>log10(1000)</code>, <code>ln(e^2)</code></td><td>3, 2</td></tr>
+<tr><td>밑이 있는 로그</td><td><code>log(8, 2)</code></td><td>3</td></tr>
+<tr><td>제곱근 · 세제곱근 · n제곱근</td><td><code>√(144)</code>, <code>cbrt(27)</code>, <code>nthRoot(32,5)</code></td><td>12, 3, 2</td></tr>
+<tr><td>분수 계산</td><td><code>1/3+1/4</code></td><td>0.583333333333 (분수 7/12)</td></tr>
+<tr><td>지수 표기</td><td><code>6.02E23×2</code></td><td>1.204×10^24</td></tr>
+<tr><td>팩토리얼 · 순열 · 조합</td><td><code>5!</code>, <code>nPr(10,3)</code>, <code>nCr(10,3)</code></td><td>120, 720, 120</td></tr>
+<tr><td>최대공약수 · 최소공배수</td><td><code>gcd(84,126)</code>, <code>lcm(4,6)</code></td><td>42, 12</td></tr>
+<tr><td>퍼센트</td><td><code>250×15%</code></td><td>37.5</td></tr>
+<tr><td>2차 방정식</td><td>방정식 탭: x² − 3x + 2 = 0</td><td>x = 2, 1</td></tr>
+<tr><td>연립방정식</td><td>2x + y = 5, x − y = 1</td><td>x = 2, y = 1</td></tr>
+</tbody></table></div>
+<h2 id="keys">자판 사용법 (카시오 계산기와 같은 방식)</h2>
+<div class="scroll"><table><thead><tr><th>키</th><th>하는 일</th></tr></thead><tbody>
+<tr><td><b>SHIFT</b> (노란색)</td><td>버튼 위의 노란 글씨 기능을 써요. 예: SHIFT → sin = sin⁻¹, SHIFT → log = 10ˣ, SHIFT → ÷ = nCr</td></tr>
+<tr><td><b>ALPHA</b> (분홍색)</td><td>분홍 글씨의 변수 A~F, X, Y, M을 입력해요.</td></tr>
+<tr><td><b>STO / RCL</b></td><td>STO 다음 변수 버튼을 누르면 바로 앞 결과(Ans)를 저장하고, RCL 다음 변수 버튼은 그 변수를 넣어요.</td></tr>
+<tr><td><b>Ans · PreAns</b></td><td>Ans는 바로 앞 결과, PreAns는 그 전 결과예요. 결과가 나온 뒤 + − × ÷를 누르면 Ans가 자동으로 앞에 붙어요.</td></tr>
+<tr><td><b>S⇔D</b></td><td>결과를 분수 ↔ 소수로 바꿔 보여 줘요.</td></tr>
+<tr><td><b>MODE</b></td><td>각도 단위를 DEG → RAD → GRA 순서로 바꿔요.</td></tr>
+<tr><td><b>M+ / M−</b></td><td>결과를 메모리 M에 더하거나 빼요 (영수증 합계처럼 누적할 때).</td></tr>
+<tr><td><b>×10ˣ</b></td><td>지수 표기 E를 넣어요. 3E8 = 3 × 10⁸.</td></tr>
+<tr><td><b>DEL / AC</b></td><td>DEL은 한 칸(함수는 통째로) 지우고, AC는 수식을 모두 지워요.</td></tr>
+</tbody></table></div>
+<p>키보드도 그대로 돼요. 숫자·+ − * / ^ ( )를 치고 <code>Enter</code>는 =, <code>Backspace</code>는 DEL, <code>Esc</code>는 AC예요.</p>
+<h2 id="angle">각도 모드 DEG · RAD · GRA</h2>
+<div class="scroll"><table><thead><tr><th>모드</th><th>한 바퀴</th><th>sin(30)</th><th>언제 쓰나</th></tr></thead><tbody>
+<tr><td>DEG (도)</td><td>360°</td><td>0.5</td><td>중·고등 수학, 측량, 일상 각도</td></tr>
+<tr><td>RAD (라디안)</td><td>2π</td><td>−0.988031624093</td><td>미적분, 물리, 공학 계산</td></tr>
+<tr><td>GRA (그레이드)</td><td>400grad</td><td>0.453990499740</td><td>일부 측량 분야</td></tr>
+</tbody></table></div>
+<p>sin·cos 결과가 이상하면 거의 항상 각도 모드 문제예요. 라디안으로 넣고 싶은데 DEG 모드라면 <code>sin(pi/6)</code>처럼 써도 RAD로 바꿔야 0.5가 나와요.</p>
+<h2 id="order">계산 순서 — 틀리기 쉬운 것</h2>
+<ul><li><code>-3^2 = -9</code> : 거듭제곱이 부호보다 먼저예요. 9를 원하면 <code>(-3)^2</code>.</li>
+<li><code>2^3^2 = 512</code> : 거듭제곱은 오른쪽부터 (2^9).</li>
+<li><code>6/2(1+2) = 9</code> : 곱셈과 나눗셈은 왼쪽부터 차례로. 분모 전체를 원하면 <code>6/(2(1+2))</code>.</li>
+<li><code>2π</code>, <code>3(4+1)</code> : 곱하기 기호를 빼도 곱셈으로 계산해요.</li></ul>
+<h2 id="eqhow">방정식·연립방정식·통계 탭 쓰는 법</h2>
+<ul><li><b>방정식 (2·3차)</b>: 계수만 넣으면 판별식, 두 근, 근의 합·곱, 꼭짓점까지 보여 줘요. 3차는 실근과 허근을 모두 구해요. 예: x³ − 6x² + 11x − 6 = 0 → 1, 2, 3.</li>
+<li><b>연립방정식</b>: 2원·3원 1차 연립방정식을 행렬로 풀어요. 예: x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 → x = 1, y = 2, z = 3.</li>
+<li><b>f(x)=0 풀기</b>: 카시오의 SOLVE처럼 시작값 근처의 근을 뉴턴법으로 찾아요. 예: x³ − 2x − 5 = 0 → x ≈ 2.0945514815.</li>
+<li><b>통계</b>: 점수를 붙여 넣으면 평균, 중앙값, 최빈값, 모·표본 표준편차(σx, sx)를 한 번에 보여 줘요.</li>
+<li><b>진법 변환</b>: 2·8·10·16진수를 서로 바꿔요. 아주 큰 수도 정확하게 바꿔요. 예: 255 → 11111111(2) → FF(16).</li></ul>
+<h2 id="exam">시험장 계산기 안내</h2>
+<p>기사·산업기사·기능사 같은 국가기술자격 시험장에서는 휴대폰과 온라인 계산기를 쓸 수 없고, 큐넷(Q-net)이 공지한 허용 기종의 실물 공학용 계산기만 가져갈 수 있어요. 시험 전에는 큐넷 공지에서 내 계산기 기종을 꼭 확인하세요. 이 온라인 공학용 계산기는 같은 순서로 눌러 풀이를 연습하고 답을 확인하는 데 쓰면 좋아요.</p>
+<h2 id="faq">자주 묻는 질문</h2><details class="faq"><summary>온라인 공학용 계산기는 무료인가요?</summary><div>네, 무료예요. 회원가입이나 설치 없이 브라우저에서 바로 쓰고, 계산은 모두 내 기기 안에서 해요. 입력한 수식은 서버로 보내지 않아요.</div></details><details class="faq"><summary>휴대폰에서도 쓸 수 있나요?</summary><div>네. 휴대폰·태블릿·PC 어디서나 같은 자판이 나와요. 휴대폰에서는 계산기가 위에, 기록·변수·공식집이 아래에 보여요. 홈 화면에 추가해 두면 앱처럼 쓸 수 있어요.</div></details><details class="faq"><summary>sin 30이 0.5가 아니라 이상한 값이 나와요.</summary><div>각도 단위를 확인하세요. DEG(도)에서는 sin(30) = 0.5지만, RAD(라디안)에서는 30라디안으로 계산해 -0.988…이 나와요. 계산기 위쪽 DEG·RAD·GRA 버튼으로 바꿀 수 있어요.</div></details><details class="faq"><summary>분수는 어떻게 입력하고, 결과를 분수로 보려면요?</summary><div>3/4처럼 나눗셈으로 입력하거나 분수 버튼(▭/▭)을 쓰면 돼요. 결과 아래에 분수가 함께 나오고, S⇔D 버튼을 누르면 큰 결과가 분수와 소수로 바뀌어요. 예: 1/3 + 1/4 = 7/12.</div></details><details class="faq"><summary>log와 ln은 무엇이 다른가요?</summary><div>log는 밑이 10인 상용로그, ln은 밑이 e(약 2.71828)인 자연로그예요. log(100) = 2, ln(e) = 1이에요. 다른 밑은 log(8, 2) = 3처럼 쉼표 뒤에 밑을 넣어요.</div></details><details class="faq"><summary>10의 거듭제곱(지수 표기)은 어떻게 입력하나요?</summary><div>×10ˣ 버튼을 쓰거나 6.02E23처럼 E를 넣으면 돼요. 6.02E23 = 6.02 × 10²³이에요. 결과가 아주 크거나 작으면 자동으로 지수 표기로 보여 줘요.</div></details><details class="faq"><summary>-3^2는 왜 9가 아니라 -9인가요?</summary><div>거듭제곱(^)이 부호(−)보다 먼저 계산되기 때문이에요. -3^2 = -(3^2) = -9이고, (-3)의 제곱을 원하면 (-3)^2처럼 괄호를 써야 9가 나와요. 카시오 계산기도 같은 규칙을 따라요.</div></details><details class="faq"><summary>nCr과 nPr은 어떻게 계산하나요?</summary><div>SHIFT를 누른 뒤 ÷(nCr) 또는 ×(nPr)를 누르면 nCr( 이 들어가요. nCr(10,3) = 120, nPr(10,3) = 720처럼 쉼표로 두 수를 넣어요.</div></details><details class="faq"><summary>2차·3차 방정식은 어떻게 푸나요?</summary><div>아래 '방정식' 탭에서 계수 a, b, c(3차는 d까지)를 넣으면 근을 바로 보여 줘요. 허근(복소수 근)도 a ± bi 꼴로 나와요. 근의 공식 풀이 과정도 함께 보여 줘요.</div></details><details class="faq"><summary>연립방정식도 풀 수 있나요?</summary><div>네. '연립방정식' 탭에서 2원(x, y) 또는 3원(x, y, z) 1차 연립방정식의 계수를 넣으면 해를 구해요. 해가 없거나 무수히 많으면 그렇게 알려 줘요.</div></details><details class="faq"><summary>표준편차는 표본(n−1)과 모집단(n) 중 무엇인가요?</summary><div>둘 다 보여 줘요. 카시오에서 σx는 모집단(n으로 나눔), sx는 표본(n−1로 나눔) 표준편차예요. 시험 문제에서 '표본'이라고 하면 sx를 쓰세요.</div></details><details class="faq"><summary>변수(A, B, X …)는 어떻게 쓰나요?</summary><div>오른쪽 '변수' 탭에 값을 넣거나, 계산한 뒤 STO를 누르고 변수를 고르면 저장돼요. 그 다음 수식에 A, B처럼 쓰면 저장한 값으로 계산해요. 바로 앞 결과는 Ans로 불러와요.</div></details><details class="faq"><summary>기사·기능사 시험장에서 이 계산기를 써도 되나요?</summary><div>아니요. 국가기술자격 시험장에서는 휴대폰과 온라인 계산기를 쓸 수 없고, 큐넷(Q-net)이 공지한 허용 기종의 실물 공학용 계산기만 가져갈 수 있어요. 이 계산기는 공부할 때 풀이를 확인하는 용도로 쓰세요.</div></details>
+<p class="note">출처·참고 (2026년 12월 4일 확인): <a href="https://support.casio.com/ko/manual/004/fx-570_991EX_KO.pdf" rel="nofollow">카시오 fx-570·991EX 한국어 설명서</a> · <a href="https://www.q-net.or.kr/" rel="nofollow">큐넷(Q-net) 국가기술자격 안내</a> · 계산 엔진 <a href="https://mathjs.org/" rel="nofollow">math.js</a>, 수식 표시 <a href="https://katex.org/" rel="nofollow">KaTeX</a>. 결과는 참고용이며, 아주 큰 수나 아주 작은 수는 반올림 오차가 생길 수 있어요.</p>
+<h3>함께 쓰면 좋은 계산기</h3><ul><li><a href="fraction.html">분수 계산기</a> — 대분수·통분 풀이</li><li><a href="root-power.html">제곱근·지수 계산기</a></li><li><a href="percent.html">퍼센트 계산기</a></li></ul>
+</section><nav class="calc-index" id="calc-index" aria-label="전체 계산기"><h2>전체 계산기</h2><div class="ci-grid"><div><b>주식·ETF</b><ul><li><a href="stock-value.html">주가 적정가치 분석</a></li><li><a href="sell.html">매도 세금</a></li><li><a href="us.html">미국주식·ETF</a></li><li><a href="div.html">배당금</a></li><li><a href="avg.html">물타기 평단</a></li><li><a href="risk.html">손절·비중</a></li><li><a href="gold.html">금 투자</a></li><li><a href="ipo.html">공모주 청약</a></li></ul></div><div><b>저축·연금</b><ul><li><a href="int.html">예·적금 이자</a></li><li><a href="grow.html">적립식 복리</a></li><li><a href="pen.html">연금저축 세액공제</a></li><li><a href="fire.html">은퇴 자금</a></li><li><a href="fin.html">금융소득 2천만</a></li><li><a href="nhis.html">건보료 피부양자</a></li><li><a href="yet.html">연말정산 환급</a></li><li><a href="nps.html">국민연금 조기·연기</a></li><li><a href="sev.html">퇴직금 세금</a></li><li><a href="eitc.html">근로·자녀장려금</a></li><li><a href="youth-savings.html">청년 정부 적금</a></li></ul></div><div><b>부동산·대출</b><ul><li><a href="buy.html">집 살 때 비용</a></li><li><a href="dsr.html">대출 한도 (DSR·DTI)</a></li><li><a href="score.html">청약 가점</a></li><li><a href="safe.html">전세 안전도</a></li><li><a href="rent.html">전세·월세·매수</a></li><li><a href="refi.html">대출 갈아타기</a></li><li><a href="ptax.html">재산세·종부세</a></li><li><a href="gift.html">증여세</a></li><li><a href="yield.html">임대 수익률</a></li><li><a href="auc.html">부동산 경매</a></li><li><a href="dist.html">경매 배당표</a></li></ul></div><div><b>세금</b><ul><li><a href="tax/">세금 계산기 모음</a></li><li><a href="tax/vat.html">부가가치세</a></li><li><a href="tax/income.html">종합소득세</a></li><li><a href="tax/freelancer.html">프리랜서 3.3%</a></li><li><a href="tax/transfer.html">부동산 양도소득세</a></li><li><a href="tax/inherit.html">상속세</a></li><li><a href="tax/corp.html">법인세 (2026)</a></li><li><a href="tax/loan.html">가족 간 대여</a></li></ul></div><div><b>직장인</b><ul><li><a href="salary-net.html">연봉 실수령액</a></li><li><a href="leave.html">2027 연차 꿀조합</a></li><li><a href="salary-rank.html">연봉 상위 몇 %</a></li><li><a href="side-tax.html">N잡·부업 세금</a></li><li><a href="gw-pay.html">2027 공무원 실수령액</a></li><li><a href="gw-overtime.html">공무원 초과근무수당</a></li><li><a href="gw-pension.html">공무원연금</a></li><li><a href="wage.html">주휴수당·알바 월급</a></li><li><a href="unemp.html">실업급여</a></li><li><a href="sev.html">퇴직금 세금</a></li></ul></div><div><b>출산·육아</b><ul><li><a href="due-date.html">출산 예정일</a></li><li><a href="parental.html">육아휴직·출산휴가 급여</a></li><li><a href="yearend/birth-adoption.html">출산·입양 세액공제</a></li><li><a href="yearend/child-tax-credit.html">자녀세액공제</a></li><li><a href="eitc.html">근로·자녀장려금</a></li><li><a href="guide/parental-leave-pay.html">육아휴직 급여 가이드</a></li></ul></div><div><b>자동차</b><ul><li><a href="car-cost.html">자동차 유지비</a></li><li><a href="car-commute.html">출퇴근 비용</a></li><li><a href="car-tax.html">자동차세</a></li><li><a href="car-buy.html">취등록세</a></li><li><a href="car-parts.html">소모품 교체비</a></li><li><a href="car-ev.html">전기차 vs 휘발유</a></li></ul></div><div><b>건강·운세</b><ul><li><a href="calorie.html">칼로리 계산기</a></li><li><a href="health.html">건강나이·예상수명</a></li><li><a href="life-left.html">인생 남은 시간</a></li><li><a href="saju.html">사주팔자 풀이</a></li><li><a href="mbti.html">MBTI 궁합</a></li><li><a href="mbti-test.html">성격유형 검사 120문항</a></li><li><a href="iq-test.html">IQ 테스트 120문항</a></li><li><a href="fortune-2027.html">2027 신년운세</a></li></ul></div><div><b>수학</b><ul><li><a href="fraction.html">분수 계산기</a></li><li><a href="sci-calc.html" aria-current="page">공학용 계산기</a></li><li><a href="root-power.html">제곱근·지수</a></li><li><a href="percent.html">백분율 계산기</a></li></ul></div><div><b>도구</b><ul><li><a href="exam.html">자격증 시험일정 달력</a></li><li><a href="travel.html">여행경비 계산기</a></li><li><a href="elec.html">전기요금 계산기</a></li><li><a href="date.html">날짜 계산기 (D-day·만 나이·전역일)</a></li><li><a href="clock.html">초시계·서버시간</a></li><li><a href="/ko/shorts/">쇼츠 메이커 (영문)</a></li><li><a href="/ko/budget/">가계부</a></li><li><a href="suneung.html">수능 D-day 시간표</a></li><li><a href="age-table.html">나이표·띠</a></li><li><a href="pyeong.html">평당가 계산기</a></li><li><a href="char-count.html">원고지 매수 계산기</a></li><li><a href="percent.html">퍼센트 계산기</a></li><li><a href="couple-dday.html">커플 기념일 계산기</a></li></ul></div><div><b>한눈에 보기</b><ul><li><a href="/ko/salary/">연봉별 실수령액표</a></li><li><a href="/ko/hourly/">시급별 월급표</a></li><li><a href="/ko/loan-int/">대출 금액별 이자</a></li><li><a href="/ko/py/">평수별 평당가·총액</a></li><li><a href="/ko/born/">출생연도별 연금·정년 나이</a></li><li><a href="/ko/guide/">계산 방법 가이드</a></li></ul></div></div></nav>
+
+<footer class="site">
+  <div><a href="/ko/">홍라이프 계산기</a> · <a href="about.html">사이트 소개</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="about.html#contact">문의</a></div>
+  <div>계산은 모두 브라우저 안에서 이뤄지고 입력값은 서버로 보내지 않아요. 결과는 참고용이에요.</div>
+<div class="hl-trust" style="margin-top:6px;font-size:13px"><a href="/ko/about-site.html">사이트 소개</a> · <a href="/ko/editorial-policy.html">편집 원칙</a> · <a href="/ko/report-error.html">오류 신고</a></div><div class="hl-xs" style="margin-top:6px;font-size:13px">엑셀 양식·PDF 변환·입시(정시·미대) 도구는 <a href="https://honglife.co.kr/">홍라이프 도구</a>에서 무료로 써 보세요.</div></footer>
+</div>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var used=false;function track(tab){if(used)return;used=true;try{if(sessionStorage.getItem('sc_used'))return;sessionStorage.setItem('sc_used','1')}catch(e){}try{gtag('event','scicalc_use',{tab:tab})}catch(e){}}
+
+/* ================= 수식 엔진 (eval 없이 직접 파싱) ================= */
+var deg=true,ans=0;
+function E(m){return new Error(m)}
+var WORDS=['asin','acos','atan','sinh','cosh','tanh','sqrt','cbrt','root','logb','fact','nCr','nPr','Ans','ans','ANS','exp','sin','cos','tan','log','abs','ln','pi','PI','e','C','P','x','X'];
+var ARITY={sin:1,cos:1,tan:1,asin:1,acos:1,atan:1,sinh:1,cosh:1,tanh:1,ln:1,sqrt:1,cbrt:1,abs:1,exp:1,fact:1,logb:2,root:2,nCr:2,nPr:2,log:0};
+function tokenize(s){
+  var T=[],i=0,n=s.length,m;
+  while(i<n){
+    var c=s[i];
+    if(/\s/.test(c)){i++;continue}
+    if(/[0-9.]/.test(c)){
+      m=/^(\d+\.?\d*|\.\d+)(E[+\-−]?\d+)?/.exec(s.slice(i));
+      if(!m)throw E('숫자 형식이 올바르지 않아요');
+      T.push({t:'num',v:parseFloat(m[0].replace('−','-'))});i+=m[0].length;
+      if(s[i]==='.')throw E('소수점이 두 번 들어갔어요');
+      continue}
+    if(/[A-Za-z]/.test(c)){
+      m=/^[A-Za-z]+/.exec(s.slice(i))[0];var j=0;
+      while(j<m.length){var w=null;for(var k=0;k<WORDS.length;k++){if(m.substr(j,WORDS[k].length)===WORDS[k]){w=WORDS[k];break}}
+        if(!w)throw E('알 수 없는 기호예요: '+m.slice(j));
+        j+=w.length;
+        if(w==='pi'||w==='PI')T.push({t:'num',v:Math.PI});
+        else if(w==='e')T.push({t:'num',v:Math.E});
+        else if(/^ans$/i.test(w))T.push({t:'num',v:ans,ans:1});
+        else if(w==='C'||w==='P')T.push({t:'op',v:w});
+        else if(w==='x'||w==='X')T.push({t:'op',v:'*'});
+        else T.push({t:'fn',v:w});}
+      i+=m.length;continue}
+    i++;
+    switch(c){
+      case 'π':T.push({t:'num',v:Math.PI});break;
+      case '√':T.push({t:'fn',v:'sqrt'});break;
+      case '∛':T.push({t:'fn',v:'cbrt'});break;
+      case '×':case '*':case '·':case '⋅':T.push({t:'op',v:'*'});break;
+      case '÷':case '/':T.push({t:'op',v:'/'});break;
+      case '+':T.push({t:'op',v:'+'});break;
+      case '-':case '−':case '–':T.push({t:'op',v:'-'});break;
+      case '^':T.push({t:'op',v:'^'});break;
+      case '!':T.push({t:'post',v:'!'});break;
+      case '%':T.push({t:'post',v:'%'});break;
+      case '²':T.push({t:'post',v:2});break;
+      case '³':T.push({t:'post',v:3});break;
+      case '(':case '[':T.push({t:'lp'});break;
+      case ')':case ']':T.push({t:'rp'});break;
+      case ',':T.push({t:'comma'});break;
+      default:throw E('알 수 없는 문자예요: '+c);
+    }
+  }
+  return T;
+}
+function gamma(z){
+  if(z<0.5)return Math.PI/(Math.sin(Math.PI*z)*gamma(1-z));
+  z-=1;var c=[0.99999999999980993,676.5203681218851,-1259.1392167224028,771.32342877765313,-176.61502916214059,12.507343278686905,-0.13857109526572012,9.9843695780195716e-6,1.5056327351493116e-7],x=c[0];
+  for(var i=1;i<9;i++)x+=c[i]/(z+i);var t=z+7.5;return Math.sqrt(2*Math.PI)*Math.pow(t,z+0.5)*Math.exp(-t)*x}
+function fact(n){
+  if(Number.isInteger(n)){if(n<0)throw E('음의 정수의 팩토리얼은 정의되지 않아요');if(n>170)throw E('170!보다 큰 팩토리얼은 너무 커서 표시할 수 없어요');var r=1;for(var i=2;i<=n;i++)r*=i;return r}
+  var g=gamma(n+1);if(!isFinite(g))throw E('팩토리얼 값을 계산할 수 없어요');return g}
+function combi(n,r,perm){
+  if(!Number.isInteger(n)||!Number.isInteger(r)||n<0||r<0)throw E((perm?'nPr':'nCr')+'에는 0 이상의 정수만 넣을 수 있어요');
+  if(r>n)throw E('r은 n보다 클 수 없어요 ('+(perm?'nPr':'nCr')+')');
+  if(n>1e7)throw E('n이 너무 커요');
+  var N=BigInt(n),res=1n,LIM=10n**320n,i;
+  if(perm){for(i=0;i<r;i++){res*=N-BigInt(i);if(res>LIM)return Infinity}}
+  else{var k=Math.min(r,n-r),K=BigInt(k);for(i=1;i<=k;i++){res=res*(N-K+BigInt(i))/BigInt(i);if(res>LIM)return Infinity}}
+  return Number(res)}
+function snap(r){return Math.abs(r)<1e-15?0:r}
+function trig(f,x){
+  if(deg){var m=((x%360)+360)%360;
+    if(f==='sin'){if(m===0||m===180)return 0;if(m===90)return 1;if(m===270)return -1;if(m===30||m===150)return 0.5;if(m===210||m===330)return -0.5}
+    if(f==='cos'){if(m===90||m===270)return 0;if(m===0)return 1;if(m===180)return -1;if(m===60||m===300)return 0.5;if(m===120||m===240)return -0.5}
+    if(f==='tan'){if(m===90||m===270)throw E('tan 90°는 정의되지 않아요');if(m===0||m===180)return 0;if(m===45||m===225)return 1;if(m===135||m===315)return -1}
+    x=x*Math.PI/180}
+  var r=Math[f](x);if(f==='tan'&&Math.abs(r)>1e15)throw E('이 각도의 tan 값은 정의되지 않아요');return snap(r)}
+function itrig(f,x){if((f==='asin'||f==='acos')&&(x<-1||x>1))throw E(f+'에는 −1 이상 1 이하의 값만 넣을 수 있어요');var r=Math[f](x);return deg?r*180/Math.PI:r}
+function logb(b,x){if(!(b>0)||b===1)throw E('로그의 밑은 0보다 크고 1이 아니어야 해요');if(!(x>0))throw E('로그의 진수는 0보다 커야 해요');
+  if(b===2)return Math.log2(x);if(b===10)return Math.log10(x);var r=Math.log(x)/Math.log(b),k=Math.round(r);if(Math.abs(r-k)<1e-12&&Math.pow(b,k)===x)return k;return r}
+function nroot(nn,x){
+  if(nn===0)throw E('0제곱근은 정의되지 않아요');
+  if(x<0){if(Number.isInteger(nn)&&Math.abs(nn)%2===1)return -nroot(nn,-x);throw E('음수의 짝수 제곱근은 실수가 아니에요')}
+  var r=Math.pow(x,1/nn),k=Math.round(r);if(Number.isInteger(nn)&&nn>0&&Math.pow(k,nn)===x)return k;return r}
+function pw(b,e){
+  if(b===0&&e<0)throw E('0의 음수 거듭제곱은 정의되지 않아요');
+  if(b<0&&!Number.isInteger(e)){for(var q=3;q<=99;q+=2){var p=e*q;if(Math.abs(p-Math.round(p))<1e-9){var r=Math.pow(-b,e);return Math.round(p)%2?-r:r}}throw E('음수의 분수 거듭제곱은 실수 범위에서 계산할 수 없어요')}
+  return Math.pow(b,e)}
+function apply(name,a){
+  function need(k){if(a.length!==k)throw E(name+'에는 값이 '+k+'개 필요해요 (쉼표로 구분)')}
+  var x=a[0];
+  switch(name){
+    case 'sin':case 'cos':case 'tan':need(1);return trig(name,x);
+    case 'asin':case 'acos':case 'atan':need(1);return itrig(name,x);
+    case 'sinh':case 'cosh':case 'tanh':need(1);return Math[name](x);
+    case 'log':if(a.length===2)return logb(a[0],a[1]);need(1);if(!(x>0))throw E('log에는 0보다 큰 수만 넣을 수 있어요');return Math.log10(x);
+    case 'ln':need(1);if(!(x>0))throw E('ln에는 0보다 큰 수만 넣을 수 있어요');return Math.log(x);
+    case 'logb':need(2);return logb(a[0],a[1]);
+    case 'sqrt':need(1);if(x<0)throw E('음수의 제곱근은 실수가 아니에요');return Math.sqrt(x);
+    case 'cbrt':need(1);return nroot(3,x);
+    case 'root':need(2);return nroot(a[0],a[1]);
+    case 'abs':need(1);return Math.abs(x);
+    case 'exp':need(1);return Math.exp(x);
+    case 'fact':need(1);return fact(x);
+    case 'nCr':need(2);return combi(a[0],a[1],false);
+    case 'nPr':need(2);return combi(a[0],a[1],true);
+  }
+  throw E('알 수 없는 함수예요: '+name)}
+function parse(src){
+  var T=tokenize(src),p=0;
+  if(!T.length)throw E('식을 입력해 주세요');
+  function peek(){return T[p]}
+  function isOp(tk,v){return tk&&tk.t==='op'&&tk.v===v}
+  function starts(tk){return tk&&(tk.t==='num'||tk.t==='fn'||tk.t==='lp')}
+  function expr(){var v=term();for(;;){var tk=peek();if(isOp(tk,'+')){p++;v+=term()}else if(isOp(tk,'-')){p++;v-=term()}else return v}}
+  function term(){var v=comb();for(;;){var tk=peek();
+    if(isOp(tk,'*')){p++;v*=comb()}
+    else if(isOp(tk,'/')){p++;var r=comb();if(r===0)throw E('0으로 나눌 수 없어요');v/=r}
+    else if(starts(tk)){v*=comb()}
+    else return v}}
+  function comb(){var v=unary();for(;;){var tk=peek();if(isOp(tk,'C')){p++;v=combi(v,unary(),false)}else if(isOp(tk,'P')){p++;v=combi(v,unary(),true)}else return v}}
+  function unary(){var tk=peek();if(isOp(tk,'-')){p++;return -unary()}if(isOp(tk,'+')){p++;return unary()}return power()}
+  function power(){var b=postfix();if(isOp(peek(),'^')){p++;if(!peek())throw E('^ 뒤에 지수를 넣어 주세요');return pw(b,unary())}return b}
+  function postfix(){var v=primary();for(;;){var tk=peek();if(!tk||tk.t!=='post')return v;p++;
+    if(tk.v==='!')v=fact(v);else if(tk.v==='%')v=v/100;else v=pw(v,tk.v)}}
+  function primary(){
+    var tk=peek();
+    if(!tk)throw E('식이 끝나지 않았어요');
+    if(tk.t==='num'){p++;return tk.v}
+    if(tk.t==='lp'){p++;var v=expr();if(peek()&&peek().t==='rp')p++;else if(peek())throw E('괄호가 맞지 않아요');return v}
+    if(tk.t==='fn'){p++;var name=tk.v,args;
+      if(peek()&&peek().t==='lp'){p++;args=[];
+        if(peek()&&peek().t==='rp')throw E(name+'( ) 안에 값을 넣어 주세요');
+        args.push(expr());while(peek()&&peek().t==='comma'){p++;args.push(expr())}
+        if(peek()&&peek().t==='rp')p++;else if(peek())throw E('괄호가 맞지 않아요');}
+      else{var nx=peek();if(!nx)throw E(name+' 뒤에 값을 넣어 주세요');args=[(isOp(nx,'-')||isOp(nx,'+'))?unary():postfix()]}
+      return apply(name,args)}
+    if(tk.t==='rp')throw E('괄호가 맞지 않아요');
+    if(tk.t==='comma')throw E('쉼표는 logb(2,8)처럼 함수 안에서만 써요');
+    if(tk.t==='post')throw E(tk.v==='!'?'! 앞에 수를 넣어 주세요':'기호 앞에 수를 넣어 주세요');
+    throw E('연산자 위치가 올바르지 않아요');
+  }
+  var v=expr();
+  if(p<T.length)throw E(T[p].t==='rp'?'괄호가 맞지 않아요':'식을 끝까지 읽지 못했어요');
+  if(isNaN(v))throw E('계산할 수 없는 값이에요');
+  if(!isFinite(v))throw E('결과가 너무 커서 표시할 수 없어요');
+  return v;
+}
+function fmt(x){
+  if(x===0||Object.is(x,-0))return '0';
+  var a=Math.abs(x);
+  if(a>=1e12||a<1e-6){var s=x.toExponential(11).split('e'),m=s[0].replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,'');return m+'E'+(+s[1])}
+  var r=parseFloat(x.toPrecision(12));return String(r)}
+window.__sci={parse:parse,fmt:fmt,setDeg:function(d){deg=d}};
+
+/* ================= 계산기 UI ================= */
+var ex=$('ex'),res=$('res'),just=false,mem=0,hist=[];
+var coarse=false;try{coarse=matchMedia('(pointer:coarse)').matches}catch(e){}
+if(coarse)ex.setAttribute('inputmode','none');
+var FKEYS=[['sin','sin('],['cos','cos('],['tan','tan('],['sin<sup>−1</sup>','asin(','역사인'],['cos<sup>−1</sup>','acos(','역코사인'],['tan<sup>−1</sup>','atan(','역탄젠트'],
+['sinh','sinh('],['cosh','cosh('],['tanh','tanh('],['log','log(','상용로그'],['ln','ln(','자연로그'],['log<sub>b</sub>','logb(','밑이 b인 로그: logb(밑,진수)'],
+['√','√(','제곱근'],['∛','∛(','세제곱근'],['x²','^2'],['x³','^3'],['x<sup>y</sup>','^','거듭제곱'],['<sup>y</sup>√x','root(','y제곱근: root(y,x)'],
+['10<sup>x</sup>','10^'],['e<sup>x</sup>','e^'],['n!','!','팩토리얼'],['nPr','P','순열: 10P3'],['nCr','C','조합: 10C3'],['%','%'],
+['1/x','^(-1)','역수'],['|x|','abs(','절댓값'],['π','π'],['e','e','자연상수 e'],['(','('],[')',')'],
+['MC','@mc','메모리 지우기','m'],['MR','@mr','메모리 불러오기','m'],['M+','@mp','메모리에 더하기','m'],['M−','@mm','메모리에서 빼기','m'],[',',',','인수 구분 쉼표'],['EXP','E','×10의 거듭제곱 (1.5E3 = 1500)']];
+var NKEYS=[['7','7'],['8','8'],['9','9'],['⌫','@bs','한 글자 지우기','op'],['AC','@ac','모두 지우기','clr'],
+['4','4'],['5','5'],['6','6'],['×','×','곱하기','op'],['÷','÷','나누기','op'],
+['1','1'],['2','2'],['3','3'],['+','+','더하기','op'],['−','-','빼기','op'],
+['0','0'],['.','.'],['Ans','Ans','바로 앞 결과','op'],['=','@eq','계산','eq']];
+function mkKeys(el,arr){el.innerHTML=arr.map(function(k,i){var lab=k[2]||k[0].replace(/<[^>]+>/g,'');return '<button type="button" data-k="'+i+'" class="'+(k[3]||'')+'" aria-label="'+esc(lab)+'" title="'+esc(lab)+'"'+(k[1]==='@eq'?' style="grid-column:span 2"':'')+'>'+k[0]+'</button>'}).join('');
+  el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=arr[+b.dataset.k];press(k[1]);if(!coarse)ex.focus()})}
+mkKeys($('kpF'),FKEYS);mkKeys($('kpN'),NKEYS);
+
+function insert(t){
+  var v=ex.value,s=ex.selectionStart,e=ex.selectionEnd;
+  if(s==null||document.activeElement!==ex&&s===0&&e===0&&v){s=e=v.length}
+  if(just){just=false;if(/^[+\-−×÷*\/^!%²³PC]/.test(t)){v='Ans';s=e=3}else{v='';s=e=0}}
+  ex.value=v.slice(0,s)+t+v.slice(e);var q=s+t.length;try{ex.setSelectionRange(q,q)}catch(er){}
+  preview();
+}
+function bs(){
+  just=false;var v=ex.value,s=ex.selectionStart,e=ex.selectionEnd;if(s==null){s=e=v.length}
+  if(s!==e){ex.value=v.slice(0,s)+v.slice(e)}
+  else if(s>0){var before=v.slice(0,s),m=/(asin\(|acos\(|atan\(|sinh\(|cosh\(|tanh\(|sin\(|cos\(|tan\(|logb\(|log\(|ln\(|abs\(|root\(|sqrt\(|cbrt\(|exp\(|Ans|\^\(-1\))$/.exec(before),k=m?m[0].length:1;ex.value=before.slice(0,-k)+v.slice(s);s-=k}
+  try{ex.setSelectionRange(s,s)}catch(er){}preview()}
+function clearAll(){ex.value='';just=false;res.className='res';res.innerHTML='&nbsp;'}
+function showRes(html,cls){res.className='res'+(cls?' '+cls:'');res.innerHTML=html}
+function preview(){var s=ex.value.trim();if(!s){showRes('&nbsp;');return}try{var v=parse(s);showRes('= '+esc(fmt(v)),'pre')}catch(e){showRes('&nbsp;','pre')}}
+function current(){var s=ex.value.trim();if(!s)return ans;return parse(s)}
+function evaluate(){
+  var s=ex.value.trim();if(!s)return;
+  try{var v=parse(s),r=fmt(v);ans=v;showRes('= <b id="resv">'+esc(r)+'</b>');just=true;addHist(s,r);$('ansInd').textContent='Ans = '+r;track('calc')}
+  catch(e){showRes(esc(e.message),'err');just=false}
+}
+function memShow(){var el=$('memInd');if(mem!==0){el.hidden=false;el.textContent='M = '+fmt(mem)}else el.hidden=true;lsSet('hl_sci_mem',String(mem))}
+function memOp(k){
+  if(k==='mc'){mem=0;memShow();return}
+  if(k==='mr'){insert(fmt(mem));return}
+  try{var v=current();mem+=k==='mp'?v:-v;if(!isFinite(mem))mem=0;memShow();showRes('M '+(k==='mp'?'+':'−')+'= '+esc(fmt(v)),'pre')}catch(e){showRes(esc(e.message),'err')}
+}
+function press(k){
+  if(k[0]==='@'){var a=k.slice(1);if(a==='eq')evaluate();else if(a==='bs')bs();else if(a==='ac')clearAll();else memOp(a);return}
+  insert(k);
+}
+ex.addEventListener('input',function(){just=false;preview()});
+ex.addEventListener('keydown',function(e){
+  if(e.key==='Enter'||e.key==='='){e.preventDefault();evaluate();return}
+  if(e.key==='Escape'){e.preventDefault();clearAll();return}
+  if(just&&e.key.length===1&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();insert(mapKey(e.key))}
+  else if(just&&e.key==='Backspace'){just=false}
+});
+function mapKey(k){return k==='*'?'×':k==='/'?'÷':k}
+document.addEventListener('keydown',function(e){
+  if($('p-calc').hidden||e.ctrlKey||e.metaKey||e.altKey)return;
+  var t=e.target,tag=t&&t.tagName;if(t===ex||tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT')return;
+  if(tag==='BUTTON'&&(e.key==='Enter'||e.key===' ')&&!t.closest('.kp'))return;
+  if(e.key==='Enter'||e.key==='='){e.preventDefault();evaluate()}
+  else if(e.key==='Backspace'){e.preventDefault();bs()}
+  else if(e.key==='Escape'){clearAll()}
+  else if(e.key.length===1&&/[0-9.+\-*\/^()!%,a-zA-Zπ×÷]/.test(e.key)){e.preventDefault();insert(mapKey(e.key))}
+});
+/* history */
+function saveHist(){lsSet('hl_sci_hist',JSON.stringify(hist.slice(0,50)))}
+function renderHist(){var el=$('hist');if(!hist.length){el.innerHTML='<li class="empty">아직 계산 기록이 없어요.</li>';return}
+  el.innerHTML=hist.map(function(h,i){return '<li><button type="button" data-h="'+i+'" data-w="x" title="식 다시 쓰기">'+esc(h.x)+'</button><button type="button" class="r" data-h="'+i+'" data-w="r" title="결과 값 넣기">= '+esc(h.r)+'</button></li>'}).join('')}
+function addHist(x,r){if(hist[0]&&hist[0].x===x&&hist[0].r===r)return;hist.unshift({x:x,r:r});if(hist.length>50)hist.length=50;saveHist();renderHist()}
+$('hist').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var h=hist[+b.dataset.h];if(!h)return;
+  if(b.dataset.w==='x'){ex.value=h.x;just=false;try{ex.setSelectionRange(h.x.length,h.x.length)}catch(er){}preview()}else{if(just){just=false;ex.value=''}insert(h.r)}
+  if(!coarse)ex.focus()});
+$('hClr').addEventListener('click',function(){hist=[];saveHist();renderHist()});
+try{var hs=JSON.parse(lsGet('hl_sci_hist')||'[]');if(Array.isArray(hs))hist=hs.filter(function(h){return h&&typeof h.x==='string'&&typeof h.r==='string'}).slice(0,50)}catch(e){hist=[]}
+renderHist();
+var mv=parseFloat(lsGet('hl_sci_mem'));if(isFinite(mv))mem=mv;memShow();
+var sa=lsGet('hl_sci_ang');if(sa==='rad'){deg=false;document.querySelector('input[name=ang][value=rad]').checked=true}
+document.querySelectorAll('input[name=ang]').forEach(function(r){r.addEventListener('change',function(){deg=r.value==='deg';lsSet('hl_sci_ang',r.value);if(!just)preview()})});
+
+/* ================= 진법 변환 ================= */
+var DIG='0123456789abcdef';
+function grp(s,n,sep){var o='';for(var i=s.length;i>0;i-=n)o=s.slice(Math.max(0,i-n),i)+(o?sep+o:'');return o}
+function calcBase(){
+  var raw=$('bsV').value.trim().replace(/[\s_,]/g,'').replace(/[−–]/g,'-'),base=+$('bsB').value,neg=false,T=$('bsT'),S=$('bsS');
+  if(raw[0]==='-'){neg=true;raw=raw.slice(1)}else if(raw[0]==='+')raw=raw.slice(1);
+  var pm=/^0([xbo])/i.exec(raw);if(pm){base={x:16,b:2,o:8}[pm[1].toLowerCase()];raw=raw.slice(2)}
+  raw=raw.toLowerCase();
+  if(!raw){T.innerHTML='<tr><td>변환할 정수를 넣어 주세요</td></tr>';S.innerHTML='';return}
+  if(raw.length>3000){T.innerHTML='<tr><td>3,000자리까지만 변환해요</td></tr>';S.innerHTML='';return}
+  var ok=DIG.slice(0,base),v=0n,B=BigInt(base);
+  for(var i=0;i<raw.length;i++){var d=ok.indexOf(raw[i]);if(d<0){T.innerHTML='<tr><td>'+base+'진수에는 '+(base===16?'0~9, A~F':'0~'+(base-1))+'만 쓸 수 있어요 ('+esc(raw[i].toUpperCase())+' 확인)</td></tr>';S.innerHTML='';return}v=v*B+BigInt(d)}
+  var sg=neg&&v!==0n?'−':'';
+  var rows=[[2,'2진수 (BIN)',grp(v.toString(2),4,' ')],[8,'8진수 (OCT)',v.toString(8)],[10,'10진수 (DEC)',grp(v.toString(10),3,',')],[16,'16진수 (HEX)',grp(v.toString(16).toUpperCase(),4,' ')]];
+  T.innerHTML='<tr><th>진법</th><th>값</th><th>자릿수</th></tr>'+rows.map(function(r){return '<tr'+(r[0]===base?' style="background:var(--gold-soft)"':'')+'><td>'+r[1]+'</td><td id="bs'+r[0]+'">'+sg+r[2]+'</td><td>'+v.toString(r[0]).length+'</td></tr>'}).join('');
+  var st=[];
+  if(base===10&&v>0n&&v<=4294967295n){var x=v,lines=[];while(x>0n){lines.push(String(x)+' ÷ 2 = '+String(x/2n)+' … 나머지 <b>'+String(x%2n)+'</b>');x/=2n}
+    st.push('10진수를 2로 계속 나누고 나머지를 적어요:<br>'+lines.map(function(l){return '<span class="eq">'+l+'</span>'}).join('<br>'));
+    st.push('나머지를 <b>아래에서 위로</b> 읽으면 2진수 <b>'+v.toString(2)+'</b>이에요. 8진수는 2진수를 3자리씩, 16진수는 4자리씩 묶어 바꿔도 돼요.')}
+  else if(base!==10&&raw.replace(/^0+/,'').length<=16&&v>0n){var r2=raw.replace(/^0+/,''),L=r2.length;
+    st.push('자릿값으로 펼쳐서 10진수로 바꿔요:<br><span class="eq">'+r2.split('').map(function(c,j){return c.toUpperCase()+'×'+base+'<sup>'+(L-1-j)+'</sup>'}).join(' + ')+'</span><br>= <b>'+v.toString(10)+'</b>')}
+  S.innerHTML=st.length?'<h3>변환 과정</h3><ol>'+st.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol>':'';
+  S.hidden=!st.length;
+}
+
+/* ================= 통계 ================= */
+function fs(x){if(!isFinite(x))return '—';var a=Math.abs(x);if(a!==0&&(a>=1e15||a<1e-6))return fmt(x);return parseFloat(x.toPrecision(12)).toLocaleString('en-US',{maximumFractionDigits:12})}
+function calcStat(){
+  var toks=$('stIn').value.split(/[\s,;\t]+/).filter(Boolean),xs=[],bad=[];
+  toks.forEach(function(t){var s=t.replace(/[−–]/g,'-');var v=/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(s)?parseFloat(s):NaN;if(isFinite(v))xs.push(v);else bad.push(t)});
+  var O=$('stOut'),S=$('stS');
+  if(!xs.length){O.innerHTML='<p class="note">숫자를 넣어 주세요.</p>';S.innerHTML='';return}
+  var n=xs.length,sum=0,i;for(i=0;i<n;i++)sum+=xs[i];var mean=sum/n,ss=0;for(i=0;i<n;i++)ss+=(xs[i]-mean)*(xs[i]-mean);
+  var sorted=xs.slice().sort(function(a,b){return a-b}),med=n%2?sorted[(n-1)/2]:(sorted[n/2-1]+sorted[n/2])/2;
+  var pv=ss/n,sv=n>1?ss/(n-1):NaN,cnt={},mx=0;sorted.forEach(function(v){cnt[v]=(cnt[v]||0)+1;if(cnt[v]>mx)mx=cnt[v]});
+  var modes=mx>1?Object.keys(cnt).filter(function(k){return cnt[k]===mx}).map(Number).sort(function(a,b){return a-b}):[];
+  var cards=[['개수',n,''],['합계',fs(sum),''],['평균',fs(mean),'합계 ÷ 개수'],['중앙값',fs(med),n%2?'가운데 값':'가운데 두 값의 평균'],
+    ['모분산 σ²',fs(pv),'÷ n'],['모표준편차 σ',fs(Math.sqrt(pv)),'√모분산'],['표본분산 s²',n>1?fs(sv):'—','÷ (n − 1)'],['표본표준편차 s',n>1?fs(Math.sqrt(sv)):'—','√표본분산'],
+    ['최솟값',fs(sorted[0]),''],['최댓값',fs(sorted[n-1]),''],['범위',fs(sorted[n-1]-sorted[0]),'최댓값 − 최솟값'],['최빈값',modes.length?(modes.length>4?modes.slice(0,4).map(fs).join(', ')+' …':modes.map(fs).join(', ')):'없음',modes.length?mx+'번 나옴':'모두 한 번씩']];
+  O.innerHTML=cards.map(function(c,j){return '<div class="stat"><span>'+c[0]+'</span><b id="st'+j+'">'+c[1]+'</b>'+(c[2]?'<em>'+c[2]+'</em>':'')+'</div>'}).join('');
+  var show=n<=12;
+  var st=['평균 = ('+(show?xs.map(fs).join(' + '):'값 '+n+'개의 합')+') ÷ '+n+' = '+fs(sum)+' ÷ '+n+' = <b>'+fs(mean)+'</b>',
+    '편차 제곱합 Σ(x − 평균)² = '+(show?xs.map(function(v){return '('+fs(v)+' − '+fs(mean)+')²'}).slice(0,6).join(' + ')+(n>6?' + …':'')+' = ':'')+fs(ss),
+    '모분산 = '+fs(ss)+' ÷ '+n+' = '+fs(pv)+(n>1?' · 표본분산 = '+fs(ss)+' ÷ '+(n-1)+' = '+fs(sv):''),
+    '정렬: '+(n<=40?sorted.map(fs).join(', '):sorted.slice(0,40).map(fs).join(', ')+' …')];
+  if(bad.length)st.push('<span style="color:#B3261E">숫자가 아니라서 뺀 값: '+esc(bad.slice(0,10).join(', '))+(bad.length>10?' …':'')+'</span>');
+  S.innerHTML='<h3>계산 과정</h3><ol>'+st.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ol><p class="note" style="margin:0 0 8px">전체 집단 자료면 모분산·모표준편차를, 일부를 뽑은 표본이면 표본분산·표본표준편차(n − 1로 나눔)를 쓰세요. 엑셀의 STDEV.P는 모표준편차, STDEV.S는 표본표준편차예요.</p>';
+}
+$('p-base').addEventListener('input',function(){calcBase();track('base')});$('bsB').addEventListener('change',calcBase);
+$('p-stat').addEventListener('input',function(){calcStat();track('stat')});
+calcBase();calcStat();
+
+/* tabs */
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function show(k,focus){tabs.forEach(function(t){var on=t.id==='t-'+k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('p-'+t.id.slice(2)).hidden=!on;if(on&&focus)t.focus()});try{history.replaceState(null,'','#'+k)}catch(e){}}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t.id.slice(2))});t.addEventListener('keydown',function(e){var j=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(j===null)return;e.preventDefault();show(tabs[(j+tabs.length)%tabs.length].id.slice(2),true)})});
+var h=(location.hash||'').slice(1);if(h==='base'||h==='stat')show(h);else tabs.forEach(function(t,i){t.tabIndex=i?-1:0});
+window.__sci.show=show;
+})();
+</script>
+<script src="/ko/assets/share.js" defer></script>
+
+</body>
+</html>
