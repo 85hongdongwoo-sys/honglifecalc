@@ -55,6 +55,8 @@ jobs:
         run: python3 build/patch_rvb_term.py _site
       - name: 러시아 НДФЛ 구간 경계(2,4 млн 등) 포함으로 고치기
         run: python3 build/patch_ru_mrate.py _site
+      - name: 공학용 계산기 삼각함수 찌꺼기(cos 90° → 6e-17)·쉼표 소수점(2,5) 입력 고치기
+        run: python3 build/patch_sci_calc.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |

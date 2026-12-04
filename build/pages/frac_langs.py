@@ -1,0 +1,284 @@
+"""Fraction calculator pages in ru, ar, pt, fr, it, tr (same calculator code as /pl/fraction-calculator.html).
+Examples are computed with Python fractions (same rules as the page: × ÷ before + −, reduce by GCD) and cross-checked in Playwright."""
+import sys; sys.path.insert(0,'/home/claude/honglifecalc/build')
+import re
+from fractions import Fraction as Fr
+from enrich_lib import build, table, add_top
+
+EXV=[Fr(1,2)+Fr(1,3), Fr(9,4)-Fr(3,8), Fr(3,4)*Fr(2,5), Fr(5,6)/Fr(4,3), Fr(1,2)+Fr(1,3)*Fr(3,4), Fr(3,4)-Fr(5,6)]
+assert EXV==[Fr(5,6),Fr(15,8),Fr(3,10),Fr(5,8),Fr(3,4),Fr(-1,12)]
+
+def mixed(x):
+    s='−' if x<0 else ''; a=abs(x); w=a.numerator//a.denominator; r=a-w
+    if r==0: return s+str(w)
+    return s+(f"{w} {r.numerator}/{r.denominator}" if w else f"{r.numerator}/{r.denominator}")
+def frs(x): return (('−' if x<0 else '')+f"{abs(x.numerator)}/{x.denominator}") if x.denominator!=1 else str(x.numerator)
+def dec(x,sep): return f"{float(x):.4f}".rstrip('0').rstrip('.').replace('.',sep).replace('-','−')
+
+L={}
+L['ru']=dict(P='/ru/fraction-calculator.html',sep=',',chk='4 декабря 2026 г.',
+ title='Калькулятор дробей онлайн – сложение, вычитание, умножение, деление',
+ desc='Сложите, вычтите, умножьте и разделите дроби и смешанные числа. Ответ – несократимая дробь, смешанное число и десятичная. Примеры с решением.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','сначала 1/3 × 3/4 = 1/4, затем 1/2 + 1/4','9/12 − 10/12'],
+ head=['Пример','Как решаем','Ответ','Смешанное число','Десятичная'],
+ note='Все ответы посчитаны этим калькулятором и сокращены.',
+ lcd_h=['Знаменатели','Общий знаменатель (НОК)','Пример'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' и ',
+ by=[('Автор','Калькуляторы Hong Life'),('Проверено','4 декабря 2026 г.'),('Метод','формула калькулятора')],
+ toc=['Калькулятор','Примеры','Общий знаменатель','Как решать','Частые вопросы'],toct='На этой странице',
+ s_ex='Примеры с ответами', s_lcd='Общий знаменатель – шпаргалка',
+ lcd_note='<b>НОК</b> (наименьшее общее кратное) – самое маленькое число, которое делится на оба знаменателя. <b>НОД</b> (наибольший общий делитель) – самое большое число, на которое делятся числитель и знаменатель; на него дробь сокращают.',
+ s_how='Как решать дроби – по шагам',
+ how_body='''<p><b>Сначала пример:</b> 1/2 + 1/3. У знаменателей 2 и 3 общий знаменатель 6. 1/2 – это 3/6, 1/3 – это 2/6. Вместе <b>5/6</b>.</p>
+<ul><li><b>Числитель</b> – число сверху, <b>знаменатель</b> – снизу. В дроби 3/4 числитель 3, знаменатель 4.</li>
+<li><b>Сложение и вычитание:</b> приведите к общему знаменателю, потом сложите или вычтите числители.</li>
+<li><b>Умножение:</b> числитель × числитель, знаменатель × знаменатель.</li>
+<li><b>Деление:</b> переверните вторую дробь и умножьте.</li>
+<li><b>Смешанное число</b> (например, 2 1/4) – целая часть плюс дробь. Перед расчётом его переводят в неправильную дробь: 9/4.</li>
+<li>В конце <b>сократите</b> ответ на НОД.</li></ul>
+<h3>Как вводить</h3>
+<ul><li>Первое поле – целая часть. Если её нет, оставьте пустым.</li>
+<li>Верхнее маленькое поле – числитель, нижнее – знаменатель.</li>
+<li>Кнопка «+ Добавить дробь» добавляет ещё одну дробь (до 5).</li>
+<li>Вводите только целые числа. Вместо 0,5 введите 1/2.</li></ul>
+<h3>Частые ошибки</h3>
+<ul><li><b>Складывать знаменатели.</b> 1/2 + 1/3 – это не 2/5, а 5/6.</li>
+<li><b>Забывать порядок действий.</b> Умножение и деление выполняются раньше сложения.</li>
+<li><b>Делить, не переворачивая.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, а не 5/6 × 4/3.</li>
+<li><b>Знаменатель 0.</b> На ноль делить нельзя – калькулятор покажет «Проверьте ввод».</li></ul>''',
+ s_faq='Частые вопросы',
+ faq=[("Как сложить дроби с разными знаменателями?","Приведите их к общему знаменателю. 1/2 + 1/3: общий знаменатель 6, значит 3/6 + 2/6 = 5/6. Складываются только числители, знаменатель остаётся."),
+ ("Как умножить дроби?","Числитель умножаем на числитель, знаменатель на знаменатель. 3/4 × 2/5 = 6/20, после сокращения 3/10. Общий знаменатель не нужен."),
+ ("Как разделить дробь на дробь?","Умножьте первую дробь на перевёрнутую вторую. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Как перевести смешанное число в неправильную дробь?","Целую часть умножьте на знаменатель и прибавьте числитель. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Как сократить дробь?","Разделите числитель и знаменатель на их НОД. 15/24: НОД равен 3, значит 15/24 = 5/8."),
+ ("Как перевести дробь в десятичную?","Разделите числитель на знаменатель. 3/8 = 3 ÷ 8 = 0,375. У некоторых дробей бесконечная запись: 1/3 = 0,333…"),
+ ("Как ввести отрицательную дробь?","Поставьте минус перед целой частью (−2 и 1/4 = −9/4) или перед числителем, если целой части нет (−1/2).")],
+ end='Проверено {chk} Правила действий с дробями – школьная арифметика; примеры посчитаны этим калькулятором.',
+ sum='<b>Коротко:</b> дроби складывают после приведения к общему знаменателю (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), умножают числитель на числитель и знаменатель на знаменатель, а делят, умножая на перевёрнутую дробь (<b>5/6 ÷ 4/3 = 5/8</b>). Калькулятор сначала умножает и делит, затем складывает и вычитает, а ответ сокращает.')
+
+L['tr']=dict(P='/tr/kesir-hesaplama.html',sep=',',chk='4 Aralık 2026.',
+ title='Kesir Hesaplama – Kesirlerde Toplama, Çıkarma, Çarpma ve Bölme',
+ desc='Kesirleri ve tam sayılı kesirleri toplayın, çıkarın, çarpın, bölün. Sonuç en sade kesir, tam sayılı kesir ve ondalık olarak. Çözümlü örnekler.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','önce 1/3 × 3/4 = 1/4, sonra 1/2 + 1/4','9/12 − 10/12'],
+ head=['İşlem','Nasıl çözülür','Sonuç','Tam sayılı kesir','Ondalık'],
+ note='Tüm sonuçlar bu hesap makinesiyle bulundu ve sadeleştirildi.',
+ lcd_h=['Paydalar','Ortak payda (EKOK)','Örnek'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' ve ',
+ by=[('Hazırlayan','Hong Life Hesaplayıcılar'),('Kontrol','4 Aralık 2026'),('Yöntem','hesap makinesinin formülü')],
+ toc=['Hesap makinesi','Örnekler','Payda eşitleme','Nasıl çözülür','Sık sorulan sorular'],toct='Bu sayfada',
+ s_ex='Çözümlü örnekler', s_lcd='Payda eşitleme – kısa tablo',
+ lcd_note='<b>EKOK</b> (en küçük ortak kat), iki paydaya da bölünebilen en küçük sayıdır. <b>EBOB</b> (en büyük ortak bölen), pay ve paydayı bölen en büyük sayıdır; kesir onunla sadeleştirilir.',
+ s_how='Kesir işlemleri adım adım',
+ how_body='''<p><b>Önce örnek:</b> 1/2 + 1/3. 2 ve 3 paydalarının ortak paydası 6'dır. 1/2 = 3/6, 1/3 = 2/6. Toplam <b>5/6</b>.</p>
+<ul><li><b>Pay</b> üstteki, <b>payda</b> alttaki sayıdır. 3/4 kesrinde pay 3, payda 4'tür.</li>
+<li><b>Toplama ve çıkarma:</b> paydaları eşitleyin, sonra payları toplayın ya da çıkarın.</li>
+<li><b>Çarpma:</b> pay ile pay, payda ile payda çarpılır.</li>
+<li><b>Bölme:</b> ikinci kesri ters çevirip çarpın.</li>
+<li><b>Tam sayılı kesir</b> (örneğin 2 1/4), tam kısım artı kesirdir. İşlemden önce bileşik kesre çevrilir: 9/4.</li>
+<li>Sonunda sonucu EBOB ile <b>sadeleştirin</b>.</li></ul>
+<h3>Nasıl girilir</h3>
+<ul><li>İlk kutu tam kısımdır. Tam kısım yoksa boş bırakın.</li>
+<li>Üstteki küçük kutu pay, alttaki paydadır.</li>
+<li>“+ Kesir ekle” düğmesi bir kesir daha ekler (en fazla 5).</li>
+<li>Yalnızca tam sayı girin. 0,5 yerine 1/2 yazın.</li></ul>
+<h3>Sık yapılan hatalar</h3>
+<ul><li><b>Paydaları toplamak.</b> 1/2 + 1/3, 2/5 değil 5/6'dır.</li>
+<li><b>İşlem önceliğini unutmak.</b> Çarpma ve bölme, toplamadan önce yapılır.</li>
+<li><b>Ters çevirmeden bölmek.</b> 5/6 ÷ 4/3 = 5/6 × 3/4'tür, 5/6 × 4/3 değil.</li>
+<li><b>Payda 0.</b> Sıfıra bölünmez; hesap makinesi “Girdiyi kontrol edin” der.</li></ul>''',
+ s_faq='Sık sorulan sorular',
+ faq=[("Paydaları farklı kesirler nasıl toplanır?","Önce paydalar eşitlenir. 1/2 + 1/3 için ortak payda 6'dır: 3/6 + 2/6 = 5/6. Yalnızca paylar toplanır, payda aynı kalır."),
+ ("Kesirlerde çarpma nasıl yapılır?","Pay ile pay, payda ile payda çarpılır. 3/4 × 2/5 = 6/20, sadeleşince 3/10. Payda eşitlemeye gerek yoktur."),
+ ("Kesirlerde bölme nasıl yapılır?","Birinci kesir, ikinci kesrin ters çevrilmiş hâliyle çarpılır. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Tam sayılı kesir bileşik kesre nasıl çevrilir?","Tam kısım payda ile çarpılır ve paya eklenir. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Kesir nasıl sadeleştirilir?","Pay ve payda EBOB'larına bölünür. 15/24 için EBOB 3'tür: 15/24 = 5/8."),
+ ("Kesir ondalık sayıya nasıl çevrilir?","Pay paydaya bölünür. 3/8 = 3 ÷ 8 = 0,375. Bazı kesirler sonsuz devam eder: 1/3 = 0,333…"),
+ ("Negatif kesir nasıl girilir?","Eksi işaretini tam kısmın önüne (−2 ve 1/4 = −9/4) ya da tam kısım yoksa payın önüne (−1/2) yazın.")],
+ end='Kontrol tarihi: {chk} Kesir işlem kuralları okul aritmetiğidir; örnekler bu hesap makinesiyle hesaplandı.',
+ sum='<b>Kısaca:</b> kesirler paydalar eşitlendikten sonra toplanır (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), çarpmada pay ile pay ve payda ile payda çarpılır, bölmede ikinci kesir ters çevrilip çarpılır (<b>5/6 ÷ 4/3 = 5/8</b>). Hesap makinesi önce çarpma ve bölmeyi, sonra toplama ve çıkarmayı yapar ve sonucu sadeleştirir.')
+
+L['fr']=dict(P='/fr/fraction-calculator.html',sep=',',chk='4 décembre 2026.',
+ title='Calculatrice de fractions – addition, soustraction, multiplication, division',
+ desc='Additionnez, soustrayez, multipliez et divisez des fractions et nombres mixtes : fraction irréductible, nombre mixte et décimal. Exemples corrigés.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','d’abord 1/3 × 3/4 = 1/4, puis 1/2 + 1/4','9/12 − 10/12'],
+ head=['Calcul','Comment faire','Résultat','Nombre mixte','Décimal'],
+ note='Tous les résultats sont calculés avec cette calculatrice et simplifiés.',
+ lcd_h=['Dénominateurs','Dénominateur commun (PPCM)','Exemple'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' et ',
+ by=[('Auteur','Calculatrices Hong Life'),('Vérifié le','4 décembre 2026'),('Méthode','formule de la calculatrice')],
+ toc=['Calculatrice','Exemples','Dénominateur commun','Méthode','Questions fréquentes'],toct='Sur cette page',
+ s_ex='Exemples corrigés', s_lcd='Dénominateur commun – aide-mémoire',
+ lcd_note='Le <b>PPCM</b> (plus petit commun multiple) est le plus petit nombre divisible par les deux dénominateurs. Le <b>PGCD</b> (plus grand commun diviseur) est le plus grand nombre qui divise le numérateur et le dénominateur ; on simplifie la fraction avec lui.',
+ s_how='Calculer avec des fractions – étape par étape',
+ how_body='''<p><b>D’abord un exemple :</b> 1/2 + 1/3. Les dénominateurs 2 et 3 ont pour dénominateur commun 6. 1/2 = 3/6 et 1/3 = 2/6. Total : <b>5/6</b>.</p>
+<ul><li>Le <b>numérateur</b> est en haut, le <b>dénominateur</b> en bas. Dans 3/4, le numérateur est 3 et le dénominateur 4.</li>
+<li><b>Addition et soustraction :</b> mettez au même dénominateur, puis additionnez ou soustrayez les numérateurs.</li>
+<li><b>Multiplication :</b> numérateur × numérateur, dénominateur × dénominateur.</li>
+<li><b>Division :</b> on multiplie par l’inverse de la deuxième fraction.</li>
+<li>Un <b>nombre mixte</b> (par exemple 2 1/4) est un entier plus une fraction. On le transforme d’abord en fraction : 9/4.</li>
+<li>À la fin, on <b>simplifie</b> avec le PGCD.</li></ul>
+<h3>Comment saisir</h3>
+<ul><li>La première case est la partie entière. Laissez-la vide s’il n’y en a pas.</li>
+<li>La petite case du haut est le numérateur, celle du bas le dénominateur.</li>
+<li>« + Ajouter une fraction » ajoute une fraction (jusqu’à 5).</li>
+<li>Entrez seulement des nombres entiers. Pour 0,5, tapez 1/2.</li></ul>
+<h3>Erreurs fréquentes</h3>
+<ul><li><b>Additionner les dénominateurs.</b> 1/2 + 1/3 ne fait pas 2/5 mais 5/6.</li>
+<li><b>Oublier les priorités.</b> × et ÷ passent avant + et −.</li>
+<li><b>Diviser sans inverser.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, pas 5/6 × 4/3.</li>
+<li><b>Dénominateur 0.</b> On ne divise pas par zéro : la calculatrice affiche « Vérifiez la saisie ».</li></ul>''',
+ s_faq='Questions fréquentes',
+ faq=[("Comment additionner des fractions qui n’ont pas le même dénominateur ?","On les met au même dénominateur. Pour 1/2 + 1/3, le dénominateur commun est 6 : 3/6 + 2/6 = 5/6. On additionne seulement les numérateurs."),
+ ("Comment multiplier deux fractions ?","Numérateur fois numérateur, dénominateur fois dénominateur. 3/4 × 2/5 = 6/20, soit 3/10 après simplification. Pas besoin de dénominateur commun."),
+ ("Comment diviser une fraction par une fraction ?","On multiplie la première par l’inverse de la seconde. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Comment transformer un nombre mixte en fraction ?","On multiplie l’entier par le dénominateur et on ajoute le numérateur. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Comment rendre une fraction irréductible ?","On divise le numérateur et le dénominateur par leur PGCD. Pour 15/24, le PGCD est 3 : 15/24 = 5/8."),
+ ("Comment écrire une fraction en nombre décimal ?","On divise le numérateur par le dénominateur. 3/8 = 3 ÷ 8 = 0,375. Certaines fractions ne s’arrêtent jamais : 1/3 = 0,333…"),
+ ("Comment saisir une fraction négative ?","Mettez le signe moins devant la partie entière (−2 et 1/4 = −9/4) ou devant le numérateur s’il n’y a pas d’entier (−1/2).")],
+ end='Vérifié le {chk} Règles de calcul des fractions (arithmétique scolaire) ; exemples calculés avec cette calculatrice.',
+ sum='<b>En bref :</b> pour additionner des fractions, on les met au même dénominateur (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>) ; pour multiplier, numérateur × numérateur et dénominateur × dénominateur ; pour diviser, on multiplie par l’inverse (<b>5/6 ÷ 4/3 = 5/8</b>). La calculatrice fait × et ÷ avant + et −, puis rend la fraction irréductible.')
+
+L['it']=dict(P='/it/fraction-calculator.html',sep=',',chk='4 dicembre 2026.',
+ title='Calcolatrice frazioni online – somma, sottrazione, moltiplicazione, divisione',
+ desc='Somma, sottrai, moltiplica e dividi frazioni e numeri misti: risultato ai minimi termini, come numero misto e decimale. Esempi svolti passo per passo.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','prima 1/3 × 3/4 = 1/4, poi 1/2 + 1/4','9/12 − 10/12'],
+ head=['Operazione','Come si fa','Risultato','Numero misto','Decimale'],
+ note='Tutti i risultati sono calcolati con questa calcolatrice e ridotti ai minimi termini.',
+ lcd_h=['Denominatori','Denominatore comune (m.c.m.)','Esempio'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' e ',
+ by=[('Autore','Calcolatori Hong Life'),('Verificato','4 dicembre 2026'),('Metodo','formula della calcolatrice')],
+ toc=['Calcolatrice','Esempi','Denominatore comune','Come si calcola','Domande frequenti'],toct='In questa pagina',
+ s_ex='Esempi svolti', s_lcd='Denominatore comune – promemoria',
+ lcd_note='Il <b>m.c.m.</b> (minimo comune multiplo) è il numero più piccolo divisibile per entrambi i denominatori. Il <b>M.C.D.</b> (massimo comun divisore) è il numero più grande che divide numeratore e denominatore; serve per semplificare.',
+ s_how='Come si calcolano le frazioni – passo per passo',
+ how_body='''<p><b>Prima un esempio:</b> 1/2 + 1/3. I denominatori 2 e 3 hanno denominatore comune 6. 1/2 = 3/6 e 1/3 = 2/6. Totale: <b>5/6</b>.</p>
+<ul><li>Il <b>numeratore</b> è il numero sopra, il <b>denominatore</b> quello sotto. In 3/4 il numeratore è 3 e il denominatore 4.</li>
+<li><b>Somma e sottrazione:</b> portate le frazioni allo stesso denominatore, poi sommate o sottraete i numeratori.</li>
+<li><b>Moltiplicazione:</b> numeratore × numeratore, denominatore × denominatore.</li>
+<li><b>Divisione:</b> si moltiplica per la frazione inversa (capovolta).</li>
+<li>Un <b>numero misto</b> (per esempio 2 1/4) è un intero più una frazione. Prima si trasforma in frazione impropria: 9/4.</li>
+<li>Alla fine si <b>semplifica</b> con il M.C.D.</li></ul>
+<h3>Come inserire i dati</h3>
+<ul><li>La prima casella è la parte intera. Lasciatela vuota se non c’è.</li>
+<li>La casella piccola in alto è il numeratore, quella in basso il denominatore.</li>
+<li>“+ Aggiungi frazione” aggiunge un’altra frazione (fino a 5).</li>
+<li>Inserite solo numeri interi. Per 0,5 scrivete 1/2.</li></ul>
+<h3>Errori comuni</h3>
+<ul><li><b>Sommare i denominatori.</b> 1/2 + 1/3 non fa 2/5 ma 5/6.</li>
+<li><b>Dimenticare l’ordine delle operazioni.</b> × e ÷ vengono prima di + e −.</li>
+<li><b>Dividere senza capovolgere.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, non 5/6 × 4/3.</li>
+<li><b>Denominatore 0.</b> Non si divide per zero: la calcolatrice mostra “Controlla i dati”.</li></ul>''',
+ s_faq='Domande frequenti',
+ faq=[("Come si sommano frazioni con denominatori diversi?","Si portano allo stesso denominatore. Per 1/2 + 1/3 il denominatore comune è 6: 3/6 + 2/6 = 5/6. Si sommano solo i numeratori."),
+ ("Come si moltiplicano le frazioni?","Numeratore per numeratore e denominatore per denominatore. 3/4 × 2/5 = 6/20, cioè 3/10 dopo la semplificazione. Il denominatore comune non serve."),
+ ("Come si dividono le frazioni?","Si moltiplica la prima per l’inversa della seconda. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Come si trasforma un numero misto in frazione?","Si moltiplica l’intero per il denominatore e si aggiunge il numeratore. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Come si riduce una frazione ai minimi termini?","Si dividono numeratore e denominatore per il loro M.C.D. Per 15/24 il M.C.D. è 3: 15/24 = 5/8."),
+ ("Come si trasforma una frazione in numero decimale?","Si divide il numeratore per il denominatore. 3/8 = 3 ÷ 8 = 0,375. Alcune frazioni hanno infinite cifre: 1/3 = 0,333…"),
+ ("Come si inserisce una frazione negativa?","Mettete il segno meno davanti alla parte intera (−2 e 1/4 = −9/4) o davanti al numeratore se non c’è parte intera (−1/2).")],
+ end='Verificato il {chk} Regole di calcolo con le frazioni (aritmetica scolastica); esempi calcolati con questa calcolatrice.',
+ sum='<b>In breve:</b> le frazioni si sommano dopo averle portate allo stesso denominatore (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), si moltiplicano numeratore per numeratore e denominatore per denominatore, e si dividono moltiplicando per l’inversa (<b>5/6 ÷ 4/3 = 5/8</b>). La calcolatrice esegue prima × e ÷, poi + e −, e riduce il risultato ai minimi termini.')
+
+L['pt']=dict(P='/pt/fraction-calculator.html',sep=',',chk='4 de dezembro de 2026.',
+ title='Calculadora de frações online – somar, subtrair, multiplicar e dividir',
+ desc='Some, subtraia, multiplique e divida frações e números mistos: resultado simplificado, número misto e decimal. Exemplos resolvidos passo a passo.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','primeiro 1/3 × 3/4 = 1/4, depois 1/2 + 1/4','9/12 − 10/12'],
+ head=['Conta','Como resolver','Resultado','Número misto','Decimal'],
+ note='Todos os resultados foram calculados com esta calculadora e simplificados.',
+ lcd_h=['Denominadores','Denominador comum (MMC)','Exemplo'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' e ',
+ by=[('Autor','Calculadoras Hong Life'),('Verificado em','4 de dezembro de 2026'),('Método','fórmula da calculadora')],
+ toc=['Calculadora','Exemplos','Denominador comum','Como resolver','Perguntas frequentes'],toct='Nesta página',
+ s_ex='Exemplos resolvidos', s_lcd='Denominador comum – tabela rápida',
+ lcd_note='O <b>MMC</b> (mínimo múltiplo comum) é o menor número divisível pelos dois denominadores. O <b>MDC</b> (máximo divisor comum) é o maior número que divide o numerador e o denominador; é com ele que se simplifica.',
+ s_how='Como fazer contas com frações – passo a passo',
+ how_body='''<p><b>Primeiro um exemplo:</b> 1/2 + 1/3. Os denominadores 2 e 3 têm denominador comum 6. 1/2 = 3/6 e 1/3 = 2/6. Total: <b>5/6</b>.</p>
+<ul><li>O <b>numerador</b> é o número de cima; o <b>denominador</b>, o de baixo. Em 3/4, o numerador é 3 e o denominador é 4.</li>
+<li><b>Soma e subtração:</b> deixe as frações com o mesmo denominador e depois some ou subtraia os numeradores.</li>
+<li><b>Multiplicação:</b> numerador × numerador, denominador × denominador.</li>
+<li><b>Divisão:</b> repita a primeira e multiplique pelo inverso da segunda.</li>
+<li><b>Número misto</b> (por exemplo, 2 1/4) é um inteiro mais uma fração. Antes da conta, vira fração imprópria: 9/4.</li>
+<li>No fim, <b>simplifique</b> pelo MDC.</li></ul>
+<h3>Como digitar</h3>
+<ul><li>A primeira caixa é a parte inteira. Deixe vazia se não houver.</li>
+<li>A caixinha de cima é o numerador; a de baixo, o denominador.</li>
+<li>“+ Adicionar fração” acrescenta outra fração (até 5).</li>
+<li>Use só números inteiros. Para 0,5, digite 1/2.</li></ul>
+<h3>Erros comuns</h3>
+<ul><li><b>Somar os denominadores.</b> 1/2 + 1/3 não é 2/5, é 5/6.</li>
+<li><b>Esquecer a ordem das operações.</b> × e ÷ vêm antes de + e −.</li>
+<li><b>Dividir sem inverter.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, e não 5/6 × 4/3.</li>
+<li><b>Denominador 0.</b> Não existe divisão por zero: a calculadora mostra “Confira os dados”.</li></ul>''',
+ s_faq='Perguntas frequentes',
+ faq=[("Como somar frações com denominadores diferentes?","Deixe as frações com o mesmo denominador. Em 1/2 + 1/3, o denominador comum é 6: 3/6 + 2/6 = 5/6. Só os numeradores são somados."),
+ ("Como multiplicar frações?","Numerador vezes numerador e denominador vezes denominador. 3/4 × 2/5 = 6/20, que simplificado dá 3/10. Não precisa de MMC."),
+ ("Como dividir frações?","Repita a primeira e multiplique pelo inverso da segunda. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Como transformar número misto em fração?","Multiplique o inteiro pelo denominador e some o numerador. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Como simplificar uma fração?","Divida numerador e denominador pelo MDC. Em 15/24, o MDC é 3: 15/24 = 5/8."),
+ ("Como transformar fração em número decimal?","Divida o numerador pelo denominador. 3/8 = 3 ÷ 8 = 0,375. Algumas frações viram dízimas: 1/3 = 0,333…"),
+ ("Como digitar uma fração negativa?","Coloque o sinal de menos antes da parte inteira (−2 e 1/4 = −9/4) ou antes do numerador, se não houver inteiro (−1/2).")],
+ end='Verificado em {chk} Regras de operações com frações (aritmética escolar); exemplos calculados com esta calculadora.',
+ sum='<b>Resumo:</b> para somar frações, deixe-as com o mesmo denominador (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>); para multiplicar, numerador × numerador e denominador × denominador; para dividir, multiplique pelo inverso (<b>5/6 ÷ 4/3 = 5/8</b>). A calculadora faz × e ÷ antes de + e − e simplifica o resultado.')
+
+L['ar']=dict(P='/ar/fraction-calculator.html',sep='.',chk='4 ديسمبر 2026.',
+ title='حاسبة الكسور – جمع وطرح وضرب وقسمة الكسور والأعداد الكسرية',
+ desc='اجمع واطرح واضرب واقسم الكسور والأعداد الكسرية، واحصل على الناتج في أبسط صورة وكعدد كسري وعشري، مع أمثلة محلولة خطوة بخطوة.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','أولًا 1/3 × 3/4 = 1/4، ثم 1/2 + 1/4','9/12 − 10/12'],
+ head=['العملية','طريقة الحل','الناتج','عدد كسري','عشري'],
+ note='جميع النواتج محسوبة بهذه الحاسبة ومبسّطة.',
+ lcd_h=['المقامات','المقام المشترك (م.م.أ)','مثال'], lcd_ex=['1/2 = 3/6، 1/3 = 2/6','3/4 = 9/12، 5/6 = 10/12','3/8 = 9/24، 5/12 = 10/24','2/5 = 4/10'], andw=' و ',
+ by=[('إعداد','حاسبات Hong Life'),('آخر مراجعة','4 ديسمبر 2026'),('الطريقة','معادلة الحاسبة')],
+ toc=['الحاسبة','أمثلة','توحيد المقامات','طريقة الحل','أسئلة شائعة'],toct='في هذه الصفحة',
+ s_ex='أمثلة محلولة', s_lcd='توحيد المقامات – جدول سريع',
+ lcd_note='<b>المضاعف المشترك الأصغر</b> (م.م.أ) هو أصغر عدد يقبل القسمة على المقامين. <b>القاسم المشترك الأكبر</b> (ق.م.أ) هو أكبر عدد يقسم البسط والمقام معًا، وبه نبسّط الكسر.',
+ s_how='كيف تحسب الكسور – خطوة بخطوة',
+ how_body='''<p><b>مثال أولًا:</b> 1/2 + 1/3. المقام المشترك للعددين 2 و 3 هو 6. إذن 1/2 = 3/6 و 1/3 = 2/6. المجموع <b>5/6</b>.</p>
+<ul><li><b>البسط</b> هو العدد في الأعلى، و<b>المقام</b> في الأسفل. في 3/4 البسط 3 والمقام 4.</li>
+<li><b>الجمع والطرح:</b> وحّد المقامات، ثم اجمع البسوط أو اطرحها.</li>
+<li><b>الضرب:</b> البسط × البسط، والمقام × المقام.</li>
+<li><b>القسمة:</b> اقلب الكسر الثاني ثم اضرب.</li>
+<li><b>العدد الكسري</b> (مثل 2 1/4) عدد صحيح مع كسر. نحوّله أولًا إلى كسر غير فعلي: 9/4.</li>
+<li>في النهاية <b>بسّط</b> الناتج بالقاسم المشترك الأكبر.</li></ul>
+<h3>طريقة الإدخال</h3>
+<ul><li>الخانة الأولى للعدد الصحيح، اتركها فارغة إن لم يوجد.</li>
+<li>الخانة الصغيرة العلوية للبسط، والسفلية للمقام.</li>
+<li>زر «+ إضافة كسر» يضيف كسرًا آخر (حتى 5).</li>
+<li>أدخل أعدادًا صحيحة فقط. بدل 0.5 اكتب 1/2.</li></ul>
+<h3>أخطاء شائعة</h3>
+<ul><li><b>جمع المقامات.</b> 1/2 + 1/3 لا تساوي 2/5 بل 5/6.</li>
+<li><b>نسيان ترتيب العمليات.</b> الضرب والقسمة قبل الجمع والطرح.</li>
+<li><b>القسمة دون قلب الكسر.</b> 5/6 ÷ 4/3 = 5/6 × 3/4 وليس 5/6 × 4/3.</li>
+<li><b>المقام صفر.</b> لا قسمة على صفر، وستعرض الحاسبة «تحقق من الإدخال».</li></ul>''',
+ s_faq='أسئلة شائعة',
+ faq=[("كيف أجمع كسرين مقاماهما مختلفان؟","وحّد المقامات أولًا. في 1/2 + 1/3 المقام المشترك 6، إذن 3/6 + 2/6 = 5/6. نجمع البسوط فقط ويبقى المقام كما هو."),
+ ("كيف أضرب الكسور؟","البسط في البسط والمقام في المقام. 3/4 × 2/5 = 6/20، وبعد التبسيط 3/10. لا نحتاج إلى توحيد المقامات."),
+ ("كيف أقسم كسرًا على كسر؟","اضرب الكسر الأول في مقلوب الثاني. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("كيف أحوّل العدد الكسري إلى كسر؟","اضرب العدد الصحيح في المقام ثم أضف البسط. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("كيف أبسّط الكسر؟","اقسم البسط والمقام على القاسم المشترك الأكبر. في 15/24 هو 3، إذن 15/24 = 5/8."),
+ ("كيف أحوّل الكسر إلى عدد عشري؟","اقسم البسط على المقام. 3/8 = 3 ÷ 8 = 0.375. بعض الكسور لا تنتهي: 1/3 = 0.333…"),
+ ("كيف أُدخل كسرًا سالبًا؟","ضع علامة السالب قبل العدد الصحيح (−2 و 1/4 = −9/4) أو قبل البسط إن لم يوجد عدد صحيح (−1/2).")],
+ end='آخر مراجعة: {chk} قواعد العمليات على الكسور من الحساب المدرسي، والأمثلة محسوبة بهذه الحاسبة.',
+ sum='<b>باختصار:</b> نجمع الكسور بعد توحيد المقامات (<span dir="ltr">1/2 + 1/3 = 3/6 + 2/6 = 5/6</span>)، ونضربها بضرب البسط في البسط والمقام في المقام، ونقسمها بالضرب في مقلوب الكسر الثاني (<span dir="ltr">5/6 ÷ 4/3 = 5/8</span>). تُجري الحاسبة الضرب والقسمة قبل الجمع والطرح وتبسّط الناتج.')
+
+LHS=['1/2 + 1/3','2 1/4 − 3/8','3/4 × 2/5','5/6 ÷ 1 1/3','1/2 + 1/3 × 3/4','3/4 − 5/6']
+LCD=[('2','3','6'),('4','6','12'),('8','12','24'),('5','10','10')]
+
+def page(cc):
+    d=L[cc]; ar=cc=='ar'
+    M=(lambda x:f'<span dir="ltr">{x}</span>') if ar else (lambda x:x)
+    def _w(m):
+        t=m.group(0); tail=''
+        while t.endswith(')') and t.count('(')<t.count(')'): t,tail=t[:-1].rstrip(),')'+tail
+        return '<span dir="ltr">'+t+'</span>'+tail
+    W=(lambda t:re.sub(r'(?<![\w#/0-9-])[0-9−(][0-9/ ×÷=+−().…]*[0-9)…]',_w,t)) if ar else (lambda t:t)
+    rows=[[M(LHS[i]),M(d['how'][i]) if not ar or i!=4 else W(d['how'][i]),M(frs(x)),M(mixed(x)),M(dec(x,d['sep']))] for i,x in enumerate(EXV)]
+    lcd=[['<span>'+M(a)+d['andw']+M(b)+'</span>',M(c),M(d['lcd_ex'][i])] for i,(a,b,c) in enumerate(LCD)]
+    faq=[(q,W(a)) for q,a in d['faq']]
+    d=dict(d,how_body=W(d['how_body']))
+    art=(f'<h2 id="ex">{d["s_ex"]}</h2><div id="examples">'+table(d['head'],rows)+f'</div><p class="note">{d["note"]}</p>'
+         f'<h2 id="lcd">{d["s_lcd"]}</h2>'+table(d['lcd_h'],lcd)+f'<p class="note">{d["lcd_note"]}</p>'
+         f'<h2 id="how">{d["s_how"]}</h2>'+d['how_body']+
+         f'<h2 id="faq" style="margin-top:22px">{d["s_faq"]}</h2>'+''.join(f'<h3>{q}</h3><p>{a}</p>' for q,a in faq)+
+         f'<p class="note">{d["end"].format(chk=d["chk"])}</p>')
+    out=build(d['P'],d['title'],d['desc'],art,faq)
+    add_top(out,d['by'],list(zip(['form','ex','lcd','how','faq'],d['toc'])),d['toct'])
+    print(out)
+
+if __name__=='__main__':
+    for cc in (sys.argv[1:] or L): page(cc)

@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/ru/nalog-s-prodazhi-kvartiry.html",
-   "chars": 963,
-   "impr28": 1
-  },
-  {
-   "path": "/ru/fraction-calculator.html",
-   "own_words": 34,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ar/fraction-calculator.html",
-   "own_words": 37,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/pt/fraction-calculator.html",
-   "own_words": 41,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/fr/fraction-calculator.html",
-   "own_words": 42,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/it/fraction-calculator.html",
-   "own_words": 44,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/tr/kesir-hesaplama.html",
-   "own_words": 45,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/nl/scientific-calculator.html",
-   "own_words": 45,
-   "reason": "thin<250"
-  },
-  {
    "path": "/vn/fraction-calculator.html",
    "own_words": 45,
    "reason": "thin<250"
@@ -2721,6 +2681,62 @@
    "chars": 849,
    "impr28": 4,
    "done": "2026-12-04"
+  },
+  {
+   "path": "/ru/nalog-s-prodazhi-kvartiry.html",
+   "chars": 963,
+   "impr28": 1,
+   "note": "enriched 2026-12-04; fixed 2+ children option (no minimum term, п.2.1 ст.217.1)",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/ru/fraction-calculator.html",
+   "own_words": 34,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/ar/fraction-calculator.html",
+   "own_words": 37,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/pt/fraction-calculator.html",
+   "own_words": 41,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/fr/fraction-calculator.html",
+   "own_words": 42,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/it/fraction-calculator.html",
+   "own_words": 44,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/tr/kesir-hesaplama.html",
+   "own_words": 45,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "path": "/nl/scientific-calculator.html",
+   "own_words": 45,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-04; sci calc trig/decimal-comma fix (patch_sci_calc.py, 21 pages)",
+   "date": "2026-12-04"
   }
  ]
 }
