@@ -14,7 +14,7 @@ HEAD = {'en': 'Next, work out', 'ko': '이어서 계산해 보기', 'es': 'Calcu
         'sv': 'Räkna också ut', 'da': 'Beregn også', 'nb': 'Regn også ut', 'no': 'Regn også ut',
         'id': 'Hitung juga', 'ms': 'Kira juga', 'vi': 'Tính tiếp', 'ru': 'Посчитайте также', 'ar': 'احسب أيضًا',
         'hi': 'यह भी गणना करें', 'th': 'คำนวณต่อ'}
-CSS = ('<style id="hl-next-css">.hl-next{margin:12px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;'
+CSS = ('<style id="hl-next-css">.hl-next{margin:12px 0 4px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0;'
        'max-width:100%}.hl-next>span{font-size:13px;font-weight:700;opacity:.75;margin-right:2px}'
        '.hl-next a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;'
        'padding:7px 12px;border-radius:999px;border:1px solid currentColor;font-size:14px;font-weight:600;'

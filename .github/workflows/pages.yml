@@ -49,6 +49,12 @@ jobs:
         run: python3 build/patch_uk_itax.py _site
       - name: 대출 계산기 기간 0개월일 때 ∞ 표시 막기
         run: python3 build/patch_loan_n0.py _site
+      - name: 계산기(키패드) 식·기록 숫자를 나라별 표기로 (1.5 → 1,5)
+        run: python3 build/patch_calc_tokfmt.py _site
+      - name: 집 사기 vs 전세·월세 계산기 25년 대출 끝난 뒤 상환액 멈추기
+        run: python3 build/patch_rvb_term.py _site
+      - name: 러시아 НДФЛ 구간 경계(2,4 млн 등) 포함으로 고치기
+        run: python3 build/patch_ru_mrate.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
