@@ -67,6 +67,9 @@ for f in srcs:
     posts.append((meta, body))
 posts.sort(key=lambda p: p[0]['date'], reverse=True)
 os.makedirs(os.path.join(root, 'us', 'today'), exist_ok=True)
+if os.path.isdir(os.path.join(HERE, 'img_us')):  # 글 사진: build/today/img_us/<slug>/N.webp -> /us/today/img/<slug>/N.webp
+    import shutil
+    shutil.copytree(os.path.join(HERE, 'img_us'), os.path.join(root, 'us', 'today', 'img'), dirs_exist_ok=True)
 lurl = f'{B}/us/today/'
 for i, (m, body) in enumerate(posts):
     y, mo, d = m['date'].split('-')
