@@ -175,5 +175,41 @@
   "hub": "/in/index.html",
   "after": "/in/electricity-cost-calculator.html",
   "label": "Rahu Kaal Today & Choghadiya (live clock, your city)"
+ },
+ {
+  "url": "/zh/retirement-age-calculator.html",
+  "hub": "/zh/index.html",
+  "after": "/zh/retirement-savings-calculator.html",
+  "label": "退休年龄计算器（延迟退休 2027）",
+  "from": [
+   "/zh/age-calculator.html",
+   "/zh/retirement-savings-calculator.html",
+   "/zh/money/retirement-fund-needed-calculator.html"
+  ],
+  "callout": "<b>延迟退休后你几岁退休？</b> 输入出生年月，查新的法定退休年龄、退休时间和最低缴费年限（含 2027 年退休对照表）→"
+ },
+ {
+  "url": "/zh/2027-holiday-planner.html",
+  "hub": "/zh/index.html",
+  "after": "/zh/date-calculator.html",
+  "label": "2027年放假安排 · 拼假计算器",
+  "from": [
+   "/zh/days-between-dates-calculator.html",
+   "/zh/date-calculator.html",
+   "/zh/travel-budget-calculator.html"
+  ],
+  "callout": "<b>2027 年放假安排已公布：</b>春节放 9 天，请 5 天年假可连休 15 天。用拼假计算器看看你的最佳请假方案 →"
+ },
+ {
+  "url": "/zh/2027-workday-calculator.html",
+  "hub": "/zh/index.html",
+  "after": "/zh/days-between-dates-calculator.html",
+  "label": "工作日计算器（含 2027 调休）",
+  "from": [
+   "/zh/days-between-dates-calculator.html",
+   "/zh/daily-wage-calculator.html",
+   "/zh/date-calculator.html"
+  ],
+  "callout": "<b>算工作日要扣节假日、加调休：</b>2027 年共 248 个工作日。用工作日计算器算两个日期之间的工作日 →"
  }
 ]
