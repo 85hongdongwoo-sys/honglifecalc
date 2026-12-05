@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/vn/fraction-calculator.html",
-   "own_words": 45,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/nl/fraction-calculator.html",
-   "own_words": 45,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/es/fraction-calculator.html",
-   "own_words": 46,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/fraction-calculator.html",
-   "own_words": 46,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/tr/hesap-makinesi.html",
-   "own_words": 48,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/scientific-calculator.html",
-   "own_words": 48,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/my/kalkulator-pecahan.html",
-   "own_words": 49,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/se/brakraknare.html",
-   "own_words": 50,
-   "reason": "thin<250"
-  },
-  {
    "path": "/vn/scientific-calculator.html",
    "own_words": 51,
    "reason": "thin<250"
@@ -2737,6 +2697,62 @@
    "reason": "thin<250",
    "note": "enriched 2026-12-04; sci calc trig/decimal-comma fix (patch_sci_calc.py, 21 pages)",
    "date": "2026-12-04"
+  },
+  {
+   "path": "/vn/fraction-calculator.html",
+   "own_words": 45,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/nl/fraction-calculator.html",
+   "own_words": 45,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/es/fraction-calculator.html",
+   "own_words": 46,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/de/fraction-calculator.html",
+   "own_words": 46,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/tr/hesap-makinesi.html",
+   "own_words": 48,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05; KDV 20/10/1 (GİB)",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/de/scientific-calculator.html",
+   "own_words": 48,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/my/kalkulator-pecahan.html",
+   "own_words": 49,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
+  },
+  {
+   "path": "/se/brakraknare.html",
+   "own_words": 50,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05",
+   "date": "2026-12-05"
   }
  ]
 }

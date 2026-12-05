@@ -1,4 +1,4 @@
-"""Fraction calculator pages in ru, ar, pt, fr, it, tr (same calculator code as /pl/fraction-calculator.html).
+"""Fraction calculator pages in ru, ar, pt, fr, it, tr (2026-12-04); de, nl, es, vn, my, se (2026-12-05) (same calculator code as /pl/fraction-calculator.html).
 Examples are computed with Python fractions (same rules as the page: × ÷ before + −, reduce by GCD) and cross-checked in Playwright."""
 import sys; sys.path.insert(0,'/home/claude/honglifecalc/build')
 import re
@@ -255,6 +255,247 @@ L['ar']=dict(P='/ar/fraction-calculator.html',sep='.',chk='4 ديسمبر 2026.'
  ("كيف أُدخل كسرًا سالبًا؟","ضع علامة السالب قبل العدد الصحيح (−2 و 1/4 = −9/4) أو قبل البسط إن لم يوجد عدد صحيح (−1/2).")],
  end='آخر مراجعة: {chk} قواعد العمليات على الكسور من الحساب المدرسي، والأمثلة محسوبة بهذه الحاسبة.',
  sum='<b>باختصار:</b> نجمع الكسور بعد توحيد المقامات (<span dir="ltr">1/2 + 1/3 = 3/6 + 2/6 = 5/6</span>)، ونضربها بضرب البسط في البسط والمقام في المقام، ونقسمها بالضرب في مقلوب الكسر الثاني (<span dir="ltr">5/6 ÷ 4/3 = 5/8</span>). تُجري الحاسبة الضرب والقسمة قبل الجمع والطرح وتبسّط الناتج.')
+
+L['de']=dict(P='/de/fraction-calculator.html',sep=',',chk='5. Dezember 2026.',
+ title='Bruchrechner online – Brüche addieren, subtrahieren, multiplizieren, dividieren',
+ desc='Brüche und gemischte Zahlen addieren, subtrahieren, multiplizieren und dividieren. Ergebnis gekürzt, als gemischte Zahl und Dezimalzahl – mit Rechenweg.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 · 2) / (4 · 5) = 6/20','5/6 × 3/4 = 15/24','zuerst 1/3 × 3/4 = 1/4, dann 1/2 + 1/4','9/12 − 10/12'],
+ head=['Aufgabe','So rechnet man','Ergebnis','Gemischte Zahl','Dezimalzahl'],
+ note='Alle Ergebnisse wurden mit diesem Rechner berechnet und gekürzt.',
+ lcd_h=['Nenner','Hauptnenner (kgV)','Beispiel'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' und ',
+ by=[('Von','Hong Life Rechner'),('Geprüft','5. Dezember 2026'),('Methode','Formel des Rechners')],
+ toc=['Rechner','Beispiele','Hauptnenner','Rechenweg','Häufige Fragen'],toct='Auf dieser Seite',
+ s_ex='Beispiele mit Lösung', s_lcd='Hauptnenner – Spickzettel',
+ lcd_note='Das <b>kgV</b> (kleinstes gemeinsames Vielfaches) ist die kleinste Zahl, die durch beide Nenner teilbar ist – das ist der Hauptnenner. Der <b>ggT</b> (größter gemeinsamer Teiler) ist die größte Zahl, durch die Zähler und Nenner teilbar sind; durch ihn wird gekürzt.',
+ s_how='Bruchrechnen Schritt für Schritt',
+ how_body='''<p><b>Zuerst ein Beispiel:</b> 1/2 + 1/3. Die Nenner 2 und 3 haben den Hauptnenner 6. 1/2 = 3/6 und 1/3 = 2/6. Zusammen: <b>5/6</b>.</p>
+<ul><li>Der <b>Zähler</b> steht oben, der <b>Nenner</b> unten. Bei 3/4 ist 3 der Zähler und 4 der Nenner.</li>
+<li><b>Addieren und Subtrahieren:</b> Brüche auf den gleichen Nenner bringen (<b>erweitern</b>), dann nur die Zähler addieren oder subtrahieren.</li>
+<li><b>Multiplizieren:</b> Zähler mal Zähler, Nenner mal Nenner.</li>
+<li><b>Dividieren:</b> mit dem <b>Kehrwert</b> des zweiten Bruchs malnehmen. Der Kehrwert von 4/3 ist 3/4.</li>
+<li>Eine <b>gemischte Zahl</b> (z. B. 2 1/4) ist eine ganze Zahl plus ein Bruch. Vor dem Rechnen wird sie zum unechten Bruch: 9/4.</li>
+<li>Zum Schluss wird das Ergebnis mit dem ggT <b>gekürzt</b>.</li></ul>
+<h3>So geben Sie Brüche ein</h3>
+<ul><li>Das erste Feld ist die ganze Zahl. Lassen Sie es leer, wenn es keine gibt.</li>
+<li>Das kleine obere Feld ist der Zähler, das untere der Nenner.</li>
+<li>„+ Bruch hinzufügen“ fügt einen weiteren Bruch hinzu (bis zu 5).</li>
+<li>Nur ganze Zahlen eingeben. Statt 0,5 tippen Sie 1/2.</li></ul>
+<h3>Typische Fehler</h3>
+<ul><li><b>Nenner addieren.</b> 1/2 + 1/3 ist nicht 2/5, sondern 5/6.</li>
+<li><b>Punkt vor Strich vergessen.</b> Mal und geteilt kommen vor plus und minus.</li>
+<li><b>Ohne Kehrwert teilen.</b> 5/6 : 4/3 = 5/6 · 3/4, nicht 5/6 · 4/3.</li>
+<li><b>Nenner 0.</b> Durch null kann man nicht teilen – der Rechner zeigt „Eingabe prüfen“.</li></ul>''',
+ s_faq='Häufige Fragen',
+ faq=[("Wie addiert man Brüche mit verschiedenen Nennern?","Erst auf den Hauptnenner bringen. Bei 1/2 + 1/3 ist der Hauptnenner 6: 3/6 + 2/6 = 5/6. Nur die Zähler werden addiert, der Nenner bleibt."),
+ ("Wie multipliziert man Brüche?","Zähler mal Zähler und Nenner mal Nenner. 3/4 · 2/5 = 6/20, gekürzt 3/10. Einen Hauptnenner braucht man dafür nicht."),
+ ("Wie teilt man einen Bruch durch einen Bruch?","Man multipliziert mit dem Kehrwert des zweiten Bruchs. 5/6 : 4/3 = 5/6 · 3/4 = 15/24 = 5/8."),
+ ("Wie wandelt man eine gemischte Zahl in einen Bruch um?","Ganze Zahl mal Nenner, dann den Zähler dazuzählen. 2 1/4 = (2 · 4 + 1)/4 = 9/4."),
+ ("Wie kürzt man einen Bruch?","Zähler und Nenner durch ihren ggT teilen. Bei 15/24 ist der ggT 3, also 15/24 = 5/8."),
+ ("Wie wird ein Bruch zur Dezimalzahl?","Zähler durch Nenner teilen. 3/8 = 3 : 8 = 0,375. Manche Brüche haben unendlich viele Stellen: 1/3 = 0,333…"),
+ ("Wie gebe ich einen negativen Bruch ein?","Setzen Sie das Minus vor die ganze Zahl (−2 und 1/4 = −9/4) oder vor den Zähler, wenn es keine ganze Zahl gibt (−1/2).")],
+ end='Geprüft am {chk} Regeln der Bruchrechnung (Schulmathematik); alle Beispiele mit diesem Rechner berechnet.',
+ sum='<b>Kurz gesagt:</b> Brüche addiert man nach dem Gleichnamig-Machen (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), multipliziert Zähler mit Zähler und Nenner mit Nenner und teilt, indem man mit dem Kehrwert malnimmt (<b>5/6 : 4/3 = 5/8</b>). Der Rechner beachtet Punkt vor Strich und kürzt das Ergebnis.')
+
+L['nl']=dict(P='/nl/fraction-calculator.html',sep=',',chk='5 december 2026.',
+ title='Breuken rekenmachine – breuken optellen, aftrekken, vermenigvuldigen, delen',
+ desc='Tel breuken en gemengde getallen op, trek af, vermenigvuldig en deel. Uitkomst vereenvoudigd, als gemengd getal en als kommagetal. Met uitgewerkte voorbeelden.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','eerst 1/3 × 3/4 = 1/4, dan 1/2 + 1/4','9/12 − 10/12'],
+ head=['Som','Zo reken je','Uitkomst','Gemengd getal','Kommagetal'],
+ note='Alle uitkomsten zijn met deze rekenmachine berekend en vereenvoudigd.',
+ lcd_h=['Noemers','Gelijke noemer (kgv)','Voorbeeld'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' en ',
+ by=[('Door','Hong Life Rekenhulpen'),('Gecontroleerd','5 december 2026'),('Methode','formule van de rekenmachine')],
+ toc=['Rekenmachine','Voorbeelden','Gelijknamig maken','Zo reken je','Veelgestelde vragen'],toct='Op deze pagina',
+ s_ex='Uitgewerkte voorbeelden', s_lcd='Gelijknamig maken – spiekbriefje',
+ lcd_note='Het <b>kgv</b> (kleinste gemene veelvoud) is het kleinste getal dat door beide noemers deelbaar is. De <b>ggd</b> (grootste gemene deler) is het grootste getal waardoor teller en noemer allebei deelbaar zijn; daarmee vereenvoudig je.',
+ s_how='Rekenen met breuken – stap voor stap',
+ how_body='''<p><b>Eerst een voorbeeld:</b> 1/2 + 1/3. De noemers 2 en 3 worden allebei 6. 1/2 = 3/6 en 1/3 = 2/6. Samen <b>5/6</b>.</p>
+<ul><li>De <b>teller</b> staat boven, de <b>noemer</b> onder. In 3/4 is 3 de teller en 4 de noemer.</li>
+<li><b>Optellen en aftrekken:</b> maak de breuken eerst <b>gelijknamig</b> (dezelfde noemer), en tel dan alleen de tellers op of trek ze af.</li>
+<li><b>Vermenigvuldigen:</b> teller × teller, noemer × noemer.</li>
+<li><b>Delen:</b> vermenigvuldig met het <b>omgekeerde</b> van de tweede breuk. Het omgekeerde van 4/3 is 3/4.</li>
+<li>Een <b>gemengd getal</b> (bijvoorbeeld 2 1/4) is een heel getal plus een breuk. Vóór het rekenen wordt het een gewone breuk: 9/4.</li>
+<li>Tot slot <b>vereenvoudig</b> je de uitkomst met de ggd.</li></ul>
+<h3>Zo vul je het in</h3>
+<ul><li>Het eerste vak is het hele getal. Laat het leeg als er geen is.</li>
+<li>Het kleine bovenste vak is de teller, het onderste de noemer.</li>
+<li>“+ Breuk toevoegen” zet er nog een breuk bij (tot 5).</li>
+<li>Typ alleen hele getallen. Voor 0,5 typ je 1/2.</li></ul>
+<h3>Veelgemaakte fouten</h3>
+<ul><li><b>Noemers optellen.</b> 1/2 + 1/3 is niet 2/5 maar 5/6.</li>
+<li><b>Volgorde vergeten.</b> Keer en delen gaan vóór plus en min.</li>
+<li><b>Delen zonder omdraaien.</b> 5/6 : 4/3 = 5/6 × 3/4, niet 5/6 × 4/3.</li>
+<li><b>Noemer 0.</b> Delen door nul kan niet; de rekenmachine toont “Controleer de invoer”.</li></ul>''',
+ s_faq='Veelgestelde vragen',
+ faq=[("Hoe tel je breuken op met verschillende noemers?","Maak ze eerst gelijknamig. Bij 1/2 + 1/3 is de gelijke noemer 6: 3/6 + 2/6 = 5/6. Je telt alleen de tellers op; de noemer blijft hetzelfde."),
+ ("Hoe vermenigvuldig je breuken?","Teller keer teller en noemer keer noemer. 3/4 × 2/5 = 6/20, vereenvoudigd 3/10. Gelijknamig maken is hier niet nodig."),
+ ("Hoe deel je een breuk door een breuk?","Vermenigvuldig met het omgekeerde van de tweede breuk. 5/6 : 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Hoe maak je van een gemengd getal een breuk?","Vermenigvuldig het hele getal met de noemer en tel de teller erbij op. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Hoe vereenvoudig je een breuk?","Deel teller en noemer door hun ggd. Bij 15/24 is de ggd 3, dus 15/24 = 5/8."),
+ ("Hoe reken je een breuk om naar een kommagetal?","Deel de teller door de noemer. 3/8 = 3 : 8 = 0,375. Sommige breuken gaan oneindig door: 1/3 = 0,333…"),
+ ("Hoe voer ik een negatieve breuk in?","Zet het minteken voor het hele getal (−2 en 1/4 = −9/4) of voor de teller als er geen heel getal is (−1/2).")],
+ end='Gecontroleerd op {chk} Rekenregels voor breuken uit de schoolwiskunde; alle voorbeelden berekend met deze rekenmachine.',
+ sum='<b>Kort antwoord:</b> breuken tel je op nadat je ze gelijknamig hebt gemaakt (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>). Vermenigvuldigen: teller × teller en noemer × noemer. Delen: keer het omgekeerde (<b>5/6 : 4/3 = 5/8</b>). De rekenmachine doet keer en delen vóór plus en min en vereenvoudigt de uitkomst.')
+
+L['es']=dict(P='/es/fraction-calculator.html',sep=',',chk='5 de diciembre de 2026.',
+ title='Calculadora de fracciones – sumar, restar, multiplicar y dividir fracciones',
+ desc='Suma, resta, multiplica y divide fracciones y números mixtos. Resultado simplificado, como número mixto y decimal, con ejemplos resueltos paso a paso.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','primero 1/3 × 3/4 = 1/4, luego 1/2 + 1/4','9/12 − 10/12'],
+ head=['Operación','Cómo se resuelve','Resultado','Número mixto','Decimal'],
+ note='Todos los resultados se calcularon con esta calculadora y están simplificados.',
+ lcd_h=['Denominadores','Denominador común (mcm)','Ejemplo'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' y ',
+ by=[('Autor','Calculadoras Hong Life'),('Revisado','5 de diciembre de 2026'),('Método','fórmula de la calculadora')],
+ toc=['Calculadora','Ejemplos','Denominador común','Cómo se resuelve','Preguntas frecuentes'],toct='En esta página',
+ s_ex='Ejemplos resueltos', s_lcd='Denominador común – chuleta',
+ lcd_note='El <b>mcm</b> (mínimo común múltiplo) es el número más pequeño que se puede dividir entre los dos denominadores. El <b>MCD</b> (máximo común divisor) es el número más grande que divide al numerador y al denominador; con él se simplifica.',
+ s_how='Cómo operar con fracciones – paso a paso',
+ how_body='''<p><b>Primero un ejemplo:</b> 1/2 + 1/3. Los denominadores 2 y 3 tienen como denominador común 6. 1/2 = 3/6 y 1/3 = 2/6. En total, <b>5/6</b>.</p>
+<ul><li>El <b>numerador</b> es el número de arriba y el <b>denominador</b>, el de abajo. En 3/4, el numerador es 3 y el denominador, 4.</li>
+<li><b>Suma y resta:</b> pon las fracciones con el mismo denominador y después suma o resta solo los numeradores.</li>
+<li><b>Multiplicación:</b> numerador × numerador y denominador × denominador.</li>
+<li><b>División:</b> multiplica por la <b>inversa</b> de la segunda fracción (o multiplica en cruz). La inversa de 4/3 es 3/4.</li>
+<li>Un <b>número mixto</b> (por ejemplo, 2 1/4) es un entero más una fracción. Antes de operar se pasa a fracción impropia: 9/4.</li>
+<li>Al final se <b>simplifica</b> con el MCD hasta llegar a la fracción irreducible.</li></ul>
+<h3>Cómo escribir los datos</h3>
+<ul><li>La primera casilla es la parte entera. Déjala vacía si no hay.</li>
+<li>La casilla pequeña de arriba es el numerador y la de abajo, el denominador.</li>
+<li>«+ Añadir fracción» añade otra fracción (hasta 5).</li>
+<li>Escribe solo números enteros. Para 0,5, escribe 1/2.</li></ul>
+<h3>Errores frecuentes</h3>
+<ul><li><b>Sumar los denominadores.</b> 1/2 + 1/3 no es 2/5, sino 5/6.</li>
+<li><b>Olvidar la jerarquía de operaciones.</b> × y ÷ van antes que + y −.</li>
+<li><b>Dividir sin invertir.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, no 5/6 × 4/3.</li>
+<li><b>Denominador 0.</b> No se puede dividir entre cero; la calculadora muestra «Revisa los datos».</li></ul>''',
+ s_faq='Preguntas frecuentes',
+ faq=[("¿Cómo se suman fracciones con distinto denominador?","Primero se busca un denominador común. En 1/2 + 1/3 es 6: 3/6 + 2/6 = 5/6. Solo se suman los numeradores; el denominador se queda igual."),
+ ("¿Cómo se multiplican fracciones?","Numerador por numerador y denominador por denominador. 3/4 × 2/5 = 6/20, que simplificado es 3/10. No hace falta denominador común."),
+ ("¿Cómo se dividen fracciones?","Se multiplica la primera por la inversa de la segunda. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("¿Cómo se pasa un número mixto a fracción?","Se multiplica el entero por el denominador y se suma el numerador. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("¿Cómo se simplifica una fracción?","Se dividen numerador y denominador entre su MCD. En 15/24 el MCD es 3, así que 15/24 = 5/8."),
+ ("¿Cómo se pasa una fracción a decimal?","Se divide el numerador entre el denominador. 3/8 = 3 ÷ 8 = 0,375. Algunas fracciones dan decimales periódicos: 1/3 = 0,333…"),
+ ("¿Cómo escribo una fracción negativa?","Pon el signo menos delante de la parte entera (−2 y 1/4 = −9/4) o delante del numerador si no hay entero (−1/2).")],
+ end='Revisado el {chk} Reglas de operaciones con fracciones (aritmética escolar); ejemplos calculados con esta calculadora.',
+ sum='<b>En resumen:</b> las fracciones se suman tras ponerlas con el mismo denominador (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), se multiplican numerador por numerador y denominador por denominador, y se dividen multiplicando por la inversa (<b>5/6 ÷ 4/3 = 5/8</b>). La calculadora hace × y ÷ antes que + y − y simplifica el resultado.')
+
+L['vn']=dict(P='/vn/fraction-calculator.html',sep=',',chk='5/12/2026.',
+ title='Máy tính phân số – cộng, trừ, nhân, chia phân số và hỗn số',
+ desc='Cộng, trừ, nhân, chia phân số và hỗn số. Kết quả là phân số tối giản, hỗn số và số thập phân. Có ví dụ giải từng bước.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','trước 1/3 × 3/4 = 1/4, sau đó 1/2 + 1/4','9/12 − 10/12'],
+ head=['Phép tính','Cách làm','Kết quả','Hỗn số','Thập phân'],
+ note='Mọi kết quả đều được tính bằng máy tính này và đã rút gọn.',
+ lcd_h=['Mẫu số','Mẫu số chung (BCNN)','Ví dụ'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' và ',
+ by=[('Biên soạn','Máy tính Hong Life'),('Kiểm tra','5/12/2026'),('Cách tính','công thức của máy tính')],
+ toc=['Máy tính','Ví dụ','Quy đồng mẫu số','Cách làm','Câu hỏi thường gặp'],toct='Trên trang này',
+ s_ex='Ví dụ có lời giải', s_lcd='Quy đồng mẫu số – bảng nhanh',
+ lcd_note='<b>BCNN</b> (bội chung nhỏ nhất) là số nhỏ nhất chia hết cho cả hai mẫu số. <b>ƯCLN</b> (ước chung lớn nhất) là số lớn nhất mà cả tử số và mẫu số đều chia hết; dùng nó để rút gọn phân số.',
+ s_how='Cách tính phân số – từng bước',
+ how_body='''<p><b>Ví dụ trước:</b> 1/2 + 1/3. Mẫu số 2 và 3 có mẫu số chung là 6. 1/2 = 3/6 và 1/3 = 2/6. Cộng lại được <b>5/6</b>.</p>
+<ul><li><b>Tử số</b> là số ở trên, <b>mẫu số</b> là số ở dưới. Trong 3/4, tử số là 3, mẫu số là 4.</li>
+<li><b>Cộng và trừ:</b> <b>quy đồng mẫu số</b> (đưa về cùng mẫu), rồi cộng hoặc trừ các tử số.</li>
+<li><b>Nhân:</b> tử nhân tử, mẫu nhân mẫu.</li>
+<li><b>Chia:</b> nhân với <b>phân số đảo ngược</b> của phân số thứ hai. Đảo ngược của 4/3 là 3/4.</li>
+<li><b>Hỗn số</b> (ví dụ 2 1/4) gồm phần nguyên và phân số. Trước khi tính, đổi ra phân số: 9/4.</li>
+<li>Cuối cùng <b>rút gọn</b> bằng ƯCLN để được phân số tối giản.</li></ul>
+<h3>Cách nhập</h3>
+<ul><li>Ô đầu tiên là phần nguyên. Không có thì để trống.</li>
+<li>Ô nhỏ phía trên là tử số, ô phía dưới là mẫu số.</li>
+<li>Nút “+ Thêm phân số” thêm một phân số nữa (tối đa 5).</li>
+<li>Chỉ nhập số nguyên. Thay vì 0,5 hãy nhập 1/2.</li></ul>
+<h3>Lỗi hay gặp</h3>
+<ul><li><b>Cộng cả mẫu số.</b> 1/2 + 1/3 không phải 2/5 mà là 5/6.</li>
+<li><b>Quên thứ tự phép tính.</b> Nhân, chia làm trước; cộng, trừ làm sau.</li>
+<li><b>Chia mà không đảo ngược.</b> 5/6 : 4/3 = 5/6 × 3/4, không phải 5/6 × 4/3.</li>
+<li><b>Mẫu số bằng 0.</b> Không chia được cho 0; máy tính sẽ báo “Kiểm tra lại số liệu”.</li></ul>''',
+ s_faq='Câu hỏi thường gặp',
+ faq=[("Cộng hai phân số khác mẫu thế nào?","Quy đồng mẫu số trước. Với 1/2 + 1/3, mẫu số chung là 6: 3/6 + 2/6 = 5/6. Chỉ cộng tử số, giữ nguyên mẫu số."),
+ ("Nhân phân số thế nào?","Tử nhân tử, mẫu nhân mẫu. 3/4 × 2/5 = 6/20, rút gọn được 3/10. Không cần quy đồng."),
+ ("Chia phân số cho phân số thế nào?","Nhân phân số thứ nhất với phân số đảo ngược của phân số thứ hai. 5/6 : 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Đổi hỗn số ra phân số thế nào?","Lấy phần nguyên nhân mẫu số rồi cộng tử số. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Rút gọn phân số thế nào?","Chia cả tử và mẫu cho ƯCLN của chúng. Với 15/24, ƯCLN là 3, nên 15/24 = 5/8."),
+ ("Đổi phân số ra số thập phân thế nào?","Lấy tử số chia cho mẫu số. 3/8 = 3 : 8 = 0,375. Có phân số cho số thập phân vô hạn tuần hoàn: 1/3 = 0,333…"),
+ ("Nhập phân số âm thế nào?","Đặt dấu trừ trước phần nguyên (−2 và 1/4 = −9/4), hoặc trước tử số nếu không có phần nguyên (−1/2).")],
+ end='Kiểm tra ngày {chk} Quy tắc tính phân số theo toán phổ thông; mọi ví dụ được tính bằng máy tính này.',
+ sum='<b>Tóm tắt:</b> muốn cộng phân số, hãy quy đồng mẫu số trước (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>). Nhân: tử nhân tử, mẫu nhân mẫu. Chia: nhân với phân số đảo ngược (<b>5/6 : 4/3 = 5/8</b>). Máy tính làm nhân, chia trước rồi mới cộng, trừ và tự rút gọn kết quả.')
+
+L['my']=dict(P='/my/kalkulator-pecahan.html',sep='.',chk='5 Disember 2026.',
+ title='Kalkulator Pecahan – Tambah, Tolak, Darab, Bahagi Pecahan & Nombor Bercampur',
+ desc='Tambah, tolak, darab dan bahagi pecahan serta nombor bercampur. Jawapan dalam bentuk termudah, nombor bercampur dan perpuluhan, dengan contoh langkah demi langkah.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','mula-mula 1/3 × 3/4 = 1/4, kemudian 1/2 + 1/4','9/12 − 10/12'],
+ head=['Soalan','Cara kira','Jawapan','Nombor bercampur','Perpuluhan'],
+ note='Semua jawapan dikira dengan kalkulator ini dan sudah dipermudahkan.',
+ lcd_h=['Penyebut','Penyebut sama (GSTK)','Contoh'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' dan ',
+ by=[('Disediakan oleh','Kalkulator Hong Life'),('Disemak','5 Disember 2026'),('Kaedah','formula kalkulator')],
+ toc=['Kalkulator','Contoh','Menyamakan penyebut','Cara kira','Soalan lazim'],toct='Dalam halaman ini',
+ s_ex='Contoh dengan jawapan', s_lcd='Menyamakan penyebut – jadual ringkas',
+ lcd_note='<b>GSTK</b> (gandaan sepunya terkecil) ialah nombor paling kecil yang boleh dibahagi oleh kedua-dua penyebut. <b>FSTB</b> (faktor sepunya terbesar) ialah nombor paling besar yang membahagi pengangka dan penyebut; gunakan ia untuk mempermudahkan pecahan.',
+ s_how='Cara mengira pecahan – langkah demi langkah',
+ how_body='''<p><b>Contoh dahulu:</b> 1/2 + 1/3. Penyebut 2 dan 3 boleh disamakan menjadi 6. 1/2 = 3/6 dan 1/3 = 2/6. Jumlahnya <b>5/6</b>.</p>
+<ul><li><b>Pengangka</b> ialah nombor di atas, <b>penyebut</b> di bawah. Dalam 3/4, pengangka ialah 3 dan penyebut ialah 4.</li>
+<li><b>Tambah dan tolak:</b> samakan penyebut dahulu, kemudian tambah atau tolak pengangka sahaja.</li>
+<li><b>Darab:</b> pengangka × pengangka, penyebut × penyebut.</li>
+<li><b>Bahagi:</b> terbalikkan pecahan kedua, kemudian darab. Salingan 4/3 ialah 3/4.</li>
+<li><b>Nombor bercampur</b> (contohnya 2 1/4) ialah nombor bulat dan pecahan. Sebelum mengira, tukar kepada pecahan tak wajar: 9/4.</li>
+<li>Akhir sekali, <b>permudahkan</b> jawapan dengan FSTB.</li></ul>
+<h3>Cara memasukkan nombor</h3>
+<ul><li>Kotak pertama ialah nombor bulat. Biarkan kosong jika tiada.</li>
+<li>Kotak kecil di atas ialah pengangka, kotak di bawah ialah penyebut.</li>
+<li>Butang “+ Tambah pecahan” menambah satu lagi pecahan (sehingga 5).</li>
+<li>Masukkan nombor bulat sahaja. Untuk 0.5, taip 1/2.</li></ul>
+<h3>Kesilapan biasa</h3>
+<ul><li><b>Menambah penyebut.</b> 1/2 + 1/3 bukan 2/5, tetapi 5/6.</li>
+<li><b>Lupa susunan operasi.</b> Darab dan bahagi dibuat sebelum tambah dan tolak.</li>
+<li><b>Bahagi tanpa menterbalikkan.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, bukan 5/6 × 4/3.</li>
+<li><b>Penyebut 0.</b> Tidak boleh bahagi dengan sifar; kalkulator akan memaparkan “Semak input”.</li></ul>''',
+ s_faq='Soalan lazim',
+ faq=[("Bagaimana menambah pecahan yang penyebutnya berbeza?","Samakan penyebut dahulu. Untuk 1/2 + 1/3, penyebut sama ialah 6: 3/6 + 2/6 = 5/6. Hanya pengangka ditambah; penyebut kekal."),
+ ("Bagaimana mendarab pecahan?","Pengangka darab pengangka, penyebut darab penyebut. 3/4 × 2/5 = 6/20, dipermudahkan menjadi 3/10. Tidak perlu menyamakan penyebut."),
+ ("Bagaimana membahagi pecahan dengan pecahan?","Darab pecahan pertama dengan salingan pecahan kedua. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("Bagaimana menukar nombor bercampur kepada pecahan tak wajar?","Darab nombor bulat dengan penyebut, kemudian tambah pengangka. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("Bagaimana mempermudahkan pecahan?","Bahagi pengangka dan penyebut dengan FSTB. Untuk 15/24, FSTB ialah 3, jadi 15/24 = 5/8."),
+ ("Bagaimana menukar pecahan kepada perpuluhan?","Bahagi pengangka dengan penyebut. 3/8 = 3 ÷ 8 = 0.375. Ada pecahan yang perpuluhannya berulang tanpa henti: 1/3 = 0.333…"),
+ ("Bagaimana memasukkan pecahan negatif?","Letakkan tanda tolak di depan nombor bulat (−2 dan 1/4 = −9/4) atau di depan pengangka jika tiada nombor bulat (−1/2).")],
+ end='Disemak pada {chk} Peraturan operasi pecahan (matematik sekolah); semua contoh dikira dengan kalkulator ini.',
+ sum='<b>Ringkasnya:</b> pecahan ditambah selepas penyebutnya disamakan (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), didarab dengan pengangka × pengangka dan penyebut × penyebut, dan dibahagi dengan mendarab salingannya (<b>5/6 ÷ 4/3 = 5/8</b>). Kalkulator membuat darab dan bahagi dahulu, kemudian tambah dan tolak, lalu mempermudahkan jawapan.')
+
+L['se']=dict(P='/se/brakraknare.html',sep=',',chk='5 december 2026.',
+ title='Bråkräknare – addera, subtrahera, multiplicera och dividera bråk',
+ desc='Räkna med bråk och blandade tal: addition, subtraktion, multiplikation och division. Svaret förkortat, i blandad form och som decimaltal – med uträkningar.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 · 2) / (4 · 5) = 6/20','5/6 × 3/4 = 15/24','först 1/3 × 3/4 = 1/4, sedan 1/2 + 1/4','9/12 − 10/12'],
+ head=['Uppgift','Så räknar du','Svar','Blandad form','Decimaltal'],
+ note='Alla svar är uträknade med den här räknaren och förkortade.',
+ lcd_h=['Nämnare','Gemensam nämnare (MGN)','Exempel'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' och ',
+ by=[('Av','Hong Life Räknare'),('Kontrollerad','5 december 2026'),('Metod','räknarens formel')],
+ toc=['Räknare','Exempel','Gemensam nämnare','Så räknar du','Vanliga frågor'],toct='På den här sidan',
+ s_ex='Exempel med svar', s_lcd='Gemensam nämnare – fusklapp',
+ lcd_note='<b>MGN</b> (minsta gemensamma nämnare) är det minsta tal som båda nämnarna går jämnt upp i. <b>SGD</b> (största gemensamma delare) är det största tal som både täljare och nämnare kan delas med; med det förkortar du bråket.',
+ s_how='Räkna med bråk – steg för steg',
+ how_body='''<p><b>Först ett exempel:</b> 1/2 + 1/3. Nämnarna 2 och 3 har den gemensamma nämnaren 6. 1/2 = 3/6 och 1/3 = 2/6. Tillsammans <b>5/6</b>.</p>
+<ul><li><b>Täljaren</b> står överst och <b>nämnaren</b> underst. I 3/4 är 3 täljaren och 4 nämnaren.</li>
+<li><b>Addition och subtraktion:</b> <b>förläng</b> bråken så att de får samma nämnare, och räkna sedan bara med täljarna.</li>
+<li><b>Multiplikation:</b> täljare · täljare och nämnare · nämnare.</li>
+<li><b>Division:</b> multiplicera med det <b>inverterade</b> värdet av det andra bråket. 4/3 inverterat är 3/4.</li>
+<li>Ett <b>blandat tal</b> (till exempel 2 1/4) är ett heltal plus ett bråk. Före uträkningen görs det om till ett bråk: 9/4.</li>
+<li>Till sist <b>förkortar</b> du svaret med SGD.</li></ul>
+<h3>Så fyller du i</h3>
+<ul><li>Den första rutan är heltalet. Lämna den tom om det inte finns något.</li>
+<li>Den lilla övre rutan är täljaren och den undre nämnaren.</li>
+<li>”+ Lägg till bråk” lägger till ett bråk till (upp till 5).</li>
+<li>Skriv bara heltal. I stället för 0,5 skriver du 1/2.</li></ul>
+<h3>Vanliga misstag</h3>
+<ul><li><b>Att addera nämnarna.</b> 1/2 + 1/3 är inte 2/5 utan 5/6.</li>
+<li><b>Att glömma prioriteringsreglerna.</b> Gånger och delat räknas före plus och minus.</li>
+<li><b>Att dela utan att invertera.</b> 5/6 ÷ 4/3 = 5/6 · 3/4, inte 5/6 · 4/3.</li>
+<li><b>Nämnaren 0.</b> Man kan inte dela med noll; räknaren visar ”Kontrollera inmatningen”.</li></ul>''',
+ s_faq='Vanliga frågor',
+ faq=[("Hur adderar man bråk med olika nämnare?","Ge bråken samma nämnare först. För 1/2 + 1/3 är den gemensamma nämnaren 6: 3/6 + 2/6 = 5/6. Bara täljarna adderas; nämnaren är kvar."),
+ ("Hur multiplicerar man bråk?","Täljare gånger täljare och nämnare gånger nämnare. 3/4 · 2/5 = 6/20, förkortat 3/10. Någon gemensam nämnare behövs inte."),
+ ("Hur delar man ett bråk med ett bråk?","Multiplicera det första bråket med det andra bråket inverterat. 5/6 ÷ 4/3 = 5/6 · 3/4 = 15/24 = 5/8."),
+ ("Hur gör man om ett blandat tal till bråk?","Multiplicera heltalet med nämnaren och lägg till täljaren. 2 1/4 = (2 · 4 + 1)/4 = 9/4."),
+ ("Hur förkortar man ett bråk?","Dela täljare och nämnare med deras SGD. För 15/24 är SGD 3, så 15/24 = 5/8."),
+ ("Hur gör man om ett bråk till decimaltal?","Dela täljaren med nämnaren. 3/8 = 3 ÷ 8 = 0,375. Vissa bråk ger oändligt många decimaler: 1/3 = 0,333…"),
+ ("Hur skriver jag ett negativt bråk?","Sätt minustecknet före heltalet (−2 och 1/4 = −9/4) eller före täljaren om det inte finns något heltal (−1/2).")],
+ end='Kontrollerad {chk} Räkneregler för bråk från skolmatematiken; alla exempel uträknade med den här räknaren.',
+ sum='<b>Kort svar:</b> bråk adderas när de har samma nämnare (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), multipliceras täljare gånger täljare och nämnare gånger nämnare, och divideras genom att multiplicera med det inverterade bråket (<b>5/6 ÷ 4/3 = 5/8</b>). Räknaren tar gånger och delat före plus och minus och förkortar svaret.')
+
 
 LHS=['1/2 + 1/3','2 1/4 − 3/8','3/4 × 2/5','5/6 ÷ 1 1/3','1/2 + 1/3 × 3/4','3/4 − 5/6']
 LCD=[('2','3','6'),('4','6','12'),('8','12','24'),('5','10','10')]
