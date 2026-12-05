@@ -1,0 +1,178 @@
+"""Scientific calculator pages in vi, tr, ms (2026-12-05) — same calculator code as /de/scientific-calculator.html
+(fixed at deploy by build/patch_sci_calc.py). Every result below was typed into the patched page in Playwright
+(DEG mode unless noted) and matched the calculator output."""
+import sys; sys.path.insert(0,'/home/claude/honglifecalc/build')
+from enrich_lib import build, table, add_top
+R=lambda *a:list(a)
+L={}
+
+# ---------------------------------------------------------------- Vietnamese
+L['vi']=dict(P='/vn/scientific-calculator.html',chk='5/12/2026',
+ title='Máy tính khoa học online – sin, cos, tan, log, căn, giai thừa',
+ desc='Máy tính khoa học miễn phí: sin, cos, tan theo độ hoặc radian, log và ln, căn bậc hai, lũy thừa, giai thừa, tổ hợp. Có ví dụ và thứ tự phép tính.',
+ EX=[R('2^10 + sin(30)','2¹⁰ + sin 30°','1.024,5','Tính 2^10 = 1.024 và sin(30) = 0,5 trước'),
+     R('sqrt(16)+3^2','√16 + 3²','13','4 + 9'),
+     R('2^3^2','2^(3²)','512','Lũy thừa tính từ phải sang trái: 3² = 9, 2⁹ = 512'),
+     R('-2^2','−(2²)','-4','Lũy thừa được tính trước dấu trừ'),
+     R('(-2)^2','(−2)²','4','Có ngoặc thì bình phương cả −2'),
+     R('10/4','10 : 4','2,5','Dấu phẩy là dấu thập phân'),
+     R('1,5*4','1,5 × 4','6','Có thể gõ dấu phẩy'),
+     R('2pi','2π','6,2831853072','Không có dấu nhân vẫn hiểu là nhân')],
+ FN=[R('sin(30)','sin của 30°','0,5'),R('cos(60)','cos của 60°','0,5'),R('tan(45)','tan của 45°','1'),
+     R('cos(90)','cos của 90°','0'),R('asin(0,5)','Góc nào có sin bằng 0,5?','30 (độ)'),
+     R('log(1000)','logarit cơ số 10','3'),R('ln(e)','logarit tự nhiên (cơ số e)','1'),R('logb(2;8)','logarit cơ số 2 của 8','3'),
+     R('sqrt(2)','căn bậc hai','1,4142135624'),R('root(3;27)','căn bậc ba','3'),
+     R('5!','giai thừa: 5 × 4 × 3 × 2 × 1','120'),R('nCr(5;2)','tổ hợp chập 2 của 5 (không xếp thứ tự)','10'),R('nPr(5;2)','chỉnh hợp chập 2 của 5 (có thứ tự)','20'),
+     R('200*15%','15% của 200','30')],
+ h_ex=['Bạn gõ','Nghĩa là','Kết quả','Vì sao'], h_fn=['Bạn gõ','Là gì','Kết quả'],
+ note_ex='Tất cả kết quả được gõ vào chính máy tính này ngày {chk} (chế độ DEG).',
+ s_ex='Ví dụ', s_fn='Các hàm và ý nghĩa', s_ord='Máy tính tính theo thứ tự nào?', s_tip='Cần biết', s_mis='Lỗi hay gặp', s_faq='Câu hỏi thường gặp',
+ ord='''<p><b>Ví dụ trước:</b> 2^10 + sin(30). Máy tính 2^10 = 1.024 và sin(30) = 0,5 trước, rồi mới cộng: <b>1.024,5</b>.</p>
+<ol><li><b>Ngoặc</b> trước tiên.</li>
+<li><b>Hàm</b> (sin, log, sqrt…), <b>giai thừa</b> (!) và <b>phần trăm</b> (%).</li>
+<li><b>Lũy thừa</b> (^), tính từ phải sang trái: 2^3^2 = 2^9 = 512.</li>
+<li><b>Nhân và chia</b>, từ trái sang phải.</li>
+<li><b>Cộng và trừ</b>, từ trái sang phải.</li></ol>
+<p>Dễ nhớ: <b>ngoặc → lũy thừa → nhân chia → cộng trừ</b>, giống thứ tự học ở trường.</p>''',
+ tips='''<ul><li><b>Lượng giác</b> là tính toán với góc (sin, cos, tan). Hãy chọn <b>DEG</b> (độ) hoặc <b>RAD</b> (radian) trước khi tính.</li>
+<li><b>asin, acos, atan</b> tính ngược: từ giá trị ra góc. Trên máy Casio chúng là sin⁻¹, cos⁻¹, tan⁻¹ (SHIFT + sin). asin(0,5) = 30°.</li>
+<li><b>π và e</b> có phím riêng. Gõ 2pi là 2 × π; trước ngoặc, π, e và hàm có thể bỏ dấu nhân.</li>
+<li><b>%</b> chỉ chia cho 100: 15% = 0,15, nên 200*15% = 30. Muốn cộng thêm 10% vào 200, gõ 200*1,1 = 220.</li>
+<li><b>Hàm hai số</b> như root, logb, nCr, nPr: ngăn hai số bằng dấu chấm phẩy, ví dụ root(3;27).</li>
+<li><b>Số rất lớn</b> viết bằng e: 1e3 = 1.000. Kết quả rất lớn hoặc rất nhỏ cũng hiện như vậy, ví dụ 1e+15.</li>
+<li><b>Lịch sử.</b> Nhấn = hoặc Enter để lưu phép tính. Bấm vào một dòng để lấy lại. Danh sách chỉ lưu trong trình duyệt của bạn.</li></ul>''',
+ mis='''<ul><li><b>Sai chế độ góc.</b> sin(30) = −0,988 nghĩa là bạn đang ở RAD.</li>
+<li><b>Quên ngoặc.</b> sqrt(16)+9 = 13, nhưng sqrt(16+9) = 5.</li>
+<li><b>Dấu trừ và lũy thừa.</b> −2^2 = −4; muốn được 4, gõ (−2)^2.</li>
+<li><b>Chia cho 0</b> và căn của số âm cho ra dấu gạch (—).</li></ul>''',
+ FAQ=[("Vì sao sin(30) không bằng 0,5?","Vì máy đang ở <b>RAD</b> (radian). Khi đó 30 là 30 radian và sin(30) = −0,988. Chọn <b>DEG</b> (độ) thì sin(30) = 0,5. Bài tập ở trường hầu như dùng độ."),
+  ("DEG và RAD khác nhau thế nào?","Đây là hai cách đo góc. <b>DEG</b> = độ: một vòng tròn là 360°. <b>RAD</b> = radian: một vòng tròn là 2π ≈ 6,28. 180° đúng bằng π. Ở RAD, sin(pi/2) = 1, giống sin(90) ở DEG."),
+  ("Tính căn bậc hai, căn bậc ba thế nào?","Căn bậc hai: sqrt(2) hoặc phím √, ra 1,4142135624. Căn bậc n: root(n;x), ví dụ root(3;27) = 3. Cũng có thể dùng lũy thừa: 27^(1/3) = 3."),
+  ("log và ln khác nhau thế nào?","log là logarit cơ số 10: log(1000) = 3 vì 10³ = 1000. ln là logarit cơ số e (≈ 2,718): ln(e) = 1. Cơ số khác thì gõ logb(cơ số;số): logb(2;8) = 3 vì 2³ = 8."),
+  ("Vì sao −2^2 bằng −4?","Lũy thừa được tính trước dấu trừ, đúng quy ước toán học: −2² = −(2 × 2) = −4. Muốn bình phương −2, dùng ngoặc: (−2)^2 = 4."),
+  ("Vì sao tan(90) không có kết quả?","tan 90° không xác định: tan = sin : cos, mà cos 90° = 0. Không chia được cho 0, nên máy hiện dấu gạch (—)."),
+  ("Tính giai thừa, tổ hợp, chỉnh hợp thế nào?","Giai thừa: gõ số rồi dấu !, ví dụ 5! = 120 (chỉ dùng cho số nguyên từ 0, 0! = 1). Tổ hợp chập 2 của 5: nCr(5;2) = 10. Chỉnh hợp chập 2 của 5: nPr(5;2) = 20.")],
+ end='Kiểm tra ngày {chk}. Quy tắc tính và định nghĩa theo toán phổ thông; mọi ví dụ được gõ vào chính máy tính này.',
+ by=[('Thực hiện','Máy tính Hong Life'),('Kiểm tra','{chk}'),('Cách làm','gõ vào chính máy tính này')],
+ toc=['Máy tính','Ví dụ','Các hàm','Thứ tự phép tính','Cần biết','Câu hỏi thường gặp'],toct='Trong trang này',
+ sum='<b>Tóm tắt:</b> chọn <b>DEG</b> để tính theo độ (sin 30° = <b>0,5</b>, cos 60° = 0,5, tan 45° = 1). Máy tính theo thứ tự ngoặc → hàm → lũy thừa → nhân chia → cộng trừ, nên 2^10 + sin(30) = <b>1.024,5</b>. Dấu phẩy là dấu thập phân; hàm hai số dùng dấu chấm phẩy: root(3;27) = 3.')
+
+# ---------------------------------------------------------------- Turkish
+L['tr']=dict(P='/tr/bilimsel-hesap-makinesi.html',chk='5 Aralık 2026',
+ title='Bilimsel Hesap Makinesi Online – sin, cos, tan, log, Karekök',
+ desc='Ücretsiz bilimsel hesap makinesi: derece veya radyanla sin, cos, tan, log ve ln, karekök, üs, faktöriyel, kombinasyon. Örnekler ve işlem önceliği.',
+ EX=[R('2^10 + sin(30)','2¹⁰ + sin 30°','1.024,5','Önce 2^10 = 1.024 ve sin(30) = 0,5'),
+     R('sqrt(16)+3^2','√16 + 3²','13','4 + 9'),
+     R('2^3^2','2^(3²)','512','Üsler sağdan sola: 3² = 9, 2⁹ = 512'),
+     R('-2^2','−(2²)','-4','Üs, eksi işaretinden önce hesaplanır'),
+     R('(-2)^2','(−2)²','4','Parantezle −2’nin karesi alınır'),
+     R('10/4','10 : 4','2,5','Ondalık ayırıcı virgüldür'),
+     R('1,5*4','1,5 × 4','6','Virgül yazabilirsiniz'),
+     R('2pi','2π','6,2831853072','Çarpı işareti olmadan da çarpar')],
+ FN=[R('sin(30)','30°’nin sinüsü','0,5'),R('cos(60)','60°’nin kosinüsü','0,5'),R('tan(45)','45°’nin tanjantı','1'),
+     R('cos(90)','90°’nin kosinüsü','0'),R('asin(0,5)','Sinüsü 0,5 olan açı hangisi?','30 (derece)'),
+     R('log(1000)','10 tabanında logaritma','3'),R('ln(e)','doğal logaritma (e tabanı)','1'),R('logb(2;8)','2 tabanında logaritma','3'),
+     R('sqrt(2)','karekök','1,4142135624'),R('root(3;27)','küpkök (3. dereceden kök)','3'),
+     R('5!','faktöriyel: 5 × 4 × 3 × 2 × 1','120'),R('nCr(5;2)','kombinasyon: 5’in 2’li seçimi (sıra önemsiz)','10'),R('nPr(5;2)','permütasyon: 5’in 2’li dizilişi (sıra önemli)','20'),
+     R('200*15%','200’ün %15’i','30')],
+ h_ex=['Yazdığınız','Anlamı','Sonuç','Neden'], h_fn=['Yazdığınız','Nedir','Sonuç'],
+ note_ex='Tüm sonuçlar {chk} tarihinde bu hesap makinesine yazılarak bulundu (DEG modu).',
+ s_ex='Örnekler', s_fn='Fonksiyonlar ve ne işe yaradıkları', s_ord='Hesap makinesi hangi sırayla hesaplar?', s_tip='Bilmeniz gerekenler', s_mis='Sık yapılan hatalar', s_faq='Sık sorulan sorular',
+ ord='''<p><b>Önce bir örnek:</b> 2^10 + sin(30). Hesap makinesi önce 2^10 = 1.024 ve sin(30) = 0,5 bulur. Sonra toplar: <b>1.024,5</b>.</p>
+<ol><li>Önce <b>parantezler</b>.</li>
+<li><b>Fonksiyonlar</b> (sin, log, sqrt…), <b>faktöriyel</b> (!) ve <b>yüzde</b> (%).</li>
+<li><b>Üsler</b> (^), sağdan sola: 2^3^2 = 2^9 = 512.</li>
+<li><b>Çarpma ve bölme</b>, soldan sağa.</li>
+<li><b>Toplama ve çıkarma</b>, soldan sağa.</li></ol>
+<p>Kısaca: <b>parantez → üs → çarpma-bölme → toplama-çıkarma</b>. Okulda öğrenilen işlem önceliğinin aynısı.</p>''',
+ tips='''<ul><li><b>Trigonometri</b> açılarla yapılan hesaptır (sin, cos, tan). Hesaptan önce <b>DEG</b> (derece) veya <b>RAD</b> (radyan) seçin.</li>
+<li><b>asin, acos, atan</b> tersini bulur: değerden açıya. Okul hesap makinelerinde sin⁻¹, cos⁻¹, tan⁻¹ (arcsin) diye geçer. asin(0,5) = 30°.</li>
+<li><b>π ve e</b> için ayrı tuş var. 2pi yazarsanız 2 × π olur; parantez, π, e ve fonksiyonların önünde çarpı işareti gerekmez.</li>
+<li><b>%</b> yalnızca 100’e böler: %15 = 0,15, yani 200*15% = 30. 200’e %20 eklemek için 200*1,2 = 240 yazın.</li>
+<li><b>İki sayılı fonksiyonlarda</b> (root, logb, nCr, nPr) sayıları noktalı virgülle ayırın: root(3;27).</li>
+<li><b>Çok büyük sayılar</b> e ile yazılır: 1e3 = 1.000. Çok büyük veya çok küçük sonuçlar da böyle görünür, örneğin 1e+15.</li>
+<li><b>Geçmiş.</b> = veya Enter ile işlem kaydedilir. Bir satıra tıklayınca geri gelir. Liste yalnızca kendi tarayıcınızda kalır.</li></ul>''',
+ mis='''<ul><li><b>Yanlış açı modu.</b> sin(30) = −0,988 çıkıyorsa RAD modundasınız.</li>
+<li><b>Parantezi unutmak.</b> sqrt(16)+9 = 13, ama sqrt(16+9) = 5.</li>
+<li><b>Eksi ve üs.</b> −2^2 = −4; 4 için (−2)^2 yazın.</li>
+<li><b>Sıfıra bölme</b> ve negatif sayının karekökü çizgi (—) verir.</li></ul>''',
+ FAQ=[("sin(30) neden 0,5 çıkmıyor?","Hesap makinesi <b>RAD</b> (radyan) modundadır. O zaman 30, 30 radyan demektir ve sin(30) = −0,988 olur. <b>DEG</b> (derece) seçin: sin(30) = 0,5. Okulda neredeyse her zaman derece kullanılır."),
+  ("DEG ile RAD arasındaki fark nedir?","Açıyı ölçmenin iki yolu. <b>DEG</b> = derece: tam bir çember 360°’dir. <b>RAD</b> = radyan: tam çember 2π ≈ 6,28’dir. 180° tam olarak π’dir. RAD modunda sin(pi/2) = 1, DEG modunda sin(90) = 1 ile aynıdır."),
+  ("Karekök ve küpkök nasıl alınır?","Karekök: sqrt(2) ya da √ tuşu, sonuç 1,4142135624. Başka kökler: root(n;x), örneğin root(3;27) = 3. Üs olarak da yazılabilir: 27^(1/3) = 3."),
+  ("log ile ln arasındaki fark nedir?","log 10 tabanında logaritmadır: log(1000) = 3, çünkü 10³ = 1000. ln, e (≈ 2,718) tabanındadır: ln(e) = 1. Başka bir taban için logb(taban;sayı) yazın: logb(2;8) = 3, çünkü 2³ = 8."),
+  ("−2^2 neden −4?","Matematikte olduğu gibi üs, eksi işaretinden önce hesaplanır: −2² = −(2 × 2) = −4. “Eksi ikinin karesi” için parantez kullanın: (−2)^2 = 4."),
+  ("tan(90) neden sonuç vermiyor?","tan 90° tanımsızdır: tan = sin ÷ cos ve cos 90° = 0. Sıfıra bölünemez, bu yüzden hesap makinesi çizgi (—) gösterir."),
+  ("Faktöriyel, kombinasyon ve permütasyon nasıl hesaplanır?","Faktöriyel: sayıyı yazıp ! ekleyin, 5! = 120 (0’dan başlayan tam sayılar için; 0! = 1). 5’in 2’li kombinasyonu: nCr(5;2) = 10. 5’in 2’li permütasyonu: nPr(5;2) = 20.")],
+ end='Kontrol: {chk}. Hesap kuralları ve tanımlar okul matematiğinden; tüm örnekler bu hesap makinesine yazıldı.',
+ by=[('Hazırlayan','Hong Life Hesaplayıcılar'),('Kontrol','{chk}'),('Yöntem','bu hesap makinesine yazıldı')],
+ toc=['Hesap makinesi','Örnekler','Fonksiyonlar','İşlem önceliği','Bilmeniz gerekenler','Sık sorulan sorular'],toct='Bu sayfada',
+ sum='<b>Kısaca:</b> derece için <b>DEG</b> seçin (sin 30° = <b>0,5</b>, cos 60° = 0,5, tan 45° = 1). Hesap makinesi parantez → fonksiyon → üs → çarpma-bölme → toplama-çıkarma sırasıyla hesaplar; 2^10 + sin(30) = <b>1.024,5</b>. Ondalık için virgül, iki sayılı fonksiyonlarda noktalı virgül kullanılır: root(3;27) = 3.')
+
+# ---------------------------------------------------------------- Malay
+L['ms']=dict(P='/my/kalkulator-saintifik.html',chk='5 Disember 2026',
+ title='Kalkulator Saintifik Online – sin, cos, tan, log, Punca Kuasa',
+ desc='Kalkulator saintifik percuma: sin, cos, tan dalam darjah atau radian, log dan ln, punca kuasa, kuasa, faktorial dan kombinasi. Dengan contoh dan tertib operasi.',
+ EX=[R('2^10 + sin(30)','2¹⁰ + sin 30°','1,024.5','Mula-mula 2^10 = 1,024 dan sin(30) = 0.5'),
+     R('sqrt(16)+3^2','√16 + 3²','13','4 + 9'),
+     R('2^3^2','2^(3²)','512','Kuasa dikira dari kanan ke kiri: 3² = 9, 2⁹ = 512'),
+     R('-2^2','−(2²)','-4','Kuasa dikira sebelum tanda tolak'),
+     R('(-2)^2','(−2)²','4','Dengan kurungan, −2 dikuasaduakan'),
+     R('10/4','10 ÷ 4','2.5','Titik ialah tanda perpuluhan'),
+     R('1.5*4','1.5 × 4','6','Tulis perpuluhan dengan titik'),
+     R('2pi','2π','6.2831853072','Tanpa tanda darab pun tetap didarab')],
+ FN=[R('sin(30)','sinus 30°','0.5'),R('cos(60)','kosinus 60°','0.5'),R('tan(45)','tangen 45°','1'),
+     R('cos(90)','kosinus 90°','0'),R('asin(0.5)','Sudut manakah yang sinusnya 0.5?','30 (darjah)'),
+     R('log(1000)','logaritma asas 10','3'),R('ln(e)','logaritma jati (asas e)','1'),R('logb(2,8)','logaritma asas 2 bagi 8','3'),
+     R('sqrt(2)','punca kuasa dua','1.4142135624'),R('root(3,27)','punca kuasa tiga','3'),
+     R('5!','faktorial: 5 × 4 × 3 × 2 × 1','120'),R('nCr(5,2)','gabungan: pilih 2 daripada 5 (tertib tidak penting)','10'),R('nPr(5,2)','pilih atur: susun 2 daripada 5 (tertib penting)','20'),
+     R('200*15%','15% daripada 200','30')],
+ h_ex=['Anda taip','Maksudnya','Jawapan','Sebab'], h_fn=['Anda taip','Apakah itu','Jawapan'],
+ note_ex='Semua jawapan ditaip ke dalam kalkulator ini pada {chk} (mod DEG).',
+ s_ex='Contoh', s_fn='Fungsi dan kegunaannya', s_ord='Dalam tertib apakah kalkulator mengira?', s_tip='Perlu tahu', s_mis='Kesilapan biasa', s_faq='Soalan lazim',
+ ord='''<p><b>Contoh dahulu:</b> 2^10 + sin(30). Kalkulator mengira 2^10 = 1,024 dan sin(30) = 0.5 dahulu, kemudian menambah: <b>1,024.5</b>.</p>
+<ol><li><b>Kurungan</b> dahulu.</li>
+<li><b>Fungsi</b> (sin, log, sqrt…), <b>faktorial</b> (!) dan <b>peratus</b> (%).</li>
+<li><b>Kuasa</b> (^), dari kanan ke kiri: 2^3^2 = 2^9 = 512.</li>
+<li><b>Darab dan bahagi</b>, dari kiri ke kanan.</li>
+<li><b>Tambah dan tolak</b>, dari kiri ke kanan.</li></ol>
+<p>Mudah diingat: <b>kurungan → kuasa → darab-bahagi → tambah-tolak</b>, sama seperti yang diajar di sekolah.</p>''',
+ tips='''<ul><li><b>Trigonometri</b> ialah pengiraan dengan sudut (sin, cos, tan). Pilih <b>DEG</b> (darjah) atau <b>RAD</b> (radian) sebelum mengira.</li>
+<li><b>asin, acos, atan</b> mengira secara songsang: daripada nilai kepada sudut. Pada kalkulator sekolah ia ditulis sin⁻¹, cos⁻¹, tan⁻¹ (SHIFT + sin). asin(0.5) = 30°.</li>
+<li><b>π dan e</b> ada butang sendiri. Taip 2pi untuk 2 × π; tanda darab boleh ditinggalkan sebelum kurungan, π, e dan fungsi.</li>
+<li><b>%</b> hanya membahagi dengan 100: 15% = 0.15, jadi 200*15% = 30. Untuk menambah 10% pada 200, taip 200*1.1 = 220.</li>
+<li><b>Fungsi dua nombor</b> (root, logb, nCr, nPr): pisahkan nombor dengan koma, contohnya root(3,27).</li>
+<li><b>Nombor sangat besar</b> ditulis dengan e: 1e3 = 1,000. Jawapan yang sangat besar atau kecil juga dipaparkan begitu, contohnya 1e+15.</li>
+<li><b>Sejarah.</b> Tekan = atau Enter untuk menyimpan pengiraan. Klik satu baris untuk memanggilnya semula. Senarai ini hanya disimpan dalam pelayar anda.</li></ul>''',
+ mis='''<ul><li><b>Mod sudut salah.</b> Jika sin(30) = −0.988, anda berada dalam mod RAD.</li>
+<li><b>Lupa kurungan.</b> sqrt(16)+9 = 13, tetapi sqrt(16+9) = 5.</li>
+<li><b>Tolak dan kuasa.</b> −2^2 = −4; untuk mendapat 4, taip (−2)^2.</li>
+<li><b>Koma sebagai perpuluhan.</b> Tulis 1.5, bukan 1,5. Koma memisahkan nombor dalam fungsi seperti root(3,27).</li>
+<li><b>Bahagi dengan 0</b> dan punca kuasa nombor negatif memberi sengkang (—).</li></ul>''',
+ FAQ=[("Mengapa sin(30) bukan 0.5?","Kalkulator berada dalam mod <b>RAD</b> (radian). Dalam mod ini 30 bermaksud 30 radian, dan sin(30) = −0.988. Pilih <b>DEG</b> (darjah): sin(30) = 0.5. Soalan sekolah hampir selalu menggunakan darjah."),
+  ("Apakah beza DEG dan RAD?","Dua cara mengukur sudut. <b>DEG</b> = darjah: satu bulatan penuh ialah 360°. <b>RAD</b> = radian: satu bulatan penuh ialah 2π ≈ 6.28. 180° sama dengan π. Dalam mod RAD, sin(pi/2) = 1, sama seperti sin(90) dalam mod DEG."),
+  ("Bagaimana mengira punca kuasa dua dan punca kuasa tiga?","Punca kuasa dua: sqrt(2) atau butang √, jawapannya 1.4142135624. Punca kuasa lain: root(n,x), contohnya root(3,27) = 3. Boleh juga sebagai kuasa: 27^(1/3) = 3."),
+  ("Apakah beza log dan ln?","log ialah logaritma asas 10: log(1000) = 3 kerana 10³ = 1000. ln menggunakan asas e (≈ 2.718): ln(e) = 1. Untuk asas lain, taip logb(asas,nombor): logb(2,8) = 3 kerana 2³ = 8."),
+  ("Mengapa −2^2 sama dengan −4?","Kuasa dikira sebelum tanda tolak, seperti peraturan matematik: −2² = −(2 × 2) = −4. Untuk “negatif dua kuasa dua”, gunakan kurungan: (−2)^2 = 4."),
+  ("Mengapa tan(90) tiada jawapan?","tan 90° tidak tertakrif: tan = sin ÷ cos, dan cos 90° = 0. Tidak boleh bahagi dengan sifar, jadi kalkulator memaparkan sengkang (—)."),
+  ("Bagaimana mengira faktorial, gabungan dan pilih atur?","Faktorial: taip nombor kemudian !, contohnya 5! = 120 (hanya nombor bulat dari 0; 0! = 1). Gabungan 2 daripada 5: nCr(5,2) = 10. Pilih atur 2 daripada 5: nPr(5,2) = 20.")],
+ end='Disemak pada {chk}. Peraturan pengiraan dan takrif daripada matematik sekolah; semua contoh ditaip ke dalam kalkulator ini.',
+ by=[('Oleh','Kalkulator Hong Life'),('Disemak','{chk}'),('Kaedah','ditaip ke dalam kalkulator ini')],
+ toc=['Kalkulator','Contoh','Fungsi','Tertib operasi','Perlu tahu','Soalan lazim'],toct='Dalam halaman ini',
+ sum='<b>Ringkasnya:</b> pilih <b>DEG</b> untuk darjah (sin 30° = <b>0.5</b>, cos 60° = 0.5, tan 45° = 1). Kalkulator mengira mengikut tertib kurungan → fungsi → kuasa → darab-bahagi → tambah-tolak, jadi 2^10 + sin(30) = <b>1,024.5</b>. Perpuluhan ditulis dengan titik; fungsi dua nombor dipisah dengan koma: root(3,27) = 3.')
+
+
+def page(cc):
+    d=L[cc]; chk=d['chk']
+    art=(f'<h2 id="ex">{d["s_ex"]}</h2><div id="examples">'+table(d['h_ex'],d['EX'])+'</div>'
+         f'<p class="note">{d["note_ex"].format(chk=chk)}</p>'
+         f'<h2 id="fn">{d["s_fn"]}</h2>'+table(d['h_fn'],d['FN'])+
+         f'<h2 id="ord">{d["s_ord"]}</h2>'+d['ord']+
+         f'<h2 id="tips">{d["s_tip"]}</h2>'+d['tips']+f'<h3>{d["s_mis"]}</h3>'+d['mis']+
+         f'<h2 id="faq" style="margin-top:22px">{d["s_faq"]}</h2>'+''.join(f'<h3>{q}</h3><p>{a}</p>' for q,a in d['FAQ'])+
+         f'<p class="note">{d["end"].format(chk=chk)}</p>')
+    out=build(d['P'],d['title'],d['desc'],art,d['FAQ'])
+    add_top(out,[(a,b.format(chk=chk)) for a,b in d['by']],list(zip(['form','ex','fn','ord','tips','faq'],d['toc'])),d['toct'])
+    print(out)
+
+if __name__=='__main__':
+    for cc in (sys.argv[1:] or L): page(cc)

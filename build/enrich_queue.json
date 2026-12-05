@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/vn/scientific-calculator.html",
-   "own_words": 51,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/no/brokkalkulator.html",
-   "own_words": 54,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/zh/calculator.html",
-   "own_words": 55,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/en/fraction-calculator.html",
-   "own_words": 56,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/tr/bilimsel-hesap-makinesi.html",
-   "own_words": 57,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/my/kalkulator-saintifik.html",
-   "own_words": 60,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/percentage-calculator.html",
-   "own_words": 61,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/hi/fraction-calculator.html",
-   "own_words": 63,
-   "reason": "thin<250"
-  },
-  {
    "path": "/se/vetenskaplig-miniraknare.html",
    "own_words": 63,
    "reason": "thin<250"
@@ -2753,6 +2713,54 @@
    "reason": "thin<250",
    "note": "enriched 2026-12-05",
    "date": "2026-12-05"
+  },
+  {
+   "path": "/vn/scientific-calculator.html",
+   "own_words": 51,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/no/brokkalkulator.html",
+   "own_words": 54,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/zh/calculator.html",
+   "own_words": 55,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/en/fraction-calculator.html",
+   "own_words": 56,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/tr/bilimsel-hesap-makinesi.html",
+   "own_words": 57,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/my/kalkulator-saintifik.html",
+   "own_words": 60,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/de/percentage-calculator.html",
+   "own_words": 61,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/hi/fraction-calculator.html",
+   "own_words": 63,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-05"
   }
  ]
 }

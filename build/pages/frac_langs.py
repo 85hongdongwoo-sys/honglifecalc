@@ -1,4 +1,4 @@
-"""Fraction calculator pages in ru, ar, pt, fr, it, tr (2026-12-04); de, nl, es, vn, my, se (2026-12-05) (same calculator code as /pl/fraction-calculator.html).
+"""Fraction calculator pages in ru, ar, pt, fr, it, tr (2026-12-04); de, nl, es, vn, my, se, no, en, hi (2026-12-05) (same calculator code as /pl/fraction-calculator.html).
 Examples are computed with Python fractions (same rules as the page: × ÷ before + −, reduce by GCD) and cross-checked in Playwright."""
 import sys; sys.path.insert(0,'/home/claude/honglifecalc/build')
 import re
@@ -495,6 +495,126 @@ L['se']=dict(P='/se/brakraknare.html',sep=',',chk='5 december 2026.',
  ("Hur skriver jag ett negativt bråk?","Sätt minustecknet före heltalet (−2 och 1/4 = −9/4) eller före täljaren om det inte finns något heltal (−1/2).")],
  end='Kontrollerad {chk} Räkneregler för bråk från skolmatematiken; alla exempel uträknade med den här räknaren.',
  sum='<b>Kort svar:</b> bråk adderas när de har samma nämnare (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), multipliceras täljare gånger täljare och nämnare gånger nämnare, och divideras genom att multiplicera med det inverterade bråket (<b>5/6 ÷ 4/3 = 5/8</b>). Räknaren tar gånger och delat före plus och minus och förkortar svaret.')
+
+L['no']=dict(P='/no/brokkalkulator.html',sep=',',chk='5. desember 2026.',
+ title='Brøkkalkulator – legg sammen, trekk fra, gang og del brøker',
+ desc='Regn med brøker og blandede tall: addisjon, subtraksjon, multiplikasjon og divisjon. Svaret forkortet, som blandet tall og desimaltall – med utregning.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 · 2) / (4 · 5) = 6/20','5/6 · 3/4 = 15/24','først 1/3 · 3/4 = 1/4, så 1/2 + 1/4','9/12 − 10/12'],
+ head=['Oppgave','Slik regner du','Svar','Blandet tall','Desimaltall'],
+ note='Alle svar er regnet ut med denne kalkulatoren og forkortet.',
+ lcd_h=['Nevnere','Fellesnevner (MFM)','Eksempel'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' og ',
+ by=[('Av','Hong Life Kalkulatorer'),('Kontrollert','5. desember 2026'),('Metode','kalkulatorens formel')],
+ toc=['Kalkulator','Eksempler','Fellesnevner','Slik regner du','Vanlige spørsmål'],toct='På denne siden',
+ s_ex='Eksempler med svar', s_lcd='Fellesnevner – huskelapp',
+ lcd_note='<b>MFM</b> (minste felles multiplum) er det minste tallet som begge nevnerne går opp i. <b>SFF</b> (største felles faktor) er det største tallet som både teller og nevner kan deles på; med det forkorter du brøken.',
+ s_how='Regne med brøk – steg for steg',
+ how_body='''<p><b>Først et eksempel:</b> 1/2 + 1/3. Nevnerne 2 og 3 har fellesnevneren 6. 1/2 = 3/6 og 1/3 = 2/6. Til sammen <b>5/6</b>.</p>
+<ul><li><b>Telleren</b> står over brøkstreken og <b>nevneren</b> under. I 3/4 er 3 telleren og 4 nevneren.</li>
+<li><b>Addisjon og subtraksjon:</b> <b>utvid</b> brøkene så de får samme nevner, og regn så bare med tellerne.</li>
+<li><b>Multiplikasjon:</b> teller · teller og nevner · nevner.</li>
+<li><b>Divisjon:</b> gang med den <b>omvendte</b> brøken. 4/3 snudd blir 3/4.</li>
+<li>Et <b>blandet tall</b> (for eksempel 2 1/4) er et heltall pluss en brøk. Før utregningen gjøres det om til en uekte brøk: 9/4.</li>
+<li>Til slutt <b>forkorter</b> du svaret med SFF.</li></ul>
+<h3>Slik fyller du ut</h3>
+<ul><li>Den første ruten er heltallet. La den stå tom hvis det ikke finnes noe heltall.</li>
+<li>Den lille øverste ruten er telleren, den nederste er nevneren.</li>
+<li>«+ Legg til brøk» legger til en brøk til (opptil 5).</li>
+<li>Skriv bare hele tall. I stedet for 0,5 skriver du 1/2.</li></ul>
+<h3>Vanlige feil</h3>
+<ul><li><b>Å legge sammen nevnerne.</b> 1/2 + 1/3 er ikke 2/5, men 5/6.</li>
+<li><b>Å glemme regnerekkefølgen.</b> Ganging og deling kommer før pluss og minus.</li>
+<li><b>Å dele uten å snu brøken.</b> 5/6 : 4/3 = 5/6 · 3/4, ikke 5/6 · 4/3.</li>
+<li><b>Nevneren 0.</b> Man kan ikke dele på null; kalkulatoren viser «Sjekk inndataene».</li></ul>''',
+ s_faq='Vanlige spørsmål',
+ faq=[("Hvordan legger man sammen brøker med ulike nevnere?","Gi brøkene samme nevner først. For 1/2 + 1/3 er fellesnevneren 6: 3/6 + 2/6 = 5/6. Bare tellerne legges sammen; nevneren blir stående."),
+ ("Hvordan ganger man brøker?","Teller ganger teller og nevner ganger nevner. 3/4 · 2/5 = 6/20, forkortet 3/10. Du trenger ingen fellesnevner."),
+ ("Hvordan deler man en brøk på en brøk?","Gang den første brøken med den andre brøken snudd. 5/6 : 4/3 = 5/6 · 3/4 = 15/24 = 5/8."),
+ ("Hvordan gjør man et blandet tall om til brøk?","Gang heltallet med nevneren og legg til telleren. 2 1/4 = (2 · 4 + 1)/4 = 9/4."),
+ ("Hvordan forkorter man en brøk?","Del teller og nevner på største felles faktor. For 15/24 er SFF 3, så 15/24 = 5/8."),
+ ("Hvordan gjør man en brøk om til desimaltall?","Del telleren på nevneren. 3/8 = 3 : 8 = 0,375. Noen brøker gir uendelig mange desimaler: 1/3 = 0,333…"),
+ ("Hvordan skriver jeg en negativ brøk?","Sett minustegnet foran heltallet (−2 og 1/4 = −9/4) eller foran telleren hvis det ikke er noe heltall (−1/2).")],
+ end='Kontrollert {chk} Regneregler for brøk fra skolematematikken; alle eksempler regnet ut med denne kalkulatoren.',
+ sum='<b>Kort svar:</b> brøker legges sammen når de har samme nevner (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), ganges teller med teller og nevner med nevner, og deles ved å gange med den omvendte brøken (<b>5/6 : 4/3 = 5/8</b>). Kalkulatoren tar ganging og deling før pluss og minus og forkorter svaret.')
+
+L['en']=dict(P='/en/fraction-calculator.html',sep='.',chk='5 December 2026.',
+ title='Fraction Calculator – Add, Subtract, Multiply & Divide Fractions',
+ desc='Add, subtract, multiply and divide fractions and mixed numbers. Answer in simplest form, as a mixed number and as a decimal, with worked examples.',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','first 1/3 × 3/4 = 1/4, then 1/2 + 1/4','9/12 − 10/12'],
+ head=['Problem','How to work it out','Answer','Mixed number','Decimal'],
+ note='Every answer was worked out with this calculator and is in simplest form.',
+ lcd_h=['Denominators','Common denominator (LCD)','Example'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' and ',
+ by=[('By','Hong Life Calculators'),('Checked','5 December 2026'),('Method','the calculator’s own formula')],
+ toc=['Calculator','Examples','Common denominator','Step by step','FAQ'],toct='On this page',
+ s_ex='Worked examples', s_lcd='Common denominators – cheat sheet',
+ lcd_note='The <b>LCD</b> (least common denominator) is the smallest number both denominators divide into. The <b>GCF</b> (greatest common factor) is the biggest number that divides both the top and the bottom; dividing by it simplifies the fraction.',
+ s_how='How to work with fractions – step by step',
+ how_body='''<p><b>Example first:</b> 1/2 + 1/3. The denominators 2 and 3 share the common denominator 6. 1/2 = 3/6 and 1/3 = 2/6. Together that makes <b>5/6</b>.</p>
+<ul><li>The <b>numerator</b> is the top number and the <b>denominator</b> is the bottom number. In 3/4, 3 is the numerator and 4 is the denominator.</li>
+<li><b>Adding and subtracting:</b> give the fractions the same denominator, then add or subtract only the numerators.</li>
+<li><b>Multiplying:</b> top × top and bottom × bottom.</li>
+<li><b>Dividing:</b> flip the second fraction (its <b>reciprocal</b>) and multiply. 4/3 flipped is 3/4.</li>
+<li>A <b>mixed number</b> (such as 2 1/4) is a whole number plus a fraction. Before calculating, it is turned into an <b>improper fraction</b> (top bigger than bottom): 9/4.</li>
+<li>Last, <b>simplify</b> the answer by dividing top and bottom by the GCF.</li></ul>
+<h3>How to enter fractions</h3>
+<ul><li>The first box is the whole number. Leave it empty if there isn’t one.</li>
+<li>The small top box is the numerator and the bottom box is the denominator.</li>
+<li>“+ Add fraction” adds another fraction (up to 5).</li>
+<li>Use whole numbers only. Instead of 0.5, enter 1/2.</li></ul>
+<h3>Common mistakes</h3>
+<ul><li><b>Adding the denominators.</b> 1/2 + 1/3 is not 2/5; it is 5/6.</li>
+<li><b>Forgetting the order of operations.</b> Multiplication and division come before addition and subtraction.</li>
+<li><b>Dividing without flipping.</b> 5/6 ÷ 4/3 = 5/6 × 3/4, not 5/6 × 4/3.</li>
+<li><b>A denominator of 0.</b> You can’t divide by zero; the calculator shows “Check the input”.</li></ul>''',
+ s_faq='Frequently asked questions',
+ faq=[("How do you add fractions with different denominators?","Give them the same denominator first. For 1/2 + 1/3 the common denominator is 6: 3/6 + 2/6 = 5/6. Only the numerators are added; the denominator stays the same."),
+ ("How do you multiply fractions?","Multiply the numerators together and the denominators together. 3/4 × 2/5 = 6/20, which simplifies to 3/10. You don’t need a common denominator."),
+ ("How do you divide fractions?","Keep the first fraction, flip the second and multiply. 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8."),
+ ("How do you turn a mixed number into an improper fraction?","Multiply the whole number by the denominator and add the numerator. 2 1/4 = (2 × 4 + 1)/4 = 9/4."),
+ ("How do you simplify a fraction?","Divide the numerator and denominator by their greatest common factor. For 15/24 the GCF is 3, so 15/24 = 5/8."),
+ ("How do you convert a fraction to a decimal?","Divide the numerator by the denominator. 3/8 = 3 ÷ 8 = 0.375. Some fractions repeat forever: 1/3 = 0.333…"),
+ ("How do I enter a negative fraction?","Put the minus sign in front of the whole number (−2 and 1/4 = −9/4), or in front of the numerator if there is no whole number (−1/2).")],
+ end='Checked {chk} Fraction rules from school arithmetic; every example was worked out with this calculator.',
+ sum='<b>Quick answer:</b> add fractions once they share a denominator (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>), multiply top × top and bottom × bottom, and divide by multiplying by the flipped second fraction (<b>5/6 ÷ 4/3 = 5/8</b>). The calculator does × and ÷ before + and −, then gives the answer in simplest form.')
+
+L['hi']=dict(P='/hi/fraction-calculator.html',sep='.',chk='5 दिसंबर 2026।',
+ title='भिन्न कैलकुलेटर – भिन्नों का जोड़, घटाना, गुणा और भाग',
+ desc='भिन्न और मिश्र भिन्न जोड़ें, घटाएँ, गुणा और भाग करें। उत्तर सरलतम रूप, मिश्र भिन्न और दशमलव में, हल किए गए उदाहरणों के साथ।',
+ how=['3/6 + 2/6','18/8 − 3/8','(3 × 2) / (4 × 5) = 6/20','5/6 × 3/4 = 15/24','पहले 1/3 × 3/4 = 1/4, फिर 1/2 + 1/4','9/12 − 10/12'],
+ head=['सवाल','कैसे हल करें','उत्तर','मिश्र भिन्न','दशमलव'],
+ note='सभी उत्तर इसी कैलकुलेटर से निकाले गए हैं और सरलतम रूप में हैं।',
+ lcd_h=['हर','समान हर (LCM)','उदाहरण'], lcd_ex=['1/2 = 3/6, 1/3 = 2/6','3/4 = 9/12, 5/6 = 10/12','3/8 = 9/24, 5/12 = 10/24','2/5 = 4/10'], andw=' और ',
+ by=[('लेखक','Hong Life कैलकुलेटर'),('जाँचा गया','5 दिसंबर 2026'),('तरीका','कैलकुलेटर का अपना सूत्र')],
+ toc=['कैलकुलेटर','उदाहरण','समान हर','कैसे हल करें','अक्सर पूछे जाने वाले सवाल'],toct='इस पेज पर',
+ s_ex='हल किए गए उदाहरण', s_lcd='समान हर – छोटी तालिका',
+ lcd_note='<b>LCM</b> (लघुत्तम समापवर्त्य, ल.स.) वह सबसे छोटी संख्या है जो दोनों हरों से पूरी बँट जाए। <b>HCF</b> (महत्तम समापवर्तक, म.स.) वह सबसे बड़ी संख्या है जिससे अंश और हर दोनों बँट जाएँ; इसी से भिन्न सरल की जाती है।',
+ s_how='भिन्नों के सवाल – एक-एक कदम',
+ how_body='''<p><b>पहले एक उदाहरण:</b> 1/2 + 1/3। हर 2 और 3 का समान हर 6 है। 1/2 = 3/6 और 1/3 = 2/6। दोनों मिलाकर <b>5/6</b>।</p>
+<ul><li><b>अंश</b> ऊपर वाली संख्या है और <b>हर</b> नीचे वाली। 3/4 में अंश 3 और हर 4 है।</li>
+<li><b>जोड़ और घटाना:</b> पहले हर समान करें, फिर सिर्फ़ अंशों को जोड़ें या घटाएँ।</li>
+<li><b>गुणा:</b> अंश × अंश और हर × हर।</li>
+<li><b>भाग:</b> दूसरी भिन्न को उलट दें (उसका <b>व्युत्क्रम</b>) और गुणा करें। 4/3 उलटकर 3/4 होता है।</li>
+<li><b>मिश्र भिन्न</b> (जैसे 2 1/4) एक पूर्ण संख्या और एक भिन्न का जोड़ है। हल करने से पहले इसे <b>विषम भिन्न</b> (अंश, हर से बड़ा) में बदलते हैं: 9/4।</li>
+<li>आख़िर में उत्तर को HCF से <b>सरल</b> करें।</li></ul>
+<h3>कैसे भरें</h3>
+<ul><li>पहला खाना पूर्ण संख्या का है। पूर्ण संख्या न हो तो खाली छोड़ दें।</li>
+<li>ऊपर का छोटा खाना अंश है और नीचे का हर।</li>
+<li>“+ भिन्न जोड़ें” बटन एक और भिन्न जोड़ता है (5 तक)।</li>
+<li>सिर्फ़ पूर्ण संख्याएँ लिखें। 0.5 की जगह 1/2 लिखें।</li></ul>
+<h3>आम गलतियाँ</h3>
+<ul><li><b>हरों को जोड़ देना।</b> 1/2 + 1/3 = 2/5 नहीं, 5/6 होता है।</li>
+<li><b>क्रम भूल जाना।</b> गुणा और भाग, जोड़ और घटाने से पहले होते हैं।</li>
+<li><b>बिना उलटे भाग करना।</b> 5/6 ÷ 4/3 = 5/6 × 3/4, न कि 5/6 × 4/3।</li>
+<li><b>हर 0 होना।</b> शून्य से भाग नहीं हो सकता; कैलकुलेटर “इनपुट जाँचें” दिखाएगा।</li></ul>''',
+ s_faq='अक्सर पूछे जाने वाले सवाल',
+ faq=[("अलग-अलग हर वाली भिन्नें कैसे जोड़ें?","पहले हर समान करें। 1/2 + 1/3 में समान हर 6 है: 3/6 + 2/6 = 5/6। सिर्फ़ अंश जुड़ते हैं; हर वही रहता है।"),
+ ("भिन्नों का गुणा कैसे करें?","अंश को अंश से और हर को हर से गुणा करें। 3/4 × 2/5 = 6/20, सरल करने पर 3/10। गुणा में हर समान करने की ज़रूरत नहीं।"),
+ ("भिन्न को भिन्न से भाग कैसे दें?","पहली भिन्न को दूसरी भिन्न के व्युत्क्रम (उलटी भिन्न) से गुणा करें। 5/6 ÷ 4/3 = 5/6 × 3/4 = 15/24 = 5/8।"),
+ ("मिश्र भिन्न को विषम भिन्न में कैसे बदलें?","पूर्ण संख्या को हर से गुणा करें और अंश जोड़ दें। 2 1/4 = (2 × 4 + 1)/4 = 9/4।"),
+ ("भिन्न को सरलतम रूप में कैसे लाएँ?","अंश और हर को उनके HCF से भाग दें। 15/24 का HCF 3 है, इसलिए 15/24 = 5/8।"),
+ ("भिन्न को दशमलव में कैसे बदलें?","अंश को हर से भाग दें। 3/8 = 3 ÷ 8 = 0.375। कुछ भिन्नों का दशमलव कभी ख़त्म नहीं होता: 1/3 = 0.333…"),
+ ("ऋणात्मक भिन्न कैसे लिखें?","पूर्ण संख्या के आगे ऋण चिह्न लगाएँ (−2 और 1/4 = −9/4), या पूर्ण संख्या न हो तो अंश के आगे (−1/2)।")],
+ end='जाँच की तारीख़: {chk} भिन्नों के नियम स्कूल गणित के हैं; सभी उदाहरण इसी कैलकुलेटर से निकाले गए।',
+ sum='<b>संक्षेप में:</b> भिन्नें तब जुड़ती हैं जब उनका हर समान हो (<b>1/2 + 1/3 = 3/6 + 2/6 = 5/6</b>); गुणा में अंश × अंश और हर × हर होता है; और भाग में दूसरी भिन्न को उलटकर गुणा करते हैं (<b>5/6 ÷ 4/3 = 5/8</b>)। कैलकुलेटर पहले गुणा-भाग, फिर जोड़-घटाना करता है और उत्तर सरल करता है।')
 
 
 LHS=['1/2 + 1/3','2 1/4 − 3/8','3/4 × 2/5','5/6 ÷ 1 1/3','1/2 + 1/3 × 3/4','3/4 − 5/6']

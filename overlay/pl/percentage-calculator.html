@@ -79,7 +79,7 @@ const F=x=>{if(!isFinite(x))return '—';const r=+x.toPrecision(12);if(Math.abs(
 const HK=k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}};
 const HS=(k,a)=>{try{localStorage.setItem(k,JSON.stringify(a.slice(0,30)))}catch(e){}};
 
-function calc(){const r=[],M=x=>F(Math.round(x*100)/100);
+function calc(){const r=[],M=x=>F(Math.round(+(x*100).toPrecision(12))/100);
   const a1=P($('a1').value),b1=P($('b1').value);if(isFinite(a1)&&isFinite(b1))r.push([F(a1)+'% '+L.of+' '+F(b1),F(b1*a1/100),'t']);
   const a2=P($('a2').value),b2=P($('b2').value);if(isFinite(a2)&&isFinite(b2)&&b2)r.push([F(a2)+' / '+F(b2),F(a2/b2*100)+'%','t']);
   const a3=P($('a3').value),b3=P($('b3').value);if(isFinite(a3)&&isFinite(b3)&&a3){const c=(b3-a3)/Math.abs(a3)*100;r.push([F(a3)+' → '+F(b3),(c>0?'+':'')+F(c)+'% ('+(c>=0?L.up:L.down)+')','t'])}

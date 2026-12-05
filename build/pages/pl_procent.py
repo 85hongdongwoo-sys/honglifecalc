@@ -6,7 +6,7 @@ S='/tmp/hl_orig'+P
 orig=open(S,encoding='utf-8').read()
 form0=re.search(r'<form class="card" id="form".*?</form>',orig,re.S).group(0)
 form=form0.replace('</form>','<div class="pr"><h3>VAT: netto ↔ brutto</h3><div class="row2"><span>Kwota</span><input id="a5" inputmode="decimal" value="1000"><span>Stawka VAT %</span><input id="b5" inputmode="decimal" value="23" style="max-width:90px"></div><small class="f">Stawki w Polsce: 23%, 8%, 5% lub 0%.</small></div></form>')
-calc='''function calc(){const r=[],M=x=>F(Math.round(x*100)/100);
+calc='''function calc(){const r=[],M=x=>F(Math.round(+(x*100).toPrecision(12))/100);
   const a1=P($('a1').value),b1=P($('b1').value);if(isFinite(a1)&&isFinite(b1))r.push([F(a1)+'% '+L.of+' '+F(b1),F(b1*a1/100),'t']);
   const a2=P($('a2').value),b2=P($('b2').value);if(isFinite(a2)&&isFinite(b2)&&b2)r.push([F(a2)+' / '+F(b2),F(a2/b2*100)+'%','t']);
   const a3=P($('a3').value),b3=P($('b3').value);if(isFinite(a3)&&isFinite(b3)&&a3){const c=(b3-a3)/Math.abs(a3)*100;r.push([F(a3)+' → '+F(b3),(c>0?'+':'')+F(c)+'% ('+(c>=0?L.up:L.down)+')','t'])}
