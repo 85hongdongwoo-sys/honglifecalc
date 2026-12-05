@@ -1,215 +1,228 @@
 [
- {
-  "url": "/de/ladesaeulen-karte.html",
-  "hub": "/de/index.html",
-  "after": "/de/spritkosten-rechner.html",
-  "label": "Ladesäulen-Karte & Ladekosten-Rechner"
- },
- {
-  "url": "/fr/carte-bornes-recharge.html",
-  "hub": "/fr/index.html",
-  "after": "/fr/calcul-cout-carburant.html",
-  "label": "Carte des bornes de recharge & coût de recharge"
- },
- {
-  "url": "/zh/travel-budget-calculator.html",
-  "hub": "/zh/index.html",
-  "after": "/zh/loan-calculator.html",
-  "label": "旅游预算计算器"
- },
- {
-  "url": "/pl/iq/iq-70-co-oznacza.html",
-  "hub": "/pl/iq/index.html",
-  "after": "/pl/iq/iq-75-co-oznacza.html",
-  "label": "IQ 70 – co oznacza?"
- },
- {
-  "url": "/en/korea-f-2-7-visa-points-calculator.html",
-  "hub": "/en/index.html",
-  "after": "/en/korea-severance-pay-calculator.html",
-  "label": "Korea F-2-7 Visa Points"
- },
- {
-  "url": "/ko/science/moon-distance.html",
-  "hub": "/ko/index.html",
-  "after": "/ko/science/",
-  "label": "달까지 거리 실시간"
- },
- {
-  "url": "/uk/ev-charging-carbon-calculator.html",
-  "hub": "/uk/index.html",
-  "after": "/uk/electricity-cost-calculator.html",
-  "label": "Best Time to Charge an EV (live grid carbon)"
- },
- {
-  "url": "/de/dynamischer-stromtarif-rechner.html",
-  "hub": "/de/index.html",
-  "after": "/de/stromkosten-rechner.html",
-  "label": "Dynamischer Stromtarif-Rechner (Börsenstrompreis live)"
- },
- {
-  "url": "/uk/london-driving-cost-traffic-cameras.html",
-  "hub": "/uk/index.html",
-  "after": "/uk/fuel-cost-calculator.html",
-  "label": "London Driving Cost & Live Traffic Cameras"
- },
- {
-  "url": "/sg/jb-trip-cost-causeway-cameras.html",
-  "hub": "/sg/index.html",
-  "after": "/sg/fuel-cost-calculator.html",
-  "label": "Drive to JB: Trip Cost & Live Checkpoint Cameras"
- },
- {
-  "url": "/us/bad-weather-drive-time-radar.html",
-  "hub": "/us/index.html",
-  "after": "/us/fuel-cost-calculator.html",
-  "label": "Bad-Weather Drive Time & Live Radar"
- },
- {
-  "url": "/ca/bc-mountain-pass-trip-cameras.html",
-  "hub": "/ca/index.html",
-  "after": "/ca/cra-mileage-rate-calculator.html",
-  "label": "BC Mountain Pass Trip Planner & Live Cameras"
- },
- {
-  "url": "/fr/carburant-moins-cher-autour-de-moi.html",
-  "hub": "/fr/index.html",
-  "after": "/fr/calcul-cout-carburant.html",
-  "label": "Carburant le moins cher autour de moi (prix en direct)"
- },
- {
-  "url": "/dk/hvornaar-er-stroemmen-billigst.html",
-  "hub": "/dk/index.html",
-  "after": "/dk/beregn-elforbrug.html",
-  "label": "Hvornår er strømmen billigst? (elpris time for time)"
- },
- {
-  "url": "/jp/sotoboshi-calendar.html",
-  "hub": "/jp/index.html",
-  "after": "/jp/denkidai-keisan.html",
-  "label": "外干しカレンダー（週間天気で乾燥機代の節約）"
- },
- {
-  "url": "/uk/washing-drying-forecast.html",
-  "hub": "/uk/index.html",
-  "after": "/uk/electricity-cost-calculator.html",
-  "label": "Washing Line Drying Forecast (will my washing dry?)"
- },
- {
-  "url": "/us/wind-chill-frostbite-forecast.html",
-  "hub": "/us/index.html",
-  "after": "/us/electricity-cost-calculator.html",
-  "label": "Wind Chill & Frostbite Time Forecast (NWS live)"
- },
- {
-  "url": "/us/white-christmas-chance.html",
-  "hub": "/us/index.html",
-  "after": "/us/wind-chill-frostbite-forecast.html",
-  "label": "White Christmas Chance by City (NOAA, 30 years)"
- },
- {
-  "url": "/us/santa-speed-calculator.html",
-  "hub": "/us/index.html",
-  "after": "/us/wind-chill-frostbite-forecast.html",
-  "label": "How Fast Does Santa Fly? Santa Speed Calculator"
- },
- {
-  "url": "/us/turkey-cooking-time-calculator.html",
-  "hub": "/us/index.html",
-  "after": "/us/wind-chill-frostbite-forecast.html",
-  "label": "Turkey Thawing & Cooking Time Calculator (USDA)"
- },
- {
-  "url": "/arg/calculadora-alquileres.html",
-  "hub": "/arg/index.html",
-  "after": "/arg/calculadora-indemnizacion-despido.html",
-  "label": "Calculadora de alquileres (IPC / ICL, datos BCRA en vivo)"
- },
- {
-  "url": "/de/mindestlohn-2027.html",
-  "hub": "/de/index.html",
-  "after": "/de/stundenlohn-rechner.html",
-  "label": "Mindestlohn 2027: 14,60 € (Monatslohn & Minijob 633 €)"
- },
- {
-  "url": "/ko/widget/index.html",
-  "hub": "/ko/index.html",
-  "after": "gw-pay.html",
-  "label": "공무원 봉급 위젯·API (내 블로그에 붙이기)"
- },
- {
-  "url": "/ko/graphing-calculator.html",
-  "hub": "/ko/index.html",
-  "after": "/ko/index.html",
-  "label": "그래프 계산기"
- },
- {
-  "url": "/us/2027-paycheck-calculator.html",
-  "hub": "/us/index.html",
-  "after": "/us/paycheck-calculator.html",
-  "label": "Paycheck calculator 2027",
-  "from": [
-   "/us/paycheck-calculator.html",
-   "/us/bonus-tax-calculator.html",
-   "/us/2027-tax-brackets.html",
-   "/us/2027-pay-changes.html",
-   "/us/fica-tax-calculator.html",
-   "/us/hourly-to-salary-calculator.html"
-  ],
-  "callout": "💵 <b>New for 2027:</b> see your take-home pay with the 2027 brackets, $16,600 standard deduction and $192,300 Social Security cap — 2026 vs 2027 side by side →"
- },
- {
-  "url": "/ko/grade-calculator.html",
-  "hub": "/ko/index.html",
-  "after": "/ko/index.html",
-  "label": "채점 계산기 (점수·등급 바로 계산)"
- },
- {
-  "url": "/uk/crime-rate-by-postcode.html",
-  "hub": "/uk/index.html",
-  "after": "/uk/washing-drying-forecast.html",
-  "label": "Crime Rate by Postcode (crime near me map)"
- },
- {
-  "url": "/in/rahu-kaal-today.html",
-  "hub": "/in/index.html",
-  "after": "/in/electricity-cost-calculator.html",
-  "label": "Rahu Kaal Today & Choghadiya (live clock, your city)"
- },
- {
-  "url": "/zh/retirement-age-calculator.html",
-  "hub": "/zh/index.html",
-  "after": "/zh/retirement-savings-calculator.html",
-  "label": "退休年龄计算器（延迟退休 2027）",
-  "from": [
-   "/zh/age-calculator.html",
-   "/zh/retirement-savings-calculator.html",
-   "/zh/money/retirement-fund-needed-calculator.html"
-  ],
-  "callout": "<b>延迟退休后你几岁退休？</b> 输入出生年月，查新的法定退休年龄、退休时间和最低缴费年限（含 2027 年退休对照表）→"
- },
- {
-  "url": "/zh/2027-holiday-planner.html",
-  "hub": "/zh/index.html",
-  "after": "/zh/date-calculator.html",
-  "label": "2027年放假安排 · 拼假计算器",
-  "from": [
-   "/zh/days-between-dates-calculator.html",
-   "/zh/date-calculator.html",
-   "/zh/travel-budget-calculator.html"
-  ],
-  "callout": "<b>2027 年放假安排已公布：</b>春节放 9 天，请 5 天年假可连休 15 天。用拼假计算器看看你的最佳请假方案 →"
- },
- {
-  "url": "/zh/2027-workday-calculator.html",
-  "hub": "/zh/index.html",
-  "after": "/zh/days-between-dates-calculator.html",
-  "label": "工作日计算器（含 2027 调休）",
-  "from": [
-   "/zh/days-between-dates-calculator.html",
-   "/zh/daily-wage-calculator.html",
-   "/zh/date-calculator.html"
-  ],
-  "callout": "<b>算工作日要扣节假日、加调休：</b>2027 年共 248 个工作日。用工作日计算器算两个日期之间的工作日 →"
- }
+{
+"url": "/de/ladesaeulen-karte.html",
+"hub": "/de/index.html",
+"after": "/de/spritkosten-rechner.html",
+"label": "Ladesäulen-Karte & Ladekosten-Rechner"
+},
+{
+"url": "/fr/carte-bornes-recharge.html",
+"hub": "/fr/index.html",
+"after": "/fr/calcul-cout-carburant.html",
+"label": "Carte des bornes de recharge & coût de recharge"
+},
+{
+"url": "/zh/travel-budget-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/loan-calculator.html",
+"label": "旅游预算计算器"
+},
+{
+"url": "/pl/iq/iq-70-co-oznacza.html",
+"hub": "/pl/iq/index.html",
+"after": "/pl/iq/iq-75-co-oznacza.html",
+"label": "IQ 70 – co oznacza?"
+},
+{
+"url": "/en/korea-f-2-7-visa-points-calculator.html",
+"hub": "/en/index.html",
+"after": "/en/korea-severance-pay-calculator.html",
+"label": "Korea F-2-7 Visa Points"
+},
+{
+"url": "/ko/science/moon-distance.html",
+"hub": "/ko/index.html",
+"after": "/ko/science/",
+"label": "달까지 거리 실시간"
+},
+{
+"url": "/uk/ev-charging-carbon-calculator.html",
+"hub": "/uk/index.html",
+"after": "/uk/electricity-cost-calculator.html",
+"label": "Best Time to Charge an EV (live grid carbon)"
+},
+{
+"url": "/de/dynamischer-stromtarif-rechner.html",
+"hub": "/de/index.html",
+"after": "/de/stromkosten-rechner.html",
+"label": "Dynamischer Stromtarif-Rechner (Börsenstrompreis live)"
+},
+{
+"url": "/uk/london-driving-cost-traffic-cameras.html",
+"hub": "/uk/index.html",
+"after": "/uk/fuel-cost-calculator.html",
+"label": "London Driving Cost & Live Traffic Cameras"
+},
+{
+"url": "/sg/jb-trip-cost-causeway-cameras.html",
+"hub": "/sg/index.html",
+"after": "/sg/fuel-cost-calculator.html",
+"label": "Drive to JB: Trip Cost & Live Checkpoint Cameras"
+},
+{
+"url": "/us/bad-weather-drive-time-radar.html",
+"hub": "/us/index.html",
+"after": "/us/fuel-cost-calculator.html",
+"label": "Bad-Weather Drive Time & Live Radar"
+},
+{
+"url": "/ca/bc-mountain-pass-trip-cameras.html",
+"hub": "/ca/index.html",
+"after": "/ca/cra-mileage-rate-calculator.html",
+"label": "BC Mountain Pass Trip Planner & Live Cameras"
+},
+{
+"url": "/fr/carburant-moins-cher-autour-de-moi.html",
+"hub": "/fr/index.html",
+"after": "/fr/calcul-cout-carburant.html",
+"label": "Carburant le moins cher autour de moi (prix en direct)"
+},
+{
+"url": "/dk/hvornaar-er-stroemmen-billigst.html",
+"hub": "/dk/index.html",
+"after": "/dk/beregn-elforbrug.html",
+"label": "Hvornår er strømmen billigst? (elpris time for time)"
+},
+{
+"url": "/jp/sotoboshi-calendar.html",
+"hub": "/jp/index.html",
+"after": "/jp/denkidai-keisan.html",
+"label": "外干しカレンダー（週間天気で乾燥機代の節約）"
+},
+{
+"url": "/uk/washing-drying-forecast.html",
+"hub": "/uk/index.html",
+"after": "/uk/electricity-cost-calculator.html",
+"label": "Washing Line Drying Forecast (will my washing dry?)"
+},
+{
+"url": "/us/wind-chill-frostbite-forecast.html",
+"hub": "/us/index.html",
+"after": "/us/electricity-cost-calculator.html",
+"label": "Wind Chill & Frostbite Time Forecast (NWS live)"
+},
+{
+"url": "/us/white-christmas-chance.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "White Christmas Chance by City (NOAA, 30 years)"
+},
+{
+"url": "/us/santa-speed-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "How Fast Does Santa Fly? Santa Speed Calculator"
+},
+{
+"url": "/us/turkey-cooking-time-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "Turkey Thawing & Cooking Time Calculator (USDA)"
+},
+{
+"url": "/arg/calculadora-alquileres.html",
+"hub": "/arg/index.html",
+"after": "/arg/calculadora-indemnizacion-despido.html",
+"label": "Calculadora de alquileres (IPC / ICL, datos BCRA en vivo)"
+},
+{
+"url": "/de/mindestlohn-2027.html",
+"hub": "/de/index.html",
+"after": "/de/stundenlohn-rechner.html",
+"label": "Mindestlohn 2027: 14,60 € (Monatslohn & Minijob 633 €)"
+},
+{
+"url": "/ko/widget/index.html",
+"hub": "/ko/index.html",
+"after": "gw-pay.html",
+"label": "공무원 봉급 위젯·API (내 블로그에 붙이기)"
+},
+{
+"url": "/ko/graphing-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/index.html",
+"label": "그래프 계산기"
+},
+{
+"url": "/us/2027-paycheck-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/paycheck-calculator.html",
+"label": "Paycheck calculator 2027",
+"from": [
+"/us/paycheck-calculator.html",
+"/us/bonus-tax-calculator.html",
+"/us/2027-tax-brackets.html",
+"/us/2027-pay-changes.html",
+"/us/fica-tax-calculator.html",
+"/us/hourly-to-salary-calculator.html"
+],
+"callout": "💵 <b>New for 2027:</b> see your take-home pay with the 2027 brackets, $16,600 standard deduction and $192,300 Social Security cap — 2026 vs 2027 side by side →"
+},
+{
+"url": "/ko/grade-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/index.html",
+"label": "채점 계산기 (점수·등급 바로 계산)"
+},
+{
+"url": "/uk/crime-rate-by-postcode.html",
+"hub": "/uk/index.html",
+"after": "/uk/washing-drying-forecast.html",
+"label": "Crime Rate by Postcode (crime near me map)"
+},
+{
+"url": "/in/rahu-kaal-today.html",
+"hub": "/in/index.html",
+"after": "/in/electricity-cost-calculator.html",
+"label": "Rahu Kaal Today & Choghadiya (live clock, your city)"
+},
+{
+"url": "/zh/retirement-age-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/retirement-savings-calculator.html",
+"label": "退休年龄计算器（延迟退休 2027）",
+"from": [
+"/zh/age-calculator.html",
+"/zh/retirement-savings-calculator.html",
+"/zh/money/retirement-fund-needed-calculator.html"
+],
+"callout": "<b>延迟退休后你几岁退休？</b> 输入出生年月，查新的法定退休年龄、退休时间和最低缴费年限（含 2027 年退休对照表）→"
+},
+{
+"url": "/zh/2027-holiday-planner.html",
+"hub": "/zh/index.html",
+"after": "/zh/date-calculator.html",
+"label": "2027年放假安排 · 拼假计算器",
+"from": [
+"/zh/days-between-dates-calculator.html",
+"/zh/date-calculator.html",
+"/zh/travel-budget-calculator.html"
+],
+"callout": "<b>2027 年放假安排已公布：</b>春节放 9 天，请 5 天年假可连休 15 天。用拼假计算器看看你的最佳请假方案 →"
+},
+{
+"url": "/zh/2027-workday-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/days-between-dates-calculator.html",
+"label": "工作日计算器（含 2027 调休）",
+"from": [
+"/zh/days-between-dates-calculator.html",
+"/zh/daily-wage-calculator.html",
+"/zh/date-calculator.html"
+],
+"callout": "<b>算工作日要扣节假日、加调休：</b>2027 年共 248 个工作日。用工作日计算器算两个日期之间的工作日 →"
+},
+{
+"url": "/ko/chinese-zodiac-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/saju.html",
+"label": "띠 계산기 (출생연도로 띠·오행·간지)",
+"from": [
+"/ko/age-calculator.html",
+"/ko/saju.html",
+"/ko/fortune-2027.html",
+"/ko/zodiac/1958-chinese-zodiac.html"
+],
+"callout": "<b>띠 계산기</b> — 태어난 해만 넣으면 띠·오행·60갑자·나이·궁합을 바로 확인하세요 →"
+}
 ]
