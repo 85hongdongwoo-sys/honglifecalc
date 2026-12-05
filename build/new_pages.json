@@ -224,5 +224,17 @@
 "/ko/zodiac/1958-chinese-zodiac.html"
 ],
 "callout": "<b>띠 계산기</b> — 태어난 해만 넣으면 띠·오행·60갑자·나이·궁합을 바로 확인하세요 →"
+},
+{
+"url": "/en/chinese-zodiac-calculator.html",
+"hub": "/en/index.html",
+"after": "/en/korean-saju-calculator.html",
+"label": "Chinese Zodiac Calculator (sign, element & age)",
+"from": [
+"/en/age-calculator.html",
+"/en/korean-saju-calculator.html",
+"/en/zodiac/1956-chinese-zodiac.html"
+],
+"callout": "<b>Chinese Zodiac Calculator</b> — enter your birth year for your animal, element, stem-branch year, age &amp; compatibility →"
 }
 ]
