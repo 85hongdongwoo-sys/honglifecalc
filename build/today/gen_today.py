@@ -19,7 +19,7 @@ tail = re.sub(r'<div>출처:.*?</div>', '<div>숫자는 글 아래 출처의 공
 head = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', '', head, flags=re.S)
 esc = lambda s: html.escape(s, quote=True)
 
-def make_head(title, desc, url, ld):
+def make_head(title, desc, url, ld, og=None):
     h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}</title>', head, count=1, flags=re.S)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h, count=1)
     h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, h, count=1)
@@ -27,8 +27,20 @@ def make_head(title, desc, url, ld):
     h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h, count=1)
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h, count=1)
     h = re.sub(r'<meta name="(robots|googlebot)"[^>]*>', '', h)
+    if og:  # 글 대표 사진: 본문 첫 사진을 og:image·twitter:image 로 (틀의 다른 페이지 사진이 뜨지 않게)
+        h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og[0], h, count=1)
+        h = re.sub(r'(<meta name="twitter:image" content=")[^"]*', lambda m: m.group(1) + og[0], h, count=1)
+        h = re.sub(r'(<meta property="og:image:type" content=")[^"]*', lambda m: m.group(1) + og[4], h, count=1)
+        h = re.sub(r'(<meta property="og:image:width" content=")[^"]*', lambda m: m.group(1) + og[1], h, count=1)
+        h = re.sub(r'(<meta property="og:image:height" content=")[^"]*', lambda m: m.group(1) + og[2], h, count=1)
+        h = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + esc(og[3]), h, count=1)
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     return h.replace('<meta name="viewport"', lds + '<meta name="viewport"', 1) + '</head>'
+
+OG_FB = (f'{B}/assets/og/home.png', '1200', '630', '홍라이프 계산기 오늘의 계산', 'image/png')  # 사진 없는 글·목록: 사이트 기본 대표 사진
+def first_img(m, body):
+    im = re.search(r'<img src="(img/[^"]+)" width="(\d+)" height="(\d+)"[^>]*?alt="([^"]*)"', body)
+    return (f'{B}/ko/today/' + im.group(1), im.group(2), im.group(3), html.unescape(im.group(4)), 'image/webp') if im else OG_FB
 
 def crumb(items):
     return '<nav class="crumb" aria-label="현재 위치">' + ' › '.join(
@@ -74,13 +86,13 @@ for i, (m, body) in enumerate(posts):
     cta = (f'<section class="card cta"><a class="btn big" href="{m["calc"]}">{esc(m.get("calc_label", "계산기로 내 숫자 넣어 보기"))} →</a>'
            f'<p class="note">숫자만 넣으면 이 글의 계산을 그대로 해 줘요. 입력값은 브라우저 밖으로 나가지 않아요.</p></section>') if m.get('calc') else ''
     pn = f'<nav class="card" aria-label="다른 글" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between">{"".join(nav)}</nav>' if nav else ''
-    page = make_head(m['title'], m['desc'], m['url'], ld) + body_open + top + cta + '<article>' + body + '</article>' + pn + tail
+    page = make_head(m['title'], m['desc'], m['url'], ld, first_img(m, body)) + body_open + top + cta + '<article>' + body + '</article>' + pn + tail
     open(os.path.join(root, 'ko', 'today', m['slug'] + '.html'), 'w', encoding='utf-8').write(page)
 # 목록
 items = ''.join(f'<li><a href="{m["slug"]}.html"><b>{esc(m["title"])}</b></a><span style="display:block;font-size:13px;color:#64748B">{m["date"]} · {esc(m["desc"][:80])}…</span></li>' for m, _ in posts)
 lurl = f'{B}/ko/today/'
 lst = (make_head('오늘의 계산 | 그날 화제인 숫자를 계산기로 직접 계산해 봤어요', '연금·세금·금리·월급처럼 그날 뉴스와 검색에 많이 나온 숫자를 홍라이프 계산기로 직접 계산하고, 공식 발표를 출처로 정리한 글 모음이에요.', lurl,
-                 [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': '오늘의 계산', 'url': lurl, 'inLanguage': 'ko-KR'}])
+                 [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': '오늘의 계산', 'url': lurl, 'inLanguage': 'ko-KR'}], OG_FB)
        + body_open + crumb([('홈', '/ko/'), ('오늘의 계산', '')])
        + '<header class="top"><p class="kicker">홍라이프 계산기</p><h1>오늘의 계산</h1><p class="lead">그날 뉴스와 검색에 많이 나온 숫자를 계산기로 직접 계산해 봤어요. 매일 하나씩 올라와요.</p></header>'
        + f'<section class="card"><ol class="steps" style="list-style:none;padding:0">{items}</ol></section>' + tail)

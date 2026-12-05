@@ -37,7 +37,7 @@ CSS = ('<style id="today-css">'
        '.crumb{font-size:13px;margin:0 0 10px;color:#64748B}.crumb a{color:inherit}'
        '</style>')
 
-def make_head(title, desc, url, ld):
+def make_head(title, desc, url, ld, og=None):
     h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}</title>', head, count=1, flags=re.S)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h, count=1)
     h = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url, h, count=1)
@@ -45,8 +45,20 @@ def make_head(title, desc, url, ld):
     h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h, count=1)
     h = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + url, h, count=1)
     h = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + esc(title), h, count=1)
+    if og:  # 글 대표 사진: 본문 첫 사진을 og:image·twitter:image 로 (틀의 다른 페이지 사진이 뜨지 않게)
+        h = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og[0], h, count=1)
+        h = re.sub(r'(<meta name="twitter:image" content=")[^"]*', lambda m: m.group(1) + og[0], h, count=1)
+        h = re.sub(r'(<meta property="og:image:type" content=")[^"]*', lambda m: m.group(1) + og[4], h, count=1)
+        h = re.sub(r'(<meta property="og:image:width" content=")[^"]*', lambda m: m.group(1) + og[1], h, count=1)
+        h = re.sub(r'(<meta property="og:image:height" content=")[^"]*', lambda m: m.group(1) + og[2], h, count=1)
+        h = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + esc(og[3]), h, count=1)
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     return h.replace('<meta name="viewport"', lds + '<meta name="viewport"', 1) + CSS + '</head>'
+
+OG_FB = (f'{B}/assets/og/us.png', '1200', '630', "Hong Life Calculators - Today's Math", 'image/png')  # 사진 없는 글·목록: 사이트 기본 대표 사진
+def first_img(m, body):
+    im = re.search(r'<img src="(img/[^"]+)" width="(\d+)" height="(\d+)"[^>]*?alt="([^"]*)"', body)
+    return (f'{B}/us/today/' + im.group(1), im.group(2), im.group(3), html.unescape(im.group(4)), 'image/webp') if im else OG_FB
 
 def crumb(items):
     return '<nav class="crumb" aria-label="Breadcrumb">' + ' › '.join(
@@ -93,14 +105,14 @@ for i, (m, body) in enumerate(posts):
     cta = (f'<section class="card"><a class="hl-dlink" href="{m["calc"]}" style="display:block;padding:14px 16px;border-radius:12px;background:#12305C;color:#fff;text-decoration:none;font-weight:700;border-left:5px solid #C9A04A">'
            f'{esc(m.get("calc_label", "Open the full calculator"))} →</a><p class="note">Plug in your own numbers. Nothing you type leaves your browser.</p></section>') if m.get('calc') else ''
     pn = f'<nav class="card" aria-label="More posts" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between">{"".join(nav)}</nav>' if nav else ''
-    page = (make_head(m['title'], m['desc'], m['url'], ld) + '<body class="today">' + brand
+    page = (make_head(m['title'], m['desc'], m['url'], ld, first_img(m, body)) + '<body class="today">' + brand
             + hero(f"Today's Math · {nice}", m.get('h1', esc(m['title'])), m.get('lead', esc(m['desc'])))
             + '<main class="wrap">' + crumb([('US Calculators', '/us/'), ("Today's Math", '/us/today/'), (m['title'], '')])
             + cta + '<article>' + body + '</article>' + pn + '</main>' + foot)
     open(os.path.join(root, 'us', 'today', m['slug'] + '.html'), 'w', encoding='utf-8').write(page)
 items = ''.join(f'<li style="margin-bottom:12px"><a href="{m["slug"]}.html"><b>{esc(m["title"])}</b></a><span class="kick" style="display:block">{m["date"]} · {esc(m["desc"][:110])}…</span></li>' for m, _ in posts)
 lst = (make_head("Today's Math | The numbers in today's news, worked out", "Taxes, rates, paychecks and benefits from today's US headlines and searches, worked out step by step with sources and a small calculator in every post.", lurl,
-                 [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': "Today's Math", 'url': lurl, 'inLanguage': 'en-US'}])
+                 [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': "Today's Math", 'url': lurl, 'inLanguage': 'en-US'}], OG_FB)
        + '<body class="today">' + brand + hero('Hong Life Calculators', "Today's Math", "The money numbers people are searching for today, worked out with real figures and sources. New posts every day.")
        + '<main class="wrap">' + crumb([('US Calculators', '/us/'), ("Today's Math", '')])
        + f'<section class="card"><ol style="list-style:none;padding:0;margin:0">{items}</ol></section></main>' + foot)
