@@ -140,14 +140,29 @@ def tier(u):
     if u.startswith('/ko/'): return 3
     return 4
 order = sorted(range(N), key=lambda i: (tier(info[i]['u']), -info[i]['own'], info[i]['u']))
-kept_sig = np.empty((N, K), dtype=np.uint64); nk = 0
+# 다른 국가(로케일 폴더) 페이지끼리는 어지간히 다르면(50% 미만) 서로 중복으로 치지 않는다.
+# 같은 언어 다른 지역의 거의 동일 페이지(≥50%)는 그대로 중복 처리. hreflang으로 공존해야 할 현지화 페이지의 오탐을 막는다.
+XLOC = 0.5
+_locid = {}
+def _loc(u):
+    p = [x for x in u.strip('/').split('/') if x]; l = p[0] if p else ''
+    if l not in _locid: _locid[l] = len(_locid)
+    return _locid[l]
+kept_sig = np.empty((N, K), dtype=np.uint64); kept_loc = np.empty(N, dtype=np.int32); nk = 0
 keep, drop = [], []
 for i in order:
     if empty[i] or info[i]['own'] < 30:
         drop.append(info[i]['u']); continue
-    m = float((kept_sig[:nk] == sig[i]).mean(axis=1).max()) if nk else 0.0
+    li = _loc(info[i]['u'])
+    if nk:
+        sims = (kept_sig[:nk] == sig[i]).mean(axis=1)
+        diff = (kept_loc[:nk] != li) & (sims < XLOC)   # 다른 국가의 충분히 다른 페이지는 충돌에서 제외
+        if diff.any(): sims = np.where(diff, 0.0, sims)
+        m = float(sims.max())
+    else:
+        m = 0.0
     if m < LIMIT:
-        kept_sig[nk] = sig[i]; nk += 1; keep.append(info[i]['u']); info[i]['kept_max'] = round(m * 100, 1)
+        kept_sig[nk] = sig[i]; kept_loc[nk] = li; nk += 1; keep.append(info[i]['u']); info[i]['kept_max'] = round(m * 100, 1)
     else:
         drop.append(info[i]['u'])
 print('keep', len(keep), 'drop', len(drop))
