@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/zh/scientific-calculator.html",
-   "own_words": 72,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/hi/scientific-calculator.html",
-   "own_words": 75,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/jp/fraction-calculator.html",
-   "own_words": 76,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ru/ipoteka.html",
-   "own_words": 77,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/id/kalkulator-dana-pensiun.html",
-   "own_words": 77,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/en/age-calculator.html",
-   "own_words": 80,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/nl/pensioengat-berekenen.html",
-   "own_words": 81,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ar/retirement-savings-calculator.html",
-   "own_words": 81,
-   "reason": "thin<250"
-  },
-  {
    "path": "/br/calculadora-aposentadoria.html",
    "own_words": 83,
    "reason": "thin<250"
@@ -2768,6 +2728,62 @@
    "own_words": 72,
    "reason": "thin<250",
    "note": "enriched 2026-12-06"
+  },
+  {
+   "path": "/zh/scientific-calculator.html",
+   "own_words": 72,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/hi/scientific-calculator.html",
+   "own_words": 75,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/jp/fraction-calculator.html",
+   "own_words": 76,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/ru/ipoteka.html",
+   "own_words": 77,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06; key rate 14% (CBR), family mortgage 6% (Minfin)",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/id/kalkulator-dana-pensiun.html",
+   "own_words": 77,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/en/age-calculator.html",
+   "own_words": 80,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/nl/pensioengat-berekenen.html",
+   "own_words": 81,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06; retirement never-text/0% fix (patch_retire_never.py, 39 pages)",
+   "date": "2026-12-06"
+  },
+  {
+   "path": "/ar/retirement-savings-calculator.html",
+   "own_words": 81,
+   "reason": "thin<250",
+   "note": "enriched 2026-12-06",
+   "date": "2026-12-06"
   }
  ]
 }

@@ -61,6 +61,8 @@ jobs:
         run: python3 build/patch_p_comma.py _site
       - name: 쉼표 소수점 언어 계산기 입력 '1.250.000' → 1.25 로 읽던 오류 고치기 (P 함수, 61페이지)
         run: python3 build/patch_p_dots.py _site
+      - name: 노후 자금 계산기 '빚을 못 갚아요' 문구를 저축 목표 문구로, 인출률 0% → ∞ 막기 (39페이지)
+        run: python3 build/patch_retire_never.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
