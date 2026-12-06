@@ -59,6 +59,8 @@ jobs:
         run: python3 build/patch_sci_calc.py _site
       - name: 쉼표 소수점 언어 계산기 입력 '2,125' → 2125 로 읽던 오류 고치기 (P 함수, 92페이지)
         run: python3 build/patch_p_comma.py _site
+      - name: 쉼표 소수점 언어 계산기 입력 '1.250.000' → 1.25 로 읽던 오류 고치기 (P 함수, 61페이지)
+        run: python3 build/patch_p_dots.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |

@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/se/vetenskaplig-miniraknare.html",
-   "own_words": 63,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/pl/kalkulator-poduszki-finansowej.html",
-   "own_words": 64,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/nl/percentage-calculator.html",
-   "own_words": 64,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/kreditrechner.html",
-   "own_words": 66,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/en/root-exponent-calculator.html",
-   "own_words": 68,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/pt/calculadora-inflacao.html",
-   "own_words": 71,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/vn/percentage-calculator.html",
-   "own_words": 71,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ar/percentage-calculator.html",
-   "own_words": 72,
-   "reason": "thin<250"
-  },
-  {
    "path": "/zh/scientific-calculator.html",
    "own_words": 72,
    "reason": "thin<250"
@@ -2761,6 +2721,54 @@
    "own_words": 63,
    "reason": "thin<250",
    "note": "enriched 2026-12-05"
+  },
+  {
+   "path": "/se/vetenskaplig-miniraknare.html",
+   "own_words": 63,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/pl/kalkulator-poduszki-finansowej.html",
+   "own_words": 64,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/nl/percentage-calculator.html",
+   "own_words": 64,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/de/kreditrechner.html",
+   "own_words": 66,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/en/root-exponent-calculator.html",
+   "own_words": 68,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/pt/calculadora-inflacao.html",
+   "own_words": 71,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/vn/percentage-calculator.html",
+   "own_words": 71,
+   "reason": "thin<250",
+   "done": "2026-12-06"
+  },
+  {
+   "path": "/ar/percentage-calculator.html",
+   "own_words": 72,
+   "reason": "thin<250",
+   "done": "2026-12-06"
   }
  ]
 }

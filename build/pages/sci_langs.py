@@ -160,6 +160,58 @@ L['ms']=dict(P='/my/kalkulator-saintifik.html',chk='5 Disember 2026',
  toc=['Kalkulator','Contoh','Fungsi','Tertib operasi','Perlu tahu','Soalan lazim'],toct='Dalam halaman ini',
  sum='<b>Ringkasnya:</b> pilih <b>DEG</b> untuk darjah (sin 30° = <b>0.5</b>, cos 60° = 0.5, tan 45° = 1). Kalkulator mengira mengikut tertib kurungan → fungsi → kuasa → darab-bahagi → tambah-tolak, jadi 2^10 + sin(30) = <b>1,024.5</b>. Perpuluhan ditulis dengan titik; fungsi dua nombor dipisah dengan koma: root(3,27) = 3.')
 
+# ---------------------------------------------------------------- Swedish (2026-12-06)
+L['sv']=dict(P='/se/vetenskaplig-miniraknare.html',chk='6 december 2026',
+ title='Vetenskaplig miniräknare online – sin, cos, tan, log, roten ur',
+ desc='Gratis vetenskaplig miniräknare: sin, cos, tan i grader eller radianer, log och ln, roten ur, potenser, fakultet och kombinationer. Med exempel och räkneordning.',
+ EX=[R('2^10 + sin(30)','2¹⁰ + sin 30°','1 024,5','Först 2^10 = 1 024 och sin(30) = 0,5, sedan plus'),
+     R('sqrt(16)+3^2','√16 + 3²','13','4 + 9'),
+     R('2^3^2','2^(3²)','512','Potenser räknas från höger: 3² = 9, 2⁹ = 512'),
+     R('-2^2','−(2²)','−4','Potensen räknas före minustecknet'),
+     R('(-2)^2','(−2)²','4','Med parentes kvadreras hela −2'),
+     R('10/4','10 / 4','2,5','Decimaltecknet är komma'),
+     R('1,5*4','1,5 · 4','6','Du kan skriva decimalkomma'),
+     R('2pi','2π','6,2831853072','Gångertecknet behövs inte')],
+ FN=[R('sin(30)','sinus för 30°','0,5'),R('cos(60)','cosinus för 60°','0,5'),R('tan(45)','tangens för 45°','1'),
+     R('cos(90)','cosinus för 90°','0'),R('asin(0,5)','Vilken vinkel har sinus 0,5?','30 (grader)'),
+     R('log(1000)','tiologaritm (lg)','3'),R('ln(e)','naturlig logaritm (bas e)','1'),R('logb(2;8)','logaritm med bas 2','3'),
+     R('sqrt(2)','kvadratroten ur 2','1,4142135624'),R('root(3;27)','tredje roten ur 27','3'),
+     R('5!','fakultet: 5 · 4 · 3 · 2 · 1','120'),R('nCr(5;2)','kombinationer: välj 2 av 5 (ordningen spelar ingen roll)','10'),R('nPr(5;2)','permutationer: 2 av 5 i ordning','20'),
+     R('200*15%','15 procent av 200','30')],
+ h_ex=['Du skriver','Betyder','Resultat','Varför'], h_fn=['Du skriver','Vad det är','Resultat'],
+ note_ex='Alla resultat är inskrivna i just den här miniräknaren den {chk} (läge DEG).',
+ s_ex='Exempel', s_fn='Funktionerna och vad de gör', s_ord='I vilken ordning räknar miniräknaren?', s_tip='Bra att veta', s_mis='Vanliga misstag', s_faq='Vanliga frågor',
+ ord='''<p><b>Först ett exempel:</b> 2^10 + sin(30). Miniräknaren räknar först ut 2^10 = 1 024 och sin(30) = 0,5. Sedan lägger den ihop: <b>1 024,5</b>.</p>
+<ol><li><b>Parenteser</b> först.</li>
+<li><b>Funktioner</b> (sin, log, sqrt …), <b>fakultet</b> (!) och <b>procent</b> (%).</li>
+<li><b>Potenser</b> (^), från höger till vänster: 2^3^2 = 2^9 = 512.</li>
+<li><b>Gånger och delat</b>, från vänster till höger.</li>
+<li><b>Plus och minus</b>, från vänster till höger.</li></ol>
+<p>Lätt att minnas: <b>parentes → potens → gånger/delat → plus/minus</b>. Samma prioriteringsregler som i skolan.</p>''',
+ tips='''<ul><li><b>Trigonometri</b> är räkning med vinklar (sin, cos, tan). Välj <b>DEG</b> (grader) eller <b>RAD</b> (radianer) innan du räknar.</li>
+<li><b>asin, acos, atan</b> räknar baklänges: från värde till vinkel. På skolräknare heter de sin⁻¹, cos⁻¹, tan⁻¹ (ofta SHIFT + sin). asin(0,5) = 30°.</li>
+<li><b>log är lg.</b> I svenska läroböcker skrivs tiologaritmen ofta lg. Här heter den log: log(1000) = 3.</li>
+<li><b>π och e</b> har egna knappar. 2pi betyder 2 · π; före parentes, π, e och funktioner behövs inget gångertecken.</li>
+<li><b>%</b> delar bara med 100: 15 % = 0,15, så 200*15% = 30. Vill du öka 200 med 25 %, skriv 200*1,25 = 250.</li>
+<li><b>Funktioner med två tal</b> (root, logb, nCr, nPr): skilj talen åt med semikolon, till exempel root(3;27).</li>
+<li><b>Mycket stora tal</b> skrivs med e: 1e3 = 1 000. Väldigt stora eller små svar visas likadant, till exempel 1e+15.</li>
+<li><b>Historik.</b> Tryck = eller Enter för att spara uträkningen. Klicka på en rad för att hämta den igen. Listan sparas bara i din egen webbläsare.</li></ul>''',
+ mis='''<ul><li><b>Fel vinkelläge.</b> Får du sin(30) = −0,988 står räknaren på RAD.</li>
+<li><b>Glömd parentes.</b> sqrt(16)+9 = 13, men sqrt(16+9) = 5.</li>
+<li><b>Minus och potens.</b> −2^2 = −4; vill du ha 4, skriv (−2)^2.</li>
+<li><b>Division med noll</b> och roten ur ett negativt tal ger ett streck (—).</li></ul>''',
+ FAQ=[("Varför blir sin(30) inte 0,5?","Räknaren står på <b>RAD</b> (radianer). Då betyder 30 just 30 radianer, och sin(30) = −0,988. Välj <b>DEG</b> (grader), så blir sin(30) = 0,5. I skolan räknar man nästan alltid i grader."),
+  ("Vad är skillnaden mellan DEG och RAD?","Två sätt att mäta vinklar. <b>DEG</b> = grader: ett helt varv är 360°. <b>RAD</b> = radianer: ett helt varv är 2π ≈ 6,28. 180° är exakt π. På RAD ger sin(pi/2) = 1, precis som sin(90) på DEG."),
+  ("Hur räknar jag roten ur och tredje roten?","Kvadratrot: sqrt(2) eller knappen √, svaret blir 1,4142135624. Andra rötter: root(n;x), till exempel root(3;27) = 3. Det går också med potens: 27^(1/3) = 3."),
+  ("Vad är skillnaden mellan log och ln?","log är logaritmen med bas 10 (i svenska böcker ofta lg): log(1000) = 3 eftersom 10³ = 1 000. ln har basen e (≈ 2,718): ln(e) = 1. För en annan bas skriver du logb(bas;tal): logb(2;8) = 3 eftersom 2³ = 8."),
+  ("Varför är −2^2 lika med −4?","Potensen räknas före minustecknet, precis som i matematiken: −2² = −(2 · 2) = −4. Vill du kvadrera −2, använd parentes: (−2)^2 = 4."),
+  ("Varför ger tan(90) inget svar?","tan 90° är inte definierad: tan = sin / cos, och cos 90° = 0. Man kan inte dela med noll, därför visar räknaren ett streck (—)."),
+  ("Hur räknar jag fakultet, kombinationer och permutationer?","Fakultet: skriv talet och ett utropstecken, 5! = 120 (för heltal från 0, och 0! = 1). Välja 2 av 5 utan ordning: nCr(5;2) = 10. Välja 2 av 5 i ordning: nPr(5;2) = 20.")],
+ end='Kontrollerad {chk}. Räkneregler och definitioner enligt skolmatematiken; alla exempel är inskrivna i den här miniräknaren.',
+ by=[('Av','Hong Life Räknare'),('Kontrollerad','{chk}'),('Metod','inskrivet i den här miniräknaren')],
+ toc=['Miniräknare','Exempel','Funktioner','Räkneordning','Bra att veta','Vanliga frågor'],toct='På den här sidan',
+ sum='<b>Kort sagt:</b> välj <b>DEG</b> för grader (sin 30° = <b>0,5</b>, cos 60° = 0,5, tan 45° = 1). Miniräknaren räknar parentes → funktion → potens → gånger/delat → plus/minus, så 2^10 + sin(30) = <b>1 024,5</b>. Decimaltecknet är komma, och funktioner med två tal skiljs med semikolon: root(3;27) = 3.')
+
 
 def page(cc):
     d=L[cc]; chk=d['chk']
