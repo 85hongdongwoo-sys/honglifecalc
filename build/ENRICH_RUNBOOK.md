@@ -57,3 +57,19 @@ Never: invent numbers, copy text from other sites, add third-party logos, touch 
   `build/noindex_list.txt` in the same commit so it returns to search.
 - Japanese/Chinese pages can show a low word count only because they have no spaces; if the page already has a real
   article (several sections, examples, FAQ, sources), mark it done with note "already rich".
+
+## Length and voice (user instruction, 2026-12-07) — applies to every page from now on
+- **At least 6,000 characters** of article text per page (visible text inside `<article class="card help">`, counting
+  spaces, not counting the calculator, byline/TOC or `<style>`). Measure it before committing and list the count per page in
+  the report. Reach the length with real substance — more worked examples at common amounts, local rules explained,
+  edge cases, "what changes if…" comparisons, a longer FAQ (8+ questions) — never with padding or repeating the same point.
+  Every added number still follows the rules above (official source checked today, or the page's own formula).
+- **Write so it doesn't read like AI.**
+  - No stock openers or closers ("In this article…", "In conclusion", "Let's dive in", "It's important to note", "Whether you're…").
+  - Don't repeat one template: vary section order and headings by topic, don't start every section with "Example first:",
+    don't make every section a bullet list — use short paragraphs where a person would just talk.
+  - Mix sentence lengths (still easy, short words), use concrete local detail (real local terms, how people actually
+    say it in that country, the forms/offices they deal with), and give a plain opinion where one is useful ("pick the shorter term if you can afford it").
+  - Few bold words (only the key number in a paragraph), no emoji, no hype words ("ultimate", "comprehensive", "seamless", "crucial", "delve").
+  - Pages in different languages must not be word-for-word translations of each other; write each for its country.
+  - Read the finished text once aloud in your head: if a sentence sounds like a brochure or a chatbot, rewrite it.
