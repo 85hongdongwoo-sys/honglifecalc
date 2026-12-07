@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/br/calculadora-aposentadoria.html",
-   "own_words": 83,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/it/calcolo-capitale-pensione.html",
-   "own_words": 83,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/jp/calculator.html",
-   "own_words": 84,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/pl/kalkulator-punktow-rekrutacyjnych.html",
-   "own_words": 84,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/urlaubsanspruch-rechner.html",
-   "own_words": 85,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ar/age-calculator.html",
-   "own_words": 87,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/us/emergency-fund-calculator.html",
-   "own_words": 88,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/uk/lifetime-isa-calculator.html",
-   "own_words": 88,
-   "reason": "thin<250"
-  },
-  {
    "path": "/ch/altersvorsorge-rechner.html",
    "own_words": 88,
    "reason": "thin<250"
@@ -2784,6 +2744,54 @@
    "reason": "thin<250",
    "note": "enriched 2026-12-06",
    "date": "2026-12-06"
+  },
+  {
+   "path": "/br/calculadora-aposentadoria.html",
+   "own_words": 83,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/it/calcolo-capitale-pensione.html",
+   "own_words": 83,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/jp/calculator.html",
+   "own_words": 84,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/pl/kalkulator-punktow-rekrutacyjnych.html",
+   "own_words": 84,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/de/urlaubsanspruch-rechner.html",
+   "own_words": 85,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/ar/age-calculator.html",
+   "own_words": 87,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/us/emergency-fund-calculator.html",
+   "own_words": 88,
+   "reason": "thin<250",
+   "done": "2026-12-07"
+  },
+  {
+   "path": "/uk/lifetime-isa-calculator.html",
+   "own_words": 88,
+   "reason": "thin<250",
+   "done": "2026-12-07"
   }
  ]
 }

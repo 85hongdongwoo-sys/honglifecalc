@@ -63,6 +63,10 @@ jobs:
         run: python3 build/patch_p_dots.py _site
       - name: 노후 자금 계산기 '빚을 못 갚아요' 문구를 저축 목표 문구로, 인출률 0% → ∞ 막기 (39페이지)
         run: python3 build/patch_retire_never.py _site
+      - name: 계산기(키패드) ⌫로 마이너스만 남으면 "—" 나오던 오류 고치기 (21페이지)
+        run: python3 build/patch_calc_bksp.py _site
+      - name: 날짜 기본값 "오늘"을 UTC 대신 현지 날짜로 (동쪽 시간대 하루 밀림, 나이·대출·BMI·퍼센트 페이지)
+        run: python3 build/patch_today_local.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
