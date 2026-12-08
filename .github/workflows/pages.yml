@@ -67,6 +67,8 @@ jobs:
         run: python3 build/patch_calc_bksp.py _site
       - name: 날짜 기본값 "오늘"을 UTC 대신 현지 날짜로 (동쪽 시간대 하루 밀림, 나이·대출·BMI·퍼센트 페이지)
         run: python3 build/patch_today_local.py _site
+      - name: 세율 표시 소수 찌꺼기 (7% → 7.000000000000001%) 고치기 (5페이지)
+        run: python3 build/patch_pct_label.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
