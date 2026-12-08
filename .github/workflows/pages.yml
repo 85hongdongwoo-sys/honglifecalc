@@ -27,6 +27,10 @@ jobs:
           if [ -d overlay ]; then cp -r overlay/. _site/; echo "overlay: $(find overlay -type f | wc -l)"; fi
       - name: 대만 勞退 등급표 1~24등급 채우기
         run: python3 build/patch_tw_pg.py _site
+      - name: 예정일 계산기 서머타임 하루 밀림·기본 날짜 UTC 고치기 (5페이지)
+        run: python3 build/patch_due_dst.py _site
+      - name: 대만 퍼센트 계산기 "B 的 A%" 순서 고치기
+        run: python3 build/patch_tw_pct_order.py _site
       - name: 나이 계산기 일수 빌림 오류 (1월 31일생 → -2일) 고치기
         run: python3 build/patch_age_borrow.py _site
       - name: 소수점 쉼표 나라 입력값 읽기 (2,098 → 2.098)

@@ -58,13 +58,22 @@
     });
     return svg;
   }
+  /* long labels: show a compact number (1,3 mil M) instead of chopping digits ($ 1.303.047. looked like a real value) */
+  function fitT(x, n) {
+    if (x.t.length <= n) return x.t;
+    try {
+      var m = /^([^\d\-−]*)[\d\-−][\d.,\s\u00a0\u202f'’]*?([^\d]*)$/.exec(x.t), pre = m ? m[1] : '', suf = m ? m[2] : '';
+      var c = new Intl.NumberFormat(document.documentElement.lang || 'en', { notation: 'compact', maximumFractionDigits: 1 }).format(x.v);
+      return (pre + c + suf).trim();
+    } catch (e) { return x.t; }
+  }
   function drawHBar(items) {
     var mx = Math.max.apply(null, items.map(function (x) { return x.v; })), h = items.length * 26 + 4;
     var svg = svgEl('svg', { viewBox: '0 0 240 ' + h, role: 'img', translate: 'no', 'class': 'k-bars' });
     items.forEach(function (x, k) {
       var y = 4 + k * 26; svg.appendChild(svgEl('rect', { x: 0, y: y, width: 160, height: 18, rx: 6, fill: '#EEF1F6' }));
       svg.appendChild(svgEl('rect', { x: 0, y: y, width: Math.max(2, x.v / mx * 160), height: 18, rx: 6, fill: x.c, 'class': 'gr' }));
-      var t = svgEl('text', { x: 166, y: y + 13, 'class': 'bt' }); t.textContent = x.t.length > 12 ? x.t.slice(0, 12) : x.t; svg.appendChild(t);
+      var t = svgEl('text', { x: 166, y: y + 13, 'class': 'bt' }); t.textContent = fitT(x, 12); svg.appendChild(t);
     });
     return svg;
   }
@@ -75,7 +84,7 @@
     items.forEach(function (x, k) {
       var cx = (k + 0.5) * 240 / n, hh = Math.max(2, x.v / mx * 104);
       svg.appendChild(svgEl('rect', { x: cx - bw / 2, y: 130 - hh, width: bw, height: hh, rx: 5, fill: x.c, 'class': 'gc' }));
-      var t = svgEl('text', { x: cx, y: 124 - hh, 'text-anchor': 'middle', 'class': 'bt' }); t.textContent = x.t.length > 10 ? x.t.slice(0, 10) : x.t; svg.appendChild(t);
+      var t = svgEl('text', { x: cx, y: 124 - hh, 'text-anchor': 'middle', 'class': 'bt' }); t.textContent = fitT(x, 10); svg.appendChild(t);
     });
     return svg;
   }
