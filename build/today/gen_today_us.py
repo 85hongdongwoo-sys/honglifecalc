@@ -35,6 +35,20 @@ CSS = ('<style id="today-css">'
        '.today details.faq div{margin-top:8px;line-height:1.7}.today .kick{font-size:13px;color:#64748B}'
        '.today input,.today select{max-width:100%;box-sizing:border-box}'
        '.crumb{font-size:13px;margin:0 0 10px;color:#64748B}.crumb a{color:inherit}'
+       # 한국판 '오늘의 계산'과 같은 배치: 가운데 900px, 위치 표시→작은 글씨→제목→설명, 띠·칩 없이, 번호 목록, 진한 계산기 버튼
+       'html:not(#hlz) body.today .hero{max-width:900px!important;margin:0 auto!important;padding:14px 16px 20px!important;border:0!important;background:none!important;box-shadow:none!important}'
+       'html:not(#hlz) body.today .hero .in{max-width:none!important;padding:0!important;margin:0!important}'
+       'html:not(#hlz) body.today .hero .crumb{padding:0!important;margin:0 0 14px!important}'
+       'html:not(#hlz) body.today .hero .year{display:block!important;background:none!important;border:0!important;padding:0!important;border-radius:0!important;margin:0 0 6px!important;font-size:13px!important;font-weight:700!important;color:#5C574C!important;letter-spacing:.02em!important}'
+       'html:not(#hlz) body.today .hero p{font-size:16px!important;line-height:1.6!important;max-width:700px!important;margin:10px 0 0!important}'
+       'html:not(#hlz) body.today main.wrap{max-width:900px!important;margin:0 auto!important;padding:0 16px 48px!important;box-sizing:border-box!important}'
+       'html:not(#hlz) .today ol.tlist{counter-reset:s!important;list-style:none!important;padding:0!important;margin:0!important}'
+       'html:not(#hlz) .today ol.tlist li{counter-increment:s!important;position:relative!important;padding-left:38px!important;margin:10px 0!important}'
+       'html:not(#hlz) .today ol.tlist li::before{content:counter(s);position:absolute!important;left:0!important;top:1px!important;width:26px!important;height:26px!important;border-radius:50%!important;background:#2A2620!important;color:#fff!important;font-weight:800!important;font-size:14px!important;display:grid!important;place-items:center!important}'
+       'html:not(#hlz) .today ol.tlist li a{color:#2A2620!important}.today ol.tlist .kick{font-size:13px!important;color:#64748B!important}'
+       'html:not(#hlz) .today .cta{border:2px solid #C9A04A!important}'
+       'html:not(#hlz) .today .cta a.tbtn{display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;box-sizing:border-box!important;min-height:48px!important;padding:14px 24px!important;border-radius:12px!important;background:#2A2620!important;color:#fff!important;font-weight:700!important;font-size:17px!important;text-decoration:none!important;box-shadow:0 4px 0 #0A1E3E!important;text-align:center!important}'
+       'html:not(#hlz) .today .cta .note{margin:10px 0 0!important}'
        '</style>')
 
 def make_head(title, desc, url, ld, og=None):
@@ -64,8 +78,8 @@ def crumb(items):
     return '<nav class="crumb" aria-label="Breadcrumb">' + ' › '.join(
         f'<a href="{u}">{esc(n)}</a>' if u else f'<span>{esc(n)}</span>' for n, u in items) + '</nav>'
 
-def hero(kicker, h1, lead):
-    return f'<header class="hero"><div class="in"><span class="year">{kicker}</span><h1>{h1}</h1><p>{lead}</p></div></header>'
+def hero(kicker, h1, lead, nav=''):
+    return f'<header class="hero"><div class="in">{nav}<span class="year">{kicker}</span><h1>{h1}</h1><p>{lead}</p></div></header>'
 
 MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 posts = []
@@ -102,20 +116,22 @@ for i, (m, body) in enumerate(posts):
     nav = []
     if i + 1 < len(posts): nav.append(f'<a href="{posts[i+1][0]["slug"]}.html">← Previous: {esc(posts[i+1][0]["title"])}</a>')
     if i > 0: nav.append(f'<a href="{posts[i-1][0]["slug"]}.html">Next: {esc(posts[i-1][0]["title"])} →</a>')
-    cta = (f'<section class="card"><a class="hl-dlink" href="{m["calc"]}" style="display:block;padding:14px 16px;border-radius:12px;background:#12305C;color:#fff;text-decoration:none;font-weight:700;border-left:5px solid #C9A04A">'
+    cta = (f'<section class="card cta"><a class="tbtn" href="{m["calc"]}">'
            f'{esc(m.get("calc_label", "Open the full calculator"))} →</a><p class="note">Plug in your own numbers. Nothing you type leaves your browser.</p></section>') if m.get('calc') else ''
     pn = f'<nav class="card" aria-label="More posts" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between">{"".join(nav)}</nav>' if nav else ''
     page = (make_head(m['title'], m['desc'], m['url'], ld, first_img(m, body)) + '<body class="today">' + brand
-            + hero(f"Today's Math · {nice}", m.get('h1', esc(m['title'])), m.get('lead', esc(m['desc'])))
-            + '<main class="wrap">' + crumb([('US Calculators', '/us/'), ("Today's Math", '/us/today/'), (m['title'], '')])
+            + hero(f"Today's Math · {nice} · Hong Life Calculators", m.get('h1', esc(m['title'])), m.get('lead', esc(m['desc'])),
+                   crumb([('US Calculators', '/us/'), ("Today's Math", '/us/today/'), (m['title'], '')]))
+            + '<main class="wrap">'
             + cta + '<article>' + body + '</article>' + pn + '</main>' + foot)
     open(os.path.join(root, 'us', 'today', m['slug'] + '.html'), 'w', encoding='utf-8').write(page)
-items = ''.join(f'<li style="margin-bottom:12px"><a href="{m["slug"]}.html"><b>{esc(m["title"])}</b></a><span class="kick" style="display:block">{m["date"]} · {esc(m["desc"][:110])}…</span></li>' for m, _ in posts)
+items = ''.join(f'<li><a href="{m["slug"]}.html"><b>{esc(m["title"])}</b></a><span class="kick" style="display:block">{m["date"]} · {esc(m["desc"][:110])}…</span></li>' for m, _ in posts)
 lst = (make_head("Today's Math | The numbers in today's news, worked out", "Taxes, rates, paychecks and benefits from today's US headlines and searches, worked out step by step with sources and a small calculator in every post.", lurl,
                  [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': "Today's Math", 'url': lurl, 'inLanguage': 'en-US'}], OG_FB)
-       + '<body class="today">' + brand + hero('Hong Life Calculators', "Today's Math", "The money numbers people are searching for today, worked out with real figures and sources. New posts every day.")
-       + '<main class="wrap">' + crumb([('US Calculators', '/us/'), ("Today's Math", '')])
-       + f'<section class="card"><ol style="list-style:none;padding:0;margin:0">{items}</ol></section></main>' + foot)
+       + '<body class="today">' + brand + hero('Hong Life Calculators', "Today's Math", "The money numbers people are searching for today, worked out with real figures and sources. New posts every day.",
+                                                 crumb([('US Calculators', '/us/'), ("Today's Math", '')]))
+       + '<main class="wrap">'
+       + f'<section class="card"><ol class="tlist">{items}</ol></section></main>' + foot)
 open(os.path.join(root, 'us', 'today', 'index.html'), 'w', encoding='utf-8').write(lst)
 smf = os.path.join(root, 'sitemap.xml')
 if os.path.isfile(smf):
