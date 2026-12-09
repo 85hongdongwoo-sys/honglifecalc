@@ -1,25 +1,50 @@
 #!/usr/bin/env python3
 """Rewrite search snippets (title + meta description + og/twitter) of pages that already sit on
-page 1 of Google (avg position 6-13) but get no clicks — answer first, with the page's own worked
-example numbers. Numbers come from each page's worked example; never invent figures.
+page 1 of Google (avg position 6-13) but get no clicks. Rule (2026-12-10, user): short title (<=60 chars) with the
+search phrase first and a reason to click; don't give the whole answer away; description (<=160) says what the
+reader can work out for themselves on the page. Numbers only from the page itself; never invent figures.
 Run at deploy before patch_hreflang.py:  python3 build/patch_titles.py _site"""
 import html, pathlib, re, sys
 
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
-    "en/home/tv-series-duration-calculator.html": (
-        "Binge-Watch Calculator: Hours & Days to Finish Any TV Series",
-        "16 episodes of 65 min (3 min intro skipped) = 16 h 32 min — 9 days at 2 h a day. Enter episodes, runtime, speed (1.25×–2×) and hours per day for your finish date."),
-    "en/science/cell-doubling-time-calculator.html": (
-        "Cell Doubling Time Calculator: Td = t·ln2 ÷ ln(N/N₀)",
-        "Enter start and end cell counts and the time between them: 1×10⁵ → 8×10⁵ cells in 72 h = 24 h doubling time (3 doublings). Growth rate per hour included."),
-    "en/money/balance-transfer-calculator.html": (
-        "Balance Transfer Calculator: 0% Intro APR Savings vs Staying Put",
-        "Moving $6,000 at 22.9% APR to a 0% card for 18 months (3% fee, $300 a month) saves $1,419 in interest. Compare month by month with your own numbers."),
-    "en/home/reading-challenge-calculator.html": (
-        "Reading Challenge Calculator: Pages per Day to Hit Your Book Goal",
-        "6 books of 300 pages left with 52 days to go = 35 pages a day (about 52 min at 40 pages an hour). Enter your yearly goal to see your daily pace and if you are on track."),
+    'en/home/tv-series-duration-calculator.html': (
+        'Binge-Watch Calculator: How Long to Finish Any Show?',
+        "Enter episodes and runtime to see total watch time and the date you'll finish. Skip intros, watch at 1.25x-2x and set your hours per day."),
+    'en/science/cell-doubling-time-calculator.html': (
+        'Cell Doubling Time Calculator with Growth Rate',
+        'Enter start and end cell counts and the time between them to get doubling time and growth rate per hour, with the formula and a worked example.'),
+    'en/money/balance-transfer-calculator.html': (
+        'Balance Transfer Calculator: Is a 0% Card Worth It?',
+        'See how much a 0% intro APR card saves after the transfer fee, month by month. Enter your balance, APR and monthly payment to compare.'),
+    'en/home/reading-challenge-calculator.html': (
+        'Reading Challenge Calculator: Will You Hit Your Goal?',
+        "Enter your yearly book goal and how far you've got to see the pages a day you need and whether you're on track to finish by Dec 31."),
+    'en/math/slope-calculator.html': (
+        'Slope Calculator with Steps and Graph',
+        'Enter two points to get the slope, y = mx + b, angle and grade % with every step shown and a graph, so you can check your own work.'),
+    'en/travel-budget-calculator.html': (
+        'Travel Budget Calculator: How Much Will Your Trip Cost?',
+        'Pick a city and travel style to pre-fill flights, hotel, food and transport, then change any line to see your own total trip budget.'),
+    'es/calculadora-jubilacion.html': (
+        'Calculadora de Jubilación 2026-2027: ¿Cuánto Cobraré?',
+        'Pon tus años cotizados y tu base y mira tu pensión al momento: del 50 % con 15 años al 100 % con 36,5-37 años. Tope 2026: 3.359,60 €.'),
+    'en/health/meld-score-calculator.html': (
+        'MELD-Na Score Calculator with Formula Steps',
+        'Enter bilirubin, INR, creatinine and sodium to get MELD and MELD-Na, with the dialysis rule and each step of the formula shown. Not medical advice.'),
+    'en/home/reading-speed-calculator.html': (
+        'Reading Speed Calculator: Test Your WPM',
+        'Time yourself on a passage to get your words per minute, see how you compare with the adult average, and how long your book will take.'),
+    'us/bonus-tax-calculator.html': (
+        'Bonus Tax Calculator 2026: What You Take Home',
+        'Bonuses are withheld at 22% federal plus 7.65% FICA and state tax. Enter your bonus and state tax rate to see what lands in your account.'),
+    'en/home/drive-time-calculator.html': (
+        'Drive Time Calculator: How Long Is the Drive?',
+        "Enter distance, average speed and departure time to see your total driving time and when you'll arrive, with breaks included."),
+    'en/home/time-calculator.html': (
+        'Time Calculator: Add or Subtract Hours and Minutes',
+        'Add or subtract hours, minutes and seconds, or find the time 30 minutes after 5:48. Shows the answer in decimal hours too.'),
 }
 
 
