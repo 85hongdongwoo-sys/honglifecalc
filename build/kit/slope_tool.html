@@ -1,0 +1,184 @@
+<style>
+.sk{--a:#4F46E5;--a2:#7C3AED;--ink:#0F172A;--sub:#475569;--mute:#64748B;--line:#E5E7EB;--soft:#EEF2FF;--bg:#F8FAFC}
+.sk *{box-sizing:border-box}
+.sk-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.sk-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.sk-head h2{margin:0;font-size:20px;color:var(--ink)}
+.sk-gear{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px/1 inherit;cursor:pointer}
+.sk-gear svg{width:18px;height:18px}
+.sk-mode{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;margin-bottom:12px}
+.sk-mode button{flex:1;min-height:40px;border:0;border-radius:9px;background:transparent;color:var(--sub);font:600 14px inherit;cursor:pointer}
+.sk-mode button[aria-pressed=true]{background:#fff;color:var(--a);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.sk-pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sk-pt{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg)}
+.sk-pt b{display:block;font-size:13px;color:var(--sub);margin-bottom:6px}
+.sk-xy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sk label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute);font-weight:600}
+.sk input[type=text],.sk input:not([type]),.sk input[inputmode]{font:16px inherit;min-height:44px;padding:0 12px;border:1px solid #CBD5E1;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.sk input:focus,.sk select:focus,.sk button:focus-visible{outline:3px solid rgba(79,70,229,.35);outline-offset:1px;border-color:var(--a)}
+.sk-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.sk-btn{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 14px inherit;cursor:pointer}
+.sk-btn.pri{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sk-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.sk-chips button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);font:600 13px inherit;cursor:pointer}
+.sk-chips button:hover{border-color:var(--a);color:var(--a)}
+.sk-msg{margin-top:8px;font-size:14px;color:#B91C1C;min-height:0}
+.sk-res{margin-top:14px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px}
+@media(max-width:640px){.sk-res{grid-template-columns:minmax(0,1fr)}}
+.sk-big{background:linear-gradient(135deg,#EEF2FF,#F5F3FF);border:1px solid #E0E7FF;border-radius:16px;padding:16px}
+.sk-big small{display:block;color:var(--sub);font-weight:600}
+.sk-big .v{font-size:clamp(34px,8vw,48px);font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.1;overflow-wrap:anywhere}
+.sk-big .eq{margin-top:6px;font-size:18px;font-weight:700;color:var(--a);overflow-wrap:anywhere}
+.sk-kv{margin-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15px}
+.sk-kv dt{color:var(--sub)}.sk-kv dd{margin:0;text-align:right;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+.sk-plot{border:1px solid var(--line);border-radius:16px;background:#fff;aspect-ratio:1/1;position:relative;overflow:hidden}
+.sk-plot svg{position:absolute;inset:0;width:100%;height:100%}
+.sk-note{font-size:13px;color:var(--mute);margin-top:8px}
+.sk-steps{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-size:15px;color:var(--sub)}
+.sk-steps ol{margin:6px 0 0;padding-left:20px}.sk-steps li{margin:4px 0}
+.sk dialog{border:0;padding:0;border-radius:20px;width:min(480px,94vw);max-height:88vh;color:var(--ink);box-shadow:0 30px 80px rgba(15,23,42,.35)}
+.sk dialog::backdrop{background:rgba(15,23,42,.45);backdrop-filter:blur(2px)}
+.sk-dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 4px}.sk-dh h3{margin:0;font-size:20px}
+.sk-x{width:42px;height:42px;border-radius:50%;border:0;background:var(--bg);font-size:18px;cursor:pointer}
+.sk-db{padding:0 18px 6px;overflow:auto;max-height:calc(88vh - 140px)}
+.sk fieldset{border:0;border-top:1px solid var(--line);margin:12px 0 0;padding:12px 0 0}.sk legend{font-weight:800;font-size:15px;padding:0}
+.sk-seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sk-seg button{min-height:38px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--sub);font:600 14px inherit;cursor:pointer}
+.sk-seg button[aria-pressed=true]{background:var(--soft);border-color:var(--a);color:var(--a)}
+.sk-chk{display:flex;align-items:center;gap:10px;min-height:40px;font-size:15px;color:var(--ink);font-weight:500;flex-direction:row}
+.sk-chk input{width:20px;height:20px;accent-color:#4F46E5}
+#sk label.sk-chk{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;text-align:left!important;gap:10px!important}
+#sk label.sk-chk input{width:20px!important;min-height:0!important;flex:none;margin:0}
+#sk .sk-db>fieldset>label:not(.sk-chk){text-align:left}
+.sk-df{display:flex;justify-content:space-between;align-items:center;padding:12px 18px 16px;border-top:1px solid var(--line)}
+.sk-link{background:none;border:0;color:var(--sub);font:600 14px inherit;text-decoration:underline;min-height:42px;cursor:pointer}
+.sk-toast{font-size:13px;color:#047857;margin-top:6px;min-height:18px}
+</style>
+<section class="sk" id="sk" aria-label="Slope calculator">
+ <div class="sk-card">
+  <div class="sk-head"><h2>Your numbers</h2>
+   <button class="sk-gear" id="skOpen" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Settings</button></div>
+  <div class="sk-mode" role="group" aria-label="What do you know?">
+   <button data-mode="pp" aria-pressed="true">Two points</button>
+   <button data-mode="pm" aria-pressed="false">Point + slope</button>
+  </div>
+  <div class="sk-pts">
+   <div class="sk-pt"><b>Point 1 (x₁, y₁)</b><div class="sk-xy"><label>x₁<input id="xa" inputmode="decimal" value="1" autocomplete="off"></label><label>y₁<input id="ya" inputmode="decimal" value="2" autocomplete="off"></label></div></div>
+   <div class="sk-pt" id="skP2"><b>Point 2 (x₂, y₂)</b><div class="sk-xy"><label>x₂<input id="xb" inputmode="decimal" value="5" autocomplete="off"></label><label>y₂<input id="yb" inputmode="decimal" value="10" autocomplete="off"></label></div></div>
+   <div class="sk-pt" id="skM" hidden><b>Slope m</b><label>m (decimal or fraction like 3/4)<input id="skm" inputmode="text" value="2" autocomplete="off"></label></div>
+  </div>
+  <label style="margin-top:10px">Paste points (optional)<input id="skPaste" placeholder="(1, 2) (5, 10)" autocomplete="off"></label>
+  <div class="sk-chips" aria-label="Examples"><button data-ex="1,2,5,10">(1,2) → (5,10)</button><button data-ex="0,0,3,4">(0,0) → (3,4)</button><button data-ex="-2,3,4,-1">(−2,3) → (4,−1)</button><button data-ex="0,0,12,1">Ramp 1:12</button><button data-ex="0,0,100,6">6% road grade</button></div>
+  <div class="sk-row"><button class="sk-btn" id="skSwap">⇄ Swap points</button><button class="sk-btn" id="skClear">Clear</button><button class="sk-btn pri" id="skCopy">Copy results</button><button class="sk-btn" id="skLink">Copy link</button></div>
+  <div class="sk-toast" id="skToast" aria-live="polite"></div>
+  <div class="sk-msg" id="skMsg" role="alert"></div>
+  <div class="sk-res">
+   <div><div class="sk-big"><small>Slope (m)</small><div class="v" id="skV">2</div><div class="eq" id="skEq">y = 2x</div></div><dl class="sk-kv" id="skKv"></dl></div>
+   <div><div class="sk-plot" id="skPlot" role="img" aria-label="Graph of the line through the points"></div><p class="sk-note">The graph redraws as you type.</p></div>
+  </div>
+  <div class="sk-steps" id="skSteps"></div>
+ </div>
+ <dialog id="skDlg" aria-labelledby="skDT">
+  <div class="sk-dh"><h3 id="skDT">Calculator settings</h3><button class="sk-x" id="skClose" aria-label="Close">✕</button></div>
+  <div class="sk-db">
+   <fieldset><legend>Number format</legend>
+    <label>Decimal places</label><div class="sk-seg" data-k="dp"><button data-v="0">0</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button><button data-v="6">6</button></div>
+    <label class="sk-chk"><input type="checkbox" id="skFrac">Also show exact fractions (e.g. 8/4 = 2, 3/4)</label>
+   </fieldset>
+   <fieldset><legend>Angle</legend>
+    <div class="sk-seg" data-k="ang"><button data-v="deg">Degrees (°)</button><button data-v="rad">Radians</button><button data-v="both">Both</button></div>
+   </fieldset>
+   <fieldset><legend>Show in results</legend>
+    <label class="sk-chk"><input type="checkbox" id="skGrade">Grade (%) and ratio (1 : n)</label>
+    <label class="sk-chk"><input type="checkbox" id="skPerp">Perpendicular & parallel lines</label>
+    <label class="sk-chk"><input type="checkbox" id="skDist">Distance and midpoint</label>
+    <label class="sk-chk"><input type="checkbox" id="skStepsC">Step-by-step working</label>
+   </fieldset>
+   <fieldset><legend>Graph</legend>
+    <label class="sk-chk"><input type="checkbox" id="skGrid">Grid lines</label>
+    <label class="sk-chk"><input type="checkbox" id="skLab">Label the points</label>
+   </fieldset>
+   <p class="sk-note">Settings and your last numbers are saved in this browser only.</p>
+  </div>
+  <div class="sk-df"><button class="sk-link" id="skReset">Reset to defaults</button><button class="sk-btn pri" id="skSave">Save settings</button></div>
+ </dialog>
+</section>
+<script>
+{
+const $=id=>document.getElementById(id);
+const DEF={dp:4,frac:true,ang:'deg',grade:true,perp:true,dist:true,steps:true,grid:true,lab:true};
+const DEFIN={mode:'pp',xa:'1',ya:'2',xb:'5',yb:'10',m:'2'};
+let S={...DEF},IN={...DEFIN};
+try{Object.assign(S,JSON.parse(localStorage.getItem('hl-slope-set')||'{}'));Object.assign(IN,JSON.parse(localStorage.getItem('hl-slope-in')||'{}'))}catch(e){}
+// link params (#xa=..)
+try{const h=new URLSearchParams(location.hash.slice(1));['xa','ya','xb','yb','m','mode'].forEach(k=>{if(h.has(k))IN[k]=h.get(k)})}catch(e){}
+const num=s=>{s=String(s).trim().replace(/[−–]/g,'-').replace(/\s/g,'');if(s==='')return NaN;const f=s.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);if(f)return +f[1]/+f[2];const v=Number(s.replace(/,/g,''));return isFinite(v)?v:NaN};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a};
+function frac(x){if(!isFinite(x))return '';if(Number.isInteger(x))return String(x);for(let d=2;d<=1000;d++){const n=Math.round(x*d);if(Math.abs(n/d-x)<1e-9){const g=gcd(n,d);return (n/g)+'/'+(d/g)}}return ''}
+const fmt=x=>{if(!isFinite(x))return 'undefined';const r=Number(x.toFixed(S.dp));return (Object.is(r,-0)?0:r).toLocaleString('en-US',{maximumFractionDigits:S.dp})};
+const fx=x=>{const f=S.frac?frac(x):'';const a=fmt(x);return f&&f!==a&&f.includes('/')?a+' ('+f+')':a};
+const sgn=(v)=>v<0?' − '+fmt(-v):' + '+fmt(v);
+function eqOf(m,b){if(!isFinite(m))return '';const mm=m===1?'':m===-1?'−':fmt(m);if(m===0)return 'y = '+fmt(b);return 'y = '+mm+'x'+(b===0?'':sgn(b))}
+function ang(m,dx,dy){const r=Math.atan2(dy,dx),dg=r*180/Math.PI;const d=fmt(dg)+'°',ra=fmt(r)+' rad';return S.ang==='deg'?d:S.ang==='rad'?ra:d+' · '+ra}
+function read(){IN={mode:IN.mode,xa:$('xa').value,ya:$('ya').value,xb:$('xb').value,yb:$('yb').value,m:$('skm').value};try{localStorage.setItem('hl-slope-in',JSON.stringify(IN))}catch(e){}}
+function apply(){$('xa').value=IN.xa;$('ya').value=IN.ya;$('xb').value=IN.xb;$('yb').value=IN.yb;$('skm').value=IN.m;
+ document.querySelectorAll('.sk-mode button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===IN.mode));
+ $('skP2').hidden=IN.mode!=='pp';$('skM').hidden=IN.mode!=='pm';$('skSwap').hidden=IN.mode!=='pp'}
+let last={};
+function calc(){
+ read();const x1=num(IN.xa),y1=num(IN.ya);let x2,y2,m,dx,dy,b;$('skMsg').textContent='';
+ if(!isFinite(x1)||!isFinite(y1)){$('skMsg').textContent='Enter numbers for x₁ and y₁ (fractions like 3/4 are fine).';return}
+ if(IN.mode==='pp'){x2=num(IN.xb);y2=num(IN.yb);if(!isFinite(x2)||!isFinite(y2)){$('skMsg').textContent='Enter numbers for x₂ and y₂.';return}
+  if(x1===x2&&y1===y2){$('skMsg').textContent='The two points are the same — pick two different points.';return}
+  dx=x2-x1;dy=y2-y1;m=dx===0?Infinity:dy/dx}
+ else{m=num(IN.m);if(!isFinite(m)){$('skMsg').textContent='Enter the slope m (e.g. 2, -0.5 or 3/4).';return}dx=1;dy=m;x2=x1+ (Math.abs(m)>5?1/Math.abs(m)*5:5);y2=y1+m*(x2-x1)}
+ const vert=!isFinite(m);b=vert?NaN:y1-m*x1;
+ $('skV').textContent=vert?'Undefined':fx(m);
+ $('skEq').textContent=vert?'x = '+fmt(x1)+' (vertical line)':eqOf(m,b);
+ const rows=[];
+ if(IN.mode==='pp'){rows.push(['Rise (Δy)',fx(dy)],['Run (Δx)',fx(dx)])}
+ if(!vert)rows.push(['y-intercept (b)',fx(b)]);if(!vert&&m!==0)rows.push(['x-intercept',fx(-b/m)]);
+ rows.push(['Angle',vert?'90°':ang(m,IN.mode==='pp'?dx:1,IN.mode==='pp'?dy:m)]);
+ if(S.grade&&!vert){rows.push(['Grade',fmt(m*100)+'%']);if(m!==0)rows.push(['Ratio','1 : '+fmt(1/Math.abs(m))])}
+ if(S.perp){rows.push(['Perpendicular slope',vert?'0':m===0?'Undefined':fx(-1/m)]);if(!vert)rows.push(['Parallel through (0,0)',eqOf(m,0)||'y = 0'])}
+ if(S.dist&&IN.mode==='pp'){rows.push(['Distance',fmt(Math.hypot(dx,dy))],['Midpoint','('+fmt((x1+x2)/2)+', '+fmt((y1+y2)/2)+')'])}
+ rows.push(['Point-slope form',vert?'x = '+fmt(x1):'y'+sgn(-y1).replace(' + ',' + ').replace(' − ',' − ')+' = '+fmt(m)+'(x'+sgn(-x1)+')'],['Standard form',vert?'x = '+fmt(x1):std(m,b)]);
+ $('skKv').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+ $('skSteps').innerHTML=S.steps&&IN.mode==='pp'?`<b>How it's worked out</b><ol><li>m = (y₂ − y₁) ÷ (x₂ − x₁) = (${fmt(y2)} − ${fmt(y1)}) ÷ (${fmt(x2)} − ${fmt(x1)}) = ${fmt(dy)} ÷ ${fmt(dx)}${vert?' → division by 0, so the line is vertical':' = '+fx(m)}</li>${vert?'':`<li>b = y₁ − m·x₁ = ${fmt(y1)} − ${fmt(m)} × ${fmt(x1)} = ${fx(b)}</li><li>Equation: ${eqOf(m,b)}</li><li>Angle = arctan(${fmt(m)}) = ${ang(m,dx,dy)}</li>`}</ol>`:'';
+ last={x1,y1,x2,y2,m,b,vert,rows};plot();
+}
+function std(m,b){const f=frac(m),fb=frac(b);let A,B,C;const den=Math.max(f.includes('/')?+f.split('/')[1]:1,fb.includes('/')?+fb.split('/')[1]:1);A=-m*den;B=den;C=b*den;if(A<0||(A===0&&B<0)){A=-A;B=-B;C=-C}
+ const r=v=>Number(v.toFixed(6));A=r(A);B=r(B);C=r(C);if([A,B,C].every(Number.isInteger)){const g=gcd(gcd(A,B),C)||1;A/=g;B/=g;C/=g}
+ const co=(v,first)=>{const a=Math.abs(v),s=first?(v<0?'−':''):(v<0?' − ':' + ');return s+(a===1?'':fmt(a))};
+ return (A?co(A,true)+'x':'')+(B?co(B,!A)+'y':'')+' = '+fmt(C)}
+function plot(){const el=$('skPlot'),W=el.clientWidth||300,H=el.clientHeight||300;const {x1,y1,x2,y2,m,b,vert}=last;if(x1===undefined)return;
+ const xs=[x1,x2,0],ys=[y1,y2,0];let lo=Math.min(...xs,...ys),hi=Math.max(...xs,...ys);const pad=Math.max(1,(hi-lo)*.25);lo-=pad;hi+=pad;
+ const sx=v=>(v-lo)/(hi-lo)*W,sy=v=>H-(v-lo)/(hi-lo)*H;let g='';
+ if(S.grid){const st=Math.pow(10,Math.floor(Math.log10((hi-lo)/8)));for(let v=Math.ceil(lo/st)*st;v<=hi;v+=st){g+=`<line x1="${sx(v)}" y1="0" x2="${sx(v)}" y2="${H}" stroke="#EEF0F3"/><line x1="0" y1="${sy(v)}" x2="${W}" y2="${sy(v)}" stroke="#EEF0F3"/>`}}
+ g+=`<line x1="${sx(0)}" y1="0" x2="${sx(0)}" y2="${H}" stroke="#94A3B8"/><line x1="0" y1="${sy(0)}" x2="${W}" y2="${sy(0)}" stroke="#94A3B8"/>`;
+ if(vert)g+=`<line x1="${sx(x1)}" y1="0" x2="${sx(x1)}" y2="${H}" stroke="#4F46E5" stroke-width="3"/>`;else g+=`<line x1="0" y1="${sy(m*lo+b)}" x2="${W}" y2="${sy(m*hi+b)}" stroke="#4F46E5" stroke-width="3"/>`;
+ if(IN.mode==='pp')g+=`<path d="M${sx(x1)} ${sy(y1)} H${sx(x2)} V${sy(y2)}" fill="none" stroke="#7C3AED" stroke-dasharray="5 4" stroke-width="2"/>`;
+ [[x1,y1,'P₁'],[x2,y2,'P₂']].slice(0,IN.mode==='pp'?2:1).forEach(([x,y,l])=>{g+=`<circle cx="${sx(x)}" cy="${sy(y)}" r="6" fill="#fff" stroke="#0F172A" stroke-width="2.5"/>`;if(S.lab)g+=`<text x="${sx(x)+9}" y="${sy(y)-9}" font-size="13" font-weight="700" fill="#0F172A">${l} (${fmt(x)}, ${fmt(y)})</text>`});
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`}
+new ResizeObserver(plot).observe($('skPlot'));
+['xa','ya','xb','yb','skm'].forEach(id=>$(id).addEventListener('input',calc));
+document.querySelectorAll('.sk-mode button').forEach(b=>b.onclick=()=>{read();IN.mode=b.dataset.mode;apply();calc()});
+$('skPaste').addEventListener('input',e=>{const n=(e.target.value.replace(/[−–]/g,'-').match(/-?\d+(?:\.\d+)?/g)||[]);if(n.length>=4){IN={...IN,mode:'pp',xa:n[0],ya:n[1],xb:n[2],yb:n[3]};apply();calc()}});
+document.querySelectorAll('[data-ex]').forEach(b=>b.onclick=()=>{const v=b.dataset.ex.split(',');IN={...IN,mode:'pp',xa:v[0],ya:v[1],xb:v[2],yb:v[3]};apply();calc()});
+$('skSwap').onclick=()=>{read();IN={...IN,xa:IN.xb,ya:IN.yb,xb:IN.xa,yb:IN.ya};apply();calc()};
+$('skClear').onclick=()=>{IN={...DEFIN,xa:'',ya:'',xb:'',yb:'',m:''};apply();$('skKv').innerHTML='';$('skSteps').innerHTML='';$('skV').textContent='—';$('skEq').textContent='';$('skPlot').innerHTML='';read()};
+const toast=t=>{$('skToast').textContent=t;setTimeout(()=>$('skToast').textContent='',2500)};
+const cp=async t=>{try{await navigator.clipboard.writeText(t);toast('Copied.')}catch(e){toast('Copy blocked — select the text and copy it.')}};
+$('skCopy').onclick=()=>{if(!last.rows)return;cp(['Slope: '+$('skV').textContent,$('skEq').textContent,...last.rows.map(r=>r[0]+': '+r[1])].join('\n'))};
+$('skLink').onclick=()=>{read();const p=new URLSearchParams({mode:IN.mode,xa:IN.xa,ya:IN.ya,...(IN.mode==='pp'?{xb:IN.xb,yb:IN.yb}:{m:IN.m})});cp(location.origin+location.pathname+'#'+p.toString())};
+// settings window
+const segs=()=>document.querySelectorAll('.sk-seg');let D={};
+function fill(){D={...S};segs().forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(D[g.dataset.k])===b.dataset.v)));
+ $('skFrac').checked=D.frac;$('skGrade').checked=D.grade;$('skPerp').checked=D.perp;$('skDist').checked=D.dist;$('skStepsC').checked=D.steps;$('skGrid').checked=D.grid;$('skLab').checked=D.lab}
+segs().forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;D[g.dataset.k]=g.dataset.k==='dp'?+b.dataset.v:b.dataset.v;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('skOpen').onclick=()=>{fill();$('skDlg').showModal()};$('skClose').onclick=()=>$('skDlg').close();
+$('skReset').onclick=()=>{const keep=S;S={...DEF};fill();S=keep};
+$('skSave').onclick=()=>{S={...D,frac:$('skFrac').checked,grade:$('skGrade').checked,perp:$('skPerp').checked,dist:$('skDist').checked,steps:$('skStepsC').checked,grid:$('skGrid').checked,lab:$('skLab').checked};try{localStorage.setItem('hl-slope-set',JSON.stringify(S))}catch(e){}$('skDlg').close();calc()};
+apply();calc();
+}
+</script>
