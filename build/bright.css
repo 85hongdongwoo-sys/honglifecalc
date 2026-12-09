@@ -18,3 +18,11 @@ html body .fs .orb{background:conic-gradient(from 0deg,rgba(240,199,94,0),rgba(2
 html.hl-scrolled body>.brand,html.hl-scrolled body>.brandbar{box-shadow:0 1px 0 #E9E4D8,0 10px 24px -14px rgba(40,30,10,.25)!important}
 html body header.top,html body header.top h1{color:#1F1D18!important}html body header.top p{color:#5C574C!important}
 html body header.top h1 span,html body header.top h1 b,html body header.top h1 em{color:#B8862B!important}
+html body .wrap:has(>header.top):has(>nav.tabs),html body .wrap:has(>header.top):has(>.card){background:transparent!important;border-top:0!important;box-shadow:none!important;border-radius:0!important;padding:0 16px 48px!important}
+html body h1{color:#1F1D18!important}html body h1 b,html body h1 span,html body h1 em{color:#B8862B!important}html body header .sub,html body header>p{color:#5C574C!important}
+html body .card{background-color:#FFFCF4!important}
+
+html:root,html:root body{--u-ink:#1F1D18;--u-muted:#5C574C;--u-card:#E6DFCB}
+html:not([lang^="ko"]) body>header.hero+main .card,html:not([lang^="ko"]) body>div.wrap .panel>.card,html:not([lang^="ko"]) body>div.wrap section.card,
+html:not([lang^="ko"]) body>.brandbar+header.top+main .card,
+html:not([lang^="ko"]) body>header.hero+main .card input:focus,html:not([lang^="ko"]) body>header.hero+main .card select:focus{background:#FFFCF4!important;border-color:#E6DFCB!important}
