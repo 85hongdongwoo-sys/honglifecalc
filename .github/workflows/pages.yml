@@ -75,6 +75,8 @@ jobs:
         run: python3 build/patch_pct_label.py _site
       - name: 러시아 육아수당 최저액 10 669,64 ₽ 고치기 (1페이지)
         run: python3 build/patch_ru_uhod_min.py _site
+      - name: 러시아 실업수당 범위 1 863~15 886 ₽ 고치기 (1페이지)
+        run: python3 build/patch_ru_bezrab.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
