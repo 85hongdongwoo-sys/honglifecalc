@@ -28,3 +28,5 @@ html:not([lang^="ko"]) body>.brandbar+header.top+main .card,
 html:not([lang^="ko"]) body>header.hero+main .card input:focus,html:not([lang^="ko"]) body>header.hero+main .card select:focus{background:#FFFCF4!important;border-color:#E6DFCB!important}
 html:not([lang^="ko"]):not([data-hlx]) body>header.hero,html:not([data-hlx]) body>header.hero{background:transparent!important;border-top:0!important;box-shadow:none!important;border-radius:0!important}
 html:not([lang^="ko"]):not([data-hlx]) body>main.wrap,html:not([lang^="ko"]):not([data-hlx]) body>header.hero+main,html:not([data-hlx]) body>main.wrap{background:transparent!important;box-shadow:none!important;border-radius:0!important}
+html:not([data-hlx]) body nav.tabs>a:not([aria-current]):not(.on){background:#FFF8E7!important;border:1px solid #E6DFCB!important;padding:6px 12px!important;font-weight:700!important;margin:0 3px}
+html:not([data-hlx]) body nav.tabs:has(>a){padding:12px 8px 10px!important}
