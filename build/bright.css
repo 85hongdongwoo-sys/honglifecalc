@@ -16,3 +16,5 @@ html body .hl-lg a{color:#3B372E!important}html body .hl-lg a[aria-current=true]
 html body .big{background:#2A2620!important}html body p.big{background:transparent!important;color:#2A2620!important}
 html body .fs .orb{background:conic-gradient(from 0deg,rgba(240,199,94,0),rgba(240,199,94,.9),rgba(42,38,32,.4),rgba(240,199,94,0))!important}
 html.hl-scrolled body>.brand,html.hl-scrolled body>.brandbar{box-shadow:0 1px 0 #E9E4D8,0 10px 24px -14px rgba(40,30,10,.25)!important}
+html body header.top,html body header.top h1{color:#1F1D18!important}html body header.top p{color:#5C574C!important}
+html body header.top h1 span,html body header.top h1 b,html body header.top h1 em{color:#B8862B!important}
