@@ -26,3 +26,5 @@ html:root,html:root body{--u-ink:#1F1D18;--u-muted:#5C574C;--u-card:#E6DFCB}
 html:not([lang^="ko"]) body>header.hero+main .card,html:not([lang^="ko"]) body>div.wrap .panel>.card,html:not([lang^="ko"]) body>div.wrap section.card,
 html:not([lang^="ko"]) body>.brandbar+header.top+main .card,
 html:not([lang^="ko"]) body>header.hero+main .card input:focus,html:not([lang^="ko"]) body>header.hero+main .card select:focus{background:#FFFCF4!important;border-color:#E6DFCB!important}
+html:not([lang^="ko"]):not([data-hlx]) body>header.hero,html:not([data-hlx]) body>header.hero{background:transparent!important;border-top:0!important;box-shadow:none!important;border-radius:0!important}
+html:not([lang^="ko"]):not([data-hlx]) body>main.wrap,html:not([lang^="ko"]):not([data-hlx]) body>header.hero+main,html:not([data-hlx]) body>main.wrap{background:transparent!important;box-shadow:none!important;border-radius:0!important}
