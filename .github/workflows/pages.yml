@@ -137,6 +137,8 @@ jobs:
         run: python3 build/patch_titles.py _site
       - name: Deepen top pages (TOC, tables, examples, FAQ)
         run: python3 build/patch_deep.py _site
+      - name: 검색 결과 제목·설명 일괄 적용 (클릭률, 그 나라 말로)
+        run: python3 build/patch_snippets.py _site
       - name: Add hreflang cluster for country hubs
         run: python3 build/patch_hreflang.py _site
       - name: 나라 폴더 영어 쌍둥이 페이지의 기본 언어를 그 나라 언어로
