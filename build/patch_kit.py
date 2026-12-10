@@ -11,17 +11,19 @@ for rel, kit in pages.items():
     if not os.path.isfile(p):
         print("없음:", rel); continue
     s = open(p, encoding="utf-8").read()
-    if 'id="sk"' in s:
+    if 'id="sk"' in s or 'id="bw"' in s:
         continue
     tool = open(os.path.join(here, kit), encoding="utf-8").read()
     a = s.find('<form class="card" id="form"')
     hs = s.find('id="hl-steps"', a)
     b = s.find('</section>', hs) + len('</section>') if hs > 0 else -1
-    if a < 0 or hs < 0 or 'id="xa"' not in s[a:hs]:
+    if a < 0 or hs < 0:
         print("틀 못 찾음:", rel); continue
     class M: pass
     m = M(); m.start = lambda: a; m.end = lambda: b
-    keep = '<form id="form" hidden onsubmit="return false"></form><div id="out" hidden></div></section><div id="hl-steps" hidden></div>'
+    olds = [i for i in dict.fromkeys(re.findall(r'id="([^"]+)"', s[a:hs])) if i not in ("form", "out", "hl-steps")]
+    ph = ''.join('<textarea id="%s"></textarea>' % i for i in olds)
+    keep = '<form id="form" hidden onsubmit="return false">' + ph + '</form><div id="out" hidden></div></section><div id="hl-steps" hidden></div>'
     # 폼~결과칸 사이에 있던 다른 덧붙임(가이드 등)은 hl-steps 뒤로 보존
     mid = s[a:hs]
     extra = ''.join(re.findall(r'<(?:aside|div) class="hl-(?:guide|tip|note)[^"]*".*?</(?:aside|div)>', mid, re.S))

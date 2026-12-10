@@ -1,0 +1,205 @@
+<style>#bw{--card:#FFFFFF;--ink:#0F172A;--sub:#475569;--line:#E5E7EB;--gold:#7C3AED;--hot:#4F46E5;--deep:#0F172A;--soft:#EEF2FF;color:var(--ink)}#bw *{box-sizing:border-box}#bw button{font:inherit;cursor:pointer}#bw button:focus-visible,#bw select:focus-visible,#bw input:focus-visible{outline:3px solid rgba(79,70,229,.4);outline-offset:2px}#bw .bh{display:flex;justify-content:space-between;align-items:center;gap:10px}#bw .bh h2{margin:0;font-size:20px}
+#bw button{font:inherit;cursor:pointer}
+#bw button:focus-visible,#bw select:focus-visible,#bw input:focus-visible{outline:3px solid rgba(79,70,229,.4);outline-offset:2px}
+#bw .card{background:var(--card);border-radius:20px;border:1px solid var(--line);padding:20px clamp(14px,3vw,28px);box-shadow:0 1px 2px rgba(15,23,42,.04),0 12px 32px rgba(15,23,42,.06)}
+#bw .gear{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font-weight:700}
+#bw .gear svg{width:20px;height:20px}
+#bw .tabs{display:flex;gap:6px;margin:14px 0 6px;flex-wrap:wrap}
+#bw .tabs button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600}
+#bw .tabs button[aria-selected=true]{background:var(--deep);color:var(--card);border-color:var(--deep)}
+#bw .total{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:10px 0 12px}
+#bw .total .n{font-size:clamp(48px,11vw,76px);font-weight:900;letter-spacing:-.03em;line-height:1}
+#bw .total .s{color:var(--sub);font-weight:600}
+#bw .sheet{display:grid;grid-template-columns:repeat(9,minmax(0,1fr)) minmax(0,1.5fr);border:2px solid var(--deep);border-radius:12px;overflow:hidden;background:light-dark(#fff,#0f1426)}
+#bw .fr{border-right:1px solid var(--line);cursor:pointer;display:flex;flex-direction:column;min-height:84px}
+#bw .fr:last-child{border-right:0}
+#bw .fr .no{font-size:12px;text-align:center;color:var(--sub);background:var(--soft);padding:2px 0}
+#bw .fr .rolls{display:flex;justify-content:flex-end;border-bottom:1px solid var(--line)}
+#bw .fr .rolls i{font-style:normal;width:clamp(16px,3.6vw,28px);height:clamp(22px,4.4vw,30px);display:flex;align-items:center;justify-content:center;border-left:1px solid var(--line);font-weight:800;font-size:clamp(12px,2.6vw,17px)}
+#bw .fr .rolls i.x{background:#4F46E5;color:#fff}
+#bw .fr .rolls i.sp{background:#EDE9FE;color:#6D28D9}
+#bw .fr .cum{flex:1;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:clamp(13px,3vw,20px)}
+#bw .fr.on{box-shadow:inset 0 0 0 3px #7C3AED;background:light-dark(#F5F7FF,#1a2140)}
+#bw .fr.hide .cum{color:transparent}
+#bw .hc{margin-top:10px;color:var(--sub);font-size:15px}
+#bw .pad{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px}
+#bw .pad button{min-height:52px;border-radius:14px;border:1px solid var(--line);background:light-dark(#fff,#1a2140);color:var(--ink);font-size:20px;font-weight:800}
+#bw .pad button.k{background:var(--deep);color:var(--card);border-color:var(--deep)}
+#bw .pad button.st{background:var(--hot);color:#fff;border-color:var(--hot)}
+#bw .pad button.spb{background:var(--gold);color:#1C3518;border-color:var(--gold)}
+#bw .pad button:disabled{opacity:.3;cursor:not-allowed}
+#bw .row{display:flex;gap:8px;margin-top:10px}
+#bw .row button{flex:1;min-height:44px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:700}
+#bw .hint{font-size:13px;color:var(--sub);margin-top:10px}
+#bw dialog{border:0;padding:0;border-radius:24px;width:min(520px,94vw);max-height:88vh;background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(15,23,42,.35)}
+#bw dialog::backdrop{background:rgba(15,23,42,.45);backdrop-filter:blur(3px)}
+#bw .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px 6px}
+#bw .dh h2{margin:0;font-size:24px}
+#bw .x{width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font-size:20px}
+#bw .db{padding:0 20px 8px;overflow:auto;max-height:calc(88vh - 150px)}
+#bw .db p.lead{margin:0 0 6px;color:var(--sub);font-size:14px}
+#bw fieldset{border:0;border-top:1px solid var(--line);margin:12px 0 0;padding:14px 0 0}
+#bw legend{font-weight:800;font-size:15px;padding:0}
+#bw .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+#bw label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--sub);font-weight:600}
+#bw label.f span.u{font-weight:500}
+#bw select,#bw input[type=number]{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:light-dark(#fff,#0f1426);color:var(--ink)}
+#bw label.c{display:flex;align-items:center;gap:10px;min-height:40px;font-size:15px}
+#bw label.c input{width:22px;height:22px;accent-color:#4F46E5}
+#bw .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+#bw .chips button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:14px;font-weight:600}
+#bw .chips button.on{background:var(--soft)!important;border-color:#4F46E5!important;color:#4338CA!important}
+#bw .df{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px 18px;border-top:1px solid var(--line)}
+#bw .df .lk{background:none;border:0;color:var(--sub);font-weight:700;min-height:44px;text-decoration:underline}
+#bw .df .sv{min-height:46px;padding:0 22px;border-radius:12px;border:0;background:var(--deep);color:var(--card);font-weight:800}
+#bw .note{font-size:12px;color:var(--sub);margin:12px 0 4px}</style>
+<section class="card" id="bw" aria-label="Bowling score calculator">
+<div class="bh"><h2>Your game</h2>
+    <button class="gear" id="bw-openSet" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button></div>
+  <div class="tabs" id="bw-tabs" role="tablist"></div>
+  <div class="total"><span class="n" id="bw-tot">0</span><span class="s" id="bw-totS">Game 1 · pins so far</span></div>
+
+
+  <div class="sheet" id="bw-sheet" aria-label="Scoresheet"></div>
+  <div class="hc" id="bw-hcLine"></div>
+
+
+  <div class="pad" id="bw-pad"></div>
+  <div class="row"><button id="bw-undo">↶ Undo</button><button id="bw-clearG">Clear this game</button></div>
+  <div class="row"><button id="bw-copy">Copy scoresheet</button></div><p class="hint" id="bw-copied" aria-live="polite"></p>
+  <p class="hint">Tap pins knocked down for each ball. X = strike, / = spare. Tap any frame to fix it. Sample game loaded.</p>
+
+
+
+<dialog id="bw-dlg" aria-labelledby="bw-dT">
+  <div class="dh"><h2 id="bw-dT">Scoring settings</h2><button class="x" id="bw-closeSet" aria-label="Close">✕</button></div>
+  <div class="db">
+    <p class="lead">Changes apply to every game in this series.</p>
+    <fieldset><legend>Series</legend>
+      <div class="g2">
+        <label class="f">Games in series<select id="bw-sGames"><option>1</option><option selected>3</option><option>4</option><option>5</option></select></label>
+        <label class="f">Score shown<select id="bw-sShow"><option value="run">Running total</option><option value="frame">Points per frame</option></select></label>
+      </div>
+    </fieldset>
+    <fieldset><legend>Handicap</legend>
+      <label class="c"><input type="checkbox" id="bw-sHc">Add handicap to each game</label>
+      <div class="g2">
+        <label class="f">Your average<input type="number" id="bw-sAvg" min="0" max="300" value="150"></label>
+        <label class="f">Basis score<input type="number" id="bw-sBase" min="150" max="300" value="220"></label>
+      </div>
+      <label class="f" style="margin-top:8px">Percentage of (basis − average)</label>
+      <div class="chips" id="bw-sPct"></div>
+      <label class="c"><input type="checkbox" id="bw-sCap">Cap handicap at game score of 300</label>
+    </fieldset>
+    <fieldset><legend>Entry</legend>
+      <label class="c"><input type="checkbox" id="bw-sAuto" checked>Jump to the next frame automatically</label>
+      <label class="c"><input type="checkbox" id="bw-sHide">Hide totals until the game ends</label>
+      <label class="c"><input type="checkbox" id="bw-sFoul">Show foul (F) and split (S) keys</label>
+    </fieldset>
+    <p class="note">Settings are saved in this browser only.</p>
+  </div>
+  <div class="df"><button class="lk" id="bw-resetSet">Reset to defaults</button><button class="sv" id="bw-saveSet">Save settings</button></div>
+</dialog>
+</section>
+<script>
+{
+const DEF={games:3,show:'run',hc:false,avg:150,base:220,pct:90,cap:true,auto:true,hide:false,foul:false};
+let S={...DEF};try{Object.assign(S,JSON.parse(localStorage.getItem('hl-bowl-set')||'{}'))}catch(e){}
+const sample=[10,7,3,9,0,10,0,8,8,2,0,6,10,10,10,8,1];
+let G=[sample.slice()],cur=0,sel=null;
+const $=id=>document.getElementById(id);
+
+function frames(r){ // split rolls into frames
+  const f=[];let i=0;
+  for(let n=0;n<10;n++){
+    if(i>=r.length){f.push([]);continue}
+    if(n<9){ if(r[i]===10){f.push([10]);i++} else {f.push(r.slice(i,i+2));i+=2} }
+    else f.push(r.slice(i,i+3));
+  }
+  return f;
+}
+function score(r){
+  const out=[];let i=0,t=0;
+  for(let n=0;n<10;n++){
+    if(i>=r.length){out.push(null);continue}
+    let v=null;
+    if(r[i]===10){ if(r[i+2]!==undefined) v=10+r[i+1]+r[i+2]; i+=1 }
+    else if(r[i+1]!==undefined && r[i]+r[i+1]===10){ if(r[i+2]!==undefined) v=10+r[i+2]; i+=2 }
+    else { if(r[i+1]!==undefined) v=r[i]+r[i+1]; i+=2 }
+    if(n===9 && v!==null && r.length>i && r[i-1]!==undefined){}
+    if(v===null){out.push(null);for(let k=n+1;k<10;k++)out.push(null);break}
+    t+=v;out.push({v,t});
+  }
+  return out;
+}
+function done(r){const f=frames(r)[9];if(f.length<2)return false;if(f[0]===10||f[0]+f[1]===10)return f.length===3;return true}
+function maxNext(r){ // pins allowed for next ball
+  const f=frames(r),n=f.findIndex((x,k)=>k<9?(x.length===0||(x.length===1&&x[0]!==10)):!done(r));
+  if(n<0)return -1;const x=f[n];
+  if(n<9) return x.length===1?10-x[0]:10;
+  if(x.length===0)return 10; if(x.length===1)return x[0]===10?10:10-x[0];
+  if(x[0]===10) return x[1]===10?10:10-x[1]; return 10;
+}
+function label(f,n){ // display marks
+  const m=[];
+  f.forEach((p,k)=>{
+    const prev=k>0?f[k-1]:null;
+    if(p===10 && (k===0||n===9&&(prev===10||(k===2&&f[0]+f[1]===10)) )) m.push(['X','x']);
+    else if(k>0 && prev!==10 && prev+p===10 && !(n===9&&k===2&&f[0]!==10&&f[0]+f[1]===10)) m.push(['/','sp']);
+    else m.push([p===0?'–':String(p),'']);
+  });
+  return m;
+}
+function hcap(){if(!S.hc)return 0;return Math.max(0,Math.floor((S.base-S.avg)*S.pct/100))}
+function render(){
+  const r=G[cur],f=frames(r),sc=score(r),fin=done(r);
+  $('bw-sheet').innerHTML=f.map((x,n)=>{
+    const m=label(x,n),slots=n<9?2:3,cells=[];
+    if(n<9&&x[0]===10){cells.push('<i></i>','<i class="x">X</i>')}
+    else for(let k=0;k<slots;k++){const v=m[k];cells.push(v?`<i class="${v[1]}">${v[0]}</i>`:'<i></i>')}
+    const s=sc[n];const shown=s?(S.show==='run'?s.t:s.v):'';
+    return `<div class="fr${sel===n?' on':''}${S.hide&&!fin?' hide':''}" data-n="${n}" role="button" tabindex="0" aria-label="Frame ${n+1}"><div class="no">${n+1}</div><div class="rolls">${cells.join('')}</div><div class="cum">${shown}</div></div>`;
+  }).join('');
+  const last=sc.filter(Boolean).pop(),raw=last?last.t:0,hc=hcap();
+  let gscore=raw+(fin?hc:0); if(S.cap&&fin)gscore=Math.min(gscore,300);
+  $('bw-tot').textContent=S.hide&&!fin?'—':gscore;
+  $('bw-totS').textContent=`Game ${cur+1} · `+(fin?'final':'pins so far')+(S.hc&&fin?` (incl. handicap ${hc})`:'');
+  const series=G.reduce((a,g)=>{const s=score(g).filter(Boolean).pop();return a+(s&&done(g)?Math.min(s.t+hc,S.cap?300:999):0)},0);
+  $('bw-hcLine').textContent=(S.hc?`Handicap ${hc} per game (${S.pct}% of ${S.base} − ${S.avg}). `:'')+(S.games>1?`Series total: ${series}`:'');
+  $('bw-tabs').innerHTML=Array.from({length:S.games},(_,k)=>`<button role="tab" aria-selected="${k===cur}" data-g="${k}">Game ${k+1}</button>`).join('');
+  const mx=maxNext(r);
+  const keys=[...Array(10).keys()].map(p=>[String(p),p]);
+  let html=keys.map(([t,p])=>`<button data-p="${p}" ${mx<0||p>mx?'disabled':''}>${p}</button>`).join('');
+  const f9=frames(r),fr=f9.findIndex((x,k)=>k<9?(x.length===0||(x.length===1&&x[0]!==10)):!fin);
+  const canSpare=mx>0&&mx<10, canStrike=mx===10;
+  html+=`<button class="spb" data-p="spare" ${canSpare?'':'disabled'}>/</button><button class="st" data-p="10" ${canStrike?'':'disabled'}>X</button>`;
+  if(S.foul)html+=`<button class="k" data-p="0" ${mx<0?'disabled':''}>F</button><button class="k" data-p="split" ${mx<0?'disabled':''}>S</button>`;
+  $('bw-pad').innerHTML=html;
+  $('bw-copied').textContent=fin?(cur+1<S.games?`Game ${cur+1} finished. Open Game ${cur+2} or tap a frame to fix it.`:'Series finished. Tap a frame to fix a score.'):'';
+}
+$('bw-pad').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const r=G[cur],mx=maxNext(r);
+  let p=b.dataset.p;if(p==='split')return;if(p==='spare')p=mx;r.push(+p);if(S.auto)sel=null;render()};
+$('bw-undo').onclick=()=>{G[cur].pop();render()};
+$('bw-clearG').onclick=()=>{G[cur]=[];sel=null;render()};
+$('bw-tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.g;G[cur]=G[cur]||[];render()};
+$('bw-sheet').onclick=e=>{const fr=e.target.closest('.fr');if(!fr)return;const n=+fr.dataset.n,r=G[cur];
+  // trim rolls back to the start of the tapped frame so it can be re-entered
+  const f=frames(r);let keep=0;for(let k=0;k<n;k++)keep+=f[k].length;G[cur]=r.slice(0,keep);sel=n;render()};
+/* settings window */
+const pcts=[70,80,90,100];
+function fill(){ $('bw-sGames').value=S.games;$('bw-sShow').value=S.show;$('bw-sHc').checked=S.hc;$('bw-sAvg').value=S.avg;$('bw-sBase').value=S.base;$('bw-sCap').checked=S.cap;$('bw-sAuto').checked=S.auto;$('bw-sHide').checked=S.hide;$('bw-sFoul').checked=S.foul;
+  $('bw-sPct').innerHTML=pcts.map(p=>`<button type="button" class="${p===S.pct?'on':''}" data-v="${p}">${p}%</button>`).join('')}
+let draftPct=S.pct;
+$('bw-sPct').onclick=e=>{const b=e.target.closest('button');if(!b)return;draftPct=+b.dataset.v;[...$('bw-sPct').children].forEach(x=>x.classList.toggle('on',x===b))};
+$('bw-openSet').onclick=()=>{fill();draftPct=S.pct;$('bw-dlg').showModal()};
+$('bw-closeSet').onclick=()=>$('bw-dlg').close();
+$('bw-resetSet').onclick=()=>{S={...DEF};fill();draftPct=S.pct};
+$('bw-saveSet').onclick=()=>{S={games:+$('bw-sGames').value,show:$('bw-sShow').value,hc:$('bw-sHc').checked,avg:Math.max(0,Math.min(300,+$('bw-sAvg').value||0)),base:Math.max(150,Math.min(300,+$('bw-sBase').value||220)),pct:draftPct,cap:$('bw-sCap').checked,auto:$('bw-sAuto').checked,hide:$('bw-sHide').checked,foul:$('bw-sFoul').checked};
+  try{localStorage.setItem('hl-bowl-set',JSON.stringify(S))}catch(e){}
+  while(G.length<S.games)G.push([]);if(cur>=S.games)cur=0;$('bw-dlg').close();render()};
+$('bw-copy').onclick=async()=>{const r=G[cur],f=frames(r),sc=score(r);
+  const t=`Bowling — Game ${cur+1}\n`+f.map((x,n)=>`F${n+1}: ${label(x,n).map(m=>m[0]).join(' ')||'-'}  ${sc[n]?sc[n].t:''}`).join('\n')+`\nTotal: ${$('bw-tot').textContent}`;
+  try{await navigator.clipboard.writeText(t);$('bw-copied').textContent='Copied. Paste it into a message or notes.'}catch(e){$('bw-copied').textContent='Copy was blocked here. Select and copy: '+t.replace(/\n/g,' · ')}};
+render();
+}
+</script>
