@@ -345,8 +345,35 @@ def write(pg):
     open(out, 'w', encoding='utf-8').write(s)
 
 
+# 2026-12-10: the data step puts anyone with "association football player" anywhere in their occupations into
+# futbolista (actors, journalists, an NFL punter, an ice hockey player...). Keep only people whose own description is
+# about soccer; move the rest to the list that matches their description.
+SOC = re.compile(r'f[uú]tbol(?!\s*americano)|futebol(?!\s*americano)|foo?t?ball(er|\s*(player|manager|coach|administrator|executive))|associat\w*\s+foo?t?ball|soccer|goalkeeper|portero|goleiro|arquero|treinador|entrenador', re.I)
+NOT_SOC = re.compile(r'american football(?!er)|fútbol americano|futebol americano|\bactor\b|\bactress\b|\bactriz\b|\bator\b|journalist|periodista|jornalista|\bmodel\b|\bmodelo\b|hockey|presenter|presentador|apresentador|host', re.I)
+
+
+def fix_cat(p):
+    if p.get('cat') != 'futbolista': return p
+    dsc = p.get('desc') or ''
+    if not dsc or (SOC.search(dsc) and not NOT_SOC.search(dsc)): return p
+    q = dict(p)
+    q['cat'] = ('actor' if re.search(r'\bactor|actress|actriz|\bator\b', dsc, re.I) else
+                'creador' if re.search(r'journalist|periodista|jornalista|presenter|presentador|apresentador|host|model|photographer|fotógraf', dsc, re.I) else 'atleta')
+    return q
+
+
+# Enriched category pages: build/pages/<module>.py with make(cp, rows, today) (article, FAQ, checker)
+import importlib.util
+EXTRA = {}
+for _url, _mod in (('/us/age/soccer-players.html', 'us_soccer_players'),):
+    _fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'pages', _mod + '.py')
+    try:
+        _sp = importlib.util.spec_from_file_location(_mod, _fp); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m); EXTRA[_url] = _m
+    except Exception as _e:
+        print('extra page module not loaded:', _mod, _e)
+
 made = []
-people = D['people']
+people = [fix_cat(p) for p in D['people']]
 by_lang = {}
 for p in people:
     by_lang.setdefault(p['lang'], []).append(p)
@@ -372,8 +399,12 @@ for lang, ps in by_lang.items():
         if len(rows) > 12:
             byage = sorted(rows, key=lambda x: x['age'])
             ttl = {'es': f'Edad de {names[lang].lower()} famosos', 'pt': f'Idade de {names[lang].lower()} famosos', 'en': f'Ages of famous {names[lang].lower()}'}[lang]
-            cat_pages.append(dict(url=cslug, title=f'{ttl} ({TODAY.year})', desc=L['hub_lead'], h1=E(ttl), lead=E(L['hub_lead']), css=CSS['base'], lang=lang, name=names[lang],
-                                  body=f'<section class="app pp" id="calc">{tbl(byage)}</section>', art=f'<p class="note">{L["src"]}: Wikidata (CC0) · {t["upd"]} {TODAY.isoformat()}.</p>'))
+            cp = dict(url=cslug, title=f'{ttl} ({TODAY.year})', desc=L['hub_lead'], h1=E(ttl), lead=E(L['hub_lead']), css=CSS['base'], lang=lang, name=names[lang],
+                      body=f'<section class="app pp" id="calc">{tbl(byage)}</section>', art=f'<p class="note">{L["src"]}: Wikidata (CC0) · {t["upd"]} {TODAY.isoformat()}.</p>')
+            if cslug in EXTRA:
+                try: cp.update(EXTRA[cslug].make(cp, byage, TODAY))
+                except Exception as _e: print('extra page failed:', cslug, _e)
+            cat_pages.append(cp)
     hub = dict(url=L['dir'], title=f"{L['hub']} {TODAY.year}", desc=L['hub_lead'], h1=L['hub'], lead=L['hub_lead'], css=CSS['base'], lang=lang, name=L['hub'],
                body=f'<section class="app pp" id="calc">{groups}</section>', art=f'<p class="note">{L["src"]}: Wikidata (CC0) · {t["upd"]} {TODAY.isoformat()}.</p>')
     write(hub); made.append(L['dir'])
