@@ -193,7 +193,7 @@
     var neg = /[−\-–]/.test(m[1]), s = m[2].replace(/[.,]$/, '');
     var lc = s.lastIndexOf(','), ld = s.lastIndexOf('.');
     if (lc > -1 && ld > -1) s = lc > ld ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
-    else if (lc > -1) s = /^\d{1,3}(,\d{3})+$/.test(s) ? s.replace(/,/g, '') : s.replace(/,/g, '.');
+    else if (lc > -1) s = (/^\d{1,3}(,\d{3})+$/.test(s) || /^\d{1,2}(,\d{2})+,\d{3}$/.test(s)) ? s.replace(/,/g, '') : s.replace(/,/g, '.');
     else if (ld > -1 && (s.split('.').length > 2 || (DOTK && /^\d{1,3}(\.\d{3})+$/.test(s)))) s = s.replace(/\./g, '');
     var v = parseFloat(s); return isFinite(v) ? { v: v, neg: neg } : null;
   }

@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/us/hsa-calculator.html",
-   "own_words": 116,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/fr/conges-payes.html",
-   "own_words": 117,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/in/rent-vs-buy-calculator.html",
-   "own_words": 117,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ru/sutochnye-v-komandirovke.html",
-   "own_words": 119,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/us/hourly-to-salary-calculator.html",
-   "own_words": 120,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/br/financiamento-sac-price.html",
-   "own_words": 121,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/fr/indemnite-licenciement.html",
-   "own_words": 121,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ko/home/payday-countdown-calculator.html",
-   "own_words": 121,
-   "reason": "thin<250"
-  },
-  {
    "path": "/in/maternity-benefit-calculator.html",
    "own_words": 122,
    "reason": "thin<250"
@@ -2830,6 +2790,54 @@
   {
    "path": "/us/age/soccer-players.html",
    "own_words": 116,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/us/hsa-calculator.html",
+   "own_words": 116,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/fr/conges-payes.html",
+   "own_words": 117,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/in/rent-vs-buy-calculator.html",
+   "own_words": 117,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/ru/sutochnye-v-komandirovke.html",
+   "own_words": 119,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/us/hourly-to-salary-calculator.html",
+   "own_words": 120,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/br/financiamento-sac-price.html",
+   "own_words": 121,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/fr/indemnite-licenciement.html",
+   "own_words": 121,
+   "reason": "thin<250",
+   "done": "2026-12-10"
+  },
+  {
+   "path": "/ko/home/payday-countdown-calculator.html",
+   "own_words": 121,
    "reason": "thin<250",
    "done": "2026-12-10"
   }
