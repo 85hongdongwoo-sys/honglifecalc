@@ -53,6 +53,8 @@ def build(path, title, desc, article, faq, form=None, calc=None, lang_note=None)
         s = re.sub(r'<article class="card help">.*?</article>', lambda m: art, s, count=1, flags=re.S)
     else:
         s = s.replace('</section>\n', '</section>\n' + art + '\n', 1)
+    # 원본에 박혀 있던 noindex 는 뺀다: 보강한 페이지는 배포 때 유사도 게이트(patch_simgate)가 다시 판단한다
+    s = s.replace('<meta name="robots" content="noindex,follow">', '', 1)
     out = os.path.join(OUT, path.lstrip('/') + ('index.html' if path.endswith('/') else ''))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(s)

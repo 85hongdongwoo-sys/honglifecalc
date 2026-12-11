@@ -77,6 +77,8 @@ jobs:
         run: python3 build/patch_ru_uhod_min.py _site
       - name: 러시아 실업수당 범위 1 863~15 886 ₽ 고치기 (1페이지)
         run: python3 build/patch_ru_bezrab.py _site
+      - name: 힌디 인핸드 연봉 계산기 수정(직업세·EPF 상한 ₹25,000·할증세 경계 완화) (1페이지)
+        run: python3 build/patch_in_salary_hi.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
