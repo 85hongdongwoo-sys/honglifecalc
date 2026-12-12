@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/ru/peni-zhku.html",
-   "own_words": 137,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/eg/salary-tax-calculator.html",
-   "own_words": 137,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ko/home/ticketing-queue-wait-calculator.html",
-   "own_words": 137,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ca/child-care-expense-deduction-calculator.html",
-   "own_words": 137,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/at/umsatzsteuer-rechner.html",
-   "own_words": 138,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/mx/credito-hipotecario.html",
-   "own_words": 139,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/fr/pension-retraite.html",
-   "own_words": 139,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/arg/calculadora-iva.html",
-   "own_words": 140,
-   "reason": "thin<250"
-  },
-  {
    "path": "/ru/strahovoj-stazh.html",
    "own_words": 140,
    "reason": "thin<250"
@@ -2869,6 +2829,62 @@
   {
    "path": "/de/elterngeld-rechner.html",
    "own_words": 136,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/ru/peni-zhku.html",
+   "own_words": 137,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/eg/salary-tax-calculator.html",
+   "own_words": 137,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/ko/home/ticketing-queue-wait-calculator.html",
+   "own_words": 137,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/ca/child-care-expense-deduction-calculator.html",
+   "own_words": 137,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/at/umsatzsteuer-rechner.html",
+   "own_words": 138,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/mx/credito-hipotecario.html",
+   "own_words": 139,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/fr/pension-retraite.html",
+   "own_words": 139,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/arg/calculadora-iva.html",
+   "own_words": 140,
    "reason": "thin<250",
    "done": "2026-12-12",
    "note": "enriched 6k+ chars"

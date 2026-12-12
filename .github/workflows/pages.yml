@@ -87,6 +87,8 @@ jobs:
         run: python3 build/patch_in_salary_hi.py _site
       - name: 말레이시아 소득세 계산기 SOCSO+EIS 공제·상한 RM29.75/RM11.90 고치기 (영어 1페이지)
         run: python3 build/patch_my_socso_eis.py _site
+      - name: 티켓팅 대기열 내 차례 시각 자정 넘김(+1일) 표시 고치기 (영어 1페이지)
+        run: python3 build/patch_queue_clock.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
