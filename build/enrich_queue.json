@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/tr/yuzde-hesaplama.html",
-   "own_words": 134,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/id/kalkulator-nilai-rapor-snbp.html",
-   "own_words": 134,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/arg/sueldo-neto.html",
-   "own_words": 134,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/uk/free-childcare-hours-calculator.html",
-   "own_words": 134,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/dk/salary-after-tax-calculator.html",
-   "own_words": 135,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/au/annual-leave-calculator.html",
-   "own_words": 135,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/tw/retirement-savings-calculator.html",
-   "own_words": 135,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/de/elterngeld-rechner.html",
-   "own_words": 136,
-   "reason": "thin<250"
-  },
-  {
    "path": "/ru/peni-zhku.html",
    "own_words": 137,
    "reason": "thin<250"
@@ -2856,6 +2816,62 @@
    "own_words": 133,
    "reason": "thin<250",
    "done": "2026-12-11"
+  },
+  {
+   "path": "/tr/yuzde-hesaplama.html",
+   "own_words": 134,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/id/kalkulator-nilai-rapor-snbp.html",
+   "own_words": 134,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/arg/sueldo-neto.html",
+   "own_words": 134,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/uk/free-childcare-hours-calculator.html",
+   "own_words": 134,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/dk/salary-after-tax-calculator.html",
+   "own_words": 135,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/au/annual-leave-calculator.html",
+   "own_words": 135,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/tw/retirement-savings-calculator.html",
+   "own_words": 135,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/de/elterngeld-rechner.html",
+   "own_words": 136,
+   "reason": "thin<250",
+   "done": "2026-12-12",
+   "note": "enriched 6k+ chars"
   }
  ]
 }

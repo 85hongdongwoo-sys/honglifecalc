@@ -43,6 +43,12 @@ jobs:
         run: python3 build/patch_frac_sign.py _site
       - name: 독일 순수입 계산기 세금 등급 V 계산 고치기 (PAP 2026)
         run: python3 build/patch_de_stkl5.py _site
+      - name: 독일 Elterngeld 사회보험 21 % 기준을 전체 Brutto로 (34페이지)
+        run: python3 build/patch_de_eg_sv.py _site
+      - name: 아르헨티나 aguinaldo 공제 상한(tope) 적용
+        run: python3 build/patch_arg_sac_tope.py _site
+      - name: 비상금 계산기 목표 미달 문구 (빚 문구 → 저축 문구, 42페이지)
+        run: python3 build/patch_save_never.py _site
       - name: 스웨덴 실수령액 계산기 공영방송 수신료(public service-avgift) 반영
         run: python3 build/patch_se_psavg.py _site
       - name: 빚 상환 계산기 TAEG·effektiver Jahreszins를 실효 월 이율로 환산
