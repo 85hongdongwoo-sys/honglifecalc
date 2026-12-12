@@ -46,6 +46,142 @@ T = {
     'en/home/time-calculator.html': (
         'Time Calculator: Add or Subtract Hours and Minutes',
         'Add or subtract hours, minutes and seconds, or find the time 30 minutes after 5:48. Shows the answer in decimal hours too.'),
+    # 2026-12-12 batch
+    'en/science/electronegativity-calculator.html': (
+        'Electronegativity Difference: Polar or Ionic Bond?',
+        'Pick two elements to see their Pauling electronegativity, the difference between them and whether the bond is nonpolar, polar covalent or ionic.'),
+    'en/math/subset-calculator.html': (
+        'Subset Calculator: Is A ⊆ B and How Many Subsets?',
+        'Check whether A is a subset or proper subset of B, see which elements are missing, and count subsets: 2ⁿ in total, 2ⁿ − 1 proper and C(n, k) with k elements.'),
+    'pt/calculadora-nota-de-candidatura.html': (
+        'Como se calcula a nota de candidatura? Simulador',
+        'Junte a média do secundário, as provas de ingresso e os pesos do curso e veja a sua nota de candidatura ao Concurso Nacional de Acesso.'),
+    'en/math/ratios-of-directed-line-segments-calculator.html': (
+        'Directed Line Segment Ratio: Point That Divides AB',
+        'Enter points A and B and a ratio m:n to find the point P that splits AB, between A and B or on the line beyond the segment.'),
+    'en/science/shockley-diode-calculator.html': (
+        'Diode Current from Voltage: Shockley Equation',
+        'Find the current through a diode at a given voltage, or the voltage for a given current, with I = Is(e^(V/nVT) − 1). Enter your own diode values.'),
+    'en/money/car-depreciation-calculator.html': (
+        'Car Depreciation Calculator: Value by Age',
+        'See what a car is worth as it ages, using the Korean depreciation schedule or a yearly rate of your own. Enter its price when new.'),
+    'en/math/tensor-product-calculator.html': (
+        'Tensor Product of Two Matrices (Kronecker A ⊗ B)',
+        'Multiply A ⊗ B and see the full block matrix. Enter your own matrices; a vector can be entered as a one-column matrix.'),
+    'en/science/planet-equilibrium-temperature-calculator.html': (
+        'Planet Equilibrium Temperature: Starlight and Albedo',
+        "Estimate a planet's temperature from the starlight it gets and its albedo, without a greenhouse effect. Enter your own planet's values."),
+    'en/math/proportion-confidence-interval-calculator.html': (
+        'Confidence Interval for a Proportion: Wald vs Wilson',
+        'Enter your successes and sample size to compare Wald and Wilson intervals for a survey or test result. Wilson holds up better for small samples.'),
+    'en/science/bulk-modulus-calculator.html': (
+        'Bulk Modulus K = −Δp ÷ (ΔV/V₀) and Compressibility',
+        'Find how strongly a material resists uniform compression, and its compressibility. Enter the pressure change and the volume before and after.'),
+    'cl/sueldo-liquido.html': (
+        '¿Cuánto es mi sueldo líquido? Chile 2026',
+        'Pon tu sueldo imponible y mira cuánto te queda en mano tras AFP, salud, seguro de cesantía e impuesto único de segunda categoría.'),
+    'en/biz/crowdfunding-net-calculator.html': (
+        'How Much Do You Keep from Kickstarter After Fees?',
+        'Estimate what a crowdfunding campaign leaves you after failed payments, platform and processing fees and reward costs. Enter the amount pledged.'),
+    'en/sports/race-pace-split-calculator.html': (
+        'Race Splits for Your Goal Time: Even Pace by km',
+        'Enter the distance and your target time to get even-pace split times at each checkpoint for running, cycling or swimming.'),
+    'en/math/collatz-conjecture-calculator.html': (
+        'Collatz Conjecture 3n + 1: Steps for Any Number',
+        'Follow the 3n + 1 sequence from any starting number and see how many steps it takes to reach 1 and the highest value along the way.'),
+    'en/math/least-to-greatest-calculator.html': (
+        'Least to Greatest: Order Numbers and Fractions',
+        'Paste whole numbers, decimals, negatives and fractions to put them in order from least to greatest, with the median, range and sum.'),
+    'en/money/post-judgment-interest-calculator.html': (
+        'Post-Judgment Interest on a Federal Judgment (§ 1961)',
+        'Estimate the interest on a US federal money judgment from the day it is entered, accrued daily and compounded yearly. Enter the amount and dates.'),
+    'en/convert/natural-gas-converter.html': (
+        'CCF to Therms, m³ to kWh: Natural Gas Units',
+        'Convert a natural gas volume in m³, ft³, CCF or MCF into energy in MJ, kWh, therms or MMBtu. Enter your own amount from the bill.'),
+    'en/home/english-learning-time-calculator.html': (
+        'How Long to Learn English? Hours to B1, B2, C1',
+        'Estimate the guided learning hours you need to reach the next CEFR level from where you are now. Enter your current level to see it.'),
+    'en/tech/wifi-signal-strength-calculator.html': (
+        'Is My Wi-Fi Signal Strength Good? dBm and SNR',
+        'Enter your signal and noise floor in dBm to get the SNR and a plain quality rating. Common guidance: −67 dBm or better for calls and streaming.'),
+    'en/biz/net-revenue-retention-calculator.html': (
+        'Net Revenue Retention (NRR): Expansion vs Churn',
+        'See whether existing customers grow or shrink your revenue after expansion, contraction and churn. Enter your own starting figures.'),
+    'en/money/appreciation-calculator.html': (
+        'How Much Will My House Be Worth? Home Appreciation',
+        'See what a home or other asset could be worth after a number of years at a yearly appreciation rate. Enter your own value and rate.'),
+    'en/science/barometric-altitude-calculator.html': (
+        'Altitude from Air Pressure (Standard Atmosphere)',
+        'Convert a pressure reading to altitude, or altitude to pressure, using the International Standard Atmosphere for the lower atmosphere.'),
+    'es/loteria-navidad/segundo-premio-loteria-navidad-cuanto-queda.html': (
+        '¿Cuánto queda del segundo premio de la Lotería de Navidad?',
+        'Elige el premio y lo que has jugado y mira cuánto se queda Hacienda y cuánto cobras, por décimo, participación o varios décimos.'),
+    'en/science/habitable-zone-calculator.html': (
+        'Habitable Zone of a Star: Inner and Outer Edges',
+        "Estimate the inner and outer edges of a star's habitable zone from its luminosity. Enter your own star's value."),
+    'en/biz/markdown-calculator.html': (
+        'Retail Markdown: Sale Price and Margin Impact',
+        'See the sale price after a retail markdown and how much of your margin it takes. Enter your price, unit cost and markdown %.'),
+    'en/sports/rounds-per-minute-calculator.html': (
+        'RPM to DPS: Fire Rate and Time Between Shots',
+        "Turn a game weapon's rounds per minute into the time between shots and damage per second. Enter your own fire rate and damage."),
+    'en/math/lagrange-error-bound-calculator.html': (
+        'Lagrange Error Bound Calculator for Taylor Series',
+        'Estimate how far a Taylor polynomial can be from the true value, with the remainder bound worked out step by step. Enter your own function and degree.'),
+    'en/money/yield-to-call-calculator.html': (
+        'Yield to Call vs Yield to Worst: Callable Bond',
+        'Compare yield to call, yield to maturity and yield to worst for a callable bond. Enter the price, coupon and call terms.'),
+    'en/tech/f-beta-score-calculator.html': (
+        'F-beta Score (F1, F2, F0.5) from Precision and Recall',
+        'Enter precision, recall and β to get the F-beta score. β = 1 gives F1, β = 2 weights recall more and β = 0.5 weights precision more.'),
+    'en/home/graduation-year-calculator.html': (
+        'What Year Will I Graduate? By Current Grade',
+        'Find the year you will finish school or university from the grade you are in now. Enter your current grade to see it.'),
+    'en/convert/mach-converter.html': (
+        'Mach to mph and km/h: How Fast Is Mach 1?',
+        'Turn a Mach number into mph, km/h and ft/s. Type a value to see each speed.'),
+    'en/math/bonferroni-correction-calculator.html': (
+        'Bonferroni Correction: Adjusted Alpha and p-Values',
+        'Adjust your significance level and p-values when you run several tests at once. Enter the number of tests and your p-values.'),
+    'en/science/modulation-calculator.html': (
+        "AM Modulation Index and FM Bandwidth (Carson's Rule)",
+        'Find AM modulation depth, FM modulation index and Carson bandwidth from your signal values. Enter your own numbers.'),
+    'en/biz/debt-service-coverage-ratio-calculator.html': (
+        'DSCR Calculator: How Big a Loan Can Income Cover?',
+        'Work out your debt service coverage ratio and the largest loan your net operating income supports. Enter your income and loan terms.'),
+    'en/health/refeed-day-calculator.html': (
+        'Refeed Day: How Many Carbs at Maintenance?',
+        'Enter your weight, maintenance calories (TDEE) and protein and fat per kg to see the grams of carbohydrate for a refeed day.'),
+    'en/home/emergency-food-supply-calculator.html': (
+        'How Much Emergency Food and Water to Store?',
+        'Work out how much food and water to stock for your household and the number of days you choose. Enter your household size.'),
+    'en/math/mean-absolute-deviation-calculator.html': (
+        'Mean Absolute Deviation (MAD) of a Data Set',
+        'Paste your numbers to get the mean absolute deviation, MAD = Σ|x − x̄| ÷ n, the average distance of the values from their mean.'),
+    'en/money/company-average-salary-comparison-calculator.html': (
+        'Samsung, SK hynix Average Salary: How Does Yours Compare?',
+        'See how your pay compares with the average salary reported by Samsung, SK hynix, Hyundai, NAVER and other listed Korean firms. Enter your salary.'),
+    'en/science/magnetic-declination-calculator.html': (
+        'Magnetic Declination for My Location (WMM2025)',
+        'Look up the angle between true north and magnetic north for your location and date, using the WMM2025 model.'),
+    'en/home/dog-chocolate-toxicity-calculator.html': (
+        'Dog Ate Chocolate: How Much Is Toxic?',
+        'Estimate the theobromine dose your dog took in from the chocolate type and amount and its weight. If in doubt, call a vet straight away.'),
+    'en/home/engine-hours-to-miles-converter.html': (
+        'Engine Hours to Miles: How Many Miles Is That?',
+        'Turn an hour meter reading into equivalent mileage. Enter your engine hours and average speed to see the miles.'),
+    'en/money/mega-millions-payout-calculator.html': (
+        'Mega Millions Payout After Taxes: Cash or Annuity',
+        'Compare the cash option with the 30 graduated annuity payments after federal and state tax. Enter the advertised jackpot and cash value.'),
+    'en/health/aldrete-score-calculator.html': (
+        'Aldrete Score Calculator for PACU Discharge',
+        "Score a patient's recovery after anesthesia with the modified Aldrete criteria. Tick each item to see the total."),
+    'en/science/piston-speed-calculator.html': (
+        'Piston Speed Calculator: Mean and Peak from rpm',
+        'Find mean and peak piston speed for an engine. Enter your own stroke, rpm and connecting rod length.'),
+    'en/health/diabetic-ketoacidosis-calculator.html': (
+        'DKA Criteria and Severity (2024 Consensus)',
+        'Check diabetic ketoacidosis criteria and severity against the 2024 consensus. Enter glucose, ketones, pH and bicarbonate. Not medical advice.'),
 }
 
 
