@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/ru/strahovoj-stazh.html",
-   "own_words": 140,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ru/iis-3-vychet.html",
-   "own_words": 140,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ko/home/lifetime-commute-time-calculator.html",
-   "own_words": 141,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/us/529-plan-calculator.html",
-   "own_words": 141,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ko/money/paid-bathroom-break-calculator.html",
-   "own_words": 142,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/au/casual-vs-permanent-calculator.html",
-   "own_words": 142,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ch/mutterschaftsentschaedigung-rechner.html",
-   "own_words": 143,
-   "reason": "thin<250"
-  },
-  {
-   "path": "/ko/money/date-expense-settle-calculator.html",
-   "own_words": 144,
-   "reason": "thin<250"
-  },
-  {
    "path": "/ru/nalog-so-sdachi-kvartiry.html",
    "own_words": 144,
    "reason": "thin<250"
@@ -2888,6 +2848,62 @@
    "reason": "thin<250",
    "done": "2026-12-12",
    "note": "enriched 6k+ chars"
+  },
+  {
+   "path": "/ru/strahovoj-stazh.html",
+   "own_words": 140,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 13896 chars"
+  },
+  {
+   "path": "/ru/iis-3-vychet.html",
+   "own_words": 140,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 11303 chars"
+  },
+  {
+   "path": "/ko/home/lifetime-commute-time-calculator.html",
+   "own_words": 141,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 6891 chars"
+  },
+  {
+   "path": "/us/529-plan-calculator.html",
+   "own_words": 141,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 14898 chars"
+  },
+  {
+   "path": "/ko/money/paid-bathroom-break-calculator.html",
+   "own_words": 142,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 7080 chars"
+  },
+  {
+   "path": "/au/casual-vs-permanent-calculator.html",
+   "own_words": 142,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 14231 chars"
+  },
+  {
+   "path": "/ch/mutterschaftsentschaedigung-rechner.html",
+   "own_words": 143,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 14034 chars"
+  },
+  {
+   "path": "/ko/money/date-expense-settle-calculator.html",
+   "own_words": 144,
+   "reason": "thin<250",
+   "done": "2026-12-13",
+   "note": "enriched 7145 chars"
   }
  ]
 }

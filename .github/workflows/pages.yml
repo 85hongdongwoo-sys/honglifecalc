@@ -65,6 +65,10 @@ jobs:
         run: python3 build/patch_rvb_term.py _site
       - name: 러시아 НДФЛ 구간 경계(2,4 млн 등) 포함으로 고치기
         run: python3 build/patch_ru_mrate.py _site
+      - name: 러시아 ПДС 세금공제를 НДФЛ 구간별로 (вычет = НДФЛ(доход) − НДФЛ(доход − взнос))
+        run: python3 build/patch_ru_pds_ded.py _site
+      - name: 줄별 금액 입력에 통화기호·'원'이 붙으면 오류 나던 것 고치기 (7페이지)
+        run: python3 build/patch_line_parse_cur.py _site
       - name: 공학용 계산기 삼각함수 찌꺼기(cos 90° → 6e-17)·쉼표 소수점(2,5) 입력 고치기
         run: python3 build/patch_sci_calc.py _site
       - name: 쉼표 소수점 언어 계산기 입력 '2,125' → 2125 로 읽던 오류 고치기 (P 함수, 92페이지)

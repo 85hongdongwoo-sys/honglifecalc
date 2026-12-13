@@ -117,7 +117,7 @@
     var roots = document.querySelectorAll(SEL);
     if (!roots.length) return;
     busy = true;
-    Array.prototype.forEach.call(roots, function (root) { Array.prototype.forEach.call(root.querySelectorAll('table'), function (t) {
+    Array.prototype.forEach.call(roots, function (root) { Array.prototype.forEach.call(root.matches && root.matches('table') ? [root] : root.querySelectorAll('table'), function (t) {
       if (t.getAttribute('data-hlsw')) return;
       t.setAttribute('data-hlsw', '1');
       var chart = build(t);
