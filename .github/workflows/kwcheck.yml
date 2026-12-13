@@ -6,7 +6,7 @@ on:
         description: '검색어들 (| 로 구분)'
         required: true
       lang:
-        description: 'kr(기본) 또는 us'
+        description: 'kr(기본), us, in, id, br, ru, mx'
         required: false
         default: 'kr'
 permissions:

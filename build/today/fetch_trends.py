@@ -37,5 +37,38 @@ for topic, q in [('business', 'https://news.google.com/rss/headlines/section/top
     if not x: continue
     for it in list(ET.fromstring(x).iter('item'))[:25]:
         out['us_news'].append({'topic': topic, 'title': it.findtext('title'), 'link': it.findtext('link'), 'date': it.findtext('pubDate')})
+
+# 나라별 (인구 많은 5개국: in·id·br·ru·mx): out['intl'][cc] = {'trends': [...], 'news': [...]}
+import urllib.parse
+INTL = {
+ 'in': ('IN', 'en-IN', 'IN:en', ['income tax OR EPF OR GST OR salary', 'RBI OR repo rate OR EMI OR "home loan"', 'pension OR "8th pay commission" OR DA hike OR scheme']),
+ 'id': ('ID', 'id', 'ID:id', ['pajak OR gaji OR UMP OR THR', 'BPJS OR bansos OR pensiun OR bantuan', 'suku bunga OR KPR OR cicilan OR BI rate']),
+ 'br': ('BR', 'pt-BR', 'BR:pt-419', ['salário mínimo OR INSS OR FGTS OR "imposto de renda"', 'Selic OR juros OR financiamento OR poupança', 'Bolsa Família OR benefício OR aposentadoria OR 13º']),
+ 'ru': ('RU', 'ru', 'RU:ru', ['НДФЛ OR налог OR зарплата OR МРОТ', 'пенсия OR пособие OR маткапитал OR выплаты', 'ключевая ставка OR ипотека OR вклад OR кредит']),
+ 'mx': ('MX', 'es-419', 'MX:es-419', ['salario mínimo OR ISR OR aguinaldo OR SAT', 'pensión OR Afore OR IMSS OR "programas del bienestar"', 'Banxico OR tasa OR crédito OR hipoteca OR Infonavit']),
+}
+out['intl'] = {}
+for cc, (geo, hl, ceid, qs) in INTL.items():
+    o = {'trends': [], 'news': []}
+    t = get('https://trends.google.com/trending/rss?geo=' + geo)
+    if t:
+        try:
+            ns = {'ht': 'https://trends.google.com/trending/rss'}
+            for it in ET.fromstring(t).iter('item'):
+                g = lambda tag: (it.find(tag, ns).text if it.find(tag, ns) is not None else '')
+                o['trends'].append({'q': it.findtext('title'), 'traffic': g('ht:approx_traffic'), 'date': it.findtext('pubDate'),
+                                    'news': [n.findtext('ht:news_item_title', namespaces=ns) for n in it.findall('ht:news_item', ns)][:3]})
+        except Exception as e: print('ERR trends', cc, e)
+    gl = geo
+    feeds = [('business', f'https://news.google.com/rss/headlines/section/topic/BUSINESS?hl={hl}&gl={gl}&ceid={ceid}')]
+    feeds += [(f'q{i+1}', 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q + ' when:2d') + f'&hl={hl}&gl={gl}&ceid={ceid}') for i, q in enumerate(qs)]
+    for topic, u in feeds:
+        x = get(u)
+        if not x: continue
+        try:
+            for it in list(ET.fromstring(x).iter('item'))[:20]:
+                o['news'].append({'topic': topic, 'title': it.findtext('title'), 'link': it.findtext('link'), 'date': it.findtext('pubDate')})
+        except Exception as e: print('ERR news', cc, topic, e)
+    out['intl'][cc] = o
 json.dump(out, open(sys.argv[1] if len(sys.argv) > 1 else 'trends.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print('trends', len(out['trends']), 'news', len(out['news']), 'us_trends', len(out['us_trends']), 'us_news', len(out['us_news']))
+print('trends', len(out['trends']), 'news', len(out['news']), 'us_trends', len(out['us_trends']), 'us_news', len(out['us_news']), {k: (len(v['trends']), len(v['news'])) for k, v in out['intl'].items()})

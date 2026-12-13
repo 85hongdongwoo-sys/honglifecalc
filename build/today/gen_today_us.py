@@ -36,7 +36,7 @@ CSS = ('<style id="today-css">'
        '.today input,.today select{max-width:100%;box-sizing:border-box}'
        '.crumb{font-size:13px;margin:0 0 10px;color:#64748B}.crumb a{color:inherit}'
        # 한국판 '오늘의 계산'과 같은 배치: 가운데 900px, 위치 표시→작은 글씨→제목→설명, 띠·칩 없이, 번호 목록, 진한 계산기 버튼
-       'html:not(#hlz) body.today .hero{max-width:900px!important;margin:0 auto!important;padding:14px 16px 20px!important;border:0!important;background:none!important;box-shadow:none!important}'
+       'html:not(#hlz) body.today .hero{max-width:868px!important;width:calc(100% - 32px)!important;box-sizing:border-box!important;margin:14px auto!important;padding:16px 18px 20px!important;border:1px solid #E6DFCB!important;border-radius:18px!important;background:#FFFCF4!important;box-shadow:none!important;color:#2A2620!important}html:not(#hlz) body.today .hero h1{color:#2A2620!important}html:not(#hlz) body.today .hero .in::after{display:none!important}'
        'html:not(#hlz) body.today .hero .in{max-width:none!important;padding:0!important;margin:0!important}'
        'html:not(#hlz) body.today .hero .crumb{padding:0!important;margin:0 0 14px!important}'
        'html:not(#hlz) body.today .hero .year{display:block!important;background:none!important;border:0!important;padding:0!important;border-radius:0!important;margin:0 0 6px!important;font-size:13px!important;font-weight:700!important;color:#5C574C!important;letter-spacing:.02em!important}'
