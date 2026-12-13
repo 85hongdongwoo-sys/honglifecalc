@@ -182,6 +182,52 @@ T = {
     'en/health/diabetic-ketoacidosis-calculator.html': (
         'DKA Criteria and Severity (2024 Consensus)',
         'Check diabetic ketoacidosis criteria and severity against the 2024 consensus. Enter glucose, ketones, pH and bicarbonate. Not medical advice.'),
+    # 2026-12-13 batch (15)
+    'us/rent/110000-a-year.html': (
+        'How Much Rent Can I Afford on $110K a Year?',
+        'See a monthly rent budget on a $110,000 salary by the 30% rule and by take-home pay, with rents in major cities and how to split with roommates.'),
+    'pt/salario/1450-euros-brutos-liquido.html': (
+        '1450 euros brutos quanto fica líquido? 2026',
+        'Veja quanto recebe líquido por mês e por ano com 1450 € brutos em 2026, com Segurança Social, IRS, duodécimos, casados e dependentes.'),
+    'en/math/pi-experiments-calculator.html': (
+        'Estimate Pi with Random Points: Monte Carlo Simulation',
+        "Throw random points or Buffon's needles and watch the estimate of π settle as the trials add up. Set the number of throws and run it."),
+    'en/math/mcnemars-test-calculator.html': (
+        'McNemar Test Calculator: Chi-Square and Exact p-Value',
+        'Enter the paired 2×2 counts to get the chi-square statistic and an exact p-value for before-and-after or matched yes/no data.'),
+    'en/sports/gacha-pity-probability-calculator.html': (
+        'Gacha Pity Calculator: Chance to Get It Within N Pulls',
+        "Enter your game's drop rate and pity to see your chance of landing the drop within a given number of pulls."),
+    'en/convert/astronomical-distance-converter.html': (
+        'AU to Light-Years, Parsecs and km Converter',
+        'Type a distance in AU, light-years, parsecs or kilometres and see it in the other units at once.'),
+    'it/calcolo-punteggio-tolc.html': (
+        'Punteggio TOLC: calcolo per sezione (TOLC-I, TOLC-E)',
+        'Inserisci risposte corrette, errate e non date per calcolare il punteggio del tuo TOLC CISIA sezione per sezione, più la prova di inglese.'),
+    'en/home/iphone-installment-calculator.html': (
+        'iPhone 18 Pro Monthly Payment in Korea: How Much?',
+        'Pick the iPhone model and the instalment term to see how much you would pay each month in Korea.'),
+    'ca/omsas-gpa-calculator.html': (
+        'OMSAS GPA Calculator: Convert % to the 4.0 Scale',
+        'Enter your courses to convert university grades to the OMSAS 4.0 scale and get a weighted cumulative GPA with OUAC conversions.'),
+    'en/money/gdp-gap-calculator.html': (
+        'Output Gap: How Far Is GDP From Potential?',
+        'Enter actual and potential GDP to see how far the economy is above or below its potential output.'),
+    'en/home/ielts-score-calculator.html': (
+        'IELTS Overall Band Score: Average of Your 4 Skills',
+        'Enter your listening, reading, writing and speaking scores to see the overall IELTS band they average out to.'),
+    'en/math/hyperbolic-functions-calculator.html': (
+        'sinh, cosh, tanh Calculator with Inverse Functions',
+        'Enter a value to evaluate sinh, cosh, tanh and their inverse functions all at once.'),
+    'en/science/mean-free-path-calculator.html': (
+        'Mean Free Path Formula: λ for Gas Molecules',
+        'Enter temperature, pressure and molecule diameter to find how far a gas molecule travels between collisions, using λ = kT/(√2·π·d²·p).'),
+    'en/math/law-of-sines-cosines-calculator.html': (
+        'Solve a Triangle from Two Sides and an Angle (SAS)',
+        'Enter two sides and the angle between them to find the third side and the other two angles, with each step shown.'),
+    'de/dienstwagen/vw-golf-1-prozent-regel.html': (
+        'VW Golf als Dienstwagen: Was kostet er netto? 1 %-Regel',
+        'Was kostet ein VW Golf 1.5 eTSI als Firmenwagen netto? Geldwerter Vorteil nach der 1 %-Regel, mit Tabelle nach Gehalt.'),
 }
 
 
