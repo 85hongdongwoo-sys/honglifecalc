@@ -6,7 +6,8 @@
 - 두 사이트를 따로 관리하기로 해서(2026-12-05) 한국어 페이지 꼬리말의 '홍라이프 도구' 안내(div.hl-xs)를 지운다.
 멱등. Usage: python3 build/patch_trust_links.py _site"""
 import os, re, sys
-from multiprocessing import Pool
+import multiprocessing
+Pool = multiprocessing.get_context("fork").Pool
 
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
 L = {

@@ -6,7 +6,8 @@ adsbygoogle.js 스크립트, <ins class="adsbygoogle">, (adsbygoogle=…).push({
 승인 뒤 한국어(네이버 전용 googlebot noindex) 페이지에 광고를 다시 켜려면 KO_NAVER_ADS=True.
 Usage: python3 build/patch_ads_noindex.py _site"""
 import os, re, sys
-from multiprocessing import Pool
+import multiprocessing
+Pool = multiprocessing.get_context("fork").Pool
 
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
 KO_NAVER_ADS = False

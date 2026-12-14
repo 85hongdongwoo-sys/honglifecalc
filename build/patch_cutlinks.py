@@ -11,7 +11,8 @@
 반드시 patch_simgate.py·patch_variants.py 뒤에 실행. 멱등.
 Usage: python3 build/patch_cutlinks.py _site"""
 import os, re, sys, posixpath
-from multiprocessing import Pool
+import multiprocessing
+Pool = multiprocessing.get_context("fork").Pool
 
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
 NOIDX = re.compile(r'<meta name="(?:robots|googlebot)" content="[^"]*noindex', re.I)
