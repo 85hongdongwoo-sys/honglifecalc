@@ -10,6 +10,10 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-14: 'RCRI calculator' itself is the main search (clinical score, like MELD) -> keep Calculator
+    'en/health/rcri-calculator.html': (
+        'RCRI Calculator: Lee Cardiac Risk Score Before Surgery',
+        'Tick the risk factors that apply to get the Lee Revised Cardiac Risk Index (RCRI) score before non-cardiac surgery. A guide to discuss with your doctor.'),
     'en/home/tv-series-duration-calculator.html': (
         'How Long to Binge a Whole Show? Finish Date',
         "Enter episodes and runtime to see total watch time and the date you'll finish. Skip intros, watch at 1.25x-2x and set your hours per day."),
