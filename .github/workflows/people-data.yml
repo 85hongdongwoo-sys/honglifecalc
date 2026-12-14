@@ -5,8 +5,7 @@ on:
       add:
         description: 'New people to add this run'
         default: '100'
-  schedule:
-    - cron: '17 4 * * *'   # daily: +100 people (US first), ages roll over before the morning
+  # 2026-12-15: 유명인 나이 페이지 삭제로 매일 자동 실행 중지 (수동 실행만 남김)
 permissions:
   contents: write
   actions: write

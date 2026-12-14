@@ -111,10 +111,7 @@ jobs:
         continue-on-error: true
         run: |
           git fetch -q --depth 1 origin data-ar && git archive FETCH_HEAD | tar -x -C _site && python3 build/ar/gen_ar_pages.py _site
-      - name: People pages (data-people branch) — Famosos en números
-        continue-on-error: true
-        run: |
-          git fetch -q --depth 1 origin data-people && git archive FETCH_HEAD | tar -x -C _site && python3 build/people/gen_people.py _site
+      # 유명인 나이 페이지(/us/age/, /es/edad/, /br/idade/)는 2026-12-15 사용자 지시로 삭제 — 생성 단계 제거
       - name: Quake & aurora pages (data-geo branch)
         continue-on-error: true
         run: |
@@ -205,6 +202,14 @@ jobs:
         run: python3 build/patch_kit.py _site
       - name: 도구 별점 + 나만 보는 의견 (hl-rate)
         run: python3 build/patch_rate.py _site
+      - name: 대량 변형 페이지(MBTI·띠·사주·IQ·금액별 월급/시급)를 입력형 대표 도구로 이동
+        run: python3 build/patch_variants.py _site
+      - name: 숨긴 얇은 페이지·기계 번역·이동 페이지로 가는 링크 끊기 + 첫 화면 나라별 목차 접기
+        run: python3 build/patch_cutlinks.py _site
+      - name: 꼬리말 이용약관·문의 링크 (홍라이프 도구 교차 링크 빼기)
+        run: python3 build/patch_trust_links.py _site
+      - name: 검색 제외 페이지에서 광고 코드 빼기 (애드센스 심사 대비)
+        run: python3 build/patch_ads_noindex.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)
         run: python3 build/patch_sitemap_clean.py _site
       - uses: actions/configure-pages@v5
