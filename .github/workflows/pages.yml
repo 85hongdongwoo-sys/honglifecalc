@@ -25,6 +25,8 @@ jobs:
           if ls ogpkg/og.tar.gz.part* >/dev/null 2>&1; then cat ogpkg/og.tar.gz.part* | tar -xzf - -C _site; fi
           echo "files: $(find _site -type f | wc -l)"
           if [ -d overlay ]; then cp -r overlay/. _site/; echo "overlay: $(find overlay -type f | wc -l)"; fi
+      - name: 중고거래 계산기 산 가격 0일 때 한 달 사용 비용 마이너스 고치기 (1페이지)
+        run: python3 build/patch_resale_monthly.py _site
       - name: 대만 勞退 등급표 1~24등급 채우기
         run: python3 build/patch_tw_pg.py _site
       - name: 노르웨이 월급 계산기 핀마르크(tiltakssonen) 2단계 세율·특별공제 고치기 (1페이지)
