@@ -85,6 +85,12 @@ jobs:
         run: python3 build/patch_retire_never.py _site
       - name: 계산기(키패드) ⌫로 마이너스만 남으면 "—" 나오던 오류 고치기 (21페이지)
         run: python3 build/patch_calc_bksp.py _site
+      - name: 계산기(키패드) % 누른 뒤 숫자 입력하면 새 숫자로 시작 (50 % 3 → 3, 21페이지)
+        run: python3 build/patch_calc_pctnew_en.py _site
+      - name: 계산기(키패드) 소수점 키·지수 표기를 나라별 기호로 (1.5 → 1,5, 21페이지)
+        run: python3 build/patch_calc_dec_key.py _site
+      - name: 독일어 페이지 입력값 소수점 마침표 읽기 (1.75 → 175 오류, 70페이지)
+        run: python3 build/patch_de_num_dot.py _site
       - name: 날짜 기본값 "오늘"을 UTC 대신 현지 날짜로 (동쪽 시간대 하루 밀림, 나이·대출·BMI·퍼센트 페이지)
         run: python3 build/patch_today_local.py _site
       - name: 세율 표시 소수 찌꺼기 (7% → 7.000000000000001%) 고치기 (5페이지)

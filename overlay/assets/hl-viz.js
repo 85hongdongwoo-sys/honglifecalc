@@ -187,6 +187,7 @@
   /* ---- 2) breakdown lists ---- */
   var DOTK = /^(de|nl|it|es|pt|tr|id|vi|da|nb|no|el|ro|sr|hr|sl|cs|sk|pl|hu)/.test((D.documentElement.lang || '').toLowerCase());
   function num(t) {
+    if (/\d\s*\/\s*\d/.test(t || '')) return null; /* fractions like 17/4 or 4 1/4 are not amounts */
     t = (t || '').replace(/[\u00a0\s'’]/g, ''); if (/%/.test(t)) return null;
     if (/(Mon|Tue|Wed|Thu|Fri|Sat|Sun|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\d|\d{4}[-./]\d{1,2}[-./]\d{1,2}|\d{1,2}[:]\d{2}|[월화수목금토일]요일|\d+월\d+일|#[0-9a-fA-F]{3,8}\b/.test(t)) return null;
     var m = t.match(/^(.*?)(\d[\d.,]*)/); if (!m) return null;
