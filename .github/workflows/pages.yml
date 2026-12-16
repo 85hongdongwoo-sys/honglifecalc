@@ -25,6 +25,8 @@ jobs:
           if ls ogpkg/og.tar.gz.part* >/dev/null 2>&1; then cat ogpkg/og.tar.gz.part* | tar -xzf - -C _site; fi
           echo "files: $(find _site -type f | wc -l)"
           if [ -d overlay ]; then cp -r overlay/. _site/; echo "overlay: $(find overlay -type f | wc -l)"; fi
+      - name: 미국 시니어공제 부부 소득한도 문구 수정 ($350,000 → $250,000, 1페이지)
+        run: python3 build/patch_us_senior_couple.py _site
       - name: 중고거래 계산기 산 가격 0일 때 한 달 사용 비용 마이너스 고치기 (1페이지)
         run: python3 build/patch_resale_monthly.py _site
       - name: 대만 勞退 등급표 1~24등급 채우기
@@ -115,6 +117,12 @@ jobs:
         continue-on-error: true
         run: |
           git fetch -q --depth 1 origin data-fx && git archive FETCH_HEAD | tar -x -C _site && python3 build/fx/gen_fx_pages.py _site && ( [ -f build/fx/gen_holidays.py ] && python3 build/fx/gen_holidays.py _site || true )
+      - name: 중국어 환율 계산기 본문 보강 (ECB 기준환율 날짜로 예시 자동 계산, 1페이지)
+        continue-on-error: true
+        run: python3 build/pages/zh_huilv_huansuan.py _site
+      - name: 환율 계산기 금액 입력 '10,000' → 10·전각 숫자 → 0 오류 고치기 (fx.js, 32페이지)
+        continue-on-error: true
+        run: python3 build/patch_fx_num.py _site
       - name: Argentina BCRA pages (data-ar branch) — UVA hoy, ICL hoy, inflación
         continue-on-error: true
         run: |

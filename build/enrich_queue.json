@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/zh/huilv-huansuan.html",
-   "text_chars": 494,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/au/negative-gearing-calculator.html",
-   "text_chars": 498,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/au/notice-period-calculator.html",
-   "text_chars": 498,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/dk/pensionsberegner.html",
-   "text_chars": 516,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/mx/calculadora-isr.html",
-   "text_chars": 526,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/us/senior-deduction-calculator.html",
-   "text_chars": 529,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/ru/kalkulyator-pensii.html",
-   "text_chars": 537,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/be/calcul-tva.html",
-   "text_chars": 538,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
    "path": "/cl/calculadora-iva.html",
    "text_chars": 545,
    "reason": "indexable<2000 (adsense 2026-12-15)"
@@ -4982,6 +4942,54 @@
    "text_chars": 469,
    "reason": "indexable<2000 (adsense 2026-12-15)",
    "done": "2026-12-16"
+  },
+  {
+   "path": "/zh/huilv-huansuan.html",
+   "text_chars": 494,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/au/negative-gearing-calculator.html",
+   "text_chars": 498,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/au/notice-period-calculator.html",
+   "text_chars": 498,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/dk/pensionsberegner.html",
+   "text_chars": 516,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/mx/calculadora-isr.html",
+   "text_chars": 526,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/us/senior-deduction-calculator.html",
+   "text_chars": 529,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/ru/kalkulyator-pensii.html",
+   "text_chars": 537,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
+  },
+  {
+   "path": "/be/calcul-tva.html",
+   "text_chars": 538,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-16"
   }
  ]
 }
