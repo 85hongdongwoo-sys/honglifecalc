@@ -156,6 +156,8 @@ jobs:
       - name: Trust theme for non-Korean pages (light, no grass/mascot) + English publisher name
         continue-on-error: true
         run: python3 build/patch_pro.py _site
+      - name: 머리글 언어 칩 숨기기 (나라 선택 목록으로 대체, 링크는 목록 안에 유지)
+        run: python3 build/patch_langs_hide.py _site
       - name: Share card (small brand)
         continue-on-error: true
         run: python3 build/patch_sharecard.py _site
