@@ -6,6 +6,10 @@ on:
         description: '릴리스 이름 (예: calendar-v0.1.0)'
         required: true
         default: 'calendar-v0.1.0'
+      android_only:
+        description: '안드로이드만 다시 만들기 (true/false)'
+        required: false
+        default: 'false'
 permissions:
   contents: write
 concurrency:
@@ -13,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   desktop:
+    if: github.event.inputs.android_only != 'true'
     strategy:
       fail-fast: false
       matrix:
@@ -51,6 +56,7 @@ jobs:
 
   android:
     needs: desktop
+    if: always() && (needs.desktop.result == 'success' || needs.desktop.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -73,7 +79,7 @@ jobs:
           export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
           npm ci
           npx tauri android init --ci
-          npx tauri android build --apk --ci
+          npx tauri android build --apk true --ci
       - name: Sign APK
         working-directory: app/calendar
         env:
