@@ -43,6 +43,15 @@ CSS = (MARK + '\n'
        '.hl-fav p{margin:6px 4px;color:#6B6450;font-size:13.5px;line-height:1.55}'
        '.hl-tb-tip{position:fixed;z-index:2147483001;left:50%;bottom:24px;transform:translateX(-50%);width:min(420px,calc(100vw - 24px));background:#2B2A22;color:#fff;'
        'border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.55;box-shadow:0 10px 28px rgba(0,0,0,.25)}'
+       '.brandbar .in .langs.hl-langs-moved{display:none!important}'
+       '.hl-tb .hl-tb-cty .hl-tb-dn{width:13px;height:13px;margin-left:-2px}'
+       '.hl-cty .hl-cty-g{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.hl-cty .hl-cty-g a{padding:7px 11px;border-radius:999px;background:#FFFDF6;box-shadow:0 0 0 1px #F0E8D3;color:#2C3A4F;text-decoration:none;font-size:13.5px;line-height:1.2}'
+       '.hl-cty .hl-cty-g a.on{background:#2B2A22;color:#fff;box-shadow:none}.hl-cty .hl-cty-g a:hover{box-shadow:0 0 0 1px #C9A227}.hl-cty p.hl-cty-r{margin:8px 4px 6px;font-size:12.5px;font-weight:700;color:#6B6450}.hl-cty{width:min(400px,calc(100vw - 24px))}'
+       'html body .hl-inst{box-sizing:border-box;margin:16px 0;padding:18px;border:1px solid #E5E7EB;border-radius:18px;background:#fff;color:#1F2937}.hl-inst h2{margin:0 0 6px;font-size:20px}.hl-inst .hl-inst-d{margin:0 0 12px;color:#4B5563;font-size:14.5px;line-height:1.6}'
+       '.hl-inst .hl-inst-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.hl-inst .hl-inst-b button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border-radius:14px;border:1px solid #E5E7EB;background:#fff;color:#1F2937;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;min-width:0}'
+       '.hl-inst .hl-inst-b button svg{width:26px;height:26px}.hl-inst .hl-inst-b button span{overflow-wrap:anywhere;text-align:center;line-height:1.3}.hl-inst .hl-inst-b button[aria-selected="true"]{border-color:#2B2A22;box-shadow:0 0 0 1px #2B2A22;background:#FFFDF6}'
+       '.hl-inst ol{margin:14px 0 0;padding-left:22px;display:grid;gap:9px}.hl-inst ol li{line-height:1.5}.hl-inst ol li span{display:block;color:#6B7280;font-size:13.5px}'
+       '.hl-inst .hl-inst-go{margin-top:12px;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:999px;border:0;background:#2B2A22;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.hl-inst .hl-inst-go svg{width:16px;height:16px}'
        '\n')
 
 JS = r'''
@@ -109,6 +118,66 @@ app.onclick=function(){try{w.gtag&&gtag("event","a2hs_topbar")}catch(e){}
   if(deferred){deferred.prompt();(deferred.userChoice||Promise.resolve({})).then(function(r){if(r&&r.outcome==="accepted")app.remove()});deferred=null;return}
   var ua=navigator.userAgent||"";if(/iPhone|iPad|iPod/.test(ua)){say(S[5]);return}
   say(S[6])};
+
+/* 나라 선택(언어 칩 → 아래로 열리는 목록, 2026-12-18) */
+var KN={ko:"한국",jp:"일본",zh:"중국",tw:"대만",in:"인도(영어)",hi:"인도(힌디어)",id:"인도네시아",ph:"필리핀",vn:"베트남",my:"말레이시아",sg:"싱가포르",au:"호주",nz:"뉴질랜드",us:"미국",ca:"캐나다",mx:"멕시코",br:"브라질",arg:"아르헨티나",co:"콜롬비아",cl:"칠레",uk:"영국",ie:"아일랜드",de:"독일",at:"오스트리아",ch:"스위스",fr:"프랑스",be:"벨기에",es:"스페인",pt:"포르투갈",it:"이탈리아",nl:"네덜란드",pl:"폴란드",se:"스웨덴",no:"노르웨이",dk:"덴마크",ru:"러시아",tr:"튀르키예",ar:"사우디아라비아",ae:"아랍에미리트",eg:"이집트",ng:"나이지리아",za:"남아프리카공화국",en:"전 세계(영어)"};
+var NN={ko:"한국",jp:"日本",zh:"中国",tw:"台灣",in:"India",hi:"भारत (हिन्दी)",id:"Indonesia",ph:"Philippines",vn:"Việt Nam",my:"Malaysia",sg:"Singapore",au:"Australia",nz:"New Zealand",us:"United States",ca:"Canada",mx:"México",br:"Brasil",arg:"Argentina",co:"Colombia",cl:"Chile",uk:"United Kingdom",ie:"Ireland",de:"Deutschland",at:"Österreich",ch:"Schweiz",fr:"France",be:"Belgique",es:"España",pt:"Portugal",it:"Italia",nl:"Nederland",pl:"Polska",se:"Sverige",no:"Norge",dk:"Danmark",ru:"Россия",tr:"Türkiye",ar:"السعودية",ae:"UAE",eg:"مصر",ng:"Nigeria",za:"South Africa",en:"International (English)"};
+var RG=[["ko","jp","zh","tw","in","hi","id","ph","vn","my","sg","au","nz"],["us","ca","mx","br","arg","co","cl"],["uk","ie","de","at","ch","fr","be","es","pt","it","nl","pl","se","no","dk","ru","tr"],["ar","ae","eg","ng","za","en"]];
+var CW={ko:["나라","나라별 계산기","이 계산기 다른 언어로",["아시아·오세아니아","아메리카","유럽","중동·아프리카·전 세계"]],en:["Country","Calculators by country","This calculator in other languages",["Asia & Oceania","Americas","Europe","Middle East, Africa & Global"]],ja:["国","国別の計算ツール","この計算ツールの他の言語"],zh:["国家","按国家选择计算器","此计算器的其他语言"],es:["País","Calculadoras por país","Esta calculadora en otros idiomas"],pt:["País","Calculadoras por país","Esta calculadora em outros idiomas"],fr:["Pays","Calculateurs par pays","Ce calculateur dans d’autres langues"],de:["Land","Rechner nach Land","Dieser Rechner in anderen Sprachen"],it:["Paese","Calcolatori per paese","Questo calcolatore in altre lingue"],nl:["Land","Rekenhulpen per land","Deze rekenhulp in andere talen"],pl:["Kraj","Kalkulatory według kraju","Ten kalkulator w innych językach"],ru:["Страна","Калькуляторы по странам","Этот калькулятор на других языках"],tr:["Ülke","Ülkeye göre hesaplayıcılar","Bu hesaplayıcı diğer dillerde"],id:["Negara","Kalkulator per negara","Kalkulator ini dalam bahasa lain"],ms:["Negara","Kalkulator mengikut negara","Kalkulator ini dalam bahasa lain"],vi:["Quốc gia","Máy tính theo quốc gia","Máy tính này bằng ngôn ngữ khác"],hi:["देश","देश के अनुसार कैलकुलेटर","यह कैलकुलेटर अन्य भाषाओं में"],ar:["الدولة","الحاسبات حسب الدولة","هذه الحاسبة بلغات أخرى"],sv:["Land","Kalkylatorer per land","Den här kalkylatorn på andra språk"],da:["Land","Beregnere efter land","Denne beregner på andre sprog"],no:["Land","Kalkulatorer etter land","Denne kalkulatoren på andre språk"]};
+CW.nb=CW.no;var C=CW[L2]||CW.en;if(ZT)C=["國家/地區","依國家選擇計算機","此計算機的其他語言"];
+var GV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg>';
+var nav=d.querySelector(".brandbar .in .langs");
+var seg=(path.split("/")[1]||"").toLowerCase(),cur=KN[seg]?seg:(L2==="ko"?"ko":"");
+var NM=L2==="ko"?KN:NN;
+var cty=d.createElement("button");cty.type="button";cty.className="hl-tb-cty";cty.setAttribute("aria-label",C[1]);cty.setAttribute("aria-haspopup","dialog");
+cty.innerHTML=GV+'<span class="hl-tb-t">'+esc(cur?NM[cur]:C[0])+'</span><svg class="hl-tb-dn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
+bar.insertBefore(cty,bar.firstChild);
+if(nav)nav.classList.add("hl-langs-moved");
+var cp=null;function cclose(){if(cp){cp.remove();cp=null;cty.setAttribute("aria-expanded","false")}}
+cty.onclick=function(e){e.stopPropagation();close();if(cp){cclose();return}
+  var h="";
+  if(nav){var ls2=nav.querySelectorAll("a[href]");if(ls2.length>1){h+="<h3>"+esc(C[2])+'</h3><div class="hl-cty-g">';
+    for(var i=0;i<ls2.length;i++){var a=ls2[i];h+='<a href="'+esc(a.getAttribute("href"))+'"'+(a.getAttribute("aria-current")?' class="on"':"")+'>'+esc(a.textContent.trim())+"</a>"}h+="</div>"}}
+  h+="<h3>"+esc(C[1])+"</h3>";
+  RG.forEach(function(g,k){if(C[3])h+='<p class="hl-cty-r">'+esc(C[3][k])+"</p>";h+='<div class="hl-cty-g">';
+    g.forEach(function(c){h+='<a href="/'+c+'/"'+(c===cur?' class="on" aria-current="true"':"")+' translate="no">'+esc(NM[c])+"</a>"});h+="</div>"});
+  cp=d.createElement("div");cp.className="hl-fav hl-cty";cp.setAttribute("role","dialog");cp.setAttribute("aria-label",C[1]);cp.innerHTML=h;
+  d.body.appendChild(cp);cty.setAttribute("aria-expanded","true");cp.addEventListener("click",function(ev){ev.stopPropagation()});
+  try{w.gtag&&gtag("event","country_menu")}catch(x){}};
+d.addEventListener("click",cclose);d.addEventListener("keydown",function(e){if(e.key==="Escape")cclose()});
+var _lo=lst.onclick;lst.onclick=function(e){cclose();_lo.call(this,e)};
+
+/* 페이지 안 '앱으로 설치' 칸: 아이폰·아이패드 / 안드로이드 / PC·맥 (2026-12-18) */
+var IW={ko:["앱으로 설치하고 바로 열기","홈 화면이나 바탕화면에 아이콘을 두면 다음부터 한 번에 열려요. 무료이고 따로 내려받는 파일은 없어요.","아이폰·아이패드","안드로이드","PC·맥북",
+  [["사파리로 이 페이지를 열어요","크롬 등 다른 앱이면 주소를 복사해 사파리에서 열어 주세요."],["아래쪽 공유 버튼(□↑)을 눌러요","아이패드는 주소창 오른쪽 위에 있어요."],["'홈 화면에 추가'를 눌러요","목록을 위로 밀면 보여요."],["오른쪽 위 '추가'를 누르면 끝","홈 화면에 홍라이프 아이콘이 생겨요."]],
+  [["크롬으로 이 페이지를 열어요",""],["오른쪽 위 ⋮ 메뉴를 눌러요",""],["'앱 설치' 또는 '홈 화면에 추가'를 눌러요","삼성 인터넷은 아래쪽 ≡ 메뉴 → '현재 페이지 추가' → '홈 화면'이에요."],["'설치'를 누르면 끝","앱 목록과 홈 화면에 아이콘이 생겨요."]],
+  [["크롬이나 엣지로 이 페이지를 열어요","맥은 크롬·엣지 또는 사파리(맥OS 소노마 이상)를 쓰면 돼요."],["주소창 오른쪽 설치 아이콘(⊕ 모양 화면)을 눌러요","안 보이면 ⋮ 메뉴 → '전송, 저장, 공유' → '페이지를 앱으로 설치'예요."],["'설치'를 누르면 끝","시작 메뉴·바탕화면(윈도우)이나 Dock·런치패드(맥)에 생겨요."],["맥 사파리라면: 메뉴 막대 '파일' → 'Dock에 추가'","Dock에 아이콘이 생겨요."]],
+  "지금 바로 설치","이미 앱으로 쓰고 있어요."],
+ en:["Install as an app","Put an icon on your home screen or desktop and open this in one tap next time. It's free, and there's nothing to download.","iPhone & iPad","Android","PC & Mac",
+  [["Open this page in Safari","In Chrome or another app, copy the link and open it in Safari."],["Tap Share (□↑) at the bottom","On iPad it's at the top right, next to the address bar."],["Tap 'Add to Home Screen'","Scroll the list up if you don't see it."],["Tap 'Add' at the top right","The Hong Life icon appears on your home screen."]],
+  [["Open this page in Chrome",""],["Tap the ⋮ menu at the top right",""],["Tap 'Install app' or 'Add to Home screen'","Samsung Internet: ≡ menu at the bottom → 'Add page to' → 'Home screen'."],["Tap 'Install'","The icon appears in your app list and home screen."]],
+  [["Open this page in Chrome or Edge","On a Mac you can also use Safari (macOS Sonoma or later)."],["Click the install icon at the right of the address bar","No icon? ⋮ menu → 'Cast, save and share' → 'Install page as app'."],["Click 'Install'","It shows up in the Start menu (Windows) or Dock and Launchpad (Mac)."],["Using Safari on a Mac? Menu bar 'File' → 'Add to Dock'","The icon appears in your Dock."]],
+  "Install now","You're already using the app."]};
+var I=IW[L2]||(function(){var e=IW.en.slice();e[0]=S[2];e[5]=[[S[5],""]];e[6]=[[S[6],""]];e[7]=[[S[6],""]];e[1]="";e[8]=S[2];e[9]=S[7];return e})();
+var main=d.querySelector("main.wrap")||d.querySelector("main")||d.querySelector(".wrap");
+if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")){
+  var ua2=navigator.userAgent||"",dev=/iPhone|iPad|iPod/.test(ua2)||(/Macintosh/.test(ua2)&&navigator.maxTouchPoints>1)?0:(/Android/.test(ua2)?1:2);
+  var IC=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>',
+   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 6.5h12M6 17.5h12"/></svg>',
+   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>'];
+  var box=d.createElement("section");box.className="card hl-inst";
+  var hb='<h2>'+esc(I[0])+'</h2>'+(I[1]?'<p class="hl-inst-d">'+esc(I[1])+'</p>':'')+'<div class="hl-inst-b" role="tablist">';
+  for(var j=0;j<3;j++)hb+='<button type="button" role="tab" data-i="'+j+'" aria-selected="'+(j===dev)+'">'+IC[j]+'<span>'+esc(I[2+j])+'</span></button>';
+  hb+='</div><div class="hl-inst-p" role="tabpanel"></div>';box.innerHTML=hb;
+  var pn=box.querySelector(".hl-inst-p");
+  function show(k){var st=I[5+k],o='<ol>';st.forEach(function(s){o+='<li><b>'+esc(s[0])+'</b>'+(s[1]?'<span>'+esc(s[1])+'</span>':'')+'</li>'});o+='</ol>';
+    if(k>0)o+='<button type="button" class="hl-inst-go">'+AV+esc(I[8])+'</button>';pn.innerHTML=o;
+    var bs=box.querySelectorAll(".hl-inst-b button");for(var q=0;q<bs.length;q++)bs[q].setAttribute("aria-selected",String(q===k));
+    var go=pn.querySelector(".hl-inst-go");if(go)go.onclick=function(){app.onclick()}}
+  box.querySelector(".hl-inst-b").addEventListener("click",function(e){var b=e.target.closest("button[data-i]");if(!b)return;show(+b.getAttribute("data-i"));try{w.gtag&&gtag("event","install_tab_"+b.getAttribute("data-i"))}catch(x){}});
+  show(dev);
+  var ft=main.querySelector(":scope>footer");if(ft)main.insertBefore(box,ft);else main.appendChild(box);
+}
 
 /* 어두운 배경(풀밭·남색 상자) 위 어두운 글자 → 흰색으로 (모든 페이지) */
 function lum(c){var m=c&&c.match(/[\d.]+/g);if(!m)return 1;var a=m.length>3?+m[3]:1;if(a<.5)return -1;return(.2126*m[0]+.7152*m[1]+.0722*m[2])/255}
