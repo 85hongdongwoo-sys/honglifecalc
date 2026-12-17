@@ -6,6 +6,7 @@
 5) 한국에서만 쓰는 영어 계산기(삼성·SK하이닉스 성과급, 쿠팡·네이버 멤버십, 원화 AI 요금 등 KR_ONLY)는 다른 나라 메인 목록에서 뺀다
 6) 영어가 아닌 나라 메인: 분야마다 붙은 영어 계산기 목록(수십~수백 개 링크)을 '(Englisch) · N →' 링크 한 줄(/en/)로 줄인다
    (그 나라 말 메인에 영어 링크 약 2,500개가 있어 '링크 모음'처럼 보이던 문제, 2026-12-18)
+8) 지난 행사 배너 교체: 미국 메인 첫 배너 'Black Friday' → 세금 환급 예상(2027년 신고 시즌)
 7) 분야 타일 숫자(예: '23 · +19 (Englisch)')는 그 나라 말 계산기 수만 남기고, 실제 목록 개수로 다시 센다
 Usage: python3 build/patch_hub_unify.py _site"""
 import os, re, sys
@@ -57,6 +58,9 @@ def recount(h):
     return cnt
 
 
+BANNER = {'us': ('/us/black-friday-discount-calculator.html', '/us/tax-refund/', 'ic-tools.svg', 'ic-tax.svg',
+                  'Black Friday Discount &amp; Sales Tax Calculator', 'Tax Refund Estimator 2026 (filed in 2027)',
+                  'Updated for 2026 — get the answer in seconds.', 'How big will your refund be? Answer in seconds.')}
 st = {'kr': 0, 'en': 0}
 n = 0
 for cc in HUBS:
@@ -74,6 +78,13 @@ for cc in HUBS:
             h = h[:j] + 'ic-globe.svg' + h[j + len('ic-qa.svg'):]
     for a, b in FIX:
         h = h.replace('<p class="hlu-sub">' + a, '<p class="hlu-sub">' + b)
+    if cc in BANNER:
+        oh, nh, oi, ni, ot, nt, od, nd = BANNER[cc]
+        a = h.find('<a class="hlh-fortune" href="%s">' % oh)
+        if a >= 0:
+            e = h.find('</a>', a)
+            seg = h[a:e].replace(oh, nh).replace(oi, ni).replace(ot, nt).replace(od, nd)
+            h = h[:a] + seg + h[e:]
     if cc != 'en':
         h, k = KR_RE.subn('', h); st['kr'] += k
         if 'hlu-chips en' in h:

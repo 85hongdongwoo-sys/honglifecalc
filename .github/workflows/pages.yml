@@ -153,6 +153,9 @@ jobs:
       - name: Top bar (favorites, app install) + readable text on dark backgrounds — all languages
         continue-on-error: true
         run: python3 build/patch_topbar.py _site
+      - name: 나라 안내 띠의 나라 이름을 방문자 언어로 (In South Korea? …)
+        continue-on-error: true
+        run: python3 build/patch_cty_popup.py _site
       - name: Trust theme for non-Korean pages (light, no grass/mascot) + English publisher name
         continue-on-error: true
         run: python3 build/patch_pro.py _site
