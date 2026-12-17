@@ -73,3 +73,18 @@ Never: invent numbers, copy text from other sites, add third-party logos, touch 
   - Few bold words (only the key number in a paragraph), no emoji, no hype words ("ultimate", "comprehensive", "seamless", "crucial", "delve").
   - Pages in different languages must not be word-for-word translations of each other; write each for its country.
   - Read the finished text once aloud in your head: if a sentence sounds like a brochure or a chatbot, rewrite it.
+
+## Search words and review (user instruction, 2026-12-18) — applies to every enriched or new page
+- **Use the words people in that country actually search.** Before writing, collect the page's real related searches and
+  questions: run the "사람들이 묻는 질문 모으기" workflow (`.github/workflows/questions.yml`, inputs `seeds` = a file of
+  `path|topic` lines, `branch` = result branch) — it returns Google autocomplete (related searches + question forms) for that
+  country and language in `q.json` on the result branch. Also use Search Console queries for the page when available.
+  Title leads with the main local query; headings, table rows and FAQ mirror the common query clusters (state/city variants,
+  year variants, "how many X in 1 Y", "today", local spellings and synonyms) and answer each with a number. Use each phrase
+  naturally, mostly once — no stuffing. List the clusters covered in the report.
+- **New pages**: at least 3,000 characters of article text for CJK/Arabic-script pages and 6,000 for Latin-script pages,
+  detailed and specific.
+- **Independent review is mandatory.** After the pages are built, run a separate review agent that did not write them:
+  it re-checks key facts on official sources, tests each calculator with its own independent calculation and edge cases,
+  checks rendering at 1280/390, reads the text as a native editor, and checks title/description/JSON-LD. Fix every
+  "must fix" item before committing, and mention the review result in the report.

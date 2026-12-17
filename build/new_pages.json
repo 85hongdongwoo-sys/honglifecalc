@@ -236,5 +236,29 @@
 "/en/zodiac/1956-chinese-zodiac.html"
 ],
 "callout": "<b>Chinese Zodiac Calculator</b> — enter your birth year for your animal, element, stem-branch year, age &amp; compatibility →"
+},
+{
+"url": "/in/land-area-converter.html",
+"hub": "/in/index.html",
+"after": "/in/unit-price-calculator.html",
+"label": "Land Area Converter (bigha, cent, guntha)"
+},
+{
+"url": "/jp/wareki-seireki.html",
+"hub": "/jp/index.html",
+"after": "/jp/age-calculator.html",
+"label": "和暦・西暦 変換と年齢早見表"
+},
+{
+"url": "/ar/hijri-converter.html",
+"hub": "/ar/index.html",
+"after": "/ar/age-calculator.html",
+"label": "تحويل التاريخ هجري ⇄ ميلادي"
+},
+{
+"url": "/vn/doi-ngay-am-duong.html",
+"hub": "/vn/index.html",
+"after": "/vn/tinh-so-ngay-giua-hai-ngay.html",
+"label": "Đổi ngày âm dương – Lịch âm hôm nay"
 }
 ]
