@@ -260,5 +260,29 @@
 "hub": "/vn/index.html",
 "after": "/vn/tinh-so-ngay-giua-hai-ngay.html",
 "label": "Đổi ngày âm dương – Lịch âm hôm nay"
+},
+{
+"url": "/br/gerador-qr-code-pix.html",
+"hub": "/br/index.html",
+"after": "/br/cronometro-online.html",
+"label": "Gerador de QR Code Pix"
+},
+{
+"url": "/in/upi-qr-code-generator.html",
+"hub": "/in/index.html",
+"after": "/in/gst-calculator.html",
+"label": "UPI QR Code Generator"
+},
+{
+"url": "/id/pas-foto.html",
+"hub": "/id/index.html",
+"after": "/id/kalkulator-biaya-listrik.html",
+"label": "Pas Foto Online (2x3, 3x4, 4x6)"
+},
+{
+"url": "/jp/shomei-shashin.html",
+"hub": "/jp/index.html",
+"after": "/jp/denkidai-keisan.html",
+"label": "証明写真 作成（サイズ・コンビニ印刷）"
 }
 ]

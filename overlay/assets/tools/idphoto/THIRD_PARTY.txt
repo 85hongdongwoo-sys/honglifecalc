@@ -1,0 +1,13 @@
+Third-party code in /assets/tools/idphoto/
+
+@mediapipe/selfie_segmentation 0.1.1675465747
+  Licence: Apache License 2.0 (package.json "license": "Apache-2.0"; full text in
+  mediapipe-selfie-0.1.1675465747/LICENSE, copied from https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE)
+  Source: https://www.npmjs.com/package/@mediapipe/selfie_segmentation (npm pack, files unmodified)
+  Files: selfie_segmentation.js, selfie_segmentation_solution_simd_wasm_bin.{js,wasm,data},
+         selfie_segmentation.binarypb, selfie_segmentation.tflite, selfie_segmentation_landscape.tflite, package.json
+  Loaded only when the visitor presses the background-colour button (about 6.3 MB, once).
+  Only the SIMD build is included (Chrome 91+, Edge, Firefox 89+, Safari 16.4+).
+
+idphoto.js — Hong Life (same owner as the Korean tool site; crop/layout logic from its id-photo page,
+background refinement (guided filter, He et al. ECCV 2010) from its id-photo-bg page).
