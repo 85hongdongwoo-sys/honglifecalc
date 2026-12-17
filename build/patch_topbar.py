@@ -44,9 +44,9 @@ CSS = (MARK + '\n'
        '.hl-tb-tip{position:fixed;z-index:2147483001;left:50%;bottom:24px;transform:translateX(-50%);width:min(420px,calc(100vw - 24px));background:#2B2A22;color:#fff;'
        'border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.55;box-shadow:0 10px 28px rgba(0,0,0,.25)}'
        '.brandbar .in .langs.hl-langs-moved{display:none!important}'
-       '.hl-tb .hl-tb-cty .hl-tb-dn{width:13px;height:13px;margin-left:-2px}'
+       '.hl-flag{width:20px;height:15px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);object-fit:cover;vertical-align:-2px}.hl-flag-g{box-shadow:none;font-size:14px;line-height:15px;text-align:center}.hl-cty .hl-cty-g a{display:inline-flex;align-items:center;gap:6px}.hl-tb .hl-tb-cty .hl-tb-dn{width:13px;height:13px;margin-left:-2px}'
        '.hl-cty .hl-cty-g{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.hl-cty .hl-cty-g a{padding:7px 11px;border-radius:999px;background:#FFFDF6;box-shadow:0 0 0 1px #F0E8D3;color:#2C3A4F;text-decoration:none;font-size:13.5px;line-height:1.2}'
-       '.hl-cty .hl-cty-g a.on{background:#2B2A22;color:#fff;box-shadow:none}.hl-cty .hl-cty-g a:hover{box-shadow:0 0 0 1px #C9A227}.hl-cty p.hl-cty-r{margin:8px 4px 6px;font-size:12.5px;font-weight:700;color:#6B6450}.hl-cty{width:min(400px,calc(100vw - 24px))}'
+       '.hl-cty .hl-cty-g a.on{background:#2B2A22;color:#fff;box-shadow:none}.hl-cty .hl-cty-g a:hover{box-shadow:0 0 0 1px #C9A227}.hl-cty p.hl-cty-r{margin:8px 4px 6px;font-size:12.5px;font-weight:700;color:#6B6450}.hl-cty{width:min(400px,calc(100vw - 24px))}@media(max-width:560px){html body .hl-fav.hl-cty{left:12px;right:12px;width:auto}}'
        'html body .hl-inst{box-sizing:border-box;margin:16px 0;padding:18px;border:1px solid #E5E7EB;border-radius:18px;background:#fff;color:#1F2937}.hl-inst h2{margin:0 0 6px;font-size:20px}.hl-inst .hl-inst-d{margin:0 0 12px;color:#4B5563;font-size:14.5px;line-height:1.6}'
        '.hl-inst .hl-inst-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.hl-inst .hl-inst-b button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border-radius:14px;border:1px solid #E5E7EB;background:#fff;color:#1F2937;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;min-width:0}'
        '.hl-inst .hl-inst-b button svg{width:26px;height:26px}.hl-inst .hl-inst-b button span{overflow-wrap:anywhere;text-align:center;line-height:1.3}.hl-inst .hl-inst-b button[aria-selected="true"]{border-color:#2B2A22;box-shadow:0 0 0 1px #2B2A22;background:#FFFDF6}'
@@ -125,12 +125,14 @@ var NN={ko:"한국",jp:"日本",zh:"中国",tw:"台灣",in:"India",hi:"भार
 var RG=[["ko","jp","zh","tw","in","hi","id","ph","vn","my","sg","au","nz"],["us","ca","mx","br","arg","co","cl"],["uk","ie","de","at","ch","fr","be","es","pt","it","nl","pl","se","no","dk","ru","tr"],["ar","ae","eg","ng","za","en"]];
 var CW={ko:["나라","나라별 계산기","이 계산기 다른 언어로",["아시아·오세아니아","아메리카","유럽","중동·아프리카·전 세계"]],en:["Country","Calculators by country","This calculator in other languages",["Asia & Oceania","Americas","Europe","Middle East, Africa & Global"]],ja:["国","国別の計算ツール","この計算ツールの他の言語"],zh:["国家","按国家选择计算器","此计算器的其他语言"],es:["País","Calculadoras por país","Esta calculadora en otros idiomas"],pt:["País","Calculadoras por país","Esta calculadora em outros idiomas"],fr:["Pays","Calculateurs par pays","Ce calculateur dans d’autres langues"],de:["Land","Rechner nach Land","Dieser Rechner in anderen Sprachen"],it:["Paese","Calcolatori per paese","Questo calcolatore in altre lingue"],nl:["Land","Rekenhulpen per land","Deze rekenhulp in andere talen"],pl:["Kraj","Kalkulatory według kraju","Ten kalkulator w innych językach"],ru:["Страна","Калькуляторы по странам","Этот калькулятор на других языках"],tr:["Ülke","Ülkeye göre hesaplayıcılar","Bu hesaplayıcı diğer dillerde"],id:["Negara","Kalkulator per negara","Kalkulator ini dalam bahasa lain"],ms:["Negara","Kalkulator mengikut negara","Kalkulator ini dalam bahasa lain"],vi:["Quốc gia","Máy tính theo quốc gia","Máy tính này bằng ngôn ngữ khác"],hi:["देश","देश के अनुसार कैलकुलेटर","यह कैलकुलेटर अन्य भाषाओं में"],ar:["الدولة","الحاسبات حسب الدولة","هذه الحاسبة بلغات أخرى"],sv:["Land","Kalkylatorer per land","Den här kalkylatorn på andra språk"],da:["Land","Beregnere efter land","Denne beregner på andre sprog"],no:["Land","Kalkulatorer etter land","Denne kalkulatoren på andre språk"]};
 CW.nb=CW.no;var C=CW[L2]||CW.en;if(ZT)C=["國家/地區","依國家選擇計算機","此計算機的其他語言"];
+var FL={ko:"kr",jp:"jp",zh:"cn",tw:"tw","in":"in",hi:"in",id:"id",ph:"ph",vn:"vn",my:"my",sg:"sg",au:"au",nz:"nz",us:"us",ca:"ca",mx:"mx",br:"br",arg:"ar",co:"co",cl:"cl",uk:"gb",ie:"ie",de:"de",at:"at",ch:"ch",fr:"fr",be:"be",es:"es",pt:"pt",it:"it",nl:"nl",pl:"pl",se:"se",no:"no",dk:"dk",ru:"ru",tr:"tr",ar:"sa",ae:"ae",eg:"eg",ng:"ng",za:"za"};
+function flag(c){return FL[c]?'<img class="hl-flag" src="/assets/flags/'+FL[c]+'.svg" width="20" height="15" alt="" loading="lazy" decoding="async">':'<span class="hl-flag hl-flag-g">🌐</span>'}
 var GV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg>';
 var nav=d.querySelector(".brandbar .in .langs");
 var seg=(path.split("/")[1]||"").toLowerCase(),cur=KN[seg]?seg:(L2==="ko"?"ko":"");
 var NM=L2==="ko"?KN:NN;
 var cty=d.createElement("button");cty.type="button";cty.className="hl-tb-cty";cty.setAttribute("aria-label",C[1]);cty.setAttribute("aria-haspopup","dialog");
-cty.innerHTML=GV+'<span class="hl-tb-t">'+esc(cur?NM[cur]:C[0])+'</span><svg class="hl-tb-dn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
+cty.innerHTML=(cur&&FL[cur]?flag(cur):GV)+'<span class="hl-tb-t">'+esc(cur?NM[cur]:C[0])+'</span><svg class="hl-tb-dn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
 bar.insertBefore(cty,bar.firstChild);
 if(nav)nav.classList.add("hl-langs-moved");
 var cp=null;function cclose(){if(cp){cp.remove();cp=null;cty.setAttribute("aria-expanded","false")}}
@@ -140,7 +142,7 @@ cty.onclick=function(e){e.stopPropagation();close();if(cp){cclose();return}
     for(var i=0;i<ls2.length;i++){var a=ls2[i];h+='<a href="'+esc(a.getAttribute("href"))+'"'+(a.getAttribute("aria-current")?' class="on"':"")+'>'+esc(a.textContent.trim())+"</a>"}h+="</div>"}}
   h+="<h3>"+esc(C[1])+"</h3>";
   RG.forEach(function(g,k){if(C[3])h+='<p class="hl-cty-r">'+esc(C[3][k])+"</p>";h+='<div class="hl-cty-g">';
-    g.forEach(function(c){h+='<a href="/'+c+'/"'+(c===cur?' class="on" aria-current="true"':"")+' translate="no">'+esc(NM[c])+"</a>"});h+="</div>"});
+    g.forEach(function(c){h+='<a href="/'+c+'/"'+(c===cur?' class="on" aria-current="true"':"")+' translate="no">'+flag(c)+esc(NM[c])+"</a>"});h+="</div>"});
   cp=d.createElement("div");cp.className="hl-fav hl-cty";cp.setAttribute("role","dialog");cp.setAttribute("aria-label",C[1]);cp.innerHTML=h;
   d.body.appendChild(cp);cty.setAttribute("aria-expanded","true");cp.addEventListener("click",function(ev){ev.stopPropagation()});
   try{w.gtag&&gtag("event","country_menu")}catch(x){}};
