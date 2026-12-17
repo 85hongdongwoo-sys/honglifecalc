@@ -31,6 +31,8 @@ jobs:
         run: python3 build/patch_resale_monthly.py _site
       - name: 대만 勞退 등급표 1~24등급 채우기
         run: python3 build/patch_tw_pg.py _site
+      - name: 호주 au.js 메디케어 추가부담금 기준 문구 수정 (~$101k → $105,000, 2026-27)
+        run: python3 build/patch_au_mls.py _site
       - name: 스웨덴 부가세 계산기 결과 줄 이름 오류("Bidrag + lån per studievecka" → "Pris inkl. moms") 고치기 (1페이지)
         run: python3 build/patch_se_moms_label.py _site
       - name: 노르웨이 월급 계산기 핀마르크(tiltakssonen) 2단계 세율·특별공제 고치기 (1페이지)

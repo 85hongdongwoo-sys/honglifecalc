@@ -3,6 +3,15 @@
 import json, math, os, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pagekit import B, E, build_page, faq_ld, app_ld, faq_html, register
+# 언어별 추가 본문(긴 설명·FAQ) — 지금은 zh 만 있음. 없으면 기존 페이지 그대로.
+EXTRA = {}
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import quake_extra_zh
+    EXTRA['zh'] = quake_extra_zh
+    from enrich_lib import TOP_CSS
+except Exception as e:
+    print('quake extra skipped:', e)
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else '_site'
 UA = {'User-Agent': 'Mozilla/5.0 (honglifecalc.com earthquake map)'}
@@ -146,9 +155,16 @@ def build(cc):
     rows = ''.join(f'<tr><td>{time.strftime("%m-%d %H:%M", time.gmtime(q[4] / 1000))}</td><td>{E(q[5])}{"<span class=qk-tsu>tsunami</span>" if q[6] else ""}</td>'
                    f'<td><b>{num(q[3], lang)}</b></td><td>{num(q[2], lang, 0)} km</td></tr>' for q in top)
     faq = [(F(a), F(b)) for a, b in t['faq']]
+    ex = EXTRA.get(lang)
+    if ex:
+        faq += ex.FAQ
     url = f'{B}/{cc}/{t["slug"]}'
+    top = ''
+    if ex:
+        top = ('<!--hl:deep--><div class="hl-by">' + ''.join(f'<span>{E(a)} <b>{E(b)}</b></span>' for a, b in ex.BY) + '</div>'
+               '<details class="card hl-toc" open><summary>本页内容</summary><ol>' + ''.join(f'<li><a href="#{i}">{E(n)}</a></li>' for i, n in ex.TOC) + '</ol></details>\n')
     body = (f'<header class="hero"><div class="in"><span class="year">USGS · live</span><h1>{t["h1"]}</h1><p>{E(t["sub"])}</p></div></header>\n<main class="wrap">\n'
-            '<section class="card"><div class="qk-tools">'
+            + top + '<section class="card"><div class="qk-tools">'
             f'<button type="button" id="qk-loc">{E(t["loc"])}</button><button type="button" id="qk-near" aria-pressed="false">{E(t["near"])}</button><span class="qk-sep"></span>'
             f'<button type="button" data-mag="2.5" aria-pressed="false">{E(t["m25"])}</button><button type="button" data-mag="4.5" aria-pressed="true">{E(t["m45"])}</button><button type="button" data-mag="significant" aria-pressed="false">{E(t["sig"])}</button><span class="qk-sep"></span>'
             f'<button type="button" data-per="day" aria-pressed="false">{E(t["d1"])}</button><button type="button" data-per="week" aria-pressed="true">{E(t["d7"])}</button><button type="button" data-per="month" aria-pressed="false">{E(t["d30"])}</button></div>'
@@ -159,11 +175,12 @@ def build(cc):
             '<ol class="qk-ol" id="qk-list"></ol></section>\n'
             f'<section class="card"><h2>{E(t["weekT"])}</h2><p>{E(cnt)}</p><div style="overflow-x:auto"><table class="qk-tbl"><thead><tr>' + ''.join(f'<th>{E(x)}</th>' for x in t['th']) + f'</tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="qk-note">{E(F(t["src"]))} <a href="{aurl}" target="_blank" rel="noopener">{E(agency)}</a></p></section>\n'
-            + faq_html(faq) + '\n</main>')
+            + (('<article class="card help">' + ex.ART + '<h2 id="faq" style="margin-top:22px">常见问题</h2>'
+                + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq) + '</article>') if ex else faq_html(faq)) + '\n</main>')
     cfg = {'cc': cc, 'center': center, 'zoom': zoom, 'lang': lang, 't': {k: t[k] for k in ('away', 'depth', 'tsu', 'felt', 'none', 'live')}, 'snap': [q for q in Q]}
     return build_page(SITE, cc, t['slug'], title, desc, body,
                       ld=[app_ld(title.split(' – ')[0], url, 'ReferenceApplication', {"dateModified": time.strftime('%Y-%m-%d')}), faq_ld(faq)],
-                      head_extra='<link rel="stylesheet" href="/assets/leaflet/leaflet.css">' + CSS,
+                      head_extra='<link rel="stylesheet" href="/assets/leaflet/leaflet.css">' + CSS + (TOP_CSS if ex else ''),
                       tail_extra=f'<script>window.QKCFG={json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))};</script><script src="/assets/leaflet/leaflet.js"></script><script src="/assets/quake.js" defer></script>',
                       marker='data-hl-quake')
 

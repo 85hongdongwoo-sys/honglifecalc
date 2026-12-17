@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2FHDE6TGQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N2FHDE6TGQ');</script>
+<!--hl:early--><script>!function(){if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("hl-embed");try{(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}catch(e){}}}()</script><!--/hl:early--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3029906673973335" crossorigin="anonymous"></script>
+
+<meta charset="utf-8"><!--hl:pre--><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><!--/hl:pre--><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="only light">
+<title>채점 계산기 · 문항 수·틀린 개수로 점수 바로 계산 | 등급·점수표</title>
+<meta name="description" content="문항 수와 틀린 개수만 넣으면 점수(백분율), 100점 환산, 등급이 바로 나오는 채점 계산기예요. 플러스·마이너스 버튼으로 쉽게, 틀린 개수별 점수표까지. 시험지 채점, 상대평가 등급 확인에 무료로 쓰세요.">
+<link rel="canonical" href="https://honglifecalc.com/ko/grade-calculator.html">
+<meta property="og:title" content="채점 계산기 · 점수·등급 바로 계산">
+<meta property="og:description" content="문항 수와 틀린 개수만 넣으면 점수·백분율·등급이 바로. 틀린 개수별 점수표까지.">
+<meta property="og:url" content="https://honglifecalc.com/ko/grade-calculator.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0e1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+:root{--bg:#060914;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.07);--line:rgba(255,255,255,.09);--ink:#F2F5FF;--muted:#8D96B5;--a1:#6EE7F9;--a2:#A78BFA;--hot:#FF5C7A;--ok:#34D399;--warn:#FBBF24;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.65 "Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;
+ background:radial-gradient(900px 520px at 12% -8%,rgba(110,231,249,.13),transparent 60%),radial-gradient(800px 520px at 100% 10%,rgba(167,139,250,.14),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(255,92,122,.06),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 30%,#000 0,transparent 75%)}
+a{color:var(--a1);text-decoration:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:18px 18px 0}
+.top a.home{color:#fff;font-weight:900;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.top a.home i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--a1),var(--a2));display:inline-block;box-shadow:0 0 18px rgba(110,231,249,.45)}
+.top nav a{color:var(--muted);font-size:13px;margin-left:16px;font-weight:500}.top nav a:hover{color:#fff}
+main{position:relative;max-width:980px;margin:0 auto;padding:26px 18px 40px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--a1);background:rgba(110,231,249,.08);border:1px solid rgba(110,231,249,.2);padding:5px 11px;border-radius:999px}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:14px 0 6px;letter-spacing:-.03em;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:0 0 22px;max-width:62ch}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 30px 60px -30px rgba(0,0,0,.6)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:620px){.grid2{grid-template-columns:1fr}}
+.field{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px}
+.field>label{display:block;font-size:13.5px;color:#C6CDE6;font-weight:700;margin-bottom:12px;letter-spacing:-.01em}
+.stepper{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.stepper button{width:54px;height:54px;flex:none;border-radius:16px;border:1px solid var(--line);background:var(--glass2);color:#fff;font-size:28px;font-weight:700;line-height:1;cursor:pointer;transition:.12s;display:flex;align-items:center;justify-content:center}
+.stepper button:hover{border-color:rgba(255,255,255,.26);background:rgba(255,255,255,.1)}
+.stepper button:active{transform:scale(.94)}
+.stepper input{width:100%;min-width:0;text-align:center;background:transparent;border:0;color:#fff;font:800 clamp(34px,9vw,52px)/1 var(--mono);letter-spacing:-.03em;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+.chip{font:600 12.5px "Noto Sans KR",sans-serif;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#C6CDE6;cursor:pointer;transition:.12s}
+.chip:hover{border-color:rgba(255,255,255,.26);color:#fff}
+.chip.on{border-color:transparent;background:linear-gradient(135deg,var(--a1),var(--a2));color:#071018;font-weight:700}
+.result{text-align:center;position:relative;overflow:hidden;padding:30px 16px 26px}
+.result::after{content:"";position:absolute;left:50%;top:44%;width:72%;height:64%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(167,139,250,.14),transparent);pointer-events:none}
+.pct{position:relative;z-index:1;font:800 clamp(60px,18vw,132px)/1 var(--mono);letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pct .u{font-size:.34em;color:var(--muted);-webkit-text-fill-color:var(--muted);margin-left:.08em}
+.statline{position:relative;z-index:1;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.stat{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:96px}
+.stat b{display:block;font:800 22px var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.gradeBadge{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 20px;border-radius:999px;font-weight:900;font-size:20px;letter-spacing:-.01em;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.gradeBadge .g{font:900 26px var(--mono)}
+.opts{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:4px}
+.optgrp{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.optgrp>span{font-size:12.5px;color:var(--muted);margin-right:2px}
+.btn{font:700 14px "Noto Sans KR",sans-serif;padding:11px 18px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);color:var(--ink);cursor:pointer;transition:.15s}
+.btn:hover{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.1)}
+.btn.pri{border:0;color:#061018;background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 8px 24px -8px rgba(110,231,249,.6);font-weight:800}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.wide{width:100%;margin-top:14px}
+.setrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.setrow label{font-size:13px;color:#C6CDE6;display:flex;align-items:center;gap:8px}
+.setrow input[type=number]{width:80px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:10px;color:#fff;font:700 15px var(--mono);padding:8px 10px;text-align:center}
+h2{font-size:18px;margin:4px 0 14px;font-weight:800;letter-spacing:-.02em}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:9px 10px;text-align:center;border-bottom:1px solid var(--line);font-size:14px}
+.tbl th{color:var(--muted);font-weight:600;font-size:12.5px}
+.tbl td.w{font:700 15px var(--mono)}
+.tbl td.s{font:800 16px var(--mono);color:#fff}
+.tbl tr.hot td{background:rgba(167,139,250,.1)}
+.tblwrap{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:14px}
+.tblwrap::-webkit-scrollbar{width:8px}.tblwrap::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:8px}
+.gpill{display:inline-block;min-width:30px;padding:2px 8px;border-radius:7px;font:800 13px var(--mono)}
+article h3{font-size:15.5px;margin:20px 0 4px;color:#fff}article p,article li{color:#C6CDE6}
+article ul{padding-left:18px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#0e1426;border:1px solid var(--line);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{position:relative;max-width:980px;margin:0 auto;padding:18px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+footer a{color:var(--muted)}footer a:hover{color:#fff}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"채점 계산기","alternateName":"점수·등급 계산기","url":"https://honglifecalc.com/ko/grade-calculator.html","description":"문항 수와 틀린 개수로 점수(백분율), 100점 환산, 등급을 바로 계산하고 틀린 개수별 점수표를 보여 주는 무료 채점 계산기.","inLanguage":"ko","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"Hong Life (홍라이프)","url":"https://honglifecalc.com/ko/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"점수는 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"맞은 개수를 전체 문항 수로 나눈 백분율이 점수예요. 예를 들어 20문항 중 3개를 틀리면 17/20 = 85점입니다. 만점 점수를 바꾸면 그 기준으로 환산한 점수도 함께 보여 줘요."}},{"@type":"Question","name":"문항마다 배점이 다르면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"이 계산기는 모든 문항의 배점이 같다고 보고 빠르게 채점해요. 배점이 제각각이라면 맞힌 문항의 배점을 더한 뒤, 만점 점수 칸에 시험 총점을 넣고 '맞은 개수' 대신 얻은 점수를 넣어 백분율을 확인하세요."}},{"@type":"Question","name":"수·우·미·양·가 등급 기준은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"보통 90점 이상 수, 80점 이상 우, 70점 이상 미, 60점 이상 양, 그 미만 가로 나눠요. A~F 기준이나 등급 없음으로도 바꿀 수 있어요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홍라이프 계산기","item":"https://honglifecalc.com/ko/"},{"@type":"ListItem","position":2,"name":"채점 계산기","item":"https://honglifecalc.com/ko/grade-calculator.html"}]}</script>
+<!--hl:head-->
+<link rel="manifest" href="/ko/manifest.webmanifest">
+<script src="/ko/assets/app.js" defer></script>
+<!--/hl:head--><!--hl:brand--><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"><style>a.logo img.hl-mark{width:28px;height:28px;flex:none;display:inline-block;vertical-align:middle;border-radius:6.5px}</style><!--/hl:brand--><!--hl:alt--><link rel="alternate" hreflang="ko" href="https://honglifecalc.com/ko/grade-calculator.html"><link rel="alternate" hreflang="x-default" href="https://honglifecalc.com/ko/grade-calculator.html"><!--/hl:alt-->
+</head>
+<body>
+<header class="top"><a class="home" href="./"><i></i>홍라이프 계산기</a><nav><a href="#grader">채점</a><a href="#table">점수표</a><a href="#faq">도움말</a></nav></header>
+<main>
+<span class="eyebrow">● 채점기 · 빠른 점수</span>
+<h1>쉽고 빠른 <em>채점 계산기</em></h1>
+<p class="sub">전체 문항 수와 틀린 개수만 넣으면 점수·백분율·등급이 바로 나와요. 시험지 채점, 상대평가 등급 확인에 딱.</p>
+
+<section class="card" id="grader">
+  <div class="grid2">
+    <div class="field">
+      <label>전체 문항 수</label>
+      <div class="stepper">
+        <button type="button" data-step="total" data-d="-1" aria-label="문항 수 줄이기">−</button>
+        <input id="total" type="number" inputmode="numeric" min="1" max="1000" value="20">
+        <button type="button" data-step="total" data-d="1" aria-label="문항 수 늘리기">+</button>
+      </div>
+      <div class="quick" id="qTotal">
+        <button class="chip" data-total="10">10문항</button>
+        <button class="chip" data-total="20">20문항</button>
+        <button class="chip" data-total="25">25문항</button>
+        <button class="chip" data-total="50">50문항</button>
+        <button class="chip" data-total="100">100문항</button>
+      </div>
+    </div>
+    <div class="field">
+      <label id="wrongLabel">틀린 개수</label>
+      <div class="stepper">
+        <button type="button" data-step="wrong" data-d="-1" aria-label="틀린 개수 줄이기">−</button>
+        <input id="wrong" type="number" inputmode="numeric" min="0" value="3">
+        <button type="button" data-step="wrong" data-d="1" aria-label="틀린 개수 늘리기">+</button>
+      </div>
+      <div class="quick">
+        <button class="chip on" data-mode="wrong">틀린 개수로</button>
+        <button class="chip" data-mode="correct">맞은 개수로</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="result">
+    <div class="pct"><span id="pct">85</span><span class="u">점</span></div>
+    <div class="statline">
+      <div class="stat"><b id="correct">17</b><span>맞은 개수</span></div>
+      <div class="stat"><b id="wrongShow">3</b><span>틀린 개수</span></div>
+      <div class="stat"><b id="scoreConv">85</b><span id="convLabel">환산 점수</span></div>
+    </div>
+    <div class="gradeBadge" id="gradeBadge" hidden><span>등급</span><span class="g" id="grade">수</span></div>
+  </div>
+
+  <div class="setrow">
+    <label>만점 점수 <input id="maxpts" type="number" min="1" value="100"></label>
+    <label>소수점 <input id="dec" type="number" min="0" max="2" value="0" style="width:60px"></label>
+    <div class="optgrp" style="margin-left:auto">
+      <span>등급</span>
+      <button class="chip on" data-scale="suu">수우미양가</button>
+      <button class="chip" data-scale="af">A~F</button>
+      <button class="chip" data-scale="none">없음</button>
+    </div>
+  </div>
+  <button class="btn pri wide" id="copy">결과 복사하기</button>
+</section>
+
+<section class="card" id="table">
+  <h2>틀린 개수별 점수표</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>틀린 개수</th><th>맞은 개수</th><th>점수</th><th>등급</th></tr></thead>
+      <tbody id="tblBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<article class="card">
+  <h2 id="faq">도움말 · 자주 묻는 질문</h2>
+  <h3>점수는 어떻게 나오나요?</h3>
+  <p>맞은 개수 ÷ 전체 문항 수 × 100이 점수(백분율)예요. 예를 들어 20문항 중 3개를 틀리면 17 ÷ 20 = <b>85점</b>입니다. ‘만점 점수’를 바꾸면 그 기준으로 환산한 점수도 함께 보여 줘요(예: 50점 만점이면 42.5점).</p>
+  <h3>문항마다 배점이 다르면?</h3>
+  <p>이 계산기는 모든 문항 배점이 같다고 보고 빠르게 채점해요. 배점이 제각각이면, 맞힌 문항의 배점을 더한 점수를 ‘맞은 개수’ 대신 넣고 ‘만점 점수’에 시험 총점을 넣어 백분율을 확인하세요.</p>
+  <h3>등급 기준</h3>
+  <ul>
+    <li><b>수·우·미·양·가</b> — 90 / 80 / 70 / 60점 기준</li>
+    <li><b>A~F</b> — 95 A+, 90 A, 85 B+, 80 B, 75 C+, 70 C, 65 D+, 60 D, 그 아래 F</li>
+    <li><b>없음</b> — 점수만 보고 싶을 때</li>
+  </ul>
+  <p>입력한 값은 기기 밖으로 전송되지 않고, 다음에 올 때 마지막 설정이 그대로 남아요.</p>
+</article>
+</main>
+<footer>© 홍라이프 계산기 · 채점 계산기 — 점수는 참고용이며, 공식 성적은 학교·기관 기준을 따르세요.</footer>
+<div class="toast" id="toast">복사됐어요</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var total=$('total'),wrong=$('wrong'),maxpts=$('maxpts'),dec=$('dec');
+  var mode='wrong',scale='suu';
+  var SUU=[[90,'수','#6EE7F9'],[80,'우','#A78BFA'],[70,'미','#34D399'],[60,'양','#FBBF24'],[0,'가','#FF5C7A']];
+  var AF=[[95,'A+','#6EE7F9'],[90,'A','#7DD3FC'],[85,'B+','#A78BFA'],[80,'B','#C4B5FD'],[75,'C+','#34D399'],[70,'C','#6EE7A0'],[65,'D+','#FBBF24'],[60,'D','#FCD34D'],[0,'F','#FF5C7A']];
+
+  function LS(k,v){try{if(v===undefined)return localStorage.getItem('hl_grade_'+k);localStorage.setItem('hl_grade_'+k,v)}catch(e){return null}}
+  function rnd(x){var d=Math.max(0,Math.min(2,parseInt(dec.value)||0));return Number(x.toFixed(d)).toString()}
+  function gradeFor(pct){if(scale==='none')return null;var t=scale==='af'?AF:SUU;for(var i=0;i<t.length;i++){if(pct>=t[i][0])return{g:t[i][1],c:t[i][2]}}return null}
+
+  function calc(){
+    var t=Math.max(1,parseInt(total.value)||0);
+    var raw=parseInt(wrong.value); if(isNaN(raw))raw=0; raw=Math.max(0,Math.min(t,raw));
+    var wrongN = mode==='wrong'? raw : t-raw;
+    var correctN = t-wrongN;
+    var pct = correctN/t*100;
+    var mp = Math.max(1,parseFloat(maxpts.value)||100);
+    var conv = correctN/t*mp;
+    $('pct').textContent = rnd(pct);
+    $('correct').textContent = correctN;
+    $('wrongShow').textContent = wrongN;
+    $('scoreConv').textContent = rnd(conv);
+    $('convLabel').textContent = (mp===100?'100점 환산':mp+'점 만점');
+    var gb=$('gradeBadge'),gEl=$('grade'),g=gradeFor(pct);
+    if(g){gb.hidden=false;gEl.textContent=g.g;gEl.style.color=g.c;gb.style.borderColor=g.c+'66'}else{gb.hidden=true}
+    buildTable(t,mp,wrongN);
+    LS('total',t);LS('wrong',wrong.value);LS('mode',mode);LS('scale',scale);LS('max',mp);LS('dec',dec.value);
+  }
+
+  function buildTable(t,mp,hotWrong){
+    var tb=$('tblBody'),rows='';
+    for(var w=0;w<=t;w++){
+      var c=t-w,pct=c/t*100,g=gradeFor(pct);
+      var gp = g?'<span class="gpill" style="color:'+g.c+';background:'+g.c+'1f">'+g.g+'</span>':'—';
+      rows+='<tr'+(w===hotWrong?' class="hot"':'')+'><td class="w">'+w+'</td><td>'+c+'</td><td class="s">'+rnd(pct)+(mp!==100?' <span style="color:var(--muted);font-size:12px">('+rnd(c/t*mp)+')</span>':'')+'</td><td>'+gp+'</td></tr>';
+    }
+    tb.innerHTML=rows;
+    var hot=tb.querySelector('tr.hot'); if(hot)hot.scrollIntoView({block:'nearest'});
+  }
+
+  // steppers
+  document.querySelectorAll('[data-step]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=$(b.dataset.step),d=parseInt(b.dataset.d);
+      var v=(parseInt(el.value)||0)+d; if(v<0)v=0; el.value=v; calc();
+    });
+  });
+  [total,wrong,maxpts,dec].forEach(function(el){el.addEventListener('input',calc)});
+
+  // quick totals
+  $('qTotal').addEventListener('click',function(e){var b=e.target.closest('[data-total]');if(!b)return;total.value=b.dataset.total;calc()});
+  // mode chips
+  document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    mode=b.dataset.mode; $('wrongLabel').textContent = mode==='wrong'?'틀린 개수':'맞은 개수'; calc();
+  })});
+  // scale chips
+  document.querySelectorAll('[data-scale]').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('[data-scale]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    scale=b.dataset.scale; calc();
+  })});
+
+  // copy
+  $('copy').addEventListener('click',function(){
+    var g=$('gradeBadge').hidden?'':' · 등급 '+$('grade').textContent;
+    var txt='점수 '+$('pct').textContent+'점 ('+$('correct').textContent+'/'+ (parseInt(total.value)||0) +' 정답'+g+') — 홍라이프 채점 계산기';
+    function done(){var t=$('toast');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1400)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done)}else{try{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done()}catch(e){}}
+    try{gtag('event','grade_copy')}catch(e){}
+  });
+
+  // restore
+  (function(){
+    var t=LS('total'); if(t)total.value=t;
+    var w=LS('wrong'); if(w!==null)wrong.value=w;
+    var m=LS('mode'); if(m){mode=m;document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.toggle('on',x.dataset.mode===m)});$('wrongLabel').textContent=mode==='wrong'?'틀린 개수':'맞은 개수'}
+    var s=LS('scale'); if(s){scale=s;document.querySelectorAll('[data-scale]').forEach(function(x){x.classList.toggle('on',x.dataset.scale===s)})}
+    var mx=LS('max'); if(mx)maxpts.value=mx;
+    var d=LS('dec'); if(d!==null)dec.value=d;
+  })();
+  calc();
+})();
+</script>
+<script src="/ko/assets/share.js" defer></script>
+</body>
+</html>
