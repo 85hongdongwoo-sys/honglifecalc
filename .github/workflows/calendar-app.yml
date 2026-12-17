@@ -1,0 +1,98 @@
+name: 홍라이프 달력 설치 파일 만들기 (윈도우·맥·안드로이드)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '릴리스 이름 (예: calendar-v0.1.0)'
+        required: true
+        default: 'calendar-v0.1.0'
+permissions:
+  contents: write
+concurrency:
+  group: calendar-app
+  cancel-in-progress: false
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ''
+            rt: ''
+          - os: macos-latest
+            args: '--target universal-apple-darwin'
+            rt: 'aarch64-apple-darwin,x86_64-apple-darwin'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rt }}
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/calendar/src-tauri -> target
+      - run: npm ci
+        working-directory: app/calendar
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: app/calendar
+          tagName: ${{ github.event.inputs.tag }}
+          releaseName: '홍라이프 달력 ${{ github.event.inputs.tag }}'
+          releaseBody: '홍라이프 달력 설치 파일 (윈도우 .exe/.msi, 맥 .dmg, 안드로이드 .apk). 일정·노트·D-day·알림·나라별 공휴일(한국·미국). 자료는 이 기기에만 저장돼요.'
+          releaseDraft: false
+          prerelease: false
+          args: ${{ matrix.args }}
+
+  android:
+    needs: desktop
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,i686-linux-android,x86_64-linux-android
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/calendar/src-tauri -> target
+      - name: Build APK
+        working-directory: app/calendar
+        run: |
+          export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          npm ci
+          npx tauri android init --ci
+          npx tauri android build --apk --ci
+      - name: Sign APK
+        working-directory: app/calendar
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          APK=$(find src-tauri/gen/android -name "*release*unsigned*.apk" | head -1)
+          [ -z "$APK" ] && APK=$(find src-tauri/gen/android -name "*.apk" | head -1)
+          echo "apk: $APK"
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          if [ -n "$KS_B64" ]; then echo "$KS_B64" | base64 -d > ks.jks; PASS="$KS_PASS"; NOTE=stable
+          else PASS=$(openssl rand -hex 16); keytool -genkeypair -keystore ks.jks -storepass "$PASS" -keypass "$PASS" -alias honglife -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Hong Life, O=Hong Life, C=KR"; NOTE=test; fi
+          "$BT/zipalign" -f -p 4 "$APK" aligned.apk
+          "$BT/apksigner" sign --ks ks.jks --ks-pass "pass:$PASS" --key-pass "pass:$PASS" --out HongLifeCalendar-android.apk aligned.apk
+          "$BT/apksigner" verify HongLifeCalendar-android.apk
+          rm -f ks.jks
+          echo "signing key: $NOTE"
+      - name: Upload APK to release
+        working-directory: app/calendar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${{ github.event.inputs.tag }}" HongLifeCalendar-android.apk --clobber

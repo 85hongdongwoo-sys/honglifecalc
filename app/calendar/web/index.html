@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>홍라이프 달력</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand"><img src="img/pet-retr.svg" alt="" class="brand-dog" width="36" height="41"><b data-t="appName">홍라이프 달력</b></div>
+    <div class="nav">
+      <button type="button" class="ib" id="prev" aria-label="이전 달" data-ta="prev"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <h1 id="title" aria-live="polite"></h1>
+      <button type="button" class="ib" id="next" aria-label="다음 달" data-ta="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="pill" id="today" data-t="today">오늘</button>
+    </div>
+    <div class="tools">
+      <div class="seg" role="tablist">
+        <button type="button" role="tab" id="vMonth" aria-selected="true" data-t="month">월</button>
+        <button type="button" role="tab" id="vList" aria-selected="false" data-t="list">목록</button>
+      </div>
+      <button type="button" class="ib" id="searchBtn" aria-label="찾기" data-ta="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      <button type="button" class="ib" id="setBtn" aria-label="설정" data-ta="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.6M12 18.6v2.6M4.2 6.2l1.9 1.9M17.9 15.9l1.9 1.9M2.8 12h2.6M18.6 12h2.6M4.2 17.8l1.9-1.9M17.9 8.1l1.9-1.9"/></svg></button>
+      <button type="button" class="add" id="addBtn"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span data-t="addEvent">일정 추가</span></button>
+    </div>
+  </header>
+  <div class="ddays" id="ddays" hidden></div>
+  <div class="search" id="searchBar" hidden><input id="q" type="search" autocomplete="off" data-tp="searchPh" placeholder="일정·노트 찾기"><div id="qres" class="qres"></div></div>
+  <main class="main">
+    <section class="cal" id="calWrap">
+      <div class="wk" id="wk"></div>
+      <div class="grid" id="grid"></div>
+      <div class="agenda" id="agenda" hidden></div>
+    </section>
+    <aside class="day" id="day" aria-live="polite">
+      <div class="day-h"><div><h2 id="dTitle"></h2><p id="dSub" class="sub"></p></div><button type="button" class="ib close" id="dClose" aria-label="닫기" data-ta="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <ul class="evs" id="dList"></ul>
+      <button type="button" class="add wide" id="dAdd"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span data-t="addOnDay">이 날 일정 추가</span></button>
+      <label class="note-l"><span data-t="note">노트</span><span class="saved" id="nSaved" data-t="saved" hidden>저장됨</span></label>
+      <textarea id="note" rows="6" data-tp="notePh" placeholder="이 날의 메모를 자유롭게 적어요. 자동으로 저장돼요."></textarea>
+      <img src="img/pet-siam.svg" alt="" class="day-pet" width="90" height="80">
+    </aside>
+  </main>
+  <footer class="grass" aria-hidden="true"><img src="img/grass-pets.svg" alt=""></footer>
+</div>
+
+<dialog id="ed" class="sheet">
+  <form id="edForm" method="dialog">
+    <h3 id="edTitle" data-t="newEvent">새 일정</h3>
+    <label class="f"><span data-t="fTitle">제목</span><input id="fT" required maxlength="80" autocomplete="off"></label>
+    <div class="row2">
+      <label class="f"><span data-t="fStart">시작 날짜</span><input id="fD" type="date" required></label>
+      <label class="f"><span data-t="fEnd">끝 날짜</span><input id="fE" type="date"></label>
+    </div>
+    <label class="chk"><input type="checkbox" id="fAll" checked><span data-t="allDay">하루 종일</span></label>
+    <div class="row2" id="timeRow" hidden>
+      <label class="f"><span data-t="fFrom">시작 시간</span><input id="fS" type="time" value="09:00"></label>
+      <label class="f"><span data-t="fTo">끝 시간</span><input id="fU" type="time" value="10:00"></label>
+    </div>
+    <div class="row2">
+      <label class="f"><span data-t="repeat">반복</span><select id="fR"><option value="" data-t="rNone">없음</option><option value="d" data-t="rD">매일</option><option value="w" data-t="rW">매주</option><option value="m" data-t="rM">매월</option><option value="y" data-t="rY">매년</option></select></label>
+      <label class="f"><span data-t="alarm">알림</span><select id="fA"><option value="" data-t="aNone">없음</option><option value="0" data-t="a0">정시</option><option value="10" data-t="a10">10분 전</option><option value="60" data-t="a60">1시간 전</option><option value="1440" data-t="a1440">하루 전</option></select></label>
+    </div>
+    <div class="f"><span data-t="color">색</span><div class="sw" id="fC"></div></div>
+    <label class="chk"><input type="checkbox" id="fDd"><span data-t="ddayPin">위쪽에 D-day로 보이기</span></label>
+    <label class="f"><span data-t="memo">메모</span><textarea id="fM" rows="3" maxlength="2000"></textarea></label>
+    <div class="btns"><button type="button" class="ghost danger" id="edDel" data-t="del" hidden>지우기</button><span class="sp"></span><button type="button" class="ghost" id="edCancel" data-t="cancel">취소</button><button type="submit" class="add" data-t="save">저장</button></div>
+  </form>
+</dialog>
+
+<dialog id="st" class="sheet">
+  <form method="dialog">
+    <h3 data-t="settings">설정</h3>
+    <label class="f"><span data-t="country">나라 (공휴일)</span><select id="sC"></select></label>
+    <p class="hint" id="sCHint"></p>
+    <label class="f"><span data-t="lang">언어</span><select id="sL"><option value="auto" data-t="auto">자동</option><option value="ko">한국어</option><option value="en">English</option></select></label>
+    <label class="f"><span data-t="weekStart">한 주 시작</span><select id="sW"><option value="0" data-t="sun">일요일</option><option value="1" data-t="mon">월요일</option></select></label>
+    <div class="f"><span data-t="backup">백업</span>
+      <div class="btns wrap"><button type="button" class="ghost" id="exJson" data-t="exJson">백업 파일 저장</button><button type="button" class="ghost" id="exIcs" data-t="exIcs">캘린더 파일(.ics) 저장</button><label class="ghost file"><span data-t="imp">불러오기</span><input type="file" id="imp" accept=".json,.ics,application/json,text/calendar"></label></div>
+    </div>
+    <p class="hint" data-t="privacy">일정과 노트는 이 기기에만 저장되고 어디로도 보내지 않아요.</p>
+    <div class="btns"><span class="sp"></span><button type="submit" class="add" data-t="done">완료</button></div>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="data/holidays.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
