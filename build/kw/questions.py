@@ -11,7 +11,9 @@ GL = {'us': ('en', 'us'), 'en': ('en', 'us'), 'uk': ('en', 'gb'), 'ca': ('en', '
       'de': ('de', 'de'), 'at': ('de', 'at'), 'ch': ('de', 'ch'), 'fr': ('fr', 'fr'), 'be': ('fr', 'be'), 'es': ('es', 'es'), 'mx': ('es', 'mx'), 'ar': ('es', 'ar'),
       'arg': ('es', 'ar'), 'co': ('es', 'co'), 'cl': ('es', 'cl'), 'it': ('it', 'it'), 'pt': ('pt', 'pt'), 'br': ('pt', 'br'), 'nl': ('nl', 'nl'), 'pl': ('pl', 'pl'),
       'jp': ('ja', 'jp'), 'tw': ('zh-TW', 'tw'), 'ru': ('ru', 'ru'), 'tr': ('tr', 'tr'), 'se': ('sv', 'se'), 'no': ('no', 'no'), 'dk': ('da', 'dk'),
-      'id': ('id', 'id'), 'vn': ('vi', 'vn'), 'hi': ('hi', 'in'), 'ae': ('en', 'ae'), 'ko': ('ko', 'kr')}
+      'id': ('id', 'id'), 'vn': ('vi', 'vn'), 'hi': ('hi', 'in'), 'ae': ('en', 'ae'), 'ko': ('ko', 'kr'),
+      'zh': ('zh-CN', 'cn'), 'eg': ('ar', 'eg')}
+GL['ar'] = ('ar', 'sa')  # /ar/ 는 아랍어(사우디) 페이지 — 아르헨티나는 /arg/
 PRE = {
     'en': ['how much {t}', 'how is {t}', 'how to {t}', 'is {t}', 'do i {t}', 'do you {t}', 'can i {t}', 'what is {t}', 'why {t}', 'when {t}', 'does {t}', '{t} on', '{t} if', '{t} for'],
     'es': ['cuánto {t}', 'cuanto {t}', 'cómo {t}', 'como calcular {t}', 'qué es {t}', 'cuándo {t}', 'por qué {t}', '{t} si', '{t} de', '{t} para'],
@@ -32,6 +34,8 @@ PRE = {
     'da': ['hvor meget {t}', 'hvordan {t}', 'hvad er {t}', 'hvornår {t}'],
     'zh-TW': ['{t} 多少', '{t} 怎麼算', '{t} 是什麼'],
     'hi': ['{t} कितना', '{t} कैसे', '{t} क्या है'],
+    'zh-CN': ['{t} 多少', '{t} 怎么算', '{t} 是什么', '{t} 查询'],
+    'ar': ['كم {t}', 'كيف {t}', 'ما هو {t}', 'متى {t}'],
     'ko': ['{t} 얼마', '{t} 계산', '{t} 언제', '{t} 조건'],
 }
 
@@ -55,7 +59,7 @@ for line in open(seeds, encoding='utf-8'):
     hl, gl = GL.get(page.split('/')[1], ('en', 'us'))
     lang = hl if hl in PRE else hl.split('-')[0]
     qs = []
-    for p in PRE.get(lang, PRE['en']):
+    for p in ['{t}', '{t} '] + PRE.get(lang, PRE['en']):  # 주제어 자체 자동완성(연관 검색어) + 질문형
         for s in sugg(p.format(t=topic), hl, gl):
             s = ' '.join(s.split())
             if s not in qs:
