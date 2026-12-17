@@ -3,7 +3,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var KEY = 'hlcal.v1';
-  var COLORS = ['#4F46E5', '#E07A1F', '#9B4DCA', '#D9467A', '#6B7280', '#1F8AA8'];
+  var COLORS = ['#4F46E5', '#E07A1F', '#9B4DCA', '#D9467A', '#6B7280', '#B45309'];
   var COUNTRIES = [['KR', '대한민국', 'South Korea', 'ko'], ['US', '미국', 'United States', 'en']];
 
   var T = {
