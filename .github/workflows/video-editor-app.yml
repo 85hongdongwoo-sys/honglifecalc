@@ -43,7 +43,7 @@ jobs:
             rm -rf ff-src && mkdir ff-src && tar xJf ff.txz -C ff-src --strip-components=1
             (cd ff-src && ./configure --prefix=$P --arch=$A --target-os=darwin --enable-cross-compile \
                 --cc="clang -arch $A" --extra-cflags="-arch $A -mmacosx-version-min=11.0 -I$P/include" \
-                --extra-ldflags="-arch $A -mmacosx-version-min=11.0 -L$P/lib" \
+                --extra-ldflags="-arch $A -mmacosx-version-min=11.0 -L$P/lib" --extra-libs="-liconv" \
                 --disable-autodetect --enable-videotoolbox --enable-audiotoolbox --enable-zlib --enable-bzlib --enable-iconv \
                 --enable-libmp3lame --enable-static --disable-shared --disable-ffplay --disable-ffprobe --disable-doc \
                 --disable-network --disable-debug && make -j3 && cp ffmpeg $ROOT/ffmpeg-$A)
