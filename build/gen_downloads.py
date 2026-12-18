@@ -24,6 +24,15 @@ APPS = {
         ],
         'os': 'Windows 10, Windows 11, macOS', 'cat': 'MultimediaApplication',
     },
+    'video-editor': {
+        'tag': 'videoedit-v0.1.0', 'ver': '0.1.0', 'date': '2026-12-18', 'img': 've',
+        'files': [
+            ('win', 'Hong.Life.Video.Editor_0.1.0_x64-setup.exe', 45549119, 'cb8c8a1c2b20a03d1f680e05942b0af549c379fd0891c2eebd9e537b77d75267'),
+            ('winmsi', 'Hong.Life.Video.Editor_0.1.0_x64_en-US.msi', 60784640, '0cf868db9fd2b82c4d08dea8c7c6527e263f7a27a6cbc416038974f88b9c1e97'),
+            ('mac', 'Hong.Life.Video.Editor_0.1.0_universal.dmg', 25601990, 'ac16c7c8df93c027775dad2b3aef3ff26e230e865f37bcbe2abb8936992809df'),
+        ],
+        'os': 'Windows 10, Windows 11, macOS', 'cat': 'MultimediaApplication',
+    },
     'calendar': {
         'tag': 'calendar-v0.1.1', 'ver': '0.1.1', 'date': '2026-12-17', 'img': 'cal',
         'files': [
@@ -50,8 +59,8 @@ T = {
   'foot': '<div><a href="/ko/">홍라이프 계산기</a> · <a href="/ko/download/">무료 프로그램</a> · <a href="/ko/about.html">사이트 소개</a> · <a href="/ko/privacy.html">개인정보처리방침</a> · <a href="/ko/about.html#contact">문의</a></div>'
           '<div>설치 파일은 GitHub(코드 저장 서비스)의 홍라이프 저장소에서 바로 내려받아요.</div>',
   'index': {
-    'title': '무료 프로그램 다운로드 | 화면 녹화·달력, 윈도우·맥',
-    'desc': '홍라이프가 만든 무료 설치 프로그램이에요. 화면 녹화 프로그램과 달력 프로그램을 윈도우·맥(달력은 안드로이드도)용으로 받을 수 있어요. 광고·회원가입 없음.',
+    'title': '무료 프로그램 다운로드 | 화면 녹화·동영상 편집·달력',
+    'desc': '홍라이프가 만든 무료 설치 프로그램이에요. 화면 녹화, 동영상 편집, 달력 프로그램을 윈도우·맥(달력은 안드로이드도)용으로 받을 수 있어요. 광고·회원가입 없음.',
     'h1': '<b>무료 프로그램</b> 다운로드',
     'lead': '웹 계산기·도구 말고, 컴퓨터에 설치해서 쓰는 홍라이프 프로그램이에요. 모두 무료이고 광고와 회원가입이 없어요. 만든 자료는 인터넷으로 보내지 않고 내 기기에만 저장돼요.',
   },
@@ -95,6 +104,44 @@ T = {
       ('컴퓨터 소리(유튜브·게임 소리)도 녹음돼요?', '윈도우에서 ‘전체 화면’을 고르고 선택 창의 ‘시스템 오디오 공유’를 켜면 녹음돼요. 맥은 운영체제 제한으로 컴퓨터 소리가 녹음되지 않을 수 있어요.'),
       ('맥에서도 되나요?', '맥용(인텔·애플 칩 공용)도 있어요. 다만 지금 버전은 맥에서 충분히 시험하지 못했어요. 화면 선택 창이 뜨지 않으면 웹 화면 녹화를 써 주시고, 문의로 알려 주시면 고칠게요.'),
       ('바이러스 걱정은 없나요?', '설치 파일은 홍라이프 GitHub 저장소에서 자동으로 만들어져요. 다른 사이트에 올라온 파일은 받지 마시고, 받은 파일의 SHA-256 값이 이 페이지와 같은지 확인하면 더 안전해요.'),
+    ],
+  },
+  'video-editor': {
+    'name': '홍라이프 동영상 편집',
+    'title': '동영상 편집 프로그램 무료 다운로드, 자르기·합치기',
+    'desc': '윈도우·맥용 무료 동영상 편집 프로그램이에요. 자르기, 합치기, 용량 줄이기, 회전, 쇼츠 9:16 비율, MP3 추출, GIF 만들기를 워터마크 없이 할 수 있어요.',
+    'h1': '<b>동영상 편집 프로그램</b> 무료 다운로드 (윈도우·맥)',
+    'lead': '자주 하는 동영상 작업을 한 프로그램에 모았어요. 영상은 인터넷으로 올리지 않고 내 컴퓨터에서 바로 처리해서, 큰 파일도 빠르고 워터마크도 없어요.',
+    'sum': ['<b>자르기</b>: 막대의 손잡이를 끌어 구간 고르기, 화질 그대로 몇 초 만에', '<b>합치기</b>: 여러 영상을 순서대로 이어 붙이기', '<b>용량 줄이기</b>: 해상도·화질 또는 목표 용량(MB)으로', '<b>회전·뒤집기</b>, <b>화면 비율</b>(쇼츠·릴스 9:16, 1:1, 4:5, 16:9)', '<b>MP3·M4A 추출</b>, 소리 없애기, <b>MP4·MOV·GIF·MP3</b>로 바꾸기', '워터마크·시간 제한·회원가입 없음, 영상을 인터넷으로 보내지 않음'],
+    'body': '''
+<section class="card"><h2 id="s1">이렇게 생겼어요</h2>
+<figure><img src="/assets/dl/ve-ko-1.webp" width="816" height="517" loading="lazy" alt="홍라이프 동영상 편집 자르기 화면: 왼쪽 도구 목록, 가운데 영상 미리보기와 구간 손잡이가 있는 막대, 오른쪽 시작·끝 시간과 빠르게·정확하게 선택"><figcaption>자르기 · 막대의 파란 손잡이로 남길 구간을 골라요</figcaption></figure>
+<figure><img src="/assets/dl/ve-ko-2.webp" width="816" height="517" loading="lazy" alt="화면 비율 화면: 9:16 쇼츠·릴스, 1:1, 4:5, 16:9 중 고르기와 흐린 배경·검은 여백·꽉 채우기 선택"><figcaption>화면 비율 · 가로 영상을 쇼츠용 세로 영상으로</figcaption></figure>
+<figure><img src="/assets/dl/ve-ko-3.webp" width="816" height="517" loading="lazy" alt="용량 줄이기 화면: 해상도 480p, 화질 보통, 예상 크기, 저장 완료 후 열기와 폴더에서 보기 버튼"><figcaption>용량 줄이기 · 저장이 끝나면 바로 열거나 폴더에서 볼 수 있어요</figcaption></figure>
+</section>
+<section class="card"><h2 id="s2">쓰는 방법</h2>
+<ol class="steps">
+<li><b>동영상을 끌어다 놓거나 ‘파일 열기’</b>를 눌러요. MP4·MOV·MKV·AVI 등 대부분 열려요.</li>
+<li><b>왼쪽에서 할 일을 골라요.</b> 자르기·합치기·용량 줄이기·회전·화면 비율·소리·형식 바꾸기예요.</li>
+<li><b>오른쪽에서 설정하고 ‘저장하기’</b>를 눌러요. 진행률이 보이고 언제든 취소할 수 있어요.</li>
+<li><b>새 파일은 원본과 같은 폴더</b>에 ‘이름_cut.mp4’처럼 저장돼요. 원본은 바뀌지 않아요.</li>
+</ol>
+<p class="note">단축키: 스페이스바 재생·멈춤, ←/→ 한 프레임(Shift 누르면 5초), 자르기에서 I 시작·O 끝.</p>
+</section>
+<section class="card"><h2 id="s3">처음 실행할 때 경고가 뜨면</h2>
+<ul>
+<li><b>윈도우</b>: ‘Windows의 PC 보호’ 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러요.</li>
+<li><b>맥</b>: 앱을 ‘응용 프로그램’ 폴더로 옮긴 뒤 <b>오른쪽 클릭 → 열기 → 열기</b>를 눌러요.</li>
+<li>받은 파일이 맞는지 확인하려면 위 표의 SHA-256 값과 비교해 보세요.</li>
+</ul>
+<p class="note">홍라이프 프로그램은 아직 유료 코드 서명 인증서가 없어서 이런 확인이 한 번 떠요. 이 프로그램은 동영상 처리에 공개 소프트웨어 FFmpeg(LGPL 2.1)를 함께 담았어요. FFmpeg 소스는 ffmpeg.org에서 받을 수 있어요.</p>
+</section>''',
+    'faq': [
+      ('동영상 편집 프로그램 정말 무료예요?', '네. 가격·광고·회원가입이 없고 저장한 영상에 워터마크도 붙지 않아요.'),
+      ('화질 손실 없이 자를 수 있나요?', '자르기에서 ‘빠르게’를 고르면 다시 인코딩하지 않아 화질 그대로 몇 초 만에 잘라요. 다만 시작점이 가까운 키프레임으로 조금 앞당겨질 수 있어서, 프레임 단위로 정확히 자르려면 ‘정확하게’를 고르세요.'),
+      ('카톡으로 보낼 수 있게 용량을 줄이려면?', '‘용량 줄이기’에서 720p나 480p를 고르거나, 목표 용량에 원하는 MB를 적으면 그 크기에 맞춰 화질을 정해요.'),
+      ('가로 영상을 쇼츠·릴스용 세로로 바꿀 수 있나요?', '‘화면 비율’에서 9:16을 고르면 돼요. 남는 위아래는 흐린 배경, 검은 여백, 꽉 채우기(가장자리 잘림) 중에서 고를 수 있어요.'),
+      ('영상이 인터넷으로 올라가나요?', '아니요. 모든 처리는 내 컴퓨터 안에서 해요.'),
     ],
   },
   'calendar': {
@@ -142,7 +189,7 @@ T = {
           '<div>Installers download directly from the Hong Life repository on GitHub.</div>',
   'index': {
     'title': 'Free Programs for Windows, Mac & Android | Hong Life',
-    'desc': 'Free desktop programs from Hong Life: a screen recorder for Windows and Mac, and a calendar app for Windows, Mac and Android. No ads, no sign-up.',
+    'desc': 'Free programs from Hong Life: a screen recorder and video editor for Windows and Mac, plus a calendar for Windows, Mac and Android. No ads, no sign-up.',
     'h1': '<b>Free programs</b> to download',
     'lead': 'Besides our web calculators and tools, we make a few small programs you can install. They are free, with no ads and no sign-up, and your data stays on your own device.',
   },
@@ -186,6 +233,44 @@ T = {
       ('Can it record computer sound, like YouTube or games?', 'On Windows, choose Entire screen and turn on “Share system audio” in the picker. On a Mac, system sound may not be captured because of macOS limits.'),
       ('Does it work on Mac?', 'There is a Mac version for Intel and Apple silicon, but this first version hasn\'t been widely tested on Mac yet. If the screen picker doesn\'t appear, use the web recorder and let us know so we can fix it.'),
       ('Is it safe to install?', 'The installers are built automatically from the Hong Life repository on GitHub. Don\'t download them from other sites, and compare the SHA-256 checksum with this page if you want to be sure.'),
+    ],
+  },
+  'video-editor': {
+    'name': 'Hong Life Video Editor',
+    'title': 'Free Video Editor for Windows & Mac: Trim, Merge',
+    'desc': 'A free video editor for Windows and Mac. Trim, merge, compress, rotate, make 9:16 Shorts, extract MP3 and make GIFs, with no watermark and nothing uploaded.',
+    'h1': '<b>Free video editor</b> for Windows and Mac',
+    'lead': 'The video jobs people do most, in one small program. Everything runs on your own computer, so big files are fast, nothing is uploaded, and there is no watermark.',
+    'sum': ['<b>Trim</b>: drag handles on the timeline; lossless in seconds', '<b>Merge</b> several clips in order', '<b>Compress</b> by resolution and quality, or to a target size in MB', '<b>Rotate & flip</b>, <b>aspect ratio</b> (9:16 Shorts and Reels, 1:1, 4:5, 16:9)', '<b>Extract MP3 or M4A</b>, mute, convert to <b>MP4, MOV, GIF or MP3</b>', 'No watermark, no time limit, no sign-up, no uploading'],
+    'body': '''
+<section class="card"><h2 id="s1">What it looks like</h2>
+<figure><img src="/assets/dl/ve-en-1.webp" width="816" height="517" loading="lazy" alt="Hong Life Video Editor trim screen: tool list on the left, video preview with a timeline and range handles in the middle, start and end times with Fast or Exact on the right"><figcaption>Trim: drag the blue handles to choose the part to keep</figcaption></figure>
+<figure><img src="/assets/dl/ve-en-2.webp" width="816" height="517" loading="lazy" alt="Aspect ratio screen with 9:16 Shorts and Reels, 1:1, 4:5 and 16:9 options, and blurred video, black bars or fill frame for the extra space"><figcaption>Aspect ratio: turn a wide video into a vertical Short</figcaption></figure>
+<figure><img src="/assets/dl/ve-en-3.webp" width="816" height="517" loading="lazy" alt="Compress screen with 480p resolution, Normal quality, estimated size, and a saved file card with Open and Show in folder buttons"><figcaption>Compress: open the result or show it in its folder when it's done</figcaption></figure>
+</section>
+<section class="card"><h2 id="s2">How to use it</h2>
+<ol class="steps">
+<li><b>Drop a video on the window or click Open file.</b> MP4, MOV, MKV, AVI and most other formats open.</li>
+<li><b>Pick a tool on the left:</b> trim, merge, compress, rotate, aspect ratio, audio or convert.</li>
+<li><b>Choose your settings on the right and click Save.</b> You can watch the progress and cancel any time.</li>
+<li><b>The new file is saved next to the original</b> with a name like “name_cut.mp4”. Your original is never changed.</li>
+</ol>
+<p class="note">Shortcuts: Space to play or pause, ←/→ to step one frame (hold Shift for 5 seconds), and I / O to set the trim start and end.</p>
+</section>
+<section class="card"><h2 id="s3">If you see a warning the first time</h2>
+<ul>
+<li><b>Windows</b>: if “Windows protected your PC” appears, click <b>More info → Run anyway</b>.</li>
+<li><b>Mac</b>: drag the app to Applications, then <b>right-click → Open → Open</b>.</li>
+<li>To check your download, compare its SHA-256 checksum with the table above.</li>
+</ul>
+<p class="note">Our programs don't have a paid code-signing certificate yet, which is why this check appears once. This program includes the open-source FFmpeg (LGPL 2.1) for video processing. FFmpeg source code is available at ffmpeg.org.</p>
+</section>''',
+    'faq': [
+      ('Is this video editor really free?', 'Yes. No price, no ads, no sign-up, and no watermark on your videos.'),
+      ('Can I trim without losing quality?', 'Choose Fast in Trim. It cuts without re-encoding, so quality stays the same and it takes seconds. The start may move slightly earlier to the nearest keyframe; choose Exact for frame-accurate cuts.'),
+      ('How do I make a video small enough to email or text?', 'In Compress, pick 720p or 480p, or type a target size in MB and the program sets the quality to fit.'),
+      ('Can I turn a wide video into a vertical Short or Reel?', 'Yes. Choose 9:16 in Aspect ratio, then fill the extra space with a blurred copy of the video, black bars, or fill the frame by cropping the edges.'),
+      ('Are my videos uploaded anywhere?', 'No. Everything is processed on your own computer.'),
     ],
   },
   'calendar': {
@@ -238,6 +323,7 @@ CSS = ('<style id="dl-css">'
 
 ICON = {
     'screen-recorder': '<span class="ic" style="background:#1D2230" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/><circle cx="12" cy="10" r="2.6" fill="#E5484D" stroke="none"/></svg></span>',
+    'video-editor': '<span class="ic" style="background:#1D2230" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8v4.5l3.8-2.2z" fill="#8F88FF" stroke="none"/><path d="M4 20h16"/><path d="M8 18.5v3M16 18.5v3" stroke="#8F88FF"/></svg></span>',
     'calendar': '<span class="ic" style="background:#F4EEDF" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A6414" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>',
 }
 
@@ -265,10 +351,10 @@ def page(lang, slug, title, desc, h1, lead, crumbs, body, ld, tpl_head):
     lds = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     h = h.replace('<link rel="canonical"', alt + '<link rel="canonical"', 1) + lds + CSS + '</head>'
     brand = (f'<div class="brandbar"><div class="in"><a class="logo" href="{t["home"]}"><img class="hl-mark" src="/assets/brand/symbol-small.svg" width="28" height="28" alt="">{esc(t["site"])}</a>'
-             f'<span class="meta"><a href="/{lang}/download/">{esc(t["hub"])}</a><a href="{opath}" hreflang="{other}">{"English" if lang == "ko" else "한국어"}</a></span></div></div>')
+             '</div></div>')
     cr = '<nav class="crumb" aria-label="Breadcrumb">' + ' › '.join(f'<a href="{u}">{esc(n)}</a>' if u else f'<span>{esc(n)}</span>' for n, u in crumbs) + '</nav>'
     out = (h + '<body>' + brand + '<div class="wrap">' + cr
-           + f'<header class="top"><p class="kicker">{esc(t["hub"])} · {esc(t["site"])}</p><h1>{h1}</h1><p class="lead">{lead}</p></header>'
+           + f'<header class="top"><p class="kicker">{esc(t["hub"])} · {esc(t["site"])} · <a href="{opath}" hreflang="{other}" style="color:inherit">{"English" if lang == "ko" else "한국어"}</a></p><h1>{h1}</h1><p class="lead">{lead}</p></header>'
            + body + f'<footer class="site">{t["foot"]}</footer></div></body></html>')
     d = os.path.join(root, lang, 'download')
     os.makedirs(d, exist_ok=True)

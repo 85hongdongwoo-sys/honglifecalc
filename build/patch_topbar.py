@@ -167,7 +167,7 @@ var IW={ko:["앱으로 설치하고 바로 열기","홈 화면이나 바탕화�
   "Install now","You're already using the app."]};
 var I=IW[L2]||(function(){var e=IW.en.slice();e[0]=S[2];e[5]=[[S[5],""]];e[6]=[[S[6],""]];e[7]=[[S[6],""]];e[1]="";e[8]=S[2];e[9]=S[7];return e})();
 var main=d.querySelector("main.wrap")||d.querySelector("main")||d.querySelector(".wrap");
-if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")){
+if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")&&path.indexOf("/download/")<0){
   var ua2=navigator.userAgent||"",dev=/iPhone|iPad|iPod/.test(ua2)||(/Macintosh/.test(ua2)&&navigator.maxTouchPoints>1)?0:(/Android/.test(ua2)?1:2);
   var IC=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>',
    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 6.5h12M6 17.5h12"/></svg>',
@@ -188,7 +188,7 @@ if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")){
 
 /* 무료 설치 프로그램 안내 (2026-12-18): 한국어 → /ko/download/, 그 밖의 모든 언어 → 영어 공용 /en/download/ */
 var DLU=L2==="ko"?"/ko/download/":"/en/download/";
-var DLW=L2==="ko"?["윈도우·맥에 설치하는 무료 프로그램도 있어요: 화면 녹화·달력","무료 프로그램 받기","화면 녹화·달력 · 윈도우·맥·안드로이드 · 광고·회원가입 없음"]:["Prefer a real program? Free Windows & Mac apps: Screen Recorder, Calendar","Free programs to download","Screen Recorder, Calendar · Windows, Mac & Android · No ads, no sign-up"];
+var DLW=L2==="ko"?["윈도우·맥에 설치하는 무료 프로그램도 있어요: 화면 녹화·동영상 편집·달력","무료 프로그램 받기","화면 녹화·동영상 편집·달력 · 광고·회원가입 없음"]:["Prefer a real program? Free Windows & Mac apps: Screen Recorder, Video Editor, Calendar","Free programs to download","Screen Recorder, Video Editor, Calendar · No ads, no sign-up"];
 if(path.indexOf("/download/")<0){
   var ip=d.querySelector(".hl-inst .hl-inst-b");
   if(ip){var dl1=d.createElement("p");dl1.className="hl-inst-dl";dl1.innerHTML='<a href="'+DLU+'">'+esc(DLW[0])+' →</a>';ip.parentNode.appendChild(dl1)}
