@@ -188,7 +188,7 @@ if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")&&path.indexOf("/downl
 
 /* 무료 설치 프로그램 안내 (2026-12-18): 한국어 → /ko/download/, 그 밖의 모든 언어 → 영어 공용 /en/download/ */
 var DLU=L2==="ko"?"/ko/download/":"/en/download/";
-var DLW=L2==="ko"?["윈도우·맥에 설치하는 무료 프로그램도 있어요: 화면 녹화·동영상 편집·달력","무료 프로그램 받기","화면 녹화·동영상 편집·달력 · 광고·회원가입 없음"]:["Prefer a real program? Free Windows & Mac apps: Screen Recorder, Video Editor, Calendar","Free programs to download","Screen Recorder, Video Editor, Calendar · No ads, no sign-up"];
+var DLW=L2==="ko"?["윈도우·맥에 설치하는 무료 프로그램도 있어요: 화면 녹화·동영상 편집·녹음기·달력","무료 프로그램 받기","화면 녹화·동영상 편집·녹음기·달력 · 광고·회원가입 없음"]:["Prefer a real program? Free Windows & Mac apps: Screen Recorder, Video Editor, Voice Recorder, Calendar","Free programs to download","Screen Recorder, Video Editor, Voice Recorder, Calendar · No ads, no sign-up"];
 if(path.indexOf("/download/")<0){
   var ip=d.querySelector(".hl-inst .hl-inst-b");
   if(ip){var dl1=d.createElement("p");dl1.className="hl-inst-dl";dl1.innerHTML='<a href="'+DLU+'">'+esc(DLW[0])+' →</a>';ip.parentNode.appendChild(dl1)}

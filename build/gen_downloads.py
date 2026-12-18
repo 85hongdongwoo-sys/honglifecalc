@@ -33,6 +33,15 @@ APPS = {
         ],
         'os': 'Windows 10, Windows 11, macOS', 'cat': 'MultimediaApplication',
     },
+    'voice-recorder': {
+        'tag': 'voicerec-v0.1.0', 'ver': '0.1.0', 'date': '2026-12-18', 'img': 'vr',
+        'files': [
+            ('win', 'Hong.Life.Voice.Recorder_0.1.0_x64-setup.exe', 1241407, '5b6ac07f231edd4750b98c1d7ba2af87bd20195927ce520cce69274cc15e2992'),
+            ('winmsi', 'Hong.Life.Voice.Recorder_0.1.0_x64_en-US.msi', 1794048, '74f971d39d9c81d8c5836b5aa96171ccc1c7be87f46f653e4a3291a5c46574e5'),
+            ('mac', 'Hong.Life.Voice.Recorder_0.1.0_universal.dmg', 3660295, '2a3f954e9ac1badb9a1459a5fa60b42338f3b7346049d4e92046003cff726bd8'),
+        ],
+        'os': 'Windows 10, Windows 11, macOS', 'cat': 'MultimediaApplication',
+    },
     'calendar': {
         'tag': 'calendar-v0.1.1', 'ver': '0.1.1', 'date': '2026-12-17', 'img': 'cal',
         'files': [
@@ -59,8 +68,8 @@ T = {
   'foot': '<div><a href="/ko/">홍라이프 계산기</a> · <a href="/ko/download/">무료 프로그램</a> · <a href="/ko/about.html">사이트 소개</a> · <a href="/ko/privacy.html">개인정보처리방침</a> · <a href="/ko/about.html#contact">문의</a></div>'
           '<div>설치 파일은 GitHub(코드 저장 서비스)의 홍라이프 저장소에서 바로 내려받아요.</div>',
   'index': {
-    'title': '무료 프로그램 다운로드 | 화면 녹화·동영상 편집·달력',
-    'desc': '홍라이프가 만든 무료 설치 프로그램이에요. 화면 녹화, 동영상 편집, 달력 프로그램을 윈도우·맥(달력은 안드로이드도)용으로 받을 수 있어요. 광고·회원가입 없음.',
+    'title': '무료 프로그램 다운로드 | 녹음·화면 녹화·동영상 편집',
+    'desc': '홍라이프가 만든 무료 설치 프로그램이에요. 화면 녹화, 동영상 편집, 녹음, 달력 프로그램을 윈도우·맥(달력은 안드로이드도)용으로 받을 수 있어요. 광고·회원가입 없음.',
     'h1': '<b>무료 프로그램</b> 다운로드',
     'lead': '웹 계산기·도구 말고, 컴퓨터에 설치해서 쓰는 홍라이프 프로그램이에요. 모두 무료이고 광고와 회원가입이 없어요. 만든 자료는 인터넷으로 보내지 않고 내 기기에만 저장돼요.',
   },
@@ -144,6 +153,43 @@ T = {
       ('영상이 인터넷으로 올라가나요?', '아니요. 모든 처리는 내 컴퓨터 안에서 해요.'),
     ],
   },
+  'voice-recorder': {
+    'name': '홍라이프 녹음기',
+    'title': '녹음 프로그램 무료 다운로드, 마커·단축키까지',
+    'desc': '윈도우·맥용 무료 녹음 프로그램이에요. M4A·WAV로 녹음하고, 소리 모양을 보며 마커를 찍고, 창을 내려도 단축키로 녹음해요. 설치 파일 1.2MB.',
+    'h1': '<b>녹음 프로그램</b> 무료 다운로드 (윈도우·맥)',
+    'lead': '강의·회의·인터뷰·노래 연습을 녹음하는 무료 프로그램이에요. 녹음하는 동안 바로 파일에 저장돼서 몇 시간을 녹음해도 메모리 걱정이 없고, 녹음은 인터넷으로 보내지 않아요.',
+    'sum': ['<b>M4A</b>(작은 파일, 휴대폰에서도 재생)·<b>WAV</b>(무손실 원음) 녹음', '실시간 <b>소리 모양</b>과 음량 미터, 너무 큰 소리 경고', '중요한 순간에 <b>마커</b> 찍기 (시각 목록을 함께 저장)', '창을 내려도 쓰는 단축키 <b>Ctrl+Alt+R</b> 녹음·끝내기, <b>Ctrl+Alt+P</b> 일시정지, <b>Ctrl+Alt+M</b> 마커', '<b>잡음 줄이기</b>·메아리 줄이기·자동 음량, 마이크 고르기', '녹음 목록에서 바로 재생, 시간 제한·회원가입 없음'],
+    'body': '''
+<section class="card"><h2 id="s1">이렇게 생겼어요</h2>
+<figure><img src="/assets/dl/vr-ko-2.webp" width="560" height="900" loading="lazy" alt="홍라이프 녹음기 녹음 중 화면: 시간 00:08.2, 소리 모양 막대, 음량 미터, 마커·일시정지·끝내기 버튼, 마커 00:03과 00:05" style="max-width:360px"><figcaption>녹음 중 · 소리 모양을 보면서 마커를 찍어요 (빨간 줄이 마커)</figcaption></figure>
+<figure><img src="/assets/dl/vr-ko-3.webp" width="560" height="900" loading="lazy" alt="녹음 설정 화면: 마이크 선택, M4A·WAV 형식, 96k·128k·192k 음질, 모노·스테레오, 잡음 줄이기·메아리 줄이기·자동 음량 스위치" style="max-width:360px"><figcaption>녹음 설정 · 형식·음질·잡음 줄이기를 골라요</figcaption></figure>
+</section>
+<section class="card"><h2 id="s2">쓰는 방법</h2>
+<ol class="steps">
+<li><b>설치하고 실행한 뒤 빨간 버튼</b>을 눌러요. 처음에 마이크 사용을 허락해 주세요.</li>
+<li><b>중요한 부분에서 ‘마커’</b>를 눌러요. 나중에 그 시각으로 바로 찾아갈 수 있어요.</li>
+<li><b>가운데 버튼은 일시정지</b>, 오른쪽 ‘끝내기’를 누르면 저장돼요. 창을 내렸다면 <b>Ctrl+Alt+R</b>로 끝내요.</li>
+<li><b>녹음은 음악 폴더의 ‘HongLife Recorder’</b>에 저장되고, 목록에서 바로 들을 수 있어요.</li>
+</ol>
+<p class="note">마커는 녹음 파일 옆에 ‘파일이름.markers.txt’로 함께 저장돼요.</p>
+</section>
+<section class="card"><h2 id="s3">처음 실행할 때 경고가 뜨면</h2>
+<ul>
+<li><b>윈도우</b>: ‘Windows의 PC 보호’ 창이 뜨면 <b>추가 정보 → 실행</b>을 눌러요.</li>
+<li><b>맥</b>: 앱을 ‘응용 프로그램’ 폴더로 옮긴 뒤 <b>오른쪽 클릭 → 열기 → 열기</b>를 눌러요. 처음 녹음할 때 마이크 사용을 허용해 주세요.</li>
+<li>받은 파일이 맞는지 확인하려면 위 표의 SHA-256 값과 비교해 보세요.</li>
+</ul>
+<p class="note">홍라이프 프로그램은 아직 유료 코드 서명 인증서가 없어서 이런 확인이 한 번 떠요. MP3가 필요하면 <a href="video-editor.html">홍라이프 동영상 편집</a>의 ‘형식 바꾸기 → MP3’로 바꿀 수 있어요.</p>
+</section>''',
+    'faq': [
+      ('녹음 프로그램 정말 무료예요?', '네. 가격·광고·회원가입이 없고 녹음 시간 제한도 없어요.'),
+      ('M4A와 WAV 중 무엇을 고를까요?', '말소리·강의는 M4A가 좋아요. 1분에 약 1MB로 작고 휴대폰에서도 재생돼요. 음악이나 편집할 원음이 필요하면 WAV를 고르세요. 1분에 약 5~10MB예요.'),
+      ('창을 내려도 녹음이 되나요?', '네. 창을 내려도 계속 녹음되고, Ctrl+Alt+R(녹음·끝내기), Ctrl+Alt+P(일시정지), Ctrl+Alt+M(마커) 단축키가 어디서나 작동해요.'),
+      ('MP3로 저장할 수 있나요?', '지금 버전은 M4A·WAV로 저장해요. MP3가 필요하면 홍라이프 동영상 편집의 형식 바꾸기로 MP3로 바꿀 수 있어요.'),
+      ('녹음이 인터넷으로 올라가나요?', '아니요. 녹음은 내 컴퓨터에만 저장돼요.'),
+    ],
+  },
   'calendar': {
     'name': '홍라이프 달력',
     'title': '달력 프로그램 무료 다운로드, 일정·메모·공휴일',
@@ -189,7 +235,7 @@ T = {
           '<div>Installers download directly from the Hong Life repository on GitHub.</div>',
   'index': {
     'title': 'Free Programs for Windows, Mac & Android | Hong Life',
-    'desc': 'Free programs from Hong Life: a screen recorder and video editor for Windows and Mac, plus a calendar for Windows, Mac and Android. No ads, no sign-up.',
+    'desc': 'Free programs from Hong Life: screen recorder, video editor and voice recorder for Windows and Mac, plus a calendar app. No ads, no sign-up.',
     'h1': '<b>Free programs</b> to download',
     'lead': 'Besides our web calculators and tools, we make a few small programs you can install. They are free, with no ads and no sign-up, and your data stays on your own device.',
   },
@@ -273,6 +319,43 @@ T = {
       ('Are my videos uploaded anywhere?', 'No. Everything is processed on your own computer.'),
     ],
   },
+  'voice-recorder': {
+    'name': 'Hong Life Voice Recorder',
+    'title': 'Free Voice Recorder for Windows & Mac (M4A, WAV)',
+    'desc': 'A free voice recorder for Windows and Mac. Record M4A or WAV, watch the live waveform, drop markers, and use hotkeys even with the window minimized. 1.2 MB.',
+    'h1': '<b>Free voice recorder</b> for Windows and Mac',
+    'lead': 'Record lectures, meetings, interviews or music practice. Audio is written to disk as you record, so hours-long sessions never run out of memory, and nothing is uploaded.',
+    'sum': ['Record <b>M4A</b> (small, plays on phones) or <b>WAV</b> (lossless)', 'Live <b>waveform</b> and level meter with a too-loud warning', 'Drop <b>markers</b> at key moments (saved as a time list)', 'Global hotkeys even when minimized: <b>Ctrl+Alt+R</b> record/stop, <b>Ctrl+Alt+P</b> pause, <b>Ctrl+Alt+M</b> marker', '<b>Noise reduction</b>, echo reduction, auto volume, mic picker', 'Play recordings right from the list; no time limit, no sign-up'],
+    'body': '''
+<section class="card"><h2 id="s1">What it looks like</h2>
+<figure><img src="/assets/dl/vr-en-2.webp" width="560" height="900" loading="lazy" alt="Hong Life Voice Recorder while recording: timer 00:08.2, waveform bars, level meter, Marker, Pause and Stop buttons, markers at 00:03 and 00:05" style="max-width:360px"><figcaption>Recording: watch the waveform and drop markers (the red bar is a marker)</figcaption></figure>
+<figure><img src="/assets/dl/vr-en-3.webp" width="560" height="900" loading="lazy" alt="Recording settings: microphone picker, M4A or WAV format, 96k, 128k or 192k quality, mono or stereo, and switches for noise reduction, echo reduction and auto volume" style="max-width:360px"><figcaption>Settings: format, quality and noise reduction</figcaption></figure>
+</section>
+<section class="card"><h2 id="s2">How to use it</h2>
+<ol class="steps">
+<li><b>Install, open the app and press the red button.</b> Allow microphone access the first time.</li>
+<li><b>Press Marker at important moments</b> so you can find them later.</li>
+<li><b>The middle button pauses</b>; Stop saves the file. If the window is minimized, press <b>Ctrl+Alt+R</b>.</li>
+<li><b>Recordings go to Music › HongLife Recorder</b> and you can play them from the list.</li>
+</ol>
+<p class="note">Markers are saved next to the recording as “filename.markers.txt”.</p>
+</section>
+<section class="card"><h2 id="s3">If you see a warning the first time</h2>
+<ul>
+<li><b>Windows</b>: if “Windows protected your PC” appears, click <b>More info → Run anyway</b>.</li>
+<li><b>Mac</b>: drag the app to Applications, then <b>right-click → Open → Open</b>. Allow the microphone the first time you record.</li>
+<li>To check your download, compare its SHA-256 checksum with the table above.</li>
+</ul>
+<p class="note">Our programs don't have a paid code-signing certificate yet, which is why this check appears once. Need MP3? Convert with <a href="video-editor.html">Hong Life Video Editor</a> → Convert → MP3.</p>
+</section>''',
+    'faq': [
+      ('Is this voice recorder really free?', 'Yes. No price, no ads, no sign-up and no time limit.'),
+      ('Should I pick M4A or WAV?', 'M4A is best for voice and lectures: about 1 MB per minute and it plays on phones. Pick WAV for music or audio you will edit; it is about 5 to 10 MB per minute.'),
+      ('Does it keep recording when minimized?', 'Yes. It keeps recording, and the hotkeys Ctrl+Alt+R (record/stop), Ctrl+Alt+P (pause) and Ctrl+Alt+M (marker) work from any app.'),
+      ('Can it save MP3?', 'This version saves M4A or WAV. For MP3, convert the file with Hong Life Video Editor.'),
+      ('Are my recordings uploaded?', 'No. Recordings are saved only on your computer.'),
+    ],
+  },
   'calendar': {
     'name': 'Hong Life Calendar',
     'title': 'Free Calendar App for Windows, Mac & Android',
@@ -324,6 +407,7 @@ CSS = ('<style id="dl-css">'
 ICON = {
     'screen-recorder': '<span class="ic" style="background:#1D2230" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16v4"/><circle cx="12" cy="10" r="2.6" fill="#E5484D" stroke="none"/></svg></span>',
     'video-editor': '<span class="ic" style="background:#1D2230" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8v4.5l3.8-2.2z" fill="#8F88FF" stroke="none"/><path d="M4 20h16"/><path d="M8 18.5v3M16 18.5v3" stroke="#8F88FF"/></svg></span>',
+    'voice-recorder': '<span class="ic" style="background:#1D2230" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/><path d="M2.5 10v3M21.5 10v3" stroke="#8F88FF"/></svg></span>',
     'calendar': '<span class="ic" style="background:#F4EEDF" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A6414" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>',
 }
 
