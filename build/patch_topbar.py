@@ -54,6 +54,9 @@ CSS = (MARK + '\n'
        '.hl-inst .hl-inst-b button svg{width:26px;height:26px}.hl-inst .hl-inst-b button span{overflow-wrap:anywhere;text-align:center;line-height:1.3}.hl-inst .hl-inst-b button[aria-selected="true"]{border-color:#2B2A22;box-shadow:0 0 0 1px #2B2A22;background:#FFFDF6}'
        '.hl-inst ol{margin:14px 0 0;padding-left:22px;display:grid;gap:9px}.hl-inst ol li{line-height:1.5}.hl-inst ol li span{display:block;color:#6B7280;font-size:13.5px}'
        '.hl-inst .hl-inst-go{margin-top:12px;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:999px;border:0;background:#2B2A22;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}.hl-inst .hl-inst-go svg{width:16px;height:16px}'
+       '.hl-inst .hl-inst-dl{margin:12px 0 0;font-size:14px}.hl-inst .hl-inst-dl a{color:#12305C;font-weight:700;text-decoration:underline}'
+       'html body .hl-dlc{box-sizing:border-box;margin:16px 0;padding:0!important;border:1px solid #E5E7EB;border-radius:16px;background:#fff}.hl-dlc a{display:flex;align-items:center;gap:12px;padding:14px 16px;text-decoration:none;color:#1F2937}'
+       '.hl-dlc .hl-dlc-i{width:40px;height:40px;flex:none;border-radius:12px;background:#2B2A22;color:#fff;display:grid;place-items:center}.hl-dlc .hl-dlc-i svg{width:22px;height:22px}.hl-dlc b{display:block;font-size:16px}.hl-dlc small{display:block;color:#6B7280;font-size:13px;line-height:1.45}'
        '\n')
 
 JS = r'''
@@ -181,6 +184,17 @@ if(main&&!isHub&&!standalone&&!d.querySelector(".hl-inst")){
   box.querySelector(".hl-inst-b").addEventListener("click",function(e){var b=e.target.closest("button[data-i]");if(!b)return;show(+b.getAttribute("data-i"));try{w.gtag&&gtag("event","install_tab_"+b.getAttribute("data-i"))}catch(x){}});
   show(dev);
   var ft=main.querySelector(":scope>footer");if(ft)main.insertBefore(box,ft);else main.appendChild(box);
+}
+
+/* 무료 설치 프로그램 안내 (2026-12-18): 한국어 → /ko/download/, 그 밖의 모든 언어 → 영어 공용 /en/download/ */
+var DLU=L2==="ko"?"/ko/download/":"/en/download/";
+var DLW=L2==="ko"?["윈도우·맥에 설치하는 무료 프로그램도 있어요: 화면 녹화·달력","무료 프로그램 받기","화면 녹화·달력 · 윈도우·맥·안드로이드 · 광고·회원가입 없음"]:["Prefer a real program? Free Windows & Mac apps: Screen Recorder, Calendar","Free programs to download","Screen Recorder, Calendar · Windows, Mac & Android · No ads, no sign-up"];
+if(path.indexOf("/download/")<0){
+  var ip=d.querySelector(".hl-inst .hl-inst-b");
+  if(ip){var dl1=d.createElement("p");dl1.className="hl-inst-dl";dl1.innerHTML='<a href="'+DLU+'">'+esc(DLW[0])+' →</a>';ip.parentNode.appendChild(dl1)}
+  if(main&&isHub&&!d.querySelector(".hl-dlc")){var dc=d.createElement("section");dc.className="card hl-dlc";
+    dc.innerHTML='<a href="'+DLU+'"><span class="hl-dlc-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg></span><span><b>'+esc(DLW[1])+'</b><small>'+esc(DLW[2])+'</small></span></a>';
+    var ft2=main.querySelector(":scope>footer");if(ft2)main.insertBefore(dc,ft2);else main.appendChild(dc)}
 }
 
 /* 어두운 배경(풀밭·남색 상자) 위 어두운 글자 → 흰색으로 (모든 페이지) */
