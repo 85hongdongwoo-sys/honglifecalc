@@ -12,6 +12,14 @@ try:
     from enrich_lib import TOP_CSS
 except Exception as e:
     print('quake extra skipped:', e)
+# ja: build/pages/jp_jishin_map.py 에 긴 본문·FAQ·제목이 있다 (2026-12-18)
+try:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'pages'))
+    import jp_jishin_map
+    EXTRA['ja'] = jp_jishin_map
+    from enrich_lib import TOP_CSS
+except Exception as e:
+    print('quake extra ja skipped:', e)
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else '_site'
 UA = {'User-Agent': 'Mozilla/5.0 (honglifecalc.com earthquake map)'}
@@ -149,6 +157,9 @@ def build(cc):
     t = T[lang]
     F = lambda s: s.replace('{n}', nm).replace('{a}', agency).replace('{s}', SNAP)
     title, desc = F(t['title']), F(t['desc'])
+    ex = EXTRA.get(lang)
+    if ex and getattr(ex, 'TITLE', None):
+        title, desc = ex.TITLE, ex.DESC
     mine = [q for q in Q if inb(q, bbox)]
     cnt = F(t['cnt']).replace('{c}', str(len(mine))) if mine else F(t['cnt0'])
     top = sorted(mine if bbox and len(mine) >= 5 else Q, key=lambda q: -q[3])[:15]
@@ -162,7 +173,7 @@ def build(cc):
     top = ''
     if ex:
         top = ('<!--hl:deep--><div class="hl-by">' + ''.join(f'<span>{E(a)} <b>{E(b)}</b></span>' for a, b in ex.BY) + '</div>'
-               '<details class="card hl-toc" open><summary>本页内容</summary><ol>' + ''.join(f'<li><a href="#{i}">{E(n)}</a></li>' for i, n in ex.TOC) + '</ol></details>\n')
+               '<details class="card hl-toc" open><summary>' + getattr(ex, 'TOC_H', '本页内容') + '</summary><ol>' + ''.join(f'<li><a href="#{i}">{E(n)}</a></li>' for i, n in ex.TOC) + '</ol></details>\n')
     body = (f'<header class="hero"><div class="in"><span class="year">USGS · live</span><h1>{t["h1"]}</h1><p>{E(t["sub"])}</p></div></header>\n<main class="wrap">\n'
             + top + '<section class="card"><div class="qk-tools">'
             f'<button type="button" id="qk-loc">{E(t["loc"])}</button><button type="button" id="qk-near" aria-pressed="false">{E(t["near"])}</button><span class="qk-sep"></span>'
@@ -175,7 +186,7 @@ def build(cc):
             '<ol class="qk-ol" id="qk-list"></ol></section>\n'
             f'<section class="card"><h2>{E(t["weekT"])}</h2><p>{E(cnt)}</p><div style="overflow-x:auto"><table class="qk-tbl"><thead><tr>' + ''.join(f'<th>{E(x)}</th>' for x in t['th']) + f'</tr></thead><tbody>{rows}</tbody></table></div>'
             f'<p class="qk-note">{E(F(t["src"]))} <a href="{aurl}" target="_blank" rel="noopener">{E(agency)}</a></p></section>\n'
-            + (('<article class="card help">' + ex.ART + '<h2 id="faq" style="margin-top:22px">常见问题</h2>'
+            + (('<article class="card help">' + ex.ART + f'<h2 id="faq" style="margin-top:22px">{getattr(ex, "FAQ_H", "常见问题")}</h2>'
                 + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq) + '</article>') if ex else faq_html(faq)) + '\n</main>')
     cfg = {'cc': cc, 'center': center, 'zoom': zoom, 'lang': lang, 't': {k: t[k] for k in ('away', 'depth', 'tsu', 'felt', 'none', 'live')}, 'snap': [q for q in Q]}
     return build_page(SITE, cc, t['slug'], title, desc, body,
