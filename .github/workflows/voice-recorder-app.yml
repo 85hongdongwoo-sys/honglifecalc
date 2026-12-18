@@ -1,0 +1,50 @@
+name: 홍라이프 녹음기 설치 파일 만들기 (윈도우·맥)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '릴리스 이름 (예: voicerec-v0.1.0)'
+        required: true
+        default: 'voicerec-v0.1.0'
+permissions:
+  contents: write
+concurrency:
+  group: voice-recorder-app
+  cancel-in-progress: false
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ''
+            rt: ''
+          - os: macos-latest
+            args: '--target universal-apple-darwin'
+            rt: 'aarch64-apple-darwin,x86_64-apple-darwin'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rt }}
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/voice-recorder/src-tauri -> target
+      - run: npm ci
+        working-directory: app/voice-recorder
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: app/voice-recorder
+          tagName: ${{ github.event.inputs.tag }}
+          releaseName: '홍라이프 녹음기 ${{ github.event.inputs.tag }}'
+          releaseBody: '홍라이프 녹음기 설치 파일 (윈도우 .exe/.msi, 맥 .dmg). M4A·WAV 녹음, 실시간 소리 모양, 마커, 일시정지, 창을 내려도 쓰는 단축키(Ctrl+Alt+R/P/M), 잡음 줄이기. 녹음은 인터넷으로 보내지 않고 음악 폴더(HongLife Recorder)에 바로 저장돼요.'
+          releaseDraft: false
+          prerelease: false
+          args: ${{ matrix.args }}

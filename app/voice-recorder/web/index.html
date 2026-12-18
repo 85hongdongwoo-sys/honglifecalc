@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>홍라이프 녹음기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar">
+    <div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span><b data-t="appName">홍라이프 녹음기</b></div>
+    <div class="bar-r">
+      <button class="icon-btn" id="setBtn" type="button" aria-label="Settings" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+    </div>
+  </header>
+
+  <section class="deck" id="deck">
+    <div class="deck-top">
+      <span class="chip" id="state"><i></i><span data-t="ready">준비됐어요</span></span>
+      <span class="fmt" id="fmtLabel">M4A · 128kbps</span>
+    </div>
+    <div class="clock" id="clock">00:00<small>.0</small></div>
+    <div class="wave-wrap"><canvas id="wave" aria-hidden="true"></canvas><div class="wave-hint" id="waveHint" data-t="waveHint">녹음을 시작하면 여기에 소리 모양이 보여요</div></div>
+    <div class="meter" aria-hidden="true"><div class="meter-bar"><i id="mfill"></i><b id="mpeak"></b></div><div class="meter-scale"><span>-60</span><span>-40</span><span>-20</span><span>-10</span><span>-3</span><span>0 dB</span></div></div>
+    <p class="clipwarn" id="clipwarn" hidden data-t="tooLoud">소리가 너무 커요. 마이크에서 조금 떨어져 주세요.</p>
+
+    <div class="controls">
+      <button class="side" id="markBtn" type="button" disabled><svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4z"/></svg><span data-t="mark">마커</span></button>
+      <button class="rec" id="recBtn" type="button" aria-label="Record"><span class="rec-dot"></span><span class="rec-pause"><i></i><i></i></span><span class="rec-play"></span></button>
+      <button class="side" id="stopBtn" type="button" disabled><svg viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5" class="fill"/></svg><span data-t="stop">끝내기</span></button>
+    </div>
+    <p class="keys" data-t="keys">Ctrl+Alt+R 녹음·끝내기 · Ctrl+Alt+P 일시정지 · Ctrl+Alt+M 마커 (창을 내려도 돼요)</p>
+    <div class="marks" id="marks" hidden></div>
+  </section>
+
+  <section class="lib">
+    <div class="lib-h"><h2 data-t="library">녹음 목록</h2><button class="link" id="folderBtn" type="button" data-t="openFolder">폴더 열기</button></div>
+    <ul id="list"></ul>
+    <div class="empty" id="empty"><svg viewBox="0 0 24 24"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span data-t="none">아직 녹음한 파일이 없어요</span></div>
+    <p class="where" id="where"></p>
+  </section>
+</div>
+
+<div class="sheet-bg" id="sheetBg" hidden></div>
+<aside class="sheet" id="sheet" hidden aria-label="Settings">
+  <div class="sheet-h"><h2 data-t="settings">녹음 설정</h2><button class="icon-btn" id="sheetClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="grp"><span class="lbl" data-t="mic">마이크</span><select id="micSel" class="inp"></select></div>
+  <div class="grp"><span class="lbl" data-t="format">저장 형식</span><div class="seg" id="fmtSeg"><button type="button" data-v="m4a">M4A</button><button type="button" data-v="wav">WAV</button></div><p class="hint" id="fmtHint"></p></div>
+  <div class="grp" id="kbpsGrp"><span class="lbl" data-t="quality">음질</span><div class="seg" id="kbpsSeg"><button type="button" data-v="96">96k</button><button type="button" data-v="128">128k</button><button type="button" data-v="192">192k</button></div></div>
+  <div class="grp"><span class="lbl" data-t="channels">채널</span><div class="seg" id="chSeg"><button type="button" data-v="1" data-t="mono">모노</button><button type="button" data-v="2" data-t="stereo">스테레오</button></div></div>
+  <div class="grp">
+    <label class="sw"><input type="checkbox" id="nr"><span><b data-t="nr">잡음 줄이기</b><small data-t="nrSub">에어컨·컴퓨터 소음을 줄여요</small></span></label>
+    <label class="sw"><input type="checkbox" id="ec"><span><b data-t="ec">메아리 줄이기</b><small data-t="ecSub">스피커 소리가 다시 들어갈 때</small></span></label>
+    <label class="sw"><input type="checkbox" id="agc"><span><b data-t="agc">자동 음량</b><small data-t="agcSub">작은 목소리를 키워요 (음악 녹음엔 끄기)</small></span></label>
+  </div>
+  <div class="grp"><span class="lbl" data-t="language">언어 · Language</span><select id="lang" class="inp"><option value="">자동 · Auto</option><option value="ko">한국어</option><option value="en">English</option></select></div>
+  <p class="hint credit">v0.1.0</p>
+</aside>
+
+<audio id="player" preload="metadata" hidden></audio>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
