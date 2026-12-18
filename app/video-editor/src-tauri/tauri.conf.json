@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Hong Life Video Editor",
+  "mainBinaryName": "HongLifeVideoEditor",
+  "version": "0.1.0",
+  "identifier": "com.honglifecalc.videoeditor",
+  "build": { "frontendDist": "../web" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "홍라이프 동영상 편집 · Hong Life Video Editor", "width": 1200, "height": 800, "minWidth": 900, "minHeight": 600, "center": true }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob: asset: http://asset.localhost; media-src 'self' blob: asset: http://asset.localhost; style-src 'self' 'unsafe-inline'; script-src 'self'",
+      "assetProtocol": { "enable": true, "scope": { "allow": ["**"], "requireLiteralLeadingDot": false } }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "dmg", "app"],
+    "externalBin": ["binaries/ffmpeg"],
+    "publisher": "Hong Life",
+    "copyright": "© 2026 Hong Life. Uses FFmpeg (LGPL 2.1).",
+    "category": "Video",
+    "shortDescription": "Free video editor: trim, merge, compress, rotate, convert",
+    "longDescription": "홍라이프 동영상 편집: 자르기, 합치기, 용량 줄이기, 회전·뒤집기, 화면 비율(쇼츠 9:16), MP3 추출·소리 없애기, 형식 바꾸기(MP4·MOV·GIF·MP3). FFmpeg(LGPL 2.1)를 함께 담았어요.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "windows": { "nsis": { "languages": ["Korean", "English"], "displayLanguageSelector": true, "installMode": "currentUser" } }
+  }
+}
