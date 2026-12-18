@@ -85,7 +85,7 @@ jobs:
         run: |
           set -eux
           curl -fL --retry 5 -o ff.zip https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl.zip
-          unzip -q ff.zip -d ffw
+          7z x -offw ff.zip > /dev/null
           EXE=$(find ffw -name ffmpeg.exe | head -1)
           mkdir -p app/video-editor/src-tauri/binaries
           cp "$EXE" app/video-editor/src-tauri/binaries/ffmpeg-x86_64-pc-windows-msvc.exe
