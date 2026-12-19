@@ -1,46 +1,6 @@
 {
  "queue": [
   {
-   "path": "/se/barnbidrag-kalkylator.html",
-   "text_chars": 833,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/ae/vat-calculator.html",
-   "text_chars": 835,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/cl/calculadora-horas-extra.html",
-   "text_chars": 838,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/ko/calorie.html",
-   "text_chars": 844,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/co/calculadora-4x1000.html",
-   "text_chars": 845,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/no/dokumentavgift-kalkulator.html",
-   "text_chars": 847,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/at/grunderwerbsteuer-rechner.html",
-   "text_chars": 879,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
-   "path": "/hi/currency-converter.html",
-   "text_chars": 885,
-   "reason": "indexable<2000 (adsense 2026-12-15)"
-  },
-  {
    "path": "/en/home/cost-per-use-calculator.html",
    "text_chars": 899,
    "reason": "indexable<2000 (adsense 2026-12-15)"
@@ -4958,6 +4918,54 @@
    "text_chars": 832,
    "reason": "indexable<2000 (adsense 2026-12-15)",
    "note": "enriched 2026-12-18"
+  },
+  {
+   "path": "/se/barnbidrag-kalkylator.html",
+   "text_chars": 833,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/ae/vat-calculator.html",
+   "text_chars": 835,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/cl/calculadora-horas-extra.html",
+   "text_chars": 838,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/ko/calorie.html",
+   "text_chars": 844,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/co/calculadora-4x1000.html",
+   "text_chars": 845,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/no/dokumentavgift-kalkulator.html",
+   "text_chars": 847,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/at/grunderwerbsteuer-rechner.html",
+   "text_chars": 879,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19"
+  },
+  {
+   "path": "/hi/currency-converter.html",
+   "text_chars": 885,
+   "reason": "indexable<2000 (adsense 2026-12-15)",
+   "note": "enriched 2026-12-19 (deploy-time script build/pages/hi_currency_converter.py)"
   }
  ]
 }
