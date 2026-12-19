@@ -250,6 +250,8 @@ jobs:
         run: python3 build/patch_cutlinks.py _site
       - name: 꼬리말 이용약관·문의 링크 (홍라이프 도구 교차 링크 빼기)
         run: python3 build/patch_trust_links.py _site
+      - name: 첫 화면(/)을 미국 계산기로 (+ 나라별 목록), /us/ 는 / 로
+        run: python3 build/patch_root_us.py _site
       - name: 검색 제외 페이지에서 광고 코드 빼기 (애드센스 심사 대비)
         run: python3 build/patch_ads_noindex.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)

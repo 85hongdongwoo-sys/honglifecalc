@@ -1,0 +1,126 @@
+"""첫 화면(/)을 미국 계산기 화면으로.
+
+- 루트 index.html = /us/ 허브 내용 + 기존 첫 화면의 '나라별 계산기' 목록(#countries)
+- 루트의 언어·나라 자동 이동 스크립트는 없어짐 (honglifecalc.com 은 항상 미국 화면)
+- /us/ 는 / 로 넘기는 안내 페이지 (canonical /, meta refresh)
+- 사이트 전체에서 /us/ 허브로 가는 링크·hreflang·구조화 데이터 주소를 / 로
+- 사이트맵에서 /us/ 빼기
+"""
+import os
+import re
+import sys
+from urllib.parse import urljoin
+
+SITE = sys.argv[1] if len(sys.argv) > 1 else "_site"
+ORIGIN = "https://honglifecalc.com"
+US_HUB = ORIGIN + "/us/"
+HUB_FORMS = {US_HUB, ORIGIN + "/us/index.html", ORIGIN + "/us"}
+
+root_p = os.path.join(SITE, "index.html")
+us_p = os.path.join(SITE, "us", "index.html")
+root = open(root_p, encoding="utf-8").read()
+us = open(us_p, encoding="utf-8").read()
+
+# 1) 기존 첫 화면의 나라 목록 + 찾기 스크립트
+countries = ""
+s = root.find('<section class="card" id="countries">')
+if s >= 0:
+    e = root.find("</section>", s) + len("</section>")
+    tail = root[e:]
+    m = re.match(r"\s*<script>.*?</script>", tail, re.S)
+    if m and 'getElementById("cq")' in m.group(0):
+        e += m.end()
+    countries = root[s:e]
+
+ATTR = re.compile(r'((?:href|src|action)\s*=\s*)(["\'])([^"\']*)\2', re.I)
+
+
+def absolutize(html, base):
+    """base 기준 상대 주소를 사이트 절대 경로로 (루트로 옮길 때)."""
+    def fix(m):
+        v = m.group(3)
+        if not v or re.match(r"(?:[a-z][a-z0-9+.-]*:|/|#)", v, re.I):
+            return m.group(0)
+        full = urljoin(base, v)
+        return m.group(1) + m.group(2) + full[len(ORIGIN):] + m.group(2)
+    return ATTR.sub(fix, html)
+
+
+def to_root(html, page_url):
+    """/us/ 허브를 가리키는 모든 링크를 / 로."""
+    def fix(m):
+        v = m.group(3)
+        if not v or v.startswith(("#", "mailto:", "javascript:", "data:")):
+            return m.group(0)
+        path, frag = (v.split("#", 1) + [""])[:2]
+        full = urljoin(page_url, path) if path else None
+        if full in HUB_FORMS:
+            new = "/" + ("#" + frag if frag else "")
+            if v.startswith("http"):
+                new = ORIGIN + new
+            return m.group(1) + m.group(2) + new + m.group(2)
+        return m.group(0)
+    html = ATTR.sub(fix, html)
+    # 구조화 데이터·og:url 등 문자열 속 절대 주소
+    html = re.sub(r'(["\'])https://honglifecalc\.com/us/(["\'])', r"\1https://honglifecalc.com/\2", html)
+    # '/'를 한국어 사이트라고 적어 둔 옛 꼬리말 링크
+    html = html.replace('href="/">홍라이프 (Korean)', 'href="/ko/">홍라이프 (Korean)')
+    return html
+
+
+# 2) 새 첫 화면
+new_root = absolutize(us, US_HUB)
+if countries:
+    i = new_root.rfind("</main>")
+    if i < 0:
+        i = new_root.rfind("<footer")
+    if i < 0:
+        i = new_root.rfind("</body>")
+    new_root = new_root[:i] + countries + new_root[i:]
+
+# 3) 사이트 전체 링크 바꾸기
+changed = 0
+for dp, dn, fn in os.walk(SITE):
+    for f in fn:
+        if not f.endswith(".html"):
+            continue
+        p = os.path.join(dp, f)
+        rel = os.path.relpath(p, SITE).replace(os.sep, "/")
+        if rel == "index.html":
+            continue
+        url = ORIGIN + "/" + (rel[:-10] if rel.endswith("index.html") else rel)
+        try:
+            t = open(p, encoding="utf-8").read()
+        except UnicodeDecodeError:
+            continue
+        n = to_root(t, url)
+        if n != t:
+            open(p, "w", encoding="utf-8").write(n)
+            changed += 1
+new_root = to_root(new_root, ORIGIN + "/")
+open(root_p, "w", encoding="utf-8").write(new_root)
+
+# 4) /us/ → / 안내 페이지
+stub = (
+    '<!doctype html><html lang="en-US"><head><meta charset="utf-8">'
+    '<title>US Calculators – HongLife Calc</title>'
+    '<link rel="canonical" href="https://honglifecalc.com/">'
+    '<meta http-equiv="refresh" content="0; url=/">'
+    '<meta name="viewport" content="width=device-width,initial-scale=1">'
+    '<script>location.replace("/"+location.search+location.hash)</script>'
+    '</head><body><p>US calculators moved to <a href="/">honglifecalc.com</a>.</p></body></html>\n'
+)
+open(us_p, "w", encoding="utf-8").write(stub)
+
+# 5) 사이트맵에서 /us/ 빼기
+sm_removed = 0
+for f in os.listdir(SITE):
+    if f.startswith("sitemap") and f.endswith(".xml"):
+        p = os.path.join(SITE, f)
+        t = open(p, encoding="utf-8").read()
+        n, k = re.subn(r"\s*<url>\s*<loc>https://honglifecalc\.com/us/</loc>.*?</url>", "", t, flags=re.S)
+        if k:
+            open(p, "w", encoding="utf-8").write(n)
+            sm_removed += k
+
+print(f"root=us: countries {'kept' if countries else 'MISSING'} | pages relinked {changed} | sitemap /us/ removed {sm_removed}")
