@@ -10,6 +10,10 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-19: en/home/ hub (4 impr, pos 2.5) lists calculators, so 'Calculators' stays
+    'en/home/index.html': (
+        'Home Calculators: Paint, Tiles, Flooring & Bills',
+        'Browse 355 free home calculators: paint, tiles, flooring, concrete, insulation, solar, appliance running costs, household bills, cooking and baking.'),
     # 2026-12-14: 'RCRI calculator' itself is the main search (clinical score, like MELD) -> keep Calculator
     'en/health/rcri-calculator.html': (
         'RCRI Calculator: Lee Cardiac Risk Score Before Surgery',
