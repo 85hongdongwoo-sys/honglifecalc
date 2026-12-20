@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-20 batch (25): no-impression pages only — money 20, health 5; 'Calculator' kept where it is the main search (apr, ltv, 401k, balloon, bridge, recast, coast fire, annuity, interest-only, hsa, stamp duty, stock split)
+    'en/money/biweekly-mortgage-calculator.html': (
+        'Biweekly Mortgage Payments: How Much Do You Save?',
+        'Enter loan amount, rate and term to compare biweekly with monthly payments: the payment every 2 weeks, interest saved and how much sooner the loan is paid off.'),
+    'en/money/balloon-loan-calculator.html': (
+        'Balloon Payment Calculator: Monthly Payment & Total Interest',
+        'Enter loan amount, rate, term and balloon to see the monthly payment, total interest and the payment you would have without a balloon.'),
+    'en/money/bridge-loan-calculator.html': (
+        'Bridge Loan Calculator: Interest, Fees & Total Cost',
+        'Enter the bridge loan amount, rate, months until repaid and fees to see the total cost and all-in yearly rate, with interest paid monthly or rolled up.'),
+    'en/money/apr-calculator.html': (
+        'APR Calculator: Your Real Rate With Loan Fees',
+        'Enter the loan amount, interest rate, term and upfront fees to get the APR, the one yearly rate that folds the fees in, so you can compare loan offers fairly.'),
+    'en/money/mortgage-recast-calculator.html': (
+        'Mortgage Recast Calculator: New Payment After a Lump Sum',
+        'Enter your loan, payments already made, lump sum and recast fee to see the new payment, the monthly saving and the interest saved after the fee.'),
+    'en/money/ltv-calculator.html': (
+        'LTV Calculator: Loan-to-Value Ratio for a Mortgage',
+        'Enter the property value and loan amount to get your loan-to-value ratio, and set a target or maximum LTV to see how your loan compares. Works in any currency.'),
+    'en/money/cash-advance-fee-calculator.html': (
+        'Cash Advance Fee: What a Credit Card Cash Advance Costs',
+        'Enter the amount, fee %, minimum fee, cash advance APR and days until repaid to see the total cost of taking cash from your credit card.'),
+    'en/money/mortgage-points-calculator.html': (
+        'Are Mortgage Points Worth It? Break-Even Months',
+        'Enter loan, rate, term, points bought and rate cut per point to see the upfront cost, monthly saving and how many months until the points pay off.'),
+    'en/money/debt-consolidation-calculator.html': (
+        'Should I Consolidate My Debt? Savings With One Loan',
+        "Enter up to three debts with balance, APR and payment, then the new loan's APR, term and fee, to see whether one consolidation loan actually saves you money."),
+    'en/money/interest-only-loan-calculator.html': (
+        'Interest-Only Mortgage Calculator: Payment & Total Cost',
+        'Enter loan amount, rate and term to see the monthly interest-only payment and total interest, compared with an amortizing loan of the same size.'),
+    'en/money/coast-fire-calculator.html': (
+        'Coast FIRE Calculator: Can You Stop Saving Now?',
+        'Enter your age, retirement age, spending, savings and expected return to find your Coast FIRE number and how far you are from it.'),
+    'en/money/annuity-payout-calculator.html': (
+        'Annuity Payout Calculator: How Much Per Month?',
+        'Enter the premium, annuity rate and payout years to see the monthly payment an immediate annuity can support, level or growing each year.'),
+    'en/money/retirement-healthcare-cost-calculator.html': (
+        'Healthcare Costs in Retirement: How Much to Save?',
+        "Enter today's yearly healthcare cost, medical inflation, years to retirement and years retired to estimate the total you'll need, plus a long-term care reserve."),
+    'en/money/dca-vs-lump-sum-calculator.html': (
+        'Dollar Cost Averaging vs Lump Sum: Which Ends Higher?',
+        'Enter the amount, months to spread it over, expected return and holding horizon to compare investing all at once with dollar-cost averaging (DCA).'),
+    'en/money/stock-split-calculator.html': (
+        'Stock Split Calculator: Shares & Cost After a Split',
+        'Enter shares held, average cost and the split ratio to see your new share count and cost per share after a split or reverse split.'),
+    'us/401k-calculator.html': (
+        '401k Calculator: How Much Will My 401(k) Be Worth?',
+        'Project your 401(k) balance at retirement with your contributions, employer match and raises, check the 2026 limits, and compare Roth with Traditional.'),
+    'us/fire-calculator.html': (
+        'FIRE Number: How Much to Retire Early & How Soon',
+        'Enter yearly spending, money invested and yearly savings to see your FIRE number and years until you can retire early, with Coast, Lean and Fat FIRE targets.'),
+    'us/hsa-calculator.html': (
+        'HSA Calculator 2026: Contribution Limit & Tax Saved',
+        'Check your HSA limit for self-only or family coverage, estimate federal, FICA and state tax saved, and see how the account can grow over time.'),
+    'us/dividend-tax-calculator.html': (
+        'Qualified Dividend Tax Rate 2026: How Much Do You Owe?',
+        'Enter wages and dividends to see federal, NIIT and state tax on your 2026 dividends, and how qualified dividends at 0%/15%/20% compare with ordinary ones.'),
+    'uk/stamp-duty-calculator.html': (
+        'Stamp Duty Calculator: How Much Will I Pay? (England)',
+        'Enter the price to work out SDLT on a home in England or Northern Ireland, with first-time buyer relief and the surcharge on additional properties.'),
+    'en/health/steps-to-distance-calculator.html': (
+        'Steps to Distance: How Far Is 10,000 Steps for You?',
+        'Enter sex, height, weight and steps to turn a step count into walking distance from your stride length, plus the calories you burned.'),
+    'en/health/running-calorie-calculator.html': (
+        'Calories Burned Running: How Many per km?',
+        'Enter your weight and distance to estimate the calories you burn running, with the cost of walking the same distance for comparison.'),
+    'en/health/max-heart-rate-calculator.html': (
+        'Max Heart Rate by Age: 5 Formulas Compared',
+        'Enter your age to see your estimated maximum heart rate from five well-known formulas side by side, and how much they disagree.'),
+    'en/health/net-carbs-calculator.html': (
+        'How to Calculate Net Carbs: Fibre & Sugar Alcohols',
+        'Enter total carbs, fibre and sugar alcohols from the label to get net carbs, subtracting sugar alcohols fully or only half (maltitol and similar).'),
+    'en/health/vitamin-d-converter.html': (
+        'Vitamin D IU to mcg: Convert & Compare to the RDA',
+        'Enter a vitamin D dose in IU to convert it to micrograms and see how it compares with the adult RDA and the tolerable upper limit.'),
     # 2026-12-19: en/home/ hub (4 impr, pos 2.5) lists calculators, so 'Calculators' stays
     'en/home/index.html': (
         'Home Calculators: Paint, Tiles, Flooring & Bills',
