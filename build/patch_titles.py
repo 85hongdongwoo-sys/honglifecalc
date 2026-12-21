@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-21 batch (25): no-impression pages only — money 14, health 9, us 1, ca 1; 'Calculator' kept only for period and BAC, where it is the main search
+    'en/money/net-to-gross-calculator.html': (
+        'Net to Gross Pay: What Salary Do You Need?',
+        'Enter the take-home pay you want to find the gross salary behind it, using 2026 US federal tax, Social Security, Medicare and your state rate, or one flat rate.'),
+    'en/money/annual-income-calculator.html': (
+        'How Much Do I Make a Year? Hourly to Yearly Pay',
+        'Enter hourly, daily, weekly, biweekly or monthly pay with your hours and paid weeks to see your yearly income before tax and every other pay period.'),
+    'en/money/prorated-rent-calculator.html': (
+        'Prorated Rent: How Much for a Partial Month?',
+        'Enter the monthly rent and your move-in or move-out date to see the daily rate and what you owe, by actual days, a 365-day year or a 30-day month.'),
+    'en/money/lottery-tax-calculator.html': (
+        'Lottery After Taxes 2027: How Much Do You Keep?',
+        'Enter your prize, other income and state rate to see the federal tax, the 24% withheld on prizes over $5,000 and what you may still owe when you file.'),
+    'en/money/401k-early-withdrawal-calculator.html': (
+        '401k Early Withdrawal Penalty: How Much You Lose',
+        'Enter the amount and your federal and state tax rates to see the penalty, the tax and what is left of an early 401(k) withdrawal, with or without an exception.'),
+    'en/money/28-36-rule-calculator.html': (
+        'How Much House Can I Afford? The 28/36 Rule',
+        'Enter your monthly income, debts and mortgage rate to see the highest housing payment under both tests and the loan amount it could support.'),
+    'en/money/down-payment-calculator.html': (
+        'How Much Down Payment for a House? Cash to Close',
+        'Enter the home price, down payment %, closing costs and savings to see the cash you need, your loan size and how many months it takes to save the rest.'),
+    'en/money/rent-split-calculator.html': (
+        'How to Split Rent: By Income, Room Size or Equally',
+        "Enter the rent, shared bills and each roommate's room size or income to see what up to four people pay under an equal, by-room, by-income or mixed split."),
+    'en/money/fha-loan-calculator.html': (
+        'FHA Mortgage Insurance 2026: How Much Is MIP per Month?',
+        'Enter the home price, down payment and rate to see your FHA payment with upfront and monthly MIP. Includes the 2026 MIP chart and loan limits.'),
+    'en/money/va-loan-calculator.html': (
+        'VA Funding Fee: How Much Will You Pay?',
+        'Choose the loan type, first or later use and down payment to see your VA funding fee, then the monthly payment with the fee financed or paid at closing.'),
+    'en/money/silver-melt-value-calculator.html': (
+        'Silver Melt Value: How Much Is Your Silver Worth?',
+        'Enter weight, purity (925 sterling, 900 coin, 999 fine) and the spot price to see the melt value and what a buyer paying a set share might offer.'),
+    'en/money/us-income-percentile-calculator.html': (
+        'Household Income Percentile: Where Do You Rank in the US?',
+        'Enter your household income and age group to see your percentile, which fifth you fall in and how you compare with the median, using 2024 Census data.'),
+    'en/money/money-factor-calculator.html': (
+        'Money Factor to APR: What Is Your Lease Rate?',
+        'Enter a lease money factor to get the APR, or go the other way. Add cap cost, residual and term to see the monthly rent charge and base payment.'),
+    'en/money/net-worth-calculator.html': (
+        'What Is My Net Worth? Add Assets, Subtract Debts',
+        'Enter your home, car, savings, investments, mortgage and other debts to see your net worth, home equity and net worth without your home.'),
+    'en/health/tdee-calculator.html': (
+        'How Many Calories Do I Burn a Day? TDEE by Activity',
+        'Enter sex, age, weight, height and activity level to estimate the calories you burn in a day (TDEE), based on the Mifflin-St Jeor equation.'),
+    'en/health/weight-loss-calorie-calculator.html': (
+        'Calorie Deficit: How Many Calories to Lose Weight?',
+        'Enter your details, activity and weekly goal to see your daily burn, the deficit it takes and a calorie target that never drops below a set minimum.'),
+    'en/health/period-calculator.html': (
+        'Period Calculator: When Is My Next Period?',
+        'Enter the first day of your last period and your cycle length to see your next two periods, likely ovulation day, fertile window and cycle day today.'),
+    'en/health/bac-calculator.html': (
+        'BAC Calculator: What Is My Blood Alcohol Level?',
+        'Enter your drinks, body weight and hours since the first one for a rough BAC and how long it may take to clear. Never use it to decide whether to drive.'),
+    'en/health/steps-to-calories-calculator.html': (
+        '10,000 Steps: How Many Calories Do You Burn?',
+        'Enter your steps, weight, step length and walking speed to see the calories your walk burns and how that compares with a food you have in mind.'),
+    'en/health/blood-pressure-category-calculator.html': (
+        'Blood Pressure Chart: Is My Reading High or Normal?',
+        'Enter systolic and diastolic to see your category on both the US (ACC/AHA) and European (ESC 2024) charts. The same reading can differ. Not a diagnosis.'),
+    'en/health/ideal-weight-calculator.html': (
+        'How Much Should I Weigh? Ideal Weight by Height',
+        'Enter your height and sex to compare ideal weight formulas side by side, including Devine, Robinson, Miller, Hamwi, Broca and Lorentz.'),
+    'en/health/creatine-dose-calculator.html': (
+        'How Much Creatine per Day? Dose by Body Weight',
+        'Enter your weight to see a loading dose, the daily maintenance dose and how long loading lasts, plus the option to skip loading.'),
+    'en/health/blood-type-calculator.html': (
+        'Baby Blood Type from Parents: A, B, AB or O?',
+        "Pick both parents' ABO and Rh types to see which blood types their child could have and how likely each one is."),
+    'us/debt-to-income-calculator.html': (
+        'Debt-to-Income Ratio 2026: Is Your DTI Too High?',
+        'Enter income, housing payment and other debts to get your front-end and back-end DTI, then compare it with Fannie Mae, FHA, VA and USDA limits.'),
+    'ca/hourly-to-salary-calculator.html': (
+        'Hourly to Salary in Canada: How Much a Year After Tax?',
+        'Enter your hourly wage, hours and province to see yearly, monthly, biweekly and weekly pay, take-home after tax and the local minimum wage.'),
     # 2026-12-20 batch (25): no-impression pages only — money 20, health 5; 'Calculator' kept where it is the main search (apr, ltv, 401k, balloon, bridge, recast, coast fire, annuity, interest-only, hsa, stamp duty, stock split)
     'en/money/biweekly-mortgage-calculator.html': (
         'Biweekly Mortgage Payments: How Much Do You Save?',
