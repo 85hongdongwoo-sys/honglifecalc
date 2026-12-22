@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-22 batch (25): no-impression pages only — money 14, health 11; 'Calculator' kept only for macro, pack years and sweat rate, where it is the main search
+    'en/money/401k-match-calculator.html': (
+        '401k Match 2027: How Much Free Money Are You Missing?',
+        "Enter your salary, contribution and your employer's match formula to see the match you get, any match you leave on the table and how it grows, with 2027 limits."),
+    'en/money/fire-number-calculator.html': (
+        'FIRE Number: How Much Do I Need to Retire Early?',
+        'Enter your yearly spending, savings and expected return to see the nest egg you need at a 4% or 3.5% safe withdrawal rate, in any currency.'),
+    'en/money/emergency-fund-calculator.html': (
+        'How Much Emergency Fund Do I Need? See How Long It Lasts',
+        'Enter your essential monthly costs, savings and other income to see how many months your money would last if your pay stopped, against a 3 to 6 month target.'),
+    'en/money/cost-of-having-a-baby-calculator.html': (
+        'Cost of Having a Baby: How Much From Birth to 18?',
+        'Enter what you pay for the birth after insurance and your spending level to estimate the cost of a baby and of raising a child up to the age you choose.'),
+    'en/money/wedding-budget-calculator.html': (
+        'How Much Does a Wedding Cost? Your Cost per Guest',
+        'Enter your guest count, catering per plate, venue and other costs to see the total, the cost per guest and how much gifts may offset it.'),
+    'en/money/payday-loan-calculator.html': (
+        'Payday Loan APR: How Much Does It Really Cost?',
+        'Enter the amount, the fee per 100 borrowed and the term to turn the fee into an annual rate and see the total cost, including each time the loan is rolled over.'),
+    'en/money/lease-mileage-calculator.html': (
+        'Lease Mileage Overage: How Much Will You Owe?',
+        'Enter your yearly allowance, lease term and distance driven so far to project your mileage at turn-in and the excess charge for going over, in miles or km.'),
+    'en/money/car-refinance-calculator.html': (
+        'Should I Refinance My Car? Savings After Fees',
+        'Enter your payoff amount, current rate, months left and the new rate and term to compare payments and see whether refinancing saves money after fees.'),
+    'en/money/budget-calculator.html': (
+        '50/30/20 Budget: How Much for Needs, Wants, Savings?',
+        "Enter your take-home pay and monthly costs to see what's left each month and how your spending and saving line up with the 50/30/20 guideline."),
+    'en/money/california-tax-calculator.html': (
+        'California Tax Brackets 2026: How Much Will You Owe?',
+        'Enter your California AGI, filing status and deductions to estimate your 2026 state income tax, with brackets for single, joint and head of household filers.'),
+    'en/money/loss-recovery-calculator.html': (
+        'Stock Down? How Much Gain You Need to Break Even',
+        'Enter your loss in percent to see the gain needed to get back to even, and how many years the recovery would take at your expected annual return.'),
+    'en/money/rule-of-72-calculator.html': (
+        'Rule of 72: How Long to Double Your Money?',
+        'Enter an annual return to estimate how many years money takes to double, triple or quadruple, using the rules of 72, 114 and 144.'),
+    'en/money/52-week-savings-challenge-calculator.html': (
+        '52 Week Savings Challenge: Chart and Running Total',
+        'Pick your weekly step to see every deposit and the running total for all 52 weeks, increasing or reverse, and how much you have saved so far.'),
+    'en/money/credit-utilization-calculator.html': (
+        'What Is My Credit Utilization? Overall and per Card',
+        'Enter each card as balance / limit to see your overall and highest single-card utilization, your available credit and how much to pay down to reach a target.'),
+    'en/health/macro-calculator.html': (
+        'Macro Calculator: How Many Grams of Protein, Carbs, Fat?',
+        'Enter your daily calories and pick a split such as 4:4:2, 5:3:2, keto, low-fat or zone 40:30:30 to see grams of protein, carbs and fat per day.'),
+    'en/health/pregnancy-weight-gain-calculator.html': (
+        'How Much Weight Should I Gain During Pregnancy?',
+        'Enter your height, weight before pregnancy, weight now and week to compare your gain with the IOM range for your BMI, for one baby or twins.'),
+    'en/health/caffeine-dose-calculator.html': (
+        'How Much Caffeine Is Too Much? What Is Left at Bedtime',
+        'Enter your weight, the caffeine you had and the hours until bed to see how much is still in your body at bedtime and how it compares with the adult daily limit.'),
+    'en/health/alcohol-unit-calculator.html': (
+        'Alcohol Units per Week: How Many Do You Drink?',
+        'Enter up to three kinds of drink with their size and strength to add up your weekly UK alcohol units and compare them with the 14-unit guideline.'),
+    'en/health/sodium-salt-converter.html': (
+        'Sodium to Salt: Convert mg of Sodium to Grams of Salt',
+        'Enter sodium in mg from a food label to see the same amount as grams of table salt and as a share of the WHO daily sodium limit.'),
+    'en/health/hba1c-glucose-converter.html': (
+        'A1c to Average Glucose: What Does Your A1c Mean?',
+        'Enter your HbA1c in percent to see estimated average glucose in mg/dL and mmol/L, the IFCC value in mmol/mol and the ADA category it falls in.'),
+    'en/health/lean-bulk-calorie-calculator.html': (
+        'Lean Bulk Calories: How Much Surplus per Day?',
+        'Enter your sex, age, weight, height and activity to see your maintenance calories plus the surplus you choose, a rough monthly weight gain and a protein range.'),
+    'en/health/omega-3-calculator.html': (
+        'How Much Omega-3 per Day? EPA and DHA From Fish',
+        'Enter your weekly fatty fish servings and fish-oil capsules to see your average daily EPA + DHA and how it compares with the usual adult target.'),
+    'en/health/vitamin-c-intake-calculator.html': (
+        'How Much Vitamin C per Day? RDA and Upper Limit',
+        'Enter your sex, whether you smoke and your daily intake to see your vitamin C RDA and how your intake compares with the tolerable upper limit.'),
+    'en/health/pack-years-calculator.html': (
+        'Pack Years Calculator: How Much Have You Smoked?',
+        'Enter cigarettes per day and years smoked to see your pack-years, the measure doctors record for lifetime smoking. For information only, not a diagnosis.'),
+    'en/health/sweat-rate-calculator.html': (
+        'Sweat Rate Calculator: How Much to Drink After Exercise',
+        'Enter your weight before and after a session, what you drank and how long it lasted to see your sweat rate per hour, weight lost and how much to drink after.'),
     # 2026-12-21 batch (25): no-impression pages only — money 14, health 9, us 1, ca 1; 'Calculator' kept only for period and BAC, where it is the main search
     'en/money/net-to-gross-calculator.html': (
         'Net to Gross Pay: What Salary Do You Need?',
