@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-23 batch (25): no-impression pages only — en/money investing, tax and budgeting; 'Calculator' kept where it is the top search (DRIP, dividend growth, stock average, CAGR, liquidation price, margin call, gas fee, expense ratio, credit card rewards, savings goal, 403b, AMT, AGI, margin interest, sinking fund, home value)
+    'en/money/drip-calculator.html': (
+        'Dividend Reinvestment Calculator: DRIP Growth After Tax',
+        'Enter your starting amount, yearly additions, yield, price growth and dividend tax rate to see how reinvested dividends grow your holding, in any currency.'),
+    'en/money/dividend-growth-calculator.html': (
+        'Dividend Growth Calculator: Future Payout and Yield on Cost',
+        "Enter today's yearly dividend, its growth rate, what you paid and the years to see how much the payout could grow and what it yields on your original cost."),
+    'en/money/real-return-calculator.html': (
+        'Real Rate of Return: How Much Do You Earn After Inflation?',
+        'Enter your nominal return, inflation and tax on gains to see your real return with the Fisher equation and how your purchasing power grows over the years.'),
+    'en/money/average-cost-calculator.html': (
+        'Stock Average Calculator: New Price After Averaging Down',
+        "Enter the shares you hold, your average cost and a new buy to see your new average cost per share and where you stand at today's price. Works for coins too."),
+    'en/money/cagr-calculator.html': (
+        'CAGR Calculator: What Yearly Growth Rate Did You Get?',
+        'Enter a starting value, an ending value and the number of years to get the compound annual growth rate, the one steady yearly rate that links the two.'),
+    'en/money/crypto-liquidation-price-calculator.html': (
+        'Liquidation Price Calculator: At What Price Am I Liquidated?',
+        'Enter your entry price, leverage, long or short and the maintenance margin rate to find the price where an isolated crypto futures position is force-closed.'),
+    'en/money/apr-to-apy-converter.html': (
+        'APR vs APY: Convert Rates With Any Compounding',
+        'Enter an APR or an APY and how often interest compounds, from yearly to daily, to turn one into the other for savings accounts, loans and crypto staking.'),
+    'en/money/margin-call-calculator.html': (
+        'Margin Call Calculator: How Far Can Prices Fall?',
+        'Enter your shares, margin loan and required maintenance ratio (collateral ÷ loan) to see your ratio, the call line and how far prices can drop before a call.'),
+    'en/money/crypto-gas-fee-calculator.html': (
+        'Gas Fee Calculator: Gwei to USD Cost of an ETH Transfer',
+        'Enter gas used, the gas price in gwei and the ETH price to see what a transaction costs in your currency and what share of the amount you send goes to the fee.'),
+    'en/money/backdoor-roth-tax-calculator.html': (
+        'Backdoor Roth Pro Rata Rule: How Much Tax in 2027?',
+        'Enter your non-deductible basis, other pre-tax IRA balances on December 31, the amount converted and your tax rate to see how much of the conversion is taxed.'),
+    'en/money/expense-ratio-calculator.html': (
+        'Expense Ratio Calculator: How Much Do Fund Fees Cost You?',
+        "Enter a starting amount, monthly contributions, the return and two funds' expense ratios to compare how much each fee takes from your balance over time."),
+    'en/money/buying-power-calculator.html': (
+        'Buying Power of the Dollar: What Is Past Money Worth Now?',
+        "Enter an amount and the CPI of two years to see what a past sum would buy today, or what today's money was worth then. Defaults use US CPI-U, 2000 and 2024."),
+    'en/money/disposable-income-calculator.html': (
+        'Disposable Income: How Much Is Left After Tax?',
+        'Enter gross monthly income, your average income tax rate and social insurance contributions to see what is left of your pay after compulsory deductions.'),
+    'en/money/cash-back-calculator.html': (
+        'Credit Card Rewards Calculator: How Much Cash Back a Year?',
+        'Enter monthly spending and cash back rates by category, with a spending cap, annual fee and sign-up bonus, to see the net rewards a card pays you each year.'),
+    'en/money/future-salary-calculator.html': (
+        'Future Salary With Raises and Inflation: What Will I Earn?',
+        "Enter your yearly salary, expected raise, years from now and inflation to see your future pay and what it is worth in today's money."),
+    'en/money/dream-savings-calculator.html': (
+        'Savings Goal Calculator: How Much to Save per Month?',
+        'Enter what your goal costs today, the years until you want it, savings you have, the return and inflation to find the monthly amount that gets you there.'),
+    'en/money/403b-calculator.html': (
+        '403b Calculator 2027: Max Contribution and Catch-Up',
+        'Check your 2027 or 2026 403(b) limit with the age catch-up and the 15-year service catch-up, then see how your contributions could grow. Enter your pay and age.'),
+    'en/money/amt-calculator.html': (
+        'AMT Calculator 2027: Will I Owe Alternative Minimum Tax?',
+        'Enter filing status, taxable income and AMT adjustments such as exercised ISOs to estimate AMT with the 2027 or 2026 exemption, phase-out and 26%/28% rates.'),
+    'en/money/adjusted-gross-income-calculator.html': (
+        'AGI Calculator: Adjusted Gross Income for Form 1040',
+        'Enter wages, interest, capital gains, business profit and other income, then subtract adjustments to get adjusted gross income, the figure on Form 1040 line 11.'),
+    'en/money/illinois-tax-calculator.html': (
+        'Illinois Income Tax 2026: How Much per Paycheck?',
+        'Enter your Illinois base income, exemptions and pay frequency to estimate the flat state income tax for the year and per paycheck after the exemption.'),
+    'en/money/margin-interest-calculator.html': (
+        'Margin Interest Calculator: What Does My Margin Loan Cost?',
+        'Enter your margin balance, the yearly rate and the days borrowed to see the interest per day, for the period and per year, on an Actual/360 or Actual/365 basis.'),
+    'en/money/sinking-fund-calculator.html': (
+        'Sinking Fund Calculator: Payment to Reach a Future Cost',
+        'Enter the amount you need, the years until then, the interest the fund earns and how often you deposit to find the regular payment that reaches the target.'),
+    'en/money/back-to-school-calculator.html': (
+        'Back to School Shopping List: Cost per Child vs Budget',
+        'Type your list as item, quantity and price to add up the back to school cost per child and for all your children, and see how much budget is left or over.'),
+    'en/money/credit-card-minimum-spend-calculator.html': (
+        'Credit Card Minimum Spend: How Much More to Spend?',
+        'Enter the spending a card benefit needs, what already counts, the benefit and the annual fee to see how much more to spend and the effective discount you get.'),
+    'en/money/home-value-calculator.html': (
+        'Home Value Calculator: Estimate What Your House Is Worth',
+        'Grow what you paid by a yearly appreciation rate or a house price index to estimate value today, plus your equity and loan-to-value if you still owe a mortgage.'),
     # 2026-12-22 batch (25): no-impression pages only — money 14, health 11; 'Calculator' kept only for macro, pack years and sweat rate, where it is the main search
     'en/money/401k-match-calculator.html': (
         '401k Match 2027: How Much Free Money Are You Missing?',
