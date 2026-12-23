@@ -74,6 +74,7 @@
       whatsapp: 'https://wa.me/?text=' + enc(txt + ' ' + u),
       facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(u),
       x: 'https://twitter.com/intent/tweet?url=' + enc(u) + '&text=' + enc(t),
+      linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + enc(u),  /* 네덜란드 (nl 2026-12-23) */
       telegram: 'https://t.me/share/url?url=' + enc(u) + '&text=' + enc(t),
       line: 'https://social-plugins.line.me/lineit/share?url=' + enc(u),  /* 일본 (jp 2026-12-23) */
       hatena: 'https://b.hatena.ne.jp/entry/panel/?url=' + enc(u),

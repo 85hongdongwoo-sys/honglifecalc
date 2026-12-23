@@ -235,7 +235,7 @@ html body.rd .rd-tt h1 b{color:var(--rd-pri);font-weight:600;background:none;-we
 .rd-pop{margin-top:10px;background:#fff;border:1px solid #c7d2fe;border-radius:14px;padding:12px 14px;font-size:14px}
 .rd-pop[hidden]{display:none}
 .rd-pv{border-radius:18px;background:linear-gradient(160deg,#6366f1,#4338ca 55%,#1e1b4b);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;gap:10px;min-height:220px;overflow:hidden}
-.rd-pv.has-img{padding:0;background:var(--rd-soft)}.rd-pv.has-img img{width:100%;height:100%;object-fit:cover;display:block}
+.rd-pv.has-img{padding:0;background:var(--rd-soft);min-height:0;aspect-ratio:16/9;align-self:center}.rd-pv.has-img img{width:100%;height:100%;object-fit:cover;display:block}
 .rd-pv .pc{background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:3px 12px;font-size:12.5px}
 .rd-pv .pm{background:#fff;border-radius:14px;padding:14px 16px;width:min(280px,100%);box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
 .rd-pv .pm img{width:44px;height:44px;display:block;margin-bottom:6px}

@@ -151,7 +151,7 @@ def publishable(r):
         return False
     if not r.get('key_checked'):  # only keys compared with the official source (rounds from _add/ wait for review)
         return False
-    if r.get('key_status_local') and re.search(r'provis|prelim|참고', str(r.get('key_status_local')), re.I):
+    if r.get('key_status_local') and re.search(r'provis|prelim|참고|參考|参考|暫定|가답안|preliminar|provisório|provisoire|vorläufig', str(r.get('key_status_local')), re.I):
         return False
     return True
 

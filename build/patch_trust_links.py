@@ -25,7 +25,8 @@ XS = re.compile(r'<div class="hl-xs"[^>]*>.*?</div>', re.S)
 
 def labels(lang):
     lang = (lang or 'en').lower()
-    return L.get(lang) or L.get(lang.split('-')[0]) or L['en']
+    # 'zh-Hant-TW'(대만 70쪽)이 'zh'(간체)로 떨어지던 것 → 앞 두 마디('zh-hant')도 찾음 (tw 2026-12-23)
+    return L.get(lang) or L.get('-'.join(lang.split('-')[:2])) or L.get(lang.split('-')[0]) or L['en']
 
 
 def work(p):

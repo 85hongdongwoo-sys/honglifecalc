@@ -1,0 +1,1317 @@
+{
+ "cc": "nz",
+ "lang": "en-NZ",
+ "country": "New Zealand",
+ "flag": "🇳🇿",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-NZ",
+ "_note": "뉴질랜드 영어(/nz/). 만드는 스크립트: data/_make_nz.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "save",
+  "estate",
+  "money",
+  "car",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "facebook",
+  "whatsapp",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "For information only — not medical advice. Please talk to your GP, midwife or other health professional.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "money"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or financial advice. Rules and rates change, so check with Inland Revenue, Employment New Zealand or Work and Income, or talk to a tax agent or financial adviser.",
+ "rules": [
+  [
+   "/nz/benefits/",
+   "benefits"
+  ],
+  [
+   "/nz/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/nz/take-home-pay-calculator.html": "gw",
+  "/nz/minimum-wage-calculator.html": "gw",
+  "/nz/holiday-pay-calculator.html": "gw",
+  "/nz/public-holiday-pay-calculator.html": "gw",
+  "/nz/gst-calculator.html": "tax",
+  "/nz/paid-parental-leave-calculator.html": "benefits",
+  "/nz/kiwisaver-calculator.html": "save",
+  "/nz/retirement-savings-calculator.html": "save",
+  "/nz/savings-goal-calculator.html": "save",
+  "/nz/emergency-fund-calculator.html": "save",
+  "/nz/compound-interest-calculator.html": "stock",
+  "/nz/rent-vs-buy-calculator.html": "estate",
+  "/nz/loan-amortization-calculator.html": "estate",
+  "/nz/debt-payoff-calculator.html": "money",
+  "/nz/50-30-20-budget-calculator.html": "money",
+  "/nz/inflation-calculator.html": "money",
+  "/nz/fuel-cost-calculator.html": "car",
+  "/nz/road-user-charges-calculator.html": "car",
+  "/nz/benefits/": "benefits"
+ },
+ "label_names": {
+  "/nz/take-home-pay-calculator.html": "Take-home pay (PAYE) 2026/27",
+  "/nz/minimum-wage-calculator.html": "Minimum wage 2026",
+  "/nz/holiday-pay-calculator.html": "8% holiday pay",
+  "/nz/public-holiday-pay-calculator.html": "Public holiday pay",
+  "/nz/gst-calculator.html": "GST: add or remove 15%",
+  "/nz/paid-parental-leave-calculator.html": "Paid parental leave 2026",
+  "/nz/kiwisaver-calculator.html": "KiwiSaver contributions",
+  "/nz/retirement-savings-calculator.html": "Retirement savings",
+  "/nz/savings-goal-calculator.html": "Savings goal",
+  "/nz/emergency-fund-calculator.html": "Emergency fund",
+  "/nz/compound-interest-calculator.html": "Compound interest",
+  "/nz/rent-vs-buy-calculator.html": "Rent or buy?",
+  "/nz/loan-amortization-calculator.html": "Loan repayment schedule",
+  "/nz/debt-payoff-calculator.html": "Debt payoff",
+  "/nz/50-30-20-budget-calculator.html": "50/30/20 budget",
+  "/nz/inflation-calculator.html": "Inflation",
+  "/nz/fuel-cost-calculator.html": "Fuel cost per trip",
+  "/nz/road-user-charges-calculator.html": "Road user charges (RUC)",
+  "/nz/benefits/": "Government support & benefits"
+ },
+ "folds_default": [
+  [
+   "Tax",
+   [
+    [
+     "Inland Revenue (IRD)",
+     "https://www.ird.govt.nz"
+    ],
+    [
+     "IRD — GST",
+     "https://www.ird.govt.nz/gst"
+    ]
+   ]
+  ],
+  [
+   "Work & pay",
+   [
+    [
+     "Employment NZ — annual holidays",
+     "https://www.employment.govt.nz/leave-and-holidays/annual-holidays/"
+    ],
+    [
+     "Employment NZ — minimum wage",
+     "https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026"
+    ]
+   ]
+  ],
+  [
+   "Support",
+   [
+    [
+     "Work and Income",
+     "https://www.workandincome.govt.nz"
+    ],
+    [
+     "IRD — paid parental leave",
+     "https://ird.govt.nz/paid-parental-leave/working-out-your-entitlement/employees"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "pay-and-work",
+   "name": "Pay & work",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Take-home pay after PAYE, ACC and KiwiSaver, the minimum wage, 8% holiday pay and public holiday pay — 2026/27 rules.",
+   "about": "Pay calculators for New Zealand: work out your take-home pay after PAYE, the ACC earners’ levy and KiwiSaver for the 2026/27 tax year, turn the minimum wage into weekly and yearly pay, and see what 8% holiday pay and working on a public holiday come to under the Holidays Act 2003.",
+   "ex": "take-home pay, holiday pay",
+   "subcats": [
+    [
+     "Take-home pay",
+     "take-home|paye"
+    ],
+    [
+     "Minimum wage",
+     "minimum-wage"
+    ],
+    [
+     "Holiday pay",
+     "holiday"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tax on your pay",
+     [
+      [
+       "Inland Revenue (IRD)",
+       "https://www.ird.govt.nz"
+      ],
+      [
+       "IRD — KiwiSaver",
+       "https://www.ird.govt.nz/kiwisaver"
+      ]
+     ]
+    ],
+    [
+     "Holidays & leave",
+     [
+      [
+       "Employment NZ — annual holidays",
+       "https://www.employment.govt.nz/leave-and-holidays/annual-holidays/"
+      ],
+      [
+       "Employment NZ — public holidays",
+       "https://www.employment.govt.nz/leave-and-holidays/public-holidays/"
+      ]
+     ]
+    ],
+    [
+     "Law & minimum wage",
+     [
+      [
+       "Holidays Act 2003",
+       "https://www.legislation.govt.nz/act/public/2003/0129/latest/whole.html"
+      ],
+      [
+       "Employment NZ — minimum wage",
+       "https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "tax-and-gst",
+   "name": "Tax & GST",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Add 15% GST to a price or take it out of a GST-inclusive price.",
+   "about": "Tax calculators built on Inland Revenue rules: add 15% GST to a price, or work out how much GST is inside a GST-inclusive amount (price × 3 ÷ 23). PAYE on your pay is under Pay & work.",
+   "ex": "GST",
+   "subcats": [
+    [
+     "GST",
+     "gst"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "GST",
+     [
+      [
+       "IRD — GST",
+       "https://www.ird.govt.nz/gst"
+      ]
+     ]
+    ],
+    [
+     "Inland Revenue",
+     [
+      [
+       "Inland Revenue (IRD)",
+       "https://www.ird.govt.nz"
+      ]
+     ]
+    ],
+    [
+     "Tax on interest",
+     [
+      [
+       "IRD — tax on interest (RWT)",
+       "https://www.ird.govt.nz/income-tax/withholding-taxes/resident-withholding-tax-rwt/using-the-right-rwt-tax-rate"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "support-and-benefits",
+   "name": "Support & benefits",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Paid parental leave, Working for Families, Jobseeker Support and other government payments.",
+   "about": "A guide to the main government support in New Zealand — Working for Families, Jobseeker Support and other Work and Income payments — plus a paid parental leave estimate. Always check what you can get with Work and Income or Inland Revenue.",
+   "ex": "parental leave, Working for Families",
+   "subcats": [
+    [
+     "Parental leave",
+     "parental"
+    ],
+    [
+     "Benefits",
+     "benefits"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Benefits",
+     [
+      [
+       "Work and Income",
+       "https://www.workandincome.govt.nz"
+      ]
+     ]
+    ],
+    [
+     "Paid parental leave",
+     [
+      [
+       "IRD — paid parental leave",
+       "https://ird.govt.nz/paid-parental-leave/working-out-your-entitlement/employees"
+      ]
+     ]
+    ],
+    [
+     "Students",
+     [
+      [
+       "StudyLink — student loans and allowances",
+       "https://www.studylink.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "kiwisaver-and-savings",
+   "name": "KiwiSaver & savings",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "KiwiSaver contributions, retirement savings, a savings goal and an emergency fund.",
+   "about": "Savings calculators: your KiwiSaver contributions from you, your employer and the government, how big a nest egg you need to retire, how much to put away each month to reach a goal and how much to keep in an emergency fund.",
+   "ex": "KiwiSaver, savings goal",
+   "subcats": [
+    [
+     "KiwiSaver",
+     "kiwisaver"
+    ],
+    [
+     "Retirement",
+     "retire"
+    ],
+    [
+     "Goals",
+     "goal"
+    ],
+    [
+     "Emergency fund",
+     "emergency"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "KiwiSaver",
+     [
+      [
+       "IRD — KiwiSaver",
+       "https://www.ird.govt.nz/kiwisaver"
+      ]
+     ]
+    ],
+    [
+     "Money guides",
+     [
+      [
+       "Sorted — money guides",
+       "https://sorted.org.nz/"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Reserve Bank of New Zealand",
+       "https://www.rbnz.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "home-and-mortgage",
+   "name": "Home & mortgage",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Rent or buy, and a repayment schedule for a mortgage or any other loan.",
+   "about": "Calculators for buying a home: whether renting or buying leaves you better off over the years, and a repayment schedule that shows how much of each payment goes on interest and how much pays down your mortgage or loan.",
+   "ex": "rent or buy, mortgage repayments",
+   "subcats": [
+    [
+     "Rent or buy",
+     "rent"
+    ],
+    [
+     "Repayments",
+     "amortization|loan"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Interest rates",
+     [
+      [
+       "Reserve Bank of New Zealand",
+       "https://www.rbnz.govt.nz/"
+      ]
+     ]
+    ],
+    [
+     "Money guides",
+     [
+      [
+       "Sorted — money guides",
+       "https://sorted.org.nz/"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Stats NZ — consumers price index",
+       "https://www.stats.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "debt-and-budget",
+   "name": "Debt & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Pay off a credit card or loan, a 50/30/20 budget and what inflation does to your money.",
+   "about": "Budget and debt calculators: how many months it takes to pay off a credit card or personal loan, a simple 50/30/20 split of your take-home pay and what inflation does to prices and your savings over time.",
+   "ex": "debt payoff, budget, inflation",
+   "subcats": [
+    [
+     "Debt",
+     "debt"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Money guides",
+     [
+      [
+       "Sorted — money guides",
+       "https://sorted.org.nz/"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Stats NZ — consumers price index",
+       "https://www.stats.govt.nz/"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Reserve Bank of New Zealand",
+       "https://www.rbnz.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "business",
+   "name": "Business",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Calculators for small businesses and sole traders.",
+   "about": "Calculators for small businesses and sole traders. Our New Zealand business calculators are on the way — for now, see the full library.",
+   "ex": "business",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-fuel",
+   "name": "Cars & fuel",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Fuel cost for any trip and road user charges (RUC) for EVs, plug-in hybrids and diesel vehicles.",
+   "about": "Car calculators for New Zealand: the fuel cost of a trip from the distance, your car’s consumption in litres per 100 km and the price per litre, what each person pays if you share the ride, and road user charges (RUC) for electric, plug-in hybrid and diesel vehicles.",
+   "ex": "fuel cost, RUC",
+   "subcats": [
+    [
+     "Fuel",
+     "fuel"
+    ],
+    [
+     "Road user charges",
+     "road-user"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "RUC rates",
+     [
+      [
+       "NZTA — RUC rates",
+       "https://www.nzta.govt.nz/vehicles/road-user-charges/ruc-rates-and-transaction-fees"
+      ]
+     ]
+    ],
+    [
+     "EVs",
+     [
+      [
+       "NZTA — RUC for electric vehicles",
+       "https://nzta.govt.nz/vehicles/road-user-charges/ruc-for-electric-vehicles"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Stats NZ — consumers price index",
+       "https://www.stats.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Handy tools for everyday life.",
+   "about": "Handy tools for everyday life. More New Zealand tools are on the way — for now, see the full library.",
+   "ex": "tools",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "ncea-and-exams",
+   "name": "NCEA & exams",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "NCEA past exam papers and assessment schedules from NZQA, and the rank score for university entry — in preparation.",
+   "about": "NCEA past exam papers and assessment schedules published by NZQA, plus how universities work out a rank score from your NCEA results. Each paper is checked against the official source before it opens here.",
+   "ex": "NCEA, rank score",
+   "subcats": [],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Past exams",
+     [
+      [
+       "NZQA — Calculus 91262 papers",
+       "https://www.nzqa.govt.nz/ncea/assessment/view-detailed.do?standardNumber=91262"
+      ],
+      [
+       "NZQA — NCEA",
+       "https://www.nzqa.govt.nz/"
+      ]
+     ]
+    ],
+    [
+     "University entry",
+     [
+      [
+       "University of Auckland — rank scores",
+       "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/rank-scores.html"
+      ]
+     ]
+    ],
+    [
+     "Student support",
+     [
+      [
+       "StudyLink — student loans and allowances",
+       "https://www.studylink.govt.nz/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "investing",
+   "name": "Investing",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Compound interest on a lump sum with monthly deposits.",
+   "about": "Investing calculators: see how a starting amount and regular deposits grow with compound interest. Past returns don’t guarantee future returns.",
+   "ex": "compound interest",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Money guides",
+     [
+      [
+       "Sorted — money guides",
+       "https://sorted.org.nz/"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Reserve Bank of New Zealand",
+       "https://www.rbnz.govt.nz/"
+      ]
+     ]
+    ],
+    [
+     "Tax on interest",
+     [
+      [
+       "IRD — tax on interest (RWT)",
+       "https://www.ird.govt.nz/income-tax/withholding-taxes/resident-withholding-tax-rwt/using-the-right-rwt-tax-rate"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kilojoules, fitness and wellbeing calculators.",
+   "about": "Health, fitness and wellbeing calculators. Results are for information only and don’t replace advice from your GP.",
+   "ex": "BMI, kilojoules",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-kids",
+   "name": "Pregnancy & kids",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Due dates, ovulation and the cost of raising children.",
+   "about": "Calculators for pregnancy and raising children.",
+   "ex": "due date, ovulation",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "maths-and-statistics",
+   "name": "Maths & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentages, fractions, geometry, statistics and more.",
+   "about": "Maths and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulas.",
+   "about": "Physics and chemistry calculators with the formulas shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Data sizes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature and more.",
+   "about": "Everyday unit converters for metric measures.",
+   "ex": "km to miles, kg",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Rugby, netball and cricket stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "rugby, odds",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI tool costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business maths.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Summer holidays & Christmas",
+   "sd": "What people are checking right now",
+   "items": [
+    "/nz/public-holiday-pay-calculator.html",
+    "/nz/holiday-pay-calculator.html",
+    "/nz/50-30-20-budget-calculator.html",
+    "/nz/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "New tax year from 1 April",
+   "sd": "What people are checking right now",
+   "items": [
+    "/nz/take-home-pay-calculator.html",
+    "/nz/minimum-wage-calculator.html",
+    "/nz/kiwisaver-calculator.html",
+    "/nz/gst-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Mid-year money check",
+   "sd": "What people are checking right now",
+   "items": [
+    "/nz/take-home-pay-calculator.html",
+    "/nz/paid-parental-leave-calculator.html",
+    "/nz/emergency-fund-calculator.html",
+    "/nz/road-user-charges-calculator.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Pay & work",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/nz/take-home-pay-calculator.html",
+    "/nz/minimum-wage-calculator.html",
+    "/nz/holiday-pay-calculator.html",
+    "/nz/public-holiday-pay-calculator.html"
+   ]
+  },
+  {
+   "name": "KiwiSaver & saving",
+   "icon": "ic-save.svg",
+   "items": [
+    "/nz/kiwisaver-calculator.html",
+    "/nz/savings-goal-calculator.html",
+    "/nz/emergency-fund-calculator.html",
+    "/nz/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "name": "Buying a home",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/nz/rent-vs-buy-calculator.html",
+    "/nz/loan-amortization-calculator.html",
+    "/nz/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "name": "On the road",
+   "icon": "ic-car.svg",
+   "items": [
+    "/nz/fuel-cost-calculator.html",
+    "/nz/road-user-charges-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your pay",
+   "items": [
+    "/nz/take-home-pay-calculator.html",
+    "/nz/kiwisaver-calculator.html",
+    "/nz/minimum-wage-calculator.html"
+   ]
+  },
+  {
+   "title": "Time off work",
+   "items": [
+    "/nz/holiday-pay-calculator.html",
+    "/nz/public-holiday-pay-calculator.html",
+    "/nz/paid-parental-leave-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying a home",
+   "items": [
+    "/nz/savings-goal-calculator.html",
+    "/nz/rent-vs-buy-calculator.html",
+    "/nz/loan-amortization-calculator.html"
+   ]
+  },
+  {
+   "title": "Building your savings",
+   "items": [
+    "/nz/emergency-fund-calculator.html",
+    "/nz/compound-interest-calculator.html",
+    "/nz/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "title": "Getting out of debt",
+   "items": [
+    "/nz/50-30-20-budget-calculator.html",
+    "/nz/debt-payoff-calculator.html",
+    "/nz/inflation-calculator.html"
+   ]
+  },
+  {
+   "title": "Running a car",
+   "items": [
+    "/nz/fuel-cost-calculator.html",
+    "/nz/road-user-charges-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: PAYE, GST, KiwiSaver",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "New Zealand <em>Calculators</em> 2026/27",
+  "main_lead": "Take-home pay after PAYE, KiwiSaver, GST, holiday pay and road user charges — free, no sign-up, works on your phone.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "exam papers",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Annual salary ($)",
+  "mo_f1a_v": 65000,
+  "mo_f1b": "Tax year from 1 April",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the maths shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for New Zealand",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official New Zealand rules and rates — Inland Revenue tax rates, the Holidays Act 2003, the minimum wage set each year and the agency behind each payment. The maths runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "copy": "Copy link",
+   "fav": "☆ Save",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "sms": "Text",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick maths on your phone",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Exam dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The maths runs in your own browser."
+   ],
+   [
+    "Where do the rules and rates come from?",
+    "From the official sources listed on each page — for example Inland Revenue for PAYE, GST and KiwiSaver, Employment New Zealand and the Holidays Act 2003 for holiday pay, NZTA for road user charges and Work and Income for benefits."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or financial advice. Always check with Inland Revenue, your employer, the agency in charge or a tax agent."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Check out this calculator:"
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "NCEA & exams <b>past papers and assessment schedules</b>",
+  "home_lead": "NCEA past exam papers and assessment schedules from NZQA. We check each paper against the official source first — papers marked “in preparation” open here once they’ve been checked.",
+  "search_ph": "Search exams: NCEA, rank score…",
+  "rows": [
+   [
+    "NCEA",
+    "group:outro"
+   ],
+   [
+    "University entry",
+    "group:vestibular"
+   ]
+  ],
+  "subjects": [],
+  "links": [],
+  "groups": {
+   "outro": "NCEA",
+   "vestibular": "University entry",
+   "licenca": "Other exams",
+   "servidor": "Other exams",
+   "policia": "Other exams",
+   "militar": "Other exams",
+   "professor": "Other exams"
+  },
+  "tabs": [
+   "NCEA",
+   "University entry",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} assessment schedules",
+  "ban_sub": "Official assessment schedules for {n} papers",
+  "solve_h": "Exams on this site",
+  "solve_sd": "Pick by type or search by name",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We link to the past exam papers and assessment schedules published by NZQA and check them against the official source before they open here. Once a paper is ready, you can sit it with the real time limit — no sign-up — and check your answers against the official assessment schedule.",
+  "prep": "in preparation",
+  "resolve": "Check answers",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Papers & schedules",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>past papers & assessment schedules</b> {y0}–{y1}",
+  "list_title": "{exam} past papers and assessment schedules {y0}–{y1}",
+  "list_desc": "Official {exam} past papers and assessment schedules ({org}). Sit the paper and check your answers against the schedule.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "November",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: official paper and assessment schedule",
+  "round_desc": "Official {exam} {year} paper with the {org} assessment schedule.",
+  "round_h1": "{exam} {year} <b>paper & assessment schedule</b>",
+  "round_lead": "{exam} {year} paper and assessment schedule ({org}). ▶ opens an answer sheet with the clock set to the real time limit.",
+  "applied": "given {d}",
+  "pick_part": "Find your paper below. ▶ opens the answer sheet; once you’ve filled it in, it’s marked straight away.",
+  "file_prova": "Exam paper",
+  "file_gab": "Assessment schedule",
+  "file_essay": "Written answers — see the exam paper",
+  "official": "official file",
+  "whole": "▶ Whole paper · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "withdrawn",
+  "open_item": "not marked",
+  "gab": "schedule",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Check answers” works",
+  "how_resolver": "Tap ▶ next to a paper. A new window opens with the answer sheet and a clock set to the real time limit. Mark your answers; when you finish or time runs out, they’re checked against the official assessment schedule.",
+  "tri_h": "Why your score isn't just the number right",
+  "tri": "When an exam uses scaled scores, each question's difficulty counts. That's why we show the number right by category.",
+  "faq": [
+   [
+    "Where do the answers come from?",
+    "From the official assessment schedules published by {org}. Withdrawn questions count as correct for everyone."
+   ],
+   [
+    "Can I do just one question?",
+    "Yes. Each question has its own ▶ button, with the clock cut to match."
+   ],
+   [
+    "Is the exam paper on this site?",
+    "No. We link to the official papers and assessment schedules ({org}). Keep the exam paper open next to you and mark your answers."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official past exam papers and assessment schedules. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "Answer sheet",
+  "r_card_hint": "Mark the answers you chose. Tap again to clear. When time runs out, it’s marked automatically.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Mark it now or go back and check.",
+  "r_done_go": "Mark it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The paper opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your result",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By question",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} explained",
+  "r_sisu": "More tools",
+  "r_whole": "Whole paper",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your marked attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers and the time left are saved — come back and you’ll see Resume.",
+   "Pen marks and highlights are kept for each paper.",
+   "Every marked attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have a paper in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other years",
+  "r_timeup": "Time’s up. Your paper has been marked.",
+  "r_annulled_note": "Withdrawn questions count as correct for everyone.",
+  "e_title": "{exam} {year} · Written answers",
+  "e_start": "Start",
+  "e_theme": "Question",
+  "e_theme_note": "The question and any resource material are in the official exam paper. Open the paper to read them.",
+  "e_open_pdf": "Open the official paper",
+  "e_open_rubric": "Official assessment schedule",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Hand it in and mark it",
+  "e_self_h": "Mark it yourself with the official assessment schedule",
+  "e_self_note": "Pick a grade for each question (Not Achieved, Achieved, Merit or Excellence) by comparing your working with the official assessment schedule.",
+  "e_total": "Estimated result",
+  "e_tips_h": "Before you hand it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} answers explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Try one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} paper and assessment schedule{secs}",
+  "t_title_1": "{ex} {y} paper and assessment schedule ({a})",
+  "t_title_n": "{ex} {y} papers and assessment schedules ({a}, {b})",
+  "t_desc": "{ex} {y} — {what}. Official paper and assessment schedule ({org}){cads}: sit the paper and check your answers against the schedule.",
+  "t_desc_cads": " for {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — paper & schedule",
+  "t_file_label_only": true,
+  "t_card_only": "Answer sheet",
+  "t_card_only_note": "The exam paper isn’t posted here — keep it open next to you and mark your answers.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} marked?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Years with papers and assessment schedules we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked them.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "{n} papers",
+  "t_home_title": "{cat}: NCEA past papers and assessment schedules | {site}",
+  "result_link": "",
+  "map_video_q": "{exam} {year} question {q} explained",
+  "r_score": "Marks",
+  "r_attempt_note": "Only the first {n} questions you answered are marked.",
+  "r_nopdf": "The exam paper isn’t posted here. Keep it open next to you and mark your answers on the answer sheet.",
+  "t_cad_faq_q": "How do I check my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶. The answer sheet is already loaded with the official assessment schedule for {cad}{ann}.",
+  "t_cad_faq_ann": " — withdrawn questions ({q}) count as correct for everyone",
+  "tabs_all": "All exams",
+  "k_nof": "{n} of {o}",
+  "names": {
+   "ncea-l2-calculus-91262": "NCEA Level 2 Calculus (91262)",
+   "ncea-rank-score": "NCEA rank score for university"
+  },
+  "orgs": {
+   "ncea-l2-calculus-91262": "NZQA",
+   "ncea-rank-score": "University of Auckland · NZQA"
+  }
+ }
+}

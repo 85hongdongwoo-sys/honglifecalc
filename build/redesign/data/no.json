@@ -1,0 +1,1652 @@
+{
+ "_note": "laget av _make_no.py — rediger skriptet, ikke denne filen",
+ "cc": "no",
+ "lang": "nb-NO",
+ "country": "Norge",
+ "flag": "🇳🇴",
+ "site_name": "Hong Life",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "nb-NO",
+ "cat_dir": "kategori",
+ "exam_dir": "eksamen",
+ "notices_slug": "oppdateringer.html",
+ "faq_slug": "sporsmal.html",
+ "date_sep": ".",
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Alle",
+  "all_title": "Alle kategorier",
+  "more": "Mer",
+  "close": "Lukk",
+  "home": "Forside",
+  "search_ph": "Søk etter verktøy",
+  "search_main_ph": "f.eks. lønn etter skatt, mva",
+  "search_cat_ph": "Søk: {ex}",
+  "search_btn": "Søk",
+  "see_subcats": "Underkategorier",
+  "no_result": "Ingen treff i denne kategorien.",
+  "main_h1_html": "<em>Kalkulatorer</em> for Norge",
+  "main_lead": "Lønn, feriepenger, mva., NAV-ytelser, lån og sparing – gratis, uten innlogging, også på mobilen.",
+  "cnt_calcs": "verktøy",
+  "cnt_exams": "eksamener",
+  "cnt_year": "når nye satser kommer",
+  "mo_aria": "Slik fungerer det",
+  "mo_steps": [
+   "Steg 1",
+   "Steg 2",
+   "Steg 3"
+  ],
+  "mo_t1": "Fyll inn tallene dine.",
+  "mo_f1a": "Bruttoårslønn (kr)",
+  "mo_f1a_v": 600000,
+  "mo_f1b": "År",
+  "mo_t2": "Se svaret med en gang.",
+  "mo_f2": "Hver linje i utregningen vises",
+  "mo_t3": "Lagre, sammenlign og bruk som app.",
+  "mo_f3a": "⤓ Kategori-app",
+  "mo_f3a_v": "Virker også uten nett",
+  "mo_f3b": "☆ Mine lagrede",
+  "mo_f3b_v": "Lagres på denne enheten",
+  "sec_new": "Sist oppdatert",
+  "sec_new_sd": "Verktøyene vi har gått gjennom sist",
+  "sec_top": "Mest brukt",
+  "sec_top_sd": "Gratis, uten innlogging.",
+  "sec_topic": "Etter tema",
+  "sec_topic_sd": "Velg det du lurer på akkurat nå",
+  "sec_cat": "Etter kategori",
+  "sec_cat_sd": "Alle kategorier for Norge",
+  "sec_about": "Om Hong Life",
+  "about": "Verktøy laget etter norske regler og satser (arbeidsmiljøloven, ferieloven, folketrygdloven, skatteloven og merverdiavgiftsloven). Utregningen skjer på enheten din, og du trenger ikke å logge inn.",
+  "sec_share": "Lagre og del",
+  "share_lead": "Lagre siden så du finner den igjen, eller send den til noen med en gang.",
+  "pick_tag": "Nytt",
+  "pick_btn": "Sjekk nå →",
+  "use_now": "Bruk nå →",
+  "use_now_btn": "Bruk nå",
+  "app_btn": "⤓ Last ned app",
+  "fav_btn": "☆ Lagre",
+  "fav_on": "★ Lagret",
+  "share_btn": "↗ Del",
+  "copied": "Lenken er kopiert",
+  "insta_tip": "Lenken er kopiert – lim den inn i en story eller i profilen din på Instagram.",
+  "share_names": {
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "whatsapp": "WhatsApp",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-post",
+   "sms": "SMS",
+   "fav": "☆ Mine lagrede",
+   "copy": "Kopier lenke"
+  },
+  "chips_card": [
+   "Gratis",
+   "Uten innlogging"
+  ],
+  "chip_top": "Populær",
+  "uses_default": [
+   "Regn raskt ut på mobilen",
+   "Lagre og sammenlign senere"
+  ],
+  "sub_default": "Fyll inn tallene og se svaret med en gang.",
+  "cat_n": "verktøy",
+  "cat_year": "når nye satser kommer",
+  "cat_zero": "innlogging",
+  "cat_steps": [
+   "Fyll inn tallene",
+   "Se svaret med en gang",
+   "Installer kategori-appen og bruk den uten nett"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Eksempler",
+  "tab_all": "Alle",
+  "tab_calc": "Verktøy",
+  "tab_ex": "Eksempler",
+  "sort_top": "Mest populær",
+  "sort_new": "Nyeste",
+  "sort_az": "A–Å",
+  "saved_h": "⭐ Mine lagrede verktøy",
+  "saved_empty": "Trykk på ☆ Lagre i et verktøy, så dukker det opp her.",
+  "saved_note": "Lagres bare på denne enheten.",
+  "other_cats": "Andre kategorier",
+  "about_cat": "Om denne kategorien",
+  "en_more": "Flere{n} verktøy i denne kategorien på engelsk →",
+  "en_only": "Det finnes ingen norske verktøy i denne kategorien ennå. De engelske versjonene finner du her:",
+  "crumb_cat": "Kategori",
+  "meta_cat": "Kategori",
+  "meta_where": "Brukes på",
+  "meta_where_v": "Nett · Android · iPhone · PC",
+  "meta_price": "Pris",
+  "meta_price_v": "gratis · uten innlogging",
+  "chip_updated": "Oppdatert {y}",
+  "chip_offline": "Virker også uten nett",
+  "how_h": "Slik bruker du det · 3 steg",
+  "step_lbl": "STEG {n}",
+  "step1": "Fyll inn: {fields}",
+  "step1_default": "Fyll inn tallene dine",
+  "step2": "Se svaret linje for linje med en gang",
+  "step3": "Lagre eller del",
+  "flow_now": "(du er her)",
+  "flow_h": "Neste steg",
+  "inst_h": "Installer som app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Trykk på ⤓ Last ned app (eller i Chrome: ⋮-menyen → Installer app)",
+   "Bekreft med «Installer»",
+   "Ikonet «{cat}» dukker opp på startskjermen"
+  ],
+  "inst_iphone": [
+   "Åpne siden i Safari",
+   "Trykk på Del (□↑)",
+   "Velg «Legg til på Hjem-skjerm»"
+  ],
+  "inst_pc": [
+   "Klikk på installeringsikonet i adressefeltet i Chrome eller Edge",
+   "Eller: menyen → Installer app",
+   "Åpne den fra Start-menyen eller Dock"
+  ],
+  "app_note": "Appen samler verktøyene i kategorien «{cat}» og åpnes også uten nett etter første besøk.",
+  "similar_h": "Lignende verktøy",
+  "vis": [
+   "Nå",
+   "I dag",
+   "I går"
+  ],
+  "pop_tab": "Populære",
+  "new_tab": "Nye",
+  "news_tabs": {
+   "news": "Nyheter",
+   "dates": "Datoer",
+   "notices": "Oppdateringer"
+  },
+  "g12_notice": "Oppdateringer",
+  "g12_notice_s": "Nytt",
+  "g12_faq": "Spørsmål",
+  "g12_faq_s": "Svar",
+  "g12_req": "Ønsk deg et verktøy",
+  "g12_req_s": "Forslag",
+  "see_all": "Se alle →",
+  "en_lbl": "Engelsk",
+  "page_n": "Side {n}",
+  "notices_h1": "Oppdateringer og nyheter",
+  "notices_lead": "Sidene vi har gått gjennom sist, med dato for oppdateringen.",
+  "faq_h1": "Ofte stilte spørsmål",
+  "faq_lead": "Korte svar om hvordan verktøyene fungerer.",
+  "faq": [
+   [
+    "Er verktøyene gratis?",
+    "Ja. Alle verktøyene er gratis og kan brukes uten innlogging."
+   ],
+   [
+    "Blir tallene jeg skriver inn sendt noe sted?",
+    "Nei. Utregningen skjer direkte i nettleseren din."
+   ],
+   [
+    "Hvor kommer reglene og satsene fra?",
+    "Fra de offentlige kildene som står nederst på hver side – for eksempel Lovdata, Skatteetaten og NAV."
+   ],
+   [
+    "Kan jeg bruke svaret som rådgivning?",
+    "Nei. Tallene er anslag til informasjon og er ikke skatte-, juridisk eller økonomisk rådgivning. Er du i tvil, spør Skatteetaten, NAV eller en rådgiver."
+   ],
+   [
+    "Hvordan lagrer jeg et verktøy?",
+    "Trykk på ☆ Lagre. Da finner du verktøyet under «Mine lagrede verktøy» på denne enheten."
+   ],
+   [
+    "Jeg har funnet en feil. Hvordan sier jeg fra?",
+    "Bruk lenken «Meld fra om feil» nederst på siden. Vi retter så raskt vi kan."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Sjekk ut dette verktøyet:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbeid-og-lonn",
+   "name": "Arbeid og lønn",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Lønn etter skatt, feriepenger, overtid, timeliste og årslønn.",
+   "about": "Verktøy for lønn etter skatt (trinnskatt og trygdeavgift), feriepenger på 10,2 % eller 12 %, overtidstillegg på minst 40 %, timeliste og årslønn fra timelønn eller månedslønn. Skatt og satser følger 2026 og oppdateres når satsene for 2027 kommer.",
+   "ex": "feriepenger",
+   "subcats": [
+    [
+     "Lønn",
+     "lonn|arslonn"
+    ],
+    [
+     "Feriepenger",
+     "feriepenge"
+    ],
+    [
+     "Overtid og timer",
+     "overtid|time"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Lover",
+     [
+      [
+       "Arbeidsmiljøloven",
+       "https://lovdata.no/dokument/NL/lov/2005-06-17-62"
+      ],
+      [
+       "Ferieloven",
+       "https://lovdata.no/dokument/NL/lov/1988-04-29-21"
+      ],
+      [
+       "Skatteloven",
+       "https://lovdata.no/dokument/NL/lov/1999-03-26-14"
+      ]
+     ]
+    ],
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "Skatteetaten",
+       "https://www.skatteetaten.no/"
+      ],
+      [
+       "Altinn",
+       "https://www.altinn.no/"
+      ]
+     ]
+    ],
+    [
+     "Etater",
+     [
+      [
+       "Arbeidstilsynet",
+       "https://www.arbeidstilsynet.no/"
+      ],
+      [
+       "NAV",
+       "https://www.nav.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "skatt-og-avgifter",
+   "name": "Skatt og avgifter",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Mva. (25 %, 15 % og 12 %) og dokumentavgift ved boligkjøp.",
+   "about": "Regn ut pris med og uten merverdiavgift (25 %, 15 % og 12 %) og dokumentavgiften på 2,5 % når du kjøper bolig eller tomt – med satsene som gjelder i 2026.",
+   "ex": "mva",
+   "subcats": [
+    [
+     "Mva.",
+     "mva"
+    ],
+    [
+     "Dokumentavgift",
+     "dokumentavgift"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Lover",
+     [
+      [
+       "Merverdiavgiftsloven",
+       "https://lovdata.no/dokument/NL/lov/2009-06-19-58"
+      ],
+      [
+       "Dokumentavgiftsloven",
+       "https://lovdata.no/dokument/NL/lov/1975-12-12-59"
+      ]
+     ]
+    ],
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "Skatteetaten",
+       "https://www.skatteetaten.no/"
+      ],
+      [
+       "Altinn",
+       "https://www.altinn.no/"
+      ]
+     ]
+    ],
+    [
+     "Etater",
+     [
+      [
+       "Kartverket",
+       "https://www.kartverket.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "nav-og-pensjon",
+   "name": "NAV og pensjon",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Dagpenger, foreldrepenger, offentlige ytelser og hvor mye du trenger til pensjon.",
+   "about": "Offentlige ytelser i Norge samlet på ett sted, dagpenger (62,4 %, maks. 6 G), foreldrepenger (100 % eller 80 %, maks. 6 G) og hvor stor formue du trenger til pensjon.",
+   "ex": "dagpenger",
+   "subcats": [
+    [
+     "Ytelser fra NAV",
+     "ytelser|dagpenge|foreldrepenge"
+    ],
+    [
+     "Pensjon",
+     "pensjon"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Lover",
+     [
+      [
+       "Folketrygdloven",
+       "https://lovdata.no/dokument/NL/lov/1997-02-28-19"
+      ]
+     ]
+    ],
+    [
+     "NAV",
+     [
+      [
+       "NAV",
+       "https://www.nav.no/"
+      ],
+      [
+       "Grunnbeløpet (G)",
+       "https://www.nav.no/grunnbelopet"
+      ],
+      [
+       "Dagpenger",
+       "https://www.nav.no/dagpenger"
+      ],
+      [
+       "Foreldrepenger",
+       "https://www.nav.no/foreldrepenger"
+      ]
+     ]
+    ],
+    [
+     "Statistikk",
+     [
+      [
+       "Statistisk sentralbyrå (SSB)",
+       "https://www.ssb.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "bolig-og-leie",
+   "name": "Bolig og leie",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Leie eller kjøpe, egenkapital, kvadratmeterpris, dele husleie og areal.",
+   "about": "Verktøy for deg som skal kjøpe eller leie bolig: leie eller kjøpe med rentefradrag, egenkapital og lånebeløp, kvadratmeterpris, dele husleie med samboere, husleie for innflyttings- og utflyttingsmåneden og areal i kvadratmeter.",
+   "ex": "husleie",
+   "subcats": [
+    [
+     "Kjøpe bolig",
+     "kjope|egenkapital|kvadratmeterpris"
+    ],
+    [
+     "Leie",
+     "husleie|leie"
+    ],
+    [
+     "Areal",
+     "kvadratmeter|flise"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Lover",
+     [
+      [
+       "Husleieloven",
+       "https://lovdata.no/dokument/NL/lov/1999-03-26-17"
+      ],
+      [
+       "Dokumentavgiftsloven",
+       "https://lovdata.no/dokument/NL/lov/1975-12-12-59"
+      ]
+     ]
+    ],
+    [
+     "Etater",
+     [
+      [
+       "Kartverket",
+       "https://www.kartverket.no/"
+      ],
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.no/"
+      ]
+     ]
+    ],
+    [
+     "Statistikk og renter",
+     [
+      [
+       "Norges Bank",
+       "https://www.norges-bank.no/"
+      ],
+      [
+       "Statistisk sentralbyrå (SSB)",
+       "https://www.ssb.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "sparing-og-renter",
+   "name": "Sparing og renter",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Renters rente, sparemål, buffer, inflasjon og effektiv rente.",
+   "about": "Se hva renters rente gir over tid, hvor lenge det tar å nå et sparemål, hvor stor buffer du bør ha, hvordan inflasjonen endrer kjøpekraften, og hvordan nominell rente blir til effektiv rente.",
+   "ex": "renters rente",
+   "subcats": [
+    [
+     "Renter",
+     "rente|72-regelen"
+    ],
+    [
+     "Sparemål",
+     "sparemal|buffer|millionaer|sparerate"
+    ],
+    [
+     "Inflasjon",
+     "inflasjon"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Statistikk og renter",
+     [
+      [
+       "Norges Bank",
+       "https://www.norges-bank.no/"
+      ],
+      [
+       "Statistisk sentralbyrå (SSB)",
+       "https://www.ssb.no/"
+      ]
+     ]
+    ],
+    [
+     "Tilsyn",
+     [
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.no/"
+      ]
+     ]
+    ],
+    [
+     "Forbruker",
+     [
+      [
+       "Forbrukerrådet",
+       "https://www.forbrukerradet.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "lan-og-budsjett",
+   "name": "Lån og budsjett",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Lånekalkulator, nedbetaling, refinansiering, månedsbudsjett og formue.",
+   "about": "Terminbeløp og nedbetalingsplan for lån, hvor mange måneder det tar å betale ned et kredittkort, refinansiering, kredittutnyttelse, månedsbudsjett etter 50/30/20-regelen, bryllupsbudsjett og nettoformue.",
+   "ex": "lån, budsjett",
+   "subcats": [
+    [
+     "Lån",
+     "lan|rente|refinansiering"
+    ],
+    [
+     "Gjeld",
+     "nedbetaling|kreditt"
+    ],
+    [
+     "Budsjett",
+     "budsjett"
+    ],
+    [
+     "Formue",
+     "formue"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Lover",
+     [
+      [
+       "Finansavtaleloven",
+       "https://lovdata.no/dokument/NL/lov/2020-12-18-146"
+      ]
+     ]
+    ],
+    [
+     "Tilsyn",
+     [
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.no/"
+      ],
+      [
+       "Norges Bank",
+       "https://www.norges-bank.no/"
+      ]
+     ]
+    ],
+    [
+     "Forbruker",
+     [
+      [
+       "Forbrukerrådet",
+       "https://www.forbrukerradet.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "bil-og-drivstoff",
+   "name": "Bil og drivstoff",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Drivstoffkostnad for turen og drivstofforbruk (l/100 km).",
+   "about": "Regn ut hva turen koster i drivstoff, hva det blir per person, og hvor mange liter bilen bruker per 100 km.",
+   "ex": "drivstoff",
+   "subcats": [
+    [
+     "Drivstoff",
+     "drivstoff"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Etater",
+     [
+      [
+       "Statens vegvesen",
+       "https://www.vegvesen.no/"
+      ]
+     ]
+    ],
+    [
+     "Statistikk",
+     [
+      [
+       "Statistisk sentralbyrå (SSB)",
+       "https://www.ssb.no/"
+      ]
+     ]
+    ],
+    [
+     "Forbruker",
+     [
+      [
+       "Forbrukerrådet",
+       "https://www.forbrukerradet.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "hverdagsverktoy",
+   "name": "Hverdagsverktøy",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Alder, dager mellom datoer, strøm, reisebudsjett, kjøkken, kjæledyr og mer.",
+   "about": "Verktøy for hverdagen: alder og dager mellom to datoer, nedtelling til jul, strømforbruk per apparat, reisebudsjett, enhetspris, oppskrifter og kjøkkenmål, hunde- og katteår, ordteller, stoppeklokke og mye mer.",
+   "ex": "alder, strøm",
+   "subcats": [
+    [
+     "Dato og tid",
+     "alder|dager|tid|stoppeklokke|sammen|timer"
+    ],
+    [
+     "Strøm og hjem",
+     "strom|flise"
+    ],
+    [
+     "Kjøkken",
+     "cups|kalkun|kaffe|kakeform|oppskrift|ris|pizza|egg"
+    ],
+    [
+     "Handel og reise",
+     "enhetspris|abonnement|reise"
+    ],
+    [
+     "Kjæledyr",
+     "hund|katt"
+    ],
+    [
+     "Tekst og lesing",
+     "ord|lese|skrive|tale|navn"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "skole-og-eksamen",
+   "name": "Skole og eksamen",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Karaktersnitt, hva du trenger på eksamen og prosent på prøven – poengberegning for Samordna opptak er under arbeid.",
+   "about": "Regn ut vektet karaktersnitt, hvilken karakter du trenger på eksamen, og prosent og karakter på en prøve. Poengberegning for Samordna opptak (skolepoeng og konkurransepoeng) er under arbeid og åpnes først når reglene er kontrollert mot offisielle kilder.",
+   "ex": "karaktersnitt",
+   "subcats": [
+    [
+     "Karakterer",
+     "karakter|prove"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Opptak",
+     [
+      [
+       "Samordna opptak",
+       "https://www.samordnaopptak.no/"
+      ],
+      [
+       "utdanning.no",
+       "https://utdanning.no/"
+      ]
+     ]
+    ],
+    [
+     "Skole",
+     [
+      [
+       "Utdanningsdirektoratet (Udir)",
+       "https://www.udir.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "aksjer-og-investering",
+   "name": "Aksjer og investering",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Avkastning, CAGR, ROI, utbytte og «hva om jeg hadde investert».",
+   "about": "Verktøy for aksjer og investering: avkastning med innskudd og uttak, CAGR, ROI, direkteavkastning på utbytte og hva en investering ville vært verdt i dag.",
+   "ex": "utbytte",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "helse-og-tester",
+   "name": "Helse og tester",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kalorier, søvn, løping, syklus, IQ, MBTI og horoskop.",
+   "about": "Verktøy for helse, trening og velvære, IQ- og personlighetstester og koreansk horoskop. Resultatene er til informasjon og erstatter ikke råd fra lege.",
+   "ex": "BMI, kalorier",
+   "subcats": [
+    [
+     "Vekt og kosthold",
+     "bmi|bmr|kalori|makro|fett|vekt|protein|karbohydrat|vann|midje|bein|kroppsfasong"
+    ],
+    [
+     "Trening",
+     "pace|1rm|lop|puls|skritt|repetisjon|tredemolle|turtid|reaksjon"
+    ],
+    [
+     "Søvn",
+     "sovn"
+    ],
+    [
+     "Kvinnehelse",
+     "mens|eggl|luteal|p-pille"
+    ],
+    [
+     "Røyk og alkohol",
+     "royk|alkohol|promille|koffein|edru"
+    ],
+    [
+     "IQ og personlighet",
+     "iq|mbti|personlighet|kpop"
+    ],
+    [
+     "Horoskop og saju",
+     "horoskop|saju"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Helse",
+     [
+      [
+       "Helsenorge",
+       "https://www.helsenorge.no/"
+      ],
+      [
+       "Helsedirektoratet",
+       "https://www.helsedirektoratet.no/"
+      ]
+     ]
+    ],
+    [
+     "Folkehelse",
+     [
+      [
+       "Folkehelseinstituttet (FHI)",
+       "https://www.fhi.no/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "graviditet-og-baby",
+   "name": "Graviditet og baby",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Termin, svangerskapsuke, vekstkurve og hvor mye melk babyen trenger.",
+   "about": "Verktøy for graviditet og babyens første år. Resultatene er til informasjon og erstatter ikke oppfølging hos jordmor eller lege.",
+   "ex": "termin",
+   "subcats": [
+    [
+     "Graviditet",
+     "termin|gravid|implantasjon|svangerskap"
+    ],
+    [
+     "Baby og barn",
+     "baby|barn|premature"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Helse",
+     [
+      [
+       "Helsenorge",
+       "https://www.helsenorge.no/"
+      ],
+      [
+       "Folkehelseinstituttet (FHI)",
+       "https://www.fhi.no/"
+      ]
+     ]
+    ],
+    [
+     "NAV",
+     [
+      [
+       "Foreldrepenger",
+       "https://www.nav.no/foreldrepenger"
+      ]
+     ]
+    ],
+    [
+     "Lover",
+     [
+      [
+       "Folketrygdloven",
+       "https://lovdata.no/dokument/NL/lov/1997-02-28-19"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematikk",
+   "name": "Matematikk",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Prosent, brøk, areal og volum, likninger og statistikk.",
+   "about": "Verktøy for matematikk og statistikk – med utregningen steg for steg.",
+   "ex": "prosent, brøk",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "naturfag",
+   "name": "Naturfag",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Fysikk og kjemi: Ohms lov, tetthet, kraft og molaritet.",
+   "about": "Verktøy for fysikk og kjemi, med formlene forklart.",
+   "ex": "Ohms lov",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "teknologi",
+   "name": "Teknologi",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Byte-omregning og sterke passord.",
+   "about": "IT-verktøy: byte-kalkulator og generator for tilfeldige passord.",
+   "ex": "byte, passord",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "omregning",
+   "name": "Omregning",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Lengde, vekt, temperatur, størrelser og mål.",
+   "about": "Omregning av mål og enheter i hverdagen – fra tommer til centimeter og skostørrelser.",
+   "ex": "tommer til cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spill",
+   "name": "Spill",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Små spill i nettleseren.",
+   "about": "Små spill som kjører rett i nettleseren, uten installasjon.",
+   "ex": "spill",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ki-og-bedrift",
+   "name": "KI og bedrift",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Hva KI-verktøy koster, og beregninger for bedrifter.",
+   "about": "Kostnader for kunstig intelligens og verktøy for bedrifter.",
+   "ex": "KI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/"
+ },
+ "exclude": [
+  "/no/50-30-20-budget-calculator.html",
+  "/no/compound-interest-calculator.html",
+  "/no/debt-payoff-calculator.html",
+  "/no/document-duty-calculator.html",
+  "/no/emergency-fund-calculator.html",
+  "/no/fuel-cost-calculator.html",
+  "/no/holiday-pay-calculator.html",
+  "/no/inflation-calculator.html",
+  "/no/loan-amortization-calculator.html",
+  "/no/overtime-pay-calculator.html",
+  "/no/parental-benefit-calculator.html",
+  "/no/rent-vs-buy-calculator.html",
+  "/no/retirement-savings-calculator.html",
+  "/no/salary-after-tax-calculator.html",
+  "/no/savings-goal-calculator.html",
+  "/no/unemployment-benefit-calculator.html",
+  "/no/vat-calculator.html",
+  "/no/benefits/",
+  "/no/lanekalkulator-2.html",
+  "/no/renters-rente-kalkulator-2.html"
+ ],
+ "rules": [
+  [
+   "/no/money/",
+   "money"
+  ],
+  [
+   "/no/home/",
+   "tools"
+  ],
+  [
+   "/no/health/",
+   "health"
+  ],
+  [
+   "/no/iq/",
+   "health"
+  ],
+  [
+   "/no/mbti/",
+   "health"
+  ],
+  [
+   "/no/zodiac/",
+   "health"
+  ],
+  [
+   "/no/saju/",
+   "health"
+  ],
+  [
+   "/no/math/",
+   "math"
+  ],
+  [
+   "/no/science/",
+   "sci"
+  ],
+  [
+   "/no/tech/",
+   "tech"
+  ],
+  [
+   "/no/convert/",
+   "conv"
+  ],
+  [
+   "/no/ytelser/",
+   "benefits"
+  ],
+  [
+   "/no/eksamen/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/no/lonn-etter-skatt-kalkulator.html": "gw",
+  "/no/feriepengekalkulator.html": "gw",
+  "/no/overtidskalkulator.html": "gw",
+  "/no/timekalkulator.html": "gw",
+  "/no/mva-kalkulator.html": "tax",
+  "/no/dokumentavgift-kalkulator.html": "tax",
+  "/no/dagpengekalkulator.html": "benefits",
+  "/no/foreldrepengekalkulator.html": "benefits",
+  "/no/pensjonskalkulator.html": "benefits",
+  "/no/ytelser/": "benefits",
+  "/no/leie-eller-kjope-kalkulator.html": "estate",
+  "/no/renters-rente-kalkulator.html": "save",
+  "/no/sparemal-kalkulator.html": "save",
+  "/no/bufferkalkulator.html": "save",
+  "/no/inflasjonskalkulator.html": "save",
+  "/no/lanekalkulator.html": "money",
+  "/no/nedbetalingskalkulator.html": "money",
+  "/no/50-30-20-budsjettkalkulator.html": "money",
+  "/no/drivstoffkalkulator.html": "car",
+  "/no/alderskalkulator.html": "tools",
+  "/no/dager-mellom-datoer.html": "tools",
+  "/no/dager-til-jul.html": "tools",
+  "/no/stromkalkulator.html": "tools",
+  "/no/reisebudsjett-kalkulator.html": "tools",
+  "/no/ordteller.html": "tools",
+  "/no/stoppeklokke.html": "tools",
+  "/no/koreansk-navn-generator.html": "tools",
+  "/no/bmi-kalkulator.html": "health",
+  "/no/egglosningskalkulator.html": "health",
+  "/no/forventet-levealder-kalkulator.html": "health",
+  "/no/iq-test-gratis.html": "health",
+  "/no/personlighetstest.html": "health",
+  "/no/mbti-kompatibilitet.html": "health",
+  "/no/kpop-kompatibilitetstest.html": "health",
+  "/no/koreansk-saju-kalkulator.html": "health",
+  "/no/koreansk-horoskop-2027.html": "health",
+  "/no/terminkalkulator.html": "baby",
+  "/no/prosentkalkulator.html": "math",
+  "/no/brokkalkulator.html": "math",
+  "/no/kvadratrot-kalkulator.html": "math",
+  "/no/kalkulator.html": "math",
+  "/no/vitenskapelig-kalkulator.html": "math",
+  "/no/money/arslonn-kalkulator.html": "gw",
+  "/no/money/lonn-per-sekund.html": "gw",
+  "/no/money/hvor-mye-trenger-jeg-pensjon.html": "benefits",
+  "/no/money/egenkapital-bolig-kalkulator.html": "estate",
+  "/no/money/dele-husleie.html": "estate",
+  "/no/money/husleie-per-dag.html": "estate",
+  "/no/money/kvadratmeterpris-kalkulator.html": "estate",
+  "/no/money/72-regelen.html": "save",
+  "/no/money/nominell-effektiv-rente.html": "save",
+  "/no/money/renters-rente-daglig.html": "save",
+  "/no/money/nar-blir-jeg-millionaer.html": "save",
+  "/no/money/sparerate-kalkulator.html": "save",
+  "/no/money/avkastning-kalkulator.html": "stock",
+  "/no/money/cagr-kalkulator.html": "stock",
+  "/no/money/roi-kalkulator.html": "stock",
+  "/no/money/utbytte-kalkulator.html": "stock",
+  "/no/money/hva-om-jeg-hadde-investert.html": "stock",
+  "/no/home/timer-til-desimal.html": "gw",
+  "/no/home/regne-ut-kvadratmeter.html": "estate",
+  "/no/home/flisekalkulator.html": "estate",
+  "/no/home/drivstoffkalkulator.html": "car",
+  "/no/home/beregne-drivstofforbruk.html": "car",
+  "/no/home/karakterkalkulator.html": "exam",
+  "/no/home/karakterkalkulator-eksamen.html": "exam",
+  "/no/home/prove-prosent-kalkulator.html": "exam",
+  "/no/health/blodtype-barn.html": "baby",
+  "/no/health/hvor-hoy-blir-barnet.html": "baby",
+  "/no/health/hvor-mye-melk-baby.html": "baby",
+  "/no/health/implantasjon-kalkulator.html": "baby",
+  "/no/health/korrigert-alder-premature.html": "baby",
+  "/no/health/nar-ble-jeg-gravid.html": "baby",
+  "/no/health/nar-ta-graviditetstest.html": "baby",
+  "/no/health/vekstkurve-baby.html": "baby",
+  "/no/health/vektokning-svangerskap.html": "baby",
+  "/no/math/iq-persentil-kalkulator.html": "health"
+ },
+ "label_names": {
+  "/no/lonn-etter-skatt-kalkulator.html": "Lønn etter skatt 2026",
+  "/no/feriepengekalkulator.html": "Feriepenger 2026",
+  "/no/overtidskalkulator.html": "Overtidstillegg 2026",
+  "/no/mva-kalkulator.html": "Mva. 2026",
+  "/no/dokumentavgift-kalkulator.html": "Dokumentavgift 2026",
+  "/no/dagpengekalkulator.html": "Dagpenger 2026",
+  "/no/foreldrepengekalkulator.html": "Foreldrepenger 2026",
+  "/no/ytelser/": "Offentlige ytelser i Norge 2026",
+  "/no/leie-eller-kjope-kalkulator.html": "Leie eller kjøpe bolig",
+  "/no/home/karakterkalkulator.html": "Karakterkalkulator",
+  "/no/health/kaloribehov-kalkulator.html": "Kaloribehov kalkulator (TDEE)",
+  "/no/math/absoluttverdi-kalkulator.html": "Absoluttverdi-kalkulator",
+  "/no/money/avkastning-kalkulator.html": "Avkastning med innskudd og uttak",
+  "/no/health/hvor-mange-repetisjoner.html": "Hvor mange repetisjoner klarer jeg?"
+ },
+ "example_prefixes": [
+  "/no/iq/",
+  "/no/zodiac/",
+  "/no/saju/",
+  "/no/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultatet er til informasjon og erstatter ikke undersøkelse eller råd fra lege, jordmor eller annet helsepersonell.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Tallene er anslag uten garanti og er ikke skatte-, juridisk eller investeringsrådgivning. Sjekk med Skatteetaten, NAV eller banken din før du bestemmer deg.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Jul og nyttår · nye satser",
+   "sd": "Det mange ser etter akkurat nå",
+   "items": [
+    "/no/dager-til-jul.html",
+    "/no/lonn-etter-skatt-kalkulator.html",
+    "/no/home/kalkun-per-person.html",
+    "/no/stromkalkulator.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Vår · eksamen og karakterer",
+   "sd": "Det mange ser etter akkurat nå",
+   "items": [
+    "/no/home/karakterkalkulator-eksamen.html",
+    "/no/home/karakterkalkulator.html",
+    "/no/home/prove-prosent-kalkulator.html",
+    "/no/feriepengekalkulator.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Sommer · feriepenger og ferie",
+   "sd": "Det mange ser etter akkurat nå",
+   "items": [
+    "/no/feriepengekalkulator.html",
+    "/no/reisebudsjett-kalkulator.html",
+    "/no/drivstoffkalkulator.html",
+    "/no/lonn-etter-skatt-kalkulator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Høst · bolig, lån og strøm",
+   "sd": "Det mange ser etter akkurat nå",
+   "items": [
+    "/no/stromkalkulator.html",
+    "/no/leie-eller-kjope-kalkulator.html",
+    "/no/lanekalkulator.html",
+    "/no/renters-rente-kalkulator.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Lønn",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/no/lonn-etter-skatt-kalkulator.html",
+    "/no/feriepengekalkulator.html",
+    "/no/overtidskalkulator.html",
+    "/no/timekalkulator.html"
+   ]
+  },
+  {
+   "name": "NAV",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/no/dagpengekalkulator.html",
+    "/no/foreldrepengekalkulator.html",
+    "/no/ytelser/",
+    "/no/pensjonskalkulator.html"
+   ]
+  },
+  {
+   "name": "Kjøpe bolig",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/no/leie-eller-kjope-kalkulator.html",
+    "/no/dokumentavgift-kalkulator.html",
+    "/no/money/egenkapital-bolig-kalkulator.html",
+    "/no/lanekalkulator.html"
+   ]
+  },
+  {
+   "name": "Sparing",
+   "icon": "ic-save.svg",
+   "items": [
+    "/no/renters-rente-kalkulator.html",
+    "/no/sparemal-kalkulator.html",
+    "/no/bufferkalkulator.html",
+    "/no/inflasjonskalkulator.html"
+   ]
+  },
+  {
+   "name": "Familie",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/no/terminkalkulator.html",
+    "/no/egglosningskalkulator.html",
+    "/no/foreldrepengekalkulator.html",
+    "/no/health/vekstkurve-baby.html"
+   ]
+  },
+  {
+   "name": "På tur",
+   "icon": "ic-car.svg",
+   "items": [
+    "/no/drivstoffkalkulator.html",
+    "/no/home/beregne-drivstofforbruk.html",
+    "/no/reisebudsjett-kalkulator.html",
+    "/no/health/beregne-turtid.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Forstå lønnen",
+   "items": [
+    "/no/lonn-etter-skatt-kalkulator.html",
+    "/no/feriepengekalkulator.html",
+    "/no/overtidskalkulator.html",
+    "/no/money/arslonn-kalkulator.html"
+   ]
+  },
+  {
+   "title": "Uten jobb",
+   "items": [
+    "/no/dagpengekalkulator.html",
+    "/no/bufferkalkulator.html",
+    "/no/50-30-20-budsjettkalkulator.html",
+    "/no/nedbetalingskalkulator.html"
+   ]
+  },
+  {
+   "title": "Kjøpe bolig",
+   "items": [
+    "/no/money/egenkapital-bolig-kalkulator.html",
+    "/no/dokumentavgift-kalkulator.html",
+    "/no/lanekalkulator.html",
+    "/no/leie-eller-kjope-kalkulator.html"
+   ]
+  },
+  {
+   "title": "Spare penger",
+   "items": [
+    "/no/bufferkalkulator.html",
+    "/no/sparemal-kalkulator.html",
+    "/no/renters-rente-kalkulator.html",
+    "/no/inflasjonskalkulator.html"
+   ]
+  },
+  {
+   "title": "Baby på vei",
+   "items": [
+    "/no/egglosningskalkulator.html",
+    "/no/terminkalkulator.html",
+    "/no/foreldrepengekalkulator.html",
+    "/no/health/vekstkurve-baby.html"
+   ]
+  },
+  {
+   "title": "Karakterer",
+   "items": [
+    "/no/home/prove-prosent-kalkulator.html",
+    "/no/home/karakterkalkulator-eksamen.html",
+    "/no/home/karakterkalkulator.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Lover",
+   [
+    [
+     "Arbeidsmiljøloven",
+     "https://lovdata.no/dokument/NL/lov/2005-06-17-62"
+    ],
+    [
+     "Skatteloven",
+     "https://lovdata.no/dokument/NL/lov/1999-03-26-14"
+    ]
+   ]
+  ],
+  [
+   "Offentlige tjenester",
+   [
+    [
+     "Skatteetaten",
+     "https://www.skatteetaten.no/"
+    ],
+    [
+     "NAV",
+     "https://www.nav.no/"
+    ]
+   ]
+  ],
+  [
+   "Statistikk og renter",
+   [
+    [
+     "Statistisk sentralbyrå (SSB)",
+     "https://www.ssb.no/"
+    ],
+    [
+     "Norges Bank",
+     "https://www.norges-bank.no/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "facebook",
+  "messenger",
+  "whatsapp",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/no/health/hvor-hoy-blir-barnet.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  },
+  "/no/health/nar-ta-graviditetstest.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  },
+  "/no/health/hvor-mange-repetisjoner.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  },
+  "/no/health/hvor-mye-vann-drikke.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  },
+  "/no/dager-til-jul.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  },
+  "/no/koreansk-navn-generator.html": {
+   "uses": [
+    "Regn raskt ut på mobilen",
+    "Lagre og sammenlign senere"
+   ]
+  }
+ },
+ "exam": {
+  "home_h1_html": "Skole og eksamen: <b>karakterer og poeng</b>",
+  "home_lead": "Regn ut karaktersnitt, hva du trenger på eksamen og prosent på prøven. Poengberegning for Samordna opptak er under arbeid – vi åpner den først når reglene er kontrollert mot offisielle kilder.",
+  "search_ph": "Søk: karakter, opptak",
+  "rows": [
+   [
+    "Høyere utdanning",
+    "group:vestibular"
+   ],
+   [
+    "Snarveier",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Karakterkalkulator",
+    "/no/home/karakterkalkulator.html"
+   ],
+   [
+    "Karakter på eksamen",
+    "/no/home/karakterkalkulator-eksamen.html"
+   ],
+   [
+    "Prosent på prøven",
+    "/no/home/prove-prosent-kalkulator.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "vestibular": "Høyere utdanning",
+   "outro": "Videregående",
+   "servidor": "Offentlig sektor"
+  },
+  "tabs": [
+   "Høyere utdanning",
+   "Alle"
+  ],
+  "tabs_all": "Alle",
+  "names": {
+   "samordna-opptak-poeng": "Samordna opptak – poengberegning"
+  },
+  "orgs": {
+   "samordna-opptak-poeng": "Samordna opptak"
+  },
+  "notes": {
+   "samordna-opptak-poeng": "Skolepoeng brukes i kvoten for førstegangsvitnemål, og konkurransepoeng (med tilleggspoeng og alderspoeng) i ordinær kvote. Beregningen åpnes når reglene er kontrollert mot Samordna opptak."
+  },
+  "map_video_q": "{exam} {year} oppgave {q} løsning",
+  "t_and": " og ",
+  "t_title_n": "{ex} {y} fasit: {a} og {b}",
+  "t_title_1": "{ex} {y} {a}: fasit",
+  "t_title_0": "{ex} {y} fasit og retting",
+  "t_desc": "{ex} {y} – {what}. Offisiell fasit fra {org}{cads}: kryss av svarene dine og se resultatet med en gang.",
+  "t_desc_cads": " ({c})",
+  "t_nq": "{n} oppgaver",
+  "t_q": "oppgaver",
+  "t_cad_h": ": fasit og retting",
+  "t_nopt": "{n} svaralternativer ({a}–{b})",
+  "t_secs": "{s}: oppgave {a}–{b}",
+  "t_faq_score_q": "Hvordan blir {ex} vurdert?",
+  "t_faq_tri_q": "Hvor mange riktige trenger jeg på {ex} {y}?",
+  "t_faq_tri_a": "Det finnes ikke et fast tall: {tri}",
+  "t_years_q": "Hvilke år av {ex} finnes her?",
+  "t_years_a": "År der fasiten er kontrollert mot den offisielle kilden, har en ▶-knapp. De andre står som «{prep}» til kontrollen er ferdig.",
+  "t_about_ex": "Om {ex}",
+  "t_ncad": "{n} deler",
+  "t_home_title": "{cat}: karaktersnitt, eksamenskarakter og poeng | {site}",
+  "t_cad_faq_q": "Hvordan retter jeg {ex} {y} {cad}?",
+  "t_cad_faq_a": "Åpne delen «{cad}» på denne siden og trykk på ▶. Svararket er klart med den offisielle fasiten{ann}.",
+  "t_cad_faq_ann": "; oppgaver som er strøket ({q}), telles ikke med",
+  "t_card_only": "Svarark og fasit",
+  "t_card_only_note": "Kryss av svarene dine på svararket; resultatet regnes ut med den offisielle fasiten med en gang.",
+  "t_file_label_only": true,
+  "t_hm": "{h} t {m} min",
+  "t_m": "{m} min",
+  "ban_new": "Nytt: {exam} {year} med fasit",
+  "ban_sub": "{n} deler · offisiell fasit · resultat med en gang",
+  "solve_h": "Eksamener og opptak",
+  "solve_sd": "Velg etter type",
+  "latest_h": "Sist lagt til",
+  "most_h": "Mest rettet",
+  "most_empty": "Når flere retter eksamener her, ser du de mest brukte her.",
+  "about_h": "Om denne delen",
+  "about": "Her samler vi verktøy for karakterer og eksamen. En eksamen eller poengberegning åpnes her først når fasiten eller reglene er kontrollert mot den offisielle kilden – til da står den som «under arbeid». Offisielle poeng og opptak avgjøres bare av Samordna opptak og lærestedene.",
+  "prep": "under arbeid",
+  "resolve": "▶ Sjekk svarene",
+  "write": "✎ Skriv",
+  "year_col": "År",
+  "files_col": "Eksamener og retting",
+  "tab_all": "Alle",
+  "essay_tab": "Skriveoppgave",
+  "list_h1": "{exam} <b>med fasit</b> {y0}–{y1}",
+  "list_title": "{exam} tidligere eksamener med fasit {y0}–{y1}",
+  "list_desc": "{exam} ({org}): offisielle oppgaver og fasit – kryss av svarene dine og se resultatet med en gang.",
+  "chips_org": "{org} · offisiell",
+  "chips_q": "{n} oppgaver",
+  "chips_opt": "{n} svaralternativer",
+  "chips_days": "{n} deler",
+  "chips_essay": "Skriveoppgave",
+  "saved_h": "⭐ Mine lagrede eksamener",
+  "saved_empty": "Trykk på ☆ ved en eksamen for å samle den her. Lagres bare på denne enheten.",
+  "save": "☆ Lagre eksamen",
+  "saved": "★ Lagret",
+  "round_title": "{exam} {year}: offisiell fasit",
+  "round_desc": "{exam} {year} med offisiell fasit ({org}). Kryss av svarene dine og se resultatet med en gang.",
+  "round_h1": "{exam} {year} <b>fasit</b>",
+  "round_lead": "{exam} {year} med offisiell fasit ({org}). Velg delen din; ▶ Sjekk svarene åpner svararket i et nytt vindu, og resultatet regnes ut med en gang.",
+  "applied": "Eksamensdato: {d}",
+  "pick_part": "Velg delen din. Kryss av svarene i samme rekkefølge som i oppgaveheftet.",
+  "file_prova": "Offisiell fil",
+  "file_gab": "Offisiell fasit",
+  "file_essay": "Skriveoppgave – oppgaven står i oppgaveheftet",
+  "official": "åpnes på det offisielle nettstedet",
+  "whole": "▶ Hele eksamenen · {n} oppgaver{t}",
+  "map_h": "Fasit",
+  "map_hint": "Trykk på et nummer for å se svaret",
+  "map_info": "Trykk på et nummer for å se det offisielle svaret og søke etter en løsningsvideo.",
+  "annulled": "riktig for alle",
+  "open_item": "strøket",
+  "gab": "Svar",
+  "vote_h": "Hvordan var eksamenen?",
+  "vote_note": "Stemmen din blir på denne enheten.",
+  "votes": [
+   "Svært vanskelig",
+   "Vanskelig",
+   "Middels",
+   "Lett",
+   "Svært lett"
+  ],
+  "how_h": "Hvordan er {exam} {year}?",
+  "how_resolver_h": "Slik fungerer «Sjekk svarene»",
+  "how_resolver": "Trykk på ▶ ved delen din. Svararket og en tidtaker åpnes, og oppgaveheftet vises ved siden av fra det offisielle nettstedet. Kryss av svarene og trykk på «Ferdig», så ser du antall riktige, feil og ubesvarte.",
+  "tri_h": "Hvorfor er ikke poengsummen bare antall riktige?",
+  "tri": "Den offisielle poengsummen regnes ut av den som holder eksamenen. Derfor viser vi antall riktige, feil og ubesvarte.",
+  "faq": [
+   [
+    "Hvor kommer fasiten fra?",
+    "Fra den offisielle fasiten fra {org}. Oppgaver som er strøket, telles ikke med."
+   ],
+   [
+    "Kan jeg rette bare én del?",
+    "Ja. Hver del har sin egen ▶-knapp, og tidtakeren tilpasses antall oppgaver."
+   ],
+   [
+    "Gir resultatet meg den offisielle poengsummen?",
+    "Nei. Vi viser antall riktige, feil og ubesvarte. Offisielle poeng gis bare av {org}."
+   ]
+  ],
+  "other_years": "{exam} – andre år",
+  "see_also": "Se også",
+  "src": "Kilde: {org} – offisielle oppgaver og fasit. Filene åpnes fra det offisielle nettstedet.",
+  "lang_choice": "Språk",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Fortsett",
+  "r_side": "⧉ Side om side",
+  "r_newtab": "Åpne oppgaveheftet i ny fane",
+  "r_close": "✕ Lukk",
+  "r_finish": "Ferdig",
+  "r_card": "Svarark",
+  "r_card_hint": "Kryss av svaret ditt. Trykk på samme alternativ igjen for å fjerne krysset.",
+  "r_done": "Alt er besvart!",
+  "r_done_s": "Rett nå, eller gå gjennom svarene én gang til.",
+  "r_done_go": "Se resultatet",
+  "r_done_no": "Gå gjennom",
+  "r_tools": {
+   "view": "Vis",
+   "tx": "T Tekst",
+   "pen": "✎ Penn",
+   "pen2": "Rød penn",
+   "ul": "Understrek",
+   "hl": "Markeringspenn",
+   "er": "Viskelær",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Tøm"
+  },
+  "r_page": "s.",
+  "r_iframe_note": "Oppgaveheftet åpnes fra det offisielle nettstedet. Vises det ikke her, bruk «Åpne oppgaveheftet i ny fane» eller «Side om side». Pennen og markeringspennen tegner på et eget notatlag oppå.",
+  "r_nopdf": "Oppgaveheftet kan ikke åpnes her. Kryss av svarene du ga på eksamen på svararket til høyre; resultatet regnes ut med den offisielle fasiten.",
+  "r_res_h": "Resultat",
+  "r_ok": "Riktige",
+  "r_wrong": "Feil",
+  "r_blank": "Ubesvart",
+  "r_score": "Poeng",
+  "r_dec": ",",
+  "r_by_area": "Riktige per del",
+  "r_wrong_list": "Feil eller ubesvart",
+  "r_redo": "Ta bare de feile på nytt",
+  "r_again": "Start på nytt",
+  "r_video": "▶ Søk etter løsningsvideo",
+  "r_video_q": "{exam} {year} oppgave {q} løsning",
+  "r_sisu": "Flere verktøy",
+  "r_hist_h": "Historikk",
+  "r_hist_empty": "Delene du har rettet, vises her.",
+  "r_autosave_h": "Lagres automatisk",
+  "r_autosave": [
+   "Kryssene og tiden som er igjen, lagres – neste gang ser du «Fortsett».",
+   "Tegninger med penn og markeringspenn lagres for hver eksamen.",
+   "Hver retting havner i historikken, med «Ta bare de feile på nytt»."
+  ],
+  "r_continue": "Du har en del som ikke er ferdig. Vil du fortsette der du slapp?",
+  "r_continue_yes": "Fortsett",
+  "r_continue_no": "Start på nytt",
+  "r_other_years": "Samme eksamen, andre år",
+  "r_timeup": "Tiden er ute. Delen er rettet.",
+  "r_annulled_note": "Oppgaver som er strøket, telles ikke med.",
+  "r_whole": "Hele eksamenen",
+  "e_title": "{exam} {year} · Skriveoppgave",
+  "e_start": "Start",
+  "e_theme": "Oppgave",
+  "e_theme_note": "Oppgaven og tekstene står i det offisielle oppgaveheftet. Åpne heftet for å lese oppgaven.",
+  "e_open_pdf": "Åpne det offisielle oppgaveheftet",
+  "e_open_rubric": "Offisielle vurderingskriterier",
+  "e_sheet": "Skriveark",
+  "e_lines": "{n} linjer",
+  "e_modes": [
+   "Linjer",
+   "✎ Penn",
+   "⌨ Tastatur"
+  ],
+  "e_ph": "Skriv her, som på det offisielle arket …",
+  "e_count": "{l} linjer · {w} ord",
+  "e_limit": "{lim}",
+  "e_send": "Lever og vurder",
+  "e_self_h": "Vurder deg selv etter de offisielle kriteriene",
+  "e_self_note": "Velg nivået teksten din når for hvert kriterium.",
+  "e_total": "Anslått poengsum",
+  "e_tips_h": "Før du leverer",
+  "e_video": "▶ Videoer om skriveoppgaven",
+  "e_video_q": "{exam} {year} skriveoppgave",
+  "e_clear": "Tøm arket",
+  "e_saved": "Utkastet er lagret på denne enheten",
+  "side_upcoming": "📅 Kommende eksamener",
+  "side_upcoming_sm": "· offisielle datoer",
+  "side_solve": "⭐ Sjekk svarene nå",
+  "side_saved": "⭐ Mine lagrede eksamener",
+  "solve_slug": "svarark.html",
+  "essay_slug": "skriveoppgave.html",
+  "upcoming": []
+ }
+}

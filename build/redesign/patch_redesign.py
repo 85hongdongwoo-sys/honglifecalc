@@ -192,6 +192,13 @@ def decorate(D, p, ctx, pages):
     # related ring → removed (similar cards below)
     content = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', content, flags=re.S)
     tail = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', tail, flags=re.S)
+    if D.get('footer_sub'):  # 기존 페이지 꼬리말에도 같은 글자 바꾸기 (대만 40쪽 「홍라이프 (한국어)」 — 최종 검토 5)
+        fm = re.search(r'<footer>.*?</footer>', tail, re.S)
+        if fm:
+            f2 = fm.group(0)
+            for a_, b_ in D['footer_sub']:
+                f2 = f2.replace(a_, b_)
+            tail = tail[:fm.start()] + f2 + tail[fm.end():]
     ab = after_block(D, p, pages, ctx)
     cstart = content.find('<div class="rd-calc" id="rd-calc">') + len('<div class="rd-calc" id="rd-calc">')
     em = EXPL.search(content, cstart)
@@ -296,6 +303,8 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     head += R.assets_head(D) + '</head>'
     head = head.replace('<meta name="theme-color" content="#244419">', '<meta name="theme-color" content="#4f46e5">')
     footer = re.search(r'<footer>.*?</footer>', h, re.S).group(0)
+    for a_, b_ in D.get('footer_sub', []):  # 꼬리말 링크 글자 바꾸기 (데이터 파일 "footer_sub", 없으면 그대로 — tw 2026-12-23)
+        footer = footer.replace(a_, b_)
     tail_scripts = ''.join(re.findall(r'<script src="/assets/(?:share)[^"]*"[^>]*></script>', h))
     allsec = re.search(r'<section class="hlu-all".*?</section>', h, re.S)
     allsec = allsec.group(0) if allsec else ''
@@ -401,6 +410,8 @@ def run(cc):
     footer = re.search(r'<footer>.*?</footer>', hub_html, re.S).group(0).replace('<a href="./">', '<a href="%s">' % D['home'])
     # 나라 첫 화면(/cc/) 기준 '../en/'·'../in/' 링크는 분야·시험 쪽(/cc/categoria/…)에서 /cc/en/ 처럼 없는 주소가 됨 → 사이트 기준 주소로 (2026-12-23)
     footer = footer.replace('href="../', 'href="/')
+    for a_, b_ in D.get('footer_sub', []):  # 대만 꼬리말의 한국어·영어 링크 글자 → 나라 말 (데이터 파일 "footer_sub", tw 2026-12-23)
+        footer = footer.replace(a_, b_)
     pages = R.index_pages(root, D, hub_html)
     ctx = make_ctx(D, pages)
     # exams first (adds exam pages to the index)
