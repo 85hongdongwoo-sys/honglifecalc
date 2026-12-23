@@ -2,11 +2,13 @@
  "cc": "eg",
  "lang": "ar-EG",
  "exam": "امتحانات شهادة إتمام الدراسة الثانوية العامة",
+ "abbr": "الثانوية العامة",
+ "full_local": "شهادة إتمام الدراسة الثانوية العامة",
  "slug": "thanaweya-amma",
  "group": "vestibular",
  "group_local": "الثانوية العامة",
  "org": "وزارة التربية والتعليم والتعليم الفني",
- "official_url": null,
+ "official_url": "https://moe.gov.eg/",
  "applicants": null,
  "license": {
   "level": "?",
@@ -36,6 +38,6 @@
    "key_checked": null
   }
  ],
- "todo_local": "교육부는 실제 시험 정답 대신 '모의(النماذج الاسترشادية)·نموذج إجابة'를 공개. 후보 공식 주소(검색 결과, 사이트 오류 client_error로 미열람): https://ellibrary.moe.gov.eg/sec3guideforms/ , https://moe.gov.eg/ar/unit_merger/exam , 아랍어 نموذج إجابة PDF https://moe.gov.eg/media/y4aa4wct/... (دمج용). 응시자 수·과목별 배점·서술 채점 기준 미확인 → key=null.",
+ "todo_local": "2026-12-23 다시 찾음(아랍어 검색): 교육부는 실제 시험 뒤 일부 과목 'نموذج إجابة'(예: 특수 교육 학생용 PDF moe.gov.eg/media/...)와 모의 시험 'النماذج الاسترشادية' 정답을 공개함. 다만 ① moe.gov.eg·ellibrary.moe.gov.eg 가 이 환경에서 접속 차단(403)이라 공식 파일을 직접 열어 대조하지 못했고, ② 신문 사이트의 'النموذج الرسمي' 정답표는 어느 시험지 판(نموذج)인지 표시가 없고 공식 주소 연결도 없음(예: shbabbek.com/show/255442), ③ 시험지는 판이 여러 개(문항 순서 섞음)라 판 번호가 맞는 공식 시험지+정답이 함께 있어야 함. → key=null, key_checked=null, ready.json 에 올리지 않음(준비 중). 다음 할 일: 접속 가능한 환경에서 moe.gov.eg 의 과목별 시험지·نموذج إجابة PDF(같은 판)를 받아 객관식 정답만 대조, 서술형은 채점 기준만.",
  "checked": "2026-12-23"
 }

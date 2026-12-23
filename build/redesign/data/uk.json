@@ -1,0 +1,1815 @@
+{
+ "cc": "uk",
+ "lang": "en-GB",
+ "country": "United Kingdom",
+ "flag": "🇬🇧",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-GB",
+ "_note": "영국 영어(/uk/). 만드는 스크립트: data/_make_uk.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "biz",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "For information only — not medical advice. Please talk to your GP, midwife, pharmacist or NHS 111.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "money",
+  "car",
+  "biz"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or financial advice. Rules and rates change, so check GOV.UK or HMRC, or talk to a tax adviser or a regulated financial adviser.",
+ "rules": [
+  [
+   "/uk/salary/",
+   "gw"
+  ],
+  [
+   "/uk/hourly/",
+   "gw"
+  ],
+  [
+   "/uk/inheritance-tax/",
+   "tax"
+  ],
+  [
+   "/uk/payments-on-account/",
+   "tax"
+  ],
+  [
+   "/uk/self-assessment-penalty/",
+   "tax"
+  ],
+  [
+   "/uk/benefits/",
+   "benefits"
+  ],
+  [
+   "/uk/mortgage/",
+   "estate"
+  ],
+  [
+   "/uk/student-loan/",
+   "money"
+  ],
+  [
+   "/uk/car-tax/",
+   "car"
+  ],
+  [
+   "/uk/company-car-tax/",
+   "car"
+  ],
+  [
+   "/uk/mileage-allowance/",
+   "car"
+  ],
+  [
+   "/uk/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/uk/salary/",
+  "/uk/hourly/",
+  "/uk/mortgage/",
+  "/uk/student-loan/student-loan-repayments-"
+ ],
+ "overrides": {
+  "/uk/take-home-pay-calculator.html": "gw",
+  "/uk/holiday-entitlement-calculator.html": "gw",
+  "/uk/overtime-calculator.html": "gw",
+  "/uk/pay-rise-calculator.html": "gw",
+  "/uk/pro-rata-salary-calculator.html": "gw",
+  "/uk/redundancy-pay-calculator.html": "gw",
+  "/uk/salary-to-hourly-calculator.html": "gw",
+  "/uk/bonus-tax-calculator.html": "gw",
+  "/uk/notice-period-calculator.html": "gw",
+  "/uk/minimum-wage-2027.html": "gw",
+  "/uk/minimum-wage-april-2027.html": "gw",
+  "/uk/income-tax-calculator.html": "tax",
+  "/uk/national-insurance-calculator.html": "tax",
+  "/uk/scottish-income-tax-calculator.html": "tax",
+  "/uk/tax-code-calculator.html": "tax",
+  "/uk/marriage-allowance-calculator.html": "tax",
+  "/uk/sixty-percent-tax-trap-calculator.html": "tax",
+  "/uk/inheritance-tax-calculator.html": "tax",
+  "/uk/capital-gains-tax-calculator.html": "tax",
+  "/uk/dividend-tax-calculator.html": "tax",
+  "/uk/savings-interest-tax-calculator.html": "tax",
+  "/uk/savings-property-income-tax-2027.html": "tax",
+  "/uk/payments-on-account-calculator.html": "tax",
+  "/uk/self-assessment-penalty-calculator.html": "tax",
+  "/uk/vat-calculator.html": "tax",
+  "/uk/child-benefit-calculator.html": "benefits",
+  "/uk/statutory-sick-pay-calculator.html": "benefits",
+  "/uk/maternity-pay-calculator.html": "benefits",
+  "/uk/paternity-pay-calculator.html": "benefits",
+  "/uk/attendance-allowance-calculator.html": "benefits",
+  "/uk/carers-allowance-calculator.html": "benefits",
+  "/uk/pip-calculator.html": "benefits",
+  "/uk/new-style-jsa-calculator.html": "benefits",
+  "/uk/stamp-duty-calculator.html": "estate",
+  "/uk/lbtt-calculator.html": "estate",
+  "/uk/ltt-calculator.html": "estate",
+  "/uk/mortgage-calculator.html": "estate",
+  "/uk/mortgage-affordability-calculator.html": "estate",
+  "/uk/buy-to-let-mortgage-calculator.html": "estate",
+  "/uk/shared-ownership-calculator.html": "estate",
+  "/uk/your-first-home-scheme-calculator.html": "estate",
+  "/uk/rent-affordability-calculator.html": "estate",
+  "/uk/rent-vs-buy-calculator.html": "estate",
+  "/uk/rental-income-tax-calculator.html": "estate",
+  "/uk/rent-a-room-relief-calculator.html": "estate",
+  "/uk/isa-calculator.html": "save",
+  "/uk/lifetime-isa-calculator.html": "save",
+  "/uk/savings-goal-calculator.html": "save",
+  "/uk/emergency-fund-calculator.html": "save",
+  "/uk/net-worth-calculator.html": "save",
+  "/uk/retirement-savings-calculator.html": "save",
+  "/uk/state-pension-calculator.html": "save",
+  "/uk/pension-tax-relief-calculator.html": "save",
+  "/uk/compound-interest-calculator.html": "stock",
+  "/uk/student-loan-repayment-calculator.html": "money",
+  "/uk/student-maintenance-loan-calculator.html": "money",
+  "/uk/credit-card-repayment-calculator.html": "money",
+  "/uk/loan-calculator.html": "money",
+  "/uk/50-30-20-budget-calculator.html": "money",
+  "/uk/inflation-calculator.html": "money",
+  "/uk/car-tax-calculator.html": "car",
+  "/uk/company-car-tax-calculator.html": "car",
+  "/uk/ev-salary-sacrifice-calculator.html": "car",
+  "/uk/mileage-allowance-calculator.html": "car",
+  "/uk/pcp-car-finance-calculator.html": "car",
+  "/uk/fuel-cost-calculator.html": "car",
+  "/uk/london-driving-cost-traffic-cameras.html": "car",
+  "/uk/self-employed-tax-calculator.html": "biz",
+  "/uk/corporation-tax-calculator.html": "biz",
+  "/uk/stocks-dividend-salary-director-calculator.html": "biz",
+  "/uk/currency-converter.html": "tools",
+  "/uk/public-holidays-2027.html": "tools",
+  "/uk/days-between-dates-calculator.html": "tools",
+  "/uk/electricity-cost-calculator.html": "tools",
+  "/uk/ev-charging-carbon-calculator.html": "tools",
+  "/uk/washing-drying-forecast.html": "tools",
+  "/uk/crime-rate-by-postcode.html": "tools",
+  "/uk/aurora-forecast.html": "tools",
+  "/uk/free-childcare-hours-calculator.html": "baby",
+  "/uk/tax-free-childcare-calculator.html": "baby",
+  "/uk/mounjaro-dose-calculator.html": "health",
+  "/uk/ucas-points-calculator.html": "exam",
+  "/uk/ib-ucas-points-calculator.html": "exam",
+  "/uk/btec-t-level-ucas-points-calculator.html": "exam",
+  "/uk/benefits/": "benefits",
+  "/uk/salary/": "gw",
+  "/uk/hourly/": "gw",
+  "/uk/mortgage/": "estate",
+  "/uk/student-loan/": "money"
+ },
+ "exclude": [],
+ "label_names": {
+  "/uk/take-home-pay-calculator.html": "Take-home pay 2026/27",
+  "/uk/holiday-entitlement-calculator.html": "Holiday entitlement",
+  "/uk/overtime-calculator.html": "Overtime pay",
+  "/uk/pay-rise-calculator.html": "Pay rise: what you keep",
+  "/uk/pro-rata-salary-calculator.html": "Pro rata salary",
+  "/uk/redundancy-pay-calculator.html": "Redundancy pay",
+  "/uk/salary-to-hourly-calculator.html": "Salary to hourly rate",
+  "/uk/bonus-tax-calculator.html": "Tax on a bonus",
+  "/uk/notice-period-calculator.html": "Statutory notice period",
+  "/uk/minimum-wage-2027.html": "Minimum wage 2027: weekly & yearly",
+  "/uk/minimum-wage-april-2027.html": "National Living Wage April 2027",
+  "/uk/income-tax-calculator.html": "Income tax 2026/27",
+  "/uk/national-insurance-calculator.html": "National Insurance",
+  "/uk/scottish-income-tax-calculator.html": "Scottish income tax",
+  "/uk/tax-code-calculator.html": "Tax code check",
+  "/uk/marriage-allowance-calculator.html": "Marriage Allowance",
+  "/uk/sixty-percent-tax-trap-calculator.html": "60% tax trap",
+  "/uk/inheritance-tax-calculator.html": "Inheritance Tax",
+  "/uk/capital-gains-tax-calculator.html": "Capital Gains Tax",
+  "/uk/dividend-tax-calculator.html": "Dividend tax",
+  "/uk/savings-interest-tax-calculator.html": "Tax on savings interest",
+  "/uk/savings-property-income-tax-2027.html": "Savings & rental income tax 2027/28",
+  "/uk/payments-on-account-calculator.html": "Payments on account",
+  "/uk/self-assessment-penalty-calculator.html": "Self Assessment penalties",
+  "/uk/vat-calculator.html": "VAT: add or remove",
+  "/uk/child-benefit-calculator.html": "Child Benefit",
+  "/uk/statutory-sick-pay-calculator.html": "Statutory Sick Pay",
+  "/uk/maternity-pay-calculator.html": "Maternity pay",
+  "/uk/paternity-pay-calculator.html": "Paternity pay",
+  "/uk/attendance-allowance-calculator.html": "Attendance Allowance",
+  "/uk/carers-allowance-calculator.html": "Carer’s Allowance",
+  "/uk/pip-calculator.html": "PIP payments",
+  "/uk/new-style-jsa-calculator.html": "New Style JSA",
+  "/uk/stamp-duty-calculator.html": "Stamp duty (SDLT)",
+  "/uk/lbtt-calculator.html": "LBTT (Scotland)",
+  "/uk/ltt-calculator.html": "LTT (Wales)",
+  "/uk/mortgage-calculator.html": "Mortgage repayments",
+  "/uk/mortgage-affordability-calculator.html": "How much can I borrow?",
+  "/uk/buy-to-let-mortgage-calculator.html": "Buy-to-let mortgage",
+  "/uk/shared-ownership-calculator.html": "Shared ownership",
+  "/uk/your-first-home-scheme-calculator.html": "Your First Home scheme",
+  "/uk/rent-affordability-calculator.html": "How much rent can I afford?",
+  "/uk/rent-vs-buy-calculator.html": "Rent or buy?",
+  "/uk/rental-income-tax-calculator.html": "Tax on rental income",
+  "/uk/rent-a-room-relief-calculator.html": "Rent a Room relief",
+  "/uk/isa-calculator.html": "ISA growth",
+  "/uk/lifetime-isa-calculator.html": "Lifetime ISA",
+  "/uk/savings-goal-calculator.html": "Savings goal",
+  "/uk/emergency-fund-calculator.html": "Emergency fund",
+  "/uk/net-worth-calculator.html": "Net worth",
+  "/uk/retirement-savings-calculator.html": "Retirement savings",
+  "/uk/state-pension-calculator.html": "State Pension",
+  "/uk/pension-tax-relief-calculator.html": "Pension tax relief",
+  "/uk/compound-interest-calculator.html": "Compound interest",
+  "/uk/student-loan-repayment-calculator.html": "Student loan repayments",
+  "/uk/student-maintenance-loan-calculator.html": "Maintenance Loan",
+  "/uk/credit-card-repayment-calculator.html": "Credit card repayment",
+  "/uk/loan-calculator.html": "Personal loan repayments",
+  "/uk/50-30-20-budget-calculator.html": "50/30/20 budget",
+  "/uk/inflation-calculator.html": "Inflation",
+  "/uk/car-tax-calculator.html": "Car tax (VED) 2026/27",
+  "/uk/company-car-tax-calculator.html": "Company car tax (BIK)",
+  "/uk/ev-salary-sacrifice-calculator.html": "EV salary sacrifice",
+  "/uk/mileage-allowance-calculator.html": "Mileage allowance (45p)",
+  "/uk/pcp-car-finance-calculator.html": "PCP car finance",
+  "/uk/fuel-cost-calculator.html": "Fuel cost per journey",
+  "/uk/london-driving-cost-traffic-cameras.html": "London driving cost & traffic cameras",
+  "/uk/self-employed-tax-calculator.html": "Self-employed tax & NI",
+  "/uk/corporation-tax-calculator.html": "Corporation Tax",
+  "/uk/stocks-dividend-salary-director-calculator.html": "Salary vs dividends",
+  "/uk/currency-converter.html": "Pound exchange rates",
+  "/uk/public-holidays-2027.html": "Bank holidays 2027",
+  "/uk/days-between-dates-calculator.html": "Days between dates",
+  "/uk/electricity-cost-calculator.html": "Electricity cost",
+  "/uk/ev-charging-carbon-calculator.html": "Best time to charge an EV",
+  "/uk/washing-drying-forecast.html": "Will my washing dry?",
+  "/uk/crime-rate-by-postcode.html": "Crime near me (by postcode)",
+  "/uk/aurora-forecast.html": "Northern Lights tonight",
+  "/uk/free-childcare-hours-calculator.html": "30 hours free childcare",
+  "/uk/tax-free-childcare-calculator.html": "Tax-Free Childcare",
+  "/uk/mounjaro-dose-calculator.html": "Mounjaro dose",
+  "/uk/ucas-points-calculator.html": "UCAS points (A-level, Highers)",
+  "/uk/ib-ucas-points-calculator.html": "IB to UCAS points",
+  "/uk/btec-t-level-ucas-points-calculator.html": "BTEC & T Level UCAS points",
+  "/uk/benefits/": "Benefits & government support",
+  "/uk/salary/": "Salary after tax by amount",
+  "/uk/hourly/": "Hourly pay after tax",
+  "/uk/mortgage/": "Mortgage repayments by amount",
+  "/uk/student-loan/": "Student loan guides"
+ },
+ "folds_default": [
+  [
+   "Tax",
+   [
+    [
+     "HMRC",
+     "https://www.gov.uk/government/organisations/hm-revenue-customs"
+    ]
+   ]
+  ],
+  [
+   "Government services",
+   [
+    [
+     "GOV.UK",
+     "https://www.gov.uk/"
+    ]
+   ]
+  ],
+  [
+   "Statistics",
+   [
+    [
+     "Office for National Statistics (ONS)",
+     "https://www.ons.gov.uk/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "pay-and-work",
+   "name": "Pay & work",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Take-home pay after tax and NI, holiday entitlement, overtime, redundancy pay and the minimum wage — 2026/27 rules.",
+   "about": "Pay calculators for the UK: work out your take-home pay after income tax, National Insurance, student loan and pension for the 2026/27 tax year, turn a salary into an hourly rate, see what a pay rise or bonus leaves you with, and check your holiday entitlement, notice period, redundancy pay and the National Living Wage.",
+   "ex": "take-home pay, holiday",
+   "subcats": [
+    [
+     "Take-home pay",
+     "take-home|salary/|hourly/"
+    ],
+    [
+     "Hourly & pro rata",
+     "hourly|pro-rata"
+    ],
+    [
+     "Pay rise & bonus",
+     "pay-rise|bonus|overtime"
+    ],
+    [
+     "Leaving a job",
+     "redundancy|notice"
+    ],
+    [
+     "Holiday",
+     "holiday"
+    ],
+    [
+     "Minimum wage",
+     "minimum-wage"
+    ]
+   ],
+   "examples": [
+    [
+     "By salary",
+     "/salary/\\d"
+    ],
+    [
+     "By hourly rate",
+     "/hourly/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Tax on your pay",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Pay & work rights",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Earnings data",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "tax-and-hmrc",
+   "name": "Tax & HMRC",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Income tax, National Insurance, tax codes, Capital Gains Tax, dividend tax, Inheritance Tax and Self Assessment.",
+   "about": "Tax calculators built on HMRC rules for 2026/27: income tax band by band (with the Scottish rates), National Insurance, your tax code, the 60% trap between £100,000 and £125,140, Marriage Allowance, tax on savings interest, dividends and capital gains, Inheritance Tax on an estate, VAT, and Self Assessment payments on account and late-filing penalties. Stamp duty is under Property & mortgages.",
+   "ex": "income tax, NI",
+   "subcats": [
+    [
+     "Income tax & NI",
+     "income-tax|national-insurance|tax-code|sixty|marriage"
+    ],
+    [
+     "Savings & investments",
+     "savings|dividend|capital-gains"
+    ],
+    [
+     "Inheritance Tax",
+     "inheritance"
+    ],
+    [
+     "Self Assessment",
+     "payments-on-account|self-assessment"
+    ],
+    [
+     "VAT",
+     "vat"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tax rates & allowances",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "benefits-and-support",
+   "name": "Benefits & support",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Child Benefit, Statutory Sick Pay, maternity and paternity pay, PIP, Carer’s Allowance and New Style JSA.",
+   "about": "Benefit calculators for the UK: what you could get in Child Benefit (and the High Income Child Benefit Charge), Statutory Sick Pay, Statutory Maternity and Paternity Pay, PIP, Attendance Allowance, Carer’s Allowance and New Style Jobseeker’s Allowance, plus a guide to the main government support with links to GOV.UK. Always check what you can get on GOV.UK.",
+   "ex": "Child Benefit, SSP",
+   "subcats": [
+    [
+     "Family",
+     "child-benefit|maternity|paternity"
+    ],
+    [
+     "Sick & disabled",
+     "sick|pip|attendance|carers"
+    ],
+    [
+     "Out of work",
+     "jsa"
+    ],
+    [
+     "Guide",
+     "benefits/"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Benefits",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Child Benefit & tax",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "property-and-mortgages",
+   "name": "Property & mortgages",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Stamp duty (SDLT, LBTT, LTT), mortgage repayments, how much you can borrow, buy-to-let, shared ownership and rent.",
+   "about": "Property calculators for the UK: Stamp Duty Land Tax in England and Northern Ireland, LBTT in Scotland and LTT in Wales, monthly mortgage repayments and overpayments, how much you can borrow, buy-to-let and shared ownership, the Your First Home scheme, how much rent you can afford, whether renting or buying works out better, and tax on rental income.",
+   "ex": "stamp duty, mortgage",
+   "subcats": [
+    [
+     "Stamp duty",
+     "stamp|lbtt|ltt"
+    ],
+    [
+     "Mortgages",
+     "mortgage"
+    ],
+    [
+     "First-time buyers",
+     "shared|first-home"
+    ],
+    [
+     "Renting & landlords",
+     "rent"
+    ]
+   ],
+   "examples": [
+    [
+     "By loan amount",
+     "/mortgage/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Stamp duty",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of England",
+       "https://www.bankofengland.co.uk/"
+      ]
+     ]
+    ],
+    [
+     "House prices",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "savings-isas-and-pensions",
+   "name": "Savings, ISAs & pensions",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "ISA and Lifetime ISA growth, a savings goal, an emergency fund, the State Pension and pension tax relief.",
+   "about": "Savings and pension calculators: how an ISA or Lifetime ISA grows with the government bonus, how much to put away each month for a goal, how big an emergency fund to keep, your net worth, a retirement pot, the full new State Pension and the tax relief on your pension contributions.",
+   "ex": "ISA, pension",
+   "subcats": [
+    [
+     "ISAs",
+     "isa"
+    ],
+    [
+     "Goals & emergency fund",
+     "goal|emergency|net-worth"
+    ],
+    [
+     "Pensions",
+     "pension|retire"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pensions & ISAs",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of England",
+       "https://www.bankofengland.co.uk/"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "loans-and-budget",
+   "name": "Loans & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Student loan repayments (Plan 1, 2, 4, 5), the Maintenance Loan, credit cards, personal loans and a 50/30/20 budget.",
+   "about": "Borrowing and budget calculators: what you repay on a Plan 1, 2, 4, 5 or Postgraduate student loan, the Maintenance Loan you could get, how long a credit card takes to clear, the monthly cost of a personal loan, a simple 50/30/20 split of your take-home pay and what inflation does to prices over time.",
+   "ex": "student loan, budget",
+   "subcats": [
+    [
+     "Student loans",
+     "student"
+    ],
+    [
+     "Credit cards & loans",
+     "credit-card|loan-calculator"
+    ],
+    [
+     "Budget",
+     "budget|inflation"
+    ]
+   ],
+   "examples": [
+    [
+     "By salary",
+     "student-loan-repayments-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Student finance",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of England",
+       "https://www.bankofengland.co.uk/"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "motoring",
+   "name": "Motoring",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Car tax (VED), company car tax, mileage allowance, EV salary sacrifice, PCP finance and fuel costs.",
+   "about": "Motoring calculators for the UK: Vehicle Excise Duty (car tax) by CO2 band and first registration, the expensive car supplement, company car tax (benefit in kind) and the fuel benefit charge, the 45p mileage allowance, EV salary sacrifice, a PCP finance deal, the fuel cost of a journey and the cost of driving in London.",
+   "ex": "car tax, mileage",
+   "subcats": [
+    [
+     "Car tax (VED)",
+     "car-tax"
+    ],
+    [
+     "Company cars & EVs",
+     "company-car|salary-sacrifice"
+    ],
+    [
+     "Mileage",
+     "mileage"
+    ],
+    [
+     "Running costs",
+     "fuel|pcp|london"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Car tax",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Company cars & mileage",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "self-employed-and-business",
+   "name": "Self-employed & business",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Self-employed tax and Class 4 NI, Corporation Tax and salary versus dividends for company directors.",
+   "about": "Calculators for sole traders and limited company directors: income tax and National Insurance on self-employed profits, Corporation Tax with marginal relief, and the most tax-efficient mix of salary and dividends.",
+   "ex": "self-employed, Corporation Tax",
+   "subcats": [
+    [
+     "Self-employed",
+     "self-employed"
+    ],
+    [
+     "Limited companies",
+     "corporation|dividend"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Business tax",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Running a business",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Pound exchange rates, bank holidays 2027, electricity costs, washing-line weather, crime near you and the Northern Lights.",
+   "about": "Handy tools for everyday life in the UK: convert pounds to euros, dollars and more, plan your long weekends with the 2027 bank holidays, count the days between dates, see what an appliance costs to run, find the greenest time to charge an EV, check whether your washing will dry, see recent crime near a postcode and the chance of seeing the Northern Lights tonight.",
+   "ex": "currency, bank holidays",
+   "subcats": [
+    [
+     "Currency",
+     "currency"
+    ],
+    [
+     "Dates & holidays",
+     "holiday|days-between"
+    ],
+    [
+     "Energy",
+     "electricity|charging"
+    ],
+    [
+     "Weather & sky",
+     "washing|aurora"
+    ],
+    [
+     "Local",
+     "crime"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Government services",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Exchange rates",
+     [
+      [
+       "Bank of England",
+       "https://www.bankofengland.co.uk/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "gcse-a-level-and-exams",
+   "name": "GCSE, A-level & exams",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "AQA A-level and GCSE past papers with the official mark schemes, and UCAS points for A-levels, Highers, IB, BTEC and T Levels.",
+   "about": "GCSE (General Certificate of Secondary Education) and A-level (GCE Advanced Level) past papers and mark schemes from AQA, the exam board, plus UCAS tariff points for A-levels, Scottish Highers, the IB, BTECs and T Levels. Each paper is checked against the official AQA mark scheme before it opens here, and only questions with exact answers are marked automatically.",
+   "ex": "A-level, GCSE, UCAS",
+   "subcats": [],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Past papers",
+     [
+      [
+       "AQA",
+       "https://www.aqa.org.uk/"
+      ]
+     ]
+    ],
+    [
+     "Qualifications & grades",
+     [
+      [
+       "Ofqual",
+       "https://www.gov.uk/government/organisations/ofqual"
+      ]
+     ]
+    ],
+    [
+     "Education",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "investing",
+   "name": "Investing",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Compound interest on a lump sum with monthly deposits.",
+   "about": "Investing calculators: see how a starting amount and regular deposits grow with compound interest. Past returns don’t guarantee future returns, and investments can fall as well as rise.",
+   "ex": "compound interest",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of England",
+       "https://www.bankofengland.co.uk/"
+      ]
+     ]
+    ],
+    [
+     "Tax on investments",
+     [
+      [
+       "HMRC",
+       "https://www.gov.uk/government/organisations/hm-revenue-customs"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, calories, fitness and medicine dose guides.",
+   "about": "Health, fitness and wellbeing calculators. Results are for information only and don’t replace advice from your GP, pharmacist or NHS 111.",
+   "ex": "BMI, calories",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Health A–Z",
+     [
+      [
+       "NHS",
+       "https://www.nhs.uk/"
+      ]
+     ]
+    ],
+    [
+     "Government",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-kids-and-childcare",
+   "name": "Pregnancy, kids & childcare",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Free childcare hours, Tax-Free Childcare, due dates and ovulation.",
+   "about": "Calculators for pregnancy, raising children and paying for childcare — including the 30 hours of free childcare and Tax-Free Childcare in England.",
+   "ex": "childcare, due date",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Pregnancy & baby",
+     [
+      [
+       "NHS",
+       "https://www.nhs.uk/"
+      ]
+     ]
+    ],
+    [
+     "Childcare support",
+     [
+      [
+       "GOV.UK",
+       "https://www.gov.uk/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Office for National Statistics (ONS)",
+       "https://www.ons.gov.uk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "maths-and-statistics",
+   "name": "Maths & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentages, fractions, geometry, statistics and more.",
+   "about": "Maths and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulae.",
+   "about": "Physics and chemistry calculators with the formulae shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Data sizes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature and more.",
+   "about": "Everyday unit converters for metric and imperial measures — stones and pounds, miles and kilometres, pints and litres.",
+   "ex": "stone to kg, miles",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Sports stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "odds, scores",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI tool costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business maths.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Self Assessment season",
+   "sd": "What people are checking right now",
+   "items": [
+    "/uk/self-assessment-penalty-calculator.html",
+    "/uk/payments-on-account-calculator.html",
+    "/uk/self-employed-tax-calculator.html",
+    "/uk/take-home-pay-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "New tax year from 6 April",
+   "sd": "What people are checking right now",
+   "items": [
+    "/uk/take-home-pay-calculator.html",
+    "/uk/minimum-wage-april-2027.html",
+    "/uk/isa-calculator.html",
+    "/uk/car-tax-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Summer: results days & holidays",
+   "sd": "What people are checking right now",
+   "items": [
+    "/uk/ucas-points-calculator.html",
+    "/uk/currency-converter.html",
+    "/uk/holiday-entitlement-calculator.html",
+    "/uk/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Autumn money check",
+   "sd": "What people are checking right now",
+   "items": [
+    "/uk/student-loan-repayment-calculator.html",
+    "/uk/mortgage-calculator.html",
+    "/uk/electricity-cost-calculator.html",
+    "/uk/savings-goal-calculator.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Pay & tax",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/uk/take-home-pay-calculator.html",
+    "/uk/income-tax-calculator.html",
+    "/uk/national-insurance-calculator.html",
+    "/uk/salary-to-hourly-calculator.html"
+   ]
+  },
+  {
+   "name": "Buying a home",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/uk/stamp-duty-calculator.html",
+    "/uk/mortgage-calculator.html",
+    "/uk/mortgage-affordability-calculator.html",
+    "/uk/lifetime-isa-calculator.html"
+   ]
+  },
+  {
+   "name": "Family",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/uk/child-benefit-calculator.html",
+    "/uk/maternity-pay-calculator.html",
+    "/uk/free-childcare-hours-calculator.html",
+    "/uk/tax-free-childcare-calculator.html"
+   ]
+  },
+  {
+   "name": "Saving",
+   "icon": "ic-save.svg",
+   "items": [
+    "/uk/isa-calculator.html",
+    "/uk/savings-goal-calculator.html",
+    "/uk/emergency-fund-calculator.html",
+    "/uk/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "name": "Motoring",
+   "icon": "ic-car.svg",
+   "items": [
+    "/uk/car-tax-calculator.html",
+    "/uk/company-car-tax-calculator.html",
+    "/uk/mileage-allowance-calculator.html",
+    "/uk/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "name": "Everyday",
+   "icon": "ic-tools.svg",
+   "items": [
+    "/uk/currency-converter.html",
+    "/uk/public-holidays-2027.html",
+    "/uk/washing-drying-forecast.html",
+    "/uk/electricity-cost-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your pay",
+   "items": [
+    "/uk/take-home-pay-calculator.html",
+    "/uk/salary-to-hourly-calculator.html",
+    "/uk/pay-rise-calculator.html",
+    "/uk/50-30-20-budget-calculator.html"
+   ]
+  },
+  {
+   "title": "Tax on your income",
+   "items": [
+    "/uk/income-tax-calculator.html",
+    "/uk/national-insurance-calculator.html",
+    "/uk/tax-code-calculator.html",
+    "/uk/sixty-percent-tax-trap-calculator.html"
+   ]
+  },
+  {
+   "title": "Leaving or losing a job",
+   "items": [
+    "/uk/notice-period-calculator.html",
+    "/uk/redundancy-pay-calculator.html",
+    "/uk/new-style-jsa-calculator.html",
+    "/uk/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "title": "Having a baby",
+   "items": [
+    "/uk/maternity-pay-calculator.html",
+    "/uk/paternity-pay-calculator.html",
+    "/uk/child-benefit-calculator.html",
+    "/uk/free-childcare-hours-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying a home",
+   "items": [
+    "/uk/lifetime-isa-calculator.html",
+    "/uk/mortgage-affordability-calculator.html",
+    "/uk/stamp-duty-calculator.html",
+    "/uk/mortgage-calculator.html"
+   ]
+  },
+  {
+   "title": "Self-employed",
+   "items": [
+    "/uk/self-employed-tax-calculator.html",
+    "/uk/payments-on-account-calculator.html",
+    "/uk/self-assessment-penalty-calculator.html"
+   ]
+  },
+  {
+   "title": "Company directors",
+   "items": [
+    "/uk/corporation-tax-calculator.html",
+    "/uk/stocks-dividend-salary-director-calculator.html",
+    "/uk/dividend-tax-calculator.html"
+   ]
+  },
+  {
+   "title": "Saving & investing",
+   "items": [
+    "/uk/emergency-fund-calculator.html",
+    "/uk/isa-calculator.html",
+    "/uk/compound-interest-calculator.html",
+    "/uk/savings-interest-tax-calculator.html"
+   ]
+  },
+  {
+   "title": "Retirement",
+   "items": [
+    "/uk/state-pension-calculator.html",
+    "/uk/pension-tax-relief-calculator.html",
+    "/uk/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "title": "Running a car",
+   "items": [
+    "/uk/car-tax-calculator.html",
+    "/uk/fuel-cost-calculator.html",
+    "/uk/pcp-car-finance-calculator.html",
+    "/uk/mileage-allowance-calculator.html"
+   ]
+  },
+  {
+   "title": "University",
+   "items": [
+    "/uk/ucas-points-calculator.html",
+    "/uk/student-maintenance-loan-calculator.html",
+    "/uk/student-loan-repayment-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: tax code, stamp duty, ISA",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "<em>Calculators</em> for the UK 2026/27",
+  "main_lead": "Take-home pay after tax and NI, stamp duty, student loans, ISAs, car tax and benefits — free, no sign-up, works on your mobile.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "exam papers",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Annual salary (£)",
+  "mo_f1a_v": 35000,
+  "mo_f1b": "Tax year from April",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the maths shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for the UK",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official UK rules and rates — HMRC tax bands and allowances, National Insurance thresholds, the National Living Wage and the benefit rates published on GOV.UK, with the source named on each page. The maths runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "copy": "Copy link",
+   "fav": "☆ Save",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "sms": "Text",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick maths on your mobile",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Paper dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The maths runs in your own browser."
+   ],
+   [
+    "Where do the rules and rates come from?",
+    "From the official sources listed on each page — for example HMRC for income tax, National Insurance, stamp duty and VAT, GOV.UK for benefits, student loans and the minimum wage, and the Bank of England and the ONS for interest rates and inflation."
+   ],
+   [
+    "Do the calculators cover Scotland, Wales and Northern Ireland?",
+    "Where the rules differ, yes — for example Scottish income tax, LBTT in Scotland and LTT in Wales each have their own calculator. Each page says which parts of the UK it covers."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or financial advice. Always check with HMRC, GOV.UK, your employer or a regulated adviser."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Have a look at this calculator:",
+  "cat_n_forms": [
+   "calculator",
+   "calculators"
+  ],
+  "cnt_calcs_forms": [
+   "calculator",
+   "calculators"
+  ]
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "GCSE & A-level <b>past papers and mark schemes</b>",
+  "home_lead": "GCSE (General Certificate of Secondary Education) and A-level (GCE Advanced Level) past papers with the official AQA mark schemes — sit the multiple-choice section against the real clock and get it marked instantly — plus UCAS points for A-levels, Highers, the IB, BTECs and T Levels. Papers marked “in preparation” open here once they’ve been checked against the official source.",
+  "search_ph": "Search: A-level, GCSE, AQA…",
+  "rows": [
+   [
+    "By year",
+    "years"
+   ],
+   [
+    "GCSE & A-level",
+    "group:vestibular,outro"
+   ],
+   [
+    "UCAS points",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "UCAS points (A-level, Highers)",
+    "/uk/ucas-points-calculator.html"
+   ],
+   [
+    "IB to UCAS points",
+    "/uk/ib-ucas-points-calculator.html"
+   ],
+   [
+    "BTEC & T Level UCAS points",
+    "/uk/btec-t-level-ucas-points-calculator.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "GCSE & A-level",
+   "outro": "GCSE & A-level",
+   "licenca": "Other exams",
+   "servidor": "Other exams",
+   "policia": "Other exams",
+   "militar": "Other exams",
+   "professor": "Other exams"
+  },
+  "tabs": [
+   "GCSE & A-level",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} mark schemes",
+  "ban_sub": "Papers: {n} · official mark scheme · instant marking",
+  "solve_h": "Exams on this site",
+  "solve_sd": "Pick by type or search by name",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We link to the past papers and mark schemes published by AQA and check every answer against the official mark scheme before a paper opens here. Most GCSE and A-level questions are written answers, so only the multiple-choice questions are marked automatically; the written questions open in the writing window with the official mark scheme. You can sit a paper with the real time limit — no sign-up.",
+  "prep": "in preparation",
+  "resolve": "Check answers",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Papers & mark schemes",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>past papers & mark schemes</b> {y0}–{y1}",
+  "list_title": "{exam} past papers & mark schemes {y0}–{y1}",
+  "list_desc": "Official {exam} past papers and mark schemes from {org}. Sit the multiple-choice section on an answer sheet with the real time limit and check it against the mark scheme instantly.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "May–June",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: mark scheme and answers",
+  "round_desc": "Official {exam} {year} paper with the {org} mark scheme.",
+  "round_h1": "{exam} {year} <b>mark scheme & answers</b>",
+  "round_lead": "{exam} {year}: official question paper and mark scheme ({org}). ▶ opens an answer sheet with the clock set to the real time limit.",
+  "applied": "sat on {d}",
+  "pick_part": "Find your paper below. ▶ opens the answer sheet; once you’ve filled it in, it’s marked straight away.",
+  "file_prova": "Question paper",
+  "file_gab": "Mark scheme",
+  "file_essay": "Written answers — see the question paper",
+  "official": "official file",
+  "whole": "▶ Whole paper · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "withdrawn",
+  "open_item": "not marked",
+  "gab": "answer",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Check answers” works",
+  "how_resolver": "Tap ▶ next to a paper. A new window opens with the answer sheet and a clock set to the real time limit. Mark your answers; when you finish or time runs out, they’re checked against the official mark scheme.",
+  "tri_h": "Why your score isn't just the number right",
+  "tri": "When an exam uses scaled scores, each question's difficulty counts. That's why we show the number right by category.",
+  "faq": [
+   [
+    "Where do the answers come from?",
+    "From the official mark schemes published by {org}. Only the multiple-choice questions, which have one exact answer, are marked automatically."
+   ],
+   [
+    "Can I do just one question?",
+    "Yes. Each question has its own ▶ button, with the clock cut to match."
+   ],
+   [
+    "Is the question paper on this site?",
+    "No. {org} papers are copyright, so we link to the official papers and mark schemes. Keep the question paper open next to you and mark your answers."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official past papers and mark schemes. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "Answer sheet",
+  "r_card_hint": "Mark the answers you chose. Tap again to clear. When time runs out, it’s marked automatically.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Mark it now or go back and check.",
+  "r_done_go": "Mark it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The paper opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your result",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By question",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} explained",
+  "r_sisu": "More tools",
+  "r_whole": "Whole paper",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your marked attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers and the time left are saved — come back and you’ll see Resume.",
+   "Pen marks and highlights are kept for each paper.",
+   "Every marked attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have a paper in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other years",
+  "r_timeup": "Time’s up. Your paper has been marked.",
+  "r_annulled_note": "Withdrawn questions count as correct for everyone.",
+  "e_title": "{exam} {year} · Written answers",
+  "e_start": "Start",
+  "e_theme": "Question",
+  "e_theme_note": "The question and any resource material are in the official exam paper. Open the paper to read them.",
+  "e_open_pdf": "Open the official paper",
+  "e_open_rubric": "Official mark scheme",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Hand it in and mark it",
+  "e_self_h": "Mark it yourself with the official mark scheme",
+  "e_self_note": "Give yourself marks for each part by comparing your answer with the official mark scheme.",
+  "e_total": "Estimated marks",
+  "e_tips_h": "Before you hand it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} answers explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Try one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} mark scheme & answers{secs}",
+  "t_title_1": "{ex} {y} mark scheme & answers ({a})",
+  "t_title_n": "{ex} {y} mark schemes & answers ({a}, {b})",
+  "t_desc": "{ex} {y} — {what}. Official question paper and mark scheme ({org}): sit the multiple-choice section on an answer sheet with the real time limit and check it against the mark scheme.",
+  "t_desc_cads": "",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — mark scheme & answer sheet",
+  "t_file_label_only": true,
+  "t_card_only": "Answer sheet",
+  "t_card_only_note": "The exam paper isn’t posted here — keep it open next to you and mark your answers.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} marked?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Years with papers and mark schemes we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked them.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "Answer sheets: {n}",
+  "t_home_title": "GCSE & A-level past papers and mark schemes (AQA) | {site}",
+  "result_link": "/uk/ucas-points-calculator.html",
+  "map_video_q": "{exam} {year} question {q} explained",
+  "r_score": "Marks",
+  "r_attempt_note": "Only the first {n} questions you answered are marked.",
+  "r_nopdf": "The exam paper isn’t posted here. Keep it open next to you and mark your answers on the answer sheet.",
+  "t_cad_faq_q": "How do I check my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶. The answer sheet is already loaded with the official mark scheme for {cad}{ann}.",
+  "t_cad_faq_ann": " — withdrawn questions ({q}) count as correct for everyone",
+  "tabs_all": "All exams",
+  "k_nof": "{n} of {o}",
+  "names": {
+   "a-level-physics-aqa-7408": "A-level Physics (AQA 7408)",
+   "gcse-grade-boundaries-aqa": "GCSE grade boundaries (AQA)",
+   "a-level-grade-boundaries-aqa": "A-level grade boundaries (AQA)",
+   "gcse-english-language-aqa-8700": "GCSE English Language (AQA 8700)"
+  },
+  "orgs": {
+   "a-level-physics-aqa-7408": "AQA",
+   "gcse-grade-boundaries-aqa": "AQA",
+   "a-level-grade-boundaries-aqa": "AQA",
+   "gcse-english-language-aqa-8700": "AQA"
+  },
+  "full": {
+   "a-level-physics-aqa-7408": "GCE Advanced Level Physics",
+   "gcse-english-language-aqa-8700": "General Certificate of Secondary Education"
+  },
+  "t_title_s": [
+   "{ex} {y} mark scheme & answers",
+   "{ex} {y} mark scheme"
+  ]
+ }
+}

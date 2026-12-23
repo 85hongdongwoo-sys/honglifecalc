@@ -18,10 +18,112 @@
   "options": null,
   "wrong_penalty": 0,
   "scoring": "essay_rubric",
-  "notes_local": "6 ore. Indicatori generali max 60 + indicatori specifici max 40 = 100, convertito in ventesimi (÷5, arrotondamento)."
+  "notes_local": "Durata massima 6 ore, una traccia a scelta. Quadro di riferimento MIM: indicatori generali max 60 punti + indicatori specifici della tipologia max 40 punti = 100, riportati a 20 (divisione per 5 e arrotondamento)."
  },
  "scale_table_src": "https://mim.gov.it/documents/20182/0/QDR+prima+PROVA+26+novembre.pdf/caceeda3-0cce-434f-a1d6-c8aa4e30f71d",
  "rounds": [
+  {
+   "year": 2023,
+   "label_local": "Sessione straordinaria 2023 · Prima prova",
+   "date": null,
+   "duration_min": 360,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.istruzione.it/esame_di_stato/202223/Italiano/Straordinaria/P000_STR23.pdf",
+     "label_local": "Tracce ufficiali (Ministero) – sessione straordinaria 2023"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "tracce_local": [
+    "A1 Primo Levi, La bambina di Pompei",
+    "A2 Italo Svevo, Senilità",
+    "B1 Paul Ginsborg, Storia d'Italia dal dopoguerra a oggi",
+    "B2 Michele Cortelazzo (linguaggio giovanile)",
+    "B3 Umberto Eco, Come mangiare il gelato",
+    "C1 Giusi Marchetta, Forte è meglio di carina",
+    "C2 Maria Antonietta Falchi (donne e Costituzione)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Prima prova · una traccia a scelta tra sette (A1–A2, B1–B3, C1–C2)",
+     "questions": "1 su 7",
+     "marks": 100,
+     "time_min": 360,
+     "word_limit": null,
+     "mark_scheme_url": "https://mim.gov.it/documents/20182/0/QDR+prima+PROVA+26+novembre.pdf/caceeda3-0cce-434f-a1d6-c8aa4e30f71d",
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ],
+   "tracce_checked": "2026-12-23",
+   "note_local": "Tracce verificate sul PDF ufficiale istruzione.it (7 tracce, durata massima 6 ore) il 2026-12-23. Valutazione: quadro di riferimento MIM — indicatori generali max 60 + indicatori specifici max 40 = 100, riportato a 20 (÷5 e arrotondamento). Il quadro non assegna punti ai singoli indicatori, quindi la finestra di scrittura non propone un'autovalutazione a punti."
+  },
+  {
+   "year": 2023,
+   "label_local": "Sessione suppletiva 2023 · Prima prova",
+   "date": null,
+   "duration_min": 360,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.istruzione.it/esame_di_stato/202223/Italiano/Suppletiva/P000_SUP23.pdf",
+     "label_local": "Tracce ufficiali (Ministero) – sessione suppletiva 2023"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prima prova · una traccia a scelta tra sette (A1–A2, B1–B3, C1–C2)",
+     "questions": "1 su 7",
+     "marks": 100,
+     "time_min": 360,
+     "word_limit": null,
+     "mark_scheme_url": "https://mim.gov.it/documents/20182/0/QDR+prima+PROVA+26+novembre.pdf/caceeda3-0cce-434f-a1d6-c8aa4e30f71d",
+     "rubric_local": []
+    }
+   ],
+   "note_local": "Tracce verificate sul PDF ufficiale istruzione.it (7 tracce, durata massima 6 ore) il 2026-12-23. Valutazione: quadro di riferimento MIM — indicatori generali max 60 + indicatori specifici max 40 = 100, riportato a 20 (÷5 e arrotondamento). Il quadro non assegna punti ai singoli indicatori, quindi la finestra di scrittura non propone un'autovalutazione a punti.",
+   "merged_from": [
+    "_add2"
+   ],
+   "tracce_local": [
+    "A1 Gabriele D'Annunzio, La sabbia del tempo (Alcione)",
+    "A2 Grazia Deledda, Cosima",
+    "B1 Mario Isnenghi, Breve storia d'Italia ad uso dei perplessi (e non)",
+    "B2 Luca Serianni, L'ora d'italiano",
+    "B3 Luciano Floridi (intervista di G. P. Terravecchia), Uomo e intelligenza artificiale: le prossime sfide dell'onlife",
+    "C1 Dacia Maraini, Solo la scuola può salvarci dagli orribili femminicidi",
+    "C2 Wisława Szymborska, Il poeta e il mondo"
+   ],
+   "tracce_checked": "2026-12-23"
+  }
+ ],
+ "todo_local": "MIM 공식 2026 tracce PDF 주소 못 찾음(언론 기사만) → files 비움, 시험일 미기재. 채점 기준은 MIM Quadro di riferimento prima prova(공식). 응시자 수 미확인.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "공식 istruzione.it 주소는 2023 sessione straordinaria만 검색됨. 정규 세션(ordinaria) 2017–2026 공식 PDF는 검색에 안 나오고 언론 사본(ilfattoquotidiano 등)만 → 사용 안 함."
+  },
+  {
+   "from": "_add2",
+   "note": "2차 조사: 정규 회차(ordinaria) 공식 PDF는 여전히 검색에 안 나옴(언론 사본만). 2023 추가(straordinaria)는 1차 조사분, 이번엔 2023 보충(suppletiva) 추가."
+  }
+ ],
+ "rounds_hold_local": [
   {
    "year": 2026,
    "label_local": "Sessione 2026 · Prima prova",
@@ -82,98 +184,8 @@
       "Correttezza e articolazione delle conoscenze"
      ]
     }
-   ]
-  },
-  {
-   "year": 2023,
-   "label_local": "Sessione straordinaria 2023 · Prima prova",
-   "date": null,
-   "duration_min": 360,
-   "sections": [],
-   "files": [
-    {
-     "kind": "prova",
-     "url": "https://www.istruzione.it/esame_di_stato/202223/Italiano/Straordinaria/P000_STR23.pdf",
-     "label_local": "Tracce P000 (sessione straordinaria)"
-    }
    ],
-   "key": null,
-   "key_variants": null,
-   "annulled": [],
-   "key_src": null,
-   "key_checked": null,
-   "tracce_local": [
-    "A1 Primo Levi, La bambina di Pompei",
-    "A2 Italo Svevo, Senilità",
-    "B1 Paul Ginsborg, Storia d'Italia dal dopoguerra a oggi",
-    "B2 Michele Cortelazzo (linguaggio giovanile)",
-    "B3 Umberto Eco, Come mangiare il gelato",
-    "C1 Giusi Marchetta, Forte è meglio di carina",
-    "C2 Maria Antonietta Falchi (donne e Costituzione)"
-   ],
-   "essay_parts": [
-    {
-     "name_local": "Prima prova (una traccia a scelta)",
-     "questions": "1/7",
-     "marks": 20,
-     "time_min": 360,
-     "word_limit": null,
-     "mark_scheme_url": "https://mim.gov.it/documents/20182/0/QDR+prima+PROVA+26+novembre.pdf/caceeda3-0cce-434f-a1d6-c8aa4e30f71d",
-     "rubric_local": []
-    }
-   ],
-   "merged_from": [
-    "_add"
-   ]
-  },
-  {
-   "year": 2023,
-   "label_local": "Sessione suppletiva 2023 · Prima prova",
-   "date": null,
-   "duration_min": 360,
-   "sections": [],
-   "files": [
-    {
-     "kind": "prova",
-     "url": "https://www.istruzione.it/esame_di_stato/202223/Italiano/Suppletiva/P000_SUP23.pdf",
-     "label_local": "Tracce – sessione suppletiva 2023 (P000_SUP23)"
-    }
-   ],
-   "key": null,
-   "key_variants": null,
-   "annulled": [],
-   "key_src": null,
-   "key_checked": null,
-   "essay_parts": [
-    {
-     "name_local": "Tipologia A (A1–A2), B (B1–B3), C (C1–C2) – una traccia a scelta",
-     "questions": "1 su 7",
-     "marks": 100,
-     "time_min": 360,
-     "word_limit": null,
-     "mark_scheme_url": "https://mim.gov.it/documents/20182/0/QDR+prima+PROVA+26+novembre.pdf/caceeda3-0cce-434f-a1d6-c8aa4e30f71d",
-     "rubric_local": [
-      "Indicatori generali (quadro di riferimento MIM)",
-      "Indicatori specifici per tipologia"
-     ]
-    }
-   ],
-   "note_local": "교육부(istruzione.it) 공식 PDF를 열어 보충 회차·최대 6시간·7개 주제(A2·B3·C2) 확인. 100점 기준(20점 환산)·채점 지표 이름·채점 기준 주소는 기존 파일(it/maturita-prima-prova.json)의 교육부 기준(Quadro di riferimento) 그대로이며 이번에 다시 열지 않음. 1차 추가 파일은 marks=20으로 적어 기존 파일(100)과 다름 → 합칠 때 통일 필요.",
-   "merged_from": [
-    "_add2"
-   ]
-  }
- ],
- "todo_local": "MIM 공식 2026 tracce PDF 주소 못 찾음(언론 기사만) → files 비움, 시험일 미기재. 채점 기준은 MIM Quadro di riferimento prima prova(공식). 응시자 수 미확인.",
- "checked": "2026-12-23",
- "merge_notes_local": [
-  {
-   "from": "_add",
-   "note": "공식 istruzione.it 주소는 2023 sessione straordinaria만 검색됨. 정규 세션(ordinaria) 2017–2026 공식 PDF는 검색에 안 나오고 언론 사본(ilfattoquotidiano 등)만 → 사용 안 함."
-  },
-  {
-   "from": "_add2",
-   "note": "2차 조사: 정규 회차(ordinaria) 공식 PDF는 여전히 검색에 안 나옴(언론 사본만). 2023 추가(straordinaria)는 1차 조사분, 이번엔 2023 보충(suppletiva) 추가."
+   "hold_reason_local": "Nessun PDF ufficiale delle tracce 2026 trovato su mim.gov.it/istruzione.it (solo copie di giornali) — non pubblicato."
   }
  ]
 }

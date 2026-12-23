@@ -216,6 +216,8 @@ def build(root, D, ctx, pages, tpl, footer):
     exams = load_exams(cc)
     this_year = datetime.date.today().year
     years = list(range(this_year, this_year - YEARS, -1))
+    if D['exam'].get('year_min'):  # 시험이 생긴 해부터만 연도 줄·표 (칠레 PAES 는 2023년부터 — 그 앞은 PSU·PDT, exam.year_min) (cl 2026-12-23)
+        years = [y for y in years if y >= D['exam']['year_min']]
     model = []
     for e in exams:
         slug = e['slug']
@@ -372,6 +374,8 @@ def hm(m, D=None):
     if not m:
         return ''
     E = (D or {}).get('exam') or {}
+    if E.get('t_h') and m >= 60 and not m % 60:  # 딱 맞는 시간은 분 없이 ('6 h', it 2026-12-23)
+        return E['t_h'].replace('{h}', str(m // 60))
     if E.get('t_hm'):  # 나라 말 시간 표기 (터키 '1 sa 20 dk' / '75 dk' — 데이터 파일 exam.t_hm·t_m, tr 2026-12-23)
         return E['t_hm'].replace('{h}', str(m // 60)).replace('{m}', str(m % 60)) if m >= 60 else E.get('t_m', '{m} min').replace('{m}', str(m))
     return '%dh%02d' % (m // 60, m % 60) if m >= 60 else '%d min' % m
@@ -579,7 +583,9 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                       '<div class="gb gfiles">%s</div>%s%s</section>') % (
                           aid, esc(ex), ' ' + esc(YL(D, y, part)), esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
                           ' · '.join('%s (%d–%d)' % (esc(short_sec(s['name_local'])), s['from'], s['to']) for s in rd['sections']),
-                          nq, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))
+                          (qrange(r)[1] - qrange(r)[0] + 1) if E.get('cad_nq') else nq, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
+        if data.get('options') is None:  # 글쓰기만 있는 시험(보기·문항 없음, 이탈리아 Maturità 1차): '(1–0) · 0 문항' 줄을 빼기 (it 2026-12-23)
+            blocks[-1] = re.sub(r'<p class="subs">.*?</p>', '', blocks[-1], count=1, flags=re.S)
         if cad and E.get('t_cad_faq_q'):
             # 나라 말 '이 묶음(Gruppe·caderno)으로 채점하는 법' 문답 (독일 등)
             faq_extra.append((L(D, 't_cad_faq_q', '', ex=ex, y=YL(D, y, part), cad=cad),
@@ -591,11 +597,13 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
     facts = []
     if date:
         facts.append(X(D, 'applied', d=fmt_date(date, D)))
-    facts.append(L(D, 't_nq', '{n} questões', n=nq))
+    opts = data['options']
+    if nq or opts:  # 글쓰기만 있는 시험(보기 없음, 문항 0 — 이탈리아 Maturità 1차 시험)은 문항 수·보기 수를 안 보임 (it 2026-12-23)
+        facts.append(L(D, 't_nq', '{n} questões', n=nq))
     if dur:
         facts.append(hm(dur, D))
-    opts = data['options']
-    facts.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(opts), a=opts[0], b=opts[-1]))
+    if opts:
+        facts.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(opts), a=opts[0], b=opts[-1]))
     faq = [(q.replace('{org}', org), a.replace('{org}', org)) for q, a in E['faq']]
     faq = faq_extra[:2] + faq
     faq.append((L(D, 't_faq_tri_q', 'Quantos acertos preciso no {ex} {y} para uma boa nota?', ex=ex, y=y),
@@ -611,6 +619,19 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         esc(pg['url']), esc(E['vote_h']), esc(E['vote_note']), ''.join('<button type="button" class="vv" data-v="%d"><b>%s</b></button>' % (i, esc(v)) for i, v in enumerate(E['votes'])))
     howfacts = '%s %s: %s. %s' % (ex, YL(D, y, part), ', '.join(facts), (e.get('format') or {}).get('notes_local') or '')
     secs_desc = '; '.join(L(D, 't_secs', '{s}: questões {a} a {b}', s=s['name_local'], a=s['from'], b=s['to']) for s in secs)
+    if data.get('options') is None:  # 글쓰기만 있는 시험: 문항 구간 글 없음 (it 2026-12-23)
+        secs_desc = ''
+    if E.get('cad_nq'):
+        # 한 쪽에 문항 수·보기 수·날짜가 다른 묶음 여러 개(칠레 PAES: CL 65·M1 65·M2 55문항, M2 는 A–E): 첫 묶음 값 대신 묶음마다 (cl 2026-12-23)
+        cf = []
+        for ri, (cad, r) in enumerate(pg['rounds']):
+            ro = data['rounds'][ri].get('options') or data['options'] or ''
+            f_ = ([X(D, 'applied', d=fmt_date(r['date'], D))] if r.get('date') else []) + [L(D, 't_nq', '{n} questões', n=qrange(r)[1] - qrange(r)[0] + 1)]
+            if ro:
+                f_.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(ro), a=ro[0], b=ro[-1]))
+            cf.append('%s: %s' % (colors[ri] or cad, ', '.join(f_)))
+        howfacts = '%s %s — %s. %s' % (ex, YL(D, y, part), '; '.join(cf), (e.get('format') or {}).get('notes_local') or '')
+        secs_desc = '; '.join(L(D, 't_secs', '{s}: questões {a} a {b}', s=s['name_local'], a=s['from'], b=s['to']) for rd_ in data['rounds'] for s in rd_['sections'])
     rimg = D['card_images'].get(pg['url'])
     if rimg:
         D['img_shown'].append((pg['url'], rimg))  # 그림 사이트맵용 (2026-12-23)
@@ -675,7 +696,16 @@ def list_page(D, e, info, tpl, footer, side):
         rows.append('<tr id="y%d"><td class="y">%d</td><td>%s</td></tr>' % (y, y, ''.join(btns)))
     r0 = e['_pages'][0]['rounds'][0][1]
     nq_total = sum(qrange(r)[1] - qrange(r)[0] + 1 for p in e['_pages'] if p['year'] == e['_pages'][0]['year'] for _, r in p['rounds'][:1])
-    chips = [X(D, 'chips_org', org=org), X(D, 'chips_q', n=nq_total), X(D, 'chips_opt', n=len((e.get('format') or {}).get('options', 'ABCDE')))]
+    if (e.get('format') or {}).get('options', 'ABCDE') is None:  # 글쓰기만 있는 시험(보기 없음 — 이탈리아 Maturità 1차): 문항·보기 수 칩 없음 (it 2026-12-23)
+        chips = [X(D, 'chips_org', org=org)]
+    else:
+        chips = [X(D, 'chips_org', org=org), X(D, 'chips_q', n=nq_total), X(D, 'chips_opt', n=len((e.get('format') or {}).get('options', 'ABCDE')))]
+    if E.get('cad_nq'):  # 묶음마다 문항·보기 수가 다른 시험(칠레 PAES CL·M1 65, M2 55문항, M2 일부 A–E): 첫 묶음 값 대신 범위 '55–65', '4–5' (검토 10, 2026-12-24)
+        rr = [r for p in e['_pages'] for _, r in p['rounds']]
+        qs = sorted({qrange(r)[1] - qrange(r)[0] + 1 for r in rr})
+        os_ = sorted({len(r.get('options') or (e.get('format') or {}).get('options') or 'ABCDE') for r in rr})
+        rng = lambda v: '%d–%d' % (v[0], v[-1]) if len(v) > 1 else str(v[0])
+        chips[1:3] = [X(D, 'chips_q', n=rng(qs)), X(D, 'chips_opt', n=rng(os_))]
     if len(parts) > 1:
         chips.append(X(D, 'chips_days', n=len(parts)))
     if has_essay:

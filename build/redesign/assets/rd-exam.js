@@ -306,7 +306,7 @@
     var minL = +((/até\s*(\d+)\s*linhas/.exec(E.word_limit || '') || [])[1] || 0);
     var title = C.e_title.replace('{exam}', D.exam).replace('{year}', D.year);
     d.title = title;
-    var pf = pdfFile(R), st = jl(KEY, { txt: '', left: 90 * 60, mode: 0, ink: [] }), running = false, tick, last;
+    var pf = pdfFile(R), st = jl(KEY, { txt: '', left: (C.e_part_time && E.time_min ? E.time_min : 90) * 60, mode: 0, ink: [] }) /* e_part_time: 글쓰기 시간 = 시험 파일 time_min (it 2026-12-23), 없으면 90분 그대로 */, running = false, tick, last;
     var rub = E.rubric_local || [], per = rub.length ? Math.round((E.marks || 1000) / rub.length) : 0;
     root.innerHTML =
       '<div class="ow"><div class="otop"><span class="tt">' + esc(title) + '</span><button class="ob2" id="ex-m">−5</button><span class="clock" id="ex-clock">' + hms(st.left) + '</span><button class="ob2" id="ex-p">+5</button>' +
