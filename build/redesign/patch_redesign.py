@@ -39,7 +39,9 @@ def tool_card(D, p, hero_html):
     note = ''
     if cat['id'] in D.get('medical_cats', []):
         note = '<p class="rd-note">%s</p>' % esc(D['medical_note'])
-    pv = ('<div class="rd-pv has-img"><img src="%s" alt="" decoding="async"></div>' % esc(img)) if img else \
+    if img:
+        D['img_shown'].append((p['url'], img))
+    pv = ('<div class="rd-pv has-img"><img src="%s" alt="%s" decoding="async"></div>' % (esc(img), esc(R.img_alt(D, img)))) if img else \
          ('<div class="rd-pv"><span class="pc">%s</span><div class="pm"><img src="%s" alt="" width="44" height="44"><b>%s</b><small>%s</small><i><u></u></i></div></div>'
           % (esc(cat['name']), R.icon(cat['id'], D), esc(name), esc(sub)))
     h1 = p['h1_html'] or esc(p['h1'])
@@ -71,7 +73,12 @@ def strip(s):
 
 def after_block(D, p, pages, ctx):
     cat = D['catmap'][p['cat']]
-    fields = ', '.join(p.get('labels') or [])
+    labs = p.get('labels') or []
+    if D.get('step_label_fix'):
+        # 입력 칸 이름: 화면 틀 글자('${L}')·'（选填）' 같은 빈 이름은 빼고, 전각 괄호 뒤 설명은 자름 (데이터 파일 "step_label_fix", zh 2026-12-23)
+        labs = [re.split(r'\s*[（(]', l)[0].strip(' ：:') for l in labs if '${' not in l]
+        labs = [l for i, l in enumerate(labs) if l and l not in labs[:i]]
+    fields = D['s'].get('step_sep', ', ').join(labs)
     s1 = T(D, 'step1', fields=fields) if fields else T(D, 'step1_default')
     steps = [s1, T(D, 'step2'), T(D, 'step3')]
     out = ['<section class="rd-sec"><h2>%s</h2><div class="rd-steps3">%s</div></section>' % (
@@ -436,6 +443,7 @@ def run(cc):
     ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in D['s']['faq']]}
     new_urls.append(simple_page(D, ctx, tpl, footer, D.get('faq_slug', 'duvidas.html'), T(D, 'faq_h1'), T(D, 'faq_lead'), '<section class="rd-sec">%s</section><script type="application/ld+json">%s</script>' % (fq, json.dumps(ld, ensure_ascii=False))))
     added = R.add_sitemap(root, new_urls)
+    R.add_image_sitemap(root, D)
     add_search(D, pages, new_urls)
     print('redesign %s: pages decorated %d, categories %d, exam rounds %d, new urls %d (sitemap +%d)' % (cc, deco, cats, n_rounds, len(new_urls), added))
 

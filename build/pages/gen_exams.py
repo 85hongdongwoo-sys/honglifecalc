@@ -561,9 +561,12 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         esc(pg['url']), esc(E['vote_h']), esc(E['vote_note']), ''.join('<button type="button" class="vv" data-v="%d"><b>%s</b></button>' % (i, esc(v)) for i, v in enumerate(E['votes'])))
     howfacts = '%s %s: %s. %s' % (ex, YL(D, y, part), ', '.join(facts), (e.get('format') or {}).get('notes_local') or '')
     secs_desc = '; '.join(L(D, 't_secs', '{s}: questões {a} a {b}', s=s['name_local'], a=s['from'], b=s['to']) for s in secs)
+    rimg = D['card_images'].get(pg['url'])
+    if rimg:
+        D['img_shown'].append((pg['url'], rimg))  # 그림 사이트맵용 (2026-12-23)
     main = (crumbs(D, [(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, '/%s/%s/%s/' % (cc, XD(D), e['slug'])), (YL(D, y, part), None)])
             + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), X(D, 'round_h1', exam=esc(ex), year=esc(YL(D, y, part))),
-                ('<img class="rd-phimg" src="%s" alt="" width="240" height="135">' % esc(D['card_images'][pg['url']])) if pg['url'] in D['card_images'] else '')
+                ('<img class="rd-phimg" src="%s" alt="%s" width="240" height="135">' % (esc(rimg), esc(R.img_alt(D, rimg)))) if rimg else '')
             + '<p class="rd-lead2">%s</p>' % esc(X(D, 'round_lead', exam=ex, year=YL(D, y, part), org=org))
             + '<div class="rd-xtools">%s</div>' % save_btn(D, pg['url'], '%s %s' % (ex, YL(D, y, part)))
             + tabs
@@ -632,9 +635,11 @@ def list_page(D, e, info, tpl, footer, side):
     faq += [(q.replace('{org}', org), a.replace('{org}', org)) for q, a in E['faq'][:2]]
     title = one_year(X(D, 'list_title', exam=ex, y0=y0, y1=y1), y0, y1)
     desc = X(D, 'list_desc', exam=ex, org=org)
+    if e.get('_img'):
+        D['img_shown'].append((url, e['_img']))  # 그림 사이트맵용 (2026-12-23)
     main = (crumbs(D, [(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, None)])
             + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), one_year(X(D, 'list_h1', exam=esc(ex), y0=y0, y1=y1), y0, y1),
-                ('<img class="rd-phimg" src="%s" alt="" width="240" height="135">' % esc(e['_img'])) if e.get('_img') else '')
+                ('<img class="rd-phimg" src="%s" alt="%s" width="240" height="135">' % (esc(e['_img']), esc(R.img_alt(D, e['_img'])))) if e.get('_img') else '')
             + '<div class="chips2">%s</div>' % ''.join('<span>%s</span>' % esc(c) for c in chips)
             + '<div class="rd-xtools">%s</div>' % save_btn(D, url, ex)
             + '<section class="xs rd-ylist"><div class="xtabs">%s</div><table class="ytab"><thead><tr><th>%s</th><th>%s</th></tr></thead><tbody>%s</tbody></table></section>' % (
@@ -681,8 +686,8 @@ def exam_home(D, ctx, pages, info, tpl, footer, side):
     if newest:
         y, e, p = newest[0]
         ncad = sum(len(pp['rounds']) for pp in e['_pages'] if pp['year'] == y)
-        ban = '<div class="xban"><img src="%s" alt="" width="64" height="64" style="object-fit:cover"><div><h3>%s</h3><p>%s</p></div><a href="%s">%s</a></div>' % (
-            e.get('_img') or R.icon(c['id'], D), esc(X(D, 'ban_new', exam=e['exam'], year=y)), esc(X(D, 'ban_sub', n=ncad)), p['url'], esc(D['s']['pick_btn']))
+        ban = '<div class="xban"><img src="%s" alt="%s" width="64" height="64" style="object-fit:cover"><div><h3>%s</h3><p>%s</p></div><a href="%s">%s</a></div>' % (
+            e.get('_img') or R.icon(c['id'], D), esc(R.img_alt(D, e.get('_img'))), esc(X(D, 'ban_new', exam=e['exam'], year=y)), esc(X(D, 'ban_sub', n=ncad)), p['url'], esc(D['s']['pick_btn']))
     items = []
     for y, e, p in newest:
         g = E['groups'].get(e.get('group'), E['tabs'][0])

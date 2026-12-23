@@ -1,0 +1,1876 @@
+{
+ "cc": "id",
+ "lang": "id",
+ "country": "Indonesia",
+ "flag": "🇮🇩",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "id-ID",
+ "_note": "Bahasa Indonesia (/id/). 만드는 스크립트: data/_make_id.py",
+ "cat_dir": "kategori",
+ "exam_dir": "ujian",
+ "notices_slug": "info-terbaru.html",
+ "faq_slug": "tanya-jawab.html",
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/",
+  "car": "/en/",
+  "games": "/en/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "telegram",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "exclude": [
+  "/id/kalkulator-jam-kerja.html",
+  "/id/kalkulator-biaya-listrik-2.html"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Hasil hanya untuk informasi, bukan nasihat medis. Konsultasikan dengan dokter atau tenaga kesehatan.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "biz"
+ ],
+ "legal_note": "Hasil berupa perkiraan untuk perencanaan, bukan nasihat pajak, hukum, atau investasi. Aturan dan tarif bisa berubah — selalu cek sumber resmi atau konsultan pajak.",
+ "rules": [
+  [
+   "/id/gaji/",
+   "gw"
+  ],
+  [
+   "/id/lembur/",
+   "gw"
+  ],
+  [
+   "/id/ppn/",
+   "tax"
+  ],
+  [
+   "/id/benefits/",
+   "benefits"
+  ],
+  [
+   "/id/jht-bpjs/",
+   "benefits"
+  ],
+  [
+   "/id/bphtb/",
+   "estate"
+  ],
+  [
+   "/id/pajak-umkm/",
+   "biz"
+  ],
+  [
+   "/id/money/",
+   "money"
+  ],
+  [
+   "/id/home/",
+   "tools"
+  ],
+  [
+   "/id/health/",
+   "health"
+  ],
+  [
+   "/id/iq/",
+   "games"
+  ],
+  [
+   "/id/mbti/",
+   "games"
+  ],
+  [
+   "/id/zodiac/",
+   "games"
+  ],
+  [
+   "/id/saju/",
+   "games"
+  ],
+  [
+   "/id/math/",
+   "math"
+  ],
+  [
+   "/id/science/",
+   "sci"
+  ],
+  [
+   "/id/tech/",
+   "tech"
+  ],
+  [
+   "/id/convert/",
+   "conv"
+  ],
+  [
+   "/id/ujian/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/id/gaji/gaji-",
+  "/id/iq/",
+  "/id/mbti/",
+  "/id/zodiac/",
+  "/id/saju/"
+ ],
+ "overrides": {
+  "/id/kalkulator-lembur.html": "gw",
+  "/id/kalkulator-pesangon.html": "gw",
+  "/id/kalkulator-thr.html": "gw",
+  "/id/kalkulator-gaji-korea.html": "gw",
+  "/id/money/kalkulator-gaji-per-detik.html": "gw",
+  "/id/money/kalkulator-penghasilan-tahunan.html": "gw",
+  "/id/home/konversi-jam-ke-desimal.html": "gw",
+  "/id/kalkulator-pph21.html": "tax",
+  "/id/kalkulator-ppn.html": "tax",
+  "/id/kalkulator-zakat.html": "tax",
+  "/id/kalkulator-jht-bpjs.html": "benefits",
+  "/id/kalkulator-jkp-bpjs.html": "benefits",
+  "/id/kalkulator-cuti-melahirkan.html": "benefits",
+  "/id/kalkulator-kpr.html": "estate",
+  "/id/kalkulator-bphtb.html": "estate",
+  "/id/kalkulator-pph-jual-tanah-bangunan.html": "estate",
+  "/id/money/kalkulator-dp-rumah.html": "estate",
+  "/id/money/kalkulator-harga-per-meter.html": "estate",
+  "/id/money/kalkulator-patungan-sewa.html": "estate",
+  "/id/money/kalkulator-sewa-prorata.html": "estate",
+  "/id/home/kalkulator-luas-lantai.html": "estate",
+  "/id/home/hitung-kebutuhan-keramik.html": "estate",
+  "/id/kalkulator-deposito.html": "save",
+  "/id/kalkulator-bunga-majemuk.html": "save",
+  "/id/kalkulator-dana-darurat.html": "save",
+  "/id/kalkulator-target-tabungan.html": "save",
+  "/id/kalkulator-dana-pensiun.html": "save",
+  "/id/kalkulator-inflasi.html": "save",
+  "/id/money/aturan-72.html": "save",
+  "/id/money/kalkulator-apr-ke-apy.html": "save",
+  "/id/money/kalkulator-bunga-majemuk-harian.html": "save",
+  "/id/money/kalkulator-dana-pensiun.html": "save",
+  "/id/money/kalkulator-jutawan.html": "save",
+  "/id/money/kalkulator-rasio-tabungan.html": "save",
+  "/id/kalkulator-kredit.html": "money",
+  "/id/kalkulator-pelunasan-utang.html": "money",
+  "/id/kalkulator-anggaran-50-30-20.html": "money",
+  "/id/kalkulator-pajak-umkm.html": "biz",
+  "/id/kalkulator-pph21-bukan-pegawai.html": "biz",
+  "/id/money/kalkulator-roi.html": "biz",
+  "/id/kalkulator-biaya-bensin.html": "car",
+  "/id/home/hitung-konsumsi-bbm.html": "car",
+  "/id/home/kalkulator-bensin.html": "car",
+  "/id/convert/konversi-mpg-ke-km-l.html": "car",
+  "/id/kalkulator-biaya-listrik.html": "tools",
+  "/id/pas-foto.html": "tools",
+  "/id/berapa-hari-lagi-natal.html": "tools",
+  "/id/hitung-jumlah-kata.html": "tools",
+  "/id/kalkulator-budget-liburan.html": "tools",
+  "/id/kalkulator-diskon.html": "tools",
+  "/id/kalkulator-selisih-tanggal.html": "tools",
+  "/id/kalkulator-tanggal.html": "tools",
+  "/id/kalkulator-umur.html": "tools",
+  "/id/stopwatch-online.html": "tools",
+  "/id/generator-nama-korea.html": "tools",
+  "/id/cek-pilihan-prodi-snbt.html": "exam",
+  "/id/kalkulator-kuota-snbp.html": "exam",
+  "/id/kalkulator-nilai-rapor-snbp.html": "exam",
+  "/id/simulasi-nilai-snbp.html": "exam",
+  "/id/home/kalkulator-nilai-rata-rata.html": "exam",
+  "/id/home/kalkulator-nilai-uas.html": "exam",
+  "/id/home/kalkulator-nilai-ujian.html": "exam",
+  "/id/kalkulator-reksa-dana.html": "stock",
+  "/id/kalkulator-pajak-saham.html": "stock",
+  "/id/money/kalkulator-cagr.html": "stock",
+  "/id/money/kalkulator-dividend-yield.html": "stock",
+  "/id/money/kalkulator-imbal-hasil.html": "stock",
+  "/id/money/kalkulator-seandainya-investasi.html": "stock",
+  "/id/kalkulator-bmi.html": "health",
+  "/id/kalkulator-harapan-hidup.html": "health",
+  "/id/kalkulator-masa-subur.html": "health",
+  "/id/pregnancy-due-date-calculator.html": "baby",
+  "/id/health/golongan-darah-anak.html": "baby",
+  "/id/health/kalkulator-kebutuhan-asi.html": "baby",
+  "/id/health/kalkulator-pertumbuhan-bayi.html": "baby",
+  "/id/health/kalkulator-tanggal-pembuahan.html": "baby",
+  "/id/health/kapan-waktu-test-pack.html": "baby",
+  "/id/health/kenaikan-berat-badan-hamil.html": "baby",
+  "/id/health/prediksi-tinggi-badan-anak.html": "baby",
+  "/id/health/usia-koreksi-bayi-prematur.html": "baby",
+  "/id/health/kalkulator-implantasi.html": "baby",
+  "/id/kalkulator-persen.html": "math",
+  "/id/fraction-calculator.html": "math",
+  "/id/root-exponent-calculator.html": "math",
+  "/id/calculator.html": "math",
+  "/id/scientific-calculator.html": "math",
+  "/id/tes-iq-gratis.html": "games",
+  "/id/tes-kepribadian-mbti.html": "games",
+  "/id/kecocokan-mbti.html": "games",
+  "/id/tes-kecocokan-kpop.html": "games",
+  "/id/kalkulator-saju-korea.html": "games",
+  "/id/ramalan-shio-2027.html": "games",
+  "/id/math/kalkulator-persentil-iq.html": "games",
+  "/id/bphtb/bphtb-rumah-500-juta.html": "estate",
+  "/id/bphtb/bphtb-waris-dan-hibah.html": "estate",
+  "/id/bphtb/ppn-dtp-rumah-2026.html": "estate",
+  "/id/bphtb/total-biaya-pajak-beli-rumah-pertama.html": "estate"
+ },
+ "cards": {
+  "/id/math/nilai-mutlak.html": {
+   "name": "Kalkulator Nilai Mutlak"
+  },
+  "/id/money/kalkulator-imbal-hasil.html": {
+   "name": "Kalkulator Imbal Hasil Investasi"
+  },
+  "/id/calculator.html": {
+   "name": "Kalkulator Online"
+  },
+  "/id/home/kalkulator-nilai-rata-rata.html": {
+   "name": "Kalkulator Nilai Rata-rata Tertimbang"
+  },
+  "/id/home/kalkulator-nilai-uas.html": {
+   "name": "Kalkulator Nilai UAS"
+  }
+ },
+ "folds_default": [
+  [
+   "Sumber resmi",
+   [
+    [
+     "Direktorat Jenderal Pajak",
+     "https://www.pajak.go.id/"
+    ],
+    [
+     "Database Peraturan BPK",
+     "https://peraturan.bpk.go.id/"
+    ]
+   ]
+  ],
+  [
+   "Keuangan",
+   [
+    [
+     "Otoritas Jasa Keuangan (OJK)",
+     "https://www.ojk.go.id/"
+    ],
+    [
+     "Bank Indonesia",
+     "https://www.bi.go.id/"
+    ]
+   ]
+  ],
+  [
+   "Jaminan sosial",
+   [
+    [
+     "BPJS Ketenagakerjaan",
+     "https://www.bpjsketenagakerjaan.go.id/"
+    ],
+    [
+     "BPJS Kesehatan",
+     "https://www.bpjs-kesehatan.go.id/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "gaji-dan-kerja",
+   "name": "Gaji & kerja",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Gaji bersih, upah lembur, THR, pesangon, dan gaji kerja di Korea dengan aturan 2026.",
+   "about": "Kalkulator untuk pekerja di Indonesia: gaji bersih setelah PPh 21 dan iuran BPJS, upah lembur sesuai PP 35/2021, THR proporsional, pesangon dan UPMK karena PHK, serta perkiraan gaji kerja di Korea. Tabel gaji bersih per nominal ada di bagian contoh.",
+   "ex": "gaji bersih, lembur, THR",
+   "subcats": [
+    [
+     "Gaji bersih",
+     "gaji|penghasilan|per-detik"
+    ],
+    [
+     "Lembur",
+     "lembur|jam-ke-desimal"
+    ],
+    [
+     "THR",
+     "thr"
+    ],
+    [
+     "Pesangon",
+     "pesangon"
+    ],
+    [
+     "Kerja di Korea",
+     "korea"
+    ]
+   ],
+   "examples": [
+    [
+     "Gaji bersih per nominal",
+     "gaji/gaji-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Aturan kerja",
+     [
+      [
+       "Kementerian Ketenagakerjaan",
+       "https://kemnaker.go.id/"
+      ],
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Pajak gaji",
+     [
+      [
+       "Direktorat Jenderal Pajak",
+       "https://www.pajak.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Jaminan sosial",
+     [
+      [
+       "BPJS Ketenagakerjaan",
+       "https://www.bpjsketenagakerjaan.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "pajak-dan-zakat",
+   "name": "Pajak & zakat",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "PPh 21 dan gaji bersih, PPN 12% dengan DPP nilai lain, serta zakat penghasilan.",
+   "about": "Kalkulator pajak dengan aturan 2026: PPh 21 tarif efektif rata-rata (TER) dan gaji bersih, PPN 12% dengan DPP nilai lain 11/12, cara menghitung PPN dari harga yang sudah termasuk pajak, serta zakat penghasilan dengan nisab 85 gram emas.",
+   "ex": "PPh 21, PPN, zakat",
+   "subcats": [
+    [
+     "PPh 21",
+     "pph21"
+    ],
+    [
+     "PPN",
+     "ppn"
+    ],
+    [
+     "Zakat",
+     "zakat"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pajak",
+     [
+      [
+       "Direktorat Jenderal Pajak",
+       "https://www.pajak.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Zakat",
+     [
+      [
+       "BAZNAS",
+       "https://baznas.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "bpjs-dan-bantuan",
+   "name": "BPJS & bantuan",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Saldo dan pencairan JHT, manfaat JKP, gaji cuti melahirkan, dan bantuan pemerintah 2026.",
+   "about": "Kalkulator dan panduan jaminan sosial: simulasi saldo JHT BPJS Ketenagakerjaan dan pajak pencairannya, uang tunai JKP saat kehilangan pekerjaan, gaji selama cuti melahirkan menurut UU KIA, serta daftar bantuan pemerintah. Selalu cek kembali syaratnya di situs resmi.",
+   "ex": "JHT, JKP, bantuan",
+   "subcats": [
+    [
+     "JHT",
+     "jht"
+    ],
+    [
+     "JKP",
+     "jkp"
+    ],
+    [
+     "Cuti melahirkan",
+     "cuti-melahirkan"
+    ],
+    [
+     "Bantuan pemerintah",
+     "benefits/"
+    ]
+   ],
+   "examples": [
+    [
+     "Contoh saldo JHT",
+     "jht-bpjs/saldo|jht-bpjs/simulasi"
+    ]
+   ],
+   "folds": [
+    [
+     "Jaminan sosial",
+     [
+      [
+       "BPJS Ketenagakerjaan",
+       "https://www.bpjsketenagakerjaan.go.id/"
+      ],
+      [
+       "BPJS Kesehatan",
+       "https://www.bpjs-kesehatan.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Bantuan",
+     [
+      [
+       "Kementerian Sosial",
+       "https://kemensos.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Aturan kerja",
+     [
+      [
+       "Kementerian Ketenagakerjaan",
+       "https://kemnaker.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "rumah-dan-kpr",
+   "name": "Rumah & KPR",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Cicilan KPR fixed dan floating, BPHTB, PPh jual tanah, DP rumah, dan patungan sewa.",
+   "about": "Kalkulator untuk membeli, menjual, dan menyewa rumah: simulasi cicilan KPR bunga fixed dan floating, BPHTB dan total pajak beli rumah pertama, PPh final jual tanah dan bangunan, uang muka (DP) dan plafon KPR, harga per meter persegi, serta patungan dan prorata sewa.",
+   "ex": "KPR, BPHTB, DP rumah",
+   "subcats": [
+    [
+     "KPR & DP",
+     "kpr|dp-rumah"
+    ],
+    [
+     "Pajak rumah",
+     "bphtb|ppn-dtp|jual-tanah|pajak-beli"
+    ],
+    [
+     "Sewa",
+     "sewa"
+    ],
+    [
+     "Luas & harga",
+     "meter|luas|keramik"
+    ]
+   ],
+   "examples": [
+    [
+     "Contoh BPHTB",
+     "bphtb/"
+    ]
+   ],
+   "folds": [
+    [
+     "Pajak properti",
+     [
+      [
+       "Direktorat Jenderal Pajak",
+       "https://www.pajak.go.id/"
+      ],
+      [
+       "Kementerian ATR/BPN",
+       "https://www.atrbpn.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Pembiayaan rumah",
+     [
+      [
+       "BP Tapera",
+       "https://www.tapera.go.id/"
+      ],
+      [
+       "Otoritas Jasa Keuangan (OJK)",
+       "https://www.ojk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "tabungan-dan-pensiun",
+   "name": "Tabungan & pensiun",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Bunga deposito setelah pajak, bunga majemuk, dana darurat, target tabungan, dan dana pensiun.",
+   "about": "Kalkulator untuk menabung: bunga bersih deposito setelah pajak 20% dibanding SBN, bunga majemuk bulanan dan harian, aturan 72, target tabungan, dana darurat, inflasi, serta dana pensiun dengan JHT dan JP BPJS.",
+   "ex": "deposito, dana darurat",
+   "subcats": [
+    [
+     "Deposito & bunga",
+     "deposito|bunga|aturan-72|apr"
+    ],
+    [
+     "Target & dana darurat",
+     "target|darurat|jutawan|rasio-tabungan"
+    ],
+    [
+     "Pensiun",
+     "pensiun"
+    ],
+    [
+     "Inflasi",
+     "inflasi"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Simpanan",
+     [
+      [
+       "Lembaga Penjamin Simpanan (LPS)",
+       "https://www.lps.go.id/"
+      ],
+      [
+       "Otoritas Jasa Keuangan (OJK)",
+       "https://www.ojk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Pensiun",
+     [
+      [
+       "BPJS Ketenagakerjaan",
+       "https://www.bpjsketenagakerjaan.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Suku bunga",
+     [
+      [
+       "Bank Indonesia",
+       "https://www.bi.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "kredit-dan-anggaran",
+   "name": "Kredit & anggaran",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Simulasi cicilan kredit, bunga flat, pelunasan dan konsolidasi utang, serta anggaran 50/30/20.",
+   "about": "Kalkulator untuk mengatur utang dan pengeluaran: cicilan kredit per bulan, bunga flat pinjaman, berapa lama utang lunas, hemat dari konsolidasi utang, utilisasi kartu kredit, anggaran 50/30/20, kekayaan bersih, dan biaya pernikahan.",
+   "ex": "cicilan, utang, anggaran",
+   "subcats": [
+    [
+     "Kredit & cicilan",
+     "kredit|bunga-flat"
+    ],
+    [
+     "Utang",
+     "utang"
+    ],
+    [
+     "Anggaran",
+     "anggaran|pernikahan"
+    ],
+    [
+     "Kekayaan",
+     "kekayaan"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pinjaman",
+     [
+      [
+       "Otoritas Jasa Keuangan (OJK)",
+       "https://www.ojk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Perbankan",
+     [
+      [
+       "Bank Indonesia",
+       "https://www.bi.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "umkm-dan-freelancer",
+   "name": "UMKM & freelancer",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Pajak UMKM 0,5% (PP 20/2026), PPh 21 bukan pegawai untuk freelancer, dan ROI usaha.",
+   "about": "Kalkulator untuk pelaku usaha dan pekerja lepas: PPh final UMKM 0,5% dari omzet (omzet sampai Rp500 juta setahun bebas pajak), cara bayar dengan kode billing, PPh 21 honorarium dan freelancer, serta ROI investasi usaha.",
+   "ex": "pajak UMKM, freelancer",
+   "subcats": [
+    [
+     "Pajak UMKM",
+     "umkm|omzet|pp-20"
+    ],
+    [
+     "Freelancer",
+     "bukan-pegawai"
+    ],
+    [
+     "ROI",
+     "roi"
+    ]
+   ],
+   "examples": [
+    [
+     "Contoh pajak UMKM",
+     "pajak-umkm/"
+    ]
+   ],
+   "folds": [
+    [
+     "Pajak",
+     [
+      [
+       "Direktorat Jenderal Pajak",
+       "https://www.pajak.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Perizinan",
+     [
+      [
+       "OSS – Perizinan Berusaha",
+       "https://oss.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "kendaraan-dan-bbm",
+   "name": "Kendaraan & BBM",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Biaya bensin per perjalanan, konsumsi BBM km/L, dan patungan ongkos per orang.",
+   "about": "Kalkulator untuk kendaraan: biaya bensin sekali jalan dan per orang, konsumsi BBM dalam km/L dan L/100 km, serta konversi MPG ke km/L.",
+   "ex": "bensin, BBM, km/L",
+   "subcats": [
+    [
+     "Biaya bensin",
+     "bensin"
+    ],
+    [
+     "Konsumsi BBM",
+     "bbm|mpg"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kendaraan",
+     [
+      [
+       "Korlantas Polri",
+       "https://korlantas.polri.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Energi & BBM",
+     [
+      [
+       "Kementerian ESDM",
+       "https://www.esdm.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "alat-sehari-hari",
+   "name": "Alat sehari-hari",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Biaya listrik, pas foto online, diskon, selisih tanggal, umur, hitung kata, dan dapur.",
+   "about": "Alat praktis untuk sehari-hari: biaya listrik alat elektronik, pas foto 2x3, 3x4, dan 4x6, harga setelah diskon, selisih tanggal dan umur, hitung mundur Natal, stopwatch, hitung jumlah kata, budget liburan, resep, serta umur hewan peliharaan.",
+   "ex": "listrik, pas foto, diskon",
+   "subcats": [
+    [
+     "Listrik & rumah",
+     "listrik|keramik|luas"
+    ],
+    [
+     "Tanggal & waktu",
+     "tanggal|umur-|kalkulator-umur|natal|stopwatch|jam|waktu|jadian"
+    ],
+    [
+     "Belanja",
+     "diskon|harga-satuan|langganan|pizza|liburan"
+    ],
+    [
+     "Dapur",
+     "resep|loyang|kopi|telur|beras|cup|kalkun"
+    ],
+    [
+     "Hewan peliharaan",
+     "anjing|kucing"
+    ],
+    [
+     "Teks & foto",
+     "kata|pidato|mengetik|membaca|foto|nama"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Listrik",
+     [
+      [
+       "Kementerian ESDM",
+       "https://www.esdm.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Peraturan",
+     [
+      [
+       "Database Peraturan BPK",
+       "https://peraturan.bpk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Konsumen",
+     [
+      [
+       "Otoritas Jasa Keuangan (OJK)",
+       "https://www.ojk.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "ujian-dan-seleksi",
+   "name": "Ujian & seleksi",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Nilai rapor SNBP, skor UTBK-SNBT, kuota siswa eligible, pilihan prodi, dan SKD CPNS.",
+   "about": "Kalkulator untuk masuk perguruan tinggi negeri: rata-rata nilai rapor SNBP dan skor UTBK-SNBT, simulasi nilai seleksi SNBP, kuota siswa eligible menurut akreditasi sekolah, dan aturan pilihan prodi SNBT. Kunci jawaban resmi SKD CPNS dan Sekolah Kedinasan sedang kami siapkan.",
+   "ex": "SNBP, UTBK, CPNS",
+   "subcats": [
+    [
+     "SNBP",
+     "snbp"
+    ],
+    [
+     "SNBT & UTBK",
+     "snbt|utbk"
+    ],
+    [
+     "Nilai & rata-rata",
+     "nilai"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Masuk PTN",
+     [
+      [
+       "SNPMB (SNBP & SNBT)",
+       "https://snpmb.id/"
+      ]
+     ]
+    ],
+    [
+     "CPNS & kedinasan",
+     [
+      [
+       "SSCASN BKN",
+       "https://sscasn.bkn.go.id/"
+      ],
+      [
+       "Badan Kepegawaian Negara",
+       "https://www.bkn.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Kebijakan ASN",
+     [
+      [
+       "Kementerian PANRB",
+       "https://www.menpan.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "saham-dan-investasi",
+   "name": "Saham & investasi",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Reksa dana dan investasi bulanan, pajak saham dan dividen, CAGR, dan dividend yield.",
+   "about": "Kalkulator investasi: simulasi reksa dana dan investasi rutin, pajak saham final 0,1% dan dividen, CAGR, dividend yield dan payout ratio, imbal hasil dengan setoran dan penarikan, serta “seandainya dulu investasi”. Nilai investasi bisa naik dan turun; hasil masa lalu tidak menjamin hasil di masa depan.",
+   "ex": "reksa dana, saham, CAGR",
+   "subcats": [
+    [
+     "Reksa dana",
+     "reksa"
+    ],
+    [
+     "Saham & dividen",
+     "saham|dividend"
+    ],
+    [
+     "Imbal hasil",
+     "cagr|imbal|seandainya"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pasar modal",
+     [
+      [
+       "Bursa Efek Indonesia",
+       "https://www.idx.co.id/"
+      ],
+      [
+       "Otoritas Jasa Keuangan (OJK)",
+       "https://www.ojk.go.id/"
+      ]
+     ]
+    ],
+    [
+     "Pajak investasi",
+     [
+      [
+       "Direktorat Jenderal Pajak",
+       "https://www.pajak.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "kesehatan",
+   "name": "Kesehatan",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI standar Kemenkes, kalori, lemak tubuh, olahraga, tidur, dan siklus haid.",
+   "about": "Kalkulator kesehatan dan kebugaran: BMI dan berat badan ideal, kebutuhan kalori dan protein, lemak tubuh, pace lari, detak jantung, tidur, siklus haid dan masa subur, serta berhenti merokok. Hasil hanya perkiraan dan tidak menggantikan saran dokter.",
+   "ex": "BMI, kalori",
+   "subcats": [
+    [
+     "Berat & gizi",
+     "bmi|berat|kalori|bmr|tdee|makro|protein|lemak|lean|carbs|diet|air-minum|pinggang|rangka|bentuk"
+    ],
+    [
+     "Olahraga",
+     "1rm|repetisi|pace|lari|langkah|treadmill|detak|pendakian|reaksi"
+    ],
+    [
+     "Tidur",
+     "tidur"
+    ],
+    [
+     "Haid & masa subur",
+     "menstruasi|masa-subur|luteal|pil-kb"
+    ],
+    [
+     "Rokok & alkohol",
+     "rokok|merokok|alkohol|kafein"
+    ],
+    [
+     "Lainnya",
+     "harapan-hidup|tekanan-darah|sunscreen"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "kehamilan-dan-anak",
+   "name": "Kehamilan & anak",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "HPL dan usia kehamilan, waktu test pack, kenaikan berat badan hamil, dan tumbuh kembang anak.",
+   "about": "Kalkulator kehamilan dan anak: hari perkiraan lahir (HPL), tanggal pembuahan dan implantasi, kapan test pack, kenaikan berat badan saat hamil, kebutuhan ASI, pertumbuhan bayi, usia koreksi bayi prematur, prediksi tinggi badan, dan golongan darah anak. Hasil hanya perkiraan dan tidak menggantikan pemeriksaan dokter atau bidan.",
+   "ex": "HPL, ASI",
+   "subcats": [
+    [
+     "Kehamilan",
+     "pregnancy|hamil|pembuahan|implantasi|test-pack"
+    ],
+    [
+     "Bayi & anak",
+     "asi|bayi|anak|prematur"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kesehatan",
+     [
+      [
+       "Kementerian Kesehatan",
+       "https://www.kemkes.go.id/"
+      ],
+      [
+       "BPJS Kesehatan",
+       "https://www.bpjs-kesehatan.go.id/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematika",
+   "name": "Matematika",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Persen, pecahan, geometri, persamaan, statistik, dan kalkulator ilmiah.",
+   "about": "Kalkulator matematika dan statistik dengan langkah pengerjaan: persen dan selisih persen, pecahan, luas dan volume bangun, persamaan dan matriks, peluang, rata-rata, standar deviasi, serta kalkulator ilmiah.",
+   "ex": "persen, pecahan",
+   "subcats": [
+    [
+     "Persen",
+     "persen|persentase"
+    ],
+    [
+     "Geometri",
+     "luas|volume|keliling|segitiga|lingkaran|pythagoras|trapesium|persegi|bola|kerucut|tabung|gradien|sudut|trigonometri|sinus"
+    ],
+    [
+     "Aljabar",
+     "persamaan|matriks|determinan|invers|spldv|logaritma|pangkat|akar|root|faktorial|fraction|pecahan|modulo"
+    ],
+    [
+     "Statistik & peluang",
+     "rata-rata|deviasi|statistik|persentil|peluang|dadu|koin|acak|regresi|z-score|monty|lotre"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "sains",
+   "name": "Sains",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Hukum Ohm, gas ideal, gaya, energi, massa jenis, molaritas, dan suhu.",
+   "about": "Kalkulator fisika dan kimia dengan rumus yang ditampilkan.",
+   "ex": "hukum Ohm, massa jenis",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "teknologi",
+   "name": "Teknologi",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Konversi satuan byte dan generator password acak.",
+   "about": "Alat teknologi: konversi KB, MB, GB, dan TB (juga KiB dan MiB) serta generator kata sandi yang kuat.",
+   "ex": "byte, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "konversi-satuan",
+   "name": "Konversi satuan",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Panjang, berat, luas tanah, juta-miliar-triliun, ukuran baju, sepatu, dan layar.",
+   "about": "Konversi satuan untuk sehari-hari: panjang, berat, volume, luas tanah, juta ke miliar dan triliun, inci ke cm, ukuran baju, sepatu, cincin, kasur, kertas, dan layar TV.",
+   "ex": "inci ke cm, luas tanah",
+   "subcats": [
+    [
+     "Satuan",
+     "satuan|galon|pound|feet|inci|derajat|hp-ke|cup|mg-ke"
+    ],
+    [
+     "Ukuran",
+     "ukuran|baju|kasur|kertas|tinggi"
+    ],
+    [
+     "Layar & foto",
+     "layar|tv|resolusi|pixel"
+    ],
+    [
+     "Angka",
+     "juta|miliar"
+    ],
+    [
+     "Waktu & tanggal",
+     "jam|zona|hari|kabisat"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "tes-dan-hiburan",
+   "name": "Tes & hiburan",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Tes IQ, tes MBTI, kecocokan MBTI dan K-pop, saju Korea, dan ramalan shio 2027.",
+   "about": "Tes dan hiburan yang langsung jalan di browser: tes IQ 120 soal, tes kepribadian MBTI 16 tipe, tabel kecocokan MBTI, kecocokan K-pop, saju Korea, dan ramalan shio. Hasilnya untuk hiburan.",
+   "ex": "tes IQ, MBTI, shio",
+   "subcats": [
+    [
+     "IQ",
+     "iq"
+    ],
+    [
+     "MBTI",
+     "mbti"
+    ],
+    [
+     "Saju & shio",
+     "saju|shio|zodiac"
+    ],
+    [
+     "K-pop",
+     "kpop"
+    ]
+   ],
+   "examples": [
+    [
+     "Arti skor IQ",
+     "iq/"
+    ],
+    [
+     "Kecocokan MBTI",
+     "mbti/"
+    ],
+    [
+     "Shio per tahun",
+     "zodiac/"
+    ],
+    [
+     "Saju",
+     "saju/"
+    ]
+   ]
+  },
+  {
+   "id": "ai",
+   "slug": "ai-dan-bisnis",
+   "name": "AI & bisnis",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Biaya alat kecerdasan buatan dan hitungan untuk bisnis.",
+   "about": "Kalkulator tentang biaya kecerdasan buatan (AI) dan hitungan untuk bisnis.",
+   "ex": "biaya AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Akhir tahun · liburan dan persiapan SNBP",
+   "sd": "Yang paling banyak dicek sekarang",
+   "items": [
+    "/id/kalkulator-nilai-rapor-snbp.html",
+    "/id/kalkulator-kuota-snbp.html",
+    "/id/kalkulator-budget-liburan.html",
+    "/id/berapa-hari-lagi-natal.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Ramadan dan Lebaran · THR, zakat, dan SPT",
+   "sd": "Yang paling banyak dicek sekarang",
+   "items": [
+    "/id/kalkulator-thr.html",
+    "/id/kalkulator-zakat.html",
+    "/id/kalkulator-pph21.html",
+    "/id/kalkulator-budget-liburan.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Musim UTBK dan pendaftaran CPNS",
+   "sd": "Yang paling banyak dicek sekarang",
+   "items": [
+    "/id/cek-pilihan-prodi-snbt.html",
+    "/id/simulasi-nilai-snbp.html",
+    "/id/kalkulator-pph21.html",
+    "/id/kalkulator-kpr.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Nilai rapor SNBP & skor UTBK-SNBT 2027",
+  "text": "Masukkan nilai rapor semester 1–5 dan lihat langsung rata-ratanya, lalu perkirakan skor UTBK-SNBT untuk prodi pilihanmu.",
+  "href": "/id/kalkulator-nilai-rapor-snbp.html",
+  "sec": "Pilihan minggu ini",
+  "sd": "Yang kami sarankan dulu",
+  "omr_title": "Nilai rapormu"
+ },
+ "topics": [
+  {
+   "name": "Gaji & pajak",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/id/kalkulator-pph21.html",
+    "/id/gaji/",
+    "/id/kalkulator-lembur.html",
+    "/id/kalkulator-thr.html"
+   ]
+  },
+  {
+   "name": "BPJS & pensiun",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/id/kalkulator-jht-bpjs.html",
+    "/id/kalkulator-jkp-bpjs.html",
+    "/id/kalkulator-dana-pensiun.html",
+    "/id/benefits/"
+   ]
+  },
+  {
+   "name": "Beli rumah",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/id/kalkulator-kpr.html",
+    "/id/kalkulator-bphtb.html",
+    "/id/money/kalkulator-dp-rumah.html",
+    "/id/bphtb/total-biaya-pajak-beli-rumah-pertama.html"
+   ]
+  },
+  {
+   "name": "UMKM & freelancer",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/id/kalkulator-pajak-umkm.html",
+    "/id/kalkulator-pph21-bukan-pegawai.html",
+    "/id/kalkulator-ppn.html",
+    "/id/pajak-umkm/cara-bayar-pajak-umkm-0-5-persen.html"
+   ]
+  },
+  {
+   "name": "Ramadan & Lebaran",
+   "icon": "ic-save.svg",
+   "items": [
+    "/id/kalkulator-thr.html",
+    "/id/kalkulator-zakat.html",
+    "/id/kalkulator-budget-liburan.html",
+    "/id/kalkulator-biaya-bensin.html"
+   ]
+  },
+  {
+   "name": "Masuk PTN",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/id/kalkulator-nilai-rapor-snbp.html",
+    "/id/simulasi-nilai-snbp.html",
+    "/id/kalkulator-kuota-snbp.html",
+    "/id/cek-pilihan-prodi-snbt.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Memahami gajimu",
+   "items": [
+    "/id/kalkulator-pph21.html",
+    "/id/gaji/",
+    "/id/kalkulator-lembur.html",
+    "/id/kalkulator-thr.html"
+   ]
+  },
+  {
+   "title": "Berhenti atau kena PHK",
+   "items": [
+    "/id/kalkulator-pesangon.html",
+    "/id/kalkulator-jkp-bpjs.html",
+    "/id/kalkulator-jht-bpjs.html",
+    "/id/kalkulator-dana-darurat.html"
+   ]
+  },
+  {
+   "title": "Saldo JHT",
+   "items": [
+    "/id/kalkulator-jht-bpjs.html",
+    "/id/jht-bpjs/pencairan-jht-10-persen-30-persen.html",
+    "/id/jht-bpjs/pajak-pencairan-jht.html",
+    "/id/jht-bpjs/simulasi-jht-sampai-usia-56.html"
+   ]
+  },
+  {
+   "title": "Membeli rumah",
+   "items": [
+    "/id/money/kalkulator-dp-rumah.html",
+    "/id/kalkulator-kpr.html",
+    "/id/kalkulator-bphtb.html",
+    "/id/bphtb/ppn-dtp-rumah-2026.html"
+   ]
+  },
+  {
+   "title": "Menjual rumah atau tanah",
+   "items": [
+    "/id/kalkulator-pph-jual-tanah-bangunan.html",
+    "/id/money/kalkulator-harga-per-meter.html",
+    "/id/bphtb/bphtb-waris-dan-hibah.html"
+   ]
+  },
+  {
+   "title": "Pajak usaha",
+   "items": [
+    "/id/kalkulator-pajak-umkm.html",
+    "/id/pajak-umkm/omzet-500-juta-bebas-pajak.html",
+    "/id/pajak-umkm/cara-bayar-pajak-umkm-0-5-persen.html",
+    "/id/kalkulator-ppn.html"
+   ]
+  },
+  {
+   "title": "Menabung",
+   "items": [
+    "/id/kalkulator-anggaran-50-30-20.html",
+    "/id/kalkulator-dana-darurat.html",
+    "/id/kalkulator-target-tabungan.html",
+    "/id/kalkulator-deposito.html"
+   ]
+  },
+  {
+   "title": "Pensiun",
+   "items": [
+    "/id/kalkulator-dana-pensiun.html",
+    "/id/kalkulator-jht-bpjs.html",
+    "/id/kalkulator-deposito.html",
+    "/id/kalkulator-inflasi.html"
+   ]
+  },
+  {
+   "title": "Investasi",
+   "items": [
+    "/id/kalkulator-reksa-dana.html",
+    "/id/kalkulator-pajak-saham.html",
+    "/id/money/kalkulator-dividend-yield.html",
+    "/id/money/kalkulator-cagr.html"
+   ]
+  },
+  {
+   "title": "Masuk PTN",
+   "items": [
+    "/id/kalkulator-nilai-rapor-snbp.html",
+    "/id/simulasi-nilai-snbp.html",
+    "/id/kalkulator-kuota-snbp.html",
+    "/id/cek-pilihan-prodi-snbt.html"
+   ]
+  },
+  {
+   "title": "Melunasi utang",
+   "items": [
+    "/id/kalkulator-kredit.html",
+    "/id/kalkulator-pelunasan-utang.html",
+    "/id/money/kalkulator-konsolidasi-utang.html",
+    "/id/money/kalkulator-utilisasi-kredit.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Semua",
+  "all_title": "Semua kategori",
+  "more": "Lainnya",
+  "close": "Tutup",
+  "home": "Beranda",
+  "search_ph": "Cari kalkulator",
+  "search_main_ph": "Contoh: PPh 21, KPR",
+  "search_cat_ph": "Cari: {ex}",
+  "search_btn": "Cari",
+  "see_subcats": "Subkategori",
+  "no_result": "Tidak ada hasil di kategori ini.",
+  "main_h1_html": "Kalkulator <em>Online Gratis</em>",
+  "main_lead": "PPh 21, gaji bersih, THR, JHT BPJS, dan KPR — gratis, tanpa daftar, bisa dipakai di HP.",
+  "cnt_calcs": "kalkulator",
+  "cnt_exams": "ujian dengan kunci jawaban",
+  "cnt_year": "angka baru begitu terbit",
+  "mo_aria": "Cara kerjanya",
+  "mo_steps": [
+   "Langkah 1",
+   "Langkah 2",
+   "Langkah 3"
+  ],
+  "mo_t1": "Masukkan datamu.",
+  "mo_f1a": "Gaji per bulan (Rp)",
+  "mo_f1a_v": 10000000,
+  "mo_f1b": "Tahun pajak",
+  "mo_t2": "Lihat hasilnya langsung.",
+  "mo_f2": "Setiap baris hitungan ditampilkan",
+  "mo_t3": "Simpan, bandingkan, dan pasang sebagai aplikasi.",
+  "mo_f3a": "⤓ Aplikasi kategori",
+  "mo_f3a_v": "Bisa dipakai offline",
+  "mo_f3b": "☆ Tersimpan",
+  "mo_f3b_v": "Tetap di perangkat ini",
+  "sec_new": "Baru diperbarui",
+  "sec_new_sd": "Kalkulator yang terakhir kami periksa",
+  "sec_top": "Paling banyak dipakai",
+  "sec_top_sd": "Gratis dan tanpa daftar.",
+  "sec_topic": "Menurut topik",
+  "sec_topic_sd": "Pilih yang ingin kamu hitung sekarang",
+  "sec_cat": "Menurut kategori",
+  "sec_cat_sd": "Semua kategori untuk Indonesia",
+  "sec_about": "Tentang Hong Life Calculators",
+  "about": "Kalkulator yang dibuat berdasarkan aturan dan tarif resmi Indonesia — undang-undang dan peraturan pemerintah, Direktorat Jenderal Pajak, BPJS, dan Kementerian Ketenagakerjaan. Hitungan berjalan di perangkatmu dan tidak perlu daftar.",
+  "sec_share": "Simpan & bagikan",
+  "share_lead": "Simpan agar mudah ditemukan lagi, atau kirim ke orang yang membutuhkannya.",
+  "pick_tag": "Pilihan",
+  "pick_btn": "Hitung sekarang →",
+  "use_now": "Buka →",
+  "use_now_btn": "Pakai sekarang",
+  "app_btn": "⤓ Pasang aplikasi",
+  "fav_btn": "☆ Simpan",
+  "fav_on": "★ Tersimpan",
+  "share_btn": "↗ Bagikan",
+  "copied": "Tautan disalin",
+  "insta_tip": "Tautan disalin — tempel di Instagram (story atau bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "Email",
+   "sms": "SMS",
+   "fav": "☆ Simpan",
+   "copy": "Salin tautan"
+  },
+  "chips_card": [
+   "Gratis",
+   "Tanpa daftar"
+  ],
+  "chip_top": "Populer",
+  "uses_default": [
+   "Hitung cepat dari HP",
+   "Simpan dan bandingkan nanti"
+  ],
+  "sub_default": "Masukkan datamu dan lihat hasilnya langsung.",
+  "cat_n": "kalkulator",
+  "cat_year": "angka baru begitu terbit",
+  "cat_zero": "pendaftaran",
+  "cat_steps": [
+   "Masukkan datamu",
+   "Lihat hasilnya langsung",
+   "Pasang aplikasi kategori dan pakai offline"
+  ],
+  "sub_type": "Jenis",
+  "sub_ex": "Contoh",
+  "tab_all": "Semua",
+  "tab_calc": "Kalkulator",
+  "tab_ex": "Tabel & panduan",
+  "sort_top": "Terpopuler",
+  "sort_new": "Terbaru",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Kalkulator tersimpan",
+  "saved_empty": "Ketuk ☆ Simpan di kalkulator mana pun dan kalkulator itu muncul di sini.",
+  "saved_note": "Hanya tersimpan di perangkat ini.",
+  "other_cats": "Kategori lain",
+  "about_cat": "Tentang kategori ini",
+  "en_more": "{n} kalkulator lain untuk topik ini dalam bahasa Inggris →",
+  "en_only": "Belum ada kalkulator berbahasa Indonesia di kategori ini. Kamu bisa memakai versi bahasa Inggris:",
+  "crumb_cat": "Kategori",
+  "meta_cat": "Kategori",
+  "meta_where": "Bisa dipakai di",
+  "meta_where_v": "web · Android · iPhone · komputer",
+  "meta_price": "Harga",
+  "meta_price_v": "gratis · tanpa daftar",
+  "chip_updated": "Diperbarui {y}",
+  "chip_offline": "Bisa offline",
+  "how_h": "Cara pakai · 3 langkah",
+  "step_lbl": "LANGKAH {n}",
+  "step1": "Isi: {fields}",
+  "step1_default": "Masukkan datamu",
+  "step2": "Lihat hasilnya langsung, baris demi baris",
+  "step3": "Simpan atau bagikan",
+  "flow_now": "(di sini)",
+  "flow_h": "Langkah berikutnya",
+  "inst_h": "Pasang sebagai aplikasi",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Komputer"
+  ],
+  "inst_android": [
+   "Ketuk ⤓ Pasang aplikasi (atau di Chrome: menu ⋮ → Instal aplikasi)",
+   "Konfirmasi “Instal”",
+   "Ikon “{cat}” muncul di layar utama"
+  ],
+  "inst_iphone": [
+   "Buka halaman ini di Safari",
+   "Ketuk Bagikan (□↑)",
+   "Pilih “Tambah ke Layar Utama”"
+  ],
+  "inst_pc": [
+   "Di Chrome atau Edge, klik ikon instal di bilah alamat",
+   "Atau menu → Instal aplikasi",
+   "Buka dari menu Start atau Dock"
+  ],
+  "app_note": "Aplikasi ini mengumpulkan kalkulator “{cat}” dan tetap bisa dibuka tanpa internet setelah kunjungan pertama.",
+  "similar_h": "Kalkulator serupa",
+  "vis": [
+   "Sekarang",
+   "Hari ini",
+   "Kemarin"
+  ],
+  "pop_tab": "Populer",
+  "new_tab": "Terbaru",
+  "news_tabs": {
+   "news": "Berita",
+   "dates": "Jadwal ujian",
+   "notices": "Info"
+  },
+  "g12_notice": "Info terbaru",
+  "g12_notice_s": "yang baru",
+  "g12_faq": "Tanya jawab",
+  "g12_faq_s": "jawaban singkat",
+  "g12_req": "Minta kalkulator",
+  "g12_req_s": "kirim usulan",
+  "see_all": "Lihat semua →",
+  "en_lbl": "bahasa Inggris",
+  "page_n": "Halaman {n}",
+  "notices_h1": "Info terbaru",
+  "notices_lead": "Halaman yang terakhir kami periksa, beserta tanggal pemeriksaannya.",
+  "faq_h1": "Tanya jawab",
+  "faq_lead": "Jawaban singkat tentang cara kerja kalkulator.",
+  "faq": [
+   [
+    "Apakah kalkulatornya gratis?",
+    "Ya. Semua kalkulator gratis dan bisa dipakai tanpa daftar."
+   ],
+   [
+    "Apakah angka yang saya masukkan dikirim ke mana-mana?",
+    "Tidak. Hitungan berjalan langsung di browser kamu."
+   ],
+   [
+    "Dari mana aturan dan tarifnya?",
+    "Dari sumber resmi yang dicantumkan di setiap halaman — misalnya Direktorat Jenderal Pajak, BPJS Ketenagakerjaan, Kementerian Ketenagakerjaan, dan database peraturan BPK."
+   ],
+   [
+    "Apakah hasilnya bisa dipakai sebagai angka resmi?",
+    "Tidak. Hasilnya perkiraan untuk perencanaan, bukan nasihat pajak, hukum, atau investasi. Selalu cek ke instansi terkait, HRD, atau konsultan pajak."
+   ],
+   [
+    "Bagaimana cara menyimpan kalkulator?",
+    "Ketuk ☆ Simpan. Kalkulator itu akan muncul di “Kalkulator tersimpan” di perangkat ini."
+   ],
+   [
+    "Saya menemukan kesalahan. Bagaimana melaporkannya?",
+    "Lewat halaman “Laporkan kesalahan” di bagian bawah setiap halaman. Kami memperbaikinya secepat mungkin."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Coba kalkulator ini:"
+ },
+ "exam": {
+  "home_h1_html": "Ujian & seleksi <b>dengan kunci jawaban resmi</b>",
+  "home_lead": "Kami sedang menyiapkan kunci jawaban resmi SKD CPNS dan Sekolah Kedinasan untuk dicocokkan secara online. Sementara itu, hitung nilai rapor SNBP, skor UTBK-SNBT, dan kuota siswa eligible.",
+  "search_ph": "Cari ujian: SKD CPNS, kedinasan…",
+  "rows": [
+   [
+    "Seleksi CPNS",
+    "group:servidor,policia,militar,professor,licenca"
+   ],
+   [
+    "Sekolah kedinasan",
+    "group:vestibular,outro"
+   ],
+   [
+    "Pintasan",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Nilai rapor SNBP & skor UTBK",
+    "/id/kalkulator-nilai-rapor-snbp.html"
+   ],
+   [
+    "Simulasi nilai SNBP",
+    "/id/simulasi-nilai-snbp.html"
+   ],
+   [
+    "Kuota siswa eligible SNBP",
+    "/id/kalkulator-kuota-snbp.html"
+   ],
+   [
+    "Aturan pilihan prodi SNBT",
+    "/id/cek-pilihan-prodi-snbt.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "servidor": "Seleksi CPNS",
+   "policia": "Seleksi CPNS",
+   "militar": "Seleksi CPNS",
+   "professor": "Seleksi CPNS",
+   "licenca": "Seleksi CPNS",
+   "vestibular": "Sekolah kedinasan",
+   "outro": "Sekolah kedinasan"
+  },
+  "tabs": [
+   "Seleksi CPNS",
+   "Sekolah kedinasan",
+   "Semua"
+  ],
+  "tabs_all": "Semua",
+  "names": {
+   "skd-cpns": "SKD CPNS",
+   "skd-sekolah-kedinasan": "SKD Sekolah Kedinasan"
+  },
+  "orgs": {
+   "skd-cpns": "Kementerian PANRB / BKN",
+   "skd-sekolah-kedinasan": "Kementerian PANRB"
+  },
+  "notes": {},
+  "k_nof": "{n} dari {o}",
+  "map_video_q": "pembahasan {exam} {year} soal {q}",
+  "t_and": " dan ",
+  "t_title_n": "Kunci jawaban {ex} {y} paket {a} dan {b}: cocokkan jawabanmu",
+  "t_title_1": "Kunci jawaban {ex} {y} paket {a}: cocokkan jawabanmu",
+  "t_title_0": "Kunci jawaban {ex} {y}{secs}: cocokkan jawabanmu",
+  "t_desc": "{ex} {y} – {what}. Kunci jawaban resmi{cads}: tandai jawabanmu di lembar jawaban online dan lihat langsung berapa yang benar.",
+  "t_desc_cads": " paket {c}",
+  "t_nq": "{n} soal",
+  "t_q": "soal",
+  "t_cad_h": ": kunci jawaban dan koreksi",
+  "t_nopt": "{n} pilihan ({a}–{b})",
+  "t_secs": "{s}: soal {a} sampai {b}",
+  "t_faq_score_q": "Bagaimana cara penilaian {ex}?",
+  "t_faq_tri_q": "Berapa jawaban benar yang dibutuhkan di {ex} {y}?",
+  "t_faq_tri_a": "Tergantung cara penilaiannya: {tri}",
+  "t_years_q": "Tahun berapa saja {ex} yang tersedia di sini?",
+  "t_years_a": "Tahun yang kunci jawaban resminya sudah kami cocokkan punya tombol ▶. Tahun lain tampil sebagai “{prep}” sampai kunci resminya selesai kami periksa.",
+  "t_about_ex": "Tentang {ex}",
+  "t_ncad": "{n} paket soal",
+  "t_home_title": "{cat}: kunci jawaban resmi dan kalkulator nilai | {site}",
+  "t_cad_faq_q": "Bagaimana mencocokkan jawaban {ex} {y} {cad}?",
+  "t_cad_faq_a": "Buka bagian “{cad}” di halaman ini lalu ketuk ▶. Lembar jawaban sudah berisi kunci resmi untuk paket itu{ann}.",
+  "t_cad_faq_ann": "; soal yang dianulir ({q}) dihitung benar untuk semua peserta",
+  "t_card_only": "Lembar jawaban dengan kunci",
+  "t_card_only_note": "Naskah soal tidak dipublikasikan. Tandai jawaban yang kamu pilih saat ujian, lalu hasilnya langsung keluar.",
+  "ban_new": "Baru: kunci jawaban {exam} {year}",
+  "ban_sub": "{n} paket soal · kunci resmi · hasil langsung",
+  "solve_h": "Ujian untuk dicocokkan",
+  "solve_sd": "Pilih menurut jenis atau nama ujian",
+  "latest_h": "Baru ditambahkan",
+  "most_h": "Paling sering dicocokkan",
+  "most_empty": "Ujian yang paling sering dicocokkan akan muncul di sini.",
+  "about_h": "Tentang bagian ini",
+  "about": "Kami mengumpulkan kunci jawaban resmi yang diterbitkan penyelenggara ujian dan mencocokkannya dulu sebelum dipublikasikan. Kamu menandai jawaban di browser, tanpa daftar, dan langsung melihat berapa yang benar. Nilai resmi dan kelulusan hanya ditentukan oleh panitia seleksi. Ujian di daftar ini tampil sebagai “dalam persiapan” sampai kunci resminya selesai kami periksa.",
+  "prep": "dalam persiapan",
+  "resolve": "▶ Cocokkan",
+  "write": "✎ Tulis",
+  "year_col": "Tahun",
+  "files_col": "Soal & kunci jawaban",
+  "tab_all": "Semua",
+  "essay_tab": "Esai",
+  "list_h1": "{exam} <b>kunci jawaban</b> {y0}–{y1}",
+  "list_title": "Kunci jawaban {exam} {y0}–{y1}: cocokkan jawabanmu online",
+  "list_desc": "Kunci jawaban resmi {exam} ({org}): tandai jawabanmu di lembar jawaban online dan lihat langsung berapa yang benar.",
+  "chips_org": "{org} · resmi",
+  "chips_q": "{n} soal",
+  "chips_opt": "{n} pilihan",
+  "chips_days": "{n} bagian",
+  "chips_essay": "Esai",
+  "saved_h": "⭐ Ujian tersimpan",
+  "saved_empty": "Ketuk ☆ di sebuah ujian untuk menyimpannya di sini. Hanya tersimpan di perangkat ini.",
+  "save": "☆ Simpan ujian",
+  "saved": "★ Tersimpan",
+  "round_title": "Kunci jawaban resmi {exam} {year}: cocokkan jawabanmu",
+  "round_desc": "Kunci jawaban resmi {exam} {year} ({org}). Tandai jawabanmu di lembar jawaban dan lihat langsung berapa yang benar.",
+  "round_h1": "{exam} {year} <b>kunci jawaban per paket</b>",
+  "round_lead": "Kunci jawaban resmi {exam} {year} ({org}). Pilih paket soalmu; ▶ Cocokkan membuka lembar jawaban dan hasilnya langsung keluar.",
+  "applied": "Ujian tanggal {d}",
+  "pick_part": "Pilih paket soalmu (tertera di naskah soal). ▶ Cocokkan membuka lembar jawaban; setelah selesai diisi, hasilnya langsung terlihat.",
+  "file_prova": "Naskah soal",
+  "file_gab": "Kunci jawaban resmi",
+  "file_essay": "Esai: topik dan teks ada di naskah soal",
+  "official": "file resmi",
+  "whole": "▶ {part} lengkap · {n} soal{t}",
+  "r_whole": "Ujian lengkap",
+  "map_h": "Jawaban sekilas",
+  "map_hint": "Ketuk nomor untuk melihat jawabannya",
+  "map_info": "Ketuk nomor untuk melihat jawaban resmi dan mencari pembahasannya.",
+  "annulled": "dianulir",
+  "open_item": "tidak dinilai",
+  "gab": "Kunci",
+  "vote_h": "Bagaimana ujiannya?",
+  "vote_note": "Pilihanmu disimpan di perangkat ini.",
+  "votes": [
+   "Sangat sulit",
+   "Sulit",
+   "Sedang",
+   "Mudah",
+   "Sangat mudah"
+  ],
+  "how_h": "Seperti apa ujian {exam} {year}",
+  "how_resolver_h": "Cara kerja “Cocokkan”",
+  "how_resolver": "Ketuk ▶ Cocokkan di samping paket soalmu. Jendela baru terbuka dengan lembar jawaban dan jam. Tandai jawaban yang kamu pilih saat ujian, lalu dengan “Selesai” kamu langsung melihat berapa yang benar.",
+  "tri_h": "Kenapa nilai tidak sama dengan jumlah jawaban benar",
+  "tri": "Kalau ujian memakai nilai berbeda per soal atau rumus lain, nilainya tidak sama dengan jumlah jawaban benar. Karena itu kami menampilkan jumlah benar, salah, dan kosong.",
+  "faq": [
+   [
+    "Dari mana kunci jawabannya?",
+    "Dari kunci jawaban resmi yang diterbitkan {org}. Soal yang dianulir dihitung benar."
+   ],
+   [
+    "Bisakah saya mencocokkan sebagian saja?",
+    "Bisa. Kamu boleh menekan “Selesai” kapan saja; soal yang belum ditandai dihitung kosong."
+   ],
+   [
+    "Paket soal saya berbeda. Apakah tetap bisa?",
+    "Pilih paket soalmu di daftar: setiap paket punya kunci sendiri karena urutan soalnya berbeda."
+   ],
+   [
+    "Apakah hasilnya menunjukkan saya lulus?",
+    "Tidak. Kamu hanya melihat jumlah jawaban benar. Kelulusan dan nilai resmi ditentukan oleh panitia seleksi."
+   ]
+  ],
+  "other_years": "{exam}: tahun lain",
+  "see_also": "Lihat juga",
+  "src": "Sumber: {org} – kunci jawaban resmi ({lic}).",
+  "lang_choice": "Bahasa asing",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Jeda",
+  "r_resume": "Lanjut",
+  "r_side": "⧉ Berdampingan",
+  "r_newtab": "Buka soal di tab baru",
+  "r_close": "✕ Tutup",
+  "r_finish": "Selesai",
+  "r_card": "Lembar jawaban",
+  "r_card_hint": "Tandai jawabanmu. Ketuk lagi untuk menghapus tanda.",
+  "r_done": "Semua sudah ditandai!",
+  "r_done_s": "Selesaikan sekarang atau periksa sekali lagi.",
+  "r_done_go": "Cocokkan sekarang",
+  "r_done_no": "Periksa lagi",
+  "r_tools": {
+   "view": "Lihat",
+   "tx": "T Teks",
+   "pen": "✎ Pensil",
+   "pen2": "Pulpen merah",
+   "ul": "Garis bawah",
+   "hl": "Stabilo",
+   "er": "Penghapus",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Hapus semua"
+  },
+  "r_page": "hlm.",
+  "r_iframe_note": "Soal dibuka dari situs resmi. Kalau tidak tampil di sini, pakai “Buka soal di tab baru” atau “Berdampingan”. Pensil dan stabilo menggambar di lapisan catatan di atasnya.",
+  "r_nopdf": "Naskah soal ujian ini tidak dipublikasikan. Tandai di kanan jawaban yang kamu pilih saat ujian: koreksinya memakai kunci jawaban resmi.",
+  "r_res_h": "Hasil",
+  "r_ok": "Benar",
+  "r_wrong": "Salah",
+  "r_blank": "Kosong",
+  "r_by_area": "Per bagian",
+  "r_wrong_list": "Salah atau kosong",
+  "r_redo": "Ulangi yang salah saja",
+  "r_again": "Mulai dari awal",
+  "r_video": "▶ Cari video pembahasan",
+  "r_video_q": "pembahasan {exam} {year} soal {q}",
+  "r_sisu": "Hitung nilai",
+  "r_hist_h": "Riwayat",
+  "r_hist_empty": "Hasil koreksimu akan muncul di sini.",
+  "r_autosave_h": "Tersimpan otomatis",
+  "r_autosave": [
+   "Tanda jawaban dan sisa waktu disimpan: lain kali akan muncul “Lanjut”.",
+   "Coretan pensil dan stabilo disimpan per ujian.",
+   "Setiap koreksi masuk ke riwayat, lengkap dengan “Ulangi yang salah saja”."
+  ],
+  "r_continue": "Ada koreksi yang belum selesai. Mau lanjut dari terakhir kali?",
+  "r_continue_yes": "Lanjut",
+  "r_continue_no": "Mulai dari awal",
+  "r_other_years": "Ujian yang sama, tahun lain",
+  "r_timeup": "Waktu habis. Ujian sudah dikoreksi.",
+  "r_annulled_note": "Soal yang dianulir dihitung benar.",
+  "e_title": "{exam} {year} · Esai",
+  "e_start": "Mulai",
+  "e_theme": "Topik",
+  "e_theme_note": "Topik dan teks ada di naskah soal resmi. Buka naskahnya untuk membaca perintahnya.",
+  "e_open_pdf": "Buka naskah soal resmi",
+  "e_open_rubric": "Kriteria penilaian resmi",
+  "e_sheet": "Lembar esai",
+  "e_lines": "{n} baris",
+  "e_modes": [
+   "Baris",
+   "✎ Pensil",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Tulis di sini seperti di lembar resmi…",
+  "e_count": "{l} baris · {w} kata",
+  "e_limit": "{lim}",
+  "e_send": "Selesai dan nilai",
+  "e_self_h": "Nilai sendiri dengan kriteria resmi",
+  "e_self_note": "Untuk setiap kriteria, pilih tingkat yang dicapai tulisanmu menurut kriteria penilaian resmi.",
+  "e_total": "Perkiraan nilai",
+  "e_tips_h": "Sebelum selesai",
+  "e_video": "▶ Video tentang esai",
+  "e_video_q": "{exam} {year} esai",
+  "e_clear": "Hapus lembar",
+  "e_saved": "Draf tersimpan di perangkat ini",
+  "side_upcoming": "📅 Ujian mendatang",
+  "side_upcoming_sm": "· tanggal resmi",
+  "side_solve": "⭐ Cocokkan sekarang",
+  "side_saved": "⭐ Ujian tersimpan",
+  "solve_slug": "cocokkan.html",
+  "essay_slug": "esai.html",
+  "upcoming": []
+ }
+}

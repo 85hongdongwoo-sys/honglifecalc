@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261223e'
+ASSET_V = '20261223f'
 
 
 def esc(s):
@@ -48,7 +48,21 @@ def load(cc):
         except Exception:
             imgs = {}
     D['card_images'] = imgs
+    # 카드 그림 설명 글(card_alt.json, 열쇠는 card_images.json 과 같음) → 그림 주소로 찾기. 없으면 alt="" (2026-12-23)
+    alts = {}
+    pa = os.path.join(HERE, 'card_alt.json')
+    if os.path.exists(pa):
+        try:
+            alts = json.load(open(pa, encoding='utf-8'))
+        except Exception:
+            alts = {}
+    D['card_alt_img'] = {v: alts[k] for k, v in imgs.items() if alts.get(k)}
+    D['img_shown'] = []  # (페이지 주소, 그 페이지 자기 카드 그림) — 그림 사이트맵용
     return D
+
+
+def img_alt(D, img):
+    return D.get('card_alt_img', {}).get(img, '')
 
 
 def cat_url(D, cid):
@@ -183,6 +197,11 @@ def index_pages(root, D, hub_html):
             if D.get('label_inline_fix') and not hub_lab.get(url) and info['h1']:
                 # 'Reisebudget-<b>Rechner</b>' 이 'Reisebudget- Rechner' 로 보이던 것: 글자 안 꾸밈 태그는 띄어쓰기 없이 지움 (데이터 파일 "label_inline_fix": true)
                 info['label'] = short_name(strip_tags(re.sub(r'</?(?:b|strong|em|i|span|mark|small|u)\b[^>]*>', '', info['h1_html'])))
+            if D.get('label_cjk_join'):
+                # '年终奖 个税计算器' → '年终奖个税计算器': 한자 사이 띄어쓰기(제목 꾸밈 흔적)만 지움 (데이터 파일 "label_cjk_join", zh 2026-12-23)
+                info['label'] = re.sub(r'(?<=[\u3400-\u9fff\uff08\uff09])\s+(?=[\u3400-\u9fff\uff08\uff09])', '', info['label'])
+            if url in D.get('label_names', {}):  # 첫 화면 링크 글자에 띄어쓰기·다른 말이 섞인 것을 짧은 이름으로 (데이터 파일 "label_names", zh 2026-12-23)
+                info['label'] = D['label_names'][url]
             info['lastmod'] = lm.get(url, '')
             info['exam_page'] = url.startswith('/%s/%s/' % (cc, D.get('exam_dir', 'provas')))
             pages[url] = info
@@ -242,7 +261,7 @@ def header(D, active=None):
 
 def share_block(D, lead=True):
     names = D['s']['share_names']
-    msg = {'instagram': T(D, 'insta_tip'), 'copy': T(D, 'copied')}
+    msg = {'instagram': T(D, 'insta_tip'), 'copy': T(D, 'copied'), 'wechat': T(D, 'wechat_tip')}  # wechat = 이 페이지 QR 창 안내 (zh 2026-12-23)
     btns = ''.join('<button type="button" data-sh="%s"%s>%s</button>' % (k, (' data-msg="%s"' % esc(msg[k])) if k in msg else '', esc(names[k])) for k in D['share'])
     return ('<section class="rd-sec rd-share-sec"><h2>%s</h2><div class="rd-card">%s<div class="rd-share" data-text="%s">%s</div></div></section>'
             % (esc(T(D, 'sec_share')), ('<p class="rd-mut">%s</p>' % esc(T(D, 'share_lead'))) if lead else '',
@@ -255,7 +274,7 @@ def card(D, p, top=False):
     chips = ''.join('<span class="%s">%s</span>' % ('f' if i == 0 else '', esc(c)) for i, c in enumerate(D['s']['chips_card']))
     if top:
         chips += '<span class="h">%s</span>' % esc(T(D, 'chip_top'))
-    vis = ('<div class="rd-kimg"><img src="%s" alt="" loading="lazy" decoding="async"></div>' % esc(img)) if img else \
+    vis = ('<div class="rd-kimg"><img src="%s" alt="%s" loading="lazy" decoding="async"></div>' % (esc(img), esc(img_alt(D, img)))) if img else \
           ('<div class="rd-lg"><img src="%s" alt="" width="38" height="38" loading="lazy"></div>' % icon(cat['id'], D))
     letter = (strip_tags(name)[:1] or '#').upper()
     return ('<a class="rd-kc%s" href="%s" data-n="%s" data-l="%s" data-ex="%d" data-r="%d" data-d="%s">%s'
@@ -304,6 +323,8 @@ def fmt_d(d, D=None):
         y, m, dd = d.split('-')
         if D and D.get('date_order') == 'md':  # 미국식 월/일
             return '%s/%s' % (m, dd)
+        if D and D.get('date_fmt'):  # 중국 12月23日 (데이터 파일 "date_fmt": "{m}月{d}日", zh 2026-12-23)
+            return D['date_fmt'].replace('{m}', str(int(m))).replace('{d}', str(int(dd)))
         if D and D.get('date_sep'):  # 독일 23.12.
             return '%s%s%s%s' % (dd, D['date_sep'], m, D['date_sep'])
         return '%s/%s' % (dd, m)
@@ -404,6 +425,40 @@ def write_manifests(root, D, by_cat):
              'shortcuts': sc}
         with open(os.path.join(root, manifest_path(D, cid).lstrip('/')), 'w', encoding='utf-8') as f:
             json.dump(m, f, ensure_ascii=False)
+
+
+def add_image_sitemap(root, D):
+    """자기 카드 그림을 보여 주는 페이지(계산기 도구 카드·시험 페이지)를 sitemap-images.xml 에 넣음. 있는 항목은 그대로 두고 그림만 덧붙임 (2026-12-23)"""
+    p = os.path.join(root, 'sitemap-images.xml')
+    if not os.path.exists(p) or not D.get('img_shown'):
+        return 0
+    s = open(p, encoding='utf-8').read()
+    # 사이트맵(sitemap.xml)에 없는 페이지(sitemap_exclude.txt·재공개 대기 등)는 그림 사이트맵에도 넣지 않음. '/x/' 는 사이트맵 표기('/x/index.html')로 (검토 2026-12-23)
+    sp = os.path.join(root, 'sitemap.xml')
+    sm = open(sp, encoding='utf-8').read() if os.path.exists(sp) else ''
+    n = 0
+    for url, img in D['img_shown']:
+        if url.endswith('/') and '<loc>%s%s</loc>' % (SITE, url) not in sm:
+            url += 'index.html'
+        if '<loc>%s%s</loc>' % (SITE, url) not in sm:
+            continue
+        loc = '<loc>%s%s</loc>' % (SITE, url)
+        il = '<image:loc>%s%s</image:loc>' % (SITE, esc(img))
+        alt = img_alt(D, img)
+        cap = ('<image:caption>%s</image:caption><image:title>%s</image:title>' % (esc(alt), esc(alt))) if alt else ''
+        blk = '<image:image>%s%s</image:image>' % (il, cap)
+        if loc in s:
+            i = s.index(loc)
+            j = s.index('</url>', i)
+            if il in s[i:j]:
+                continue
+            s = s[:j] + blk + s[j:]
+        else:
+            s = s.replace('</urlset>', '  <url>%s%s</url>\n</urlset>' % (loc, blk))
+        n += 1
+    if n:
+        open(p, 'w', encoding='utf-8').write(s)
+    return n
 
 
 def add_sitemap(root, urls):

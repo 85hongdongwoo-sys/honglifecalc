@@ -385,3 +385,11 @@ html:not(#rd0) body.rd nav.hl-recent a{background:var(--rd-soft)!important;color
 html:not(#rd0) body.rd::after{display:none!important;content:none!important}
 /* 검토 2026-12-23: 고정 머리글(약 117px)이 '바로 쓰기'·'앱 받기'로 이동할 때 계산기 윗부분을 가리던 것 */
 html body.rd #rd-calc,html body.rd #rd-inst,html body.rd #rd-list{scroll-margin-top:56px}
+/* 위챗 QR 창 (zh 2026-12-23) */
+.rd-wx{position:fixed;inset:0;background:rgba(30,27,75,.45);display:flex;align-items:center;justify-content:center;z-index:95;padding:16px}
+.rd-wxb{position:relative;background:#fff;border-radius:16px;padding:22px 20px 18px;width:280px;max-width:100%;text-align:center;box-shadow:0 12px 40px rgba(30,27,75,.25)}
+.rd-wxq{width:200px;height:200px;margin:0 auto 10px;overflow-wrap:anywhere;font-size:12px}
+.rd-wxq svg{width:100%;height:100%;display:block}
+.rd-wxb p{margin:0 0 12px;font-size:13px;line-height:1.55;color:#3f3f63}
+.rd-wxx{position:absolute;top:8px;right:10px;border:0;background:none;font-size:16px;color:#6b6b8f;cursor:pointer}
+.rd-wxc{border:1px solid #c7d2fe;background:#eef2ff;color:#3730a3;border-radius:10px;padding:6px 14px;font-size:13px;cursor:pointer}

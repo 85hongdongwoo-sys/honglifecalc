@@ -76,17 +76,35 @@
       x: 'https://twitter.com/intent/tweet?url=' + enc(u) + '&text=' + enc(t),
       telegram: 'https://t.me/share/url?url=' + enc(u) + '&text=' + enc(t),
       line: 'https://social-plugins.line.me/lineit/share?url=' + enc(u),  /* 일본 (jp 2026-12-23) */
-      hatena: 'https://b.hatena.ne.jp/entry/panel/?url=' + enc(u)
+      hatena: 'https://b.hatena.ne.jp/entry/panel/?url=' + enc(u),
+      weibo: 'https://service.weibo.com/share/share.php?url=' + enc(u) + '&title=' + enc(txt),  /* 중국 (zh 2026-12-23) */
+      qq: 'https://connect.qq.com/widget/shareqq/index.html?url=' + enc(u) + '&title=' + enc(t) + '&summary=' + enc(pre)
     };
     if (map[k]) { w.open(map[k], '_blank', 'noopener'); return; }
     /* 문자(SMS)·이메일 — 미국 등 (2026-12-23) */
     if (k === 'sms') { location.href = 'sms:?&body=' + enc(txt + ' ' + u); return; }
     if (k === 'email') { location.href = 'mailto:?subject=' + enc(t) + '&body=' + enc(txt + ' ' + u); return; }
+    if (k === 'wechat') { wxQR(u, btn); return; }  /* 위챗은 공유 주소가 없어 이 페이지 QR 을 띄움 (zh 2026-12-23) */
     if (k === 'fav') { var h1 = $('h1'); var now = toggleFav(path, ((h1 && h1.textContent) || t).replace(/\s+/g, ' ').trim().slice(0, 70)); syncFav(); drawSaved(); toast(now ? '★' : '☆'); return; }
     var copy = function (msg) { (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { toast(msg); }).catch(function () { w.prompt('', u); }); };
     var L = w.RD_T || {};
     if (k === 'instagram') { if (navigator.share && matchMedia('(pointer:coarse)').matches) { navigator.share({ title: t, url: u }).catch(function () {}); } else copy(btn.getAttribute('data-msg') || '✓'); return; }
     if (k === 'copy') copy(btn.getAttribute('data-msg') || '✓');
+  }
+  /* 위챗 QR 창: /assets/tools/qr/qrcode.js(MIT, 이미 사이트에 있음)를 누를 때만 불러옴 */
+  function wxQR(u, btn) {
+    var old = $('.rd-wx'); if (old) old.remove();
+    var box = btn && btn.closest('.rd-share'), cp = box && box.querySelector('[data-sh=copy]');
+    var m = d.createElement('div'); m.className = 'rd-wx'; m.setAttribute('role', 'dialog');
+    m.innerHTML = '<div class="rd-wxb"><button type="button" class="rd-wxx" aria-label="✕">✕</button><div class="rd-wxq"></div><p>' + esc(btn.getAttribute('data-msg') || '') + '</p>' +
+      (cp ? '<button type="button" class="rd-wxc">' + esc(cp.textContent) + '</button>' : '') + '</div>';
+    B.appendChild(m);
+    m.addEventListener('click', function (e) {
+      if (e.target === m || e.target.closest('.rd-wxx')) { m.remove(); return; }
+      if (e.target.closest('.rd-wxc') && cp) cp.click();
+    });
+    function draw() { try { var q = w.qrcode(0, 'M'); q.addData(u); q.make(); $('.rd-wxq', m).innerHTML = q.createSvgTag({ cellSize: 5, margin: 2, scalable: true }); } catch (x) { $('.rd-wxq', m).textContent = u; } }
+    if (w.qrcode) draw(); else { var sc = d.createElement('script'); sc.src = '/assets/tools/qr/qrcode.js'; sc.onload = draw; sc.onerror = function () { $('.rd-wxq', m).textContent = u; }; d.head.appendChild(sc); }
   }
   d.addEventListener('click', function (e) {
     var b = e.target.closest('.rd-share button[data-sh]');
