@@ -419,6 +419,20 @@ def run(cc):
     if 'data-rd-cc=' in hub_html:
         print('redesign: %s already applied' % cc)
         return
+    # 원래 쪽에 남은 다른 나라 말투·낱말 → 그 나라 말 (데이터 파일 "src_sub": {주소: [[전, 후], ...]}, 아르헨티나 vos·멕시코 Costo·스페인 첫 화면 제목 2026-12-23).
+    # 쪽 목록을 읽기 전에 원본 파일에 적용 → 제목·h1·입력 칸·카드 이름·사이드바·검색 목록까지 같은 말
+    for u_, subs_ in (D.get('src_sub') or {}).items():
+        fp_ = hubp if u_ == '/%s/' % cc else os.path.join(root, u_.lstrip('/') + ('index.html' if u_.endswith('/') else ''))
+        if not os.path.exists(fp_):
+            continue
+        s0_ = hub_html if fp_ == hubp else open(fp_, encoding='utf-8').read()
+        s_ = s0_
+        for a_, b_ in subs_:
+            s_ = s_.replace(a_, b_)
+        if s_ != s0_:
+            open(fp_, 'w', encoding='utf-8').write(s_)
+        if fp_ == hubp:
+            hub_html = s_
     tpl = hub_html[hub_html.find('<head>') + 6:hub_html.find('<meta charset')]
     if D.get('tpl_from'):
         # 인도: 나라 첫 화면이 검색 제외(noindex·광고 코드 빠짐)라 그 머리 부분을 새 페이지에 쓰면 새 페이지까지 검색 제외가 됨 →
@@ -485,6 +499,9 @@ def add_search(D, pages, urls):
     if not os.path.exists(p):
         return
     j = json.load(open(p, encoding='utf-8'))
+    for r in j.get('i', []):  # "src_sub" 로 이름이 바뀐 쪽은 검색 목록 이름도 새 이름으로 (2026-12-23)
+        if r[1] in (D.get('src_sub') or {}) and pages.get(r[1]):
+            r[0] = pages[r[1]]['label']
     have = set(r[1] for r in j.get('i', []))
     cats = j.get('c', [])
     for u in urls:

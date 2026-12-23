@@ -421,8 +421,8 @@ D = {
 }
 
 E = {
-    "home_h1_html": "Sınavlar: <b>cevap anahtarı ve net hesaplama</b>",
-    "home_lead": "ÖSYM ve MEB'in resmî cevap anahtarlarıyla cevaplarınızı optik forma işaretleyin, sonucu hemen görün; YKS'de netiniz de hesaplanır. Not ortalaması ve final notu araçları da burada.",
+    "home_h1_html": "YKS (TYT, AYT) ve LGS: <b>cevap anahtarı ve net hesaplama</b>",
+    "home_lead": "ÖSYM'nin YKS TYT (Temel Yeterlilik Testi) ve AYT (Alan Yeterlilik Testleri), MEB'in LGS (Liselere Geçiş Sistemi) resmî cevap anahtarlarıyla cevaplarınızı optik forma işaretleyin, sonucu hemen görün; YKS'de netiniz de hesaplanır. Not ortalaması ve final notu araçları da burada.",
     "search_ph": "Sınav ara: TYT, AYT, LGS…",
     "rows": [["Yıla göre", "years"], ["Üniversite", "group:vestibular"], ["Lise ve kamu", "group:outro,servidor"], ["Kısayollar", "links"]],
     "subjects": [],
@@ -434,6 +434,8 @@ E = {
     "tabs": ["Üniversite (YKS)", "Liseye geçiş (LGS)", "Kamu (KPSS)", "Tümü"],
     "tabs_all": "Tümü",
     "names": {"yks-tyt": "YKS TYT", "yks-ayt": "YKS AYT", "lgs": "LGS", "kpss-lisans": "KPSS Lisans"},
+    # 정식 이름 — 목록 h1·설명, 회차 첫 줄에 줄임말과 함께 (2026-12-23)
+    "full": {"yks-tyt": "Temel Yeterlilik Testi", "yks-ayt": "Alan Yeterlilik Testleri", "lgs": "Liselere Geçiş Sistemi", "kpss-lisans": "Kamu Personel Seçme Sınavı"},
     "orgs": {"yks-tyt": "ÖSYM", "yks-ayt": "ÖSYM", "lgs": "MEB", "kpss-lisans": "ÖSYM"},
     "notes": {
         "yks-tyt": "Temel Yeterlilik Testi: Türkçe (40), Sosyal Bilimler (25), Temel Matematik (40) ve Fen Bilimleri (20) olmak üzere 125 soru, beş seçenekli. Net = doğru sayısı − yanlış sayısı / 4; boş bırakılan sorular neti etkilemez. ÖSYM'nin iptal ettiği sorular değerlendirme dışı bırakılır. Puanı ÖSYM kendi puan hesabıyla belirler; bu araç yalnızca neti gösterir.",
@@ -463,7 +465,7 @@ E = {
     "t_years_a": "Resmî cevap anahtarını kaynağıyla karşılaştırdığımız yıllarda ▶ düğmesi vardır. Diğer yıllar karşılaştırma bitene kadar “{prep}” olarak görünür.",
     "t_about_ex": "{ex} hakkında",
     "t_ncad": "{n} test",
-    "t_home_title": "{cat}: YKS ve LGS cevap anahtarı, net hesaplama | {site}",
+    "t_home_title": "YKS TYT, AYT ve LGS cevap anahtarı, net hesaplama | {site}",
     "t_cad_faq_q": "{ex} {y} {cad} nasıl kontrol edilir?",
     "t_cad_faq_a": "Bu sayfada “{cad}” bölümünü açıp ▶ düğmesine dokunun. Optik form bu testin resmî cevap anahtarıyla hazır gelir{ann}.",
     "t_cad_faq_ann": "; iptal edilen sorular ({q}) değerlendirme dışıdır",
@@ -489,7 +491,7 @@ E = {
     "essay_tab": "Kompozisyon",
     "list_h1": "{exam} <b>cevap anahtarları</b> {y0}–{y1}",
     "list_title": "{exam} çıkmış sorular ve cevap anahtarları {y0}–{y1}",
-    "list_desc": "{exam} ({org}) resmî soru kitapçıkları ve cevap anahtarları: cevaplarınızı optik forma işaretleyin, sonucu hemen görün.",
+    "list_desc": "{exam}: {org} resmî soru kitapçıkları ve cevap anahtarları. Cevaplarınızı optik forma işaretleyin, sonucu hemen görün.",  # 정식 이름 괄호 뒤에 기관 괄호가 겹치지 않게 (2026-12-23)
     "chips_org": "{org} · resmî",
     "chips_q": "{n} soru",
     "chips_opt": "{n} seçenek",

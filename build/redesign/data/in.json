@@ -1410,8 +1410,8 @@
  "exam": {
   "solve_slug": "solve.html",
   "essay_slug": "write.html",
-  "home_h1_html": "Exams & results <b>with official answer keys</b>",
-  "home_lead": "Official final answer keys for NEET (UG) and CLAT: mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject.",
+  "home_h1_html": "NEET (UG) & CLAT <b>official answer keys</b>",
+  "home_lead": "Official final answer keys for NEET (UG) — the National Eligibility cum Entrance Test — and CLAT (Common Law Admission Test): mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject.",
   "search_ph": "Search exams: NEET, CLAT, JEE…",
   "rows": [
    [
@@ -1672,7 +1672,8 @@
   "t_years_a": "Years with a final answer key we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked the official key.",
   "t_about_ex": "About the {ex}",
   "t_ncad": "{n} booklet versions",
-  "t_home_title": "{cat}: official answer keys to check online | {site}",
+  "t_home_title": "NEET (UG) & CLAT answer keys: check online | {site}",
+  "abbr": {},
   "result_link": "/in/category/exams-and-results.html",
   "names": {
    "neet-ug": "NEET (UG)",
@@ -1685,8 +1686,18 @@
    "jee-main": "JEE Main",
    "up-police-constable": "UP Police Constable",
    "uppsc-pcs-prelims": "UPPSC PCS (Prelims)",
-   "upsc-cse-mains": "UPSC Civil Services (Mains)",
-   "upsc-cse-prelims": "UPSC Civil Services (Prelims)"
+   "upsc-cse-mains": "UPSC CSE (Civil Services) Mains",
+   "upsc-cse-prelims": "UPSC CSE (Civil Services) Prelims"
+  },
+  "full_fmt": " — {full}",
+  "full_round": false,
+  "full": {
+   "neet-ug": "National Eligibility cum Entrance Test",
+   "clat": "Common Law Admission Test",
+   "cuet-ug": "Common University Entrance Test",
+   "jee-main": "Joint Entrance Examination",
+   "gate": "Graduate Aptitude Test in Engineering",
+   "ctet": "Central Teacher Eligibility Test"
   },
   "orgs": {
    "neet-ug": "NTA",

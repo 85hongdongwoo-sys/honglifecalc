@@ -339,8 +339,8 @@ D['s'] = S
 
 # ------------------------------------------------------------------ 시험 글자
 E = {
-    'home_h1_html': 'Thi cử & tuyển sinh <b>có đáp án chính thức</b>',
-    'home_lead': 'Chúng tôi đang chuẩn bị đáp án chính thức của Kỳ thi tốt nghiệp THPT để bạn dò bài trực tuyến. Trong lúc chờ, hãy tính điểm xét tốt nghiệp, điểm cần để đỗ, điểm xét tuyển đại học và điểm ưu tiên.',
+    'home_h1_html': 'Thi cử & tuyển sinh: <b>thi tốt nghiệp THPT</b>',
+    'home_lead': 'Chúng tôi đang chuẩn bị đáp án chính thức của Kỳ thi tốt nghiệp THPT (trung học phổ thông) để bạn dò bài trực tuyến. Trong lúc chờ, hãy tính điểm xét tốt nghiệp, điểm cần để đỗ, điểm xét tuyển đại học và điểm ưu tiên.',
     'search_ph': 'Tìm kỳ thi: tốt nghiệp THPT…',
     'rows': [['Thi tốt nghiệp THPT', 'group:vestibular,outro'], ['Lối tắt', 'links']],
     'subjects': [],
@@ -372,7 +372,7 @@ E = {
     't_years_a': 'Năm nào đã được chúng tôi đối chiếu đáp án chính thức thì có nút ▶. Các năm khác hiện là “{prep}” cho đến khi đối chiếu xong.',
     't_about_ex': 'Về {ex}',
     't_ncad': '{n} mã đề',
-    't_home_title': '{cat}: đáp án chính thức và công cụ tính điểm | {site}',
+    't_home_title': 'Thi tốt nghiệp THPT: tính điểm và đáp án chính thức | {site}',
     't_cad_faq_q': 'Dò đáp án {ex} {y} {cad} thế nào?',
     't_cad_faq_a': 'Mở phần “{cad}” trên trang này rồi bấm ▶. Phiếu trả lời đã có sẵn đáp án chính thức của mã đề đó{ann}.',
     't_cad_faq_ann': '; câu bị hủy ({q}) được tính đúng cho mọi thí sinh',
@@ -454,7 +454,7 @@ E = {
     'solve_slug': 'do-dap-an.html', 'essay_slug': 'tu-luan.html',
     'upcoming': [],
 }
-missing = set(ID['exam']) - set(E)
+missing = set(ID['exam']) - set(E) - {'abbr', 'full', 'abbr_fmt', 'full_fmt', 'names', 'orgs', 'notes'}  # 줄임말·정식 이름·화면 이름은 나라마다 고르는 칸 (2026-12-23)
 assert not missing, missing
 D['exam'] = E
 

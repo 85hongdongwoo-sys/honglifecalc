@@ -261,8 +261,8 @@ E = copy.deepcopy(U['exam'])
 for k in ('part_from_label', 'part_first'):
     E.pop(k, None)
 E.update({
-    'home_h1_html': 'Exams & results <b>with official answer keys</b>',
-    'home_lead': 'Official final answer keys for NEET (UG) and CLAT: mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject.',
+    'home_h1_html': 'NEET (UG) & CLAT <b>official answer keys</b>',
+    'home_lead': 'Official final answer keys for NEET (UG) — the National Eligibility cum Entrance Test — and CLAT (Common Law Admission Test): mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject.',
     'search_ph': 'Search exams: NEET, CLAT, JEE…',
     'rows': [['By year', 'years'], ['Entrance exams', 'group:vestibular'], ['Board exams', 'group:outro'],
              ['Government jobs & teaching', 'group:servidor,policia,militar,professor'], ['By subject', 'subjects'], ['Score tools', 'links']],
@@ -277,7 +277,13 @@ E.update({
     # 화면용 짧은 이름 (원본 시험 파일의 힌디어·긴 공식 이름 대신)
     'names': {'neet-ug': 'NEET (UG)', 'clat': 'CLAT (UG)', 'cbse-class-10': 'CBSE Class 10 board exam', 'cbse-class-12': 'CBSE Class 12 board exam',
               'ctet': 'CTET', 'cuet-ug': 'CUET (UG)', 'gate': 'GATE', 'jee-main': 'JEE Main', 'up-police-constable': 'UP Police Constable',
-              'uppsc-pcs-prelims': 'UPPSC PCS (Prelims)', 'upsc-cse-mains': 'UPSC Civil Services (Mains)', 'upsc-cse-prelims': 'UPSC Civil Services (Prelims)'},
+              'uppsc-pcs-prelims': 'UPPSC PCS (Prelims)', 'upsc-cse-mains': 'UPSC CSE (Civil Services) Mains', 'upsc-cse-prelims': 'UPSC CSE (Civil Services) Prelims'},
+    # 줄임말·정식 이름 (2026-12-23): 정식 이름은 목록 h1·설명에만 ' — {full}' 형식으로 (회차 첫 줄은 연도가 뒤에 붙어 어색해 뺌)
+    'abbr': {},
+    'full_fmt': ' — {full}',
+    'full_round': False,
+    'full': {'neet-ug': 'National Eligibility cum Entrance Test', 'clat': 'Common Law Admission Test', 'cuet-ug': 'Common University Entrance Test',
+             'jee-main': 'Joint Entrance Examination', 'gate': 'Graduate Aptitude Test in Engineering', 'ctet': 'Central Teacher Eligibility Test'},
     'orgs': {'neet-ug': 'NTA', 'clat': 'Consortium of NLUs'},
     # 공개 회차(2024·2025)에 맞춘 설명 (원본 설명은 공개하지 않은 2026 회차 이야기)
     'notes': {'neet-ug': '+4 for a correct answer, −1 for a wrong one and 0 if left blank (NTA Information Bulletin 2026). A dropped question gives +4 to everyone; where more than one option is correct, any of them counts. 2025–2026: 180 questions for 720 marks. 2023–2024: 200 questions with a Section B in each subject — attempt any 10 of 15, so 180 are counted: if you answer more than 10 in Section B, only the first 10 you answered are evaluated. The OMR sheet here shows your marks the same way (+4 / −1, out of 720).',
@@ -340,7 +346,7 @@ E.update({
     't_faq_score_q': 'How is the {ex} marked?',
     't_years_a': 'Years with a final answer key we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked the official key.',
     't_ncad': '{n} booklet versions',
-    't_home_title': '{cat}: official answer keys to check online | {site}',
+    't_home_title': 'NEET (UG) & CLAT answer keys: check online | {site}',
     't_cad_faq_q': 'How do I check my {ex} {y} answers for {cad}?',
     't_cad_faq_a': 'Open the “{cad}” section on this page and tap ▶ next to a subject. The OMR sheet is already loaded with the official key for {cad}{ann}.',
     't_cad_faq_ann': ' — dropped questions ({q}) count as correct for everyone',

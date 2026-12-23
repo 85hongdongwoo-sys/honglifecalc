@@ -414,8 +414,8 @@ D = {
 }
 
 E = {
-    "home_h1_html": "Estudios y oposiciones <b>para corregir</b>",
-    "home_lead": "Estamos preparando exámenes oficiales de oposiciones y de acceso a la universidad para corregirlos con la plantilla oficial. Mientras tanto, calcula tu nota de la PAU, de Bachillerato o del expediente.",
+    "home_h1_html": "Estudios y oposiciones: <b>PAU, MIR y oposiciones</b>",
+    "home_lead": "Estamos preparando exámenes oficiales de oposiciones (Auxiliar Administrativo del Estado, AGE; Instituciones Penitenciarias, IIPP; Guardia Civil; Policía Nacional), del MIR y de la PAU (en Madrid, EvAU hasta 2024) para corregirlos con la plantilla oficial. Mientras tanto, calcula tu nota de la PAU, de Bachillerato o del expediente.",
     "search_ph": "Buscar examen: PAU, MIR, Guardia Civil…",
     "rows": [["Oposiciones", "group:servidor,policia,militar,professor"], ["Acceso a la universidad", "group:vestibular,outro"],
              ["Sanidad y habilitación", "group:licenca"], ["Accesos directos", "links"]],
@@ -426,6 +426,9 @@ E = {
     "groups": {"servidor": "Oposiciones", "policia": "Oposiciones", "militar": "Oposiciones", "professor": "Oposiciones",
                "vestibular": "Acceso a la universidad", "outro": "Acceso a la universidad", "licenca": "Sanidad y habilitación"},
     "tabs": ["Oposiciones", "Acceso a la universidad", "Sanidad y habilitación", "Todos"],
+    # 줄임말 (2026-12-23): 화면 이름 뒤 괄호
+    "abbr": {"age-auxiliar-administrativo": "AGE", "ayudantes-instituciones-penitenciarias": "IIPP", "pau-madrid": "EvAU"},
+    "abbr_fmt": "{name} ({ab})",
     "names": {"age-auxiliar-administrativo": "Auxiliar Administrativo del Estado",
               "ayudantes-instituciones-penitenciarias": "Ayudantes de Instituciones Penitenciarias",
               "guardia-civil-cabos-guardias": "Guardia Civil · Cabos y Guardias",
@@ -457,7 +460,7 @@ E = {
     "t_years_a": "Los años con plantilla oficial ya cotejada tienen el botón ▶. Los demás aparecen como «{prep}» hasta que revisemos la plantilla oficial.",
     "t_about_ex": "Sobre {ex}",
     "t_ncad": "Modelos: {n}",
-    "t_home_title": "{cat}: exámenes para corregir y calculadoras de nota | {site}",
+    "t_home_title": "Nota de la PAU y oposiciones: calculadoras y exámenes | {site}",
     "t_cad_faq_q": "¿Cómo corrijo {ex} {y} del {cad}?",
     "t_cad_faq_a": "Abre en esta página el apartado «{cad}» y toca ▶. La hoja de respuestas ya lleva la plantilla oficial de ese modelo{ann}.",
     "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como acierto",
@@ -599,6 +602,12 @@ E = {
     "upcoming": [],
 }
 D["exam"] = E
+# 첫 화면 검색 제목·설명: 멕시코 쪽(aguinaldo·finiquito·vacaciones LFT — 스페인 분야에서 뺀 쪽)을 가리키던 말 → 스페인 계산기 이름 (2026-12-23)
+D["src_sub"] = {"/es/": [
+    ["Calculadoras de aguinaldo, finiquito y préstamos", "Calculadoras de jubilación, despido, hipoteca y nota PAU"],
+    ["Calcula tu aguinaldo, finiquito, vacaciones, préstamos, interés compuesto, porcentajes, edad e IMC. Escribe tus datos y ve el resultado.",
+     "Calcula tu jubilación, la indemnización por despido, la hipoteca, el IVA, la baja laboral, la cuota de autónomos y la nota de la PAU. Escribe tus datos y ve el resultado."],
+]}
 
 out = os.environ.get('ES_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'es.json')
 json.dump(D, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

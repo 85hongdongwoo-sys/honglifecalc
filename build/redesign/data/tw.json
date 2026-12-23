@@ -1440,6 +1440,11 @@
    "全部"
   ],
   "tabs_all": "全部",
+  "abbr": {
+   "gaopu-kao": "高普考",
+   "daoyou-lingdui": "導遊領隊"
+  },
+  "abbr_fmt": "{name}（{ab}）",
   "names": {
    "xueche": "學科能力測驗（學測）",
    "huikao": "國中教育會考",

@@ -439,8 +439,8 @@ D = {
 }
 
 E = {
-    "home_h1_html": "School & examens <b>met de officiële antwoorden</b>",
-    "home_lead": "Rekenhulpen voor je eindcijfer, je CE-cijfer met N-term en de slaag-zakregeling. Centrale examens met de officiële antwoorden zijn in voorbereiding.",
+    "home_h1_html": "School & examens: <b>CE-cijfer en centrale examens (CE)</b>",
+    "home_lead": "Rekenhulpen voor je eindcijfer, je CE-cijfer met N-term en de slaag-zakregeling. Centrale examens (CE) met de officiële antwoorden zijn in voorbereiding.",
     "search_ph": "Examen zoeken: vwo, havo, Nederlands…",
     "rows": [["Centraal examen", "group:outro,vestibular"], ["Direct naar", "links"]],
     "subjects": [],
@@ -451,7 +451,7 @@ E = {
                "servidor": "Andere examens", "policia": "Andere examens", "militar": "Andere examens", "professor": "Andere examens"},
     "tabs": ["Centraal examen", "Alle examens"],
     "tabs_all": "Alle examens",
-    "names": {"centraal-examen-vwo-nederlands": "Centraal examen vwo Nederlands"},
+    "names": {"centraal-examen-vwo-nederlands": "Centraal examen (CE) vwo Nederlands"},
     "orgs": {"centraal-examen-vwo-nederlands": "College voor Toetsen en Examens"},
     "notes": {"centraal-examen-vwo-nederlands": "Centraal examen Nederlands voor het vwo: tekstverklaring met open en meerkeuzevragen. Het correctievoorschrift met de antwoorden en de normering verschijnt op Examenblad.nl."},
     "part_strip_year": True,
@@ -477,7 +477,7 @@ E = {
     "t_years_a": "Jaren met officiële, door ons gecontroleerde antwoorden hebben de knop ▶. De andere staan er als ‘{prep}’ tot we de antwoorden hebben nagekeken.",
     "t_about_ex": "Over het {ex}",
     "t_ncad": "versies: {n}",
-    "t_home_title": "{cat}: examens en eindcijfer | {site}",
+    "t_home_title": "CE-cijfer, eindcijfer en centrale examens (CE) | {site}",
     "t_cad_faq_q": "Hoe kijk ik het {ex} {y} na voor {cad}?",
     "t_cad_faq_a": "Open op deze pagina het onderdeel ‘{cad}’ en tik op ▶. Het antwoordblad bevat al de officiële antwoorden van deze versie{ann}.",
     "t_cad_faq_ann": "; vragen die niet meetellen ({q}) worden als goed gerekend",

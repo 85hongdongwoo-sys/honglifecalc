@@ -232,6 +232,8 @@ D['s'] = S
 
 # ------------------------------------------------------------------ 시험 글자 (매트릭 NSC — 지금은 '준비 중')
 E = copy.deepcopy(B['exam'])
+for k_ in ('abbr', 'full', 'abbr_fmt', 'full_fmt', 'full_round'):  # 인도 시험의 줄임말·정식 이름은 물려받지 않음 (2026-12-23)
+    E.pop(k_, None)
 for k in ('part_sub', 'notes', 'cad_rx', 'cad_lower', 'names', 'orgs'):
     E.pop(k, None)
 E.update({

@@ -1301,8 +1301,8 @@
  "news": [],
  "cards": {},
  "exam": {
-  "home_h1_html": "Sınavlar: <b>cevap anahtarı ve net hesaplama</b>",
-  "home_lead": "ÖSYM ve MEB'in resmî cevap anahtarlarıyla cevaplarınızı optik forma işaretleyin, sonucu hemen görün; YKS'de netiniz de hesaplanır. Not ortalaması ve final notu araçları da burada.",
+  "home_h1_html": "YKS (TYT, AYT) ve LGS: <b>cevap anahtarı ve net hesaplama</b>",
+  "home_lead": "ÖSYM'nin YKS TYT (Temel Yeterlilik Testi) ve AYT (Alan Yeterlilik Testleri), MEB'in LGS (Liselere Geçiş Sistemi) resmî cevap anahtarlarıyla cevaplarınızı optik forma işaretleyin, sonucu hemen görün; YKS'de netiniz de hesaplanır. Not ortalaması ve final notu araçları da burada.",
   "search_ph": "Sınav ara: TYT, AYT, LGS…",
   "rows": [
    [
@@ -1360,6 +1360,12 @@
    "lgs": "LGS",
    "kpss-lisans": "KPSS Lisans"
   },
+  "full": {
+   "yks-tyt": "Temel Yeterlilik Testi",
+   "yks-ayt": "Alan Yeterlilik Testleri",
+   "lgs": "Liselere Geçiş Sistemi",
+   "kpss-lisans": "Kamu Personel Seçme Sınavı"
+  },
   "orgs": {
    "yks-tyt": "ÖSYM",
    "yks-ayt": "ÖSYM",
@@ -1403,7 +1409,7 @@
   "t_years_a": "Resmî cevap anahtarını kaynağıyla karşılaştırdığımız yıllarda ▶ düğmesi vardır. Diğer yıllar karşılaştırma bitene kadar “{prep}” olarak görünür.",
   "t_about_ex": "{ex} hakkında",
   "t_ncad": "{n} test",
-  "t_home_title": "{cat}: YKS ve LGS cevap anahtarı, net hesaplama | {site}",
+  "t_home_title": "YKS TYT, AYT ve LGS cevap anahtarı, net hesaplama | {site}",
   "t_cad_faq_q": "{ex} {y} {cad} nasıl kontrol edilir?",
   "t_cad_faq_a": "Bu sayfada “{cad}” bölümünü açıp ▶ düğmesine dokunun. Optik form bu testin resmî cevap anahtarıyla hazır gelir{ann}.",
   "t_cad_faq_ann": "; iptal edilen sorular ({q}) değerlendirme dışıdır",
@@ -1429,7 +1435,7 @@
   "essay_tab": "Kompozisyon",
   "list_h1": "{exam} <b>cevap anahtarları</b> {y0}–{y1}",
   "list_title": "{exam} çıkmış sorular ve cevap anahtarları {y0}–{y1}",
-  "list_desc": "{exam} ({org}) resmî soru kitapçıkları ve cevap anahtarları: cevaplarınızı optik forma işaretleyin, sonucu hemen görün.",
+  "list_desc": "{exam}: {org} resmî soru kitapçıkları ve cevap anahtarları. Cevaplarınızı optik forma işaretleyin, sonucu hemen görün.",
   "chips_org": "{org} · resmî",
   "chips_q": "{n} soru",
   "chips_opt": "{n} seçenek",

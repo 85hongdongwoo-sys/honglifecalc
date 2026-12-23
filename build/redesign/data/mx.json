@@ -1205,8 +1205,12 @@
    "enarm": "ENARM",
    "exani-ii": "EXANI-II"
   },
-  "home_h1_html": "Exámenes y admisión <b>con resultado al instante</b>",
-  "home_lead": "Calculadoras para entrar a la universidad y exámenes oficiales con clave de respuestas: los exámenes se publican aquí en cuanto confirmamos su clave con la fuente oficial.",
+  "full": {
+   "enarm": "Examen Nacional para Aspirantes a Residencias Médicas",
+   "exani-ii": "Examen Nacional de Ingreso a la Educación Superior"
+  },
+  "home_h1_html": "Exámenes y admisión: <b>UNAM, EXANI-II y ENARM</b>",
+  "home_lead": "Calculadoras para entrar a la universidad (pase reglamentado UNAM, puntaje UdeG, promedio) y exámenes oficiales con clave de respuestas: el EXANI-II (Examen Nacional de Ingreso a la Educación Superior) y el ENARM (Examen Nacional para Aspirantes a Residencias Médicas) se publican aquí en cuanto confirmamos su clave con la fuente oficial.",
   "search_ph": "Buscar: EXANI-II, ENARM, UNAM…",
   "rows": [
    [
@@ -1442,10 +1446,40 @@
   "t_years_a": "Los años con examen oficial y una clave que revisamos contra la fuente oficial tienen el botón ▶. Los demás aparecen como “{prep}” hasta que revisemos la clave oficial.",
   "t_about_ex": "Sobre el {ex}",
   "t_ncad": "clave oficial",
-  "t_home_title": "{cat}: calculadoras de admisión y exámenes con clave | {site}",
+  "t_home_title": "Pase UNAM, EXANI-II y ENARM: calculadoras y exámenes | {site}",
   "t_no_cad_faq": true,
   "t_cad_faq_q": "¿Cómo califico el {ex} {y} de {cad}?",
   "t_cad_faq_a": "En esta página abre la sección “{cad}” y toca ▶. La hoja de respuestas ya trae la clave oficial{ann}.",
   "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como correctas"
+ },
+ "src_sub": {
+  "/mx/calculadora-gasto-gasolina.html": [
+   [
+    "Calculadora de gasto de gasolina – Coste del viaje por persona",
+    "Calculadora de gasto de gasolina – Costo del viaje por persona"
+   ],
+   [
+    "Calcula el coste de combustible",
+    "Calcula el costo de combustible"
+   ],
+   [
+    "Coste del combustible",
+    "Costo del combustible"
+   ]
+  ],
+  "/mx/calculadora-consumo-electrico.html": [
+   [
+    "\"Coste del periodo\"",
+    "\"Costo del periodo\""
+   ],
+   [
+    "\"Coste al año\"",
+    "\"Costo al año\""
+   ],
+   [
+    "\"Coste al día\"",
+    "\"Costo al día\""
+   ]
+  ]
  }
 }

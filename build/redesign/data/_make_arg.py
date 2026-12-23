@@ -589,7 +589,7 @@ D = {
 # ------------------------------------------------------------------ controles
 us = json.load(open(os.path.join(HERE, 'us.json'), encoding='utf-8'))
 br = json.load(open(os.path.join(HERE, 'br.json'), encoding='utf-8'))
-miss = [k for k in us['exam'] if k not in E and k not in ('part_from_label', 'part_first')]
+miss = [k for k in us['exam'] if k not in E and k not in ('part_from_label', 'part_first', 'abbr', 'full', 'abbr_fmt', 'full_fmt', 'names', 'orgs', 'notes')]  # 줄임말·정식 이름·화면 이름은 나라마다 고르는 칸 (2026-12-23)
 assert not miss, ('exam keys missing', miss)
 miss = [k for k in br['s'] if k not in S]
 assert not miss, ('s keys missing', miss)
@@ -613,6 +613,112 @@ ART = '/home/claude/_site/assets/art'
 if os.path.isdir(ART):
     for ic_ in [c['icon'] for c in D['categories']] + [t['icon'] for t in D['topics']]:
         assert os.path.exists(os.path.join(ART, ic_)), ic_
+# ------------------------------------------------------------------ 원래 계산기 쪽의 스페인식 말투·낱말 → 아르헨티나 말 (2026-12-23)
+# 엔진(patch_redesign.py run)이 쪽 목록을 읽기 전에 원본 파일에 적용: 제목·h1·첫 줄·입력 칸·결과 글·질문·카드 이름이 모두 같은 말이 됨
+_ING = 'Ingresá'
+_COMMON = [
+    ('Fórmulas financieras habituales (capitalización mensual). Ajusta los valores a tu caso.', 'Fórmulas financieras habituales (capitalización mensual). Ajustá los valores a tu caso.'),
+    ('"Con esta cuota nunca terminas de pagar"', '"Con esta cuota nunca terminás de pagar"'),
+]
+SRC_SUB = {
+ '/arg/calculadora-alquilar-o-comprar.html': _COMMON + [
+    ('Compara comprar una vivienda con alquilar e invertir la diferencia', 'Compará comprar una vivienda con alquilar e invertir la diferencia'),
+    ('Introduce el precio, la entrada, el tipo de la hipoteca, el alquiler equivalente y los años.', _ING + ' el precio, la entrega, la tasa del crédito hipotecario, el alquiler equivalente y los años.'),
+    ('<span>Entrada (%)</span>', '<span>Entrega (%)</span>'),
+    ('<span>Tipo de interés hipoteca (%)</span>', '<span>Tasa del crédito hipotecario (%)</span>'),
+    ('<span>Revalorización y subida del alquiler (% anual)</span>', '<span>Valorización y aumento del alquiler (% anual)</span>'),
+    ('<span>IBI, comunidad, seguro y mantenimiento (% anual)</span>', '<span>ABL, expensas, seguro y mantenimiento (% anual)</span>'),
+    ('<span>Rentabilidad si alquilas e inviertes (% anual)</span>', '<span>Rentabilidad si alquilás e invertís (% anual)</span>'),
+    ('Quien alquila invierte la entrada y cada mes la diferencia entre el coste de ser propietario y el alquiler. No se incluyen impuestos de compra (ITP/IVA), notaría ni gastos de venta.',
+     'Quien alquila invierte la entrega y cada mes la diferencia entre el costo de ser propietario y el alquiler. No se incluyen impuestos, gastos de escritura ni gastos de venta.'),
+    ('Patrimonio si compras', 'Patrimonio si comprás'),
+    ('"Inversiones si alquilas"', '"Inversiones si alquilás"'),
+ ],
+ '/arg/calculadora-interes-compuesto.html': _COMMON + [
+    ('Calculadora de interés compuesto – Ahorro con aportaciones mensuales', 'Calculadora de interés compuesto – Ahorro con aportes mensuales'),
+    ('Calcula cuánto crecen tus ahorros con interés compuesto y aportaciones mensuales', 'Calculá cuánto crecen tus ahorros con interés compuesto y aportes mensuales'),
+    ('Introduce el capital inicial, la aportación mensual, la tasa anual y los años.', _ING + ' el capital inicial, el aporte mensual, la tasa anual y los años.'),
+    ('<span>Aportación mensual ($)</span>', '<span>Aporte mensual ($)</span>'),
+ ],
+ '/arg/calculadora-meta-de-ahorro.html': _COMMON + [
+    ('Calcula cuánto debes ahorrar cada mes para llegar a tu meta', 'Calculá cuánto tenés que ahorrar cada mes para llegar a tu meta'),
+    ('Introduce tu meta, lo que ya tienes ahorrado, el plazo y la tasa de interés.', _ING + ' tu meta, lo que ya tenés ahorrado, el plazo y la tasa de interés.'),
+    ('El cálculo considera los intereses sobre lo que ya tienes y sobre cada aportación.', 'El cálculo considera los intereses sobre lo que ya tenés y sobre cada aporte.'),
+ ],
+ '/arg/calculadora-fondo-de-emergencia.html': _COMMON + [
+    ('Calcula de cuánto debe ser tu fondo de emergencia (3–6 meses de gastos) y cuánto tardarás en reunirlo.', 'Calculá de cuánto tiene que ser tu fondo de emergencia (3–6 meses de gastos) y cuánto vas a tardar en juntarlo.'),
+    ('Introduce tus gastos mensuales y los meses que quieres cubrir.', _ING + ' tus gastos mensuales y los meses que querés cubrir.'),
+    ('<span>Puedes ahorrar al mes ($)</span>', '<span>Podés ahorrar al mes ($)</span>'),
+    ('Se recomiendan de 3 a 6 meses de gastos, más si eres autónomo. Guárdalo en una cuenta con disponibilidad inmediata.', 'Se recomiendan de 3 a 6 meses de gastos, más si trabajás por tu cuenta. Guardalo en una cuenta con disponibilidad inmediata.'),
+ ],
+ '/arg/calculadora-ahorro-jubilacion.html': _COMMON + [
+    ('Estima el capital que necesitas para complementar tu pensión (regla del 4 %)', 'Estimá el capital que necesitás para complementar tu jubilación (regla del 4 %)'),
+    ('Introduce el complemento anual que quieres, la tasa de retiro, tus ahorros, tu ahorro mensual y la rentabilidad esperada.', _ING + ' el complemento anual que querés, la tasa de retiro, tus ahorros, tu ahorro mensual y la rentabilidad esperada.'),
+    ('<span>Complemento anual a la pensión ($)</span>', '<span>Complemento anual a la jubilación ($)</span>'),
+    ('Calcula solo lo que no cubre la pensión pública.', 'Calculá solo lo que no cubre la jubilación pública.'),
+    ('"Con este ahorro no llegas a la meta"', '"Con este ahorro no llegás a la meta"'),
+ ],
+ '/arg/calculadora-inflacion.html': _COMMON + [
+    ('Calcula cuánto costará algo en el futuro con la inflación', 'Calculá cuánto costará algo en el futuro con la inflación'),
+    ('Introduce un monto, la inflación anual y los años.', _ING + ' un monto, la inflación anual y los años.'),
+ ],
+ '/arg/calculadora-pago-de-deudas.html': _COMMON + [
+    ('Calcula en cuántos meses pagarás tu tarjeta de crédito o préstamo', 'Calculá en cuántos meses pagarás tu tarjeta de crédito o préstamo'),
+    ('Introduce el saldo, la tasa anual y tu pago mensual.', _ING + ' el saldo, la tasa anual y tu pago mensual.'),
+    ('"min": "Paga más de"', '"min": "Pagá más de"'),
+    ('Paga primero la deuda con mayor tasa (método avalancha).', 'Pagá primero la deuda con mayor tasa (método avalancha).'),
+ ],
+ '/arg/calculadora-presupuesto-50-30-20.html': _COMMON + [
+    ('Introduce tu ingreso neto mensual.', _ING + ' tu ingreso neto mensual.'),
+    ('Reparte tu ingreso neto mensual con la regla 50/30/20', 'Repartí tu ingreso neto mensual con la regla 50/30/20'),
+    ('Si tus gastos fijos superan el 50 %, recorta primero el ocio.', 'Si tus gastos fijos superan el 50 %, recortá primero el ocio.'),
+ ],
+ '/arg/calculadora-tabla-amortizacion.html': _COMMON + [
+    ('Calcula el pago mensual de un préstamo o crédito personal', 'Calculá el pago mensual de un préstamo o crédito personal'),
+    ('Introduce el monto del préstamo, la tasa anual y el plazo.', _ING + ' el monto del préstamo, la tasa anual y el plazo.'),
+    ('Con pagos fijos (sistema francés), al principio pagas sobre todo intereses. Compara siempre el CAT o la TAE, que incluyen comisiones.',
+     'Con pagos fijos (sistema francés), al principio pagás sobre todo intereses. Compará siempre el CFT (costo financiero total), que incluye comisiones y otros cargos.'),
+ ],
+ '/arg/calculadora-gasto-gasolina.html': _COMMON + [
+    ('Calculadora de gasto de gasolina – Coste del viaje por persona', 'Calculadora de gasto de nafta – Costo del viaje por persona'),
+    ('Calcula el coste de combustible de un viaje según la distancia, el consumo y el precio del litro, y repártelo entre los pasajeros.',
+     'Calculá el costo de combustible de un viaje según la distancia, el consumo y el precio del litro, y dividilo entre los pasajeros.'),
+    ('Calculadora de gasto de gasolina', 'Calculadora de gasto de nafta'),
+    ('Introduce la distancia, el consumo y el precio del combustible.', _ING + ' la distancia, el consumo y el precio del combustible.'),
+    ('¿Cuánto cuesta la gasolina de mi viaje?', '¿Cuánto cuesta la nafta de mi viaje?'),
+    ('Coste del combustible', 'Costo del combustible'),
+ ],
+ '/arg/dias-festivos-2027.html': [
+    ('Feriados 2027 en Argentina – puentes y fines de semana', 'Feriados 2027 en Argentina – fines de semana largos'),
+    ('Todos los feriados 2027 con fecha y día, cuenta atrás, mejores puentes, fines de semana largos, días laborables por mes y descarga para el calendario.',
+     'Todos los feriados 2027 con fecha y día, cuenta regresiva, fines de semana largos, días laborables por mes y descarga para el calendario.'),
+    ('Días festivos 2027 en Argentina – puentes, fines de semana largos y días laborables', 'Feriados 2027 en Argentina – fines de semana largos y días laborables'),
+    ('Días festivos 2027 en Argentina', 'Feriados 2027 en Argentina'),
+    ('<h1><b>Días festivos</b> 2027</h1>', '<h1><b>Feriados</b> 2027</h1>'),
+    ('Fechas, puentes, fines de semana largos y días laborables – con planificador de vacaciones.', 'Fechas, fines de semana largos y días laborables – con planificador de vacaciones.'),
+    ('<span>Próximo festivo</span>', '<span>Próximo feriado</span>'),
+    ('16 festivos nacionales en 2027', '16 feriados nacionales en 2027'),
+    ('<th>Festivo</th>', '<th>Feriado</th>'),
+    ('<th>Festivos entre semana</th>', '<th>Feriados entre semana</th>'),
+    ('📅 Añadir todo a mi calendario (.ics)', '📅 Agregar todo a mi calendario (.ics)'),
+    ('<h2>Los mejores puentes 2027</h2>', '<h2>Días para pedir y alargar el fin de semana 2027</h2>'),
+    ('<li>Pide ', '<li>Pedí '),
+    ('Puede haber festivos regionales o cambios – consulta el calendario oficial.', 'Puede haber feriados provinciales o cambios – consultá el calendario oficial.'),
+    ('¿Cuántos festivos hay en 2027 en Argentina?', '¿Cuántos feriados hay en 2027 en Argentina?'),
+    ('¿Qué es un puente?', '¿Cómo consigo un fin de semana más largo?'),
+    ('Un día laborable entre un festivo y el fin de semana. Si lo pides libre, consigues un fin de semana largo; aquí están los mejores de 2027.',
+     'Pedí libre un día laborable que quede entre un feriado y el fin de semana: así conseguís un fin de semana largo. Acá están los mejores días de 2027.'),
+    ('solo festivos nacionales, 2027 tiene', 'solo feriados nacionales, 2027 tiene'),
+    ('"planR":"Con {k} días de vacaciones tienes {d} días libres en total:"', '"planR":"Con {k} días de vacaciones tenés {d} días libres en total:"'),
+ ],
+ # 첫 화면 링크 글자 (카드·사이드바 이름의 출처)
+ '/arg/': [('Días festivos 2027 en Argentina', 'Feriados 2027 en Argentina')],
+}
+# 바꾼 뒤 글자도 아르헨티나 말인지 (위 BAD 목록, 주소용 정규식 줄은 빼고)
+_after = json.dumps([b for v in SRC_SUB.values() for a, b in v], ensure_ascii=False)
+_bad = [b for b in BAD if re.search(b, _after) and b not in (r'\bmóvil\b(?! 20)',)]
+assert not _bad, ('src_sub: palabras de otra variante', _bad)
+D['src_sub'] = {u: [list(p) for p in v] for u, v in SRC_SUB.items()}
 out = os.path.join(HERE, 'arg.json')
 json.dump(D, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('wrote', out, len(txt))

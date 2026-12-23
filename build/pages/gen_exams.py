@@ -220,11 +220,19 @@ def build(root, D, ctx, pages, tpl, footer):
     for e in exams:
         slug = e['slug']
         # 화면용 짧은 시험 이름·기관·설명 (데이터 파일 exam.names / exam.orgs / exam.notes — 없으면 시험 파일 그대로)
+        e['_name0'] = e['exam']  # 시험 파일 원래 이름 (회차 제목 줄일 때 부 이름에서 겹치는 낱말 빼기용, 2026-12-23)
         for k_, f_ in (('names', 'exam'), ('orgs', 'org')):
             if (D['exam'].get(k_) or {}).get(slug):
                 e[f_] = D['exam'][k_][slug]
         if (D['exam'].get('notes') or {}).get(slug):
             e['format'] = dict(e.get('format') or {}, notes_local=D['exam']['notes'][slug])
+        # 흔히 검색하는 줄임말(데이터 파일 exam.abbr 또는 시험 파일 "abbr")이 화면 이름에 없으면 붙임 — 제목·h1·첫 줄·사이드바·카드에 다 나옴.
+        # 정식 이름(exam.full 또는 시험 파일 "full_local")은 제목을 길게 하지 않도록 목록 h1·설명과 회차 첫 줄에만 (회차 첫 줄은 exam.full_round=false 면 뺌) (2026-12-23)
+        ab_ = (D['exam'].get('abbr') or {}).get(slug) or e.get('abbr')
+        if ab_ and ab_.lower() not in e['exam'].lower():
+            e['exam'] = L(D, 'abbr_fmt', '{ab} ({name})', ab=ab_, name=e['exam'])
+        fu_ = (D['exam'].get('full') or {}).get(slug) or e.get('full_local')
+        e['_hn'] = (e['exam'] + L(D, 'full_fmt', ' ({full})', full=fu_)) if fu_ and fu_.lower() not in e['exam'].lower() else e['exam']
         status = ready.get(slug)
         e['_status'] = status
         e['_pages'] = []
@@ -266,8 +274,8 @@ def build(root, D, ctx, pages, tpl, footer):
         urls.append(lu)
         y0, y1 = pub_years(e, years)
         nq = sum(qrange(r)[1] - qrange(r)[0] + 1 for _, r in e['_pages'][0]['rounds'][:1]) if e['_pages'] else 0
-        pages[lu] = {'url': lu, 'title': one_year(X(D, 'list_title', exam=e['exam'], y0=y0, y1=y1), y0, y1), 'desc': X(D, 'list_desc', exam=e['exam'], org=e.get('org', '')),
-                     'h1': e['exam'], 'h1_html': esc(e['exam']), 'hp': X(D, 'list_desc', exam=e['exam'], org=e.get('org', '')),
+        pages[lu] = {'url': lu, 'title': one_year(X(D, 'list_title', exam=e['exam'], y0=y0, y1=y1), y0, y1), 'desc': X(D, 'list_desc', exam=e.get('_hn', e['exam']), org=e.get('org', '')),
+                     'h1': e['exam'], 'h1_html': esc(e['exam']), 'hp': X(D, 'list_desc', exam=e.get('_hn', e['exam']), org=e.get('org', '')),
                      'faqs': [q.replace('{org}', e.get('org', '')) for q, a in D['exam']['faq']][:2], 'noindex': False, 'stub': False,
                      'labels': [], 'file': None, 'cat': exam_cat, 'example': False,
                      'label': '%s — %s' % (e['exam'], one_year(R.strip_tags(X(D, 'list_h1', exam='', y0=y0, y1=y1)).strip(), y0, y1)),
@@ -425,6 +433,44 @@ def crumbs(D, items):
     return '<nav class="rd-bc">%s</nav>' % ' › '.join(('<a href="%s">%s</a>' % (esc(u), esc(n))) if u else '<span>%s</span>' % esc(n) for n, u in items)
 
 
+def short_part(D, e, p):
+    """회차 제목용 짧은 부 이름: 부 이름에서 연도와 시험 이름에 이미 있는 낱말을 뺌 ('Encceja Nacional 2024' → 'Nacional', 'XXXI Exame de Ordem Unificado' → 'XXXI')"""
+    part = p['part'] or ''
+    if not part:
+        return ''
+    full = (D['exam'].get('full') or {}).get(e['slug']) or e.get('full_local') or ''
+    toks = set(w.lower() for w in re.findall(r'\w+', ' '.join([e['exam'], e.get('_name0', ''), full])))
+    q = re.sub(r'(?<!\S)%d(?!\S)' % p['year'], ' ', part)
+    q = ' '.join(w for w in q.split() if not (re.sub(r'\W', '', w) and re.sub(r'\W', '', w).lower() in toks))
+    return re.sub(r'^[\s\W]+|[\s\W]+$', '', q) if re.search(r'\w', q) else ''
+
+
+def short_title(D, e, pg, title):
+    """회차 제목이 너무 길면(기본 70자 넘음, exam.title_max) 짧은 틀로: 과목·책 이름 빼기 → 부 이름 줄이기 → 짧은 꼬리말(exam.t_title_s).
+    목표 65자 이하, 안 되면 가장 짧은 것. 짧은 부 이름이 같은 시험의 다른 회차와 겹치면 쓰지 않음 (2026-12-23)"""
+    E = D['exam']
+    if len(title) <= E.get('title_max', 70):
+        return title
+    y, part = pg['year'], pg['part']
+    sp = short_part(D, e, pg)
+    sib = [(q['year'], short_part(D, e, q)) for q in e['_pages'] if q['pid'] != pg['pid']]
+    yls = [YL(D, y, part)]
+    if (y, sp) not in sib and YL(D, y, sp) != yls[0]:
+        yls.insert(0, YL(D, y, sp))  # 겹치는 낱말을 뺀 짧은 부 이름을 먼저
+    tails = E.get('t_title_s', [] if 't_title_0' in E else ['{ex} {y}: gabarito oficial'])  # 기본(포르투갈어)은 틀이 없는 브라질만
+    tails = [tails] if isinstance(tails, str) else tails
+    cands = [L(D, 't_title_0', '{ex} {y}{secs}: corrigir com gabarito oficial', ex=e['exam'], y=yy, secs='') for yy in yls]
+    for t in tails:
+        for yy in yls:
+            s = t
+            for a, b in (('ex', e['exam']), ('y', yy)):
+                s = s.replace('{%s}' % a, b)
+            cands.append(s)
+    cands = [c for c in cands if c and len(c) < len(title)]
+    ok = [c for c in cands if len(c) <= 65]
+    return ok[0] if ok else (min(cands, key=len) if cands else title)
+
+
 def round_page(D, e, pg, data, info, tpl, footer, side):
     E = D['exam']
     cc = D['cc']
@@ -444,6 +490,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         title = L(D, 't_title_1', '{ex} {y} caderno {a}: corrigir com gabarito oficial', ex=ex, y=YL(D, y, part), a=cl[0])
     else:
         title = L(D, 't_title_0', '{ex} {y}{secs}: corrigir com gabarito oficial', ex=ex, y=YL(D, y, part), secs=(' (' + sec_txt + ')') if sec_txt else '')
+    title = short_title(D, e, pg, title)
     desc = L(D, 't_desc', '{ex} {y} — {what}. Gabarito oficial do {org}{cads}; marque no cartão-resposta online e veja os acertos por área na hora.',
              ex=ex, y=YL(D, y, part), what=sec_txt or L(D, 't_nq', '{n} questões', n=qrange(first)[1] - qrange(first)[0] + 1), org=org,
              cads=L(D, 't_desc_cads', ' para os cadernos {c}', c=colors_txt) if colors_txt else '')
@@ -570,7 +617,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
     main = (crumbs(D, [(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, '/%s/%s/%s/' % (cc, XD(D), e['slug'])), (YL(D, y, part), None)])
             + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), X(D, 'round_h1', exam=esc(ex), year=esc(YL(D, y, part))),
                 ('<img class="rd-phimg" src="%s" alt="%s" width="240" height="135">' % (esc(rimg), esc(R.img_alt(D, rimg)))) if rimg else '')
-            + '<p class="rd-lead2">%s</p>' % esc(X(D, 'round_lead', exam=ex, year=YL(D, y, part), org=org))
+            + '<p class="rd-lead2">%s</p>' % esc(X(D, 'round_lead', exam=e.get('_hn', ex) if E.get('full_round', True) else ex, year=YL(D, y, part), org=org))
             + '<div class="rd-xtools">%s</div>' % save_btn(D, pg['url'], '%s %s' % (ex, YL(D, y, part)))
             + tabs
             + ('<nav class="rd-cadnav">%s</nav>' % ''.join('<a href="#%s">%s</a>' % (R.slugify(c) or 'r%d' % i, esc(c)) for i, c in enumerate(cads)) if len(cads) > 1 else '')
@@ -637,11 +684,11 @@ def list_page(D, e, info, tpl, footer, side):
     faq = [(L(D, 't_years_q', 'Quais anos do {ex} estão disponíveis?', ex=ex), L(D, 't_years_a', 'Os anos com prova e gabarito oficiais conferidos têm o botão ▶. Os outros aparecem como “{prep}” até conferirmos o gabarito oficial.', prep=E['prep']))]
     faq += [(q.replace('{org}', org), a.replace('{org}', org)) for q, a in E['faq'][:2]]
     title = one_year(X(D, 'list_title', exam=ex, y0=y0, y1=y1), y0, y1)
-    desc = X(D, 'list_desc', exam=ex, org=org)
+    desc = X(D, 'list_desc', exam=e.get('_hn', ex), org=org)  # 정식 이름까지 (2026-12-23)
     if e.get('_img'):
         D['img_shown'].append((url, e['_img']))  # 그림 사이트맵용 (2026-12-23)
     main = (crumbs(D, [(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, None)])
-            + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), one_year(X(D, 'list_h1', exam=esc(ex), y0=y0, y1=y1), y0, y1),
+            + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), one_year(X(D, 'list_h1', exam=esc(e.get('_hn', ex)), y0=y0, y1=y1), y0, y1),
                 ('<img class="rd-phimg" src="%s" alt="%s" width="240" height="135">' % (esc(e['_img']), esc(R.img_alt(D, e['_img'])))) if e.get('_img') else '')
             + '<div class="chips2">%s</div>' % ''.join('<span>%s</span>' % esc(c) for c in chips)
             + '<div class="rd-xtools">%s</div>' % save_btn(D, url, ex)

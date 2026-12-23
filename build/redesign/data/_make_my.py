@@ -473,7 +473,7 @@ E = {
     'solve_slug': 'semak-jawapan.html', 'essay_slug': 'karangan.html',
     'upcoming': [],
 }
-missing = set(ID['exam']) - set(E)
+missing = set(ID['exam']) - set(E) - {'abbr', 'full', 'abbr_fmt', 'full_fmt', 'names', 'orgs', 'notes'}  # 줄임말·정식 이름·화면 이름은 나라마다 고르는 칸 (2026-12-23)
 assert not missing, missing
 D['exam'] = E
 

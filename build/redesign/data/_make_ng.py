@@ -206,6 +206,8 @@ D['s'] = S
 
 # ------------------------------------------------------------------ 시험 글자 (공개 회차 없음 → '준비 중' 화면 + 풀기·글쓰기 창은 나이지리아 영어로 준비)
 E = copy.deepcopy(B['exam'])
+for k_ in ('abbr', 'full', 'abbr_fmt', 'full_fmt', 'full_round'):  # 인도 시험의 줄임말·정식 이름은 물려받지 않음 (2026-12-23)
+    E.pop(k_, None)
 for k in ('part_sub', 'cad_rx', 'cad_lower', 'notes', 'r_attempt_note', 'part_from_label', 'part_first', 't_no_cad_faq'):
     E.pop(k, None)
 

@@ -409,8 +409,8 @@ D = {
 }
 
 E = {
-    "home_h1_html": "Examens et bac <b>sujets et calculs</b>",
-    "home_lead": "Calculez votre moyenne du bac, la note qu’il vous faut pour une mention ou le rattrapage. Les sujets officiels du bac et du brevet avec correction sont en préparation.",
+    "home_h1_html": "Bac et brevet (DNB) <b>sujets et calculs</b>",
+    "home_lead": "Calculez votre moyenne du bac, la note qu’il vous faut pour une mention ou le rattrapage. Les sujets officiels du bac et du brevet (DNB, diplôme national du brevet) avec correction sont en préparation.",
     "search_ph": "Rechercher : bac, brevet, mention…",
     "rows": [["Bac et brevet", "group:vestibular,outro"], ["Concours", "group:policia,servidor,militar,professor,licenca"], ["Accès direct", "links"]],
     "subjects": [],
@@ -449,7 +449,7 @@ E = {
     "t_years_a": "Les années dont le corrigé officiel a été vérifié ont le bouton ▶. Les autres sont marquées « {prep} » tant que nous n’avons pas vérifié le corrigé.",
     "t_about_ex": "À propos : {ex}",
     "t_ncad": "Sujets : {n}",
-    "t_home_title": "{cat} : moyenne, mention et sujets officiels | {site}",
+    "t_home_title": "Bac et brevet (DNB) : moyenne, mention et sujets officiels | {site}",
     "t_no_cad_faq": True,
     "t_card_only": "Grille de réponses avec corrigé",
     "t_card_only_note": "Le sujet n’est pas publié librement. Cochez les réponses que vous avez données : la correction est immédiate.",

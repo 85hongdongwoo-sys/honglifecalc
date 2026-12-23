@@ -1415,8 +1415,8 @@
   "part_first": true,
   "solve_slug": "solve.html",
   "essay_slug": "write.html",
-  "home_h1_html": "Tests & exams <b>with instant scoring</b>",
-  "home_lead": "Official past exams with answer keys: open the exam, fill in the bubble sheet and see your score right away.",
+  "home_h1_html": "Tests & exams: <b>Regents, STAAR & CBLE</b>",
+  "home_lead": "Official past exams with answer keys — NY Regents (Algebra I, English Language Arts), Texas STAAR (State of Texas Assessments of Academic Readiness) Algebra I and the Customs Broker License Exam (CBLE): open the exam, fill in the bubble sheet and see your score right away.",
   "search_ph": "Search exams: customs broker, Regents…",
   "rows": [
    [
@@ -1662,6 +1662,10 @@
   "upcoming": [],
   "t_and": " and ",
   "t_title_0": "{ex} {y} answer key & practice test: score it online",
+  "t_title_s": [
+   "{ex} {y} answer key & practice test",
+   "{ex} {y} answer key"
+  ],
   "t_title_1": "{ex} {y} ({a}) answer key & practice test",
   "t_title_n": "{ex} {y} answer key: {a} or {b}",
   "t_desc": "{ex} {y} with the official {org} answer key. Take it on an online bubble sheet with the real time limit and see your score by category instantly.",
@@ -1681,7 +1685,10 @@
   "t_years_a": "Sittings with an official exam and an answer key we've checked against the official source have a ▶ button. The others show “{prep}” until we've checked the official key.",
   "t_about_ex": "About the {ex}",
   "t_ncad": "official answer key",
-  "t_home_title": "{cat}: official past exams with answer keys | {site}",
-  "t_no_cad_faq": true
+  "t_home_title": "Regents, STAAR & CBLE past exams with answer keys | {site}",
+  "t_no_cad_faq": true,
+  "abbr": {
+   "ap-english-language": "AP Lang"
+  }
  }
 }

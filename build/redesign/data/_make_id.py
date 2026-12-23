@@ -345,8 +345,8 @@ D['s'] = S
 
 # ------------------------------------------------------------------ 시험 글자
 E = {
-    'home_h1_html': 'Ujian & seleksi <b>dengan kunci jawaban resmi</b>',
-    'home_lead': 'Kami sedang menyiapkan kunci jawaban resmi SKD CPNS dan Sekolah Kedinasan untuk dicocokkan secara online. Sementara itu, hitung nilai rapor SNBP, skor UTBK-SNBT, dan kuota siswa eligible.',
+    'home_h1_html': 'Ujian & seleksi: <b>SKD CPNS, UTBK-SNBT dan SNBP</b>',
+    'home_lead': 'Kami sedang menyiapkan kunci jawaban resmi SKD (Seleksi Kompetensi Dasar) CPNS dan SKD Sekolah Kedinasan untuk dicocokkan secara online. Sementara itu, hitung nilai rapor SNBP, skor UTBK-SNBT, dan kuota siswa eligible.',
     'search_ph': 'Cari ujian: SKD CPNS, kedinasan…',
     'rows': [['Seleksi CPNS', 'group:servidor,policia,militar,professor,licenca'], ['Sekolah kedinasan', 'group:vestibular,outro'], ['Pintasan', 'links']],
     'subjects': [],
@@ -379,7 +379,7 @@ E = {
     't_years_a': 'Tahun yang kunci jawaban resminya sudah kami cocokkan punya tombol ▶. Tahun lain tampil sebagai “{prep}” sampai kunci resminya selesai kami periksa.',
     't_about_ex': 'Tentang {ex}',
     't_ncad': '{n} paket soal',
-    't_home_title': '{cat}: kunci jawaban resmi dan kalkulator nilai | {site}',
+    't_home_title': 'SKD CPNS & UTBK-SNBT: kunci jawaban dan kalkulator nilai | {site}',
     't_cad_faq_q': 'Bagaimana mencocokkan jawaban {ex} {y} {cad}?',
     't_cad_faq_a': 'Buka bagian “{cad}” di halaman ini lalu ketuk ▶. Lembar jawaban sudah berisi kunci resmi untuk paket itu{ann}.',
     't_cad_faq_ann': '; soal yang dianulir ({q}) dihitung benar untuk semua peserta',
@@ -461,7 +461,7 @@ E = {
     'solve_slug': 'cocokkan.html', 'essay_slug': 'esai.html',
     'upcoming': [],
 }
-missing = set(ES['exam']) - set(E)
+missing = set(ES['exam']) - set(E) - {'abbr', 'full', 'abbr_fmt', 'full_fmt', 'names', 'orgs', 'notes'}  # 줄임말·정식 이름·화면 이름은 나라마다 고르는 칸 (2026-12-23)
 assert not missing, missing
 D['exam'] = E
 

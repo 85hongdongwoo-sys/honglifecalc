@@ -294,6 +294,8 @@ exam = {
     "groups": {"vestibular": "升學考試", "outro": "升學考試", "servidor": "國家考試", "policia": "國家考試", "militar": "國家考試",
                "professor": "國家考試", "licenca": "國家考試"},
     "tabs": ["升學考試", "國家考試", "全部"], "tabs_all": "全部",
+    "abbr": {"gaopu-kao": "高普考", "daoyou-lingdui": "導遊領隊"},  # 줄임말 (2026-12-23)
+    "abbr_fmt": "{name}（{ab}）",
     "names": {"xueche": "學科能力測驗（學測）", "huikao": "國中教育會考", "gaopu-kao": "公務人員高考三級・普考",
               "difang-teikao": "地方政府公務人員特考", "jingcha-teikao": "警察人員特考・一般警察特考",
               "daoyou-lingdui": "導遊人員・領隊人員考試", "sifaguan-lushi-1": "司法官・律師考試（第一試）"},

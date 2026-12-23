@@ -1082,8 +1082,8 @@
  "news": [],
  "cards": {},
  "exam": {
-  "home_h1_html": "Provas e vestibular <b>com correção</b>",
-  "home_lead": "Provas oficiais com gabarito: abra a prova, marque no cartão-resposta e veja os acertos na hora. Redações com correção pelas competências.",
+  "home_h1_html": "Provas e vestibular: <b>ENEM, OAB, CNU, Encceja, Revalida e Enamed</b>",
+  "home_lead": "Provas oficiais com gabarito do ENEM (Exame Nacional do Ensino Médio), do Exame da OAB 1ª fase (Exame de Ordem), do CNU (Concurso Nacional Unificado), do Encceja, do Revalida e do Enamed: abra a prova, marque no cartão-resposta e veja os acertos na hora. Redações com correção pelas competências.",
   "search_ph": "Buscar prova: ENEM 2025, Enamed…",
   "rows": [
    [
@@ -1328,6 +1328,17 @@
   "side_upcoming_sm": "· datas oficiais",
   "side_solve": "⭐ Para resolver agora",
   "side_saved": "⭐ Minhas provas salvas",
-  "upcoming": []
+  "upcoming": [],
+  "names": {
+   "oab-1-fase": "Exame da OAB 1ª fase"
+  },
+  "full": {
+   "enem": "Exame Nacional do Ensino Médio",
+   "encceja": "Exame Nacional para Certificação de Competências de Jovens e Adultos",
+   "enamed": "Exame Nacional de Avaliação da Formação Médica",
+   "revalida": "Exame Nacional de Revalidação de Diplomas Médicos",
+   "oab-1-fase": "Exame de Ordem"
+  },
+  "t_home_title": "ENEM, OAB, CNU e Revalida: provas com gabarito para corrigir | {site}"
  }
 }

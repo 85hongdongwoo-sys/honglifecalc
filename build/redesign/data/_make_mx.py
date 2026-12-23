@@ -331,8 +331,9 @@ EXAM = {
     "solve_slug": "resolver.html",
     "essay_slug": "redaccion.html",
     "names": {"enarm": "ENARM", "exani-ii": "EXANI-II"},
-    "home_h1_html": "Exámenes y admisión <b>con resultado al instante</b>",
-    "home_lead": "Calculadoras para entrar a la universidad y exámenes oficiales con clave de respuestas: los exámenes se publican aquí en cuanto confirmamos su clave con la fuente oficial.",
+    "full": {"enarm": "Examen Nacional para Aspirantes a Residencias Médicas", "exani-ii": "Examen Nacional de Ingreso a la Educación Superior"},
+    "home_h1_html": "Exámenes y admisión: <b>UNAM, EXANI-II y ENARM</b>",
+    "home_lead": "Calculadoras para entrar a la universidad (pase reglamentado UNAM, puntaje UdeG, promedio) y exámenes oficiales con clave de respuestas: el EXANI-II (Examen Nacional de Ingreso a la Educación Superior) y el ENARM (Examen Nacional para Aspirantes a Residencias Médicas) se publican aquí en cuanto confirmamos su clave con la fuente oficial.",
     "search_ph": "Buscar: EXANI-II, ENARM, UNAM…",
     "rows": [["Admisión a la universidad", "group:vestibular,outro"], ["Residencias médicas", "group:licenca"], ["Atajos", "links"]],
     "subjects": [],
@@ -497,7 +498,7 @@ EXAM = {
     "t_years_a": "Los años con examen oficial y una clave que revisamos contra la fuente oficial tienen el botón ▶. Los demás aparecen como “{prep}” hasta que revisemos la clave oficial.",
     "t_about_ex": "Sobre el {ex}",
     "t_ncad": "clave oficial",
-    "t_home_title": "{cat}: calculadoras de admisión y exámenes con clave | {site}",
+    "t_home_title": "Pase UNAM, EXANI-II y ENARM: calculadoras y exámenes | {site}",
     "t_no_cad_faq": True,
     "t_cad_faq_q": "¿Cómo califico el {ex} {y} de {cad}?",
     "t_cad_faq_a": "En esta página abre la sección “{cad}” y toca ▶. La hoja de respuestas ya trae la clave oficial{ann}.",
@@ -505,7 +506,7 @@ EXAM = {
 }
 
 # every exam key that the US file has must exist (no Portuguese fallbacks on screen)
-missing = [k for k in us['exam'] if k not in EXAM and k not in ('part_from_label', 'part_first')]
+missing = [k for k in us['exam'] if k not in EXAM and k not in ('part_from_label', 'part_first', 'abbr', 'full', 'abbr_fmt', 'full_fmt', 'names', 'orgs', 'notes')]  # 줄임말·정식 이름·화면 이름은 나라마다 고르는 칸 (2026-12-23)
 assert not missing, missing
 
 D = {
@@ -532,5 +533,12 @@ D = {
 # all string keys of br 's' present
 br = json.load(open(os.path.join(HERE, 'br.json'), encoding='utf-8'))
 assert not [k for k in br['s'] if k not in S], [k for k in br['s'] if k not in S]
+# 원래 쪽에 남은 스페인식 "Coste" → 멕시코 "Costo" (제목·결과 글, 엔진이 쪽 목록 읽기 전에 원본에 적용 — 2026-12-23)
+D["src_sub"] = {
+    "/mx/calculadora-gasto-gasolina.html": [["Calculadora de gasto de gasolina – Coste del viaje por persona", "Calculadora de gasto de gasolina – Costo del viaje por persona"],
+                                            ["Calcula el coste de combustible", "Calcula el costo de combustible"],
+                                            ["Coste del combustible", "Costo del combustible"]],
+    "/mx/calculadora-consumo-electrico.html": [["\"Coste del periodo\"", "\"Costo del periodo\""], ["\"Coste al año\"", "\"Costo al año\""], ["\"Coste al día\"", "\"Costo al día\""]],
+}
 json.dump(D, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('wrote', OUT)
