@@ -30,6 +30,8 @@ for dd, _, fs in os.walk(root):
         s = open(f, encoding='utf-8', errors='ignore').read()
         if 'http-equiv="refresh"' in s.lower() or '<head' not in s:
             continue
+        if 'name="hl-sim-hold"' in s:
+            held += 1; continue   # 두 번째 실행(새 디자인 뒤)에서 이미 보류된 쪽은 그대로
         if u in keep or rel in keep or (u.startswith(('/ko/today/', '/us/today/')) and u not in drop) or u in NEW:
             kept += 1; continue   # 오늘의 계산 새 글은 측정 전이어도 검색에 둔다
         s2 = ROB.sub('', s)

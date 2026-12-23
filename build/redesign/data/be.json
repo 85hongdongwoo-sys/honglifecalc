@@ -1,0 +1,1335 @@
+{
+ "cc": "be",
+ "lang": "fr-BE",
+ "country": "Belgique",
+ "flag": "🇧🇪",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "fr-BE",
+ "_note": "Belgique en français (/be/, html lang fr-BE). Généré par data/_make_be.py",
+ "cat_dir": "categorie",
+ "exam_dir": "examens",
+ "notices_slug": "nouveautes.html",
+ "faq_slug": "questions-frequentes.html",
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "messenger",
+  "linkedin",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Résultat indicatif. Il ne remplace pas un examen ni l’avis d’un médecin, d’une sage-femme ou d’un autre professionnel de santé.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Montants estimés, sans garantie – ce n’est pas un conseil fiscal, juridique ni financier. Les règles et les montants changent : en cas de doute, vérifiez auprès du SPF Finances, du SPF Emploi, de l’ONSS, de votre secrétariat social ou de l’organisme concerné.",
+ "rules": [
+  [
+   "/be/benefits/",
+   "benefits"
+  ],
+  [
+   "/be/examens/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/be/salaire-brut-net.html": "gw",
+  "/be/calcul-preavis-licenciement.html": "gw",
+  "/be/calcul-salaire-minimum.html": "gw",
+  "/be/calcul-heures-supplementaires.html": "gw",
+  "/be/calcul-pecule-vacances.html": "gw",
+  "/be/calcul-tva.html": "tax",
+  "/be/calcul-droits-enregistrement.html": "estate",
+  "/be/calcul-epargne-retraite.html": "save",
+  "/be/calcul-objectif-epargne.html": "save",
+  "/be/epargne-de-precaution.html": "save",
+  "/be/calcul-interets-composes.html": "stock",
+  "/be/calcul-remboursement-dette.html": "money",
+  "/be/budget-50-30-20.html": "money",
+  "/be/calcul-inflation.html": "money",
+  "/be/calcul-cout-carburant.html": "car",
+  "/be/calcul-consommation-electrique.html": "tools",
+  "/be/calcul-nombre-de-jours.html": "tools",
+  "/be/benefits/": "benefits"
+ },
+ "label_names": {
+  "/be/salaire-brut-net.html": "Salaire brut → net 2026",
+  "/be/calcul-preavis-licenciement.html": "Préavis de licenciement",
+  "/be/calcul-salaire-minimum.html": "Salaire minimum (RMMMG) 2026",
+  "/be/calcul-heures-supplementaires.html": "Heures supplémentaires : sursalaire",
+  "/be/calcul-pecule-vacances.html": "Pécule de vacances employé",
+  "/be/calcul-tva.html": "TVA : HTVA ↔ TVAC",
+  "/be/benefits/": "Aides publiques en Belgique",
+  "/be/calcul-droits-enregistrement.html": "Droits d’enregistrement 2026",
+  "/be/calcul-epargne-retraite.html": "Épargne pour la retraite",
+  "/be/calcul-objectif-epargne.html": "Objectif d’épargne",
+  "/be/epargne-de-precaution.html": "Épargne de précaution",
+  "/be/calcul-interets-composes.html": "Intérêts composés",
+  "/be/calcul-remboursement-dette.html": "Rembourser une dette",
+  "/be/budget-50-30-20.html": "Budget 50/30/20",
+  "/be/calcul-inflation.html": "Inflation et pouvoir d’achat",
+  "/be/calcul-cout-carburant.html": "Coût du carburant par trajet",
+  "/be/calcul-consommation-electrique.html": "Consommation d’un appareil électrique",
+  "/be/calcul-nombre-de-jours.html": "Jours entre deux dates"
+ },
+ "folds_default": [
+  [
+   "Travail et salaire",
+   [
+    [
+     "SPF Emploi – délais de préavis",
+     "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-11"
+    ],
+    [
+     "CNT – montants des CCT (salaire minimum)",
+     "https://cnt-nar.be/fr/documents/montants-des-cct"
+    ]
+   ]
+  ],
+  [
+   "Impôts",
+   [
+    [
+     "SPF Finances – taux d’imposition",
+     "https://fin.belgium.be/fr/particuliers/declaration-impot/revenus/taux-imposition"
+    ]
+   ]
+  ],
+  [
+   "Services publics",
+   [
+    [
+     "belgium.be – portail officiel",
+     "https://www.belgium.be"
+    ],
+    [
+     "ONEM – chômage",
+     "https://www.onem.be"
+    ],
+    [
+     "MyPension",
+     "https://www.mypension.be"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "travail-et-salaire",
+   "name": "Travail et salaire",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Salaire brut en net, préavis de licenciement, salaire minimum, heures supplémentaires et pécule de vacances – règles 2026.",
+   "about": "Des calculs pour les salariés en Belgique : passez du brut au net après ONSS et précompte professionnel, estimez votre délai de préavis selon le statut unique, convertissez le salaire minimum (RMMMG) en taux horaire, calculez le sursalaire des heures supplémentaires et le double pécule de vacances d’un employé.",
+   "ex": "brut en net, préavis",
+   "subcats": [
+    [
+     "Brut et net",
+     "brut-net"
+    ],
+    [
+     "Préavis",
+     "preavis"
+    ],
+    [
+     "Salaire minimum",
+     "salaire-minimum"
+    ],
+    [
+     "Heures sup.",
+     "heures-supp"
+    ],
+    [
+     "Pécule",
+     "pecule"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Contrat et préavis",
+     [
+      [
+       "SPF Emploi – délais de préavis",
+       "https://emploi.belgique.be/fr/themes/contrats-de-travail/fin-du-contrat-de-travail/fin-du-contrat-duree-indeterminee-11"
+      ]
+     ]
+    ],
+    [
+     "Temps de travail",
+     [
+      [
+       "SPF Emploi – durée du travail et sursalaire",
+       "https://emploi.belgique.be/fr/themes/reglementation-du-travail/duree-du-travail-et-temps-de-repos/duree-du-travail-et-diminution"
+      ]
+     ]
+    ],
+    [
+     "Salaires et vacances",
+     [
+      [
+       "CNT – montants des CCT (salaire minimum)",
+       "https://cnt-nar.be/fr/documents/montants-des-cct"
+      ],
+      [
+       "Sécurité sociale – vacances annuelles",
+       "https://www.socialsecurity.be/citizen/fr/conges-credit-temps-et-interruption-de-carriere/vacances-annuelles"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "tva-et-impots",
+   "name": "TVA et impôts",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Passer d’un prix HTVA à un prix TVAC et inversement, aux taux belges de 21 %, 12 % et 6 %.",
+   "about": "Des calculs fiscaux fondés sur les règles du SPF Finances : ajoutez la TVA à un prix hors TVA ou retrouvez la TVA comprise dans un prix TVAC, aux taux de 21 %, 12 % et 6 %. Le précompte professionnel sur le salaire se trouve dans « Travail et salaire ».",
+   "ex": "TVA, HTVA",
+   "subcats": [
+    [
+     "TVA",
+     "tva"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Impôts",
+     [
+      [
+       "SPF Finances – taux d’imposition",
+       "https://fin.belgium.be/fr/particuliers/declaration-impot/revenus/taux-imposition"
+      ]
+     ]
+    ],
+    [
+     "TVA réduite",
+     [
+      [
+       "SPF Finances – taux de TVA (chauffage)",
+       "https://fin.belgium.be/fr/particuliers/habitation/construire-renover/renover/modification-taux-tva-installations-combustibles"
+      ],
+      [
+       "Wallonie – TVA réduite pour la rénovation",
+       "https://www.wallonie.be/fr/demarches/beneficier-dun-taux-reduit-de-tva-pour-les-travaux-de-renovation-de-ma-maison"
+      ]
+     ]
+    ],
+    [
+     "Services publics",
+     [
+      [
+       "belgium.be – portail officiel",
+       "https://www.belgium.be"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "aides-et-allocations",
+   "name": "Aides et allocations",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Allocations familiales, congé de maternité, chômage, pension et logement : les aides belges et les sites officiels.",
+   "about": "Un guide des principales aides publiques en Belgique – allocations familiales, congé de maternité, chômage, pension et aides au logement – avec le site officiel de chaque organisme. Vérifiez toujours vos droits auprès de l’organisme concerné.",
+   "ex": "allocations familiales, chômage",
+   "subcats": [
+    [
+     "Aides",
+     "benefits"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Chômage",
+     [
+      [
+       "ONEM – chômage",
+       "https://www.onem.be"
+      ]
+     ]
+    ],
+    [
+     "Santé et maternité",
+     [
+      [
+       "INAMI – soins de santé",
+       "https://www.inami.fgov.be"
+      ]
+     ]
+    ],
+    [
+     "Pension",
+     [
+      [
+       "MyPension",
+       "https://www.mypension.be"
+      ],
+      [
+       "SFP – âge de la pension",
+       "https://www.sfpd.fgov.be/fr/age-de-la-pension/quand"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "logement-et-immobilier",
+   "name": "Logement et immobilier",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Droits d’enregistrement sur l’achat d’un logement en Wallonie, à Bruxelles ou en Flandre.",
+   "about": "Des calculs pour acheter un logement en Belgique : estimez les droits d’enregistrement selon la Région (Wallonie, Bruxelles-Capitale ou Flandre) et votre situation, avant de signer le compromis.",
+   "ex": "droits d’enregistrement",
+   "subcats": [
+    [
+     "Droits d’enregistrement",
+     "enregistrement"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Wallonie",
+     [
+      [
+       "Wallonie – fiscalité immobilière",
+       "https://wallonie.be/fr/vivre-en-wallonie/habitat-et-energie/fiscalite-immobiliere"
+      ]
+     ]
+    ],
+    [
+     "Flandre",
+     [
+      [
+       "Flandre – taux réduit habitation unique (vlaanderen.be)",
+       "https://www.vlaanderen.be/belastingen-en-begroting/vlaamse-belastingen/registratiebelasting/verkooprecht/tarieven-in-het-verkooprecht/verlaagd-tarief-in-het-verkooprecht-voor-de-aankoop-van-de-enige-eigen-woning"
+      ]
+     ]
+    ],
+    [
+     "Services publics",
+     [
+      [
+       "belgium.be – portail officiel",
+       "https://www.belgium.be"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "epargne-et-pension",
+   "name": "Épargne et pension",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Épargne pour la retraite, objectif d’épargne et épargne de précaution.",
+   "about": "Des calculs d’épargne : quel capital pour compléter votre pension légale, combien mettre de côté chaque mois pour atteindre un objectif et quel coussin garder pour les imprévus.",
+   "ex": "épargne-pension, objectif",
+   "subcats": [
+    [
+     "Pension",
+     "retraite"
+    ],
+    [
+     "Objectif",
+     "objectif"
+    ],
+    [
+     "Précaution",
+     "precaution"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pension légale",
+     [
+      [
+       "MyPension",
+       "https://www.mypension.be"
+      ],
+      [
+       "SFP – âge de la pension",
+       "https://www.sfpd.fgov.be/fr/age-de-la-pension/quand"
+      ]
+     ]
+    ],
+    [
+     "Pension minimum",
+     [
+      [
+       "SFP – pension minimum garantie",
+       "https://www.sfpd.fgov.be/fr/montant-de-la-pension/calcul/minimum-garanti-de-pension"
+      ]
+     ]
+    ],
+    [
+     "Épargne-pension",
+     [
+      [
+       "Wikifin – l’épargne-pension",
+       "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/reductions-fiscales/lepargne-pension"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "credit-et-budget",
+   "name": "Crédit et budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Rembourser une dette ou un crédit, répartir son budget en 50/30/20 et mesurer l’effet de l’inflation.",
+   "about": "Des calculs de budget et de crédit : en combien de mois rembourser un crédit renouvelable ou une carte selon le TAEG, comment répartir son salaire net avec la règle 50/30/20 et ce que l’inflation fait aux prix et à votre épargne.",
+   "ex": "dette, budget, inflation",
+   "subcats": [
+    [
+     "Dette",
+     "dette"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Crédit",
+     [
+      [
+       "Wikifin – le TAEG",
+       "https://www.wikifin.be/fr/thematiques/emprunter/credits-la-consommation/taeg"
+      ],
+      [
+       "Wikifin – les sortes de crédits",
+       "https://www.wikifin.be/fr/budget-payer-emprunter-et-assurer/pret-et-credit/les-differentes-sortes-de-prets-ou-credits-0"
+      ]
+     ]
+    ],
+    [
+     "Difficultés",
+     [
+      [
+       "Wikifin – médiation de dettes",
+       "https://www.wikifin.be/fr/budget-payer-emprunter-et-assurer/pret-et-credit/comment-rembourser-un-emprunt-ou-un-credit/que"
+      ],
+      [
+       "BNB – Centrale des crédits aux particuliers",
+       "https://www.nbb.be/en/central-credit-registers/icr/about-icr"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Bureau fédéral du Plan – prévisions d’inflation",
+       "https://www.plan.be/en/data/consumer-price-index-inflation-forecasts"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "independants",
+   "name": "Indépendants",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Des calculs pour les indépendants et les petites entreprises.",
+   "about": "Des calculs pour les indépendants et les petites entreprises. Nos calculs belges pour indépendants sont en préparation – en attendant, voyez la bibliothèque complète.",
+   "ex": "indépendant",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "car",
+   "slug": "auto-et-carburant",
+   "name": "Auto et carburant",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Le coût en carburant d’un trajet et la part de chaque passager.",
+   "about": "Des calculs pour la voiture : le coût en carburant d’un trajet selon la distance, la consommation en litres aux 100 km et le prix du litre, et ce que paie chaque passager si vous partagez les frais.",
+   "ex": "carburant, trajet",
+   "subcats": [
+    [
+     "Carburant",
+     "carburant"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "tools",
+   "slug": "vie-quotidienne",
+   "name": "Vie quotidienne",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Consommation électrique d’un appareil et nombre de jours entre deux dates.",
+   "about": "Des outils pour la vie de tous les jours : le coût d’un appareil électrique par jour, par mois et par an selon sa puissance et le prix du kWh, et le nombre de jours, de semaines et de jours ouvrables entre deux dates.",
+   "ex": "électricité, jours",
+   "subcats": [
+    [
+     "Électricité",
+     "electrique"
+    ],
+    [
+     "Dates",
+     "jours"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "examens",
+   "name": "Examens",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Examen d’entrée en médecine et en dentisterie (Flandre) : questions officielles et corrigé – en préparation.",
+   "about": "Les questions et corrigés officiels des examens d’entrée en Belgique. Chaque épreuve est vérifiée par rapport à la source officielle avant d’être mise en ligne ici.",
+   "ex": "examen d’entrée",
+   "subcats": [],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Examen d’admission",
+     [
+      [
+       "Flandre – examen d’admission (vlaanderen.be)",
+       "https://www.vlaanderen.be/onderwijs-en-vorming/toelatingsexamens/voorbereiden/proefexamen"
+      ]
+     ]
+    ],
+    [
+     "Services publics",
+     [
+      [
+       "belgium.be – portail officiel",
+       "https://www.belgium.be"
+      ]
+     ]
+    ],
+    [
+     "Santé",
+     [
+      [
+       "INAMI – soins de santé",
+       "https://www.inami.fgov.be"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "placements",
+   "name": "Placements",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Intérêts composés sur un capital de départ avec des versements mensuels.",
+   "about": "Des calculs de placement : voyez comment un capital de départ et des versements réguliers grandissent avec les intérêts composés. Les rendements passés ne garantissent pas les rendements futurs.",
+   "ex": "intérêts composés",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Épargne-pension",
+     [
+      [
+       "Wikifin – l’épargne-pension",
+       "https://www.wikifin.be/fr/impots-emploi-et-revenus/declaration-dimpots/reductions-fiscales/lepargne-pension"
+      ]
+     ]
+    ],
+    [
+     "Crédit et TAEG",
+     [
+      [
+       "Wikifin – le TAEG",
+       "https://www.wikifin.be/fr/thematiques/emprunter/credits-la-consommation/taeg"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Bureau fédéral du Plan – prévisions d’inflation",
+       "https://www.plan.be/en/data/consumer-price-index-inflation-forecasts"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "sante-et-bien-etre",
+   "name": "Santé et bien-être",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "IMC, calories, sommeil, course à pied et bien-être.",
+   "about": "Des calculs de santé et de bien-être. Les résultats sont indicatifs et ne remplacent pas l’avis de votre médecin.",
+   "ex": "IMC, calories",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "grossesse-et-enfants",
+   "name": "Grossesse et enfants",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Date d’accouchement, ovulation et calculs pour les enfants.",
+   "about": "Des calculs pour la grossesse et les enfants.",
+   "ex": "accouchement, ovulation",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "maths",
+   "name": "Maths",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Pourcentages, fractions, géométrie, équations et statistiques.",
+   "about": "Des calculs de maths avec chaque étape détaillée.",
+   "ex": "pourcentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "sciences",
+   "name": "Sciences",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physique et chimie : loi d’Ohm, masse volumique, force et plus.",
+   "about": "Des calculs de physique et de chimie avec les formules.",
+   "ex": "loi d’Ohm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "informatique",
+   "name": "Informatique",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Conversion d’octets, mots de passe et outils techniques.",
+   "about": "Des outils techniques : octets, mots de passe, encodage et plus.",
+   "ex": "octets, mot de passe",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "conversions",
+   "name": "Conversions",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Longueurs, poids, températures et tailles à convertir.",
+   "about": "Des convertisseurs d’unités pour tous les jours.",
+   "ex": "km, kg",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "jeux-et-sport",
+   "name": "Jeux et sport",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Statistiques sportives, probabilités et petits jeux dans le navigateur.",
+   "about": "Des calculs de sport et de jeux qui fonctionnent directement dans le navigateur.",
+   "ex": "football, probabilités",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-et-entreprise",
+   "name": "IA et entreprise",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Coût des outils d’intelligence artificielle et calculs pour l’entreprise.",
+   "about": "Des calculs sur le coût des outils d’IA et d’autres chiffres pour l’entreprise.",
+   "ex": "coût de l’IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fin d’année · budget et nouveaux montants 2027",
+   "sd": "Ce que l’on vérifie le plus en ce moment",
+   "items": [
+    "/be/salaire-brut-net.html",
+    "/be/budget-50-30-20.html",
+    "/be/calcul-consommation-electrique.html",
+    "/be/calcul-nombre-de-jours.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Printemps · nouveaux montants au 1er avril",
+   "sd": "Ce que l’on vérifie le plus en ce moment",
+   "items": [
+    "/be/calcul-salaire-minimum.html",
+    "/be/calcul-heures-supplementaires.html",
+    "/be/salaire-brut-net.html",
+    "/be/calcul-tva.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "title": "Pécule de vacances et départs en été",
+   "sd": "Ce que l’on vérifie le plus en ce moment",
+   "items": [
+    "/be/calcul-pecule-vacances.html",
+    "/be/calcul-cout-carburant.html",
+    "/be/calcul-objectif-epargne.html",
+    "/be/calcul-nombre-de-jours.html"
+   ]
+  },
+  {
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "title": "Rentrée · budget et épargne",
+   "sd": "Ce que l’on vérifie le plus en ce moment",
+   "items": [
+    "/be/budget-50-30-20.html",
+    "/be/epargne-de-precaution.html",
+    "/be/calcul-remboursement-dette.html",
+    "/be/calcul-epargne-retraite.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Mon salaire",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/be/salaire-brut-net.html",
+    "/be/calcul-salaire-minimum.html",
+    "/be/calcul-heures-supplementaires.html",
+    "/be/calcul-pecule-vacances.html"
+   ]
+  },
+  {
+   "name": "Quitter son emploi",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/be/calcul-preavis-licenciement.html",
+    "/be/benefits/",
+    "/be/epargne-de-precaution.html"
+   ]
+  },
+  {
+   "name": "Acheter un logement",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/be/calcul-droits-enregistrement.html",
+    "/be/calcul-objectif-epargne.html",
+    "/be/calcul-tva.html"
+   ]
+  },
+  {
+   "name": "Épargner",
+   "icon": "ic-save.svg",
+   "items": [
+    "/be/calcul-epargne-retraite.html",
+    "/be/calcul-interets-composes.html",
+    "/be/calcul-objectif-epargne.html",
+    "/be/epargne-de-precaution.html"
+   ]
+  },
+  {
+   "name": "Budget au quotidien",
+   "icon": "ic-money.svg",
+   "items": [
+    "/be/budget-50-30-20.html",
+    "/be/calcul-remboursement-dette.html",
+    "/be/calcul-inflation.html",
+    "/be/calcul-consommation-electrique.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Comprendre son salaire",
+   "items": [
+    "/be/salaire-brut-net.html",
+    "/be/calcul-heures-supplementaires.html",
+    "/be/calcul-pecule-vacances.html"
+   ]
+  },
+  {
+   "title": "Fin de contrat",
+   "items": [
+    "/be/calcul-preavis-licenciement.html",
+    "/be/benefits/",
+    "/be/epargne-de-precaution.html"
+   ]
+  },
+  {
+   "title": "Salaire minimum",
+   "items": [
+    "/be/calcul-salaire-minimum.html",
+    "/be/salaire-brut-net.html",
+    "/be/budget-50-30-20.html"
+   ]
+  },
+  {
+   "title": "Acheter un logement",
+   "items": [
+    "/be/calcul-objectif-epargne.html",
+    "/be/calcul-droits-enregistrement.html",
+    "/be/calcul-tva.html"
+   ]
+  },
+  {
+   "title": "Préparer sa pension",
+   "items": [
+    "/be/calcul-interets-composes.html",
+    "/be/calcul-epargne-retraite.html",
+    "/be/calcul-inflation.html"
+   ]
+  },
+  {
+   "title": "Sortir des dettes",
+   "items": [
+    "/be/budget-50-30-20.html",
+    "/be/calcul-remboursement-dette.html"
+   ]
+  },
+  {
+   "title": "Dépenses de la maison",
+   "items": [
+    "/be/calcul-consommation-electrique.html",
+    "/be/calcul-cout-carburant.html",
+    "/be/calcul-nombre-de-jours.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Tout",
+  "all_title": "Toutes les catégories",
+  "more": "Plus",
+  "close": "Fermer",
+  "home": "Accueil",
+  "search_ph": "Rechercher un calcul",
+  "search_main_ph": "ex. brut en net, préavis",
+  "search_cat_ph": "Rechercher : {ex}",
+  "search_btn": "Rechercher",
+  "see_subcats": "Sous-catégories",
+  "no_result": "Rien trouvé dans cette catégorie.",
+  "main_h1_html": "<em>Calculs</em> pour la Belgique 2026",
+  "main_lead": "Salaire brut-net, préavis, pécule de vacances, TVA et droits d’enregistrement – gratuit, sans inscription, aussi sur GSM.",
+  "cnt_calcs": "calculateurs",
+  "cnt_exams": "épreuves corrigées",
+  "cnt_year": "nouveaux barèmes dès leur publication",
+  "mo_aria": "Comment ça marche",
+  "mo_steps": [
+   "Étape 1",
+   "Étape 2",
+   "Étape 3"
+  ],
+  "mo_t1": "Saisissez vos chiffres.",
+  "mo_f1a": "Salaire brut mensuel (€)",
+  "mo_f1a_v": 3500,
+  "mo_f1b": "Année",
+  "mo_t2": "Le résultat s’affiche tout de suite.",
+  "mo_f2": "Chaque ligne du calcul est détaillée",
+  "mo_t3": "Enregistrez, comparez, utilisez-le comme une appli.",
+  "mo_f3a": "⤓ Appli de la catégorie",
+  "mo_f3a_v": "Fonctionne hors ligne",
+  "mo_f3b": "☆ Favoris",
+  "mo_f3b_v": "Restent sur cet appareil",
+  "sec_new": "Mis à jour récemment",
+  "sec_new_sd": "Les calculateurs que nous avons revus en dernier",
+  "sec_top": "Les plus utilisés",
+  "sec_top_sd": "Gratuits et sans inscription.",
+  "sec_topic": "Par thème",
+  "sec_topic_sd": "Choisissez ce que vous voulez vérifier",
+  "sec_cat": "Par catégorie",
+  "sec_cat_sd": "Toutes les catégories pour la Belgique",
+  "sec_about": "À propos de Hong Life Calculators",
+  "about": "Des calculateurs fondés sur les règles et montants officiels en Belgique (SPF Emploi, SPF Finances, ONSS, Conseil national du travail, Service fédéral des Pensions et Régions). Le calcul se fait sur votre appareil, sans inscription.",
+  "sec_share": "Enregistrer et partager",
+  "share_lead": "Gardez-le pour le retrouver ou envoyez-le directement à quelqu’un.",
+  "pick_tag": "Nouveau",
+  "pick_btn": "Calculer maintenant →",
+  "use_now": "Utiliser →",
+  "use_now_btn": "Utiliser maintenant",
+  "app_btn": "⤓ Installer l’appli",
+  "fav_btn": "☆ Favori",
+  "fav_on": "★ En favori",
+  "share_btn": "↗ Partager",
+  "copied": "Lien copié",
+  "insta_tip": "Lien copié – collez-le dans Instagram (story ou bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "linkedin": "LinkedIn",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-mail",
+   "sms": "SMS",
+   "fav": "☆ Favoris",
+   "copy": "Copier le lien"
+  },
+  "chips_card": [
+   "Gratuit",
+   "Sans inscription"
+  ],
+  "chip_top": "Populaire",
+  "uses_default": [
+   "Calculer vite sur GSM",
+   "Enregistrer et comparer plus tard"
+  ],
+  "sub_default": "Saisissez vos chiffres et voyez le résultat aussitôt.",
+  "cat_n": "calculateurs",
+  "cat_year": "nouveaux barèmes dès leur publication",
+  "cat_zero": "inscription",
+  "cat_steps": [
+   "Saisir vos chiffres",
+   "Voir le résultat aussitôt",
+   "Installer l’appli de la catégorie et l’utiliser hors ligne"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Exemples",
+  "tab_all": "Tout",
+  "tab_calc": "Calculateurs",
+  "tab_ex": "Exemples et guides",
+  "sort_top": "Les plus utilisés",
+  "sort_new": "Les plus récents",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Mes calculateurs favoris",
+  "saved_empty": "Touchez ☆ Favori sur un calculateur : il apparaîtra ici.",
+  "saved_note": "Uniquement sur cet appareil.",
+  "other_cats": "Autres catégories",
+  "about_cat": "À propos de cette catégorie",
+  "en_more": "{n} autres calculateurs de cette catégorie en anglais →",
+  "en_only": "Pas encore de calculateur en français dans cette catégorie. Voici les versions en anglais :",
+  "crumb_cat": "Catégorie",
+  "meta_cat": "Catégorie",
+  "meta_where": "Où l’utiliser",
+  "meta_where_v": "Web · Android · iPhone · PC",
+  "meta_price": "Prix",
+  "meta_price_v": "gratuit · sans inscription",
+  "chip_updated": "Mis à jour en {y}",
+  "chip_offline": "Fonctionne hors ligne",
+  "how_h": "Mode d’emploi · 3 étapes",
+  "step_lbl": "ÉTAPE {n}",
+  "step1": "Saisir : {fields}",
+  "step1_default": "Saisir vos chiffres",
+  "step2": "Voir le résultat aussitôt, ligne par ligne",
+  "step3": "Mettre en favori ou partager",
+  "flow_now": "(ici)",
+  "flow_h": "Étapes suivantes",
+  "inst_h": "Installer comme une appli",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Ordinateur"
+  ],
+  "inst_android": [
+   "Touchez ⤓ Installer l’appli (ou, dans Chrome, menu ⋮ → Installer l’application)",
+   "Confirmez « Installer »",
+   "L’icône « {cat} » apparaît sur l’écran d’accueil"
+  ],
+  "inst_iphone": [
+   "Ouvrez cette page dans Safari",
+   "Touchez Partager (□↑)",
+   "Choisissez « Sur l’écran d’accueil »"
+  ],
+  "inst_pc": [
+   "Dans Chrome ou Edge, cliquez sur l’icône d’installation dans la barre d’adresse",
+   "Ou menu → Installer l’application",
+   "Ouvrez-la ensuite depuis le menu Démarrer ou le Dock"
+  ],
+  "app_note": "L’appli regroupe les calculateurs « {cat} » et s’ouvre même sans Internet après la première visite.",
+  "similar_h": "Calculateurs proches",
+  "vis": [
+   "En ce moment",
+   "Aujourd’hui",
+   "Hier"
+  ],
+  "pop_tab": "Populaires",
+  "new_tab": "Nouveaux",
+  "news_tabs": {
+   "news": "Actus",
+   "dates": "Dates",
+   "notices": "Nouveautés"
+  },
+  "g12_notice": "Nouveautés",
+  "g12_notice_s": "Mises à jour",
+  "g12_faq": "Questions",
+  "g12_faq_s": "Réponses",
+  "g12_req": "Proposer un calcul",
+  "g12_req_s": "Suggestion",
+  "see_all": "Tout voir →",
+  "en_lbl": "en anglais",
+  "page_n": "Page {n}",
+  "notices_h1": "Nouveautés et mises à jour",
+  "notices_lead": "Les pages que nous avons revues en dernier, avec la date de mise à jour.",
+  "faq_h1": "Questions fréquentes",
+  "faq_lead": "Des réponses courtes sur le fonctionnement des calculateurs.",
+  "faq": [
+   [
+    "Les calculateurs sont-ils gratuits ?",
+    "Oui. Tous les calculateurs sont gratuits et utilisables sans inscription."
+   ],
+   [
+    "Mes données sont-elles envoyées quelque part ?",
+    "Non. Le calcul se fait directement dans votre navigateur."
+   ],
+   [
+    "D’où viennent les règles et les montants ?",
+    "Des sources officielles citées sur chaque page – par exemple le SPF Emploi pour le préavis et les heures supplémentaires, l’ONSS pour le pécule de vacances, le Conseil national du travail pour le salaire minimum, le SPF Finances pour la TVA et les Régions pour les droits d’enregistrement."
+   ],
+   [
+    "Le résultat remplace-t-il un conseil ?",
+    "Non. Les montants sont des estimations indicatives, pas un conseil fiscal, juridique ni financier. En cas de doute, vérifiez auprès de votre secrétariat social, de votre employeur ou de l’organisme concerné."
+   ],
+   [
+    "Comment garder un calculateur ?",
+    "Touchez ☆ Favori. Il apparaîtra dans « Mes calculateurs favoris » sur cet appareil."
+   ],
+   [
+    "J’ai trouvé une erreur. Comment la signaler ?",
+    "Par la page « Signaler une erreur » en bas de page. Nous corrigeons dès que possible."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Regarde ce calculateur :",
+  "step_sep": ", ",
+  "cat_n_forms": [
+   "calculateur",
+   "calculateurs"
+  ],
+  "cnt_calcs_forms": [
+   "calculateur",
+   "calculateurs"
+  ]
+ },
+ "exam": {
+  "home_h1_html": "Examens <b>questions officielles et corrigés</b>",
+  "home_lead": "Les questions et corrigés officiels des examens d’entrée en Belgique. Nous vérifions chaque épreuve par rapport à la source officielle : les épreuves marquées « en préparation » seront mises en ligne dès qu’elles auront été vérifiées.",
+  "search_ph": "Rechercher : examen d’entrée, médecine…",
+  "rows": [
+   [
+    "Examens d’entrée",
+    "group:vestibular,outro"
+   ]
+  ],
+  "subjects": [],
+  "links": [],
+  "groups": {
+   "vestibular": "Examens d’entrée",
+   "outro": "Examens d’entrée",
+   "licenca": "Autres examens",
+   "servidor": "Autres examens",
+   "policia": "Autres examens",
+   "militar": "Autres examens",
+   "professor": "Autres examens"
+  },
+  "tabs": [
+   "Examens d’entrée",
+   "Tout"
+  ],
+  "tabs_all": "Tout",
+  "map_video_q": "{exam} {year} question {q}",
+  "t_and": " et ",
+  "t_title_n": "{ex} {y} : corrigé des sujets {a} et {b}",
+  "t_title_1": "{ex} {y} sujet {a} : corrigé et correction",
+  "t_title_0": "{ex} {y}{secs} : corrigé et correction",
+  "t_desc": "{ex} {y} – {what}. Corrigé officiel{cads} : cochez vos réponses en ligne et voyez tout de suite vos bonnes réponses.",
+  "t_desc_cads": " pour les sujets {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " : corrigé et correction",
+  "t_nopt": "{n} réponses possibles ({a}–{b})",
+  "t_secs": "{s} : questions {a} à {b}",
+  "t_faq_score_q": "{ex} : comment la note est-elle calculée ?",
+  "t_faq_tri_q": "{ex} {y} : combien de bonnes réponses faut-il ?",
+  "t_faq_tri_a": "Cela dépend du barème : {tri}",
+  "t_years_q": "{ex} : quelles années sont disponibles ?",
+  "t_years_a": "Les années dont le corrigé officiel a été vérifié ont le bouton ▶. Les autres sont marquées « {prep} » tant que nous n’avons pas vérifié le corrigé.",
+  "t_about_ex": "À propos : {ex}",
+  "t_ncad": "Sujets : {n}",
+  "t_home_title": "{cat} : questions officielles et corrigés | {site}",
+  "t_no_cad_faq": true,
+  "t_card_only": "Grille de réponses avec corrigé",
+  "t_card_only_note": "Le sujet n’est pas publié librement. Cochez les réponses que vous avez données : la correction est immédiate.",
+  "k_nof": "{n} parmi {o}",
+  "ban_new": "Nouveau : {exam} {year} à corriger",
+  "ban_sub": "Sujets : {n} · corrigé officiel · correction immédiate",
+  "solve_h": "Épreuves à corriger",
+  "solve_sd": "Choisissez par type ou par épreuve",
+  "latest_h": "Publiés récemment",
+  "most_h": "Les plus corrigés",
+  "most_empty": "Dès que des corrections auront été faites, les épreuves les plus utilisées apparaîtront ici.",
+  "about_h": "À propos de cette rubrique",
+  "about": "Nous rassemblons les questions et corrigés officiels des examens d’entrée et les vérifions avant de les mettre en ligne. Quand une épreuve est prête, vous pouvez la faire en ligne avec le vrai temps imparti, sans inscription, et la corriger avec le corrigé officiel. Seul l’organisateur de l’examen délivre le résultat officiel.",
+  "prep": "en préparation",
+  "resolve": "▶ Corriger",
+  "write": "✎ Rédiger",
+  "year_col": "Année",
+  "files_col": "Sujets et correction",
+  "tab_all": "Tout",
+  "essay_tab": "Rédaction",
+  "list_h1": "{exam} <b>sujets corrigés</b> {y0}–{y1}",
+  "list_title": "{exam} : sujets et corrigés {y0}–{y1}",
+  "list_desc": "Questions officielles – {exam} ({org}) : cochez vos réponses et voyez tout de suite vos bonnes réponses.",
+  "chips_org": "{org} · officiel",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} réponses possibles",
+  "chips_days": "{n} parties",
+  "chips_essay": "Rédaction",
+  "saved_h": "⭐ Mes épreuves favorites",
+  "saved_empty": "Touchez ☆ sur une épreuve pour la retrouver ici. Uniquement sur cet appareil.",
+  "save": "☆ Garder l’épreuve",
+  "saved": "★ Gardée",
+  "round_title": "{exam} {year} : sujets officiels et corrigé",
+  "round_desc": "Questions officielles et corrigé – {exam} {year} ({org}). Cochez vos réponses et voyez tout de suite vos bonnes réponses.",
+  "round_h1": "{exam} {year} <b>corrigé par sujet</b>",
+  "round_lead": "Questions officielles – {exam} {year} ({org}). Choisissez votre partie ; ▶ Corriger ouvre une nouvelle fenêtre avec la grille de réponses et la correction immédiate.",
+  "applied": "Épreuve du {d}",
+  "pick_part": "Choisissez votre sujet. ▶ Corriger ouvre la grille de réponses ; une fois tout coché, la correction s’affiche.",
+  "file_prova": "Sujet",
+  "file_gab": "Corrigé officiel",
+  "file_essay": "Rédaction – sujet et documents dans le sujet officiel",
+  "official": "fichier officiel",
+  "whole": "▶ {part} en entier · {n} questions{t}",
+  "map_h": "Les réponses d’un coup d’œil",
+  "map_hint": "Touchez un numéro pour voir la réponse",
+  "map_info": "Touchez un numéro pour voir la réponse officielle et chercher une explication.",
+  "annulled": "toutes acceptées",
+  "open_item": "hors barème",
+  "gab": "Rép.",
+  "vote_h": "Comment avez-vous trouvé l’épreuve ?",
+  "vote_note": "Votre avis reste sur cet appareil.",
+  "votes": [
+   "Très difficile",
+   "Difficile",
+   "Moyenne",
+   "Facile",
+   "Très facile"
+  ],
+  "how_h": "Déroulement – {exam} {year}",
+  "how_resolver_h": "Comment fonctionne « Corriger »",
+  "how_resolver": "Touchez ▶ Corriger à côté de votre sujet. Une fenêtre s’ouvre avec la grille de réponses et un chronomètre. Cochez vos réponses, puis touchez « Terminer » : vous voyez tout de suite combien de réponses sont justes.",
+  "tri_h": "Pourquoi la note ne dépend pas que des bonnes réponses",
+  "tri": "Quand une épreuve est notée selon un barème pondéré, la difficulté de chaque question compte aussi. Nous affichons donc le nombre de bonnes réponses.",
+  "faq": [
+   [
+    "D’où vient le corrigé ?",
+    "Du corrigé officiel publié par l’organisateur ({org}). Les questions neutralisées sont comptées comme justes."
+   ],
+   [
+    "Puis-je corriger seulement une partie ?",
+    "Oui. Vous pouvez toucher « Terminer » à tout moment ; les questions non cochées comptent comme vides."
+   ],
+   [
+    "Mon épreuve est différente. Est-ce que ça marche quand même ?",
+    "Choisissez votre épreuve dans la liste : chaque épreuve a son propre corrigé."
+   ],
+   [
+    "Le résultat me dit-il si j’ai réussi ?",
+    "Non. Vous voyez le nombre de bonnes réponses. Seul l’organisateur de l’examen délivre le résultat officiel."
+   ]
+  ],
+  "other_years": "{exam} – autres sessions",
+  "see_also": "Voir aussi",
+  "src": "Source : {org} – sujets et corrigés officiels ({lic}).",
+  "lang_choice": "Langue vivante",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Reprendre",
+  "r_side": "⧉ Côte à côte",
+  "r_newtab": "Ouvrir le sujet dans un nouvel onglet",
+  "r_close": "✕ Fermer",
+  "r_finish": "Terminer",
+  "r_card": "Grille de réponses",
+  "r_card_hint": "Cochez vos réponses. Touchez à nouveau pour effacer.",
+  "r_done": "Tout est coché !",
+  "r_done_s": "Corrigez maintenant ou relisez encore une fois.",
+  "r_done_go": "Corriger maintenant",
+  "r_done_no": "Relire",
+  "r_tools": {
+   "view": "Voir",
+   "tx": "T Texte",
+   "pen": "✎ Stylo",
+   "pen2": "Stylo rouge",
+   "ul": "Souligner",
+   "hl": "Surligneur",
+   "er": "Gomme",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Effacer"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "Le sujet s’ouvre depuis le site officiel. S’il ne s’affiche pas ici, utilisez « Ouvrir le sujet dans un nouvel onglet » ou « Côte à côte ». Le stylo et le surligneur dessinent sur une couche de notes par-dessus.",
+  "r_nopdf": "Le sujet de cette épreuve n’est pas publié librement. Cochez à droite les réponses que vous avez données : la correction utilise le corrigé officiel.",
+  "r_res_h": "Résultat",
+  "r_ok": "Justes",
+  "r_wrong": "Fausses",
+  "r_blank": "Vides",
+  "r_by_area": "Par partie",
+  "r_wrong_list": "Fausses ou vides",
+  "r_redo": "Refaire seulement les erreurs",
+  "r_again": "Recommencer",
+  "r_video": "▶ Chercher une vidéo d’explication",
+  "r_video_q": "{exam} {year} question {q}",
+  "r_sisu": "Calculer ma moyenne",
+  "r_hist_h": "Historique",
+  "r_hist_empty": "Vos corrections apparaîtront ici.",
+  "r_autosave_h": "Enregistré automatiquement",
+  "r_autosave": [
+   "Vos réponses et le temps restant sont gardés : la prochaine fois, « Reprendre » s’affiche.",
+   "Le stylo et le surligneur sont gardés pour chaque épreuve.",
+   "Chaque correction rejoint l’historique, avec « Refaire seulement les erreurs »."
+  ],
+  "r_continue": "Vous avez une correction en cours. La reprendre ?",
+  "r_continue_yes": "Reprendre",
+  "r_continue_no": "Recommencer",
+  "r_other_years": "Même épreuve, autres sessions",
+  "r_timeup": "Le temps est écoulé. L’épreuve a été corrigée.",
+  "r_annulled_note": "Les questions neutralisées sont comptées comme justes.",
+  "e_title": "{exam} {year} · Rédaction",
+  "e_start": "Commencer",
+  "e_theme": "Sujet",
+  "e_theme_note": "Le sujet et les documents figurent dans le sujet officiel. Ouvrez-le pour lire la consigne.",
+  "e_open_pdf": "Ouvrir le sujet officiel",
+  "e_open_rubric": "Critères d’évaluation officiels",
+  "e_sheet": "Copie",
+  "e_lines": "{n} lignes",
+  "e_modes": [
+   "Lignes",
+   "✎ Stylo",
+   "⌨ Clavier"
+  ],
+  "e_ph": "Rédigez ici comme sur la copie officielle…",
+  "e_count": "{l} lignes · {w} mots",
+  "e_limit": "{lim}",
+  "e_send": "Rendre et évaluer",
+  "e_self_h": "Auto-évaluation selon les critères officiels",
+  "e_self_note": "Pour chaque critère, choisissez le niveau atteint par votre copie au regard des critères officiels.",
+  "e_total": "Note estimée",
+  "e_tips_h": "Avant de rendre",
+  "e_video": "▶ Vidéos sur la rédaction",
+  "e_video_q": "{exam} {year} rédaction",
+  "e_clear": "Effacer la copie",
+  "e_saved": "Brouillon enregistré sur cet appareil",
+  "side_upcoming": "📅 Prochaines épreuves",
+  "side_upcoming_sm": "· dates officielles",
+  "side_solve": "⭐ À corriger maintenant",
+  "side_saved": "⭐ Mes épreuves favorites",
+  "solve_slug": "corriger.html",
+  "essay_slug": "redaction.html",
+  "result_link": "",
+  "upcoming": [],
+  "names": {
+   "toelatingsexamen-arts-tandarts": "Examen d’entrée médecine et dentisterie (Flandre)"
+  },
+  "orgs": {
+   "toelatingsexamen-arts-tandarts": "Communauté flamande · AHOVOKS"
+  },
+  "r_dec": ",",
+  "r_score": "Points",
+  "r_whole": "Épreuve complète",
+  "r_attempt_note": "Seules les {n} premières questions répondues sont comptées.",
+  "t_file_label_only": true
+ }
+}

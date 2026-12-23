@@ -79,7 +79,9 @@
       line: 'https://social-plugins.line.me/lineit/share?url=' + enc(u),  /* 일본 (jp 2026-12-23) */
       hatena: 'https://b.hatena.ne.jp/entry/panel/?url=' + enc(u),
       weibo: 'https://service.weibo.com/share/share.php?url=' + enc(u) + '&title=' + enc(txt),  /* 중국 (zh 2026-12-23) */
-      qq: 'https://connect.qq.com/widget/shareqq/index.html?url=' + enc(u) + '&title=' + enc(t) + '&summary=' + enc(pre)
+      qq: 'https://connect.qq.com/widget/shareqq/index.html?url=' + enc(u) + '&title=' + enc(t) + '&summary=' + enc(pre),
+      vk: 'https://vk.com/share.php?url=' + enc(u) + '&title=' + enc(t),  /* 러시아 (ru 2026-12-23) */
+      ok: 'https://connect.ok.ru/offer?url=' + enc(u) + '&title=' + enc(t)
     };
     if (map[k]) { w.open(map[k], '_blank', 'noopener'); return; }
     /* 문자(SMS)·이메일 — 미국 등 (2026-12-23) */

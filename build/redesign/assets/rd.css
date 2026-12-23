@@ -393,3 +393,6 @@ html body.rd #rd-calc,html body.rd #rd-inst,html body.rd #rd-list{scroll-margin-
 .rd-wxb p{margin:0 0 12px;font-size:13px;line-height:1.55;color:#3f3f63}
 .rd-wxx{position:absolute;top:8px;right:10px;border:0;background:none;font-size:16px;color:#6b6b8f;cursor:pointer}
 .rd-wxc{border:1px solid #c7d2fe;background:#eef2ff;color:#3730a3;border-radius:10px;padding:6px 14px;font-size:13px;cursor:pointer}
+/* 휴대폰 분야 검색 칸 안내 글이 칸 끝에서 잘리던 것 → 작은 글씨 + 말줄임 (입력 글씨는 16px 그대로, 최종 검토 6) */
+.rd-srow input,.xsearch input{text-overflow:ellipsis}
+@media(max-width:600px){.rd-srow input::placeholder,.xsearch input::placeholder{font-size:13px}}

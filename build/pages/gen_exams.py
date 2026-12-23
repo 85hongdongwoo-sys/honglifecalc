@@ -728,7 +728,8 @@ def exam_home(D, ctx, pages, info, tpl, footer, side):
     title = L(D, 't_home_title', '{cat}: provas anteriores com gabarito para corrigir | {site}', cat=c['name'], site=D['site_name'])
     ld = [R.crumb_ld([(T(D, 'home'), D['home']), (c['name'], url)]),
           {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': c['name'], 'url': R.SITE + url, 'inLanguage': D['lang'], 'description': E['home_lead']}]
-    head = R.new_head(D, tpl, title, E['home_lead'], url, ld, manifest=R.manifest_path(D, c['id']))
+    # 공개 회차도 점수 계산기도 없는 시험 첫 화면('준비 중' 줄만)은 얇은 쪽 → 검색 제외 (사이트맵에도 build() 규칙대로 안 들어감, 최종 검토 6)
+    head = R.new_head(D, tpl, title, E['home_lead'], url, ld, noindex=not (pub or calcs), manifest=R.manifest_path(D, c['id']))
     return R.page(D, head, main, side, c['id'], footer)
 
 

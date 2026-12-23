@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.75" y1="0.07" x2="0.25" y2="0.93"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#dbeafe"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="28" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="33" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="37" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="636" cy="372" rx="180" ry="110" fill="#dbeafe" opacity="0.46"/>
+<ellipse cx="457" cy="-47" rx="166" ry="139" fill="#e0e7ff" opacity="0.54"/>
+<ellipse cx="768" cy="17" rx="207" ry="176" fill="#c7d2fe" opacity="0.63"/>
+<circle cx="337" cy="101" r="4.8" fill="#a5b4fc" opacity=".85"/>
+<path d="M328.6 41.4Q331.7 49.6 339.9 52.7Q331.7 55.9 328.6 64.1Q325.4 55.9 317.2 52.7Q325.4 49.6 328.6 41.4z" fill="#ffffff"/>
+<path d="M431.1 44.3Q434.4 52.7 442.8 55.9Q434.4 59.2 431.1 67.6Q427.9 59.2 419.5 55.9Q427.9 52.7 431.1 44.3z" fill="#f7d77e"/>
+<path d="M360.7 335.9Q363.8 343.8 371.6 346.9Q363.8 349.9 360.7 357.8Q357.7 349.9 349.8 346.9Q357.7 343.8 360.7 335.9z" fill="#a5b4fc"/>
+<circle cx="73" cy="352" r="3.2" fill="#ffffff" opacity=".85"/>
+<path d="M644.3 168.6Q646.3 173.7 651.4 175.7Q646.3 177.7 644.3 182.8Q642.3 177.7 637.2 175.7Q642.3 173.7 644.3 168.6z" fill="#ffffff"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="320" cy="392" rx="160" ry="28.8" fill="#312e81" opacity="0.16"/>
+<g transform="translate(290 392) rotate(0) scale(1.0)"><rect x="-8" y="-140" width="16" height="140" fill="#3730a3"/><rect x="-55" y="-10" width="110" height="18" rx="9" fill="#312e81"/><path d="M-105 -140L105 -140" stroke="#4f46e5" stroke-width="12" stroke-linecap="round"/><path d="M-105 -140L-147 -70M-105 -140L-63 -70" stroke="#a5b4fc" stroke-width="3"/><path d="M-155 -70h100a50 24 0 0 1 -100 0z" fill="#8b5cf6"/><path d="M105 -140L63 -70M105 -140L147 -70" stroke="#a5b4fc" stroke-width="3"/><path d="M55 -70h100a50 24 0 0 1 -100 0z" fill="#8b5cf6"/><circle cy="-140" r="13" fill="#f2c14e"/></g>
+<g transform="translate(220 200) rotate(0) scale(1.0)"><path d="M0 23C-36 -1 -23 -27 0 -10C23 -27 36 -1 0 23z" fill="#f4a6c6"/><ellipse cx="-12" cy="-9" rx="4" ry="6" fill="#fff" opacity=".5" transform="rotate(-30 -12 -9)"/></g>
+<g transform="translate(360 210) rotate(0) scale(1.0)"><circle r="20" fill="#d9a531" cy="2.4"/><circle r="20" fill="#f2c14e"/><circle r="13.6" fill="none" stroke="#d9a531" stroke-width="2.0"/><path d="M0.0 -7.2Q2.0 -2.0 7.2 0.0Q2.0 2.0 0.0 7.2Q-2.0 2.0 -7.2 0.0Q-2.0 -2.0 0.0 -7.2z" fill="#d9a531"/><path d="M-12.4 -7.0a14.4 14.4 0 0 1 9.0 -6.6" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(580 300) rotate(6) scale(1)"><path d="M-55.0 -60.0a10 10 0 0 1 10 -10h70l30 30v110a10 10 0 0 1 -10 10h-90a10 10 0 0 1 -10 -10z" fill="#fbfaff"/><path d="M25.0 -70.0v24a6 6 0 0 0 6 6h24z" fill="#c7d2fe"/><rect x="-35.0" y="-24" width="81" height="9" rx="4.5" fill="#7c3aed"/><rect x="-35.0" y="-6" width="81" height="9" rx="4.5" fill="#7c3aed"/><rect x="-35.0" y="11" width="68" height="9" rx="4.5" fill="#7c3aed"/><rect x="-35.0" y="28" width="81" height="9" rx="4.5" fill="#7c3aed"/></g>
+</g></g></svg>

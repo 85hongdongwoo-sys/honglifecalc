@@ -19,6 +19,17 @@ from rdlib import esc, T  # noqa
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
 
 
+def plural_n(D, key, n):
+    """'13 калькуляторов' / '3 калькулятора': 데이터 파일 s.<key>_forms = [1, 2~4, 5~] 이 있으면 슬라브어식 복수형, 없으면 그대로 (ru 2026-12-23)"""
+    f = D['s'].get(key + '_forms')
+    if not f:
+        return T(D, key)
+    if len(f) == 2:  # [1개, 그 밖] — 프랑스어 '1 calculateur' / '5 calculateurs' (be 최종 검토 6)
+        return f[0] if n == 1 else f[1]
+    m10, m100 = n % 10, n % 100
+    return f[0] if m10 == 1 and m100 != 11 else f[1] if 2 <= m10 <= 4 and not 12 <= m100 <= 14 else f[2]
+
+
 def copy_assets():
     src = os.path.join(HERE, 'assets')
     dst = os.path.join(root, 'assets', 'rd')
@@ -153,6 +164,9 @@ def decorate(D, p, ctx, pages):
     m = re.search(r'<div class="brand(?:bar)?"><div class="in">.*?</div></div>\s*', h, re.S)
     if not m:
         return False
+    lf = (D.get('lang_fix') or {}).get(p['url'])  # 본문은 그 나라 말인데 원래 페이지 언어 표시가 틀린 쪽 (데이터 파일 "lang_fix", dk 최종 검토 6)
+    if lf:
+        h = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % lf, h, count=1)
     # head
     h = re.sub(r'<link rel="manifest" href="[^"]*">', '<link rel="manifest" href="%s">' % R.manifest_path(D, p['cat']), h, count=1)
     if 'rel="manifest"' not in h:
@@ -213,6 +227,8 @@ def decorate(D, p, ctx, pages):
     content += legal + similar(D, p, ctx) + R.share_block(D)
     side = R.sidebar(D, ctx, p['cat'])
     out = pre + R.header(D, p['cat']) + '\n<div class="rd-page"><div class="rd-main" id="rd-main">' + content + '</div>' + side + '</div>\n' + tail
+    for a_, b_ in (D.get('page_sub') or {}).get(p['url'], []):  # 그 쪽에만 남은 영어 틀 글자 → 나라 말 (데이터 파일 "page_sub", dk 전기 요금 쪽, 최종 검토 6)
+        out = out.replace(a_, b_)
     open(fp, 'w', encoding='utf-8').write(out)
     return True
 
@@ -272,13 +288,13 @@ def build_category(D, c, ctx, pages, tpl, footer):
         '<section class="rd-sec"><h2>%s</h2><div class="rd-ocat">%s</div></section>'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-card">%s</div></section>%s'
     ) % (R.icon(cid, D), D['home'], esc(T(D, 'home')), esc(c['name']), esc(c['name']), esc(c['desc']),
-         n, n, esc(T(D, 'cat_n')), D['next_year'], esc(T(D, 'cat_year')), esc(T(D, 'cat_zero')),
+         n, n, esc(plural_n(D, 'cat_n', n)), D['next_year'], esc(T(D, 'cat_year')), esc(T(D, 'cat_zero')),
          ''.join('<div class="st"><i>%d</i>%s</div>' % (i + 1, esc(s)) for i, s in enumerate(D['s']['cat_steps'])),
          R.icon(cid, D), esc(c['name']), esc(T(D, 'search_cat_ph', ex=c.get('ex', ''))), esc(T(D, 'search_ph')),
          esc(T(D, 'see_subcats')), subt, az, tabs, sort, en if not n else '', cards, esc(T(D, 'no_result')), en if n else '', note,
          esc(T(D, 'saved_h')), esc(T(D, 'saved_empty')), esc(T(D, 'saved_empty')),
          esc(T(D, 'other_cats')), others, esc(T(D, 'about_cat')), esc(c.get('about') or c['desc']), R.share_block(D))
-    title = '%s: %s %s | %s' % (c['name'], T(D, 'cat_n'), D['year'], D['site_name'])
+    title = '%s: %s %s | %s' % (c['name'], D['s'].get('cat_title_n') or T(D, 'cat_n'), D['year'], D['site_name'])  # cat_title_n = 제목용 낱말(러시아어는 숫자 옆 복수형과 달라서, ru 2026-12-23)
     ld = [R.crumb_ld([(T(D, 'home'), D['home']), (c['name'], url)]),
           {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': c['name'], 'description': c['desc'], 'url': R.SITE + url,
            'inLanguage': D['lang'], 'mainEntity': {'@type': 'ItemList', 'numberOfItems': n, 'itemListElement': [
@@ -325,7 +341,7 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
             '<div class="mop"><small>%s</small><div class="mbars"><span style="--h:42%%"></span><span style="--h:58%%"></span><span class="a" style="--h:92%%"></span><span style="--h:50%%"></span></div><div class="mf">%s</div></div>'
             '<div class="mop"><small>%s</small><div class="mf">%s<b>%s</b></div><div class="mf">%s<b>%s</b></div></div></div></section>'
             ) % (S['main_h1_html'] if not h1 else h1.group(1).replace('<b>', '<em>').replace('</b>', '</em>'), esc(S['main_lead']),
-                 esc(S['search_main_ph']), esc(S['search_ph']), len(calcs), len(calcs), esc(S['cnt_calcs']),
+                 esc(S['search_main_ph']), esc(S['search_ph']), len(calcs), len(calcs), esc(plural_n(D, 'cnt_calcs', len(calcs))),
                  ('<div><b data-to="%d">%d</b><small>%s</small></div>' % (n_exam_rounds, n_exam_rounds, esc(S['cnt_exams']))) if n_exam_rounds else '',
                  D['next_year'], D['next_year'], esc(S['cnt_year']), esc(S['mo_aria']),
                  ''.join('<span%s>%s</span>' % (' class="on"' if i == 0 else '', esc(x)) for i, x in enumerate(S['mo_steps'])),

@@ -69,7 +69,12 @@ def to_root(html, page_url):
 
 
 # 2) 새 첫 화면
-new_root = absolutize(us, US_HUB)
+# 유사도 보류(hl-sim-hold)는 '/' 자신의 측정 결과를 따른다 — /us/ 허브의 보류 표시를 물려받지 않게
+ROBM = re.compile(r'<meta\s+name=["\'](?:robots|googlebot|hl-sim-hold)["\'][^>]*>\s*', re.I)
+root_held = 'name="hl-sim-hold"' in root
+new_root = ROBM.sub('', absolutize(us, US_HUB))
+if root_held:
+    new_root = re.sub(r'(<head[^>]*>)', r'\1<meta name="robots" content="noindex,follow"><meta name="hl-sim-hold" content="1">', new_root, count=1)
 if countries:
     i = new_root.rfind("</main>")
     if i < 0:
@@ -123,4 +128,14 @@ for f in os.listdir(SITE):
             open(p, "w", encoding="utf-8").write(n)
             sm_removed += k
 
-print(f"root=us: countries {'kept' if countries else 'MISSING'} | pages relinked {changed} | sitemap /us/ removed {sm_removed}")
+# 6) '/' 가 보류가 아니면 사이트맵에 넣기
+if not root_held:
+    smp = os.path.join(SITE, "sitemap.xml")
+    if os.path.isfile(smp):
+        t = open(smp, encoding="utf-8").read()
+        if "<loc>https://honglifecalc.com/</loc>" not in t and "</urlset>" in t:
+            import datetime
+            t = t.replace("</urlset>", "<url><loc>https://honglifecalc.com/</loc><lastmod>%s</lastmod></url>\n</urlset>" % datetime.date.today().isoformat(), 1)
+            open(smp, "w", encoding="utf-8").write(t)
+
+print(f"root=us: held {root_held} | countries {'kept' if countries else 'MISSING'} | pages relinked {changed} | sitemap /us/ removed {sm_removed}")
