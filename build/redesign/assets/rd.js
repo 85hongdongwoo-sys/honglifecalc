@@ -5,6 +5,9 @@
   if (!B || !B.classList.contains('rd')) return;
   var CC = B.getAttribute('data-rd-cc') || '';
   var LANG = d.documentElement.lang || 'pt-BR';
+  /* 아랍어 쪽(사우디 /ar/)은 기존 쪽처럼 서양 숫자(0-9) — 'ar' 그대로면 ٠١٢ 숫자가 나옴 (ar 2026-12-23) */
+  var NUML = /^ar/i.test(LANG) ? LANG + '-u-nu-latn' : LANG;
+  var RTL = d.documentElement.dir === 'rtl';
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -27,12 +30,14 @@
     d.addEventListener('click', function (e) { if (!e.target.closest('.rd-morep')) mp.hidden = true; });
   }
   var cin = $('.rd-cin'), arr = $('.rd-arr'), arl = $('.rd-arl');
-  function arrows() { if (!cin) return; var m = cin.scrollWidth - cin.clientWidth; if (arr) arr.hidden = cin.scrollLeft >= m - 4; if (arl) arl.hidden = cin.scrollLeft < 4; }
+  /* 오른쪽에서 왼쪽 쪽(RTL)은 scrollLeft 가 0 → 음수로 감: 앞으로 가는 쪽을 뒤집어 계산 (ar 2026-12-23) */
+  var SG = RTL ? -1 : 1;
+  function arrows() { if (!cin) return; var m = cin.scrollWidth - cin.clientWidth, x = cin.scrollLeft * SG; if (arr) arr.hidden = x >= m - 4; if (arl) arl.hidden = x < 4; }
   if (cin) {
-    var on = $('a.on', cin); if (on) cin.scrollLeft = Math.max(0, on.offsetLeft - 40);
+    var on = $('a.on', cin); if (on) { if (RTL) { var cr = cin.getBoundingClientRect(), orc = on.getBoundingClientRect(); if (orc.left < cr.left + 40) cin.scrollLeft -= (cr.left + 40 - orc.left); } else cin.scrollLeft = Math.max(0, on.offsetLeft - 40); }
     cin.addEventListener('scroll', arrows, { passive: true }); w.addEventListener('resize', arrows); arrows();
-    if (arr) arr.onclick = function () { cin.scrollLeft += cin.clientWidth * 0.7; };
-    if (arl) arl.onclick = function () { cin.scrollLeft -= cin.clientWidth * 0.7; };
+    if (arr) arr.onclick = function () { cin.scrollLeft += SG * cin.clientWidth * 0.7; };
+    if (arl) arl.onclick = function () { cin.scrollLeft -= SG * cin.clientWidth * 0.7; };
   }
 
   var sbx = $('.rd-sb[data-ph]'), sbn = 0;
@@ -155,7 +160,7 @@
   function countUp(el) {
     var to = +el.getAttribute('data-to') || +el.getAttribute('data-ty'); if (!to || reduce) return;
     var t0 = null, dur = 1100, fmt = el.hasAttribute('data-ty');
-    function step(t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / dur), v = Math.round(to * (1 - Math.pow(1 - k, 3))); el.textContent = fmt ? v.toLocaleString(LANG) : String(v); if (k < 1) requestAnimationFrame(step); }
+    function step(t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / dur), v = Math.round(to * (1 - Math.pow(1 - k, 3))); el.textContent = fmt ? v.toLocaleString(NUML) : String(v); if (k < 1) requestAnimationFrame(step); }
     el.textContent = '0'; requestAnimationFrame(step);
   }
   var cnt = $$('[data-to],[data-ty]');
@@ -276,7 +281,7 @@
   if (vis) {
     fetch(vis.getAttribute('data-api'), { credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (x) {
       if (!x || typeof x.today !== 'number') return;
-      ['now', 'today', 'yday'].forEach(function (k) { var b = vis.querySelector('[data-v="' + k + '"]'); if (b) b.textContent = (+x[k] || 0).toLocaleString(LANG); });
+      ['now', 'today', 'yday'].forEach(function (k) { var b = vis.querySelector('[data-v="' + k + '"]'); if (b) b.textContent = (+x[k] || 0).toLocaleString(NUML); });
       vis.hidden = false;
     }).catch(function () {});
   }

@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261223i'
+ASSET_V = '20261223j'
 
 
 def esc(s):
@@ -108,7 +108,7 @@ def page_info(path_rel, h):
     faqs = []
     for q in re.findall(r'<(?:h3|summary)[^>]*>(.*?)</(?:h3|summary)>', body, re.S):
         t = strip_tags(q)
-        if t.endswith(('?', '？')) and 8 < len(t) < 110 and t not in faqs:  # '？' = 일본어 물음표 (jp 2026-12-23)
+        if t.endswith(('?', '？', '؟')) and 8 < len(t) < 110 and t not in faqs:  # '？' = 일본어 물음표 (jp 2026-12-23), '؟' = 아랍어 물음표 (ar 2026-12-23)
             faqs.append(t)
     noindex = bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', h[:20000], re.I))
     refresh = bool(re.search(r'http-equiv=["\']refresh', h[:20000], re.I))
@@ -369,7 +369,8 @@ def new_head(D, tpl_head, title, desc, url, ld=None, noindex=False, manifest=Non
     """tpl_head: analytics block copied from the country hub (between <head> and <meta charset>)"""
     ld = ld or []
     can = SITE + url
-    h = ['<!doctype html>\n<html lang="%s">\n<head>' % D['lang'], tpl_head,
+    # 오른쪽에서 왼쪽으로 쓰는 나라(사우디 /ar/ — 데이터 파일 "dir": "rtl")는 새 쪽에도 dir="rtl" (ar 2026-12-23)
+    h = ['<!doctype html>\n<html lang="%s"%s>\n<head>' % (D['lang'], ' dir="rtl"' if D.get('dir') == 'rtl' else ''), tpl_head,
          '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="only light">',
          '<title>%s</title>' % esc(title), '<meta name="description" content="%s">' % esc(desc)]
     if noindex:
@@ -386,6 +387,8 @@ def new_head(D, tpl_head, title, desc, url, ld=None, noindex=False, manifest=Non
         h.append('<link rel="manifest" href="%s">' % manifest)
     h.append('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
              '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">')
+    if D.get('font_css'):  # 나라 글꼴(아랍어 Noto Sans Arabic 등) — 기존 나라 쪽이 쓰던 글꼴을 새 쪽에도 (데이터 파일 "font_css", ar 2026-12-23)
+        h.append('<link rel="stylesheet" href="%s">' % esc(D['font_css']))
     for x in ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False).replace('</', '<\\/'))
     h.append('<script src="/assets/app.js" defer></script><script src="/assets/hl-extras-g.js" defer></script>')
@@ -417,7 +420,7 @@ def write_manifests(root, D, by_cat):
                'icons': [{'src': '/assets/rd/app/%s-192.png' % cid, 'sizes': '192x192', 'type': 'image/png'}]}
               for p in sorted(by_cat.get(cid, []), key=lambda x: x['rank'])[:4]]
         m = {'id': url, 'name': '%s · %s' % (c['name'], D['site_name']), 'short_name': c['name'][:24],
-             'description': c['desc'], 'lang': D['lang'], 'dir': 'ltr', 'start_url': url + '?source=pwa', 'scope': '/',
+             'description': c['desc'], 'lang': D['lang'], 'dir': D.get('dir', 'ltr'), 'start_url': url + '?source=pwa', 'scope': '/',
              'display': 'standalone', 'theme_color': '#4f46e5', 'background_color': '#f8fafc',
              'icons': [{'src': '/assets/rd/app/%s-192.png' % cid, 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
                        {'src': '/assets/rd/app/%s-512.png' % cid, 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},

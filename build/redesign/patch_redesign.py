@@ -26,6 +26,8 @@ def plural_n(D, key, n):
         return T(D, key)
     if len(f) == 2:  # [1개, 그 밖] — 프랑스어 '1 calculateur' / '5 calculateurs' (be 최종 검토 6)
         return f[0] if n == 1 else f[1]
+    if len(f) == 4:  # 아랍어 [1, 2, 3~10, 그 밖(0·11~)] — '1 أداة' / '2 أداتان' / '5 أدوات' / '12 أداة' (ar 2026-12-23)
+        return f[0] if n == 1 else f[1] if n == 2 else f[2] if 3 <= n % 100 <= 10 else f[3]
     m10, m100 = n % 10, n % 100
     return f[0] if m10 == 1 and m100 != 11 else f[1] if 2 <= m10 <= 4 and not 12 <= m100 <= 14 else f[2]
 
@@ -423,6 +425,9 @@ def run(cc):
         # 데이터 파일 "tpl_from" 페이지(검색에 열린 계산기)의 분석·광고 머리를 쓰고, 검색 제외 표시는 뺀다 (in 2026-12-23)
         th = open(os.path.join(root, D['tpl_from'].lstrip('/')), encoding='utf-8').read()
         tpl = re.sub(r'<meta name="(?:robots|googlebot)"[^>]*>\s*', '', th[th.find('<head>') + 6:th.find('<meta charset')])
+    # 첫 화면이 유사도 보류면 그 표시(robots·hl-sim-hold)가 새 쪽에 복사돼 검색 제외 표시가 두 번 들어가고, 다음 유사도 단계가 새 쪽을 다시 재지 않음 →
+    # 머리 복사본에서는 늘 빼고, 새 쪽의 검색 제외는 new_head(noindex=…)와 새 디자인 뒤 유사도 단계가 정함 (최종 검토 8, 2026-12-23)
+    tpl = re.sub(r'<meta name="(?:robots|googlebot|hl-sim-hold)"[^>]*>\s*', '', tpl)
     footer = re.search(r'<footer>.*?</footer>', hub_html, re.S).group(0).replace('<a href="./">', '<a href="%s">' % D['home'])
     # 나라 첫 화면(/cc/) 기준 '../en/'·'../in/' 링크는 분야·시험 쪽(/cc/categoria/…)에서 /cc/en/ 처럼 없는 주소가 됨 → 사이트 기준 주소로 (2026-12-23)
     footer = footer.replace('href="../', 'href="/')

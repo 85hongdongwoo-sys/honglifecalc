@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.97" y1="0.33" x2="0.03" y2="0.67"><stop offset="0" stop-color="#f5f3ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="76" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="81" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="85" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="399" cy="79" rx="214" ry="149" fill="#c7d2fe" opacity="0.53"/>
+<ellipse cx="111" cy="-36" rx="147" ry="100" fill="#e0e7ff" opacity="0.59"/>
+<path d="M624.5 268.2Q627.6 276.3 635.7 279.5Q627.6 282.6 624.5 290.7Q621.4 282.6 613.3 279.5Q621.4 276.3 624.5 268.2z" fill="#ffffff"/>
+<circle cx="419" cy="355" r="3.2" fill="#a5b4fc" opacity=".85"/>
+<path d="M232.3 404.6Q235.4 412.8 243.6 415.9Q235.4 419.1 232.3 427.3Q229.1 419.1 220.9 415.9Q229.1 412.8 232.3 404.6z" fill="#f7d77e"/>
+<path d="M312.0 155.0Q315.2 163.1 323.3 166.2Q315.2 169.4 312.0 177.5Q308.9 169.4 300.8 166.2Q308.9 163.1 312.0 155.0z" fill="#ffffff"/>
+<path d="M395.6 91.3Q399.2 100.6 408.5 104.2Q399.2 107.8 395.6 117.1Q391.9 107.8 382.6 104.2Q391.9 100.6 395.6 91.3z" fill="#ffffff"/>
+<path d="M604.9 246.7Q608.1 254.9 616.3 258.1Q608.1 261.3 604.9 269.5Q601.7 261.3 593.5 258.1Q601.7 254.9 604.9 246.7z" fill="#a5b4fc"/>
+<path d="M122.6 245.5Q125.1 251.9 131.5 254.4Q125.1 256.9 122.6 263.3Q120.2 256.9 113.8 254.4Q120.2 251.9 122.6 245.5z" fill="#ffffff"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<g transform="translate(400 300) rotate(0) scale(1.0)"><path d="M-170.0 0Q68 0 170.0 -200" fill="none" stroke="#7c3aed" stroke-width="12" stroke-linecap="round"/><g transform="translate(-129 -14)"><circle r="14" fill="#d9a531" cy="1.7"/><circle r="14" fill="#f2c14e"/><circle r="9.5" fill="none" stroke="#d9a531" stroke-width="1.4"/><path d="M0.0 -5.0Q1.4 -1.4 5.0 0.0Q1.4 1.4 0.0 5.0Q-1.4 1.4 -5.0 0.0Q-1.4 -1.4 0.0 -5.0z" fill="#d9a531"/><path d="M-8.7 -4.9a10.1 10.1 0 0 1 6.3 -4.6" stroke="#fff" stroke-opacity=".6" stroke-width="1.1" fill="none" stroke-linecap="round"/></g><g transform="translate(-34 -22)"><circle r="18" fill="#d9a531" cy="2.2"/><circle r="18" fill="#f2c14e"/><circle r="12.2" fill="none" stroke="#d9a531" stroke-width="1.8"/><path d="M0.0 -6.5Q1.8 -1.8 6.5 0.0Q1.8 1.8 0.0 6.5Q-1.8 1.8 -6.5 0.0Q-1.8 -1.8 0.0 -6.5z" fill="#d9a531"/><path d="M-11.2 -6.3a13.0 13.0 0 0 1 8.1 -5.9" stroke="#fff" stroke-opacity=".6" stroke-width="1.4" fill="none" stroke-linecap="round"/></g><g transform="translate(51 -52)"><circle r="24" fill="#d9a531" cy="2.9"/><circle r="24" fill="#f2c14e"/><circle r="16.3" fill="none" stroke="#d9a531" stroke-width="2.4"/><path d="M0.0 -8.6Q2.4 -2.4 8.6 0.0Q2.4 2.4 0.0 8.6Q-2.4 2.4 -8.6 0.0Q-2.4 -2.4 0.0 -8.6z" fill="#d9a531"/><path d="M-14.9 -8.4a17.3 17.3 0 0 1 10.8 -7.9" stroke="#fff" stroke-opacity=".6" stroke-width="1.9" fill="none" stroke-linecap="round"/></g><g transform="translate(122 -112)"><circle r="32" fill="#d9a531" cy="3.8"/><circle r="32" fill="#f2c14e"/><circle r="21.8" fill="none" stroke="#d9a531" stroke-width="3.2"/><path d="M0.0 -11.5Q3.2 -3.2 11.5 0.0Q3.2 3.2 0.0 11.5Q-3.2 3.2 -11.5 0.0Q-3.2 -3.2 0.0 -11.5z" fill="#d9a531"/><path d="M-19.8 -11.2a23.0 23.0 0 0 1 14.4 -10.6" stroke="#fff" stroke-opacity=".6" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></g>
+<g transform="translate(620 170) rotate(0) scale(1.0)"><circle r="26" fill="#d9a531" cy="3.1"/><circle r="26" fill="#f2c14e"/><circle r="17.7" fill="none" stroke="#d9a531" stroke-width="2.6"/><path d="M0.0 -9.4Q2.6 -2.6 9.4 0.0Q2.6 2.6 0.0 9.4Q-2.6 2.6 -9.4 0.0Q-2.6 -2.6 0.0 -9.4z" fill="#d9a531"/><path d="M-16.1 -9.1a18.7 18.7 0 0 1 11.7 -8.6" stroke="#fff" stroke-opacity=".6" stroke-width="2.1" fill="none" stroke-linecap="round"/></g>
+<g transform="translate(660 120) rotate(0) scale(1.0)"><circle r="20" fill="#d9a531" cy="2.4"/><circle r="20" fill="#f2c14e"/><circle r="13.6" fill="none" stroke="#d9a531" stroke-width="2.0"/><path d="M0.0 -7.2Q2.0 -2.0 7.2 0.0Q2.0 2.0 0.0 7.2Q-2.0 2.0 -7.2 0.0Q-2.0 -2.0 0.0 -7.2z" fill="#d9a531"/><path d="M-12.4 -7.0a14.4 14.4 0 0 1 9.0 -6.6" stroke="#fff" stroke-opacity=".6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<path d="M200.0 126.0Q203.9 136.1 214.0 140.0Q203.9 143.9 200.0 154.0Q196.1 143.9 186.0 140.0Q196.1 136.1 200.0 126.0z" fill="#f2c14e"/>
+<g transform="translate(180 300) rotate(0) scale(1.0)"><path d="M0 0L11.2 1.6L16.5 4.6L20.8 8.6L23.8 13.5L25.3 18.6L25.3 23.7L23.8 28.1L21.1 31.6L17.4 33.7L13.4 34.3L9.3 33.3L5.8 30.7L3.1 26.8L1.8 21.9L1.9 16.4L3.6 10.8L6.8 5.6L11.4 1.2L17.0 -2.1L23.2 -4.0L29.6 -4.4" fill="none" stroke="#7c3aed" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0L-7.0 8.9L-12.2 12.0L-17.9 13.7L-23.6 13.9L-28.8 12.6L-33.1 10.0L-36.3 6.5L-37.9 2.4L-37.9 -1.8L-36.4 -5.6L-33.5 -8.6L-29.5 -10.4L-24.8 -10.7L-19.8 -9.4L-15.2 -6.6L-11.2 -2.3L-8.3 3.1L-6.7 9.3L-6.7 15.8L-8.2 22.1L-11.0 27.8" fill="none" stroke="#7c3aed" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0L-4.2 -10.5L-4.3 -16.5L-2.9 -22.3L-0.2 -27.3L3.5 -31.2L7.9 -33.7L12.5 -34.7L16.8 -34.0L20.5 -32.0L23.0 -28.7L24.2 -24.7L23.7 -20.3L21.6 -16.1L18.1 -12.5L13.3 -9.8L7.6 -8.5L1.5 -8.7L-4.7 -10.5L-10.3 -13.7L-15.0 -18.1L-18.6 -23.5" fill="none" stroke="#7c3aed" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g></svg>

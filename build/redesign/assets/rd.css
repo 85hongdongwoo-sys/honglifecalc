@@ -396,3 +396,38 @@ html body.rd #rd-calc,html body.rd #rd-inst,html body.rd #rd-list{scroll-margin-
 /* 휴대폰 분야 검색 칸 안내 글이 칸 끝에서 잘리던 것 → 작은 글씨 + 말줄임 (입력 글씨는 16px 그대로, 최종 검토 6) */
 .rd-srow input,.xsearch input{text-overflow:ellipsis}
 @media(max-width:600px){.rd-srow input::placeholder,.xsearch input::placeholder{font-size:13px}}
+/* ---------------- 오른쪽에서 왼쪽(RTL) 쪽 — 사우디 /ar/ (html dir="rtl") 에만 적용, 다른 나라는 그대로 (ar 2026-12-23) */
+html[dir=rtl] body.rd{font-family:"Noto Sans Arabic",Tahoma,"Segoe UI",system-ui,sans-serif}
+html[dir=rtl] body.rd h1,html[dir=rtl] body.rd h2,html[dir=rtl] body.rd h3,html[dir=rtl]:not(#rd0) body.rd .rd-tt h1,html[dir=rtl]:not(#rd0) body.rd .rd-sec>h2,html[dir=rtl]:not(#rd0) body.rd .rd-msec>h2{letter-spacing:0!important}
+html[dir=rtl]:not(#rd0) body.rd .rd-hd .hl-tb{margin-left:0;margin-right:auto}
+html[dir=rtl]:not(#rd0) body.rd .rd-hd .rd-sb .hl-sb-q{padding:0 38px 0 14px!important;background-position:calc(100% - 12px) 50%!important;text-align:right}
+html[dir=rtl]:not(#rd0) body.rd .rd-hd .rd-sb .hl-sb-r{right:auto;left:0}
+@media(max-width:720px){html[dir=rtl]:not(#rd0) body.rd .rd-hd .rd-sb .hl-sb-q{padding-left:12px!important;padding-right:34px!important}}
+html[dir=rtl]:not(#rd0) body.rd .rd-cbar .rd-cin{padding:6px 0 7px 40px}
+html[dir=rtl]:not(#rd0) body.rd .rd-cbar .rd-arr{right:auto;left:12px}
+html[dir=rtl]:not(#rd0) body.rd .rd-cbar .rd-arl{left:auto;right:4px}
+html[dir=rtl]:not(#rd0) body.rd .rd-cbar .rd-morep{right:auto;left:16px}
+@media(max-width:600px){html[dir=rtl]:not(#rd0) body.rd .rd-cbar .rd-cin{padding-left:0}}
+html[dir=rtl]:not(#rd0) body.rd .rd-dw{left:auto;right:0;box-shadow:-12px 0 40px -20px rgba(0,0,0,.4)}
+html[dir=rtl] .rd-moreln{text-align:left}
+html[dir=rtl] .rd-kc .us span{padding-left:0;padding-right:20px}
+html[dir=rtl] .rd-kc .us span::before{left:auto;right:0}
+html[dir=rtl] .rd-mres small{margin-left:0;margin-right:6px}
+html[dir=rtl] body.rd .hlu-all summary span{margin-left:0;margin-right:auto}
+html[dir=rtl] body.rd .hlu-all ul{padding-left:0;padding-right:18px}
+html[dir=rtl] .rd-inst ol{padding-left:0;padding-right:20px}
+html[dir=rtl] .rd-ocat a{padding:4px 6px 4px 12px}
+html[dir=rtl] .rd-flow i{display:inline-block}
+html[dir=rtl] .rd-flow i{transform:scaleX(-1)}
+html[dir=rtl] .xsearch{padding:6px 16px 6px 6px}
+html[dir=rtl] .xban a{margin-left:0;margin-right:auto}
+@media(max-width:600px){html[dir=rtl] .xban a{margin-right:0}}
+html[dir=rtl] .ytab th{text-align:right}
+html[dir=rtl] .ytab .gomr{margin:2px 0 2px 4px}
+html[dir=rtl] .gf p{margin:3px 38px 0 0}
+html[dir=rtl] .rd-ph .rd-phimg{margin-left:0;margin-right:auto}
+html[dir=rtl] .rd-wxx{right:auto;left:10px}
+html[dir=rtl] details.gmap>summary h3::before{content:"◂ "}html[dir=rtl] details.gmap[open]>summary h3::before{content:"▾ "}
+/* 숫자 입력 칸·금액은 왼쪽에서 오른쪽으로 쓰되 오른쪽 정렬 (기존 /ar/ 쪽과 같은 방식) */
+html[dir=rtl] body.rd input[type=number],html[dir=rtl] body.rd input[inputmode=decimal],html[dir=rtl] body.rd input[inputmode=numeric]{direction:ltr;text-align:right}
+html[dir=rtl] .rd-cnt b,html[dir=rtl] .rd-ig .nums b,html[dir=rtl] .rd-mo .mf b{unicode-bidi:isolate}

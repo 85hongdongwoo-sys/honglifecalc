@@ -143,6 +143,10 @@
   {
    "from": "_add",
    "note": "2026년부터 이름이 'Examen Integrado'로 바뀐 것으로 보임(공식 페이지 https://www.argentina.gob.ar/salud/residencias/ingreso/examen-integrado-2026/preguntas-y-respuestas-correctas). 그 페이지 링크가 'blank:#' 접두어로 걸려 있어 PDF를 열지 못함 → key=null. 다른 직종 PDF(Enfermería·Kinesiología 등 15개 기본·6개 posbásicas)도 같은 페이지에 있음. 과거 시험 페이지(examenes-anteriores)는 사이트 오류로 열리지 않음. 2017~2024 미확인."
+  },
+  {
+   "from": "arg 2026-12-23",
+   "note": "다시 찾음: argentina.gob.ar 은 이 환경에서 접속 차단(프록시)·자동 읽기 금지(robots)로 정답 PDF를 못 엶. 공동 주관 부에노스아이레스시(buenosaires.gob.ar) 에 2024 EU 의학 Tema A 시험지(https://buenosaires.gob.ar/sites/default/files/2024-07/EU24%20MEDICINA%20TEMA%20A.pdf, 100문항·4지선다, 정답 없음)와 시 자체 2026 의학 시험 초안(BORRADOR, https://static.buenosaires.gob.ar/sites/default/files/2026-06/medicina_0.pdf, 정답 표시 있음, 연도·확정 여부 불명)이 있음. 요약 도구로만 읽혀 원문 정답을 글자 그대로 옮길 수 없고 공식 확정 정답과 대조 불가 → 공개 안 함(key=null 유지)."
   }
  ]
 }

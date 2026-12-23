@@ -96,3 +96,15 @@ body.rd-solve{background:#eef0f6!important}
 .osp.nopdf{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.osp.nopdf .pdfw{min-height:0;align-self:start}.osp.nopdf .ink{display:none}.osp.nopdf .pgv{min-height:0;max-height:none;flex:0 0 auto;background:#f5f3ff}
 @media(max-width:900px){.osp.nopdf{grid-template-columns:minmax(0,1fr)}}
 .ob3.many .q2{gap:3px}.ob3.many .q2 button{width:26px;height:26px;font-size:11px}
+/* 오른쪽에서 왼쪽(RTL) 풀기·글쓰기 창 — 사우디 /ar/ 에만 (ar 2026-12-23). 칸 배치는 grid·flex 가 저절로 뒤집힘 */
+html[dir=rtl] .otop .tt{margin-right:0;margin-left:auto}
+html[dir=rtl] .ink .nt{margin-left:0;margin-right:auto}
+html[dir=rtl] .q2>span{text-align:left}
+html[dir=rtl] .q2[data-key]::after{content:"← " attr(data-key);margin-left:0;margin-right:6px}
+html[dir=rtl] .tiles .sc .mx{margin-left:0;margin-right:4px}
+html[dir=rtl] .obot ul,html[dir=rtl] .rp .rub{padding-left:0;padding-right:18px}
+html[dir=rtl] .rp .mot{border-left:0;border-right:3px solid #c7d2fe;padding-left:0;padding-right:10px}
+html[dir=rtl] .sheet{padding:4px 36px 0 10px}html[dir=rtl] .sheet.plain{padding-left:10px;padding-right:12px}
+html[dir=rtl] .clock,html[dir=rtl] .rtot,html[dir=rtl] .tiles b{unicode-bidi:isolate}html[dir=rtl] .cnt{direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .q2 .qnum{direction:ltr;text-align:right}
+html[dir=rtl] .ifbox .inkc{left:auto;right:0}

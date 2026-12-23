@@ -1,0 +1,41 @@
+{
+ "cc": "ar",
+ "lang": "ar-SA",
+ "exam": "الاختبار التحصيلي",
+ "slug": "tahsili",
+ "group": "vestibular",
+ "group_local": "اختبارات القبول الجامعي",
+ "org": "هيئة تقويم التعليم والتدريب (قياس)",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "التحصيلي (ثانوي)",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "تحصيلي도 قدرات와 같은 기관(هيئة تقويم التعليم والتدريب)의 컴퓨터 시험·문제 은행 방식. 2026-12-23 검색(아랍어·영어)으로 공식 기출+정답 공개를 찾지 못함 → key=null, 준비 중. 공개 사이트는 이 환경에서 열리지 않음(etec.gov.sa 접속 차단).",
+ "checked": "2026-12-23"
+}
