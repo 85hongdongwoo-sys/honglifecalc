@@ -1,0 +1,1264 @@
+{
+ "cc": "ng",
+ "lang": "en-NG",
+ "country": "Nigeria",
+ "flag": "🇳🇬",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-NG",
+ "_note": "나이지리아 영어(/ng/). 만드는 스크립트: data/_make_ng.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "bar": [
+  "gw",
+  "benefits",
+  "save",
+  "money",
+  "estate",
+  "car",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "telegram",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/ng/paye-tax-calculator.html": {
+   "uses": [
+    "Is the first ₦800,000 tax-free in 2026?",
+    "Do minimum wage earners pay PAYE in 2026?"
+   ]
+  }
+ },
+ "medical_cats": [
+  "health"
+ ],
+ "medical_note": "For information only — not medical advice. Please speak to your doctor.",
+ "legal_cats": [
+  "gw",
+  "benefits",
+  "save",
+  "money",
+  "estate",
+  "stock",
+  "baby"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or financial advice. Rules and rates change, so check the official source or speak to a chartered accountant or tax adviser.",
+ "rules": [
+  [
+   "/ng/benefits/",
+   "benefits"
+  ],
+  [
+   "/ng/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/ng/paye-tax-calculator.html": "gw",
+  "/ng/pension-contribution-calculator.html": "gw",
+  "/ng/nhf-contribution-calculator.html": "gw",
+  "/ng/compound-interest-calculator.html": "save",
+  "/ng/savings-goal-calculator.html": "save",
+  "/ng/emergency-fund-calculator.html": "save",
+  "/ng/retirement-savings-calculator.html": "save",
+  "/ng/loan-amortization-calculator.html": "money",
+  "/ng/debt-payoff-calculator.html": "money",
+  "/ng/50-30-20-budget-calculator.html": "money",
+  "/ng/inflation-calculator.html": "money",
+  "/ng/rent-vs-buy-calculator.html": "estate",
+  "/ng/fuel-cost-calculator.html": "car",
+  "/ng/maternity-leave-pay-calculator.html": "baby",
+  "/ng/benefits/": "benefits"
+ },
+ "folds_default": [
+  [
+   "Tax & pay",
+   [
+    [
+     "Nigeria Revenue Service (NRS)",
+     "https://www.nrs.gov.ng/"
+    ],
+    [
+     "National Pension Commission (PenCom)",
+     "https://www.pencom.gov.ng/"
+    ]
+   ]
+  ],
+  [
+   "Banking & prices",
+   [
+    [
+     "Central Bank of Nigeria",
+     "https://www.cbn.gov.ng/"
+    ],
+    [
+     "National Bureau of Statistics",
+     "https://nigerianstat.gov.ng/"
+    ]
+   ]
+  ],
+  [
+   "Government programmes",
+   [
+    [
+     "National Social Safety Nets (NASSP)",
+     "https://nassp.gov.ng/"
+    ],
+    [
+     "National Health Insurance Authority (NHIA)",
+     "https://www.nhia.gov.ng/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "salary-and-paye",
+   "name": "Salary & PAYE",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "PAYE under the Nigeria Tax Act 2025, your take-home pay, pension (RSA) and National Housing Fund deductions.",
+   "about": "Salary calculators for Nigeria: work out your PAYE under the Nigeria Tax Act 2025 with the tax-free band, pension and rent relief, see your monthly take-home pay, and check your Retirement Savings Account contributions (8% from you, 10% from your employer) and your 2.5% National Housing Fund deduction.",
+   "ex": "PAYE, take-home pay, pension",
+   "subcats": [
+    [
+     "PAYE & take-home",
+     "paye"
+    ],
+    [
+     "Pension (RSA)",
+     "pension"
+    ],
+    [
+     "NHF",
+     "nhf"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tax",
+     [
+      [
+       "Nigeria Revenue Service (NRS)",
+       "https://www.nrs.gov.ng/"
+      ],
+      [
+       "Nigeria Tax Act 2025",
+       "https://www.nrs.gov.ng/tax-laws/nigeria-tax-act-2025"
+      ]
+     ]
+    ],
+    [
+     "Pension",
+     [
+      [
+       "National Pension Commission (PenCom)",
+       "https://www.pencom.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Housing fund",
+     [
+      [
+       "Federal Mortgage Bank of Nigeria (NHF)",
+       "https://www.fmbn.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "government-programmes",
+   "name": "Government programmes",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "NASSP cash transfers, NELFUND student loans, NHIA health insurance, NHF mortgages and rent relief — who qualifies and where to apply.",
+   "about": "A guide to the main national support programmes in Nigeria: cash transfers for households on the National Social Register, NELFUND student loans, health insurance through the NHIA, National Housing Fund mortgages, the Contributory Pension Scheme and the new rent relief. Always confirm eligibility and apply on the official website — official programmes never ask for a fee.",
+   "ex": "NELFUND, NHIA, cash transfer",
+   "subcats": [
+    [
+     "All programmes",
+     "benefits/"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Social support",
+     [
+      [
+       "National Social Safety Nets (NASSP)",
+       "https://nassp.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Students & health",
+     [
+      [
+       "NELFUND student loans",
+       "https://www.nelf.gov.ng/"
+      ],
+      [
+       "National Health Insurance Authority (NHIA)",
+       "https://www.nhia.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Housing & pension",
+     [
+      [
+       "Federal Mortgage Bank of Nigeria (NHF)",
+       "https://www.fmbn.gov.ng/"
+      ],
+      [
+       "National Pension Commission (PenCom)",
+       "https://www.pencom.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "savings-and-retirement",
+   "name": "Savings & retirement",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Compound interest, savings goals, an emergency fund and how much you need to retire.",
+   "about": "Savings calculators in naira: how your money grows with compound interest and monthly deposits, how much to put aside each month for a goal, how big your emergency fund should be and the nest egg you need for retirement.",
+   "ex": "compound interest, savings goal",
+   "subcats": [
+    [
+     "Interest",
+     "compound"
+    ],
+    [
+     "Goals",
+     "goal"
+    ],
+    [
+     "Emergency fund",
+     "emergency"
+    ],
+    [
+     "Retirement",
+     "retire"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pension",
+     [
+      [
+       "National Pension Commission (PenCom)",
+       "https://www.pencom.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Banking",
+     [
+      [
+       "Central Bank of Nigeria",
+       "https://www.cbn.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Prices",
+     [
+      [
+       "National Bureau of Statistics",
+       "https://nigerianstat.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "loans-and-budget",
+   "name": "Loans & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Loan repayments, paying off debt, the 50/30/20 budget and what inflation does to your naira.",
+   "about": "Loan and budgeting calculators: the monthly repayment and schedule for any loan, how long it takes to clear a credit card or loan, a simple 50/30/20 budget for your take-home pay and what inflation does to your money over time.",
+   "ex": "loan, debt, budget",
+   "subcats": [
+    [
+     "Loans",
+     "loan"
+    ],
+    [
+     "Debt",
+     "debt"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Banking & loans",
+     [
+      [
+       "Central Bank of Nigeria",
+       "https://www.cbn.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Inflation figures",
+     [
+      [
+       "National Bureau of Statistics",
+       "https://nigerianstat.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Tax",
+     [
+      [
+       "Nigeria Revenue Service (NRS)",
+       "https://www.nrs.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "rent-and-housing",
+   "name": "Rent & housing",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Rent or buy your home — and the National Housing Fund that backs low-interest mortgages.",
+   "about": "Housing calculators for Nigeria: compare buying a home with renting and investing the difference. The National Housing Fund calculator (under Salary & PAYE) shows what you pay in towards an NHF mortgage.",
+   "ex": "rent or buy",
+   "subcats": [
+    [
+     "Rent or buy",
+     "rent"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Mortgages",
+     [
+      [
+       "Federal Mortgage Bank of Nigeria (NHF)",
+       "https://www.fmbn.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Rent relief",
+     [
+      [
+       "Nigeria Tax Act 2025",
+       "https://www.nrs.gov.ng/tax-laws/nigeria-tax-act-2025"
+      ]
+     ]
+    ],
+    [
+     "Banking",
+     [
+      [
+       "Central Bank of Nigeria",
+       "https://www.cbn.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-fuel",
+   "name": "Cars & fuel",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Fuel cost for any trip in naira, from distance, fuel consumption and the pump price.",
+   "about": "Car calculators for Nigeria: the fuel cost of a trip from the distance, your car’s fuel consumption and the pump price per litre, split between everyone in the car.",
+   "ex": "fuel cost, trip",
+   "subcats": [
+    [
+     "Fuel",
+     "fuel"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Prices",
+     [
+      [
+       "National Bureau of Statistics",
+       "https://nigerianstat.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Banking",
+     [
+      [
+       "Central Bank of Nigeria",
+       "https://www.cbn.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Tax",
+     [
+      [
+       "Nigeria Revenue Service (NRS)",
+       "https://www.nrs.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Handy everyday tools.",
+   "about": "Handy tools for everyday life. Calculators for this topic are in our full library for now.",
+   "ex": "tools",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "exams-and-results",
+   "name": "Exams & results",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "JAMB UTME and WAEC WASSCE — past papers with an online answer sheet, in preparation.",
+   "about": "Past papers for JAMB UTME and WAEC WASSCE with an online answer sheet and the real time limit are in preparation. An exam opens here only after its answer key has been checked against the official source.",
+   "ex": "JAMB, WAEC",
+   "subcats": [
+    [
+     "JAMB",
+     "jamb|utme"
+    ],
+    [
+     "WAEC",
+     "waec|wassce"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "University entrance",
+     [
+      [
+       "JAMB",
+       "https://www.jamb.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "School certificate",
+     [
+      [
+       "WAEC Nigeria",
+       "https://www.waecnigeria.org/"
+      ]
+     ]
+    ],
+    [
+     "Student loans",
+     [
+      [
+       "NELFUND student loans",
+       "https://www.nelf.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "shares-and-investing",
+   "name": "Shares & investing",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Calculators for shares, funds and investment returns.",
+   "about": "Investing calculators for shares, mutual funds and returns. The value of investments can go down as well as up.",
+   "ex": "returns, shares",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, calories, fitness and wellness calculators.",
+   "about": "Health, fitness and wellness calculators. Results are for information only and don’t replace advice from a doctor.",
+   "ex": "BMI, calories",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-children",
+   "name": "Pregnancy & children",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Maternity leave pay under the Labour Act, due dates and raising children.",
+   "about": "Calculators for pregnancy and raising children, including your maternity leave pay under the Labour Act.",
+   "ex": "maternity leave",
+   "subcats": [
+    [
+     "Maternity leave",
+     "maternity"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Labour law",
+     [
+      [
+       "Labour Act (Laws of Nigeria)",
+       "https://lawsofnigeria.placng.org/laws/L1.pdf"
+      ]
+     ]
+    ],
+    [
+     "Health insurance",
+     [
+      [
+       "National Health Insurance Authority (NHIA)",
+       "https://www.nhia.gov.ng/"
+      ]
+     ]
+    ],
+    [
+     "Support",
+     [
+      [
+       "National Social Safety Nets (NASSP)",
+       "https://nassp.gov.ng/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "maths-and-statistics",
+   "name": "Maths & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentages, fractions, geometry, statistics and more.",
+   "about": "Maths and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulas.",
+   "about": "Physics and chemistry calculators with the formulas shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature and more.",
+   "about": "Everyday unit converters for metric and imperial measures.",
+   "ex": "cm to inches, kg",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Football and sports stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "football, odds",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI tool costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business maths.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "New year · plan your money",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ng/paye-tax-calculator.html",
+    "/ng/50-30-20-budget-calculator.html",
+    "/ng/savings-goal-calculator.html",
+    "/ng/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "title": "Mid-year money check",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ng/inflation-calculator.html",
+    "/ng/debt-payoff-calculator.html",
+    "/ng/loan-amortization-calculator.html",
+    "/ng/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Before the year ends · pension & savings",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ng/pension-contribution-calculator.html",
+    "/ng/retirement-savings-calculator.html",
+    "/ng/savings-goal-calculator.html",
+    "/ng/50-30-20-budget-calculator.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Salary & PAYE",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/ng/paye-tax-calculator.html",
+    "/ng/pension-contribution-calculator.html",
+    "/ng/nhf-contribution-calculator.html",
+    "/ng/maternity-leave-pay-calculator.html"
+   ]
+  },
+  {
+   "name": "Savings",
+   "icon": "ic-save.svg",
+   "items": [
+    "/ng/compound-interest-calculator.html",
+    "/ng/savings-goal-calculator.html",
+    "/ng/emergency-fund-calculator.html",
+    "/ng/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "name": "Loans & budget",
+   "icon": "ic-money.svg",
+   "items": [
+    "/ng/loan-amortization-calculator.html",
+    "/ng/debt-payoff-calculator.html",
+    "/ng/50-30-20-budget-calculator.html",
+    "/ng/inflation-calculator.html"
+   ]
+  },
+  {
+   "name": "Home & car",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/ng/rent-vs-buy-calculator.html",
+    "/ng/nhf-contribution-calculator.html",
+    "/ng/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "name": "Government programmes",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/ng/benefits/",
+    "/ng/nhf-contribution-calculator.html",
+    "/ng/pension-contribution-calculator.html",
+    "/ng/paye-tax-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your take-home pay",
+   "items": [
+    "/ng/paye-tax-calculator.html",
+    "/ng/pension-contribution-calculator.html",
+    "/ng/nhf-contribution-calculator.html"
+   ]
+  },
+  {
+   "title": "Having a baby",
+   "items": [
+    "/ng/maternity-leave-pay-calculator.html",
+    "/ng/50-30-20-budget-calculator.html",
+    "/ng/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "title": "Planning retirement",
+   "items": [
+    "/ng/retirement-savings-calculator.html",
+    "/ng/compound-interest-calculator.html",
+    "/ng/pension-contribution-calculator.html"
+   ]
+  },
+  {
+   "title": "Saving money",
+   "items": [
+    "/ng/50-30-20-budget-calculator.html",
+    "/ng/emergency-fund-calculator.html",
+    "/ng/savings-goal-calculator.html",
+    "/ng/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "title": "Getting out of debt",
+   "items": [
+    "/ng/debt-payoff-calculator.html",
+    "/ng/loan-amortization-calculator.html",
+    "/ng/50-30-20-budget-calculator.html"
+   ]
+  },
+  {
+   "title": "Renting or buying a home",
+   "items": [
+    "/ng/rent-vs-buy-calculator.html",
+    "/ng/loan-amortization-calculator.html",
+    "/ng/savings-goal-calculator.html"
+   ]
+  },
+  {
+   "title": "Rising prices",
+   "items": [
+    "/ng/inflation-calculator.html",
+    "/ng/fuel-cost-calculator.html",
+    "/ng/50-30-20-budget-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: PAYE, pension, loan",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "<em>Calculators</em> for Nigeria",
+  "main_lead": "PAYE under the Nigeria Tax Act 2025, pension, NHF, savings and loans — free, no sign-up, works on your phone.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "answer keys",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Monthly gross pay (₦)",
+  "mo_f1a_v": 500000,
+  "mo_f1b": "Tax year from January",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the working shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for Nigeria",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official Nigerian rules and rates — the Nigeria Tax Act 2025, the Pension Reform Act 2014, the National Housing Fund Act and the Labour Act, with the agency behind each one. The maths runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "copy": "Copy link",
+   "instagram": "Instagram",
+   "fav": "☆ Save",
+   "sms": "SMS",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick maths on your phone",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Exam dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The maths runs in your own browser."
+   ],
+   [
+    "Where do the rules and rates come from?",
+    "From the official sources listed on each page — for example the Nigeria Tax Act 2025 published by the Nigeria Revenue Service, PenCom for pensions and the Federal Mortgage Bank of Nigeria for the National Housing Fund."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or financial advice. Always check with the agency in charge, your employer or a chartered accountant."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Check out this calculator:"
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "Exams & results <b>JAMB · WAEC</b>",
+  "home_lead": "JAMB UTME and WAEC WASSCE past papers with an online answer sheet are in preparation. We only open an exam once its answer key has been checked against the official source.",
+  "search_ph": "Search exams: JAMB, WAEC…",
+  "rows": [
+   [
+    "University entrance",
+    "group:vestibular"
+   ],
+   [
+    "School certificate",
+    "group:outro"
+   ]
+  ],
+  "subjects": [
+   [
+    "English",
+    "English"
+   ],
+   [
+    "Mathematics",
+    "Mathematics"
+   ]
+  ],
+  "links": [],
+  "groups": {
+   "vestibular": "University entrance",
+   "outro": "School certificate"
+  },
+  "tabs": [
+   "University entrance",
+   "School certificate",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} answer key",
+  "ban_sub": "Official key for {n} paper types",
+  "solve_h": "Exams on this site",
+  "solve_sd": "Pick by type of exam",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We collect past papers and answer keys from the bodies that run each exam — JAMB for the UTME and WAEC for the WASSCE. An exam opens here, with an online answer sheet and the real time limit, only after its answer key has been checked against the official source. Until then it shows “in preparation”.",
+  "prep": "in preparation",
+  "resolve": "Mark it",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Papers",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>past papers</b> {y0}–{y1}",
+  "list_title": "{exam} past questions {y0}–{y1}: mark your answers online",
+  "list_desc": "{exam} past papers with the official answer key ({org}). Mark your answers on an online answer sheet and see how many you got right.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "all sittings",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: past paper and answer key",
+  "round_desc": "{exam} {year} past paper with the {org} answer key.",
+  "round_h1": "{exam} {year} <b>past paper & answer key</b>",
+  "round_lead": "{exam} {year} answer key ({org}). ▶ opens an answer sheet loaded with the key and marks it the moment you finish.",
+  "applied": "given {d}",
+  "pick_part": "Find your paper below. Next to each subject, ▶ opens the answer sheet; once you’ve filled it in, it’s marked right away.",
+  "file_prova": "Question paper",
+  "file_gab": "Official answer key",
+  "file_essay": "Essay — question in the official paper",
+  "official": "official file",
+  "whole": "▶ Whole paper · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "cancelled",
+  "open_item": "not marked",
+  "gab": "ans.",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Mark it” works",
+  "how_resolver": "Tap ▶ next to a subject. A new window opens with the answer sheet and a clock set to the real time limit. Shade the answers you chose; when you finish or time runs out, it’s marked against the official key.",
+  "tri_h": "Why your score isn’t just the number right",
+  "tri": "When an exam uses scaled scores, each question’s difficulty counts. That’s why we show the number right by subject.",
+  "faq": [
+   [
+    "Where does the answer key come from?",
+    "From the official answer key ({org}). Cancelled questions count as correct for everyone; questions that are not marked are left out of the score."
+   ],
+   [
+    "Can I mark just one subject?",
+    "Yes. Each subject has its own ▶ button, with the clock cut to match the number of questions."
+   ],
+   [
+    "Is the question paper on this site?",
+    "Only where the exam body allows it. Otherwise we link to the official files ({org}) — keep the paper next to you and shade the answers you chose."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official answer keys. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "Answer sheet",
+  "r_card_hint": "Shade the answers you chose. Tap again to clear. When time runs out, it’s marked automatically.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Mark it now or go back and check.",
+  "r_done_go": "Mark it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The paper opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your score",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By subject",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} solution",
+  "r_sisu": "More exam tools",
+  "r_whole": "Whole paper",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your marked attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers and the time left are saved — come back and you’ll see Resume.",
+   "Pen marks and highlights are kept for each paper.",
+   "Every marked attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have a paper in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other sittings",
+  "r_timeup": "Time’s up. Your paper has been marked.",
+  "r_annulled_note": "Cancelled questions count as correct for everyone.",
+  "e_title": "{exam} {year} · Essay",
+  "e_start": "Start",
+  "e_theme": "Prompt",
+  "e_theme_note": "The question and any passages are in the official question paper. Open the paper to read them.",
+  "e_open_pdf": "Open the official paper",
+  "e_open_rubric": "Chief Examiner’s report",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Hand it in and mark it",
+  "e_self_h": "Mark it yourself with the official guide",
+  "e_self_note": "Pick a level for each part by comparing your answer with the official marking guide and the Chief Examiner’s comments.",
+  "e_total": "Estimated mark",
+  "e_tips_h": "Before you turn it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} essay explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Mark one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} past questions and answers{secs}: mark your answers online",
+  "t_title_1": "{ex} {y} past questions and answers ({a}): mark your answers online",
+  "t_title_n": "{ex} {y} past questions and answers ({a}, {b}): mark your answers online",
+  "t_desc": "{ex} {y} — {what}. Official answer key ({org}){cads}: mark your answers on an online answer sheet and see how many you got right in each subject.",
+  "t_desc_cads": " for {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — answer key & marking",
+  "t_file_label_only": true,
+  "t_card_only": "Answer sheet",
+  "t_card_only_note": "The question paper isn’t posted here — keep the paper next to you and shade the answers you chose.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} marked?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Years with an answer key we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked the official key.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "{n} paper types",
+  "t_home_title": "{cat}: JAMB and WAEC past papers with answer keys | {site}",
+  "result_link": "/ng/category/exams-and-results.html",
+  "names": {
+   "jamb-utme": "JAMB UTME",
+   "waec-wassce": "WAEC WASSCE"
+  },
+  "orgs": {
+   "jamb-utme": "JAMB",
+   "waec-wassce": "WAEC"
+  },
+  "map_video_q": "{exam} {year} question {q} solution",
+  "r_score": "Score",
+  "r_nopdf": "The question paper isn’t posted here. Keep the paper next to you and shade the answers you chose on the answer sheet.",
+  "t_cad_faq_q": "How do I mark my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶ next to a subject. The answer sheet is already loaded with the official key for {cad}{ann}.",
+  "t_cad_faq_ann": " — cancelled questions ({q}) count as correct for everyone",
+  "tabs_all": "All exams"
+ }
+}

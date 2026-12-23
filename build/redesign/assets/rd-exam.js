@@ -188,7 +188,7 @@
       var res = $('#rx-res');
       res.innerHTML = (timeup ? '<p class="tu">' + esc(C.r_timeup) + '</p>' : '') + '<h3>' + esc(C.r_res_h) + '</h3>' +
         '<div class="tiles"><div><small>' + esc(C.r_ok) + '</small><b>' + ok + '</b></div><div><small>' + esc(C.r_wrong) + '</small><b>' + no + '</b></div><div><small>' + esc(C.r_blank) + '</small><b>' + bl + '</b></div>' +
-        (D.pts ? '<div class="sc"><small>' + esc(C.r_score || '') + '</small><b>' + (ok * D.pts[0] - no * D.pts[1]) + '</b><small class="mx">/ ' + (ok + no + bl) * D.pts[0] + '</small></div>' : '') + '</div>' + /* 점수 +맞음 −틀림 / 만점 = 채점 문항 × 맞음 점수 (NEET 720) */
+        (D.pts ? '<div class="sc"><small>' + esc(C.r_score || '') + '</small><b>' + String(ok * D.pts[0] - no * D.pts[1]).replace('.', C.r_dec || '.') + '</b><small class="mx">/ ' + (ok + no + bl) * D.pts[0] + '</small></div>' : '') + '</div>' + /* 점수 +맞음 −틀림 / 만점 = 채점 문항 × 맞음 점수 (NEET 720) */
         '<p class="wr"><b>' + esc(C.r_by_area) + ':</b> ' + Object.keys(by).map(function (k) { return esc(k) + ' ' + by[k][0] + '/' + by[k][1]; }).join(' · ') + '</p>' +
         (wrong.length ? '<p class="wr"><b>' + esc(C.r_wrong_list) + ':</b> ' + wrong.map(function (q) { return '<a href="' + yt(q) + '" target="_blank" rel="noopener">' + q + '</a>'; }).join(', ') + '</p>' : '') +
         '<p class="wr sm">' + esc(C.r_annulled_note) + ' · ' + hms(st.used) + '</p>' +

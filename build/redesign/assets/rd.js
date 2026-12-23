@@ -84,7 +84,16 @@
     /* 문자(SMS)·이메일 — 미국 등 (2026-12-23) */
     if (k === 'sms') { location.href = 'sms:?&body=' + enc(txt + ' ' + u); return; }
     if (k === 'email') { location.href = 'mailto:?subject=' + enc(t) + '&body=' + enc(txt + ' ' + u); return; }
-    if (k === 'wechat') { wxQR(u, btn); return; }  /* 위챗은 공유 주소가 없어 이 페이지 QR 을 띄움 (zh 2026-12-23) */
+    if (k === 'wechat') { wxQR(u, btn); return; }
+    /* 베트남 (vn 2026-12-23): 잘로·메신저는 웹 공유 주소가 공식 계정 번호를 요구해서 — 휴대폰은 기기 공유 창(잘로·메신저 앱이 뜸)·메신저 앱 주소, 컴퓨터는 링크 복사 + 웹 잘로·웹 메신저 열기 */
+    if (k === 'zalo' || k === 'messenger') {
+      var cpb = btn && btn.closest('.rd-share'), cpm = cpb && cpb.querySelector('[data-sh=copy]'), mm = (cpm && cpm.getAttribute('data-msg')) || '✓';
+      var touch = matchMedia('(pointer:coarse)').matches;
+      if (touch && k === 'messenger') { location.href = 'fb-messenger://share/?link=' + enc(u); return; }
+      if (touch && navigator.share) { navigator.share({ title: t, text: txt, url: u }).catch(function () {}); return; }
+      (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { toast(mm); }).catch(function () {});
+      w.open(k === 'zalo' ? 'https://chat.zalo.me/' : 'https://www.messenger.com/', '_blank', 'noopener'); return;
+    }  /* 위챗은 공유 주소가 없어 이 페이지 QR 을 띄움 (zh 2026-12-23) */
     if (k === 'fav') { var h1 = $('h1'); var now = toggleFav(path, ((h1 && h1.textContent) || t).replace(/\s+/g, ' ').trim().slice(0, 70)); syncFav(); drawSaved(); toast(now ? '★' : '☆'); return; }
     var copy = function (msg) { (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { toast(msg); }).catch(function () { w.prompt('', u); }); };
     var L = w.RD_T || {};

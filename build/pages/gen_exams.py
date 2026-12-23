@@ -360,9 +360,12 @@ def part_minutes(r, sec=None):
     return round(d * (sec['to'] - sec['from'] + 1) / (q1 - q0 + 1))
 
 
-def hm(m):
+def hm(m, D=None):
     if not m:
         return ''
+    E = (D or {}).get('exam') or {}
+    if E.get('t_hm'):  # 나라 말 시간 표기 (터키 '1 sa 20 dk' / '75 dk' — 데이터 파일 exam.t_hm·t_m, tr 2026-12-23)
+        return E['t_hm'].replace('{h}', str(m // 60)).replace('{m}', str(m % 60)) if m >= 60 else E.get('t_m', '{m} min').replace('{m}', str(m))
     return '%dh%02d' % (m // 60, m % 60) if m >= 60 else '%d min' % m
 
 
@@ -500,7 +503,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         whole = ''
         if k and len(rd['sections']) > 1:
             whole = '<a class="gfull" href="%s" target="_blank" rel="noopener">%s</a>' % (
-                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=nq, t=(' · ' + hm(dur)) if dur else '')))
+                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=nq, t=(' · ' + hm(dur, D)) if dur else '')))
         grid = ''
         if k:
             stabs = ''.join('<button type="button" class="st%s" data-s="%d">%s</button>' % (' on' if si == 0 else '', si, esc(short_sec(s['name_local']))) for si, s in enumerate(rd['sections']))
@@ -543,7 +546,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         facts.append(X(D, 'applied', d=fmt_date(date, D)))
     facts.append(L(D, 't_nq', '{n} questões', n=nq))
     if dur:
-        facts.append(hm(dur))
+        facts.append(hm(dur, D))
     opts = data['options']
     facts.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(opts), a=opts[0], b=opts[-1]))
     faq = [(q.replace('{org}', org), a.replace('{org}', org)) for q, a in E['faq']]

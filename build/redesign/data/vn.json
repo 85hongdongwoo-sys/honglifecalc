@@ -1,0 +1,1782 @@
+{
+ "cc": "vn",
+ "lang": "vi",
+ "country": "Việt Nam",
+ "flag": "🇻🇳",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "vi-VN",
+ "_note": "Tiếng Việt (/vn/). 만드는 스크립트: data/_make_vn.py",
+ "cat_dir": "danh-muc",
+ "exam_dir": "thi",
+ "notices_slug": "cap-nhat-moi.html",
+ "faq_slug": "hoi-dap.html",
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/",
+  "car": "/en/",
+  "games": "/en/"
+ },
+ "share": [
+  "zalo",
+  "facebook",
+  "messenger",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "exclude": [
+  "/vn/tinh-gio-lam-viec.html",
+  "/vn/tinh-tien-dien.html",
+  "/vn/home/tinh-ga-tay-moi-nguoi.html",
+  "/vn/tinh-lai-vay.html",
+  "/vn/tinh-lai-kep-2.html"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Kết quả chỉ mang tính tham khảo, không thay cho tư vấn y khoa. Hãy hỏi ý kiến bác sĩ hoặc nhân viên y tế.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "biz"
+ ],
+ "legal_note": "Kết quả là số ước tính để lập kế hoạch, không phải tư vấn thuế, pháp lý hay đầu tư. Quy định và mức thuế có thể thay đổi — hãy luôn kiểm tra nguồn chính thức hoặc hỏi chuyên gia.",
+ "rules": [
+  [
+   "/vn/benefits/",
+   "benefits"
+  ],
+  [
+   "/vn/money/",
+   "money"
+  ],
+  [
+   "/vn/home/",
+   "tools"
+  ],
+  [
+   "/vn/health/",
+   "health"
+  ],
+  [
+   "/vn/iq/",
+   "games"
+  ],
+  [
+   "/vn/mbti/",
+   "games"
+  ],
+  [
+   "/vn/zodiac/",
+   "games"
+  ],
+  [
+   "/vn/saju/",
+   "games"
+  ],
+  [
+   "/vn/math/",
+   "math"
+  ],
+  [
+   "/vn/science/",
+   "sci"
+  ],
+  [
+   "/vn/tech/",
+   "tech"
+  ],
+  [
+   "/vn/convert/",
+   "conv"
+  ],
+  [
+   "/vn/thi/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/vn/iq/",
+  "/vn/mbti/",
+  "/vn/zodiac/",
+  "/vn/saju/"
+ ],
+ "overrides": {
+  "/vn/luong-gross-net.html": "gw",
+  "/vn/luong-toi-thieu-vung.html": "gw",
+  "/vn/tinh-luong-lam-them-gio.html": "gw",
+  "/vn/tinh-ngay-phep-nam.html": "gw",
+  "/vn/tro-cap-thoi-viec.html": "gw",
+  "/vn/money/tinh-luong-moi-giay.html": "gw",
+  "/vn/money/tinh-thu-nhap-hang-nam.html": "gw",
+  "/vn/home/doi-gio-sang-thap-phan.html": "gw",
+  "/vn/thue-thu-nhap-ca-nhan.html": "tax",
+  "/vn/thue-gtgt.html": "tax",
+  "/vn/thue-chuyen-nhuong-bat-dong-san.html": "tax",
+  "/vn/thue-chuyen-nhuong-chung-khoan.html": "tax",
+  "/vn/thue-thua-ke-qua-tang.html": "tax",
+  "/vn/tinh-luong-huu.html": "benefits",
+  "/vn/tro-cap-thai-san.html": "benefits",
+  "/vn/tro-cap-that-nghiep.html": "benefits",
+  "/vn/lai-vay-mua-nha.html": "estate",
+  "/vn/money/tinh-tien-tra-truoc-mua-nha.html": "estate",
+  "/vn/money/tinh-gia-moi-met-vuong.html": "estate",
+  "/vn/money/chia-tien-thue-nha.html": "estate",
+  "/vn/money/tien-thue-nha-theo-ngay.html": "estate",
+  "/vn/home/tinh-dien-tich-san-nha.html": "estate",
+  "/vn/home/tinh-so-vien-gach.html": "estate",
+  "/vn/lai-tiet-kiem.html": "save",
+  "/vn/tinh-lai-kep.html": "save",
+  "/vn/tinh-lai-kep-2.html": "save",
+  "/vn/tiet-kiem-muc-tieu.html": "save",
+  "/vn/quy-du-phong.html": "save",
+  "/vn/tinh-tien-nghi-huu.html": "save",
+  "/vn/tinh-lam-phat.html": "save",
+  "/vn/money/quy-tac-72.html": "save",
+  "/vn/money/chuyen-doi-apr-apy.html": "save",
+  "/vn/money/tinh-lai-kep-theo-ngay.html": "save",
+  "/vn/money/bao-lau-thanh-trieu-phu.html": "save",
+  "/vn/money/tien-can-de-nghi-huu.html": "save",
+  "/vn/money/tinh-ty-le-tiet-kiem.html": "save",
+  "/vn/tinh-tien-tra-gop.html": "money",
+  "/vn/tinh-lai-vay.html": "money",
+  "/vn/chia-thu-nhap-50-30-20.html": "money",
+  "/vn/money/tinh-lai-don-khoan-vay.html": "money",
+  "/vn/money/tinh-gop-no.html": "money",
+  "/vn/money/ty-le-su-dung-tin-dung.html": "money",
+  "/vn/money/lap-ngan-sach-hang-thang.html": "money",
+  "/vn/money/tinh-tai-san-rong.html": "money",
+  "/vn/money/du-tru-chi-phi-dam-cuoi.html": "money",
+  "/vn/money/cach-tinh-roi.html": "biz",
+  "/vn/tinh-chi-phi-xang.html": "car",
+  "/vn/home/tinh-chi-phi-xang.html": "car",
+  "/vn/home/tinh-tieu-hao-nhien-lieu.html": "car",
+  "/vn/convert/doi-mpg-sang-lit-100km.html": "car",
+  "/vn/doi-ngay-am-duong.html": "tools",
+  "/vn/tinh-so-ngay.html": "tools",
+  "/vn/tinh-so-ngay-giua-hai-ngay.html": "tools",
+  "/vn/tinh-tuoi.html": "tools",
+  "/vn/dem-nguoc-giang-sinh.html": "tools",
+  "/vn/dong-ho-bam-gio-online.html": "tools",
+  "/vn/dem-so-tu.html": "tools",
+  "/vn/tinh-tien-dien-thiet-bi.html": "tools",
+  "/vn/tinh-chi-phi-du-lich.html": "tools",
+  "/vn/ten-tieng-han-cua-ban.html": "tools",
+  "/vn/tinh-diem-xet-tot-nghiep-thpt.html": "exam",
+  "/vn/diem-can-de-do-tot-nghiep.html": "exam",
+  "/vn/tinh-diem-xet-tuyen-dai-hoc.html": "exam",
+  "/vn/diem-uu-tien-xet-tuyen.html": "exam",
+  "/vn/home/tinh-diem-trung-binh.html": "exam",
+  "/vn/home/tinh-diem-thi-cuoi-ky.html": "exam",
+  "/vn/home/tinh-diem-bai-kiem-tra.html": "exam",
+  "/vn/money/neu-dau-tu-tu-truoc.html": "stock",
+  "/vn/money/tinh-cagr.html": "stock",
+  "/vn/money/tinh-ty-suat-co-tuc.html": "stock",
+  "/vn/money/tinh-ty-suat-loi-nhuan.html": "stock",
+  "/vn/tinh-bmi.html": "health",
+  "/vn/tinh-tuoi-tho.html": "health",
+  "/vn/tinh-ngay-rung-trung.html": "health",
+  "/vn/tinh-ngay-du-sinh.html": "baby",
+  "/vn/health/chuan-tang-truong-tre-who.html": "baby",
+  "/vn/health/du-doan-chieu-cao-cua-con.html": "baby",
+  "/vn/health/luong-sua-cho-be-moi-ngay.html": "baby",
+  "/vn/health/tang-can-khi-mang-thai.html": "baby",
+  "/vn/health/tinh-ngay-phoi-lam-to.html": "baby",
+  "/vn/health/tinh-ngay-thu-thai-du-sinh.html": "baby",
+  "/vn/health/tinh-ngay-thu-thai.html": "baby",
+  "/vn/health/tinh-nhom-mau-cua-con.html": "baby",
+  "/vn/health/tuoi-hieu-chinh-tre-sinh-non.html": "baby",
+  "/vn/percentage-calculator.html": "math",
+  "/vn/fraction-calculator.html": "math",
+  "/vn/root-exponent-calculator.html": "math",
+  "/vn/calculator.html": "math",
+  "/vn/scientific-calculator.html": "math",
+  "/vn/test-iq-mien-phi.html": "games",
+  "/vn/trac-nghiem-mbti.html": "games",
+  "/vn/do-hop-nhau-mbti.html": "games",
+  "/vn/test-do-hop-kpop.html": "games",
+  "/vn/tu-vi-2027.html": "games",
+  "/vn/xem-la-so-tu-tru.html": "games",
+  "/vn/math/tinh-bach-phan-vi-iq.html": "games",
+  "/vn/benefits/": "benefits"
+ },
+ "cards": {
+  "/vn/tinh-chi-phi-xang.html": {
+   "name": "Tính chi phí xăng mỗi người"
+  },
+  "/vn/home/tinh-chi-phi-xang.html": {
+   "name": "Chi phí xăng và nhiên liệu chuyến đi"
+  },
+  "/vn/home/luong-thuc-an-cho-meo.html": {
+   "name": "Lượng thức ăn cho chó mèo"
+  },
+  "/vn/tinh-so-ngay.html": {
+   "name": "Cộng trừ ngày, đếm ngược"
+  },
+  "/vn/math/tinh-dien-tich-hinh-tron.html": {
+   "name": "Tính diện tích hình tròn"
+  },
+  "/vn/tinh-lai-kep-2.html": {
+   "name": "Lãi kép có gửi thêm hằng tháng"
+  },
+  "/vn/calculator.html": {
+   "name": "Máy tính bỏ túi online"
+  },
+  "/vn/diem-uu-tien-xet-tuyen.html": {
+   "name": "Điểm ưu tiên xét tuyển"
+  },
+  "/vn/tinh-diem-xet-tot-nghiep-thpt.html": {
+   "name": "Tính điểm xét tốt nghiệp THPT"
+  },
+  "/vn/diem-can-de-do-tot-nghiep.html": {
+   "name": "Cần bao nhiêu điểm để đỗ tốt nghiệp?"
+  }
+ },
+ "folds_default": [
+  [
+   "Nguồn chính thức",
+   [
+    [
+     "Cổng Thông tin điện tử Chính phủ",
+     "https://chinhphu.vn/"
+    ],
+    [
+     "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+     "https://vbpl.vn/"
+    ]
+   ]
+  ],
+  [
+   "Thuế & tài chính",
+   [
+    [
+     "Cục Thuế",
+     "https://www.gdt.gov.vn/"
+    ],
+    [
+     "Bộ Tài chính",
+     "https://mof.gov.vn/"
+    ]
+   ]
+  ],
+  [
+   "Bảo hiểm xã hội",
+   [
+    [
+     "Bảo hiểm xã hội Việt Nam",
+     "https://baohiemxahoi.gov.vn/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "luong-va-viec-lam",
+   "name": "Lương & việc làm",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Đổi lương Gross sang Net, lương tối thiểu vùng, lương làm thêm giờ, ngày phép năm và trợ cấp thôi việc.",
+   "about": "Công cụ cho người đi làm ở Việt Nam: đổi lương Gross sang Net sau bảo hiểm và thuế TNCN, tra lương tối thiểu vùng theo tháng và theo giờ, tính lương làm thêm giờ 150%, 200%, 300% và làm thêm ban đêm, ngày nghỉ phép năm theo thâm niên, trợ cấp thôi việc và mất việc làm.",
+   "ex": "lương Net, làm thêm giờ",
+   "subcats": [
+    [
+     "Lương Gross – Net",
+     "gross|net|thu-nhap|moi-giay"
+    ],
+    [
+     "Lương tối thiểu",
+     "toi-thieu"
+    ],
+    [
+     "Làm thêm giờ",
+     "lam-them|thap-phan"
+    ],
+    [
+     "Nghỉ phép",
+     "phep"
+    ],
+    [
+     "Thôi việc",
+     "thoi-viec"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pháp luật lao động",
+     [
+      [
+       "Bộ Nội vụ",
+       "https://moha.gov.vn/"
+      ],
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thuế thu nhập",
+     [
+      [
+       "Cục Thuế",
+       "https://www.gdt.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Bảo hiểm",
+     [
+      [
+       "Bảo hiểm xã hội Việt Nam",
+       "https://baohiemxahoi.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "thue",
+   "name": "Thuế",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Thuế thu nhập cá nhân 2026, thuế GTGT (VAT), thuế chuyển nhượng nhà đất, chứng khoán, thừa kế và quà tặng.",
+   "about": "Công cụ tính thuế cho cá nhân: thuế thu nhập cá nhân từ tiền lương 2026 (so sánh biểu mới 5 bậc và biểu cũ 7 bậc), cộng hoặc tách thuế GTGT 8% và 10%, thuế TNCN 2% khi chuyển nhượng bất động sản, thuế 0,1% khi bán chứng khoán, cùng thuế TNCN với thu nhập từ thừa kế, quà tặng và trúng thưởng.",
+   "ex": "thuế TNCN, VAT",
+   "subcats": [
+    [
+     "Thuế TNCN",
+     "thu-nhap-ca-nhan|thua-ke"
+    ],
+    [
+     "Thuế GTGT (VAT)",
+     "gtgt"
+    ],
+    [
+     "Nhà đất",
+     "bat-dong-san"
+    ],
+    [
+     "Chứng khoán",
+     "chung-khoan"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Thuế",
+     [
+      [
+       "Cục Thuế",
+       "https://www.gdt.gov.vn/"
+      ],
+      [
+       "Bộ Tài chính",
+       "https://mof.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Văn bản pháp luật",
+     [
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thủ tục",
+     [
+      [
+       "Cổng Dịch vụ công quốc gia",
+       "https://dichvucong.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "bao-hiem-va-tro-cap",
+   "name": "Bảo hiểm & trợ cấp",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Lương hưu theo Luật BHXH 2024, tiền thai sản, trợ cấp thất nghiệp và các chế độ hỗ trợ của Nhà nước.",
+   "about": "Công cụ về bảo hiểm xã hội và trợ cấp: tỷ lệ hưởng lương hưu theo Luật Bảo hiểm xã hội 2024, tiền chế độ thai sản, trợ cấp thất nghiệp theo mức lương đóng bảo hiểm, cùng tổng hợp các chế độ hỗ trợ của Nhà nước. Điều kiện hưởng nên được kiểm tra lại với cơ quan bảo hiểm xã hội.",
+   "ex": "lương hưu, thai sản",
+   "subcats": [
+    [
+     "Lương hưu",
+     "huu"
+    ],
+    [
+     "Thai sản",
+     "thai-san"
+    ],
+    [
+     "Thất nghiệp",
+     "that-nghiep"
+    ],
+    [
+     "Chế độ hỗ trợ",
+     "benefits/"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Bảo hiểm xã hội",
+     [
+      [
+       "Bảo hiểm xã hội Việt Nam",
+       "https://baohiemxahoi.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Chính sách",
+     [
+      [
+       "Bộ Nội vụ",
+       "https://moha.gov.vn/"
+      ],
+      [
+       "Cổng Thông tin điện tử Chính phủ",
+       "https://chinhphu.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thủ tục",
+     [
+      [
+       "Cổng Dịch vụ công quốc gia",
+       "https://dichvucong.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "nha-dat-va-vay-mua-nha",
+   "name": "Nhà đất & vay mua nhà",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Lãi vay mua nhà trả góp, tiền trả trước, giá mỗi mét vuông, chia tiền thuê nhà và số viên gạch lát nền.",
+   "about": "Công cụ khi mua, thuê và sửa nhà: số tiền trả góp hằng tháng khi vay mua nhà, khoản trả trước và tỷ lệ cho vay trên giá trị nhà, giá mỗi mét vuông, chia tiền thuê nhà ở ghép, tiền thuê theo ngày khi dọn vào hay dọn ra, diện tích sàn và số viên gạch lát nền.",
+   "ex": "vay mua nhà, trả trước",
+   "subcats": [
+    [
+     "Vay mua nhà",
+     "vay-mua-nha|tra-truoc"
+    ],
+    [
+     "Thuê nhà",
+     "thue-nha"
+    ],
+    [
+     "Diện tích & giá",
+     "met-vuong|dien-tich|vien-gach"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Nhà ở & xây dựng",
+     [
+      [
+       "Bộ Xây dựng",
+       "https://moc.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Tín dụng",
+     [
+      [
+       "Ngân hàng Nhà nước Việt Nam",
+       "https://www.sbv.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Văn bản pháp luật",
+     [
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "tiet-kiem-va-huu-tri",
+   "name": "Tiết kiệm & hưu trí",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Lãi tiết kiệm ngân hàng, lãi kép, quỹ dự phòng, tiết kiệm theo mục tiêu, lạm phát và tiền cần để nghỉ hưu.",
+   "about": "Công cụ để dành tiền: lãi tiết kiệm ngân hàng gửi bao nhiêu được bao nhiêu, lãi kép có gửi thêm hằng tháng, quy tắc 72, đổi APR sang APY, quỹ dự phòng khẩn cấp, mỗi tháng cần để dành bao nhiêu cho một mục tiêu, ảnh hưởng của lạm phát và số tiền cần tích lũy để nghỉ hưu.",
+   "ex": "lãi tiết kiệm, lãi kép",
+   "subcats": [
+    [
+     "Lãi tiết kiệm",
+     "tiet-kiem.html|lai-kep|quy-tac-72|apr"
+    ],
+    [
+     "Mục tiêu & dự phòng",
+     "muc-tieu|du-phong|trieu-phu|ty-le-tiet-kiem"
+    ],
+    [
+     "Nghỉ hưu",
+     "huu"
+    ],
+    [
+     "Lạm phát",
+     "lam-phat"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Ngân hàng",
+     [
+      [
+       "Ngân hàng Nhà nước Việt Nam",
+       "https://www.sbv.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Tiền gửi",
+     [
+      [
+       "Bảo hiểm tiền gửi Việt Nam",
+       "https://div.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thống kê giá cả",
+     [
+      [
+       "Cục Thống kê",
+       "https://www.nso.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "vay-va-chi-tieu",
+   "name": "Vay & chi tiêu",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Tiền trả góp khoản vay, lãi đơn, gộp nợ, tỷ lệ sử dụng thẻ tín dụng, ngân sách 50/30/20 và chi phí đám cưới.",
+   "about": "Công cụ quản lý nợ và chi tiêu: số tiền trả góp mỗi tháng, lãi đơn khoản vay, vay hợp nhất có tiết kiệm không, tỷ lệ sử dụng tín dụng, chia thu nhập theo quy tắc 50/30/20, lập ngân sách hằng tháng, tài sản ròng và dự trù chi phí đám cưới.",
+   "ex": "trả góp, ngân sách",
+   "subcats": [
+    [
+     "Vay & trả góp",
+     "tra-gop|lai-vay|lai-don"
+    ],
+    [
+     "Nợ & tín dụng",
+     "gop-no|tin-dung"
+    ],
+    [
+     "Ngân sách",
+     "50-30-20|ngan-sach|dam-cuoi"
+    ],
+    [
+     "Tài sản",
+     "tai-san"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tín dụng",
+     [
+      [
+       "Ngân hàng Nhà nước Việt Nam",
+       "https://www.sbv.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Tài chính",
+     [
+      [
+       "Bộ Tài chính",
+       "https://mof.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Văn bản pháp luật",
+     [
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "kinh-doanh",
+   "name": "Kinh doanh",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Tỷ suất hoàn vốn (ROI) và ROI hằng năm cho dự án kinh doanh.",
+   "about": "Công cụ cho người kinh doanh: tính tỷ suất hoàn vốn ROI và ROI quy ra hằng năm. Thuế GTGT nằm trong mục Thuế.",
+   "ex": "ROI",
+   "subcats": [
+    [
+     "ROI",
+     "roi"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Thuế",
+     [
+      [
+       "Cục Thuế",
+       "https://www.gdt.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thủ tục",
+     [
+      [
+       "Cổng Dịch vụ công quốc gia",
+       "https://dichvucong.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Văn bản pháp luật",
+     [
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "xe-va-xang",
+   "name": "Xe & xăng",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Chi phí xăng cho chuyến đi và mỗi người, mức tiêu hao nhiên liệu L/100 km và đổi MPG.",
+   "about": "Công cụ cho người đi xe: chi phí xăng và lượng nhiên liệu cho một chuyến đi, chia tiền xăng mỗi người, mức tiêu hao nhiên liệu theo L/100 km và km/L, đổi MPG sang lít/100 km.",
+   "ex": "tiền xăng, L/100 km",
+   "subcats": [
+    [
+     "Chi phí xăng",
+     "chi-phi-xang"
+    ],
+    [
+     "Tiêu hao nhiên liệu",
+     "tieu-hao|mpg"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Xăng dầu",
+     [
+      [
+       "Bộ Công Thương",
+       "https://moit.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Văn bản pháp luật",
+     [
+      [
+       "Cơ sở dữ liệu quốc gia về văn bản pháp luật",
+       "https://vbpl.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "tien-ich-hang-ngay",
+   "name": "Tiện ích hằng ngày",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Đổi ngày âm dương, đếm số ngày, tính tuổi, tiền điện thiết bị, đếm từ, bấm giờ và công cụ nhà bếp.",
+   "about": "Tiện ích dùng hằng ngày: đổi ngày âm lịch – dương lịch, đếm số ngày giữa hai ngày, tính tuổi chính xác, đếm ngược Giáng sinh, đồng hồ bấm giờ, đếm số từ, tiền điện của từng thiết bị, chi phí du lịch, so sánh giá theo đơn vị, công thức nấu ăn, tuổi chó mèo và tên tiếng Hàn của bạn.",
+   "ex": "lịch âm, số ngày",
+   "subcats": [
+    [
+     "Ngày & giờ",
+     "am-duong|so-ngay|tuoi.html|giang-sinh|bam-gio|gio-phut|chenh-lech|yeu-nhau"
+    ],
+    [
+     "Điện & nhà cửa",
+     "dien"
+    ],
+    [
+     "Mua sắm & du lịch",
+     "gia|dang-ky|du-lich"
+    ],
+    [
+     "Nhà bếp",
+     "cup|cong-thuc|khuon|trung|gao|ca-phe|pizza"
+    ],
+    [
+     "Thú cưng",
+     "cho|meo"
+    ],
+    [
+     "Chữ & đọc",
+     "tu.html|doc|go-phim|thuyet-trinh|tieng-han"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Điện",
+     [
+      [
+       "Tập đoàn Điện lực Việt Nam (EVN)",
+       "https://www.evn.com.vn/"
+      ],
+      [
+       "Bộ Công Thương",
+       "https://moit.gov.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thủ tục",
+     [
+      [
+       "Cổng Dịch vụ công quốc gia",
+       "https://dichvucong.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "thi-cu-va-tuyen-sinh",
+   "name": "Thi cử & tuyển sinh",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Điểm xét tốt nghiệp THPT, điểm cần để đỗ, điểm xét tuyển đại học, điểm ưu tiên và điểm trung bình.",
+   "about": "Công cụ cho học sinh lớp 12 và thí sinh: tính điểm xét tốt nghiệp THPT, tính ngược điểm thi cần đạt để đỗ tốt nghiệp từ học bạ, điểm xét tuyển đại học gồm tổng 3 môn và điểm ưu tiên, điểm ưu tiên thực được cộng, cùng điểm trung bình có trọng số. Đáp án chính thức của Kỳ thi tốt nghiệp THPT đang được chúng tôi chuẩn bị.",
+   "ex": "điểm tốt nghiệp, xét tuyển",
+   "subcats": [
+    [
+     "Tốt nghiệp THPT",
+     "tot-nghiep"
+    ],
+    [
+     "Xét tuyển đại học",
+     "xet-tuyen"
+    ],
+    [
+     "Điểm trung bình",
+     "diem-trung-binh|diem-thi|diem-bai"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Thi & tuyển sinh",
+     [
+      [
+       "Bộ Giáo dục và Đào tạo",
+       "https://moet.gov.vn/"
+      ],
+      [
+       "Cổng thông tin thi tốt nghiệp THPT",
+       "https://thisinh.thitotnghiepthpt.edu.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thủ tục",
+     [
+      [
+       "Cổng Dịch vụ công quốc gia",
+       "https://dichvucong.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "chung-khoan-va-dau-tu",
+   "name": "Chứng khoán & đầu tư",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Nếu đầu tư từ trước, CAGR, tỷ suất cổ tức và tỷ suất lợi nhuận đầu tư.",
+   "about": "Công cụ đầu tư: nếu đầu tư từ trước thì giờ được bao nhiêu, tốc độ tăng trưởng kép hằng năm (CAGR), tỷ suất cổ tức và tỷ lệ chi trả, tỷ suất lợi nhuận khi có nộp thêm và rút ra. Giá trị đầu tư có thể tăng hoặc giảm; kết quả trong quá khứ không bảo đảm kết quả tương lai.",
+   "ex": "CAGR, cổ tức",
+   "subcats": [
+    [
+     "Lợi nhuận",
+     "cagr|loi-nhuan|dau-tu"
+    ],
+    [
+     "Cổ tức",
+     "co-tuc"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Thị trường chứng khoán",
+     [
+      [
+       "Ủy ban Chứng khoán Nhà nước",
+       "https://ssc.gov.vn/"
+      ],
+      [
+       "Sở Giao dịch Chứng khoán TP.HCM",
+       "https://www.hsx.vn/"
+      ]
+     ]
+    ],
+    [
+     "Thuế đầu tư",
+     [
+      [
+       "Cục Thuế",
+       "https://www.gdt.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "suc-khoe",
+   "name": "Sức khỏe",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI người châu Á, calo, tỷ lệ mỡ, chạy bộ, giấc ngủ và chu kỳ kinh nguyệt.",
+   "about": "Công cụ sức khỏe và thể dục: BMI và cân nặng lý tưởng, nhu cầu calo và protein, tỷ lệ mỡ cơ thể, pace chạy bộ, nhịp tim, giờ đi ngủ, chu kỳ kinh nguyệt và ngày rụng trứng, cai thuốc lá. Kết quả chỉ là ước tính và không thay cho lời khuyên của bác sĩ.",
+   "ex": "BMI, calo",
+   "subcats": [
+    [
+     "Cân nặng & dinh dưỡng",
+     "bmi|bmr|tdee|can-nang|calo|macro|protein|carb|mo|nac|nuoc|khung|dang-nguoi|vong-eo|giam-can"
+    ],
+    [
+     "Tập luyện",
+     "1rm|rep|pace|chay|buoc|nhip-tim|leo-nui|phan-xa"
+    ],
+    [
+     "Giấc ngủ",
+     "ngu"
+    ],
+    [
+     "Kinh nguyệt",
+     "kinh-nguyet|rung-trung|hoang-the|tranh-thai"
+    ],
+    [
+     "Thuốc lá & rượu",
+     "thuoc-la|ruou|con|caffeine"
+    ],
+    [
+     "Khác",
+     "tuoi-tho|huyet-ap|chong-nang"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "mang-thai-va-tre-em",
+   "name": "Mang thai & trẻ em",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Ngày dự sinh, ngày thử thai, tăng cân khi mang thai, lượng sữa cho bé và chuẩn tăng trưởng WHO.",
+   "about": "Công cụ cho mẹ bầu và em bé: ngày dự sinh và tuổi thai, ngày thụ thai và ngày phôi làm tổ, khi nào nên thử thai, tăng cân khi mang thai, lượng sữa cho bé mỗi ngày, chuẩn cân nặng chiều cao theo WHO, tuổi hiệu chỉnh trẻ sinh non, dự đoán chiều cao và nhóm máu của con. Kết quả chỉ là ước tính và không thay cho khám thai hay tư vấn của bác sĩ.",
+   "ex": "ngày dự sinh, sữa cho bé",
+   "subcats": [
+    [
+     "Mang thai",
+     "du-sinh|thu-thai|lam-to|mang-thai"
+    ],
+    [
+     "Em bé & trẻ nhỏ",
+     "sua|tre|chieu-cao|nhom-mau"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Y tế",
+     [
+      [
+       "Bộ Y tế",
+       "https://moh.gov.vn/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "toan-hoc",
+   "name": "Toán học",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Phần trăm, phân số, hình học, phương trình, thống kê và máy tính khoa học.",
+   "about": "Công cụ toán học và thống kê có lời giải từng bước: phần trăm và chênh lệch phần trăm, phân số, diện tích và thể tích, giải phương trình và ma trận, xác suất, trung bình, độ lệch chuẩn và máy tính khoa học.",
+   "ex": "phần trăm, phân số",
+   "subcats": [
+    [
+     "Phần trăm",
+     "percentage|phan-tram"
+    ],
+    [
+     "Hình học",
+     "dien-tich|the-tich|chu-vi|tam-giac|hinh|canh-huyen|he-so-goc|luong-giac|sin-cos|goc|cos"
+    ],
+    [
+     "Đại số",
+     "phuong-trinh|ma-tran|dinh-thuc|logarit|luy-thua|giai-thua|root|fraction|phan-so|modulo|ti-le|ti-so|nguyen-to|ucln|co-so|la-ma"
+    ],
+    [
+     "Thống kê & xác suất",
+     "trung-binh|lech-chuan|thong-ke|phan-vi|xac-suat|xuc-xac|dong-xu|ngau-nhien|hoi-quy|z-score|monty|xo-so"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "khoa-hoc",
+   "name": "Khoa học",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Định luật Ohm, khí lý tưởng, lực F = ma, động năng, khối lượng riêng, nồng độ mol và nhiệt độ.",
+   "about": "Công cụ vật lý và hóa học có hiển thị công thức.",
+   "ex": "định luật Ohm, nồng độ mol",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "cong-nghe",
+   "name": "Công nghệ",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Đổi đơn vị byte và tạo mật khẩu ngẫu nhiên.",
+   "about": "Công cụ công nghệ: đổi KB, MB, GB, TB (cả KiB, MiB) và tạo mật khẩu mạnh, an toàn.",
+   "ex": "byte, mật khẩu",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "doi-don-vi",
+   "name": "Đổi đơn vị",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Độ dài, khối lượng, diện tích đất, triệu – tỷ – nghìn tỷ, size quần áo, giày và màn hình.",
+   "about": "Đổi đơn vị dùng hằng ngày: độ dài, khối lượng, thể tích, diện tích đất, triệu sang tỷ và nghìn tỷ, inch sang cm, size quần áo, giày, nhẫn, nệm, khổ giấy và kích thước tivi.",
+   "ex": "inch sang cm, triệu sang tỷ",
+   "subcats": [
+    [
+     "Đơn vị đo",
+     "don-vi|gallon|pound|feet|inch|radian|ma-luc|cup|mg|ap-suat|cong-suat"
+    ],
+    [
+     "Size & kích thước",
+     "size|nem|kho-giay|chieu-cao"
+    ],
+    [
+     "Màn hình & ảnh",
+     "man-hinh|tivi|phan-giai|anh"
+    ],
+    [
+     "Số lớn",
+     "trieu|ty"
+    ],
+    [
+     "Giờ & ngày",
+     "gio|mui-gio|nam-nhuan|thu-trong-tuan"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "trac-nghiem-va-giai-tri",
+   "name": "Trắc nghiệm & giải trí",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Test IQ, trắc nghiệm MBTI, độ hợp nhau MBTI và K-pop, lá số Tứ Trụ và tử vi 2027.",
+   "about": "Trắc nghiệm và giải trí ngay trên trình duyệt: test IQ 120 câu, trắc nghiệm MBTI 16 nhóm tính cách, bảng độ hợp nhau MBTI, độ hợp K-pop, lá số Tứ Trụ kiểu Hàn Quốc và tử vi theo năm. Kết quả chỉ để giải trí.",
+   "ex": "test IQ, MBTI, tử vi",
+   "subcats": [
+    [
+     "IQ",
+     "iq"
+    ],
+    [
+     "MBTI",
+     "mbti"
+    ],
+    [
+     "Tứ Trụ & tử vi",
+     "saju|tu-tru|tu-vi|zodiac"
+    ],
+    [
+     "K-pop",
+     "kpop"
+    ]
+   ],
+   "examples": [
+    [
+     "Ý nghĩa điểm IQ",
+     "iq/"
+    ],
+    [
+     "Độ hợp MBTI",
+     "mbti/"
+    ],
+    [
+     "Tuổi con gì",
+     "zodiac/"
+    ],
+    [
+     "Tứ Trụ",
+     "saju/"
+    ]
+   ]
+  },
+  {
+   "id": "ai",
+   "slug": "ai-va-kinh-doanh",
+   "name": "AI & kinh doanh",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Chi phí công cụ trí tuệ nhân tạo và các phép tính cho kinh doanh.",
+   "about": "Công cụ về chi phí trí tuệ nhân tạo (AI) và các phép tính cho kinh doanh.",
+   "ex": "chi phí AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Tết Nguyên đán · lịch âm, chi tiêu và tiết kiệm",
+   "sd": "Được xem nhiều nhất lúc này",
+   "items": [
+    "/vn/doi-ngay-am-duong.html",
+    "/vn/luong-gross-net.html",
+    "/vn/chia-thu-nhap-50-30-20.html",
+    "/vn/tinh-chi-phi-du-lich.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Quyết toán thuế TNCN và ôn thi tốt nghiệp",
+   "sd": "Được xem nhiều nhất lúc này",
+   "items": [
+    "/vn/thue-thu-nhap-ca-nhan.html",
+    "/vn/luong-gross-net.html",
+    "/vn/tinh-diem-xet-tot-nghiep-thpt.html",
+    "/vn/diem-can-de-do-tot-nghiep.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Mùa thi tốt nghiệp THPT và xét tuyển đại học",
+   "sd": "Được xem nhiều nhất lúc này",
+   "items": [
+    "/vn/tinh-diem-xet-tot-nghiep-thpt.html",
+    "/vn/tinh-diem-xet-tuyen-dai-hoc.html",
+    "/vn/diem-uu-tien-xet-tuyen.html",
+    "/vn/diem-can-de-do-tot-nghiep.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Cuối năm · tiết kiệm, vay mua nhà và nghỉ hưu",
+   "sd": "Được xem nhiều nhất lúc này",
+   "items": [
+    "/vn/lai-tiet-kiem.html",
+    "/vn/lai-vay-mua-nha.html",
+    "/vn/tinh-luong-huu.html",
+    "/vn/tinh-tien-nghi-huu.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Điểm xét tốt nghiệp THPT: 4 môn thi và học bạ 3 năm",
+  "text": "Nhập điểm 4 môn thi và điểm trung bình cả năm lớp 10, 11, 12 để xem ngay điểm xét tốt nghiệp, cộng điểm ưu tiên nếu có.",
+  "href": "/vn/tinh-diem-xet-tot-nghiep-thpt.html",
+  "sec": "Gợi ý tuần này",
+  "sd": "Công cụ chúng tôi khuyên dùng trước",
+  "omr_title": "Bài thi của bạn"
+ },
+ "topics": [
+  {
+   "name": "Lương & thuế",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/vn/luong-gross-net.html",
+    "/vn/thue-thu-nhap-ca-nhan.html",
+    "/vn/tinh-luong-lam-them-gio.html",
+    "/vn/luong-toi-thieu-vung.html"
+   ]
+  },
+  {
+   "name": "Bảo hiểm & nghỉ hưu",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/vn/tinh-luong-huu.html",
+    "/vn/tro-cap-thai-san.html",
+    "/vn/tro-cap-that-nghiep.html",
+    "/vn/tinh-tien-nghi-huu.html"
+   ]
+  },
+  {
+   "name": "Mua nhà",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/vn/lai-vay-mua-nha.html",
+    "/vn/money/tinh-tien-tra-truoc-mua-nha.html",
+    "/vn/thue-chuyen-nhuong-bat-dong-san.html",
+    "/vn/money/tinh-gia-moi-met-vuong.html"
+   ]
+  },
+  {
+   "name": "Tiết kiệm",
+   "icon": "ic-save.svg",
+   "items": [
+    "/vn/lai-tiet-kiem.html",
+    "/vn/tinh-lai-kep.html",
+    "/vn/tiet-kiem-muc-tieu.html",
+    "/vn/quy-du-phong.html"
+   ]
+  },
+  {
+   "name": "Nghỉ việc",
+   "icon": "ic-money.svg",
+   "items": [
+    "/vn/tro-cap-thoi-viec.html",
+    "/vn/tro-cap-that-nghiep.html",
+    "/vn/tinh-ngay-phep-nam.html",
+    "/vn/quy-du-phong.html"
+   ]
+  },
+  {
+   "name": "Thi tốt nghiệp & đại học",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/vn/tinh-diem-xet-tot-nghiep-thpt.html",
+    "/vn/diem-can-de-do-tot-nghiep.html",
+    "/vn/tinh-diem-xet-tuyen-dai-hoc.html",
+    "/vn/diem-uu-tien-xet-tuyen.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Hiểu bảng lương của bạn",
+   "items": [
+    "/vn/luong-gross-net.html",
+    "/vn/thue-thu-nhap-ca-nhan.html",
+    "/vn/tinh-luong-lam-them-gio.html",
+    "/vn/luong-toi-thieu-vung.html"
+   ]
+  },
+  {
+   "title": "Nghỉ việc hoặc mất việc",
+   "items": [
+    "/vn/tro-cap-thoi-viec.html",
+    "/vn/tro-cap-that-nghiep.html",
+    "/vn/tinh-ngay-phep-nam.html",
+    "/vn/quy-du-phong.html"
+   ]
+  },
+  {
+   "title": "Sinh con",
+   "items": [
+    "/vn/tinh-ngay-du-sinh.html",
+    "/vn/tro-cap-thai-san.html",
+    "/vn/health/tang-can-khi-mang-thai.html",
+    "/vn/health/luong-sua-cho-be-moi-ngay.html"
+   ]
+  },
+  {
+   "title": "Mua nhà",
+   "items": [
+    "/vn/money/tinh-tien-tra-truoc-mua-nha.html",
+    "/vn/lai-vay-mua-nha.html",
+    "/vn/money/tinh-gia-moi-met-vuong.html",
+    "/vn/thue-chuyen-nhuong-bat-dong-san.html"
+   ]
+  },
+  {
+   "title": "Tiết kiệm",
+   "items": [
+    "/vn/chia-thu-nhap-50-30-20.html",
+    "/vn/quy-du-phong.html",
+    "/vn/tiet-kiem-muc-tieu.html",
+    "/vn/lai-tiet-kiem.html"
+   ]
+  },
+  {
+   "title": "Nghỉ hưu",
+   "items": [
+    "/vn/tinh-luong-huu.html",
+    "/vn/tinh-tien-nghi-huu.html",
+    "/vn/lai-tiet-kiem.html",
+    "/vn/tinh-lam-phat.html"
+   ]
+  },
+  {
+   "title": "Đầu tư",
+   "items": [
+    "/vn/thue-chuyen-nhuong-chung-khoan.html",
+    "/vn/money/tinh-ty-suat-co-tuc.html",
+    "/vn/money/tinh-cagr.html",
+    "/vn/money/neu-dau-tu-tu-truoc.html"
+   ]
+  },
+  {
+   "title": "Thi tốt nghiệp & đại học",
+   "items": [
+    "/vn/tinh-diem-xet-tot-nghiep-thpt.html",
+    "/vn/diem-can-de-do-tot-nghiep.html",
+    "/vn/tinh-diem-xet-tuyen-dai-hoc.html",
+    "/vn/diem-uu-tien-xet-tuyen.html"
+   ]
+  },
+  {
+   "title": "Trả nợ",
+   "items": [
+    "/vn/tinh-tien-tra-gop.html",
+    "/vn/money/tinh-lai-don-khoan-vay.html",
+    "/vn/money/tinh-gop-no.html",
+    "/vn/money/ty-le-su-dung-tin-dung.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Tất cả",
+  "all_title": "Tất cả danh mục",
+  "more": "Thêm",
+  "close": "Đóng",
+  "home": "Trang chủ",
+  "search_ph": "Tìm công cụ",
+  "search_main_ph": "Ví dụ: lương Net, thuế",
+  "search_cat_ph": "Tìm: {ex}",
+  "search_btn": "Tìm",
+  "see_subcats": "Mục con",
+  "no_result": "Không có kết quả trong danh mục này.",
+  "main_h1_html": "Máy tính <em>trực tuyến miễn phí</em>",
+  "main_lead": "Lương Gross – Net, thuế TNCN, lương hưu, lãi tiết kiệm và vay mua nhà — miễn phí, không cần đăng ký, dùng tốt trên điện thoại.",
+  "cnt_calcs": "công cụ",
+  "cnt_exams": "đề thi có đáp án",
+  "cnt_year": "số mới ngay khi công bố",
+  "mo_aria": "Cách hoạt động",
+  "mo_steps": [
+   "Bước 1",
+   "Bước 2",
+   "Bước 3"
+  ],
+  "mo_t1": "Nhập số liệu của bạn.",
+  "mo_f1a": "Lương tháng (đồng)",
+  "mo_f1a_v": 20000000,
+  "mo_f1b": "Năm tính thuế",
+  "mo_t2": "Xem kết quả ngay.",
+  "mo_f2": "Hiện từng dòng tính toán",
+  "mo_t3": "Lưu, so sánh và cài như ứng dụng.",
+  "mo_f3a": "⤓ Ứng dụng danh mục",
+  "mo_f3a_v": "Dùng được khi không có mạng",
+  "mo_f3b": "☆ Đã lưu",
+  "mo_f3b_v": "Giữ trên thiết bị này",
+  "sec_new": "Mới cập nhật",
+  "sec_new_sd": "Công cụ chúng tôi vừa kiểm tra lại",
+  "sec_top": "Dùng nhiều nhất",
+  "sec_top_sd": "Miễn phí, không cần đăng ký.",
+  "sec_topic": "Theo chủ đề",
+  "sec_topic_sd": "Chọn việc bạn muốn tính ngay bây giờ",
+  "sec_cat": "Theo danh mục",
+  "sec_cat_sd": "Tất cả danh mục cho Việt Nam",
+  "sec_about": "Về Hong Life Calculators",
+  "about": "Các công cụ được làm theo quy định và mức chính thức của Việt Nam — luật, nghị định, thông tư và thông tin từ cơ quan thuế, bảo hiểm xã hội. Phép tính chạy ngay trên thiết bị của bạn và không cần đăng ký.",
+  "sec_share": "Lưu & chia sẻ",
+  "share_lead": "Lưu lại để dễ tìm, hoặc gửi cho người đang cần.",
+  "pick_tag": "Gợi ý",
+  "pick_btn": "Tính ngay →",
+  "use_now": "Mở →",
+  "use_now_btn": "Dùng ngay",
+  "app_btn": "⤓ Cài ứng dụng",
+  "fav_btn": "☆ Lưu",
+  "fav_on": "★ Đã lưu",
+  "share_btn": "↗ Chia sẻ",
+  "copied": "Đã sao chép liên kết",
+  "insta_tip": "Đã sao chép liên kết — dán vào Instagram (story hoặc tiểu sử).",
+  "share_names": {
+   "zalo": "Zalo",
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "whatsapp": "WhatsApp",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "Email",
+   "sms": "Tin nhắn",
+   "fav": "☆ Lưu",
+   "copy": "Sao chép liên kết"
+  },
+  "chips_card": [
+   "Miễn phí",
+   "Không cần đăng ký"
+  ],
+  "chip_top": "Phổ biến",
+  "uses_default": [
+   "Tính nhanh trên điện thoại",
+   "Lưu lại để so sánh sau"
+  ],
+  "sub_default": "Nhập số liệu và xem kết quả ngay.",
+  "cat_n": "công cụ",
+  "cat_year": "số mới ngay khi công bố",
+  "cat_zero": "đăng ký",
+  "cat_steps": [
+   "Nhập số liệu của bạn",
+   "Xem kết quả ngay",
+   "Cài ứng dụng danh mục và dùng khi không có mạng"
+  ],
+  "sub_type": "Loại",
+  "sub_ex": "Ví dụ",
+  "tab_all": "Tất cả",
+  "tab_calc": "Công cụ tính",
+  "tab_ex": "Bảng & hướng dẫn",
+  "sort_top": "Phổ biến nhất",
+  "sort_new": "Mới nhất",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Công cụ đã lưu",
+  "saved_empty": "Bấm ☆ Lưu ở bất kỳ công cụ nào, công cụ đó sẽ hiện ở đây.",
+  "saved_note": "Chỉ lưu trên thiết bị này.",
+  "other_cats": "Danh mục khác",
+  "about_cat": "Về danh mục này",
+  "en_more": "Thêm {n} công cụ về chủ đề này bằng tiếng Anh →",
+  "en_only": "Danh mục này chưa có công cụ bằng tiếng Việt. Bạn có thể dùng bản tiếng Anh:",
+  "crumb_cat": "Danh mục",
+  "meta_cat": "Danh mục",
+  "meta_where": "Dùng trên",
+  "meta_where_v": "web · Android · iPhone · máy tính",
+  "meta_price": "Giá",
+  "meta_price_v": "miễn phí · không cần đăng ký",
+  "chip_updated": "Cập nhật {y}",
+  "chip_offline": "Dùng được khi không có mạng",
+  "how_h": "Cách dùng · 3 bước",
+  "step_lbl": "BƯỚC {n}",
+  "step1": "Nhập: {fields}",
+  "step1_default": "Nhập số liệu của bạn",
+  "step2": "Xem kết quả ngay, từng dòng một",
+  "step3": "Lưu hoặc chia sẻ",
+  "flow_now": "(bạn đang ở đây)",
+  "flow_h": "Bước tiếp theo",
+  "inst_h": "Cài như ứng dụng",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Máy tính"
+  ],
+  "inst_android": [
+   "Bấm ⤓ Cài ứng dụng (hoặc trong Chrome: menu ⋮ → Cài đặt ứng dụng)",
+   "Xác nhận “Cài đặt”",
+   "Biểu tượng “{cat}” hiện trên màn hình chính"
+  ],
+  "inst_iphone": [
+   "Mở trang này bằng Safari",
+   "Bấm nút Chia sẻ (□↑)",
+   "Chọn “Thêm vào MH chính”"
+  ],
+  "inst_pc": [
+   "Trong Chrome hoặc Edge, bấm biểu tượng cài đặt trên thanh địa chỉ",
+   "Hoặc menu → Cài đặt ứng dụng",
+   "Mở từ menu Start hoặc Dock"
+  ],
+  "app_note": "Ứng dụng này gom các công cụ “{cat}” và vẫn mở được khi không có mạng sau lần truy cập đầu tiên.",
+  "similar_h": "Công cụ tương tự",
+  "vis": [
+   "Đang xem",
+   "Hôm nay",
+   "Hôm qua"
+  ],
+  "pop_tab": "Phổ biến",
+  "new_tab": "Mới nhất",
+  "news_tabs": {
+   "news": "Tin tức",
+   "dates": "Lịch thi",
+   "notices": "Thông báo"
+  },
+  "g12_notice": "Cập nhật mới",
+  "g12_notice_s": "những gì mới",
+  "g12_faq": "Hỏi đáp",
+  "g12_faq_s": "trả lời ngắn",
+  "g12_req": "Đề xuất công cụ",
+  "g12_req_s": "gửi ý tưởng",
+  "see_all": "Xem tất cả →",
+  "en_lbl": "tiếng Anh",
+  "page_n": "Trang {n}",
+  "notices_h1": "Cập nhật mới",
+  "notices_lead": "Những trang chúng tôi vừa kiểm tra lại, kèm ngày kiểm tra.",
+  "faq_h1": "Hỏi đáp",
+  "faq_lead": "Trả lời ngắn về cách các công cụ hoạt động.",
+  "faq": [
+   [
+    "Các công cụ có miễn phí không?",
+    "Có. Tất cả công cụ đều miễn phí và dùng được mà không cần đăng ký."
+   ],
+   [
+    "Số liệu tôi nhập có bị gửi đi đâu không?",
+    "Không. Phép tính chạy ngay trong trình duyệt của bạn."
+   ],
+   [
+    "Quy định và mức tính lấy từ đâu?",
+    "Từ nguồn chính thức ghi trên từng trang — ví dụ luật, nghị định, thông tư, cơ quan thuế và Bảo hiểm xã hội Việt Nam."
+   ],
+   [
+    "Có thể dùng kết quả như số liệu chính thức không?",
+    "Không. Kết quả là số ước tính để lập kế hoạch, không phải tư vấn thuế, pháp lý hay đầu tư. Hãy luôn kiểm tra lại với cơ quan có thẩm quyền, bộ phận nhân sự hoặc chuyên gia thuế."
+   ],
+   [
+    "Làm sao để lưu một công cụ?",
+    "Bấm ☆ Lưu. Công cụ đó sẽ hiện trong “Công cụ đã lưu” trên thiết bị này."
+   ],
+   [
+    "Tôi thấy có lỗi. Báo lỗi thế nào?",
+    "Qua trang “Báo lỗi” ở cuối mỗi trang. Chúng tôi sẽ sửa sớm nhất có thể."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Thử công cụ này:"
+ },
+ "exam": {
+  "home_h1_html": "Thi cử & tuyển sinh <b>có đáp án chính thức</b>",
+  "home_lead": "Chúng tôi đang chuẩn bị đáp án chính thức của Kỳ thi tốt nghiệp THPT để bạn dò bài trực tuyến. Trong lúc chờ, hãy tính điểm xét tốt nghiệp, điểm cần để đỗ, điểm xét tuyển đại học và điểm ưu tiên.",
+  "search_ph": "Tìm kỳ thi: tốt nghiệp THPT…",
+  "rows": [
+   [
+    "Thi tốt nghiệp THPT",
+    "group:vestibular,outro"
+   ],
+   [
+    "Lối tắt",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Điểm xét tốt nghiệp THPT",
+    "/vn/tinh-diem-xet-tot-nghiep-thpt.html"
+   ],
+   [
+    "Điểm cần để đỗ tốt nghiệp",
+    "/vn/diem-can-de-do-tot-nghiep.html"
+   ],
+   [
+    "Điểm xét tuyển đại học",
+    "/vn/tinh-diem-xet-tuyen-dai-hoc.html"
+   ],
+   [
+    "Điểm ưu tiên xét tuyển",
+    "/vn/diem-uu-tien-xet-tuyen.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "vestibular": "Thi tốt nghiệp THPT",
+   "outro": "Thi tốt nghiệp THPT"
+  },
+  "tabs": [
+   "Thi tốt nghiệp THPT",
+   "Tất cả"
+  ],
+  "tabs_all": "Tất cả",
+  "names": {
+   "thpt-tot-nghiep": "Kỳ thi tốt nghiệp THPT"
+  },
+  "orgs": {
+   "thpt-tot-nghiep": "Bộ Giáo dục và Đào tạo"
+  },
+  "notes": {},
+  "k_nof": "{n} trong {o}",
+  "map_video_q": "chữa đề {exam} {year} câu {q}",
+  "t_and": " và ",
+  "t_title_n": "Đáp án {ex} {y} mã đề {a} và {b}: dò bài của bạn",
+  "t_title_1": "Đáp án {ex} {y} mã đề {a}: dò bài của bạn",
+  "t_title_0": "Đáp án {ex} {y}{secs}: dò bài của bạn",
+  "t_desc": "{ex} {y} – {what}. Đáp án chính thức{cads}: tô đáp án trên phiếu trả lời trực tuyến và xem ngay số câu đúng.",
+  "t_desc_cads": " mã đề {c}",
+  "t_nq": "{n} câu",
+  "t_q": "câu",
+  "t_cad_h": ": đáp án và chấm điểm",
+  "t_nopt": "{n} phương án ({a}–{b})",
+  "t_secs": "{s}: câu {a} đến {b}",
+  "t_faq_score_q": "{ex} được chấm điểm thế nào?",
+  "t_faq_tri_q": "Cần bao nhiêu câu đúng ở {ex} {y}?",
+  "t_faq_tri_a": "Tùy cách chấm điểm: {tri}",
+  "t_years_q": "Ở đây có {ex} những năm nào?",
+  "t_years_a": "Năm nào đã được chúng tôi đối chiếu đáp án chính thức thì có nút ▶. Các năm khác hiện là “{prep}” cho đến khi đối chiếu xong.",
+  "t_about_ex": "Về {ex}",
+  "t_ncad": "{n} mã đề",
+  "t_home_title": "{cat}: đáp án chính thức và công cụ tính điểm | {site}",
+  "t_cad_faq_q": "Dò đáp án {ex} {y} {cad} thế nào?",
+  "t_cad_faq_a": "Mở phần “{cad}” trên trang này rồi bấm ▶. Phiếu trả lời đã có sẵn đáp án chính thức của mã đề đó{ann}.",
+  "t_cad_faq_ann": "; câu bị hủy ({q}) được tính đúng cho mọi thí sinh",
+  "t_card_only": "Phiếu trả lời có đáp án",
+  "t_card_only_note": "Đề thi không được công bố. Tô các đáp án bạn đã chọn khi làm bài, kết quả hiện ngay.",
+  "ban_new": "Mới: đáp án {exam} {year}",
+  "ban_sub": "{n} mã đề · đáp án chính thức · kết quả ngay",
+  "solve_h": "Kỳ thi để dò đáp án",
+  "solve_sd": "Chọn theo loại hoặc tên kỳ thi",
+  "latest_h": "Mới thêm",
+  "most_h": "Được dò nhiều nhất",
+  "most_empty": "Những kỳ thi được dò nhiều nhất sẽ hiện ở đây.",
+  "about_h": "Về mục này",
+  "about": "Chúng tôi thu thập đáp án chính thức do đơn vị tổ chức thi công bố và đối chiếu trước khi đăng. Bạn tô đáp án ngay trên trình duyệt, không cần đăng ký, và xem ngay số câu đúng. Điểm chính thức và kết quả đỗ hay trượt chỉ do cơ quan tổ chức thi công bố. Các kỳ thi trong danh sách hiện là “đang chuẩn bị” cho đến khi chúng tôi đối chiếu xong đáp án chính thức.",
+  "prep": "đang chuẩn bị",
+  "resolve": "▶ Dò đáp án",
+  "write": "✎ Viết bài",
+  "year_col": "Năm",
+  "files_col": "Đề thi & đáp án",
+  "tab_all": "Tất cả",
+  "essay_tab": "Tự luận",
+  "list_h1": "{exam} <b>đáp án</b> {y0}–{y1}",
+  "list_title": "Đáp án {exam} {y0}–{y1}: dò bài trực tuyến",
+  "list_desc": "Đáp án chính thức {exam} ({org}): tô đáp án trên phiếu trả lời trực tuyến và xem ngay số câu đúng.",
+  "chips_org": "{org} · chính thức",
+  "chips_q": "{n} câu",
+  "chips_opt": "{n} phương án",
+  "chips_days": "{n} phần",
+  "chips_essay": "Tự luận",
+  "saved_h": "⭐ Kỳ thi đã lưu",
+  "saved_empty": "Bấm ☆ ở một kỳ thi để lưu vào đây. Chỉ lưu trên thiết bị này.",
+  "save": "☆ Lưu kỳ thi",
+  "saved": "★ Đã lưu",
+  "round_title": "Đáp án chính thức {exam} {year}: dò bài của bạn",
+  "round_desc": "Đáp án chính thức {exam} {year} ({org}). Tô đáp án trên phiếu trả lời và xem ngay số câu đúng.",
+  "round_h1": "{exam} {year} <b>đáp án theo mã đề</b>",
+  "round_lead": "Đáp án chính thức {exam} {year} ({org}). Chọn mã đề của bạn; ▶ Dò đáp án mở phiếu trả lời và kết quả hiện ngay.",
+  "applied": "Ngày thi {d}",
+  "pick_part": "Chọn mã đề của bạn (in trên đề thi). ▶ Dò đáp án mở phiếu trả lời; tô xong là thấy kết quả ngay.",
+  "file_prova": "Đề thi",
+  "file_gab": "Đáp án chính thức",
+  "file_essay": "Tự luận: đề bài và văn bản nằm trong đề thi",
+  "official": "tệp chính thức",
+  "whole": "▶ {part} đầy đủ · {n} câu{t}",
+  "r_whole": "Cả bài thi",
+  "map_h": "Đáp án nhanh",
+  "map_hint": "Bấm số câu để xem đáp án",
+  "map_info": "Bấm số câu để xem đáp án chính thức và tìm video chữa đề.",
+  "annulled": "bị hủy",
+  "open_item": "không chấm",
+  "gab": "Đáp án",
+  "vote_h": "Bạn thấy đề thế nào?",
+  "vote_note": "Lựa chọn của bạn chỉ lưu trên thiết bị này.",
+  "votes": [
+   "Rất khó",
+   "Khó",
+   "Vừa",
+   "Dễ",
+   "Rất dễ"
+  ],
+  "how_h": "Đề {exam} {year} gồm những gì",
+  "how_resolver_h": "Cách dùng “Dò đáp án”",
+  "how_resolver": "Bấm ▶ Dò đáp án bên cạnh mã đề của bạn. Cửa sổ mới mở ra với phiếu trả lời và đồng hồ. Tô các đáp án bạn đã chọn khi làm bài, bấm “Nộp bài” là thấy ngay số câu đúng.",
+  "tri_h": "Vì sao điểm không bằng số câu đúng",
+  "tri": "Nếu đề thi có điểm khác nhau cho từng câu hoặc cách tính riêng, điểm sẽ không bằng số câu đúng. Vì vậy chúng tôi hiển thị số câu đúng, sai và bỏ trống.",
+  "faq": [
+   [
+    "Đáp án lấy từ đâu?",
+    "Từ đáp án chính thức do {org} công bố. Câu bị hủy được tính đúng."
+   ],
+   [
+    "Tôi chỉ dò một phần được không?",
+    "Được. Bạn có thể bấm “Nộp bài” bất cứ lúc nào; câu chưa tô được tính là bỏ trống."
+   ],
+   [
+    "Mã đề của tôi khác thì sao?",
+    "Chọn đúng mã đề của bạn trong danh sách: mỗi mã đề có đáp án riêng vì thứ tự câu khác nhau."
+   ],
+   [
+    "Kết quả có cho biết tôi đỗ hay không?",
+    "Không. Bạn chỉ thấy số câu đúng. Điểm chính thức và kết quả xét tốt nghiệp do cơ quan tổ chức thi công bố."
+   ]
+  ],
+  "other_years": "{exam}: các năm khác",
+  "see_also": "Xem thêm",
+  "src": "Nguồn: {org} – đáp án chính thức ({lic}).",
+  "lang_choice": "Ngoại ngữ",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Tạm dừng",
+  "r_resume": "Làm tiếp",
+  "r_side": "⧉ Xem song song",
+  "r_newtab": "Mở đề ở tab mới",
+  "r_close": "✕ Đóng",
+  "r_finish": "Nộp bài",
+  "r_card": "Phiếu trả lời",
+  "r_card_hint": "Tô đáp án của bạn. Bấm lại để xóa.",
+  "r_done": "Đã tô hết!",
+  "r_done_s": "Nộp bài ngay hoặc xem lại một lần nữa.",
+  "r_done_go": "Chấm ngay",
+  "r_done_no": "Xem lại",
+  "r_tools": {
+   "view": "Xem",
+   "tx": "T Chữ",
+   "pen": "✎ Bút chì",
+   "pen2": "Bút đỏ",
+   "ul": "Gạch chân",
+   "hl": "Bút dạ quang",
+   "er": "Tẩy",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Xóa hết"
+  },
+  "r_page": "tr.",
+  "r_iframe_note": "Đề thi được mở từ trang chính thức. Nếu không hiện ở đây, hãy dùng “Mở đề ở tab mới” hoặc “Xem song song”. Bút chì và bút dạ quang vẽ trên lớp ghi chú phía trên.",
+  "r_nopdf": "Đề của kỳ thi này không được công bố. Hãy tô ở bên phải các đáp án bạn đã chọn khi làm bài: phần chấm dùng đáp án chính thức.",
+  "r_res_h": "Kết quả",
+  "r_ok": "Đúng",
+  "r_wrong": "Sai",
+  "r_blank": "Bỏ trống",
+  "r_by_area": "Theo phần",
+  "r_wrong_list": "Sai hoặc bỏ trống",
+  "r_redo": "Chỉ làm lại câu sai",
+  "r_again": "Làm lại từ đầu",
+  "r_video": "▶ Tìm video chữa đề",
+  "r_video_q": "chữa đề {exam} {year} câu {q}",
+  "r_sisu": "Tính điểm",
+  "r_hist_h": "Lịch sử",
+  "r_hist_empty": "Kết quả dò đáp án của bạn sẽ hiện ở đây.",
+  "r_autosave_h": "Tự động lưu",
+  "r_autosave": [
+   "Đáp án đã tô và thời gian còn lại được lưu: lần sau sẽ có nút “Làm tiếp”.",
+   "Nét bút chì và bút dạ quang được lưu riêng cho từng đề.",
+   "Mỗi lần chấm được ghi vào lịch sử, kèm “Chỉ làm lại câu sai”."
+  ],
+  "r_continue": "Bạn còn một bài dò chưa xong. Làm tiếp từ lần trước nhé?",
+  "r_continue_yes": "Làm tiếp",
+  "r_continue_no": "Làm lại từ đầu",
+  "r_other_years": "Cùng kỳ thi, năm khác",
+  "r_timeup": "Hết giờ. Bài đã được chấm.",
+  "r_annulled_note": "Câu bị hủy được tính đúng.",
+  "e_title": "{exam} {year} · Tự luận",
+  "e_start": "Bắt đầu",
+  "e_theme": "Đề bài",
+  "e_theme_note": "Đề bài và văn bản nằm trong đề thi chính thức. Mở đề để đọc yêu cầu.",
+  "e_open_pdf": "Mở đề thi chính thức",
+  "e_open_rubric": "Hướng dẫn chấm chính thức",
+  "e_sheet": "Giấy làm bài",
+  "e_lines": "{n} dòng",
+  "e_modes": [
+   "Dòng kẻ",
+   "✎ Bút chì",
+   "⌨ Bàn phím"
+  ],
+  "e_ph": "Viết ở đây như trên giấy thi…",
+  "e_count": "{l} dòng · {w} chữ",
+  "e_limit": "{lim}",
+  "e_send": "Nộp bài và tự chấm",
+  "e_self_h": "Tự chấm theo hướng dẫn chấm chính thức",
+  "e_self_note": "Với mỗi tiêu chí, chọn mức bài viết của bạn đạt được theo hướng dẫn chấm chính thức.",
+  "e_total": "Điểm ước tính",
+  "e_tips_h": "Trước khi nộp",
+  "e_video": "▶ Video về bài tự luận",
+  "e_video_q": "{exam} {year} tự luận",
+  "e_clear": "Xóa giấy",
+  "e_saved": "Bản nháp được lưu trên thiết bị này",
+  "side_upcoming": "📅 Kỳ thi sắp tới",
+  "side_upcoming_sm": "· ngày chính thức",
+  "side_solve": "⭐ Dò đáp án ngay",
+  "side_saved": "⭐ Kỳ thi đã lưu",
+  "solve_slug": "do-dap-an.html",
+  "essay_slug": "tu-luan.html",
+  "upcoming": []
+ }
+}

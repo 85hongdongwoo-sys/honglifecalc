@@ -348,7 +348,7 @@ JS_READ = """() => { const res=document.querySelector('#rx-res'); if(!res||!res.
   const rows={}; document.querySelectorAll('.q2').forEach(r=>{ const n=r.querySelector('input.qnum');
     rows[r.dataset.q]={c:['ok','no','x'].filter(c=>r.classList.contains(c)).join(''), key: n ? (n.title||'') : [...r.querySelectorAll('button.key')].map(b=>b.dataset.o).join('')}; });
   const sc=res.querySelector('.tiles .sc b'), mx=res.querySelector('.tiles .sc .mx');
-  return {ok:t[0],no:t[1],bl:t[2],sc:sc?+sc.textContent:null,mx:mx?mx.textContent:null,by,wrong,tu:!!res.querySelector('.tu'),rows,cnt:(document.querySelector('#rx-cnt')||{}).textContent}; }"""
+  return {ok:t[0],no:t[1],bl:t[2],sc:sc?+sc.textContent.replace(',','.'):null,mx:mx?mx.textContent:null,by,wrong,tu:!!res.querySelector('.tu'),rows,cnt:(document.querySelector('#rx-cnt')||{}).textContent}; }"""
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):

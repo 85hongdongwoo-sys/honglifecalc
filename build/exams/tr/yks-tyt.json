@@ -22,6 +22,7 @@
  "format": {
   "options": "ABCDE",
   "wrong_penalty": 0.25,
+  "correct_marks": 1,
   "scoring": "net",
   "notes_local": "Net = doğru sayısı − yanlış sayısı / 4. Boş bırakılan soru puanı etkilemez. Puanlar ÖSYM'nin standart puan hesabıyla belirlenir; bu araç yalnızca net hesaplar."
  },
@@ -1374,13 +1375,15 @@
     "E"
    ],
    "key_variants": null,
-   "annulled": [
-    72
-   ],
+   "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf",
    "key_checked": "2026-12-23",
    "read_note_ko": "2회 독립 판독 일치; 2019 Temel Matematik 7번 İPTAL(전체 72번)",
-   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf"
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf",
+   "withdrawn": [
+    72
+   ],
+   "review_note_local": "ÖSYM iptal edilen soruyu değerlendirme dışı bırakır (YKS Kılavuzu 3.10.1: 'değerlendirme dışı bırakılarak geçerli soruların puan değerinin yeniden saptanması'). Net hesabında bu soru sayılmaz. (tr 2026-12-23)"
   },
   {
    "year": 2018,
