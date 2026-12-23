@@ -1,0 +1,50 @@
+{
+ "cc": "at",
+ "lang": "de-AT",
+ "exam": "Standardisierte Reife- und Diplomprüfung (Zentralmatura) – Deutsch",
+ "slug": "zentralmatura-deutsch",
+ "group": "vestibular",
+ "group_local": "Matura",
+ "org": "Bundesministerium für Bildung (BMB) / IQS",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "nur verlinken",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Schreibaufgaben, Beurteilung nach amtlichem Beurteilungsraster."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "Haupttermin 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Schreiben",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  }
+ ],
+ "todo_local": "matura.gv.at의 Beurteilungsraster/Korrekturmodell을 열지 못함(검색에 안 잡힘·허용목록). rundschreiben.bmbwf.gv.at 2024_06_beilage_a.pdf는 열었으나 바이너리로 읽기 실패. 채점 기준 항목·시간·단어 수 모두 미확인 — 공식 주소 확보 후 채워야 함.",
+ "checked": "2026-12-23"
+}

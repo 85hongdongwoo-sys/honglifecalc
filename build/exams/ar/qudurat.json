@@ -1,0 +1,41 @@
+{
+ "cc": "ar",
+ "lang": "ar-SA",
+ "exam": "اختبار القدرات العامة",
+ "slug": "qudurat",
+ "group": "vestibular",
+ "group_local": "اختبارات القبول الجامعي",
+ "org": "هيئة تقويم التعليم والتدريب (قياس)",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "لفظي + كمي، الدرجة من 100 (미확인)"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "القدرات العامة (ثانوي)",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "قدرات는 문항 비공개(문제은행 CBT)·공식 정답 없음 → key=null, 점수 환산(가중 백분율) 계산기 용도. etec.gov.sa·media.etec.gov.sa 모두 robots 확인 실패로 못 엶. 후보 공식 주소(검색 결과): https://etec.gov.sa/en/eservices-catalogue/individual/p-7d1870ff-a881-4e9a-9f9d-8f2a2c4df032 , 가이드 PDF media.etec.gov.sa/media/1izihxlo/... — 영역·문항 수·시간·응시자 수 모두 미확인.",
+ "checked": "2026-12-23"
+}

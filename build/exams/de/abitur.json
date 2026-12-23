@@ -1,0 +1,605 @@
+{
+ "cc": "de",
+ "lang": "de-DE",
+ "exam": "Abitur (Allgemeine Hochschulreife)",
+ "slug": "abitur",
+ "group": "vestibular",
+ "group_local": "Abitur",
+ "org": "Kultusministerien der Länder",
+ "official_url": "https://www.bildungsserver.de/schule/pruefungsvorbeitung-fuer-das-abitur-638-de.html",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Aufgaben der Länder frei abrufbar, keine offene Lizenz – nur verlinken",
+  "src": "https://www.bildungsserver.de/schule/pruefungsvorbeitung-fuer-das-abitur-638-de.html",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "calc_spec": {
+   "type": "punkte_zu_note",
+   "points_per_course": "0–15",
+   "total_E_range": [
+    300,
+    900
+   ],
+   "formula_local": "N = 17/3 − E/180 (auf eine Nachkommastelle, nicht gerundet; E ≥ 823 → 1,0)",
+   "verified": false,
+   "rule_src": "https://recht.nrw.de/system/files/BA/41746-39484-sgv_221_20191218_1_anlage2.pdf"
+  },
+  "notes_local": "Punkte (0–15 je Kurs) → Abiturdurchschnittsnote. Laut NRW-Vergabeverordnung Anlage 2: 'Die Durchschnittsnote wird auf eine Stelle nach dem Komma errechnet; es wird nicht gerundet.' Umrechnung nach Anlage 4 der KMK-Vereinbarung vom 7.7.1972."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "Bayern · Mathematik · Prüfungsteil A",
+   "date": null,
+   "duration_min": 90,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Leistungserhebungen/Abiturpruefung/Mathematik/2025/abiturpruefung_mathematik_2025_pruefungsteil_a.pdf",
+     "label_local": "Prüfungsteil A"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Leistungserhebungen/Abiturpruefung/Mathematik/2025/abiturpruefung_mathematik_2025_pruefungsteil_b.pdf",
+     "label_local": "Prüfungsteil B"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.isb.bayern.de/fileadmin/user_upload/Gymnasium/Leistungserhebungen/Abiturpruefung/Mathematik/2025/abiturpruefung_mathematik_cas_2025_pruefungsteil_b.pdf",
+     "label_local": "Prüfungsteil B (CAS)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Mathematik Prüfungsteil A (ohne Hilfsmittel)",
+     "questions": "Analysis, Stochastik, Geometrie (je eine Aufgabengruppe)",
+     "marks": 30,
+     "time_min": 90,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2025 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · MMS",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Mathematik/2025MerhoehtBAnalysisMMS1_Aufgabe.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Mathematik/2025MerhoehtBStochastikMMS1_Aufgabe.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Mathematik/2025MerhoehtBAGLAA2MMS_Aufgabe.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Mathematik/2025MgrundlegendBAnalysisMMS1_Aufgabe.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2025/abitur/pools2025/mathematik/erhoeht/2025_M_erhoeht_A_16.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 30,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/media/exercise_files/Abituraufgaben_Mathematik/2025MerhoehtBAnalysisMMS1_Aufgabe.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2024 · Mathematik · erhöhtes Niveau · Prüfungsteil A · Analysis 1 (ohne Hilfsmittel)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2025/abitur/pools2024/mathematik/mathematik%20erhoeht/2024_M_erhoeht_A_3.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil A",
+     "questions": "alle Teilaufgaben",
+     "marks": 5,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/pools2025/abitur/pools2024/mathematik/mathematik%20erhoeht/2024_M_erhoeht_A_3.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Bremen · Deutsch Grundkurs",
+   "date": null,
+   "duration_min": 285,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://bildung.bremen.de/sixcms/media.php/13/Deutsch%2BGK%2B2023.pdf",
+     "label_local": "Aufgaben + Erwartungshorizont"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Deutsch GK – Aufgabe I/II/III (Wahl)",
+     "questions": "1 aus 3",
+     "marks": 15,
+     "time_min": 285,
+     "word_limit": null,
+     "mark_scheme_url": "https://bildung.bremen.de/sixcms/media.php/13/Deutsch%2BGK%2B2023.pdf",
+     "rubric_local": [
+      "Inhaltliche Leistung (70 %)",
+      "Funktionale Angemessenheit (15 %)",
+      "Ästhetische Angemessenheit (15 %)",
+      "Sprachliche Richtigkeit (Abzug 1–2 Punkte)"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2023 · Mathematik · erhöhtes Niveau · Prüfungsteil B · AG/LA (A1) · MMS",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2023/mathematik/erhoeht/2023_M_erhoeht_B.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2023/mathematik/erhoeht/2023_M_erhoeht_A.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2023/mathematik/erhoeht/2023_M_erhoeht_B_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2023/mathematik/erhoeht/2023_M_erhoeht_B_5.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2023/mathematik/erhoeht/2023_M_erhoeht_B.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2022 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · WTR",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2022/mathematik/erhoeht/2022_M_erhoeht_B_10.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2022/abitur/pools2022/mathematik/erhoeht/2022_M_erhoeht_B_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2022/mathematik/erhoeht/2022_M_erhoeht_B_10.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2021 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · CAS",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2021/mathematik/erhoeht/2021_M_erhoeht_B_4.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2021/mathematik/erhoeht/2021_M_erhoeht_B_4.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2020 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · WTR",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_WTR_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_WTR_3.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_CAS_1.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_CAS_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/grundlegend/2020_M_grundlegend_B_Analysis_WTR_1.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/grundlegend/2020_M_grundlegend_B_Analysis_CAS_1.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2020/mathematik/erhoeht/2020_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2019 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · WTR",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_Analysis_WTR_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_Analysis_CAS_1.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_Analysis_CAS_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_AGLA%28A1%29_CAS.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_AGLA%28A2%29_CAS_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 50,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2019/mathematik/erhoeht/2019_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2018,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2018 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · CAS",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2018/mathematik/erhoeht/2018_M_erhoeht_B_Analysis_CAS_2.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 50,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2018/mathematik/erhoeht/2018_M_erhoeht_B_Analysis_CAS_2.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2017,
+   "label_local": "IQB · Gemeinsamer Abituraufgabenpool 2017 · Mathematik · erhöhtes Niveau · Prüfungsteil B · Analysis · WTR",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2017/abitur/pools2017/mathematik/erhoeht/2017_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "label_local": "Aufgabe mit Erwartungshorizont und Bewertungshinweisen (geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/abitur/pools2017/mathematik/erhoeht/2017_M_erhoeht_B_Analysis_WTR_3.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2017/abitur/pools2017/mathematik/erhoeht/2017_M_erhoeht_B_Analysis_WTR_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.iqb.hu-berlin.de/abitur/pools2017/abitur/pools2017/mathematik/erhoeht/2017_M_erhoeht_A_Analysis_1_2.pdf",
+     "label_local": "Weitere Poolaufgabe (Adresse aus Suche, nicht geöffnet)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Prüfungsteil B",
+     "questions": "alle Teilaufgaben",
+     "marks": 50,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.iqb.hu-berlin.de/abitur/pools2017/abitur/pools2017/mathematik/erhoeht/2017_M_erhoeht_B_Analysis_WTR_1.pdf",
+     "rubric_local": [
+      "Erwartungshorizont",
+      "Standardbezug (Anforderungsbereiche I–III)",
+      "Bewertungshinweise (BE je Teilaufgabe)"
+     ]
+    }
+   ],
+   "note_local": "공식 기관(IQB, 주 공동 출제 문제은행) 게시 파일을 열어 연도·과목·수준·출제 영역·계산기 종류·총 BE·채점 기대답안(Erwartungshorizont)·채점 안내 포함을 확인. 문제은행 문항이라 어느 주가 실제로 이 문항을 그 해 시험에 썼는지는 문서에 없음. BE→점수 환산표(Bewertungsraster)는 별도 문서 'Beschreibung der Struktur'에 있다고 문서가 안내(주소 후보: https://www.iqb.hu-berlin.de/media/documents/M_Beschreibung_der_Struktur_der_Aufgaben.pdf, 미열람).",
+   "merged_from": [
+    "_add2"
+   ]
+  }
+ ],
+ "state_links": [
+  {
+   "state": "Bayern",
+   "url": "https://www.bildungsserver.de/schule/pruefungsvorbereitung-abitur-bayern-13168-de.html",
+   "solutions": "ISB veröffentlicht Aufgaben (Mathematik 2025 ohne Lösungshinweise)"
+  },
+  {
+   "state": "Bremen",
+   "url": "https://www.bildung.bremen.de/pruefungsunterlagen-226880",
+   "solutions": "Erwartungshorizonte in den Fach-PDFs (geprüft: Deutsch GK 2023)"
+  },
+  {
+   "state": "Sachsen-Anhalt",
+   "url": "https://www.bildung-lsa.de/informationsportal/unterricht/gymnasium/schulformbezogene_informationen/abiturpruefung.htm#art43146",
+   "solutions": "nicht geprüft"
+  },
+  {
+   "state": "Schleswig-Holstein",
+   "url": "https://www.schleswig-holstein.de/DE/fachinhalte/Z/zentrale_abschluesse/downloads/2026_Abitur_allgembild_Pruefaufgaben?nn=bd37b1f8-4096-48d1-a8bf-bc7f0426992b",
+   "solutions": "nicht geprüft"
+  },
+  {
+   "state": "Mecklenburg-Vorpommern",
+   "url": "https://www.bildung-mv.de/schule/abschlusspruefungen/pruefungsvorbereitung/",
+   "solutions": "nicht geprüft"
+  },
+  {
+   "state": "Hamburg",
+   "url": "https://bildungsserver.hamburg.de/zentralabitur/",
+   "solutions": "nicht geprüft"
+  },
+  {
+   "state": "Niedersachsen",
+   "url": "https://bildungsportal-niedersachsen.de/allgemeinbildung/zentrale-arbeiten/zentralabitur/zentralabitur",
+   "solutions": "nicht geprüft"
+  }
+ ],
+ "todo_local": "주 링크는 bildungsserver.de(공식 교육서버) 목록에서 받은 주소이고, 각 주 페이지는 직접 열어 보지 못함(허용목록). 평균점수 공식 N=17/3−E/180은 KMK 1972 협정 Anlage 4 원문을 오늘 못 열어 verified=false (NRW Anlage 3에 같은 17/3·180 관계가 있음). Bayern ISB 수학 2025는 문제만 있고 해설(Lösungshinweise) 없음 → mark_scheme_url=null, BE 30은 WebFetch가 레이아웃에서 읽은 값이라 원본 확인 필요. Bremen 2023 Deutsch 285분은 코로나 보정 30분 포함(기본 255분). 응시자 수 미확인. SH·MV·Sachsen-Anhalt의 Erwartungshorizont 공개 여부 확인 필요.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add2",
+   "note": "2차 조사: 각 주 문제 대신 주 공동 문제은행(IQB, 베를린 훔볼트대 부설 주 공동 기관) 수학 고급 과정 문항을 연도별로 하나씩 열어 확인(2017–2025). 2026 문제은행 파일은 검색에 안 나옴. 시험지 사용 조건(라이선스)은 문서에 표시가 없어 rehost 불가로 보고 링크만."
+  }
+ ]
+}

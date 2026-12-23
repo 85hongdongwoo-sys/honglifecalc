@@ -1,0 +1,27 @@
+{
+ "cc": "pl",
+ "lang": "pl-PL",
+ "exam": "Lekarski Egzamin Końcowy (LEK)",
+ "slug": "lek",
+ "group": "licenca",
+ "group_local": "Egzaminy medyczne",
+ "org": "Centrum Egzaminów Medycznych (CEM)",
+ "official_url": "https://www.cem.edu.pl/pytcem/baza_lek_a.php",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "CEM – brak informacji o licencji na stronie bazy pytań",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Baza pytań LEK według dziedzin (choroby wewnętrzne, pediatria, chirurgia, położnictwo i ginekologia, medycyna rodzinna, psychiatria, medycyna ratunkowa i intensywna terapia, bioetyka i prawo medyczne, orzecznictwo, zdrowie publiczne)."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "CEM 페이지는 회차별이 아니라 분야별 PDF(각 2개) 문제은행 → 링크만. PDF 안에 정답 표시 여부 미확인. 선택지 수(ABCDE)·문항 수 미확인. 언론 보도상 2026년부터 공개 문제은행 폐지 논의 있음(미확인).",
+ "checked": "2026-12-23"
+}

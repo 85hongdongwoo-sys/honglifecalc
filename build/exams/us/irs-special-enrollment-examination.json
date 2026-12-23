@@ -1,0 +1,181 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "Special Enrollment Examination (SEE)",
+ "slug": "irs-special-enrollment-examination",
+ "group": "licenca",
+ "group_local": "Professional License",
+ "org": "Internal Revenue Service (IRS)",
+ "official_url": "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-1",
+ "applicants": null,
+ "license": {
+  "level": "◎",
+  "text": "U.S. federal government work – not subject to copyright (17 U.S.C. §105)",
+  "src": "https://www.copyright.gov/title17/92chap1.html#105",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Official IRS sample questions (20 per part). The real SEE is a 3-part computer-based exam taken at Prometric; real exam forms are not released. Practice score = number correct out of 20."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "Sample Test Questions – Part 1: Individuals",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Individuals",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.irs.gov/pub/rpo-taxpros/see1-sample-test-questions-2024.pdf",
+     "label_local": "Part 1 sample questions (PDF)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-1",
+     "label_local": "Questions with official answers (web page)"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "D",
+    "D",
+    "A",
+    "C",
+    "C",
+    "C",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "D",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-1",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Sample Test Questions – Part 2: Businesses",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Businesses",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.irs.gov/pub/rpo-taxpros/see2-sample-test-questions-2024.pdf",
+     "label_local": "Part 2 sample questions (PDF)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-2",
+     "label_local": "Questions with official answers (web page)"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "D",
+    "D",
+    "B",
+    "C",
+    "C",
+    "D",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-2",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Sample Test Questions – Part 3: Representation, Practices and Procedures",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Representation, Practices and Procedures",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.irs.gov/pub/rpo-taxpros/see3-sample-test-questions-2024.pdf",
+     "label_local": "Part 3 sample questions (PDF)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.irs.gov/node/14756",
+     "label_local": "Questions with official answers (web page)"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "C",
+    "D",
+    "A",
+    "C",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.irs.gov/node/14756",
+   "key_checked": "2026-12-23"
+  }
+ ],
+ "todo_local": "Part 1 정답은 웹페이지와 2024 PDF 두 곳 대조 일치. Part 2·3은 웹페이지만 읽음(PDF 대조 안 함). Part 3 페이지 주소는 irs.gov/node/14756(검색 제목 'SEE sample test questions part 3'). 'year' 2024는 PDF 파일명(…-2024.pdf) 기준. 파트 이름(Individuals/Businesses/Representation…)은 SEE 공식 파트 구분이나 이번에 페이지에서 직접 확인하지 않음 → 검토 필요. 실제 시험(각 파트 100문항, 3.5시간)·응시자 수는 미확인이라 기재 안 함. 옛 2017년 샘플 PDF(irs.gov/pub/irs-utl/see_part1_apr_2017.pdf, see_part3_apr_2017.pdf)도 있음 — 미처리.",
+ "checked": "2026-12-23"
+}

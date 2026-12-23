@@ -1,0 +1,50 @@
+{
+ "cc": "uk",
+ "lang": "en-GB",
+ "exam": "GCSE (AQA) — grade boundaries",
+ "slug": "gcse-grade-boundaries-aqa",
+ "group": "vestibular",
+ "group_local": "GCSE",
+ "org": "AQA",
+ "official_url": "https://www.aqa.org.uk/exams-administration/results-days/grade-boundaries",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "AQA copyright — no rehosting; link + score tool only",
+  "src": "https://www.aqa.org.uk/exams-administration/results-days/grade-boundaries",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "원점수(raw mark) 입력 → 공식 grade boundary 표로 9–1 등급 산출. 과목·tier별 표."
+ },
+ "scale_table_src": "https://www.aqa.org.uk/files/QHo9jKqPL0pZ5xdB09S2Ww/a8c1634eeced8e0ef79b2d179398dfd2414ee291.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "June 2026 series",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "grade_boundaries",
+     "url": "https://www.aqa.org.uk/files/QHo9jKqPL0pZ5xdB09S2Ww/a8c1634eeced8e0ef79b2d179398dfd2414ee291.pdf",
+     "label_local": "GCSE grade boundaries June 2026 (PDF)"
+    },
+    {
+     "kind": "grade_boundaries",
+     "url": "https://www.aqa.org.uk/files/hTNJFBoGAgDdw5T93ZK7lX/daabd039b0cfd704ea83269db8ec78e11dd74da0.xlsx",
+     "label_local": "GCSE grade boundaries June 2026 (XLSX)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "2025 이전 표는 archive 페이지(https://www.aqa.org.uk/exams-administration/results-days/grade-boundaries/archive)에 있으나 허용 목록 밖이라 미조회. 표 숫자(과목별 컷)는 아직 JSON으로 옮기지 않음 — XLSX에서 추출 필요. Edexcel·OCR 미착수. 응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

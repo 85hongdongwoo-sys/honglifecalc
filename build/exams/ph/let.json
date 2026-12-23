@@ -1,0 +1,27 @@
+{
+ "cc": "ph",
+ "lang": "en-PH",
+ "exam": "Licensure Examination for Professional Teachers (LEPT/LET)",
+ "group": "professor",
+ "group_local": "Teacher Licensure",
+ "org": "Professional Regulation Commission (PRC) – Board for Professional Teachers",
+ "official_url": "https://www.prc.gov.ph/",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "PRC는 시험지·정답을 공개하지 않음",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": null,
+  "scoring": "percent",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "점수 규칙 전용 파일(key=null). 합격 기준(일반평균 75%, 과목별 최저 50% 등)과 영역 비중(General Education/Professional Education/Specialization)은 공식 문서로 오늘 확인 못함 — PRC 결과 공고 PDF(검색 결과는 2008~2015년 것뿐)나 Board Resolution에서 확인 필요.",
+ "slug": "let",
+ "checked": "2026-12-23"
+}

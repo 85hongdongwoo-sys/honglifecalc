@@ -1,0 +1,133 @@
+{
+ "cc": "pl",
+ "lang": "pl-PL",
+ "exam": "Egzamin ósmoklasisty",
+ "slug": "egzamin-osmoklasisty",
+ "group": "outro",
+ "group_local": "Egzamin ósmoklasisty",
+ "org": "Centralna Komisja Egzaminacyjna (CKE)",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "nie sprawdzono",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "percent",
+  "notes_local": "Wynik w procentach (język polski, matematyka, język obcy)."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "Matematyka · termin główny · OMAP-100-2505 · wersja X",
+   "date": "2025-05-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Zadania zamknięte (1 pkt)",
+     "from": 1,
+     "to": 15
+    },
+    {
+     "name_local": "Zadania otwarte",
+     "from": 16,
+     "to": 21
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://oke.poznan.pl/files/cms/876/omap_100_2505_zasady.pdf",
+     "label_local": "Zasady oceniania rozwiązań zadań (OKE Poznań)"
+    }
+   ],
+   "key": [
+    "BD",
+    "C",
+    "B",
+    "BC",
+    "A",
+    "A",
+    "FF",
+    "D",
+    "B",
+    "D",
+    "PP",
+    "FP",
+    "A",
+    "C",
+    "D",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": {
+    "1-21:wersja_Y": [
+     "AC",
+     "C",
+     "C",
+     "BD",
+     "B",
+     "D",
+     "FF",
+     "A",
+     "A",
+     "D",
+     "PP",
+     "PF",
+     "D",
+     "B",
+     "A",
+     "-",
+     "-",
+     "-",
+     "-",
+     "-",
+     "-"
+    ]
+   },
+   "annulled": [],
+   "key_src": "https://oke.poznan.pl/files/cms/876/omap_100_2505_zasady.pdf",
+   "key_checked": null,
+   "max_points": 30,
+   "verify_local": "2회 판독 일치",
+   "essay_parts": [
+    {
+     "name_local": "Zadania otwarte 16–21",
+     "questions": "16–21",
+     "marks": 15,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://oke.poznan.pl/files/cms/876/omap_100_2505_zasady.pdf",
+     "rubric_local": [
+      "16: 0–2",
+      "17: 0–3",
+      "18: 0–2",
+      "19: 0–2",
+      "20: 0–3",
+      "21: 0–3"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "예산 부족으로 미조사. CKE 공식 페이지·arkusze·zasady oceniania 주소 필요. 점수 계산기만(key=null).",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "OKE Poznań(지역 시험위원회, 공식)에 게시된 CKE 채점 기준. \"BD\" 같은 두 글자는 두 칸 선택형(각 칸 1개) 정답. 2024 이전 OMAP-100 zasady는 검색에 안 나옴(OMAP-700 등 적응형 시험지만 보임 → 제외). 시험지(arkusz) 주소 미확보."
+  }
+ ]
+}

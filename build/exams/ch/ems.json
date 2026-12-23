@@ -1,0 +1,27 @@
+{
+ "cc": "ch",
+ "lang": "de-CH",
+ "exam": "Eignungstest für das Medizinstudium (EMS)",
+ "slug": "ems",
+ "group": "vestibular",
+ "group_local": "Eignungstest Medizin",
+ "org": "Zentrum für Testentwicklung und Diagnostik (ZTD), Universität Freiburg / swissuniversities",
+ "official_url": "https://www.unifr.ch/ztd/de/ems/was-ist-der-ems.html",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "jedes Jahr neue, nicht veröffentlichte Testversion",
+  "src": "https://www.unifr.ch/ztd/de/ems/was-ist-der-ems.html",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Nur Testwert-/Rangplatz-Positionsrechner. Zulassung bei Numerus clausus über EMS-Testwert und Rangplatz."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "swissuniversities 시험 안내 페이지를 열지 못해 시험일·하위검사·응시자 수 미확인. ZTD 연간 보고서(Bericht EMS) PDF에 분포·응시자 수가 있을 가능성 — 다음 작업에서 확인.",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,235 @@
+{
+ "cc": "fr",
+ "lang": "fr-FR",
+ "exam": "Baccalauréat général · Épreuve anticipée de français (écrit)",
+ "slug": "bac-francais",
+ "group": "vestibular",
+ "group_local": "Baccalauréat",
+ "org": "Ministère de l'Éducation nationale",
+ "official_url": "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-francais-epreuve-anticipee-517283.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "education.gouv.fr — licence de réutilisation non vérifiée",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "4 h, coefficient 5, un sujet au choix : commentaire ou dissertation, noté sur 20."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Métropole · 26-FRGEME1",
+   "date": "2026-06-11",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-francais-epreuve-anticipee-517283.pdf",
+     "label_local": "Sujet 26-FRGEME1"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Commentaire : Louise d'Épinay, Histoire de Madame de Montbrillant",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Dissertation : poésie du XIXe au XXIe siècle (sujet A Rimbaud, B Ponge, C Hélène Dorion)",
+     "questions": "1 (au choix A/B/C)",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "25-FRGEAN1 (caractères agrandis)",
+   "date": null,
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://eduscol.education.gouv.fr/sites/default/files/document/25-frgean1-a16pdf-124874.pdf",
+     "label_local": "Sujet 25FRGEAN1 – version en caractères agrandis (A16)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Commentaire : Montaigne, Essais, livre I, chapitre 42 (extrait)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Dissertation : le roman et le récit (Prévost, Manon Lescaut / Balzac, La Peau de chagrin / Colette, Sido – Les Vrilles de la vigne)",
+     "questions": "1 (au choix)",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "note_local": "교육부 교육 포털(eduscol) 게시 확대 글자판. 문서에 시험 지역·날짜가 없음(코드 AN1은 보통 북미 회차를 뜻하나 문서로 확인 못 함). 4시간·계수 5·각 20점 확인.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Métropole · 24-FRGEME1",
+   "date": "2024-06-14",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/195565/download",
+     "label_local": "Sujet 24-FRGEME1"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Commentaire : Claire de Duras, Édouard (1825)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Dissertation : poésie du XIXe au XXIe siècle (A Rimbaud, B Ponge, C Hélène Dorion)",
+     "questions": "1 (au choix A/B/C)",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "note_local": "교육부 공식 파일에서 2024-06-14(금), 4시간, 계수 5, 20점 확인.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Voie technologique · 23-FRANTEAG1",
+   "date": null,
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/156044/download",
+     "label_local": "Sujet 23-FRANTEAG1 (bac technologique)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Commentaire : Marie Noël, « Ronde » (Les Chansons et les Heures, 1922)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Contraction de texte (10 pts) + essai (10 pts) : littérature d'idées (A Rabelais, B La Bruyère, C Olympe de Gouges)",
+     "questions": "1 (au choix A/B/C)",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "note_local": "기술 계열 시험지(일반 계열 아님) — 생성기에서 계열을 나눠 보여야 함. 날짜는 문서에 없음.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Métropole · 22-FRGEME2",
+   "date": "2022-06-16",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/115340/download",
+     "label_local": "Sujet 22-FRGEME2"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Commentaire : Sylvie Germain, Jours de colère (1989)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Dissertation : poésie du XIXe au XXIe siècle (A Hugo, B Baudelaire, C Apollinaire)",
+     "questions": "1 (au choix A/B/C)",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "note_local": "교육부 공식 파일에서 2022-06-16(목), 4시간, 계수 5 확인. 코드 끝이 ME2(본토 2번 시험지).",
+   "merged_from": [
+    "_add2"
+   ]
+  }
+ ],
+ "todo_local": "공식 채점 기준(épreuve anticipée de français 정의 note de service) 주소를 못 열어 mark_scheme_url=null — BO 2020 spécial 7(MENE2019312N)이 후보인데 허용목록 밖. 기술 바칼로레아 미작성. 응시자 수 미확인.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add2",
+   "note": "2차 조사: 교육부(education.gouv.fr)·교육 포털(eduscol) 공식 시험지 파일. 서술형이라 정답 없음, 채점 기준 주소는 기존 파일처럼 비어 있음(BO 2020 공문 미열람). 2017–2020은 옛 계열(L/ES/S) 시험이라 조사 안 함, 2021은 이번에 못 찾음, 2023 일반 계열 시험지는 검색에 안 나옴."
+  }
+ ]
+}

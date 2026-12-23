@@ -1,0 +1,44 @@
+{
+ "cc": "at",
+ "lang": "de-AT",
+ "exam": "MedAT (Aufnahmetest Medizin)",
+ "slug": "medat",
+ "group": "vestibular",
+ "group_local": "Aufnahmetest Medizin",
+ "org": "Medizinische Universitäten Wien, Innsbruck, Graz und Medizinische Fakultät der JKU Linz",
+ "official_url": "https://www.jku.at/news-events/presse/detail/news/medat-aufnahmeverfahren-zum-medizinstudium-16880-anmeldungen/",
+ "applicants": {
+  "n": 16880,
+  "year": 2026,
+  "kind": "Anmeldungen",
+  "src": "https://www.jku.at/news-events/presse/detail/news/medat-aufnahmeverfahren-zum-medizinstudium-16880-anmeldungen/"
+ },
+ "license": {
+  "level": "×",
+  "text": "Testaufgaben nicht veröffentlicht",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Nur Ranglisten-/Testwert-Positionsrechner. MedAT-H: Basiskenntnistest Medizinische Studien, Textverständnis, Kognitive Fähigkeiten und Fertigkeiten, Sozial-emotionale Kompetenzen. MedAT-Z: statt Textverständnis und 'Implikationen erkennen' Manuelle Fertigkeiten (Drahtbiegen, Formen spiegeln). 1.950 Studienplätze (Human- und Zahnmedizin) 2026."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "MedAT 2026",
+   "date": "2026-07-03",
+   "duration_min": null,
+   "sections": [],
+   "files": [],
+   "key": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "테스트 부분별 가중치(%)·시간은 오늘 확인 못 함(medizinstudieren.at 미열람). 2025년 응시자 13,248명 기사도 있으나 미열람. 위치 계산기용 공식 분포표 없음.",
+ "checked": "2026-12-23"
+}

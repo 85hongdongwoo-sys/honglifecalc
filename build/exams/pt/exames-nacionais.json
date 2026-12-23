@@ -1,0 +1,401 @@
+{
+ "cc": "pt",
+ "lang": "pt-PT",
+ "exam": "Exames Finais Nacionais do Ensino Secundário",
+ "slug": "exames-nacionais",
+ "group": "vestibular",
+ "group_local": "Acesso ao ensino superior",
+ "org": "IAVE, I.P.",
+ "official_url": "https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-CC-VT_net.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "IAVE – não verificado",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Classificação de 0 a 200 pontos. Português 639: 9 itens obrigatórios + Grupo III (161 pts); dos 5 itens opcionais contam os 3 com melhor pontuação (39 pts)."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Português (639) · 1.ª fase · Grupo II (escolha múltipla) · Versão 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–7 (3, 4, 5 opcionais)",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-CC-VT_net.pdf",
+     "label_local": "Critérios de classificação (versão de trabalho)"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A"
+   ],
+   "key_variants": {
+    "1-7:versao2": "BCADBCD"
+   },
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-CC-VT_net.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Grupo I · resposta restrita/extensa",
+     "questions": "1–7",
+     "marks": 91,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-CC-VT_net.pdf",
+     "rubric_local": [
+      "Conteúdo (níveis de desempenho)",
+      "Correção linguística"
+     ]
+    },
+    {
+     "name_local": "Grupo III · texto de apreciação crítica",
+     "questions": "III",
+     "marks": 44,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-CC-VT_net.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (10)",
+      "B. Tema e Pertinência da Informação (10)",
+      "C. Organização e Coesão Textuais (10)",
+      "Correção linguística – erros tipo A e B (14)"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Português (639) · 1.ª fase · Grupo II (seleção) · Versão 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–7",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-CC-VD_net.pdf",
+     "label_local": "Critérios de classificação"
+    },
+    {
+     "kind": "prova",
+     "url": "https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-V2_net.pdf",
+     "label_local": "Enunciado Versão 2 (주소는 기존 파일 todo에서, 미열람)"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "key_variants": {
+    "1-7:versao2": [
+     "A",
+     "D",
+     "B",
+     "D",
+     "C",
+     "B",
+     "C"
+    ]
+   },
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-CC-VD_net.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Grupo III · texto de opinião",
+     "questions": "III",
+     "marks": 44,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; -1 ponto por palavra fora dos limites (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-CC-VD_net.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (10)",
+      "B. Tema e Pertinência da Informação (10)",
+      "C. Organização e Coesão Textuais (10)",
+      "Correção linguística (14)"
+     ]
+    }
+   ],
+   "extra_keys_local": "Grupo I 3: V1 a)3 b)2 / V2 a)2 b)3; Grupo I 6: V1 B,C,E / V2 A,C,D. 선택 문항: Grupo I 3·6, Grupo II 2·5·6 중 상위 3개",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Português (639) · 1.ª fase · Grupo II (seleção) · Versão 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–7",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2024/06/EX-Port639-F1-2024-CC-VT_net.pdf",
+     "label_local": "Critérios de classificação"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D"
+   ],
+   "key_variants": {
+    "1-7:versao2": [
+     "C",
+     "A",
+     "D",
+     "C",
+     "B",
+     "D",
+     "C"
+    ]
+   },
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2024/06/EX-Port639-F1-2024-CC-VT_net.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Grupo III · texto de opinião",
+     "questions": "III",
+     "marks": 44,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; -1 ponto por palavra fora dos limites (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2024/06/EX-Port639-F1-2024-CC-VT_net.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (10)",
+      "B. Tema e Pertinência da Informação (10)",
+      "C. Organização e Coesão Textuais (10)",
+      "Correção linguística (14)"
+     ]
+    }
+   ],
+   "extra_keys_local": "Grupo I 3: V1 a)3 b)2 / V2 a)1 b)3; Grupo I 6: V1 I,III,V / V2 I,II,IV. 선택 문항: Grupo I 3·6, Grupo II 3·4·7 중 상위 3개",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Português (639) · 1.ª fase · Grupo II (seleção) · Versão 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–7",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2022/06/EX-Port639-F1-2022-CC-VD.pdf",
+     "label_local": "Critérios de classificação"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2022/06/EX-Port639-F1-2022-CC-VD.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Grupo III · texto de opinião",
+     "questions": "III",
+     "marks": 44,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; -1 ponto por palavra fora dos limites (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2022/06/EX-Port639-F1-2022-CC-VD.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (10)",
+      "B. Tema e Pertinência da Informação (10)",
+      "C. Organização e Coesão Textuais (10)",
+      "Correção linguística (14)"
+     ]
+    }
+   ],
+   "key_candidate": [
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "D"
+   ],
+   "key_candidate_v2": [
+    "B",
+    "D",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B"
+   ],
+   "todo_local": "CC 텍스트 추출이 Grupo I/II 표를 섞어 읽음(3·6번 키가 두 곳에서 다르게 나옴) → key_candidate만 두고 key=null. PDF 원본 대조 필요",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "Português (639) · 1.ª fase · Grupo II itens 1–5 (escolha múltipla) · Versão 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–5 (8 pts cada)",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2020/02/EX-Port639-F1-2019-CC-VD_net.pdf",
+     "label_local": "Critérios de classificação"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "C",
+    "C",
+    "D"
+   ],
+   "key_variants": {
+    "1-5:versao2": [
+     "C",
+     "A",
+     "B",
+     "D",
+     "B"
+    ]
+   },
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2020/02/EX-Port639-F1-2019-CC-VD_net.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Grupo III · texto de opinião",
+     "questions": "III",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; -1 ponto por palavra fora dos limites (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2020/02/EX-Port639-F1-2019-CC-VD_net.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (8)",
+      "B. Tema e Pertinência da Informação (8)",
+      "C. Organização e Coesão Textuais (8)",
+      "Correção linguística (16)"
+     ]
+    }
+   ],
+   "extra_keys_local": "옛 구성(2019): Grupo I 104점, Grupo II 56점(1–5 객관식 8점씩, 6·7 단답), Grupo III 40점. Grupo I 6: a)1 b)4",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2018,
+   "label_local": "Português (639) · Época especial · Grupo II itens 1–5 (escolha múltipla)",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II · itens 1–5",
+     "from": 1,
+     "to": 5
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2021/07/EX-Port639-EE-2018-CC.pdf",
+     "label_local": "Critérios de classificação (época especial)"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "A",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2021/07/EX-Port639-EE-2018-CC.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Grupo III · texto de opinião",
+     "questions": "III",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; -1 ponto por palavra fora dos limites (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2021/07/EX-Port639-EE-2018-CC.pdf",
+     "rubric_local": [
+      "A. Género/Formato Textual (8)",
+      "B. Tema e Pertinência da Informação (8)",
+      "C. Organização e Coesão Textuais (8)",
+      "Correção linguística (16)"
+     ]
+    }
+   ],
+   "todo_local": "CC에 버전 구분이 안 보임(1개 버전으로 기재). 1.ª fase 2018 CC는 공식 주소 못 찾음",
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "Grupo I 3번(매칭)·6번(복수선택) 키도 CC에 있으나 형식이 달라 key에 안 넣음. Grupo I 'rubric_local' 첫 항목은 일반 구조 표기라 리뷰 필요(오늘 원문에서 이름 확인 안 됨). Grupo III 단어 범위(예: 200–300) 미확인. 문제지(enunciado) 2026 주소 미확보(2025: https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-V2_net.pdf, 2025 CC: https://iave.pt/wp-content/uploads/2025/06/EX-Port639-F1-2025-CC-VD_net.pdf 검색 결과만). 응시자 수·다른 과목(Matemática A 635 등) 미조사. 시험일·시간 미확인.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "IAVE 공식 critérios(CC) PDF에서 읽음. 2023·2021·2020·2017 1.ª fase CC는 공식 주소가 검색에 안 나옴(민간 examesnacionais.com.pt 사본만 → 사용 안 함). 문제지(enunciado) 주소는 2025 V2만."
+  }
+ ]
+}

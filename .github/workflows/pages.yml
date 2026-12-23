@@ -252,6 +252,8 @@ jobs:
         run: python3 build/patch_trust_links.py _site
       - name: 첫 화면(/)을 미국 계산기로 (+ 나라별 목록), /us/ 는 / 로
         run: python3 build/patch_root_us.py _site
+      - name: 새 디자인 (데이터 파일이 있는 나라만 — build/redesign/data/<cc>.json) + 시험 분야(build/pages/gen_exams.py)
+        run: python3 build/redesign/patch_redesign.py _site
       - name: 검색 제외 페이지에서 광고 코드 빼기 (애드센스 심사 대비)
         run: python3 build/patch_ads_noindex.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)

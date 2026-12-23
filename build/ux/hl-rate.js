@@ -7,7 +7,8 @@
   var site = /honglifecalc\.com$/.test(location.hostname) ? 'calc' : 'kr';
   var P = site + ':' + location.pathname.replace(/\/index\.html$/, '/');
   var ko = /^ko/i.test(document.documentElement.lang || '') || site === 'kr';
-  var T = ko ? { q: '이 도구 어땠나요?', thx: '고마워요!', avg: '평균', ppl: '명', ask: '바라는 점이나 고쳤으면 하는 점이 있으면 남겨 주세요. 공개되지 않고 만든 사람에게만 전달돼요.', ph: '예: 결과를 엑셀로 받고 싶어요', send: '보내기', sent: '전달했어요. 고마워요!', err: '잠시 뒤 다시 해 주세요.', change: '별을 다시 누르면 바꿀 수 있어요.' }
+  var PT = { q: 'Esta calculadora ajudou?', thx: 'Obrigado!', avg: 'Média', ppl: 'avaliações', ask: 'Quer sugerir algo ou apontar um erro? Só quem fez o site lê — nada é publicado.', ph: 'Ex.: quero baixar o resultado em planilha', send: 'Enviar', sent: 'Enviado — obrigado!', err: 'Tente de novo daqui a pouco.', change: 'Toque numa estrela de novo para mudar a nota.' };
+  var T = (!ko && /^pt/i.test(document.documentElement.lang || '')) ? PT : ko ? { q: '이 도구 어땠나요?', thx: '고마워요!', avg: '평균', ppl: '명', ask: '바라는 점이나 고쳤으면 하는 점이 있으면 남겨 주세요. 공개되지 않고 만든 사람에게만 전달돼요.', ph: '예: 결과를 엑셀로 받고 싶어요', send: '보내기', sent: '전달했어요. 고마워요!', err: '잠시 뒤 다시 해 주세요.', change: '별을 다시 누르면 바꿀 수 있어요.' }
     : { q: 'Was this tool helpful?', thx: 'Thanks!', avg: 'Average', ppl: 'ratings', ask: 'Anything we should add or fix? Only the maker sees this — it is never published.', ph: 'e.g. Let me download the result as a spreadsheet', send: 'Send', sent: 'Sent — thank you!', err: 'Please try again in a moment.', change: 'Tap a star again to change your rating.' };
   var anchor = document.getElementById('tool') || document.getElementById('bw') || document.getElementById('sk') || document.getElementById('hl-steps') || document.getElementById('out');
   if (!anchor) return;

@@ -1,0 +1,396 @@
+{
+ "cc": "fr",
+ "lang": "fr-FR",
+ "exam": "Baccalauréat général · Philosophie",
+ "slug": "bac-philosophie",
+ "group": "vestibular",
+ "group_local": "Baccalauréat",
+ "org": "Ministère de l'Éducation nationale",
+ "official_url": "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-philosophie-517487.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "education.gouv.fr — licence de réutilisation non vérifiée",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Épreuve écrite de 4 h, un sujet au choix parmi trois (deux dissertations, une explication de texte), note globale sur 20, coefficient 8."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Métropole · 26-PHGEME1",
+   "date": "2026-06-15",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-philosophie-517487.pdf",
+     "label_local": "Sujet 26-PHGEME1"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Sujet 1 · Dissertation : « Avons-nous la maîtrise de nos paroles ? »",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Identifier, poser et formuler un problème",
+      "Construire une réflexion",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    },
+    {
+     "name_local": "Sujet 2 · Dissertation : « Peut-on être heureux quand les autres ne le sont pas ? »",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Identifier, poser et formuler un problème",
+      "Construire une réflexion",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    },
+    {
+     "name_local": "Sujet 3 · Explication de texte : Nietzsche, Humain, trop humain (1878)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Lire et expliquer un texte",
+      "Identifier, poser et formuler un problème",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "label_local": "Amérique du Nord · 26-PHGEAN1",
+   "date": null,
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-philosophie-517046.pdf",
+     "label_local": "Sujet 26-PHGEAN1"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Sujet 1 · Dissertation : « La science doit-elle être utile ? »",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Identifier, poser et formuler un problème",
+      "Construire une réflexion",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    },
+    {
+     "name_local": "Sujet 2 · Dissertation : « L'artiste sait-il ce qu'il fait ? »",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Identifier, poser et formuler un problème",
+      "Construire une réflexion",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    },
+    {
+     "name_local": "Sujet 3 · Explication de texte : Freud, L'Avenir d'une illusion (1927)",
+     "questions": "1",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gouv.fr/bo/20/Special2/MENE2001789N.htm",
+     "rubric_local": [
+      "Lire et expliquer un texte",
+      "Identifier, poser et formuler un problème",
+      "Raisonner de manière rigoureuse",
+      "Composer un travail écrit avec méthode",
+      "Clarté et correction de l'expression"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Métropole · 25-PHGEME1",
+   "date": "2025-06-16",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/media/227731/download",
+     "label_local": "25-PHGEME1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "25-PHGEME1",
+   "sujets_local": [
+    "Notre avenir dépend-il de la technique ?",
+    "La vérité est-elle toujours convaincante ?",
+    "Explication: Rawls, Théorie de la justice (1971)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Amérique du Nord · 25-PHGEAN1",
+   "date": null,
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/media/227252/download",
+     "label_local": "25-PHGEAN1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "25-PHGEAN1",
+   "sujets_local": [
+    "Une œuvre d'art doit-elle toujours plaire ?",
+    "Suffit-il de faire son devoir pour être juste ?",
+    "Explication: Sartre, L'être et le néant (1943)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "25-PHGEG11",
+   "date": null,
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gouv.fr/media/227625/download",
+     "label_local": "25-PHGEG11"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "25-PHGEG11",
+   "sujets_local": [
+    "Peut-on douter des pouvoirs de la raison ? (번역 요약)",
+    "L'art peut-il nous apprendre à voir le monde autrement ? (번역 요약)",
+    "Explication: Bentham, Traités de législation civile et pénale (1802)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Métropole · 24-PHGEME1",
+   "date": "2024-06-18",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/195604/download",
+     "label_local": "24-PHGEME1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "24-PHGEME1",
+   "sujets_local": [
+    "La science peut-elle satisfaire notre besoin de vérité ?",
+    "L'État nous doit-il quelque chose ?",
+    "Explication: Simone Weil, La Condition ouvrière"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Métropole · 23-PHGEME1",
+   "date": "2023-06-14",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/155999/download",
+     "label_local": "23-PHGEME1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "23-PHGEME1",
+   "sujets_local": [
+    "Le bonheur est-il affaire de raison ?",
+    "Vouloir la paix, est-ce vouloir la justice ?",
+    "Explication: Lévi-Strauss, La Pensée sauvage (1962)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Métropole · 22-PHGEME1",
+   "date": "2022-06-15",
+   "duration_min": 240,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://education.gouv.fr/media/115259/download",
+     "label_local": "22-PHGEME1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "code": "22-PHGEME1",
+   "sujets_local": [
+    "(번역 요약) Les pratiques artistiques transforment-elles le monde ?",
+    "(번역 요약) Revient-il à l'État de décider de ce qui est juste ?",
+    "Explication: Cournot, Essai sur les fondements de nos connaissances (1851)"
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Dissertation ou explication de texte (1 sujet au choix sur 3)",
+     "questions": "1/3",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "공식 모범답안(corrigé)은 국가가 내지 않음 → 채점 기준은 BO 2020-02-13 note de service(2021~2026 세션 적용) 항목명. 2027 세션부터는 새 note(BO spécial n°4 2026-09-17, MENE2622661N, 'Maîtrise de la langue' 강조)로 바뀜 — 2027 회차에는 그 주소 사용. 기술 바칼로레아(baccalaureat-technologique-2026-philosophie-*.pdf)·기타 해외센터 미작성. 응시자 수 미확인. education.gouv.fr 재사용 라이선스(Etalab 여부) 미확인 → rehost=false.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "education.gouv.fr 공식 문제지(서술형, 정답 없음). 채점 기준은 기존 파일의 BO 2020 note de service 그대로 쓰면 됨(mark_scheme_url 비움). 25-PHGEG11의 시험 지역(G11) 명칭은 문서에 없음. 2021 공식 기사엔 주제 목록이 비어 있음, 2017–2020은 옛 계열(L/ES/S) 시험이라 미조사. 번역 요약 표시한 주제 문장은 원문 확인 필요."
+  }
+ ]
+}

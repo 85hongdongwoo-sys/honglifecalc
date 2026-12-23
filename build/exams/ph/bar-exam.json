@@ -1,0 +1,387 @@
+{
+ "cc": "ph",
+ "lang": "en-PH",
+ "exam": "Bar Examinations",
+ "group": "licenca",
+ "group_local": "Bar Admission",
+ "org": "Supreme Court of the Philippines – Office of the Bar Chairperson",
+ "official_url": "https://sc.judiciary.gov.ph/wp-content/uploads/2025/10/2026-BAR-Bar-Bulletin-No.-1-October-16-2025.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "대법원이 기출 문제를 공개하나 재게시 조건 확인 못함; 공식 모범답안 없음",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Essay-type, electronic (localized & digitalized). Each answer graded 0–100% in 5% increments. Passing: general average of 75% in all subjects. Subject weights: Political & Public International Law 15%, Commercial & Taxation 20%, Civil Law & Land Titles and Deeds 20%, Labor Law & Social Legislation 10%, Criminal Law 10%, Remedial Law, Legal & Judicial Ethics with Practical Exercises 25%."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "2026 Bar Examinations",
+   "date": "2026-09-06",
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "outro",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2025/10/2026-BAR-Bar-Bulletin-No.-1-October-16-2025.pdf",
+     "label_local": "Bar Bulletin No. 1 (16 Oct 2025)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Political and Public International Law",
+     "questions": "20",
+     "marks": 15,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    },
+    {
+     "name_local": "Commercial and Taxation Laws",
+     "questions": "20",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    },
+    {
+     "name_local": "Civil Law and Land Titles and Deeds",
+     "questions": "20",
+     "marks": 20,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    },
+    {
+     "name_local": "Labor Law and Social Legislation",
+     "questions": "20",
+     "marks": 10,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    },
+    {
+     "name_local": "Criminal Law",
+     "questions": "20",
+     "marks": 10,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    },
+    {
+     "name_local": "Remedial Law, Legal and Judicial Ethics, with Practical Exercises",
+     "questions": "20",
+     "marks": 25,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": [
+      "0–100%, 5% increments per answer"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "2025 Bar Examinations (7, 10, 14 Sept 2025)",
+   "date": "2025-09-07",
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "outro",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2026/01/PRESS-BRIEFER-January-07-2026.pdf",
+     "label_local": "Results press briefer: 5,594 passers, 48.98%"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2024,
+   "label_local": "2024 Bar Examinations (8, 11, 15 Sept 2024)",
+   "date": "2024-09-08",
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2024/09/1PQ6BNEEUD6.pdf",
+     "label_local": "Political and Public International Law (2024-09-08 AM)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2024/09/2EDJ864SJGR.pdf",
+     "label_local": "Commercial and Taxation Law (2024-09-08 PM)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2024/09/2HGGBOKXAPZ.pdf",
+     "label_local": "Labor Law and Social Legislation (2024-09-11 PM)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2024/09/1BIJVUAWXJJ.pdf",
+     "label_local": "Criminal Law (2024-09-15 AM)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2024/09/2LUKPWKCJOR.pdf",
+     "label_local": "Remedial Law and Legal and Judicial Ethics (2024-09-15 PM)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Political and Public International Law",
+     "questions": "20",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Commercial and Taxation Law",
+     "questions": "20",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Labor Law and Social Legislation",
+     "questions": "20",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Criminal Law",
+     "questions": "20",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Remedial Law and Legal and Judicial Ethics",
+     "questions": "20",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "2023 Bar Examinations (Sept 2023)",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/09/2023-Political-Law-and-Public-International-Law.pdf",
+     "label_local": "Political Law and Public International Law (2023)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/09/2023-Commercial-and-Taxation-Laws.pdf",
+     "label_local": "Commercial and Taxation Laws (2023)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/09/2023-Civil-Law.pdf",
+     "label_local": "Civil Law (2023)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/09/2023-Labor-Law.pdf",
+     "label_local": "Labor Law (2023)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/09/BAR2023/09242023PM.pdf",
+     "label_local": "Remedial Law (2023-09-24 PM)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Political Law and Public International Law",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Commercial and Taxation Laws",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Civil Law",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Labor Law",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Remedial Law",
+     "questions": "20 (5 points each, 100)",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "2022 Bar Examinations (Nov 2022)",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/01/Political-Law-and-International-Law.pdf",
+     "label_local": "Political Law and International Law (2022)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/01/Labor-Law-and-Social-Legislation.pdf",
+     "label_local": "Labor Law and Social Legislation (2022)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/01/CRIMINAL-LAW.pdf",
+     "label_local": "Criminal Law (with Practical Exercises) (2022-11-13 AM)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/01/REMEDIAL-LAW-I.pdf",
+     "label_local": "Remedial Law I (2022)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://sc.judiciary.gov.ph/wp-content/uploads/2023/01/REMEDIAL-LAW-II.pdf",
+     "label_local": "Remedial Law II (2022)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Political Law and International Law",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Labor Law and Social Legislation",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Criminal Law (with Practical Exercises)",
+     "questions": "15 (5 points each)",
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Remedial Law I",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Remedial Law II",
+     "questions": null,
+     "marks": null,
+     "time_min": 240,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  }
+ ],
+ "todo_local": "essay_parts의 marks는 '비중(%)'(공고문의 weight), questions '20'은 공고문의 '20개 서술형 문항'이 과목당인지 전체인지 문장상 확인 못함 — 검토 필요. time_min 240은 오전 8–12시/오후 2–6시 세션 길이로 계산한 값. 일반평균 계산식(비중 가중평균)은 공고문에 명시 안 됨. 공식 모범답안·채점표 없음 → mark_scheme_url=null. 2025 응시자 수 미공개(합격자 5,594·합격률 48.98%만). / [_add] 2026-12-23 추가분. 대법원(sc.judiciary.gov.ph) 공식 기출 문제 PDF. 2024 5과목·2023 Remedial·2022 Criminal은 열어서 과목·날짜·시간(4시간)·문항 수 확인. 2023 나머지 4과목·2022 나머지 4과목은 공식 파일명/검색 제목 기준(본문 미확인; 2023/01 업로드분이 2022 시험분인 것은 Criminal Law로 확인). time_min 240은 오전 8–12시/오후 2–6시 세션. 빠진 것: 2024 Civil Law, 2023 Criminal Law, 2022 Civil·Commercial·Taxation 등 — 검색에 공식 주소 안 나옴. 2025 문제지는 검색에 안 나옴. 2017-2021(2020·21 통합시험 2022년 2월 시행) 문제지 공식 주소 못 찾음. 공식 모범답안·채점표는 대법원이 공개하지 않음 → mark_scheme_url=null.",
+ "slug": "bar-exam",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,609 @@
+{
+ "cc": "se",
+ "lang": "sv-SE",
+ "exam": "Högskoleprovet",
+ "slug": "hogskoleprovet",
+ "group": "vestibular",
+ "group_local": "Antagning till högskolan",
+ "org": "Universitets- och högskolerådet (UHR) · Umeå universitet (provkonstruktion)",
+ "official_url": "https://www.studera.nu/eng/eng/higher-education-in-sweden/SweSAT/",
+ "applicants": {
+  "n": 56723,
+  "year": 2025,
+  "kind": "provdeltagare (verbal del, höstprovet 2025-10-19)",
+  "src": "https://www.studera.nu/globalassets/05-hogskoleprovet/normeringstabeller/normering-ht2025-19-oktober/norm25b_verb.pdf"
+ },
+ "license": {
+  "level": "△",
+  "text": "Upphovsrätt UHR (offentliggjorda prov, ingen öppen licens angiven)",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Fem provpass à 55 min, ett är utprövningspass som inte räknas. Verbal del (ORD, LÄS, MEK, ELF) 80 uppgifter och kvantitativ del (XYZ, KVA, NOG, DTK) 80 uppgifter normeras var för sig till 0,0–2,0; totalresultat = medelvärdet (0,00–2,00). Inget minusavdrag för fel svar."
+ },
+ "scale_table_src": "https://www.studera.nu/globalassets/05-hogskoleprovet/normeringstabeller/normering-ht2025-19-oktober/norm25b_verb.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Vårprovet 2026",
+   "date": "2026-04-18",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/05-hogskoleprovet/hp-2026-04-18/provpass-2-verb-utan-elf.pdf",
+     "label_local": "Provpass 2 verbal (utan ELF)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "Höstprovet 2025",
+   "date": "2025-10-19",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-10-19/provpass-3-verb.pdf.pdf",
+     "label_local": "Provpass 3 verbal"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/05-hogskoleprovet/hp-2025-10-19/provpass-3-verb-utan-elf.pdf",
+     "label_local": "Provpass 3 verbal (utan ELF)"
+    },
+    {
+     "kind": "kallhanvisningar",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-10-19/kallhanv.pdf",
+     "label_local": "Källhänvisningar"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/05-hogskoleprovet/normeringstabeller/normering-ht2025-19-oktober/norm25b_verb.pdf",
+     "label_local": "Normering verbal del"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/05-hogskoleprovet/normeringstabeller/normering-ht2025-19-oktober/norm25b_kvant.pdf",
+     "label_local": "Normering kvantitativ del"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "Vårprovet 2025",
+   "date": "2025-04-05",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-04-05/provpass-2-verb-utan-elf.pdf",
+     "label_local": "Provpass 2 verbal (utan ELF)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-04-05/provpass-3-kvant.pdf",
+     "label_local": "Provpass 3 kvantitativ"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-04-05/provpass-4-verb-utan-elf.pdf",
+     "label_local": "Provpass 4 verbal (utan ELF)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2025-04-05/provpass-5-kvant.pdf",
+     "label_local": "Provpass 5 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2024,
+   "label_local": "Höstprovet 2024",
+   "date": "2024-10-20",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2024-10-20/provpass-3-verb-utan-elf.pdf",
+     "label_local": "Provpass 3 verbal (utan ELF)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2024,
+   "label_local": "Vårprovet 2024",
+   "date": "2024-04-13",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2024-04-13/provpass-1-verb-utan-elf.pdf",
+     "label_local": "Provpass 1 verbal (utan ELF)"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/normeringstabeller/normering-vt2024-13-april/norm24a_verb.pdf",
+     "label_local": "Normering verbal del"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/normeringstabeller/normering-vt2024-13-april/norm24a_helaprovet.pdf",
+     "label_local": "Normering hela provet"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2023,
+   "label_local": "Höstprovet 2023",
+   "date": "2023-10-22",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2023-10-22/provpass-2-kvant.pdf",
+     "label_local": "Provpass 2 kvantitativ"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2023-10-22/provpass-3-verb-utan-elf.pdf",
+     "label_local": "Provpass 3 verbal (utan ELF)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2023-10-22/provpass-5-verb_utan-elf.pdf",
+     "label_local": "Provpass 5 verbal (utan ELF)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2023,
+   "label_local": "Vårprovet 2023",
+   "date": "2023-03-25",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2023-03-25/provpass-2-kvant.pdf",
+     "label_local": "Provpass 2 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2022,
+   "label_local": "Höstprovet 2022",
+   "date": "2022-10-23",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-10-23/provpass-1-kvant.pdf",
+     "label_local": "Provpass 1 kvantitativ"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-10-23/provpass-2-verb-utan-elf.pdf",
+     "label_local": "Provpass 2 verbal (utan ELF)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-10-23/provpass-4-kvant.pdf",
+     "label_local": "Provpass 4 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2022,
+   "label_local": "Extra vårprov 2022 (7 maj)",
+   "date": "2022-05-07",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-05-07/provpass-1-kvant.pdf",
+     "label_local": "Provpass 1 kvantitativ"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-05-07/provpass-4-kvant.pdf",
+     "label_local": "Provpass 4 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2022,
+   "label_local": "Vårprovet 2022 (12 mars)",
+   "date": "2022-03-12",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-03-12/provpass-2-verb-utan-elf.pdf",
+     "label_local": "Provpass 2 verbal (utan ELF)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2022-03-12/provpass-3-kvant.pdf",
+     "label_local": "Provpass 3 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2021,
+   "label_local": "Höstprovet 2021",
+   "date": "2021-10-24",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2021-10-24/211024-provpass-1-kvant.pdf",
+     "label_local": "Provpass 1 kvantitativ"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2021,
+   "label_local": "Vårprovet 2021",
+   "date": "2021-03-13",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/normeringstabeller/normering-vt-2021-13-mars/norm21a_verb.pdf",
+     "label_local": "Normering verbal del"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/normeringstabeller/normering-vt-2021-13-mars/norm21a_kvant.pdf",
+     "label_local": "Normering kvantitativ del"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2020,
+   "label_local": "Höstprovet 2020",
+   "date": "2020-10-25",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Provpass 2 · Verbal del",
+     "from": 1,
+     "to": 40
+    },
+    {
+     "name_local": "Provpass 3 · Kvantitativ del",
+     "from": 41,
+     "to": 80
+    },
+    {
+     "name_local": "Provpass 4 · Verbal del",
+     "from": 81,
+     "to": 120
+    },
+    {
+     "name_local": "Provpass 5 · Kvantitativ del",
+     "from": 121,
+     "to": 160
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2020-10-25/facit-hp-2020-10-25.pdf",
+     "label_local": "Facit"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/hogskoleprov/fpn/tidigare_hp/hp-20-10-25/norm20b_verb/",
+     "label_local": "Normering verbal del"
+    }
+   ],
+   "key": [
+    "E",
+    "C",
+    "B",
+    "D",
+    "E",
+    "B",
+    "C",
+    "E",
+    "C",
+    "A",
+    "A",
+    "C",
+    "D",
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "B",
+    "B",
+    "D",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "D",
+    "D",
+    "A",
+    "B",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "B",
+    "A",
+    "D",
+    "C",
+    "C",
+    "E",
+    "C",
+    "D",
+    "E",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "C",
+    "B",
+    "D",
+    "B",
+    "D",
+    "E",
+    "D",
+    "A",
+    "B",
+    "E",
+    "A",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "D",
+    "B",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "D",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "A",
+    "D",
+    "B",
+    "C",
+    "C",
+    "E",
+    "A",
+    "D",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2020-10-25/facit-hp-2020-10-25.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2019,
+   "label_local": "Höstprovet 2019",
+   "date": "2019-10-20",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/hogskoleprov/fpn/tidigare_hp/hp-2019-10-20/norm19b_verb/",
+     "label_local": "Normering verbal del"
+    },
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/hogskoleprov/fpn/tidigare_hp/hp-2019-10-20/norm19b_helaprovet/",
+     "label_local": "Normering hela provet"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2019,
+   "label_local": "Vårprovet 2019",
+   "date": "2019-04-06",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/hogskoleprov/fpn/tidigare_hp/hp-2019-04-06/norm19a_verb/",
+     "label_local": "Normering verbal del"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2018,
+   "label_local": "Höstprovet 2018",
+   "date": "2018-10-21",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "normering",
+     "url": "https://www.studera.nu/hogskoleprov/fpn/tidigare_hp/hp-2018-10-21/norm18b_kvant/",
+     "label_local": "Normering kvantitativ del"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "facit PDF은 2020-10-25 것만 검색으로 찾음(웹페치는 검색 결과 주소만 열 수 있어 studera.nu 'tidigare prov' 목록 페이지를 못 엶). 나머지 회차(2018~2026) facit·누락된 provpass·normering 주소는 studera.nu > Högskoleprovet > Öva på tidigare prov 페이지에서 직접 수집 필요. 2017년 2회, 2018 봄, 2026 가을 회차 날짜도 미확인. 2025 가을 verbal 환산표(정답수→점수)는 오늘 열어 확인함: 0–20→0.0 … 76–80→2.0, 응시 56,723명, 평균 0.84. 회차마다 utprövningspass 번호가 달라 sections를 facit 기준으로 맞춰야 함. 2020-10-25는 provpass 1이 utprövning.",
+ "checked": "2026-12-23"
+}

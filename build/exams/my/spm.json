@@ -1,0 +1,27 @@
+{
+ "cc": "my",
+ "lang": "ms-MY",
+ "exam": "Sijil Pelajaran Malaysia (SPM)",
+ "group": "outro",
+ "group_local": "Peperiksaan Awam",
+ "org": "Lembaga Peperiksaan, Kementerian Pendidikan Malaysia",
+ "official_url": "https://lp.moe.gov.my/",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "기출 재게시 불가(확인 못함)",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "점수 계산기 전용. SPM 등급(A+, A, A-, B+, … G)과 점수 범위, GPN(Gred Purata Nasional) 계산은 공식 문서로 오늘 확인 못함(lp.moe.gov.my 검색 결과에 등급표 문서 없음). official_url(lp.moe.gov.my)은 검색 결과 주소에서 도메인만 딴 것, 열어보지 않음.",
+ "slug": "spm",
+ "checked": "2026-12-23"
+}

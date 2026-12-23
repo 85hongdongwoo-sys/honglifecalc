@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.93" y1="0.25" x2="0.07" y2="0.75"><stop offset="0" stop-color="#fdf2f8"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="20" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="25" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="29" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="77" cy="-57" rx="114" ry="85" fill="#c7d2fe" opacity="0.73"/>
+<ellipse cx="801" cy="59" rx="127" ry="103" fill="#fce7f3" opacity="0.60"/>
+<path d="M470.1 208.9Q472.5 215.0 478.6 217.4Q472.5 219.8 470.1 225.8Q467.7 219.8 461.6 217.4Q467.7 215.0 470.1 208.9z" fill="#ffffff"/>
+<circle cx="381" cy="223" r="4.2" fill="#c7d2fe" opacity=".85"/>
+<circle cx="421" cy="375" r="6.2" fill="#ffffff" opacity=".85"/>
+<path d="M534.0 340.5Q536.6 347.1 543.2 349.7Q536.6 352.2 534.0 358.8Q531.4 352.2 524.8 349.7Q531.4 347.1 534.0 340.5z" fill="#a5b4fc"/>
+<circle cx="702" cy="339" r="4.2" fill="#c7d2fe" opacity=".85"/>
+<circle cx="559" cy="128" r="3.7" fill="#ffffff" opacity=".85"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<g transform="translate(270 230) rotate(-12) scale(1)"><path d="M0 63C-98 -4 -63 -74 0 -28C63 -74 98 -4 0 63z" fill="#f4a6c6"/><ellipse cx="-32" cy="-24" rx="10" ry="15" fill="#fff" opacity=".5" transform="rotate(-30 -32 -24)"/></g>
+<g transform="translate(360 250) rotate(12) scale(1)"><path d="M0 63C-98 -4 -63 -74 0 -28C63 -74 98 -4 0 63z" fill="#8b5cf6"/><ellipse cx="-32" cy="-24" rx="10" ry="15" fill="#fff" opacity=".5" transform="rotate(-30 -32 -24)"/></g>
+<ellipse cx="540" cy="392" rx="60" ry="10.8" fill="#312e81" opacity="0.16"/>
+<g transform="translate(540 300) rotate(0) scale(1.0)"><path d="M-46 -20a46 46 0 0 0 92 0" fill="none" stroke="#312e81" stroke-width="9" stroke-linecap="round"/><path d="M0 26v40M-30 70h60" stroke="#312e81" stroke-width="9" stroke-linecap="round"/><rect x="-32" y="-110" width="64" height="120" rx="32" fill="#7c3aed"/><path d="M-32 -60h64M-32 -40h64" stroke="#8b5cf6" stroke-width="6"/><ellipse cx="-14" cy="-86" rx="6" ry="12" fill="#fff" opacity=".5"/></g>
+<g transform="translate(660 170) rotate(0) scale(1.0)"><ellipse cx="-14" cy="0" rx="18" ry="13" fill="#6366f1" transform="rotate(-20 -14 0)"/><path d="M2 -4v-64l32 12v16l-32 -12" fill="#6366f1" stroke="#6366f1" stroke-width="8" stroke-linejoin="round"/></g>
+<g transform="translate(180 120) rotate(0) scale(1.0)"><ellipse cx="-14" cy="0" rx="18" ry="13" fill="#f59a8b" transform="rotate(-20 -14 0)"/><path d="M2 -4v-56l28 10v14l-28 -10" fill="#f59a8b" stroke="#f59a8b" stroke-width="8" stroke-linejoin="round"/></g>
+<g transform="translate(420 110) rotate(0) scale(1.0)"><path d="M0.0 -16.0L4.5 -6.2L15.2 -4.9L7.3 2.4L9.4 12.9L0.0 7.7L-9.4 12.9L-7.3 2.4L-15.2 -4.9L-4.5 -6.2z" fill="#f2c14e" stroke="#f2c14e" stroke-width="2.4" stroke-linejoin="round"/></g>
+</g></g></svg>

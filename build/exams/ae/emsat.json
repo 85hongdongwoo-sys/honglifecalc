@@ -1,0 +1,27 @@
+{
+ "cc": "ae",
+ "lang": "ar-AE",
+ "exam": "EmSAT – اختبار الإمارات القياسي",
+ "slug": "emsat",
+ "group": "vestibular",
+ "group_local": "اختبارات القبول الجامعي",
+ "org": "وزارة التربية والتعليم",
+ "official_url": "https://emsat.moe.gov.ae/emsat/EmSAT_About.aspx",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "EmSAT 공식 소개 페이지는 '전국 표준 CBT, 대학 입학용'이라고만 함(과목·점수 척도·샘플 링크 없음). 기출·정답 비공개 → key=null, 라운드 없음. moe.gov.ae는 robots 확인 실패. 최근 대학 입학 요건 변경(EmSAT 폐지 여부) 공식 확인 못 함 — 검토 필요. 학생 가이드 PDF(emsat.moe.gov.ae/emsat/doc/...) 미열람.",
+ "checked": "2026-12-23"
+}

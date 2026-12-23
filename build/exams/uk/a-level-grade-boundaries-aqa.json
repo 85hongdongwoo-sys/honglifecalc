@@ -1,0 +1,50 @@
+{
+ "cc": "uk",
+ "lang": "en-GB",
+ "exam": "A-level (AQA) — grade boundaries",
+ "slug": "a-level-grade-boundaries-aqa",
+ "group": "vestibular",
+ "group_local": "A level",
+ "org": "AQA",
+ "official_url": "https://www.aqa.org.uk/exams-administration/results-days/grade-boundaries",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "AQA copyright — no rehosting; link + score tool only",
+  "src": "https://www.aqa.org.uk/exams-administration/results-days/grade-boundaries",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "원점수 입력 → 공식 grade boundary 표로 A*–E 산출."
+ },
+ "scale_table_src": "https://www.aqa.org.uk/files/paCVKfw5La60f7r6i5pOHf/63cb28a7468d750e12f2f8859cba85fbf62213d3.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "June 2026 series",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "grade_boundaries",
+     "url": "https://www.aqa.org.uk/files/paCVKfw5La60f7r6i5pOHf/63cb28a7468d750e12f2f8859cba85fbf62213d3.pdf",
+     "label_local": "A-level grade boundaries June 2026 (PDF)"
+    },
+    {
+     "kind": "grade_boundaries",
+     "url": "https://www.aqa.org.uk/files/i4rq3B5hpwlS8u4RfMHzqL/9db4d746b3a8647d1179bcc94fdc4404b148f20b.xlsx",
+     "label_local": "A-level grade boundaries June 2026 (XLSX)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "2025 이전 표 archive 미조회. 과목별 컷 숫자 XLSX 추출 필요. Edexcel·OCR 미착수.",
+ "checked": "2026-12-23"
+}

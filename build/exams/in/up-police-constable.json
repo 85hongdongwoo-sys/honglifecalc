@@ -1,0 +1,27 @@
+{
+ "cc": "in",
+ "lang": "hi-IN",
+ "exam": "उत्तर प्रदेश पुलिस आरक्षी (नागरिक पुलिस) सीधी भर्ती",
+ "group": "policia",
+ "group_local": "Police",
+ "org": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
+ "official_url": "https://uppbpb.gov.in/Home/Notice",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "확인 못함",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": null,
+  "scoring": "net",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "공식 사이트(uppbpb.gov.in) 공지 목록 주소만 검색으로 확인, 열지 않음. 공식 정답지·시험 형식·감점 규칙 확인 못함 → rounds 비움. 다음 작업 때 공지 페이지에서 'उत्तर कुंजी' 찾기.",
+ "slug": "up-police-constable",
+ "checked": "2026-12-23"
+}

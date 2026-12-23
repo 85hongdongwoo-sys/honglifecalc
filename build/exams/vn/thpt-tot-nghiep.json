@@ -1,0 +1,77 @@
+{
+ "cc": "vn",
+ "lang": "vi",
+ "exam": "Kỳ thi tốt nghiệp THPT",
+ "slug": "thpt-tot-nghiep",
+ "group": "vestibular",
+ "group_local": "Thi tốt nghiệp THPT",
+ "org": "Bộ Giáo dục và Đào tạo",
+ "official_url": null,
+ "applicants": {
+  "n": null,
+  "year": 2026,
+  "kind": "thí sinh đăng ký",
+  "src": null
+ },
+ "license": {
+  "level": "?",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Từ năm 2025 (Chương trình GDPT 2018): đề trắc nghiệm gồm Phần I (nhiều lựa chọn A–D), Phần II (đúng/sai cho từng ý a–d), Phần III (trả lời ngắn). Mỗi môn có nhiều mã đề. Ngữ văn thi tự luận (Đọc hiểu + Viết), từ năm 2026 chấm theo rubric. Trước 2025: toàn bộ trắc nghiệm A–D (trừ Ngữ văn)."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Kỳ thi tốt nghiệp THPT năm 2026",
+   "date": "2026-06-11",
+   "duration_min": null,
+   "sections": [],
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Ngữ văn (tự luận: Đọc hiểu + Viết)",
+     "questions": null,
+     "marks": 10,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Kỳ thi tốt nghiệp THPT năm 2025 – đáp án do Bộ GD&ĐT công bố (6/7/2025)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "sayfa",
+     "url": "https://xaydungchinhsach.chinhphu.vn/dap-an-cac-mon-thi-cua-ky-thi-tot-nghiep-thpt-nam-2025-1192507061702515.htm",
+     "label_local": "Cổng TTĐT Chính phủ – thông báo đáp án (liên kết Google Drive của Bộ GD&ĐT)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "read_note_ko": "정부 포털 공지만 확인. 정답 본문은 Google Drive 폴더(CT2006·CT2018 두 개)에 있어 열람 불가 → key=null"
+  }
+ ],
+ "todo_local": "베트남 공식 정답은 언론 기사(vov.vn, tienphong.vn, baovanhoa.vn)가 Bộ GD&ĐT 공개분이라며 Google Drive 폴더·언론사 CDN PDF로만 링크 — moet.gov.vn 원문 주소를 못 찾았고 Drive·CDN은 WebFetch 허용 목록 밖이라 열지 못함. 그래서 정답·mã đề·Ngữ văn 채점기준(rubric) 모두 비움. 참고: 2026 시험일 11–12/6, 응시 등록 '120만 명 이상'(vov.vn 2026-06-19 기사, 정확한 수 미확인), 2026 Ngữ văn 'huong-dan-cham-rubric' PDF가 tienphong.vn 기사(bo-gd-dt-cong-bo-dap-an-cac-mon-thi-tot-nghiep-thpt-2026-post1852798)에 첨부됨 — 원본 확인 필요. 2025 정답 Drive 폴더는 baovanhoa.vn 2025-07-06 기사. 2017–2024 회차, V-ACT/HSA 미작성.",
+ "checked": "2026-12-23"
+}

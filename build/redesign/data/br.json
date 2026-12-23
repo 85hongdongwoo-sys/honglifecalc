@@ -1,0 +1,1333 @@
+{
+ "cc": "br",
+ "lang": "pt-BR",
+ "country": "Brasil",
+ "flag": "🇧🇷",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "pt-BR",
+ "s": {
+  "all": "Todas",
+  "all_title": "Todas as categorias",
+  "more": "Mais",
+  "close": "Fechar",
+  "home": "Início",
+  "search_ph": "Buscar calculadora",
+  "search_main_ph": "Ex.: 13º, férias, ENEM",
+  "search_cat_ph": "Buscar: {ex}",
+  "search_btn": "Buscar",
+  "see_subcats": "Ver subcategorias",
+  "no_result": "Nada encontrado nesta categoria.",
+  "main_h1_html": "Calculadoras <em>Brasil</em> 2026",
+  "main_lead": "Salário, impostos, financiamento e provas — grátis, sem cadastro, no celular.",
+  "cnt_calcs": "calculadoras",
+  "cnt_exams": "cadernos com gabarito",
+  "cnt_year": "valores novos quando publicados",
+  "mo_aria": "Como funciona",
+  "mo_steps": [
+   "Passo 1",
+   "Passo 2",
+   "Passo 3"
+  ],
+  "mo_t1": "Digite seus números.",
+  "mo_f1a": "Salário bruto (R$)",
+  "mo_f1a_v": 6000,
+  "mo_f1b": "Ano",
+  "mo_t2": "Veja o resultado na hora.",
+  "mo_f2": "Cada linha da conta à mostra",
+  "mo_t3": "Salve, compare e instale o app.",
+  "mo_f3a": "⤓ App da categoria",
+  "mo_f3a_v": "Funciona sem internet",
+  "mo_f3b": "☆ Favoritos",
+  "mo_f3b_v": "Fica neste aparelho",
+  "sec_new": "Atualizadas recentemente",
+  "sec_new_sd": "As calculadoras que revisamos por último",
+  "sec_top": "As mais usadas",
+  "sec_top_sd": "Grátis e sem cadastro.",
+  "sec_topic": "Por assunto",
+  "sec_topic_sd": "Escolha pelo que você quer resolver",
+  "sec_cat": "Por categoria",
+  "sec_cat_sd": "Todas as categorias do Brasil",
+  "sec_about": "Sobre a Hong Life Calculators",
+  "about": "Calculadoras feitas com as regras e tabelas oficiais do Brasil (CLT, INSS, Receita Federal, Inep). O cálculo acontece no seu aparelho e não pedimos cadastro.",
+  "sec_share": "Salvar e compartilhar",
+  "share_lead": "Para usar de novo, salve nos favoritos ou mande para alguém.",
+  "pick_tag": "Novo",
+  "pick_btn": "Resolver agora →",
+  "use_now": "Usar agora →",
+  "use_now_btn": "Usar agora",
+  "app_btn": "⤓ Baixar app",
+  "fav_btn": "☆ Salvar",
+  "fav_on": "★ Salvo",
+  "share_btn": "↗ Compartilhar",
+  "copied": "Link copiado",
+  "insta_tip": "Link copiado — cole no Instagram (Stories ou bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "fav": "☆ Favoritos",
+   "copy": "Copiar link"
+  },
+  "chips_card": [
+   "Grátis",
+   "Sem cadastro"
+  ],
+  "chip_top": "Mais usada",
+  "uses_default": [
+   "Conta rápida no celular",
+   "Salvar e comparar depois"
+  ],
+  "sub_default": "Digite seus números e veja o resultado na hora.",
+  "cat_n": "calculadoras",
+  "cat_year": "valores novos quando publicados",
+  "cat_zero": "cadastro",
+  "cat_steps": [
+   "Digite seus números",
+   "Veja o resultado na hora",
+   "Instale o app da categoria e use sem internet"
+  ],
+  "sub_type": "Tipo",
+  "sub_ex": "Exemplos",
+  "tab_all": "Todas",
+  "tab_calc": "Calculadoras",
+  "tab_ex": "Exemplos",
+  "sort_top": "Mais usadas",
+  "sort_new": "Mais recentes",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Minhas calculadoras salvas",
+  "saved_empty": "Toque em ☆ Salvar em qualquer calculadora e ela aparece aqui.",
+  "saved_note": "Fica só neste aparelho.",
+  "other_cats": "Outras categorias",
+  "about_cat": "Sobre esta categoria",
+  "en_more": "Mais {n} calculadoras desta categoria em inglês →",
+  "en_only": "Esta categoria ainda não tem calculadoras em português. Veja as versões em inglês:",
+  "crumb_cat": "Categoria",
+  "meta_cat": "Categoria",
+  "meta_where": "Onde usar",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Preço",
+  "meta_price_v": "grátis · sem cadastro",
+  "chip_updated": "Atualizado {y}",
+  "chip_offline": "Funciona sem internet",
+  "how_h": "Como usar · 3 passos",
+  "step_lbl": "PASSO {n}",
+  "step1": "Preencha: {fields}",
+  "step1_default": "Digite os seus números",
+  "step2": "Veja o resultado na hora, linha por linha",
+  "step3": "Salve nos favoritos ou compartilhe",
+  "flow_now": "(agora)",
+  "flow_h": "Próximos passos",
+  "inst_h": "Instalar como app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Toque em ⤓ Baixar app (ou no menu ⋮ do Chrome → Instalar app)",
+   "Confirme “Instalar”",
+   "O ícone “{cat}” aparece na tela inicial"
+  ],
+  "inst_iphone": [
+   "Abra esta página no Safari",
+   "Toque em Compartilhar (□↑)",
+   "Escolha “Adicionar à Tela de Início”"
+  ],
+  "inst_pc": [
+   "No Chrome ou Edge, clique no ícone de instalar na barra de endereço",
+   "Ou use o menu → Instalar app",
+   "Abra pelo menu Iniciar ou pelo Dock"
+  ],
+  "app_note": "O app reúne as calculadoras de “{cat}” e abre mesmo sem internet depois da primeira visita.",
+  "similar_h": "Calculadoras parecidas",
+  "vis": [
+   "Agora",
+   "Hoje",
+   "Ontem"
+  ],
+  "pop_tab": "Mais usadas",
+  "new_tab": "Recentes",
+  "news_tabs": {
+   "news": "Notícias",
+   "dates": "Datas",
+   "notices": "Avisos"
+  },
+  "g12_notice": "Avisos",
+  "g12_notice_s": "novidades",
+  "g12_faq": "Dúvidas",
+  "g12_faq_s": "perguntas",
+  "g12_req": "Pedir calculadora",
+  "g12_req_s": "sugira",
+  "see_all": "Ver tudo →",
+  "en_lbl": "em inglês",
+  "page_n": "Página {n}",
+  "notices_h1": "Avisos e novidades",
+  "notices_lead": "As páginas do site que revisamos por último, com a data da revisão.",
+  "faq_h1": "Dúvidas frequentes",
+  "faq_lead": "Respostas curtas sobre como as calculadoras funcionam.",
+  "faq": [
+   [
+    "As calculadoras são grátis?",
+    "Sim. Todas são grátis e não pedem cadastro."
+   ],
+   [
+    "Os meus números são enviados para algum lugar?",
+    "Não. A conta é feita no seu próprio navegador."
+   ],
+   [
+    "De onde vêm as regras e tabelas?",
+    "Das fontes oficiais citadas no rodapé de cada página (por exemplo, Receita Federal, INSS e Inep)."
+   ],
+   [
+    "O resultado vale como documento oficial?",
+    "Não. Os valores são estimativas para planejamento, sem caráter de consultoria. Confira sempre com o órgão responsável."
+   ],
+   [
+    "Como salvo uma calculadora?",
+    "Toque em ☆ Salvar. Ela aparece em “Minhas calculadoras salvas” neste aparelho."
+   ],
+   [
+    "Encontrei um erro. Como aviso?",
+    "Use a página “Informar um erro” no rodapé. Corrigimos o quanto antes."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Veja esta calculadora:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "trabalho-e-salario",
+   "name": "Trabalho e salário",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Calculadoras de salário líquido, 13º, férias, hora extra e rescisão pelas regras da CLT de 2026.",
+   "about": "Calculadoras de salário líquido, 13º, férias, hora extra e rescisão pelas regras da CLT. Os valores seguem as tabelas oficiais de 2026 do INSS e do imposto de renda e mudam para 2027 assim que forem publicados.",
+   "ex": "13º, férias, rescisão",
+   "subcats": [
+    [
+     "13º salário",
+     "13|decimo"
+    ],
+    [
+     "Férias",
+     "ferias|férias"
+    ],
+    [
+     "Hora extra",
+     "hora extra|hora-extra|dsr"
+    ],
+    [
+     "Rescisão",
+     "rescis|aviso|fgts"
+    ],
+    [
+     "Salário líquido",
+     "salario-liquido|salário líquido"
+    ],
+    [
+     "Adicionais",
+     "noturno|insalubr|pericul"
+    ]
+   ],
+   "examples": [
+    [
+     "Por valor do salário",
+     "salario-liquido-\\d|de-\\d|-\\d{4}"
+    ],
+    [
+     "Salário mínimo",
+     "minimo|mínimo"
+    ],
+    [
+     "Proporcional",
+     "proporcional|fracionad"
+    ]
+   ],
+   "folds": [
+    [
+     "Base legal",
+     [
+      [
+       "CLT — Decreto-Lei 5.452/1943",
+       "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+      ],
+      [
+       "Lei 15.270/2025 (isenção do IR)",
+       "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm"
+      ]
+     ]
+    ],
+    [
+     "Atendimento",
+     [
+      [
+       "Meu INSS",
+       "https://meu.inss.gov.br/"
+      ],
+      [
+       "Carteira de Trabalho Digital",
+       "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho"
+      ]
+     ]
+    ],
+    [
+     "Órgãos",
+     [
+      [
+       "Ministério do Trabalho e Emprego",
+       "https://www.gov.br/trabalho-e-emprego/pt-br"
+      ],
+      [
+       "Receita Federal",
+       "https://www.gov.br/receitafederal/pt-br"
+      ],
+      [
+       "FGTS — Caixa",
+       "https://www.caixa.gov.br/beneficios-trabalhador/fgts/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impostos",
+   "name": "Impostos",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Imposto de renda, dividendos, IRPFM e DAS do MEI pelas regras de 2026.",
+   "about": "Calculadoras de imposto de renda sobre salários e dividendos, imposto mínimo das altas rendas e DAS do MEI, com as regras em vigor em 2026.",
+   "ex": "IR, dividendos, MEI",
+   "subcats": [
+    [
+     "Imposto de renda",
+     "imposto|ir"
+    ],
+    [
+     "Dividendos",
+     "dividend"
+    ],
+    [
+     "MEI",
+     "mei"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "benefits",
+   "slug": "beneficios-do-governo",
+   "name": "Benefícios do governo",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Seguro-desemprego, parcelas, teto e outros benefícios sociais de 2026.",
+   "about": "Calculadoras e guias sobre seguro-desemprego e benefícios sociais, com os valores oficiais de 2026.",
+   "ex": "seguro-desemprego, parcelas",
+   "subcats": [
+    [
+     "Seguro-desemprego",
+     "seguro"
+    ],
+    [
+     "Benefícios sociais",
+     "benef"
+    ]
+   ],
+   "examples": [
+    [
+     "Por salário",
+     "salario|minimo"
+    ]
+   ],
+   "folds": [
+    [
+     "Atendimento",
+     [
+      [
+       "Meu INSS",
+       "https://meu.inss.gov.br/"
+      ],
+      [
+       "Seguro-desemprego (gov.br)",
+       "https://www.gov.br/pt-br/servicos/solicitar-o-seguro-desemprego"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "imoveis-e-financiamento",
+   "name": "Imóveis e financiamento",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Financiamento SAC e Price, entrada, aluguel e custos de compra de imóvel.",
+   "about": "Simuladores de financiamento imobiliário (SAC e Price), entrada, custos de compra e aluguel, com exemplos de parcelas por valor do imóvel.",
+   "ex": "SAC, Price, entrada",
+   "subcats": [
+    [
+     "Financiamento",
+     "financ|sac|price|parcela"
+    ],
+    [
+     "Entrada e custos",
+     "entrada|itbi|custo|cet"
+    ],
+    [
+     "Aluguel",
+     "aluguel"
+    ]
+   ],
+   "examples": [
+    [
+     "Por valor do imóvel",
+     "\\d+-mil|imovel-\\d"
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "poupanca-e-previdencia",
+   "name": "Poupança e previdência",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "CDB, LCI, poupança, juros compostos e reserva de emergência.",
+   "about": "Compare quanto rende o seu dinheiro no CDB, na LCI/LCA e na poupança, simule juros compostos e monte a sua reserva de emergência.",
+   "ex": "CDB, poupança, juros",
+   "subcats": [
+    [
+     "CDB e LCI",
+     "cdb|lci|lca"
+    ],
+    [
+     "Poupança",
+     "poupan"
+    ],
+    [
+     "Juros compostos",
+     "juros"
+    ],
+    [
+     "Metas",
+     "meta|reserva|taxa-de-poupanca"
+    ]
+   ],
+   "examples": [
+    [
+     "Quanto rende",
+     "quanto-rende"
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "emprestimos-e-aposentadoria",
+   "name": "Empréstimos e aposentadoria",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Dívidas, juros de empréstimo, orçamento e quanto juntar para se aposentar.",
+   "about": "Calculadoras para quitar dívidas, comparar juros de empréstimos, organizar o orçamento e planejar a aposentadoria.",
+   "ex": "dívidas, aposentadoria",
+   "subcats": [
+    [
+     "Dívidas e crédito",
+     "divida|dívida|credito|crédito|juros-simples"
+    ],
+    [
+     "Aposentadoria",
+     "aposent|milhao|milhão"
+    ],
+    [
+     "Orçamento",
+     "orcamento|orçamento|renda"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "biz",
+   "slug": "negocios-e-renda-extra",
+   "name": "Negócios e renda extra",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "MEI, margem, preço e renda extra para quem trabalha por conta própria.",
+   "about": "Calculadoras para quem trabalha por conta própria no Brasil: MEI, preço, margem e renda extra.",
+   "ex": "MEI, margem, preço",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "car",
+   "slug": "carro",
+   "name": "Carro",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Combustível, consumo e custos do carro no dia a dia.",
+   "about": "Calcule o gasto com combustível e o consumo do carro em km/L.",
+   "ex": "combustível, km/L",
+   "subcats": [
+    [
+     "Combustível",
+     "combust"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "tools",
+   "slug": "ferramentas-do-dia-a-dia",
+   "name": "Ferramentas do dia a dia",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Energia, desconto, Pix, datas, horas, cozinha e outras contas do dia a dia.",
+   "about": "Ferramentas práticas para o dia a dia: consumo de energia, desconto, QR Code Pix, datas, horas, receitas e mais.",
+   "ex": "energia, Pix, datas",
+   "subcats": [
+    [
+     "Casa e energia",
+     "energia|piso|metro"
+    ],
+    [
+     "Datas e horas",
+     "data|dias|hora|cronometro|cronômetro"
+    ],
+    [
+     "Cozinha",
+     "receita|arroz|cafe|café|bolo|ovo|peru|pizza|xicara"
+    ],
+    [
+     "Compras",
+     "desconto|compensa|assinatura"
+    ],
+    [
+     "Pets",
+     "cachorro|gato|racao|ração"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "provas-e-vestibular",
+   "name": "Provas e vestibular",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Provas oficiais com gabarito, cartão-resposta e calculadoras de nota do ENEM e do Sisu.",
+   "about": "Provas oficiais com gabarito para resolver no navegador e calculadoras de nota do ENEM, do Sisu e de média.",
+   "ex": "ENEM, Sisu, média",
+   "subcats": [
+    [
+     "ENEM e Sisu",
+     "enem|sisu"
+    ],
+    [
+     "Notas e médias",
+     "media|média|nota|cr"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "stock",
+   "slug": "acoes-e-etfs",
+   "name": "Ações e ETFs",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Dividend yield, rentabilidade, CAGR e ROI de investimentos.",
+   "about": "Calculadoras para investimentos em ações e fundos: dividend yield, rentabilidade com aportes, CAGR e ROI.",
+   "ex": "dividend yield, ROI",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "saude-e-horoscopo",
+   "name": "Saúde e horóscopo",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "IMC, calorias, sono, corrida, QI e horóscopo chinês.",
+   "about": "Calculadoras de saúde, exercício e bem-estar, testes de QI e horóscopo chinês. Os resultados são informativos e não substituem a orientação de um profissional de saúde.",
+   "ex": "calorias, sono, pace",
+   "subcats": [
+    [
+     "Peso e calorias",
+     "peso|caloric|calori|macro|gordura|massa|imc|proteina|proteína|carbo"
+    ],
+    [
+     "Exercício",
+     "pace|1rm|corrida|esteira|passos|frequencia|frequência|trilha"
+    ],
+    [
+     "Sono",
+     "sono"
+    ],
+    [
+     "Saúde da mulher",
+     "menstrua|ovula|lutea|lútea|anticoncep|nidacao|nidação"
+    ],
+    [
+     "QI",
+     "qi"
+    ],
+    [
+     "Horóscopo",
+     "horoscopo|horóscopo|kpop|k-pop"
+    ]
+   ],
+   "examples": [
+    [
+     "QI por pontuação",
+     "qi-\\d"
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "gravidez-e-filhos",
+   "name": "Gravidez e filhos",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Gravidez, concepção, bebê e filhos.",
+   "about": "Calculadoras para a gravidez e os primeiros anos do bebê. Os resultados são informativos e não substituem o acompanhamento médico.",
+   "ex": "gravidez, bebê",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "matematica-e-estatistica",
+   "name": "Matemática e estatística",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Porcentagem, frações, geometria, estatística e mais.",
+   "about": "Calculadoras de matemática e estatística com o passo a passo da conta.",
+   "ex": "porcentagem, área",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "ciencia-e-engenharia",
+   "name": "Ciência e engenharia",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Física, química e engenharia: lei de Ohm, densidade, força e mais.",
+   "about": "Calculadoras de física e química com as fórmulas à mostra.",
+   "ex": "lei de Ohm, densidade",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "ti-e-desenvolvimento",
+   "name": "TI e desenvolvimento",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, senhas e ferramentas para quem trabalha com tecnologia.",
+   "about": "Ferramentas para tecnologia: conversor de bytes e gerador de senhas.",
+   "ex": "bytes, senha",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unidades-e-medidas",
+   "name": "Unidades e medidas",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Converta medidas de comprimento, peso, temperatura e mais.",
+   "about": "Conversores de unidades e medidas do dia a dia.",
+   "ex": "cm em pés, libras",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "jogos",
+   "name": "Jogos",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Jogos rápidos para o navegador.",
+   "about": "Jogos rápidos que rodam no navegador, sem instalar nada.",
+   "ex": "jogos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-e-empresas",
+   "name": "IA e empresas",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Custos de ferramentas de IA e contas para empresas.",
+   "about": "Calculadoras sobre custos de inteligência artificial e de empresas.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "rules": [
+  [
+   "/br/salario/",
+   "gw"
+  ],
+  [
+   "/br/decimo-terceiro/",
+   "gw"
+  ],
+  [
+   "/br/ferias/",
+   "gw"
+  ],
+  [
+   "/br/hora-extra/",
+   "gw"
+  ],
+  [
+   "/br/rescisao/",
+   "gw"
+  ],
+  [
+   "/br/seguro-desemprego/",
+   "benefits"
+  ],
+  [
+   "/br/benefits/",
+   "benefits"
+  ],
+  [
+   "/br/financiamento/",
+   "estate"
+  ],
+  [
+   "/br/cdb-poupanca/",
+   "save"
+  ],
+  [
+   "/br/money/",
+   "money"
+  ],
+  [
+   "/br/home/",
+   "tools"
+  ],
+  [
+   "/br/health/",
+   "health"
+  ],
+  [
+   "/br/iq/",
+   "health"
+  ],
+  [
+   "/br/mbti/",
+   "health"
+  ],
+  [
+   "/br/zodiac/",
+   "health"
+  ],
+  [
+   "/br/saju/",
+   "health"
+  ],
+  [
+   "/br/math/",
+   "math"
+  ],
+  [
+   "/br/science/",
+   "sci"
+  ],
+  [
+   "/br/tech/",
+   "tech"
+  ],
+  [
+   "/br/convert/",
+   "conv"
+  ],
+  [
+   "/br/provas/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/br/money/calculadora-cagr.html": "stock",
+  "/br/money/calculadora-dividend-yield.html": "stock",
+  "/br/money/calculadora-rentabilidade.html": "stock",
+  "/br/money/calculadora-roi.html": "biz",
+  "/br/money/se-eu-tivesse-investido.html": "stock",
+  "/br/money/calculadora-entrada-imovel.html": "estate",
+  "/br/money/calcular-aluguel-proporcional.html": "estate",
+  "/br/money/dividir-aluguel.html": "estate",
+  "/br/money/preco-por-metro-quadrado.html": "estate",
+  "/br/money/calculadora-taxa-de-poupanca.html": "save",
+  "/br/money/juros-compostos-diarios.html": "save",
+  "/br/money/conversor-apr-apy.html": "save",
+  "/br/money/regra-dos-72.html": "save",
+  "/br/money/quanto-ganho-por-segundo.html": "gw",
+  "/br/money/calculadora-renda-anual.html": "gw",
+  "/br/calculadora-horas-trabalhadas.html": "gw",
+  "/br/salario-minimo-2027.html": "benefits",
+  "/br/calculadora-inflacao.html": "money",
+  "/br/calculadora-meta-de-economia.html": "save",
+  "/br/calculadora-juros-compostos-2.html": "save",
+  "/br/orcamento-50-30-20.html": "money",
+  "/br/calculadora-orcamento-viagem.html": "tools",
+  "/br/calculadora-consumo-energia-2.html": "tools",
+  "/br/calcular-dias-entre-datas.html": "tools",
+  "/br/contador-de-palavras.html": "tools",
+  "/br/cronometro-online.html": "tools",
+  "/br/quantos-dias-faltam-natal.html": "tools",
+  "/br/calculadora-expectativa-vida.html": "health",
+  "/br/calculadora-ovulacao.html": "health",
+  "/br/horoscopo-chines-2027.html": "health",
+  "/br/teste-compatibilidade-kpop.html": "health",
+  "/br/home/calcular-gasto-combustivel.html": "car",
+  "/br/home/calcular-consumo-combustivel.html": "car",
+  "/br/home/calcular-media-ponderada.html": "exam",
+  "/br/home/calcular-nota-prova.html": "exam",
+  "/br/home/quanto-preciso-tirar-na-final.html": "exam",
+  "/br/health/ganho-peso-gravidez.html": "baby",
+  "/br/health/calcular-data-concepcao.html": "baby",
+  "/br/health/quando-fazer-teste-gravidez.html": "baby",
+  "/br/health/percentil-bebe-oms.html": "baby",
+  "/br/health/quantidade-leite-materno.html": "baby",
+  "/br/health/idade-corrigida-prematuro.html": "baby",
+  "/br/health/calcular-altura-do-filho.html": "baby",
+  "/br/health/tipo-sanguineo-filho.html": "baby",
+  "/br/calculadora-das-mei.html": "biz",
+  "/br/gerador-qr-code-pix.html": "biz"
+ },
+ "example_prefixes": [
+  "/br/salario/salario-liquido-",
+  "/br/decimo-terceiro/",
+  "/br/ferias/",
+  "/br/hora-extra/",
+  "/br/rescisao/",
+  "/br/seguro-desemprego/",
+  "/br/financiamento/",
+  "/br/cdb-poupanca/",
+  "/br/iq/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultado informativo. Não substitui a avaliação de um médico ou profissional de saúde.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits"
+ ],
+ "legal_note": "Valores estimados, sem caráter de consultoria jurídica ou contábil. Confira com o órgão responsável.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fim de ano · 13º e férias",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/br/decimo-terceiro-calculadora.html",
+    "/br/calculadora-ferias.html",
+    "/br/salario-minimo-2027.html",
+    "/br/cdb-poupanca/quanto-rende-10-mil-no-cdb.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "Imposto de renda e começo de ano",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/br/salario-liquido.html",
+    "/br/calculadora-imposto-dividendos.html",
+    "/br/calculadora-das-mei.html",
+    "/br/calculadora-reserva-de-emergencia.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Meio do ano · férias e ENEM",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/br/calculadora-ferias.html",
+    "/br/calculadora-nota-enem-sisu.html",
+    "/br/calculadora-nota-necessaria-enem.html",
+    "/br/calculadora-hora-extra.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Provas do ENEM com cartão-resposta",
+  "text": "Abra a prova oficial, marque no cartão e veja os acertos na hora. Tempo de prova igual ao real.",
+  "href": "/br/provas/enem/",
+  "sec": "Destaque da semana",
+  "sd": "Novidade que apresentamos primeiro",
+  "omr_title": "Cartão-resposta"
+ },
+ "topics": [
+  {
+   "name": "Fim de ano",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/br/decimo-terceiro-calculadora.html",
+    "/br/calculadora-ferias.html",
+    "/br/salario-minimo-2027.html",
+    "/br/quantos-dias-faltam-natal.html"
+   ]
+  },
+  {
+   "name": "Casa própria",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/br/financiamento-sac-price.html",
+    "/br/money/calculadora-entrada-imovel.html",
+    "/br/financiamento/"
+   ]
+  },
+  {
+   "name": "Investir",
+   "icon": "ic-save.svg",
+   "items": [
+    "/br/calculadora-cdb-poupanca.html",
+    "/br/calculadora-juros-compostos.html",
+    "/br/money/calculadora-dividend-yield.html",
+    "/br/calculadora-reserva-de-emergencia.html"
+   ]
+  },
+  {
+   "name": "Estudar",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/br/provas/enem/",
+    "/br/calculadora-nota-enem-sisu.html",
+    "/br/calculadora-nota-necessaria-enem.html",
+    "/br/calculadora-renda-per-capita.html"
+   ]
+  },
+  {
+   "name": "MEI e renda extra",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/br/calculadora-das-mei.html",
+    "/br/gerador-qr-code-pix.html",
+    "/br/calculadora-desconto.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Fim de ano no trabalho",
+   "items": [
+    "/br/salario-liquido.html",
+    "/br/decimo-terceiro-calculadora.html",
+    "/br/calculadora-ferias.html",
+    "/br/cdb-poupanca/quanto-rende-10-mil-no-cdb.html"
+   ]
+  },
+  {
+   "title": "Saída do emprego",
+   "items": [
+    "/br/calculadora-rescisao.html",
+    "/br/rescisao/multa-de-40-do-fgts.html",
+    "/br/calculadora-seguro-desemprego.html",
+    "/br/calculadora-reserva-de-emergencia.html"
+   ]
+  },
+  {
+   "title": "Hora extra e adicionais",
+   "items": [
+    "/br/calculadora-hora-extra.html",
+    "/br/calculadora-adicional-noturno.html",
+    "/br/calculadora-insalubridade.html",
+    "/br/calculadora-periculosidade.html"
+   ]
+  },
+  {
+   "title": "Comprar um imóvel",
+   "items": [
+    "/br/money/calculadora-entrada-imovel.html",
+    "/br/financiamento-sac-price.html",
+    "/br/financiamento/"
+   ]
+  },
+  {
+   "title": "Fazer o dinheiro render",
+   "items": [
+    "/br/calculadora-reserva-de-emergencia.html",
+    "/br/calculadora-cdb-poupanca.html",
+    "/br/calculadora-juros-compostos.html",
+    "/br/calculadora-aposentadoria.html"
+   ]
+  },
+  {
+   "title": "Do ENEM à faculdade",
+   "items": [
+    "/br/provas/enem/",
+    "/br/calculadora-nota-enem-sisu.html",
+    "/br/calculadora-nota-necessaria-enem.html",
+    "/br/calculadora-renda-per-capita.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Base legal",
+   [
+    [
+     "CLT — Decreto-Lei 5.452/1943",
+     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+    ],
+    [
+     "Receita Federal — tabelas do IR",
+     "https://www.gov.br/receitafederal/pt-br"
+    ]
+   ]
+  ],
+  [
+   "Atendimento",
+   [
+    [
+     "Meu INSS",
+     "https://meu.inss.gov.br/"
+    ],
+    [
+     "Portal gov.br",
+     "https://www.gov.br/"
+    ]
+   ]
+  ],
+  [
+   "Órgãos",
+   [
+    [
+     "Ministério do Trabalho e Emprego",
+     "https://www.gov.br/trabalho-e-emprego/pt-br"
+    ],
+    [
+     "INSS",
+     "https://www.gov.br/inss/pt-br"
+    ],
+    [
+     "Caixa (FGTS)",
+     "https://www.caixa.gov.br/beneficios-trabalhador/fgts/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "telegram",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exam": {
+  "home_h1_html": "Provas e vestibular <b>com correção</b>",
+  "home_lead": "Provas oficiais com gabarito: abra a prova, marque no cartão-resposta e veja os acertos na hora. Redações com correção pelas competências.",
+  "search_ph": "Buscar prova: ENEM 2025, Enamed…",
+  "rows": [
+   [
+    "Por ano",
+    "years"
+   ],
+   [
+    "Vestibular",
+    "group:vestibular,outro"
+   ],
+   [
+    "Concursos",
+    "group:servidor,policia,militar,professor"
+   ],
+   [
+    "Profissionais",
+    "group:licenca"
+   ],
+   [
+    "Por matéria",
+    "subjects"
+   ],
+   [
+    "Atalhos",
+    "links"
+   ]
+  ],
+  "subjects": [
+   [
+    "Linguagens",
+    "Linguagens"
+   ],
+   [
+    "Humanas",
+    "Humanas"
+   ],
+   [
+    "Natureza",
+    "Natureza"
+   ],
+   [
+    "Matemática",
+    "Matem"
+   ],
+   [
+    "Redação",
+    "essay"
+   ]
+  ],
+  "links": [
+   [
+    "Nota no Sisu",
+    "/br/calculadora-nota-enem-sisu.html"
+   ],
+   [
+    "Quanto preciso no ENEM",
+    "/br/calculadora-nota-necessaria-enem.html"
+   ],
+   [
+    "Renda per capita",
+    "/br/calculadora-renda-per-capita.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "Vestibular",
+   "outro": "Vestibular",
+   "servidor": "Concursos",
+   "policia": "Concursos",
+   "militar": "Concursos",
+   "professor": "Concursos",
+   "licenca": "Profissionais"
+  },
+  "tabs": [
+   "Vestibular",
+   "Concursos",
+   "Profissionais",
+   "Por matéria"
+  ],
+  "ban_new": "Novo: {exam} {year} com correção",
+  "ban_sub": "{n} cadernos · gabarito oficial · tempo real de prova",
+  "solve_h": "Provas para resolver",
+  "solve_sd": "Escolha por tipo, prova ou matéria",
+  "latest_h": "Últimas provas publicadas",
+  "most_h": "Mais resolvidas",
+  "most_empty": "Assim que houver correções no site, as provas mais resolvidas aparecem aqui.",
+  "about_h": "Sobre esta seção",
+  "about": "Reunimos as provas oficiais publicadas pelos órgãos responsáveis com o gabarito oficial. Você resolve no navegador, sem cadastro, com o tempo real de prova, e vê os acertos por área. A nota oficial do ENEM usa a TRI; por isso mostramos os acertos e levamos à calculadora de nota estimada.",
+  "prep": "em preparação",
+  "resolve": "▶ Resolver",
+  "write": "✎ Escrever",
+  "year_col": "Ano",
+  "files_col": "Provas e correção",
+  "tab_all": "Tudo",
+  "essay_tab": "Redação",
+  "list_h1": "{exam} <b>provas anteriores</b> {y0}–{y1}",
+  "list_title": "{exam}: provas anteriores {y0}–{y1} com gabarito e correção",
+  "list_desc": "Provas oficiais do {exam} com gabarito do {org}: resolva no cartão-resposta com o tempo real e veja os acertos na hora.",
+  "chips_org": "{org} · oficial",
+  "chips_q": "{n} questões",
+  "chips_opt": "{n} alternativas",
+  "chips_days": "{n} dias",
+  "chips_essay": "redação",
+  "saved_h": "⭐ Minhas provas salvas",
+  "saved_empty": "Toque em ☆ numa prova para guardar aqui. Fica só neste aparelho.",
+  "save": "☆ Salvar prova",
+  "saved": "★ Prova salva",
+  "round_title": "{exam} {year}: provas e gabaritos oficiais para resolver",
+  "round_desc": "Provas oficiais do {exam} {year} com o gabarito do {org}. Resolva cada área no cartão-resposta com o tempo real e veja os acertos na hora.",
+  "round_h1": "{exam} {year} <b>gabarito por caderno</b>",
+  "round_lead": "Provas oficiais do {exam} {year} com o gabarito do {org}. Escolha a parte e o caderno; ▶ Resolver abre uma nova janela com a prova e o cartão-resposta juntos e a correção sai na hora.",
+  "applied": "aplicado em {d}",
+  "pick_part": "Escolha a parte. Ao lado de cada área, ▶ Resolver abre a prova e o cartão-resposta juntos; quando você marcar tudo, a correção sai na hora.",
+  "file_prova": "Prova",
+  "file_gab": "Gabarito oficial",
+  "file_essay": "Redação — tema e textos no caderno",
+  "official": "arquivo oficial",
+  "whole": "▶ {part} inteiro · {n} questões{t}",
+  "map_h": "Mapa das questões",
+  "map_hint": "toque no número para ver o gabarito",
+  "map_info": "Toque num número para ver a resposta oficial e buscar o vídeo de correção.",
+  "annulled": "anulada",
+  "open_item": "aberta",
+  "gab": "gab.",
+  "vote_h": "Como foi a prova?",
+  "vote_note": "Seu voto fica salvo neste aparelho.",
+  "votes": [
+   "Muito difícil",
+   "Difícil",
+   "Normal",
+   "Fácil",
+   "Muito fácil"
+  ],
+  "how_h": "Como é o {exam} {year}",
+  "how_resolver_h": "Como usar o “Resolver”",
+  "how_resolver": "Toque em ▶ Resolver ao lado da área. Abre uma nova janela com a prova à esquerda e o cartão-resposta à direita, com o relógio do tempo real. Você pode riscar, sublinhar e usar marca-texto. Quando o tempo acaba, a correção é automática.",
+  "tri_h": "Por que a nota não é só o número de acertos",
+  "tri": "Quando a prova usa a TRI (como o ENEM), a nota considera a dificuldade de cada questão. Por isso mostramos os acertos por área e levamos você à calculadora de nota estimada.",
+  "faq": [
+   [
+    "De onde vem o gabarito?",
+    "Do gabarito oficial publicado pelo {org}, com as questões anuladas contadas como acerto."
+   ],
+   [
+    "Posso resolver só uma área?",
+    "Sim. Cada área tem o seu botão ▶ Resolver, com o tempo proporcional ao número de questões."
+   ],
+   [
+    "A minha cor de caderno é outra. Serve?",
+    "Escolha o seu caderno na lista: cada cor tem o seu gabarito, porque a ordem das questões muda."
+   ],
+   [
+    "Posso baixar a prova?",
+    "Sim. Os arquivos abrem direto do site oficial do {org}."
+   ]
+  ],
+  "other_years": "{exam} — outros anos",
+  "see_also": "Veja também",
+  "src": "Fonte: {org} — provas e gabaritos oficiais ({lic}).",
+  "lang_choice": "Língua estrangeira (1–5)",
+  "lang_opts": {
+   "ingles": "Inglês",
+   "espanhol": "Espanhol"
+  },
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pausar",
+  "r_resume": "Continuar",
+  "r_side": "⧉ Lado a lado",
+  "r_newtab": "Abrir prova em nova aba",
+  "r_close": "✕ Fechar",
+  "r_finish": "Entregar",
+  "r_card": "Cartão-resposta",
+  "r_card_hint": "Marque olhando a prova. Toque de novo para apagar. Quando o tempo acabar, a correção é automática.",
+  "r_done": "Você marcou todas!",
+  "r_done_s": "Pode entregar agora ou revisar.",
+  "r_done_go": "Corrigir agora",
+  "r_done_no": "Revisar",
+  "r_tools": {
+   "view": "Ver",
+   "tx": "T Texto",
+   "pen": "✎ Caneta",
+   "pen2": "Caneta vermelha",
+   "ul": "Sublinhar",
+   "hl": "Marca-texto",
+   "er": "Borracha",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Limpar"
+  },
+  "r_page": "pág.",
+  "r_iframe_note": "A prova abre do site oficial. Se não aparecer aqui, use “Abrir prova em nova aba” ou “Lado a lado”. As ferramentas de caneta desenham numa camada de rascunho por cima.",
+  "r_res_h": "Resultado",
+  "r_ok": "Acertos",
+  "r_wrong": "Erros",
+  "r_blank": "Em branco",
+  "r_by_area": "Por área",
+  "r_wrong_list": "Erradas",
+  "r_redo": "Refazer só as erradas",
+  "r_again": "Recomeçar",
+  "r_video": "▶ Vídeo de correção",
+  "r_video_q": "{exam} {year} questão {q} correção",
+  "r_sisu": "Estimar a nota",
+  "r_hist_h": "Histórico",
+  "r_hist_empty": "Suas correções aparecem aqui.",
+  "r_autosave_h": "Salvo automaticamente",
+  "r_autosave": [
+   "As marcações e o tempo restante ficam salvos — ao voltar, aparece Continuar.",
+   "Riscos e marca-texto ficam em cada prova.",
+   "Cada correção vai para o Histórico, com Refazer só as erradas."
+  ],
+  "r_continue": "Você tem uma prova em andamento. Continuar de onde parou?",
+  "r_continue_yes": "Continuar",
+  "r_continue_no": "Começar de novo",
+  "r_other_years": "Mesma prova, outros anos",
+  "r_timeup": "O tempo acabou. A prova foi corrigida.",
+  "r_annulled_note": "Questões anuladas contam como acerto.",
+  "e_title": "{exam} {year} · Redação",
+  "e_start": "Iniciar",
+  "e_theme": "Tema",
+  "e_theme_note": "O tema e os textos motivadores estão no caderno oficial do 1º dia. Abra a prova para ler a proposta.",
+  "e_open_pdf": "Abrir caderno oficial",
+  "e_open_rubric": "Critérios oficiais de correção",
+  "e_sheet": "Folha de redação",
+  "e_lines": "{n} linhas",
+  "e_modes": [
+   "Linhas",
+   "✎ Caneta",
+   "⌨ Teclado"
+  ],
+  "e_ph": "Digite aqui como na folha oficial…",
+  "e_count": "{l} linhas · {w} palavras",
+  "e_limit": "{lim}",
+  "e_send": "Entregar e ver a correção",
+  "e_self_h": "Corrija você mesmo pelas competências oficiais",
+  "e_self_note": "Escolha o nível de cada competência comparando o seu texto com os critérios oficiais.",
+  "e_total": "Nota estimada",
+  "e_tips_h": "Antes de entregar",
+  "e_video": "▶ Vídeos sobre a redação",
+  "e_video_q": "redação {exam} {year} correção tema",
+  "e_clear": "Apagar folha",
+  "e_saved": "Rascunho salvo neste aparelho",
+  "side_upcoming": "📅 Próximas provas",
+  "side_upcoming_sm": "· datas oficiais",
+  "side_solve": "⭐ Para resolver agora",
+  "side_saved": "⭐ Minhas provas salvas",
+  "upcoming": []
+ }
+}

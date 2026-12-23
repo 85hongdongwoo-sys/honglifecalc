@@ -1,0 +1,224 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "California Bar Examination",
+ "slug": "california-bar-exam",
+ "group": "licenca",
+ "group_local": "Bar Exam",
+ "org": "The State Bar of California",
+ "official_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© The State Bar of California – link to official PDFs only",
+  "src": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Written section: essay questions (5 in February 2026) plus performance test. Selected answers are high-scoring applicant answers, not model answers. Multiple-choice keys are not published."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "February 2026",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "label_local": "Essay questions and selected answers"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay Question 1 – Real Property",
+     "questions": "1",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Essay Question 2 – Contracts",
+     "questions": "2",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Essay Question 3 – Professional Responsibility",
+     "questions": "3",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Essay Question 4 – Civil Procedure",
+     "questions": "4",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Essay Question 5 – Community Property",
+     "questions": "5",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.calbar.ca.gov/sites/default/files/2026-06/February-2026-CBX-Questions-and-Selected-Answers.pdf",
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "July 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://calbar.ca.gov/Portals/0/documents/admissions/Examinations/Jul2024-CBX-Questions.pdf",
+     "label_local": "Questions"
+    },
+    {
+     "kind": "selected_answers",
+     "url": "https://calbar.ca.gov/Portals/0/documents/admissions/Examinations/July2024CBXessayQsandAnswer.pdf",
+     "label_local": "Essay questions and selected answers"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay questions",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://calbar.ca.gov/Portals/0/documents/admissions/Examinations/July2024CBXessayQsandAnswer.pdf",
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "February 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/admissions/Examinations/Feb2024-CBX-Questions.pdf",
+     "label_local": "Questions"
+    },
+    {
+     "kind": "selected_answers",
+     "url": "https://calbar.ca.gov/Portals/0/documents/admissions/Examinations/February2024CBXessayQsandAnswer.pdf",
+     "label_local": "Essay questions and selected answers"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay questions",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://calbar.ca.gov/Portals/0/documents/admissions/Examinations/February2024CBXessayQsandAnswer.pdf",
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "July 2023",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/admissions/Examinations/July2023-CBX-Questions.pdf",
+     "label_local": "Questions"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay questions",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "July 2022",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/admissions/Examinations/July2022CBX_Questions.pdf",
+     "label_local": "Questions"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay questions",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  }
+ ],
+ "todo_local": "공식 채점 기준표(루브릭)는 캘리포니아 변호사회가 공개하지 않음 — mark_scheme_url은 'Questions and Selected Answers'(고득점 실제 답안, 모범답안 아님) 주소. 공식 채점 항목 이름이 없어 rubric_local은 비움. 2024년 이전 회차 과목명·시간·배점 미확인, 2023·2022년 Selected Answers 주소 못 찾음. 수행시험(Performance Test) 별도 파트 미반영. 2025년 2월 이후 객관식(구 MBE 대체) 변경 사항 미확인. 응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

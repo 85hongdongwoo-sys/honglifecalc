@@ -1,0 +1,137 @@
+{
+ "cc": "br",
+ "lang": "pt-BR",
+ "exam": "Concurso Nacional Unificado (CNU)",
+ "slug": "cnu",
+ "group": "servidor",
+ "group_local": "Concurso público",
+ "org": "MGI / Fundação Cesgranrio",
+ "official_url": "https://www.gov.br/gestao/pt-br/concursonacional",
+ "applicants": null,
+ "license": {
+  "level": "?",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "2024 1회: 오후 전문 과목 블록 1~7은 50문항(축 5개 × 10), 블록 8은 45문항. 블록별로 정답 유형 1~5개."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "CNU 2024 · Bloco 1 – Infraestrutura, Exatas e Engenharia · Tarde · Gabarito 1",
+   "date": "2024-08-18",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Eixo 1",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "name_local": "Eixo 2",
+     "from": 11,
+     "to": 20
+    },
+    {
+     "name_local": "Eixo 3",
+     "from": 21,
+     "to": 30
+    },
+    {
+     "name_local": "Eixo 4",
+     "from": 31,
+     "to": 40
+    },
+    {
+     "name_local": "Eixo 5",
+     "from": 41,
+     "to": 50
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.gov.br/gestao/pt-br/concursonacional/gabaritos-finais/cpnu2024_gabaritosoficiais_todos-os-blocos-tarde.pdf",
+     "label_local": "Gabaritos finais (alterado em 11/09/2024)"
+    }
+   ],
+   "key": [
+    "E",
+    "C",
+    "E",
+    "B",
+    "A",
+    "D",
+    "E",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D",
+    "E",
+    "B",
+    "E",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "C",
+    "*",
+    "E",
+    "E",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "E",
+    "B",
+    "E",
+    "D",
+    "D",
+    "A",
+    "C",
+    "*",
+    "B",
+    "E",
+    "B",
+    "C",
+    "E",
+    "B",
+    "D",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [
+    26,
+    41
+   ],
+   "key_src": "https://www.gov.br/gestao/pt-br/concursonacional/gabaritos-finais/cpnu2024_gabaritosoficiais_todos-os-blocos-tarde.pdf",
+   "key_checked": null,
+   "review_note_local": "최종 정답 폴더(gabaritos-finais) 파일. 두 번 읽어 일치. 블록 2~8, 오전 공통 과목, 시험지 주소, 2025년 2회(FGV 운영: conhecimento.fgv.br/sites/default/files/concursos/cpnu_gabarito_oficial_definitivo.pdf 검색에 뜸)는 못 읽음.",
+   "merged_from": [
+    "_add2"
+   ]
+  }
+ ],
+ "todo_local": "미작성(예산). 객관식은 Cesgranrio 공식 gabarito, 서술형(discursiva) 있음 — 다음 작업에서 essay_parts 추가 필요.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add2",
+   "note": "2차: 2024 블록1 오후만. 나머지 블록·2025 2회 미작성. 서술형 채점 기준 미작성."
+  }
+ ]
+}

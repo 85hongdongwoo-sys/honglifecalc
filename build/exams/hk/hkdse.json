@@ -1,0 +1,232 @@
+{
+ "cc": "hk",
+ "lang": "zh-HK",
+ "exam": "香港中學文憑考試（HKDSE）",
+ "slug": "hkdse",
+ "group": "vestibular",
+ "group_local": "公開考試",
+ "org": "香港考試及評核局",
+ "official_url": "https://www.hkeaa.edu.hk/en/resources/publications/list_of_publications/hkdse_erqp_pub/",
+ "applicants": {
+  "n": 58576,
+  "year": 2026,
+  "kind": "報考考生（學校考生46,390＋自修生12,186，截至2025-12-17）",
+  "src": "https://www.hkeaa.edu.hk/DocLibrary/Media/FactFigures/2026_HKDSE_registration_statistics.pdf"
+ },
+ "license": {
+  "level": "×",
+  "text": "試卷及評卷參考由考評局出售（例：2025 中國語文 HK$114、英國語文 HK$114、數學必修部分 HK$85）；轉載需另行申請",
+  "src": "https://www.hkeaa.edu.hk/en/resources/publications/qps/",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "等級 1–5**. 數學 卷二 등 MC 있음."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "2025 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_erqp_pub/2025.html",
+     "label_local": "2025 試卷（附評卷參考）購買"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "中國語文 卷二 寫作能力",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_erqp_pub/2025.html",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language Paper 2 Writing",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_erqp_pub/2025.html",
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "2024 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/resources/publications/list_of_publications/hkdse_erqp_pub/",
+     "label_local": "2023–2026 Subject Question Papers（購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2023,
+   "label_local": "2023 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/resources/publications/list_of_publications/hkdse_erqp_pub/",
+     "label_local": "2023–2026 Subject Question Papers（購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2022,
+   "label_local": "2022 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2021,
+   "label_local": "2021 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2020,
+   "label_local": "2020 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2019,
+   "label_local": "2019 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2018,
+   "label_local": "2018 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  },
+  {
+   "year": 2017,
+   "label_local": "2017 HKDSE",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://www.hkeaa.edu.hk/en/Resources/publications/list_of_publications/hkdse_photocopy_pub/hkdse_photocopy_pub.html",
+     "label_local": "2016–2022 Subject Question Papers（影印本，購買）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "試卷·評卷參考 모두 考評局 유료 판매, 무료 공식 정답 없음"
+  }
+ ],
+ "todo_local": "HKDSE 시험지·評卷參考(marking scheme)는 考評局 유료 판매, 무료 공식 공개 정답 없음 → key=null, 링크+점수 계산기만. 과목별 응시자: 中文 51,342 / 英文 53,289 / 數學必修 41,388(2026 등록 통계). 학교 대상 라이선스(Licence 1 PDF) 조건 미열람. 卷별 배점·채점 영역 이름은 유료 자료라 미수집. / [_add] 考評局 목록 페이지(hkdse_erqp_pub)에 '2023–2026 Subject Question Papers'와 '2016–2022 (photocopy)' 판매 경로만 있음(2026-12-23 열람). 影印本 페이지는 이 세션에서 열지 못함. 2020년 시행 여부·일정은 공식 문서로 확인 안 함. key 전부 null.",
+ "checked": "2026-12-23"
+}

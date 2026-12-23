@@ -1,0 +1,87 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "Civil Services (Main) Examination",
+ "group": "servidor",
+ "group_local": "Civil Services",
+ "org": "Union Public Service Commission (UPSC)",
+ "official_url": "https://www.upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=Civil+services+%28Main%29",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "UPSC 공식 기출 — 재게시 조건 확인 못함",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Descriptive papers. UPSC publishes question papers; no official model answers or marking scheme."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "CS (Main) 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Essay",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "General Studies I",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "General Studies II",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "General Studies III",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "General Studies IV (Ethics, Integrity and Aptitude)",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  }
+ ],
+ "todo_local": "upsc.gov.in 본문 페이지가 WebFetch로 열리지 않아(client_error) 과목 이름·배점·시간·글자수를 공식 문서로 확인 못함. essay_parts 과목 이름은 구조 틀일 뿐 '미확인' — 배점(각 250점 등)은 넣지 않음. 공식 모범답안·채점기준 없음 → mark_scheme_url=null, rubric_local 비움. official_url은 검색 결과의 기출 보관함 주소(열기 실패). 2025 회차 존재·시험일도 미확인 — 검토자가 브라우저로 확인 필요. 선택과목(Optional)·자격과목(Paper A/B)은 넣지 않음.",
+ "slug": "upsc-cse-mains",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,234 @@
+{
+ "cc": "au",
+ "lang": "en-AU",
+ "exam": "HSC Mathematics Advanced",
+ "slug": "hsc-mathematics-advanced",
+ "group": "vestibular",
+ "group_local": "HSC (Year 12, New South Wales)",
+ "org": "NSW Education Standards Authority (NESA)",
+ "official_url": "https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/mathematics-advanced",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© NESA — link only (rights not checked)",
+  "src": "https://www.nsw.gov.au/education-and-training/nesa/curriculum/hsc-exam-papers/mathematics-advanced",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "1부 객관식 10문항(10점) + 2부 서술. 1부 정답은 marking guidelines PDF 안에 있으나 로봇 차단으로 못 읽음."
+ },
+ "scale_table_src": null,
+ "todo_local": "새 파일(2차). 목록 페이지에 2020–2026 연도 페이지가 있음. 2023·2024·2025·2026 연도 페이지를 열어 문제지·채점지침·채점 피드백 주소 확인. 2020·2021·2022 연도 페이지는 목록에는 있으나 가져오기 허용이 안 돼 주소 미확인. 모든 회차 1부 정답 null(PDF 로봇 차단). 2019년 이전은 옛 과목(Mathematics 2 Unit)이라 해당 없음.",
+ "checked": "2026-12-23",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "2026 HSC Mathematics Advanced",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Section I (objective response)",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-10/2026-hsc-maths-advanced.pdf",
+     "label_local": "HSC exam paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/2026-hsc-maths-advanced-mg.pdf",
+     "label_local": "Marking guidelines (Section I answers inside)"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-12/2026-hsc-maths-adv-marking-feedback-section-ii.pdf",
+     "label_local": "Marking feedback – Section II"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Section II (extended response)",
+     "questions": "11-",
+     "marks": 90,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nsw.gov.au/sites/default/files/noindex/2026-11/2026-hsc-maths-advanced-mg.pdf",
+     "rubric_local": []
+    }
+   ],
+   "read_note": "연도 페이지를 열어 PDF 주소 확인. PDF 폴더(noindex)가 로봇 차단이라 1부 객관식 정답 못 읽음 → key null. 2부 배점 90은 확인 안 됨(검토자 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "2025 HSC Mathematics Advanced",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Section I (objective response)",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-10/2025-hsc-maths-advanced.pdf",
+     "label_local": "HSC exam paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-11/2025-hsc-maths-adv-mg.pdf",
+     "label_local": "Marking guidelines (Section I answers inside)"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-12/2025-hsc-maths-adv-marking-feedback-section-ii.pdf",
+     "label_local": "Marking feedback – Section II"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Section II (extended response)",
+     "questions": "11-",
+     "marks": 90,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-11/2025-hsc-maths-adv-mg.pdf",
+     "rubric_local": []
+    }
+   ],
+   "read_note": "연도 페이지를 열어 PDF 주소 확인. PDF 폴더(noindex)가 로봇 차단이라 1부 객관식 정답 못 읽음 → key null. 2부 배점 90은 확인 안 됨(검토자 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "2024 HSC Mathematics Advanced",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Section I (objective response)",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2024-hsc-maths-adv.pdf",
+     "label_local": "HSC exam paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2024-hsc-maths-adv-mg.pdf",
+     "label_local": "Marking guidelines (Section I answers inside)"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2024-hsc-mathematics-adv-marking-feedback.pdf",
+     "label_local": "Marking feedback – Section II"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Section II (extended response)",
+     "questions": "11-",
+     "marks": 90,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2024-hsc-maths-adv-mg.pdf",
+     "rubric_local": []
+    }
+   ],
+   "read_note": "연도 페이지를 열어 PDF 주소 확인. PDF 폴더(noindex)가 로봇 차단이라 1부 객관식 정답 못 읽음 → key null. 2부 배점 90은 확인 안 됨(검토자 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "2023 HSC Mathematics Advanced",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Section I (objective response)",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2023-hsc-maths-adv.pdf",
+     "label_local": "HSC exam paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2023-hsc-maths-adv-mg.pdf",
+     "label_local": "Marking guidelines (Section I answers inside)"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2023-hsc-mathematics-adv-marking-feedback.pdf",
+     "label_local": "Marking feedback – Section II"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Section II (extended response)",
+     "questions": "11-",
+     "marks": 90,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nsw.gov.au/sites/default/files/noindex/2025-05/2023-hsc-maths-adv-mg.pdf",
+     "rubric_local": []
+    }
+   ],
+   "read_note": "연도 페이지를 열어 PDF 주소 확인. PDF 폴더(noindex)가 로봇 차단이라 1부 객관식 정답 못 읽음 → key null. 2부 배점 90은 확인 안 됨(검토자 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  }
+ ],
+ "merge_notes_local": [
+  {
+   "from": "_add2",
+   "note": "새 파일(2차). 목록 페이지에 2020–2026 연도 페이지가 있음. 2023·2024·2025·2026 연도 페이지를 열어 문제지·채점지침·채점 피드백 주소 확인. 2020·2021·2022 연도 페이지는 목록에는 있으나 가져오기 허용이 안 돼 주소 미확인. 모든 회차 1부 정답 null(PDF 로봇 차단). 2019년 이전은 옛 과목(Mathematics 2 Unit)이라 해당 없음."
+  }
+ ]
+}

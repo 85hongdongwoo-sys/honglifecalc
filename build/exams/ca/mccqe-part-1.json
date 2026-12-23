@@ -1,0 +1,52 @@
+{
+ "cc": "ca",
+ "lang": "en-CA",
+ "exam": "Medical Council of Canada Qualifying Examination (MCCQE) Part I",
+ "slug": "mccqe-part-1",
+ "group": "licenca",
+ "group_local": "Medical Licensing",
+ "org": "Medical Council of Canada (MCC)",
+ "official_url": "https://mcc.ca/examinations-assessments/mccqe-part-i/exam-day/multiple-choice-questions/",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "© Medical Council of Canada – real exam items not released",
+  "src": "https://mcc.ca/examinations-assessments/mccqe-part-i/exam-day/multiple-choice-questions/",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "230 multiple-choice questions in two sections of 115 (including pilot questions), up to 2 h 40 min per section, 3–5 options with one best answer, no penalty for wrong answers. Clinical decision-making component and score scale not covered here."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "MCC practice questions and answers 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://mcc.ca/wp-content/uploads/MCCQE-Part-I-practice-questions-and-answers-2025.pdf",
+     "label_local": "Practice questions and answers (MCC, PDF)"
+    },
+    {
+     "kind": "info",
+     "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/free-practice-questions/",
+     "label_local": "Free practice questions"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "실제 시험 문항 비공개. MCC 무료 연습문제 PDF(2025, 정답 포함)는 주소만 기록, 내용·문항 수·정답 미확인 → key=null(저작권상 링크만). 보기 수가 3–5개로 문항마다 달라 options=ABCDE는 최대치. CDM 문항 수·환산 점수·합격선 미확인. 응시자 수 미확인. MPT(경찰 체력시험 등) 파일은 채점 도구로 맞지 않아 만들지 않음.",
+ "checked": "2026-12-23"
+}

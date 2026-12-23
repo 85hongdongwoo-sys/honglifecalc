@@ -1,0 +1,27 @@
+{
+ "cc": "it",
+ "lang": "it-IT",
+ "exam": "Concorso Allievi Agenti della Polizia di Stato",
+ "slug": "polizia-allievi-agenti",
+ "group": "policia",
+ "group_local": "Concorsi pubblici",
+ "org": "Polizia di Stato",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "art. 5 L. 633/1941 non chiarito",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": null,
+  "scoring": "count",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "poliziadistato.it가 자동 접근 차단(access denied) → 공식 banca dati·정답 PDF 확인 못 함. 민간(ticonsiglio) 기사로는 banca dati 공개됨.",
+ "checked": "2026-12-23"
+}

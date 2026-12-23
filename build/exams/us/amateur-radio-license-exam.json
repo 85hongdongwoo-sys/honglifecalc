@@ -1,0 +1,130 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "Amateur Radio License Exam (NCVEC Question Pools)",
+ "slug": "amateur-radio-license-exam",
+ "group": "licenca",
+ "group_local": "FCC License",
+ "org": "National Conference of Volunteer Examiner Coordinators (NCVEC) / FCC",
+ "official_url": "https://ncvec.org/",
+ "applicants": null,
+ "license": {
+  "level": "◎",
+  "text": "Public domain – released into the public domain by the NCVEC Question Pool Committee",
+  "rehost": true,
+  "src": "https://ncvec.org/index.php/2026-2030-technician-question-pool"
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Each pool is one round. Questions are identified by ID (e.g. T1A01); the correct letter is printed after each ID in the official pool file. Withdrawn questions are listed in 'annulled' as IDs (not numbers) and should be skipped, not credited."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Technician (Element 2) Question Pool 2026–2030",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/2026-2030%20Technician%20Pool%20and%20Syllabus%20Public%20Release%20Feb%2019%202026.docx",
+     "label_local": "Pool + syllabus, errata Feb 19, 2026 (DOCX, answers included)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/2026-2030%20Technician%20Pool%20and%20Syllabus%20Public%20Release%20Feb%2019%202026.pdf",
+     "label_local": "Pool + syllabus (PDF)"
+    },
+    {
+     "kind": "figure",
+     "url": "https://ncvec.org/downloads/TECH_2026/2026-2030%20Technician%20Pool%203%20Diagrams.pdf",
+     "label_local": "Diagrams T-1, T-2, T-3"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://ncvec.org/index.php/2026-2030-technician-question-pool",
+   "key_checked": null
+  },
+  {
+   "year": 2024,
+   "label_local": "Amateur Extra (Element 4) Question Pool 2024–2028",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/2024-2028%20Extra%20Class%20Question%20Pool%20and%20Syllabus%20Public%20Release%20with%204th%20Errata%20Feb%204%202026.docx",
+     "label_local": "Pool + syllabus, 4th errata Feb 4, 2026 (DOCX)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/2024-2028%20Extra%20Class%20Question%20Pool%20and%20Syllabus%20Public%20Release%20with%204th%20Errata%20Feb%204%202026.pdf",
+     "label_local": "Pool + syllabus (PDF)"
+    },
+    {
+     "kind": "figure",
+     "url": "http://www.ncvec.org/downloads/Extra_Figures_2024-2028-1.pdf",
+     "label_local": "Figures"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [
+    "E2A13",
+    "E4D05",
+    "E6D07",
+    "E9E10"
+   ],
+   "key_src": "https://www.ncvec.org/index.php/2024-2028-extra-class-question-pool-release",
+   "key_checked": null
+  },
+  {
+   "year": 2023,
+   "label_local": "General (Element 3) Question Pool 2023–2027",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/General%20Class%20Pool%20and%20Syllabus%202023-2027%20Public%20Release%20with%206th%20Errata%20Feb%204%202026.docx",
+     "label_local": "Pool + syllabus, 6th errata Feb 4, 2026 (DOCX)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://ncvec.org/downloads/General%20Class%20Pool%20and%20Syllabus%202023-2027%20Public%20Release%20with%206th%20Errata%20Feb%204%202026.pdf",
+     "label_local": "Pool + syllabus (PDF)"
+    },
+    {
+     "kind": "figure",
+     "url": "http://www.ncvec.org/downloads/G7-1.pdf",
+     "label_local": "Diagram G7-1"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [
+    "G1A04",
+    "G1C08",
+    "G1C09",
+    "G1C10",
+    "G1E09",
+    "G6B09",
+    "G8C01",
+    "G9C06",
+    "G9D13"
+   ],
+   "key_src": "https://ncvec.org/index.php/2023-2027-general-question-pool-release",
+   "key_checked": null
+  }
+ ],
+ "todo_local": "문제은행(테크니션 약 400여 문항 등)의 정답은 공식 DOCX 안에 'T1A01 (C)' 식으로 다 들어 있음 → WebFetch 요약으로 수백 개를 옮기면 오류 위험이 커서 key=null로 둠. 생성기에서 공식 DOCX를 내려받아 문항ID·정답을 직접 파싱할 것(문항 수=키 길이 확인). 'annulled'는 이 시험만 문항 번호 대신 문항 ID 문자열(스키마는 숫자) — 검토자 판단 필요. General·Extra 철회 문항은 ARRL withdrawn-questions 페이지와 NCVEC Extra 페이지 기준(General 목록은 ARRL 페이지만 근거). 시험 문항 수(35/35/50)·합격선은 이번에 공식 출처에서 확인 못 해 기재 안 함. 테크니션 풀 정오표(2026-02-19)로 T1C01·T5A05·T7A09·T0A10 문항이 수정됨(철회 아님). 이전 테크니션 풀(2022–2026, T7D05 철회)은 2026-06-30 만료라 제외.",
+ "checked": "2026-12-23"
+}

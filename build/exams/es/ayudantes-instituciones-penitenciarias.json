@@ -1,0 +1,68 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "exam": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+ "slug": "ayudantes-instituciones-penitenciarias",
+ "group": "servidor",
+ "group_local": "Oposiciones",
+ "org": "Ministerio del Interior · Secretaría General de Instituciones Penitenciarias",
+ "official_url": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/acceso-libre/index.html",
+ "applicants": null,
+ "license": {
+  "level": "○",
+  "text": "Aviso legal Ministerio del Interior: reutilización comercial y no comercial; citar «Origen de los datos: Ministerio del Interior», fecha de actualización, sin desnaturalizar ni sugerir patrocinio",
+  "src": "https://www.interior.gob.es/opencms/es/aviso-legal/",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0.3333333333333333,
+  "scoring": "penalty",
+  "notes_local": "Primer ejercicio. Primera parte: 120 preguntas (+3 de reserva), 4 opciones, 1 h 45 min, 0–20, mínimo 10. Segunda parte: 8 supuestos prácticos × 5 preguntas = 40, 1 h 20 min, 0–20, mínimo 10 (solo se corrige si se supera la primera). Cada error resta 1/3 de acierto; en blanco no penaliza."
+ },
+ "format_src": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/oposiciones/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/proceso-de-seleccion-y-valoracion/",
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Convocatoria 2026 (1050 plazas) · Primer ejercicio, primera y segunda parte",
+   "date": null,
+   "duration_min": 185,
+   "sections": [
+    {
+     "name_local": "Primera parte",
+     "from": 1,
+     "to": 120
+    },
+    {
+     "name_local": "Segunda parte (supuestos prácticos)",
+     "from": 121,
+     "to": 160
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/Acceso-libre/Plantillas_definitivas_primera_y_segunda_parte_primer_ejercicio-.pdf",
+     "label_local": "Plantillas definitivas (Acuerdo 30-10-2026)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/Acceso-libre/Plantillas_primera_y_segunda_parte_primer_ejercicio-.pdf",
+     "label_local": "Plantillas correctoras provisionales (Acuerdo 27-10-2026)"
+    },
+    {
+     "kind": "criterios",
+     "url": "https://www.interior.gob.es/opencms/pdf/servicios-al-ciudadano/empleo-publico/procesos-selectivos/cuerpos-de-instituciones-penitenciarias/cuerpo-de-ayudantes-de-instituciones-penitenciarias/Acceso-libre/Criterios_correccion_primer_ejercicio.pdf",
+     "label_local": "Criterios de corrección del primer ejercicio"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "공식 페이지(접근 2026-12-23)에 2026 정답(가·확정) PDF 링크가 있으나 주소가 250자를 넘어 WebFetch 프록시가 거부, interior.gob.es는 curl도 차단 → 정답 못 읽음(key=null). 2026 시험일·문제지(cuestionario) 주소 미확인(페이지 상 별도 cuestionario 링크 없음). 과거 회차(2016–2025) 미수집. 응시자 수 없음. 해결: 사용자/리뷰어가 PDF를 직접 내려받아 대조하거나 짧은 주소(검색 결과)로 접근.",
+ "checked": "2026-12-23"
+}

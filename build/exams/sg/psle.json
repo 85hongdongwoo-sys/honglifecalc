@@ -1,0 +1,91 @@
+{
+ "cc": "sg",
+ "lang": "en-SG",
+ "exam": "Primary School Leaving Examination (PSLE)",
+ "group": "outro",
+ "group_local": "National Examination",
+ "org": "Ministry of Education (MOE) / SEAB",
+ "official_url": "https://www.moe.gov.sg/psle-fsbb/psle/psle-scoring-system",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "SEAB 기출은 유료 판매·재게시 불가",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Standard subjects AL by percentage: AL1 ≥90, AL2 85–89, AL3 80–84, AL4 75–79, AL5 65–74, AL6 45–64, AL7 20–44, AL8 <20. Foundation: A 75–100 (=AL6), B 30–74 (=AL7), C <30 (=AL8). PSLE Score = sum of ALs of 4 subjects (English, Mother Tongue, Mathematics, Science), 4 (best) – 32."
+ },
+ "scale_table": {
+  "standard": [
+   [
+    90,
+    100,
+    1
+   ],
+   [
+    85,
+    89,
+    2
+   ],
+   [
+    80,
+    84,
+    3
+   ],
+   [
+    75,
+    79,
+    4
+   ],
+   [
+    65,
+    74,
+    5
+   ],
+   [
+    45,
+    64,
+    6
+   ],
+   [
+    20,
+    44,
+    7
+   ],
+   [
+    0,
+    19,
+    8
+   ]
+  ],
+  "foundation": [
+   [
+    75,
+    100,
+    "A",
+    6
+   ],
+   [
+    30,
+    74,
+    "B",
+    7
+   ],
+   [
+    0,
+    29,
+    "C",
+    8
+   ]
+  ]
+ },
+ "scale_table_src": "https://www.moe.gov.sg/psle-fsbb/psle/psle-scoring-system",
+ "rounds": [],
+ "todo_local": "점수 계산기 전용(key=null). 표의 '<20'·'<30'은 정수 점수 기준 0–19·0–29로 옮김(소수 점수 처리 규칙 미확인). 공식 페이지는 원점수가 아니라 백분율 점수 기준.",
+ "slug": "psle",
+ "checked": "2026-12-23"
+}

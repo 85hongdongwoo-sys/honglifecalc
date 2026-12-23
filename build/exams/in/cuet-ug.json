@@ -1,0 +1,46 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "CUET (UG)",
+ "group": "vestibular",
+ "group_local": "University Entrance",
+ "org": "National Testing Agency (NTA)",
+ "official_url": "https://cuet.nta.nic.in/document/final-answer-keys-for-cuetug-2026/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "NTA 공식 정답지 — 재게시 허락 문구 확인 못함. 링크+채점만",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "1234",
+  "wrong_penalty": null,
+  "scoring": "net",
+  "notes_local": "Final keys published as Question ID → Correct Option No. per subject/shift (CBT)."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "CUET (UG) 2026",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://nta.ac.in/Download/Notice/Notice_20260621191633.pdf",
+     "label_local": "CUET (UG) 2026 : Final Answer Keys"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "JEE와 같은 문항ID 형식(CBT) → key=null. 공식 링크는 검색 결과 제목으로만 확인(이번에 열지 않음). 채점 규칙(+5/−1 등)·지원자 수 공식 확인 못함. 검색에 2026-03 시험일 정답지(cdnbbsr …/uploads/2026/04/…)도 보였는데 CUET(UG)가 아닌 다른 시험일 수 있어 넣지 않음.",
+ "slug": "cuet-ug",
+ "checked": "2026-12-23"
+}

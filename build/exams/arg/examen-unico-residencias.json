@@ -1,0 +1,148 @@
+{
+ "cc": "arg",
+ "lang": "es-AR",
+ "exam": "Examen Único de ingreso a residencias (Medicina)",
+ "slug": "examen-unico-residencias",
+ "group": "licenca",
+ "group_local": "Residencias de salud",
+ "org": "Ministerio de Salud de la Nación",
+ "official_url": "https://www.argentina.gob.ar/salud/residencias/ingreso/examen-unico/preguntas-y-respuestas-correctas-de-examenes",
+ "applicants": null,
+ "license": {
+  "level": "?",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Examen Integrado 2026 · Medicina · Preguntas y respuestas correctas (actualizado 24/7/2026)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2026/07/medicina_24-7_2572026.pdf",
+     "label_local": "Medicina (preguntas y respuestas correctas)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Medicina · Tema A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/07-07-2025-medicina_tema_a.pdf",
+     "label_local": "Tema A"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/medicina_tema_a_18-7.pdf",
+     "label_local": "Respuestas correctas (actualizado 18/7)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "Medicina · Tema B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/07-07-2025-medicina_tema_b.pdf",
+     "label_local": "Tema B"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/medicina_tema_b_18-7.pdf",
+     "label_local": "Respuestas correctas (actualizado 18/7)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "Medicina · Tema C",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/07-07-2025-medicina_tema_c.pdf",
+     "label_local": "Tema C"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/medicina_tema_c_18-7.pdf",
+     "label_local": "Respuestas correctas (actualizado 18/7)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "Medicina · Tema D",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/07-07-2025-medicina_tema_d.pdf",
+     "label_local": "Tema D"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.argentina.gob.ar/sites/default/files/2024/07/medicina_tema_d_18-7.pdf",
+     "label_local": "Respuestas correctas (actualizado 18/7)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "공식 페이지(보건부)에서 2025년 의학 Tema A~D 시험지·정답 PDF 주소를 확인함(파일명 '07-07-2025', 정답 18/7 수정판). 정답 PDF는 사이트가 robots로 자동 읽기를 막아 열지 못함 → key=null. 문항 수·보기 수·날짜도 PDF를 못 열어 비움(연도 2025는 파일명 기준). 이의신청 결과 PDF: https://www.argentina.gob.ar/sites/default/files/2024/07/resolucion_reclamos_eu_18-7.pdf. 사람이 브라우저로 열어 옮겨 적거나 다음 작업에서 다른 경로 필요. 라이선스 문구는 페이지에서 못 찾음 → rehost=false. 다른 직종(Concurso Unificado 등)·이전 연도 미작성.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "2026년부터 이름이 'Examen Integrado'로 바뀐 것으로 보임(공식 페이지 https://www.argentina.gob.ar/salud/residencias/ingreso/examen-integrado-2026/preguntas-y-respuestas-correctas). 그 페이지 링크가 'blank:#' 접두어로 걸려 있어 PDF를 열지 못함 → key=null. 다른 직종 PDF(Enfermería·Kinesiología 등 15개 기본·6개 posbásicas)도 같은 페이지에 있음. 과거 시험 페이지(examenes-anteriores)는 사이트 오류로 열리지 않음. 2017~2024 미확인."
+  }
+ ]
+}

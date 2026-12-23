@@ -1,0 +1,48 @@
+{
+ "cc": "tw",
+ "lang": "zh-TW",
+ "exam": "公務人員特種考試司法官考試（第一試）、專門職業及技術人員高等考試律師考試（第一試）",
+ "slug": "sifaguan-lushi-1",
+ "group": "licenca",
+ "group_local": "專技人員考試",
+ "org": "考選部",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "◎",
+  "text": "著作權法第9條（考試試題不得為著作權之標的）；考畢試題開放資料：政府資料開放授權條款-第1版",
+  "src": "https://data.gov.tw/dataset/170565",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "114年 司法官・律師 第一試",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=A&code=114110",
+     "label_local": "測驗式試題標準答案清冊（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "114110"
+  }
+ ],
+ "todo_local": "考選部 파일 핸들러(wHandExamQandA_File.ashx, t=Q 시험지 / t=S 과목 정답 / t=A 정답 清冊 / t=M 更正答案)는 이 세션의 WebFetch에서 모두 '您所輸入的網址並不存在' 오류 페이지로 응답해 정답을 하나도 읽지 못함(115080·114080·112090·111090 등 여러 주소로 시험). data.gov.tw 170565 CSV(https://wwwc.moex.gov.tw/main/Exam/wHandExamQandA_CSV.ashx)도 wwwc 도메인 robots 오류로 못 받음. → 서버(셸)에서 CSV를 받아 t=A(정답 清冊, 시험별 1개 PDF)를 내려받아 파싱하는 방식으로 채워야 함. key는 모두 null. 회차 목록 주소(wFrmExamQandASearch.aspx?y=..&e=..)는 검색 결과로 확인한 공식 주소이며, 직접 열어 본 것은 표시한 것만. 清冊 제목에 '中華民國114年08月03日'(답안 발표일로 보임)만 확인. 다른 연도 코드 미확인. 第二試(申論)는 essay_parts 필요하나 미수집.",
+ "checked": "2026-12-23"
+}

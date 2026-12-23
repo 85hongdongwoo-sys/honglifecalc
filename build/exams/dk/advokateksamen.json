@@ -1,0 +1,710 @@
+{
+ "cc": "dk",
+ "lang": "da-DK",
+ "exam": "Advokateksamen (skriftlig prøve)",
+ "slug": "advokateksamen",
+ "group": "licenca",
+ "group_local": "Advokatuddannelsen",
+ "org": "Advokatsamfundet",
+ "official_url": "https://advokatsamfundet.dk/media/mpnkma0c/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2026.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Advokatsamfundet – ingen licens angivet",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "abc",
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Opgave 1: 15 multiple choice-spørgsmål (a, b, c), ét eller flere svar kan være rigtige; et spørgsmål giver kun point, hvis alle krydser er korrekte. Vægt 15 %. Resten er skriftlige caseopgaver med rettevejledning."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Advokateksamen 26. juni 2026",
+   "date": "2026-06-26",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/o04nqiis/eksamensopgave-samt-rettevejledning-26-06-2026.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "C",
+    "AC",
+    "C",
+    "B",
+    "AB",
+    "C",
+    "BC",
+    "B",
+    "C",
+    "B",
+    "B",
+    "BC",
+    "AB",
+    "B",
+    "AC"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.advokatsamfundet.dk/media/o04nqiis/eksamensopgave-samt-rettevejledning-26-06-2026.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (35 %)",
+     "questions": "1",
+     "marks": 35,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/o04nqiis/eksamensopgave-samt-rettevejledning-26-06-2026.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (25 %)",
+     "questions": "1–5",
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/o04nqiis/eksamensopgave-samt-rettevejledning-26-06-2026.pdf",
+     "rubric_local": [
+      "Baggrund",
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 4 (25 %) · hvidvask",
+     "questions": "1–3",
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/o04nqiis/eksamensopgave-samt-rettevejledning-26-06-2026.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2026,
+   "label_local": "Advokateksamen 26. marts 2026",
+   "date": "2026-03-26",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://advokatsamfundet.dk/media/mpnkma0c/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2026.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "ABC",
+    "C",
+    "AB",
+    "C",
+    "C",
+    "BC",
+    "ABC",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://advokatsamfundet.dk/media/mpnkma0c/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2026.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (40 %)",
+     "questions": "1–6",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/mpnkma0c/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2026.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (45 %)",
+     "questions": "1",
+     "marks": 45,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/mpnkma0c/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2026.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse",
+      "Minimumspunkter 1)–7)"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Advokateksamen 29. oktober 2025",
+   "date": "2025-10-29",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://advokatsamfundet.dk/media/nwrnnaec/eksamensopgave-samt-rettevejledning-advokateksamen-29-oktober-2025.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "BC",
+    "C",
+    "B",
+    "C",
+    "B",
+    "C",
+    "BC",
+    "AB",
+    "C",
+    "C",
+    "A",
+    "AC",
+    "AC",
+    "BC",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://advokatsamfundet.dk/media/nwrnnaec/eksamensopgave-samt-rettevejledning-advokateksamen-29-oktober-2025.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (35 %)",
+     "questions": "1–2",
+     "marks": 35,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/nwrnnaec/eksamensopgave-samt-rettevejledning-advokateksamen-29-oktober-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (25 %)",
+     "questions": "1–2",
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/nwrnnaec/eksamensopgave-samt-rettevejledning-advokateksamen-29-oktober-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 4 (25 %) · hvidvask",
+     "questions": "1–3",
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/nwrnnaec/eksamensopgave-samt-rettevejledning-advokateksamen-29-oktober-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Advokateksamen 2025-03-26",
+   "date": "2025-03-26",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://advokatsamfundet.dk/media/5esdvblt/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2025.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Skriftlige opgaver",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/5esdvblt/eksamensopgave-samt-rettevejledning-advokateksamen-26-marts-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Advokateksamen 30. januar 2025",
+   "date": "2025-01-30",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/itdpp4iv/eksamensopgave-samt-rettevejledning-advokateksamen-30-januar-2025.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "BC",
+    "C",
+    "B",
+    "BC",
+    "A",
+    "A",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "BC"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.advokatsamfundet.dk/media/itdpp4iv/eksamensopgave-samt-rettevejledning-advokateksamen-30-januar-2025.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (30 %)",
+     "questions": null,
+     "marks": 30,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/itdpp4iv/eksamensopgave-samt-rettevejledning-advokateksamen-30-januar-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (55 %)",
+     "questions": null,
+     "marks": 55,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/itdpp4iv/eksamensopgave-samt-rettevejledning-advokateksamen-30-januar-2025.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Advokateksamen 2024-06-27",
+   "date": "2024-06-27",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/5wtbpvhc/eksamensopgave-samt-rettevejledning-eksamen-27-juni-2024.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Skriftlige opgaver",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/5wtbpvhc/eksamensopgave-samt-rettevejledning-eksamen-27-juni-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Advokateksamen 2024-04-05",
+   "date": "2024-04-05",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/fnzjg540/eksamensopgave-samt-rettevejledning-eksamen-5-april-2024.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Skriftlige opgaver",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/fnzjg540/eksamensopgave-samt-rettevejledning-eksamen-5-april-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Advokateksamen 2024-01-31",
+   "date": "2024-01-31",
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/5bdhntzs/eksamensopgave-samt-rettevejledning-eksamen-31-januar-2024.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Skriftlige opgaver",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/5bdhntzs/eksamensopgave-samt-rettevejledning-eksamen-31-januar-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Advokateksamen 30. oktober 2024",
+   "date": "2024-10-30",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://advokatsamfundet.dk/media/xn2jlxp3/eksamensopgave-samt-rettevejledning-eksamen-30-oktober-2024.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "A",
+    "A",
+    "C",
+    "B",
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "AB",
+    "AC",
+    "BC",
+    "C",
+    "C",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://advokatsamfundet.dk/media/xn2jlxp3/eksamensopgave-samt-rettevejledning-eksamen-30-oktober-2024.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (30 %)",
+     "questions": null,
+     "marks": 30,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/xn2jlxp3/eksamensopgave-samt-rettevejledning-eksamen-30-oktober-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (30 %) · hvidvask",
+     "questions": null,
+     "marks": 30,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/xn2jlxp3/eksamensopgave-samt-rettevejledning-eksamen-30-oktober-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 4 (25 %)",
+     "questions": null,
+     "marks": 25,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://advokatsamfundet.dk/media/xn2jlxp3/eksamensopgave-samt-rettevejledning-eksamen-30-oktober-2024.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ],
+   "todo_local": "14·15번 X 표시가 Opgave 2 해설 쪽에서 읽혔다는 판독 메모 → PDF 원본 대조 필수",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Advokateksamen 28. juni 2023",
+   "date": "2023-06-28",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/upinehcu/opgave-og-rettevejledning-til-hjemmeside-eksamen-28-juni-2023.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "ACD",
+    "BD",
+    "ABC",
+    "B",
+    "BC",
+    "C",
+    "BD",
+    "AC",
+    "B",
+    "B",
+    "A",
+    "C",
+    "AC"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.advokatsamfundet.dk/media/upinehcu/opgave-og-rettevejledning-til-hjemmeside-eksamen-28-juni-2023.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (40 %)",
+     "questions": null,
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/upinehcu/opgave-og-rettevejledning-til-hjemmeside-eksamen-28-juni-2023.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (45 %)",
+     "questions": null,
+     "marks": 45,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/upinehcu/opgave-og-rettevejledning-til-hjemmeside-eksamen-28-juni-2023.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ],
+   "todo_local": "선택지 d까지 있음(abcd)",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Advokateksamen 30. januar 2023",
+   "date": "2023-01-30",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Opgave 1 · Multiple choice",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.advokatsamfundet.dk/media/oghg15bp/eksensopgave-samt-rettevejledning-30-01-2023.pdf",
+     "label_local": "Eksamensopgave samt rettevejledning"
+    }
+   ],
+   "key": [
+    "AC",
+    "B",
+    "AB",
+    "B",
+    "ABD",
+    "BC",
+    "C",
+    "BCD",
+    "B",
+    "C",
+    "B",
+    "B",
+    "BD",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.advokatsamfundet.dk/media/oghg15bp/eksensopgave-samt-rettevejledning-30-01-2023.pdf",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Opgave 2 (45 %)",
+     "questions": null,
+     "marks": 45,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/oghg15bp/eksensopgave-samt-rettevejledning-30-01-2023.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    },
+    {
+     "name_local": "Opgave 3 (40 %)",
+     "questions": null,
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.advokatsamfundet.dk/media/oghg15bp/eksensopgave-samt-rettevejledning-30-01-2023.pdf",
+     "rubric_local": [
+      "Minimumsbesvarelse",
+      "Den gode besvarelse"
+     ]
+    }
+   ],
+   "todo_local": "선택지 d까지 있음(abcd)",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Advokateksamen november 2022 (rettevejledning)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://www.advokatsamfundet.dk/media/g3fdc3gt/rettevejledning-opgave-november-2022.pdf",
+     "label_local": "Rettevejledning (검색 결과 주소, 미열람)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "MC는 복수정답형이라 schema의 key(문자 1개/문항)로 표현 불가 → key=null, 대신 'key_multi'(문항별 정답 조합 소문자) 필드를 추가함 — 생성기/리뷰어가 지원 여부 결정 필요. key_multi는 PDF의 X 표시를 WebFetch 요약으로 읽은 것이라 리뷰어가 PDF 원본으로 한 번 더 대조 권장. 2024~2025-03 회차 MC 정답 미추출. 시험 시간·합격 기준·응시자 수 미확인. rubric_local은 rettevejledning 제목(Minimumsbesvarelse / Den gode besvarelse).",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "key(=key_multi)는 PDF의 X 표시를 WebFetch 요약으로 1회 읽은 것 → key_checked=null, 원본 육안 대조 권장. 2017–2021, 2022 다른 회차는 검색에 안 나옴."
+  }
+ ]
+}

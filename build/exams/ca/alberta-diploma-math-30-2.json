@@ -1,0 +1,198 @@
+{
+ "cc": "ca",
+ "lang": "en-CA",
+ "exam": "Mathematics 30–2 Diploma Examination",
+ "slug": "alberta-diploma-math-30-2",
+ "group": "outro",
+ "group_local": "Diploma Examination (Alberta)",
+ "org": "Alberta Education",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© Alberta Education – link + scoring only",
+  "src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Released items: 24 multiple choice + 8 numerical response + 2 written response (scoring guides). Written response items marked '-'."
+ },
+ "scale_table_src": null,
+ "todo_local": "공개 문항은 실제 시험 일부(released items). 다른 해(2017·2018·2022–2026) 공개본 주소 못 찾음. 시험 시간·날짜 미확인. 수치형 정답은 key_variants.",
+ "checked": "2026-12-23",
+ "rounds": [
+  {
+   "year": 2021,
+   "label_local": "August 2021 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response",
+     "from": 25,
+     "to": 32
+    },
+    {
+     "name_local": "Written response",
+     "from": 33,
+     "to": 34
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+     "label_local": "Released items with key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "A",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "num:8342",
+    "num:0.55",
+    "num:40",
+    "-",
+    "num:17.5",
+    "num:7.7",
+    "num:0.79",
+    "num:3.41",
+    "-",
+    "-"
+   ],
+   "key_variants": {
+    "25": "numerical response: 8342",
+    "26": "numerical response: 0.55",
+    "27": "numerical response: 40",
+    "28": "numerical response: 125 (any order)",
+    "29": "numerical response: 17.5",
+    "30": "numerical response: 7.7",
+    "31": "numerical response: 0.79",
+    "32": "numerical response: 3.41"
+   },
+   "annulled": [],
+   "key_src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "April 2019 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response",
+     "from": 25,
+     "to": 32
+    },
+    {
+     "name_local": "Written response",
+     "from": 33,
+     "to": 34
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-april2019.pdf",
+     "label_local": "Released items with key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "D",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "C",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "num:4286",
+    "num:7528",
+    "num:10",
+    "num:64",
+    "num:299",
+    "num:1334",
+    "num:22.6",
+    "num:12",
+    "-",
+    "-"
+   ],
+   "key_variants": {
+    "25": "numerical response: 4286",
+    "26": "numerical response: 7528",
+    "27": "numerical response: 10",
+    "28": "numerical response: 64",
+    "29": "numerical response: 299",
+    "30": "numerical response: 1334",
+    "31": "numerical response: 22.6",
+    "32": "numerical response: 12"
+   },
+   "annulled": [],
+   "key_src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-april2019.pdf",
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "공개 문항은 실제 시험 일부(released items). 다른 해(2017·2018·2022–2026) 공개본 주소 못 찾음. 시험 시간·날짜 미확인. 수치형 정답은 key_variants."
+  }
+ ]
+}

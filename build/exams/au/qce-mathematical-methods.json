@@ -1,0 +1,610 @@
+{
+ "cc": "au",
+ "lang": "en-AU",
+ "exam": "Mathematical Methods",
+ "slug": "qce-mathematical-methods",
+ "group": "vestibular",
+ "group_local": "QCE external assessment (Year 12, Queensland)",
+ "org": "Queensland Curriculum and Assessment Authority (QCAA)",
+ "official_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+ "applicants": null,
+ "license": {
+  "level": "○",
+  "text": "CC BY 4.0 — attribution \"© State of Queensland (QCAA) [year]\"; third-party stimulus excluded",
+  "src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "MC 1문항 1점으로 보이나 점수 배분은 marking guide 기준 확인 필요. 서술(short response)은 자기점검 창. 제3자 지문·그림(stimulus)은 재게시 제외."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p1_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "D",
+    "B",
+    "D",
+    "D",
+    "C",
+    "C",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p1_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p1_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2025,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p2_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "A",
+    "A",
+    "D",
+    "D",
+    "C",
+    "C",
+    "B",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p2_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p2_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2024,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_p1_mc_question.pdf",
+     "label_local": "Question book (MC) — QCAA"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": []
+  },
+  {
+   "year": 2023,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_23_ea_p2_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_23_ea_p2_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2022,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2022,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2021,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2021,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "A",
+    "A",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "D",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "paper_total_marks": 55
+  },
+  {
+   "year": 2020,
+   "label_local": "Paper 1 · Technology-free",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Paper 2 · Technology-active",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice",
+     "from": 1,
+     "to": 10
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+     "label_local": "Marking guide — QCAA"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Paper 2: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ]
+  }
+ ],
+ "todo_local": "2022 P1 Q3은 marking guide에 'option C로 수정됨' 표기(C 반영). 2023 P1 marking guide 주소 못 찾음, 2023 P2 PDF에서 MC 표 추출 안 됨 → key null. 문제지(question book) PDF 주소는 2024 P1만 확보(검색 결과, 미개봉), 나머지 회차 todo. 시험 날짜·응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

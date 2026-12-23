@@ -1,0 +1,72 @@
+{
+ "cc": "ru",
+ "lang": "ru-RU",
+ "exam": "Единый государственный экзамен (ЕГЭ)",
+ "slug": "ege",
+ "group": "vestibular",
+ "group_local": "Поступление в вуз",
+ "org": "Рособрнадзор · ФИПИ",
+ "official_url": "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_rus_yaz_ege_2026.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "не проверено",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Первичные баллы переводятся в тестовые (100-балльная шкала). Русский язык 2026: 27 заданий (26 с кратким ответом + сочинение, задание 27), максимальный первичный балл 50."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Русский язык · 2026",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Часть 1",
+     "from": 1,
+     "to": 26
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_rus_yaz_ege_2026.pdf",
+     "label_local": "Методические рекомендации ФИПИ, русский язык 2026"
+    },
+    {
+     "kind": "criterios",
+     "url": "https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2026/Izmeneniya_KIM_EGE_2026.pdf",
+     "label_local": "Изменения КИМ ЕГЭ 2026"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Задание 27 · сочинение",
+     "questions": "27",
+     "marks": 22,
+     "time_min": null,
+     "word_limit": "не менее 150 слов",
+     "mark_scheme_url": "https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_rus_yaz_ege_2026.pdf",
+     "rubric_local": [
+      "К5 Логичность речи",
+      "(К1–К10 – см. критерии демоверсии ФИПИ)"
+     ]
+    }
+   ]
+  }
+ ],
+ "todo_local": "ЕГЭ 1차→시험점수 공식 환산표: Рособрнадзор/ФИПИ 공식 문서를 오늘 못 찾음(검색에 언론 기사만) → scale_table_src=null, 언론 표 사용 금지. сочинение 기준 К1–К10 전체 이름·배점은 FIPI 데모버전 'критерии оценивания' PDF에서 확보 필요(MR 문서에는 К5만 명시). 다른 과목 미조사. 응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

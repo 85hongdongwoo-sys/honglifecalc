@@ -1,0 +1,27 @@
+{
+ "cc": "br",
+ "lang": "pt-BR",
+ "exam": "Exame de Suficiência CFC",
+ "slug": "cfc-exame-suficiencia",
+ "group": "licenca",
+ "group_local": "Exame de Suficiência",
+ "org": "CFC / Consulplan",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "?",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "미작성(예산). 공식 gabarito 확인 필요.",
+ "checked": "2026-12-23"
+}

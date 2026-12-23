@@ -1,0 +1,1397 @@
+{
+ "cc": "za",
+ "lang": "en-ZA",
+ "exam": "National Senior Certificate (NSC)",
+ "group": "outro",
+ "group_local": "Matric",
+ "org": "Department of Basic Education (DBE)",
+ "official_url": "https://www.education.gov.za/2024NSCNovemberpastpapers.aspx",
+ "applicants": {
+  "n": 746110,
+  "year": 2025,
+  "kind": "wrote (Table 1 'Total Wrote'; 764 014 full-time registered)",
+  "src": "https://www.education.gov.za/Portals/0/Documents/Reports/2025%20NSC%20Examination%20Report.pdf?ver=2026-01-12-191404-240"
+ },
+ "license": {
+  "level": "△",
+  "text": "DBE 기출·메모 공개(문서에 'Copyright reserved'). 링크만",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Scale of achievement: 7 Outstanding 80–100, 6 Meritorious 70–79, 5 Substantial 60–69, 4 Adequate 50–59, 3 Moderate 40–49, 2 Elementary 30–39, 1 Not achieved 0–29. Seven subjects: 4 from Group A (two official languages, Mathematics or Mathematical Literacy, Life Orientation) + at least 3 from Group B."
+ },
+ "scale_table": [
+  [
+   80,
+   100,
+   7
+  ],
+  [
+   70,
+   79,
+   6
+  ],
+  [
+   60,
+   69,
+   5
+  ],
+  [
+   50,
+   59,
+   4
+  ],
+  [
+   40,
+   49,
+   3
+  ],
+  [
+   30,
+   39,
+   2
+  ],
+  [
+   0,
+   29,
+   1
+  ]
+ ],
+ "scale_table_src": "https://www.education.gov.za/Portals/0/Documents/Policies/PolicyProgPromReqNCS.pdf",
+ "aps_spec": {
+  "input": "7 subjects with % marks → achievement level 1–7 each",
+  "output": "APS = sum of levels",
+  "notes_local": "APS는 대학마다 규칙이 다름(LO 제외 여부·과목 수·가산점). DBE 공식 APS 규칙은 없음 — 대학 선택형으로 만들 것. 기본값: 7과목 레벨 합, LO 포함/제외 토글."
+ },
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "NSC November 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=VXTRiMrJd68%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=bj6VjblTPP4%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=d2S51uLO9AQ%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHZLZjg0qoY%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=lBjX_BhxfDo%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=4uUJDTNayWI%3d&tabid=5742&portalid=0&mid=14813",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=fjsgFDpa8wg%3d&tabid=5742&portalid=0&mid=14825",
+     "label_local": "Accounting P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oZyi7eQjyEo%3d&tabid=5742&portalid=0&mid=14825",
+     "label_local": "Accounting P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=3BYl4uHjIyA%3d&tabid=5742&portalid=0&mid=14825",
+     "label_local": "Accounting P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xBkE4RhcBtc%3d&tabid=5742&portalid=0&mid=14825",
+     "label_local": "Accounting P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=JM4biRg1OIk%3d&tabid=5742&portalid=0&mid=14845",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=lMX4KlIrUCs%3d&tabid=5742&portalid=0&mid=14845",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8t-92qfBEV0%3d&tabid=5742&portalid=0&mid=14845",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0Hh6qly8lfU%3d&tabid=5742&portalid=0&mid=14845",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oWZB83JVXE0%3d&tabid=5742&portalid=0&mid=14848",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=OpuzjBocaqw%3d&tabid=5742&portalid=0&mid=14848",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=hF7ax9AbzOw%3d&tabid=5742&portalid=0&mid=14848",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xvxkhSquue4%3d&tabid=5742&portalid=0&mid=14848",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=gGKToRa_6AU%3d&tabid=5742&portalid=0&mid=14843",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=qagqeuN2l5Y%3d&tabid=5742&portalid=0&mid=14843",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0hJcQpquhVo%3d&tabid=5742&portalid=0&mid=14843",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=n11DVZNreLA%3d&tabid=5742&portalid=0&mid=14843",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "English FAL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=bj6VjblTPP4%3d&tabid=5742&portalid=0&mid=14813",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English FAL P3",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=vHZLZjg0qoY%3d&tabid=5742&portalid=0&mid=14813",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English HL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=4uUJDTNayWI%3d&tabid=5742&portalid=0&mid=14813",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oZyi7eQjyEo%3d&tabid=5742&portalid=0&mid=14825",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xBkE4RhcBtc%3d&tabid=5742&portalid=0&mid=14825",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=lMX4KlIrUCs%3d&tabid=5742&portalid=0&mid=14845",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0Hh6qly8lfU%3d&tabid=5742&portalid=0&mid=14845",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=OpuzjBocaqw%3d&tabid=5742&portalid=0&mid=14848",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xvxkhSquue4%3d&tabid=5742&portalid=0&mid=14848",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=qagqeuN2l5Y%3d&tabid=5742&portalid=0&mid=14843",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=n11DVZNreLA%3d&tabid=5742&portalid=0&mid=14843",
+     "rubric_local": []
+    }
+   ],
+   "source_page": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2025NovemberExamPapers.aspx"
+  },
+  {
+   "year": 2024,
+   "label_local": "NSC November 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ZJZsyNpCu9Y%3d&tabid=5193&portalid=0&mid=13691",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=DLSKutp56QU%3d&tabid=5193&portalid=0&mid=13691",
+     "label_local": "English FAL P1 Memo"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/Portals/0/CD/2024%20November%20past%20papers/Physical%20Sciences%20P1%20Nov%202024%20Eng.pdf",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/Portals/0/CD/2024%20November%20past%20papers/Geography%20P2%20Nov%202024%20Eng.pdf",
+     "label_local": "Geography P2 (150 marks, 3 h)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/Portals/0/CD/2024%20November%20past%20papers/English%20FAL%20P3%20Nov%202024.pdf",
+     "label_local": "English FAL P3 (100 marks, 2½ h)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "English FAL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=DLSKutp56QU%3d&tabid=5193&portalid=0&mid=13691",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English FAL P3 (Writing)",
+     "questions": null,
+     "marks": 100,
+     "time_min": 150,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    },
+    {
+     "name_local": "Geography P2",
+     "questions": null,
+     "marks": 150,
+     "time_min": 180,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "NSC November 2023",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=rzKvzSdEjAU%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=AYG7HqfFU9g%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ehLuStOw2jA%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=tJuU-3HKU7k%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=TbjDznPFtSA%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=KWZLnDejQBg%3d&tabid=4682&portalid=0&mid=12648",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=I3ZOntNTjjo%3d&tabid=4682&portalid=0&mid=12660",
+     "label_local": "Accounting P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Wd8NzJViSj0%3d&tabid=4682&portalid=0&mid=12660",
+     "label_local": "Accounting P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=89AYULMK6WY%3d&tabid=4682&portalid=0&mid=12660",
+     "label_local": "Accounting P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=M6qQtM-sSAs%3d&tabid=4682&portalid=0&mid=12660",
+     "label_local": "Accounting P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=M_7mZq2zE5o%3d&tabid=4682&portalid=0&mid=12681",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ViEtlf4659c%3d&tabid=4682&portalid=0&mid=12681",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Zoios-rCurI%3d&tabid=4682&portalid=0&mid=12681",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0RJSBcYBmhA%3d&tabid=4682&portalid=0&mid=12681",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oTJzzXEU6Ng%3d&tabid=4682&portalid=0&mid=12685",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=6g6X4xphO7I%3d&tabid=4682&portalid=0&mid=12685",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Gs2cDJBpRR0%3d&tabid=4682&portalid=0&mid=12685",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1JdWi95UKbY%3d&tabid=4682&portalid=0&mid=12685",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=5Xc2L4uffmA%3d&tabid=4682&portalid=0&mid=12679",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=FOVa0T-5xWI%3d&tabid=4682&portalid=0&mid=12679",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=4yWO4CegNNE%3d&tabid=4682&portalid=0&mid=12679",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=qAWg2Im__MQ%3d&tabid=4682&portalid=0&mid=12679",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "English FAL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=AYG7HqfFU9g%3d&tabid=4682&portalid=0&mid=12648",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English FAL P3",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=tJuU-3HKU7k%3d&tabid=4682&portalid=0&mid=12648",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English HL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=KWZLnDejQBg%3d&tabid=4682&portalid=0&mid=12648",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Wd8NzJViSj0%3d&tabid=4682&portalid=0&mid=12660",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=M6qQtM-sSAs%3d&tabid=4682&portalid=0&mid=12660",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ViEtlf4659c%3d&tabid=4682&portalid=0&mid=12681",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0RJSBcYBmhA%3d&tabid=4682&portalid=0&mid=12681",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=6g6X4xphO7I%3d&tabid=4682&portalid=0&mid=12685",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1JdWi95UKbY%3d&tabid=4682&portalid=0&mid=12685",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=FOVa0T-5xWI%3d&tabid=4682&portalid=0&mid=12679",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=qAWg2Im__MQ%3d&tabid=4682&portalid=0&mid=12679",
+     "rubric_local": []
+    }
+   ],
+   "source_page": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate%28NSC%29Examinations/2023NSCNovemberpastpapers.aspx"
+  },
+  {
+   "year": 2022,
+   "label_local": "NSC November 2022",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=TmBjjP7joNg%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ccaoiCIq45c%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=6u3vvGSi-40%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0ZliKzsBgO4%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ns8HTEUGA1I%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=S9hBApRWNOY%3d&tabid=3294&portalid=0&mid=10953",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=l3HgEye_Xg8%3d&tabid=3294&portalid=0&mid=10965",
+     "label_local": "Accounting P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=QETFpjNQdhk%3d&tabid=3294&portalid=0&mid=10965",
+     "label_local": "Accounting P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=rEzVzZbaHTs%3d&tabid=3294&portalid=0&mid=10965",
+     "label_local": "Accounting P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=UBKD-yD_fPQ%3d&tabid=3294&portalid=0&mid=10965",
+     "label_local": "Accounting P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Juy5nA5N3fM%3d&tabid=3294&portalid=0&mid=10986",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=gytAGGPYSc8%3d&tabid=3294&portalid=0&mid=10986",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=DqfP-i10rEE%3d&tabid=3294&portalid=0&mid=10986",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=var8F7VpOmU%3d&tabid=3294&portalid=0&mid=10986",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=5l5vQTQBaU4%3d&tabid=3294&portalid=0&mid=10990",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1GNWZdT8oLQ%3d&tabid=3294&portalid=0&mid=10990",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=_7CRVUkWGMA%3d&tabid=3294&portalid=0&mid=10990",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=DFAi1wMTvCg%3d&tabid=3294&portalid=0&mid=10990",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Fg44KuXQ8Es%3d&tabid=3294&portalid=0&mid=10984",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=uKa3J7piCac%3d&tabid=3294&portalid=0&mid=10984",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=FPGyIKhYDUw%3d&tabid=3294&portalid=0&mid=10984",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=nh7PJ8c7s8g%3d&tabid=3294&portalid=0&mid=10984",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "source_page": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2022NovemberExams.aspx",
+   "files_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked": null
+  },
+  {
+   "year": 2021,
+   "label_local": "NSC November 2021",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xYYCutEfS_o%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=_DJ1qtmeEaQ%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=HgE2qwbdjTs%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=d8izGJ_Ksww%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8M2OZLlkMA4%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xH4Yn6w0qeA%3d&tabid=2922&portalid=0&mid=10168",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=IMBGaSdEu0w%3d&tabid=2922&portalid=0&mid=10113",
+     "label_local": "Accounting P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=jlfzfpLx8uM%3d&tabid=2922&portalid=0&mid=10113",
+     "label_local": "Accounting P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8L2N3S3KQtE%3d&tabid=2922&portalid=0&mid=10113",
+     "label_local": "Accounting P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=sytwGt0dHoc%3d&tabid=2922&portalid=0&mid=10113",
+     "label_local": "Accounting P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=sGgq9FNv0lQ%3d&tabid=2922&portalid=0&mid=10135",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=LJo4MZ4DRZM%3d&tabid=2922&portalid=0&mid=10135",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=jgMJbW3Aa0o%3d&tabid=2922&portalid=0&mid=10135",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7hK0H8bqPM%3d&tabid=2922&portalid=0&mid=10135",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=unBWzCuezsM%3d&tabid=2922&portalid=0&mid=10138",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=VCtYr0giXYw%3d&tabid=2922&portalid=0&mid=10138",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oI4BAzXUMNA%3d&tabid=2922&portalid=0&mid=10138",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=gmvfHOKfxws%3d&tabid=2922&portalid=0&mid=10138",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=vlfOOXXMFX0%3d&tabid=2922&portalid=0&mid=10133",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=cVnYaId3EAQ%3d&tabid=2922&portalid=0&mid=10133",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=01TyV_uHA90%3d&tabid=2922&portalid=0&mid=10133",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=zAgZ5j1q78k%3d&tabid=2922&portalid=0&mid=10133",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "English FAL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=_DJ1qtmeEaQ%3d&tabid=2922&portalid=0&mid=10168",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English FAL P3",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=d8izGJ_Ksww%3d&tabid=2922&portalid=0&mid=10168",
+     "rubric_local": []
+    },
+    {
+     "name_local": "English HL P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xH4Yn6w0qeA%3d&tabid=2922&portalid=0&mid=10168",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=jlfzfpLx8uM%3d&tabid=2922&portalid=0&mid=10113",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Accounting P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=sytwGt0dHoc%3d&tabid=2922&portalid=0&mid=10113",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=LJo4MZ4DRZM%3d&tabid=2922&portalid=0&mid=10135",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Mathematics P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=s7hK0H8bqPM%3d&tabid=2922&portalid=0&mid=10135",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=VCtYr0giXYw%3d&tabid=2922&portalid=0&mid=10138",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Physical Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=gmvfHOKfxws%3d&tabid=2922&portalid=0&mid=10138",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P1",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=cVnYaId3EAQ%3d&tabid=2922&portalid=0&mid=10133",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Life Sciences P2",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.education.gov.za/LinkClick.aspx?fileticket=zAgZ5j1q78k%3d&tabid=2922&portalid=0&mid=10133",
+     "rubric_local": []
+    }
+   ],
+   "source_page": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2021NSCExamPapers.aspx"
+  },
+  {
+   "year": 2020,
+   "label_local": "NSC November 2020",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=adjYmnZ_mFo%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=s-o6tHuP6bg%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=rTt9SRIIHu4%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=sSbkv8MtON8%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=jCUN-fVNK9Q%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Mf2qsG9LAhE%3d&tabid=2702&portalid=0&mid=10166",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=LwMXVemcXI8%3d&tabid=2702&portalid=0&mid=9612",
+     "label_local": "Accounting P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=-tdVxnDhfXY%3d&tabid=2702&portalid=0&mid=9612",
+     "label_local": "Accounting P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=hJgFl0DQaQs%3d&tabid=2702&portalid=0&mid=9612",
+     "label_local": "Accounting P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=d4FYbddi3U8%3d&tabid=2702&portalid=0&mid=9612",
+     "label_local": "Accounting P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=FU-0n3tYUzs%3d&tabid=2702&portalid=0&mid=9632",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=P7kQcnNxRHY%3d&tabid=2702&portalid=0&mid=9632",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=f-OMZa2HZ5U%3d&tabid=2702&portalid=0&mid=9632",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=R9cpC35sw60%3d&tabid=2702&portalid=0&mid=9632",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=65cL9MczvtQ%3d&tabid=2702&portalid=0&mid=9635",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1MOdP9_gqm4%3d&tabid=2702&portalid=0&mid=9635",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=xUQ6Zo6wIpI%3d&tabid=2702&portalid=0&mid=9635",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=l5Q6JxAbkZ0%3d&tabid=2702&portalid=0&mid=9635",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=LtJTVvld-OI%3d&tabid=2702&portalid=0&mid=9630",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=NNep-axt6xI%3d&tabid=2702&portalid=0&mid=9630",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=mxFP5xM-Il4%3d&tabid=2702&portalid=0&mid=9630",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=-5h73K2CQQQ%3d&tabid=2702&portalid=0&mid=9630",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "source_page": "https://www.education.gov.za/Curriculum/NationalSeniorCertificate(NSC)Examinations/2020NSCExamPapers.aspx",
+   "files_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked": null
+  },
+  {
+   "year": 2019,
+   "label_local": "NSC November 2019",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=wxAMxcpzSd8%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=x_4E-OVoZuU%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=cMd7hp6pzjo%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=7sf7O6eXcVs%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=d82o9KhgEj0%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=JXcBJRQL4xE%3d&tabid=2556&portalid=0&mid=9034",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=jcPysFG8omo%3d&tabid=2556&portalid=0&mid=9020",
+     "label_local": "Accounting"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=6P3X5l7turU%3d&tabid=2556&portalid=0&mid=9020",
+     "label_local": "Accounting memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=s6HzylxEHVo%3d&tabid=2556&portalid=0&mid=8994",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=DtEIXt8fp_E%3d&tabid=2556&portalid=0&mid=8994",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Tno439ZyBcU%3d&tabid=2556&portalid=0&mid=8994",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=n-F98_w5Zig%3d&tabid=2556&portalid=0&mid=8994",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=81kc5rUaNFk%3d&tabid=2556&portalid=0&mid=8990",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=LLMMn13si1c%3d&tabid=2556&portalid=0&mid=8990",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=Xcl5pu2aqPQ%3d&tabid=2556&portalid=0&mid=8990",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=mU3ifOrbHG8%3d&tabid=2556&portalid=0&mid=8990",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=gvxe4rafz4Q%3d&tabid=2556&portalid=0&mid=8995",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=sxFUBNqTKPo%3d&tabid=2556&portalid=0&mid=8995",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=6hblVPtpeps%3d&tabid=2556&portalid=0&mid=8995",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ANJaiseZLCs%3d&tabid=2556&portalid=0&mid=8995",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "source_page": "https://www.education.gov.za/2019NovExams.aspx",
+   "files_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked": null
+  },
+  {
+   "year": 2018,
+   "label_local": "NSC November 2018",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=0KdCKEwbChk%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=AmJVC-ubFU4%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=uBuYKcio1_0%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=F6R40S1Hf0w%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ioeyolKpLF8%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=epj6BjZhCro%3d&tabid=2268&portalid=0&mid=8373",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=AKE8GhmgnSI%3d&tabid=2268&portalid=0&mid=8595",
+     "label_local": "Accounting"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=aHyl-aNrn1g%3d&tabid=2268&portalid=0&mid=8595",
+     "label_local": "Accounting memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=ABGQ68K1-V0%3d&tabid=2268&portalid=0&mid=8402",
+     "label_local": "Mathematics P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=JGqaMbWx7XA%3d&tabid=2268&portalid=0&mid=8402",
+     "label_local": "Mathematics P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=QE2-jAQgyWo%3d&tabid=2268&portalid=0&mid=8402",
+     "label_local": "Mathematics P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oaZUa6tkOeI%3d&tabid=2268&portalid=0&mid=8402",
+     "label_local": "Mathematics P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=XrafsttgVzU%3d&tabid=2268&portalid=0&mid=8405",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=R9TOAKfwYQ4%3d&tabid=2268&portalid=0&mid=8405",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8saVtMjM6Qc%3d&tabid=2268&portalid=0&mid=8405",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=KHDS8lZFxBE%3d&tabid=2268&portalid=0&mid=8405",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=GnPDgGttncs%3d&tabid=2268&portalid=0&mid=8400",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=MWBUUmcBZTY%3d&tabid=2268&portalid=0&mid=8400",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=2nc1SRIXoKg%3d&tabid=2268&portalid=0&mid=8400",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=znu0KvsYer0%3d&tabid=2268&portalid=0&mid=8400",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    }
+   ],
+   "key": null,
+   "source_page": "https://www.education.gov.za/2018NSCNovemberpastpapers.aspx",
+   "files_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked": null
+  },
+  {
+   "year": 2017,
+   "label_local": "NSC November 2017",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=JvDbHfqrC3k%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English HL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=grgN5feCgcg%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English HL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=oi9Z0jXTyKE%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English FAL P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=rf_b8IHs-7Q%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English FAL P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=NrYEDudGoTY%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English FAL P3"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=7pcUwdGTbo4%3d&tabid=1856&portalid=0&mid=7320",
+     "label_local": "English FAL P3 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=MSD6ZnsHRrA%3d&tabid=1856&portalid=0&mid=8594",
+     "label_local": "Accounting"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=goM2WuoDjHg%3d&tabid=1856&portalid=0&mid=8594",
+     "label_local": "Accounting memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=GDvpKcfxROs%3d&tabid=1856&portalid=0&mid=7354",
+     "label_local": "Physical Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=p6K60d3wKiw%3d&tabid=1856&portalid=0&mid=7354",
+     "label_local": "Physical Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1nipP1OS9OM%3d&tabid=1856&portalid=0&mid=7354",
+     "label_local": "Physical Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=x5ZcS4Wz-bo%3d&tabid=1856&portalid=0&mid=7354",
+     "label_local": "Physical Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=8k-5PA55NLU%3d&tabid=1856&portalid=0&mid=7349",
+     "label_local": "Life Sciences P1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=XTxBoieK9uQ%3d&tabid=1856&portalid=0&mid=7349",
+     "label_local": "Life Sciences P1 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=UvOOFSIBWJ0%3d&tabid=1856&portalid=0&mid=7349",
+     "label_local": "Life Sciences P2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/LinkClick.aspx?fileticket=1T3ueXLugQw%3d&tabid=1856&portalid=0&mid=7349",
+     "label_local": "Life Sciences P2 memo / marking guideline"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.education.gov.za/Portals/0/CD/Computer/2017%20November%20past%20papers/Non%20Languages/Physical%20Sciences%20P1%20Nov%202017%20Eng.pdf?ver=2017-11-03-143102-000",
+     "label_local": "Physical Sciences P1 (같은 문서의 직접 PDF 주소, 검색 결과)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.education.gov.za/Portals/0/CD/Computer/2017%20November%20past%20papers/Non%20Languages%20Memos/Life%20Sciences%20P1%20Nov%202017%20Memo%20Eng.pdf?ver=2018-03-06-120752-000",
+     "label_local": "Life Sciences P1 memo (직접 PDF 주소, 검색 결과)"
+    }
+   ],
+   "key": null,
+   "source_page": "https://www.education.gov.za/Home/2017NSCNovemberpastpapers.aspx",
+   "files_checked": "2026-12-23",
+   "note_local": "수학(Mathematics) 시험지·메모 주소는 페이지 본문이 잘려 못 얻음(2부 답안지 주소만 보임).",
+   "key_checked": null
+  }
+ ],
+ "todo_local": "key=null(서술형 위주). 과목별 공식 메모(memorandum/marking guideline)는 2024 November 페이지에 과목·Paper별로 있음 — 여기엔 English FAL P1 메모만 주소 확인, 나머지 메모 주소는 그 페이지에서 뽑아야 함(페이지 뒤쪽 Mathematics 등은 잘려서 못 봄). Geography P2·English FAL P3의 배점·시간은 검색 결과 PDF 제목(MARKS/TIME) 기준. rubric_local은 메모를 열어보지 못해 비움. 2015-2025 다른 회차, NSC 합격 기준(학사/디플로마/고등자격 패스) 공식 문서 미확인. / [_add] 2026-12-23 추가분. 시험지·메모 주소는 DBE 공식 연도별 페이지(source_page)에서 링크 문구와 함께 오늘 확인(영어판; 수학·물리과학 메모는 영어·아프리칸스 겸용). PDF 본문은 허용목록 제한으로 열지 못해 배점·시간·채점기준 항목(rubric_local)·물리과학 1번 객관식 정답은 비움. Accounting은 페이지에 'Memo 1/Memo 2'로만 표시돼 Paper 번호와 짝지은 것은 순서 기준. 2017·2018·2019·2020·2022 November 페이지는 공식 목록(NSCPastExaminationpapers.aspx)에 링크가 있으나 리다이렉트 주소라 이 세션에서 열기 거부됨. / [_add2] 2차 추가분. DBE 공식 연도별 목록 페이지를 이번에는 다른 주소 형태(검색 결과에 나온 /Home/…, /2019NovExams.aspx, /2018NSCNovemberpastpapers.aspx 등)로 찾아 열어서 링크 문구와 주소를 확인. 1차와 같이 PDF 본문은 열지 않아 배점·채점 항목·물리과학 객관식 정답은 비움. 2017·2018·2019는 회계가 1개 시험(Paper 1)으로만 표시. 수학·물리과학 메모는 영어·아프리칸스 겸용판.",
+ "slug": "nsc",
+ "checked": "2026-12-23"
+}
