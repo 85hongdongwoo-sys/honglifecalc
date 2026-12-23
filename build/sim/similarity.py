@@ -11,7 +11,7 @@ SITE, OUT = sys.argv[1], sys.argv[2]
 BASE = os.environ.get('SIM_BASE', 'https://honglifecalc.com')
 SKIP_TAGS = {'script', 'style', 'noscript', 'svg', 'nav', 'header', 'footer', 'template', 'button', 'select', 'option'}
 VOID = {'img','br','input','meta','link','hr','source','col','area','base','wbr','embed','track','path','rect','circle','line','polygon','polyline','ellipse','use','stop','g','text','tspan','title','desc','defs','filter','marker','feturbulence','fecolormatrix','feflood','fecomposite','femerge','femergenode'}
-SKIPCLASS = re.compile(r'(hl-dlink|\bnote\b|catbar|\brel\b|xnav|crumb|breadcrumb|sitemap|related)')  # 반복되는 네비·안내 블록은 내용 아님
+SKIPCLASS = re.compile(r'(hl-dlink|\bnote\b|catbar|\brel\b|xnav|crumb|breadcrumb|sitemap|related|\brd-(?:hd|sb|drawer|after|side|chips|acts|meta|pop|srow|list|kc|bc|note|li|tabs|share|inst|steps3|flow|morep|cin)\b)')  # 새 디자인 공통 틀(머리글·사이드바·사용법·설치·비슷한 계산기·공유)도 내용 아님 (2026-12-24)  # 반복되는 네비·안내 블록은 내용 아님
 
 
 class Txt(HTMLParser):
@@ -52,6 +52,8 @@ def page_text(path):
 
 # 1) sitemap 페이지
 locs = []
+HELD = set()  # 지금 보류 중인 쪽: 풀어 줄 때는 자기 글이 충분해야 함 (2026-12-24)
+HELD_MIN = 150
 for sm in ['sitemap.xml'] + [f for f in os.listdir(SITE) if f.startswith('sitemap') and f.endswith('.xml') and f != 'sitemap.xml']:
     fp = os.path.join(SITE, sm)
     if os.path.isfile(fp):
@@ -68,6 +70,7 @@ for d, _, fs in os.walk(SITE):
                 if 'name="hl-sim-hold"' in fh.read(6000):
                     rel = '/' + os.path.relpath(fp, SITE).replace(os.sep, '/')
                     locs.append(BASE + (rel[:-10] if rel.endswith('/index.html') else rel))
+                    HELD.add(rel[:-10] if rel.endswith('/index.html') else rel)
 locs = [u for u in dict.fromkeys(locs) if u.startswith(BASE) and not u.endswith('.xml')]
 pages = []
 for u in locs:
@@ -151,7 +154,7 @@ def _loc(u):
 kept_sig = np.empty((N, K), dtype=np.uint64); kept_loc = np.empty(N, dtype=np.int32); nk = 0
 keep, drop = [], []
 for i in order:
-    if empty[i] or info[i]['own'] < 30:
+    if empty[i] or info[i]['own'] < 30 or (info[i]['u'] in HELD and info[i]['own'] < HELD_MIN):
         drop.append(info[i]['u']); continue
     li = _loc(info[i]['u'])
     if nk:
