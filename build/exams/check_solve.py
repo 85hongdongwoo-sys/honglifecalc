@@ -86,15 +86,34 @@ def is_multi(k, opts=''):
 
 
 def sn(n):
-    return re.sub(r'\s+e suas Tecnologias$', '', str(n or '').split(',')[0])
+    n = str(n or '').split(',')[0]
+    if n.count('(') > n.count(')'):  # 'Physics (A 1-35, B 36-50)' → 'Physics' (화면 코드·생성기 short_sec 과 같음)
+        n = n.split(' (')[0]
+    return re.sub(r'\s+e suas Tecnologias$', '', n)
 
 
-def expect(keyof, qs, secs, marks):
+def skipped(secs, marks):
+    """영역 "attempt": {from,to,n} — NTA 규칙: 그 구간에서 먼저 답한 n개만 채점. 덜 답했으면 앞의 안 푼 문항을 빈칸으로 채우고 나머지는 채점 제외"""
+    sk = set()
+    for s_ in secs:
+        a = s_.get('attempt')
+        if not a:
+            continue
+        rng = range(a['from'], a['to'] + 1)
+        ans = [q for q in rng if marks.get(q)]
+        un = [q for q in rng if not marks.get(q)]
+        keep = set(ans[:a['n']] + un[:max(0, a['n'] - len(ans))])
+        sk |= {q for q in rng if q not in keep}
+    return sk
+
+
+def expect(keyof, qs, secs, marks, pts=None):
     ok = no = bl = 0
     wrong, by, st = [], {}, {}
+    sk = skipped(secs, marks)
     for q in qs:
         k = keyof(q)
-        j = judge(k, marks.get(q, ''))
+        j = 'x' if q in sk else judge(k, marks.get(q, ''))
         st[q] = j
         sec = next(s for s in secs if s['from'] <= q <= s['to'])
         nm = sn(sec.get('name_local'))
@@ -111,7 +130,10 @@ def expect(keyof, qs, secs, marks):
         else:
             bl += 1
             wrong.append(q)
-    return {'ok': ok, 'no': no, 'bl': bl, 'wrong': wrong, 'by': by, 'st': st}
+    out = {'ok': ok, 'no': no, 'bl': bl, 'wrong': wrong, 'by': by, 'st': st}
+    if pts:  # 점수 = 맞음×정답점수 − 틀림×감점, 만점 = 채점 문항 수×정답점수
+        out['sc'], out['mx'] = ok * pts[0] - no * pts[1], (ok + no + bl) * pts[0]
+    return out
 
 
 def num_forms(v):
@@ -325,7 +347,8 @@ JS_READ = """() => { const res=document.querySelector('#rx-res'); if(!res||!res.
   const by=ps[0]?ps[0].textContent.replace(/^[^:]*:\\s*/,''):''; let wrong=[]; ps.forEach(p=>{ if(p.querySelector('a')) wrong=[...p.querySelectorAll('a')].map(a=>+a.textContent); });
   const rows={}; document.querySelectorAll('.q2').forEach(r=>{ const n=r.querySelector('input.qnum');
     rows[r.dataset.q]={c:['ok','no','x'].filter(c=>r.classList.contains(c)).join(''), key: n ? (n.title||'') : [...r.querySelectorAll('button.key')].map(b=>b.dataset.o).join('')}; });
-  return {ok:t[0],no:t[1],bl:t[2],by,wrong,tu:!!res.querySelector('.tu'),rows}; }"""
+  const sc=res.querySelector('.tiles .sc b'), mx=res.querySelector('.tiles .sc .mx');
+  return {ok:t[0],no:t[1],bl:t[2],sc:sc?+sc.textContent:null,mx:mx?mx.textContent:null,by,wrong,tu:!!res.querySelector('.tu'),rows,cnt:(document.querySelector('#rx-cnt')||{}).textContent}; }"""
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -431,6 +454,11 @@ def compare(tag, exp, got, keyof, qs, r, marks, errs, pr, data, timeup=False):
     for k in ('ok', 'no', 'bl'):
         if got[k] != exp[k]:
             errs.append('%s %s 화면 %s / 계산 %s' % (tag, {'ok': '맞음', 'no': '틀림', 'bl': '빈칸'}[k], got[k], exp[k]))
+    if data.get('pts'):
+        if got.get('sc') != exp['sc'] or not re.match(r'^/\s*%d$' % exp['mx'], (got.get('mx') or '').strip()):
+            errs.append('%s 점수 화면 %s %s / 계산 %s / %s' % (tag, got.get('sc'), got.get('mx'), exp['sc'], exp['mx']))
+    elif got.get('sc') is not None:
+        errs.append('%s 점수 칸이 없어야 하는데 보임' % tag)
     if got['by'].strip() != by_text(exp['by']).strip():
         errs.append('%s 영역별 화면 "%s" / 계산 "%s"' % (tag, got['by'], by_text(exp['by'])))
     if got['wrong'] != exp['wrong']:
@@ -480,12 +508,12 @@ def check_solve(B, solve, df, data, errs, stats):
                 O = lambda q: row_opts(pr, data, q)  # noqa: E731
                 # 만점
                 mk = {q: correct_marks(keyof(q), O(q), i) for i, q in enumerate(qs)}
-                exp = expect(keyof, qs, secs, mk)
+                exp = expect(keyof, qs, secs, mk, data.get('pts'))
                 r, got, vo = run_solve(B, solve, df, ri, si, pr, vn, mk)
                 if r['miss']:
                     errs.append('%s 찍을 수 없는 보기 %s' % (tag, r['miss'][:5]))
                 compare(tag + ' 만점', exp, got, keyof, qs, r, mk, errs, pr, data)
-                counted = sum(1 for q in qs if keyof(q) != '-')
+                counted = sum(1 for q in qs if keyof(q) != '-' and q not in skipped(secs, mk))  # 골라 푸는 구간(attempt)은 n개만
                 if got and got['ok'] != counted:
                     errs.append('%s 만점인데 %s/%d' % (tag, got['ok'], counted))
                 if VAR and vo != [v['name'] for v in VAR]:
@@ -493,13 +521,36 @@ def check_solve(B, solve, df, data, errs, stats):
                 stats['solve'] += 1
                 # 전부 오답
                 mk = {q: wrong_marks(keyof(q), O(q)) for q in qs}
-                exp = expect(keyof, qs, secs, mk)
+                exp = expect(keyof, qs, secs, mk, data.get('pts'))
                 r, got, _ = run_solve(B, solve, df, ri, si, pr, vn, mk)
                 compare(tag + ' 전부오답', exp, got, keyof, qs, r, mk, errs, pr, data)
-                nann = sum(1 for q in qs if keyof(q) == '*')
+                nann = sum(1 for q in qs if keyof(q) == '*' and q not in skipped(secs, mk))
                 if got and got['ok'] != nann:
                     errs.append('%s 전부 오답인데 맞음 %s (무효 %d개여야 함)' % (tag, got['ok'], nann))
                 stats['solve'] += 1
+                # 골라 푸는 구간(attempt n개): 구간마다 n+2개를 답함 — 앞 n개는 오답, 뒤 2개는 정답 → 먼저 답한 n개(오답)만 채점, 정답 2개는 제외여야 함.
+                # 또 n−3개만 답하면 → 3개는 빈칸, 나머지는 제외
+                for a in [s_['attempt'] for s_ in secs if s_.get('attempt')]:
+                    for kind_ in ('more', 'less'):
+                        rng = [q for q in range(a['from'], a['to'] + 1) if keyof(q) not in ('-', '*')]
+                        mk = {q: correct_marks(keyof(q), O(q), i) for i, q in enumerate(qs) if not a['from'] <= q <= a['to']}
+                        if kind_ == 'more':
+                            for i, q in enumerate(rng[:a['n'] + 2]):
+                                mk[q] = wrong_marks(keyof(q), O(q)) if i < a['n'] else correct_marks(keyof(q), O(q), i)
+                        else:
+                            for i, q in enumerate(rng[2:2 + a['n'] - 3]):
+                                mk[q] = correct_marks(keyof(q), O(q), i)
+                        mk = {q: v for q, v in mk.items() if v}
+                        exp = expect(keyof, qs, secs, mk, data.get('pts'))
+                        r, got, _ = run_solve(B, solve, df, ri, si, pr, vn, mk)
+                        t2 = '%s 골라풀기 %d–%d(%s)' % (tag, a['from'], a['to'], kind_)
+                        compare(t2, exp, got, keyof, qs, r, mk, errs, pr, data)
+                        inr = [q for q in range(a['from'], a['to'] + 1) if exp['st'][q] != 'x']
+                        if len(inr) != a['n']:
+                            errs.append('%s 채점 문항 %d개 ≠ %d' % (t2, len(inr), a['n']))
+                        if got and got.get('cnt') and not re.match(r'^\d+ / %d$' % (len(qs) - sum(x['to'] - x['from'] + 1 - x['n'] for x in [y['attempt'] for y in secs if y.get('attempt')])), got['cnt']):
+                            errs.append('%s 답한 수 표시 "%s"' % (t2, got['cnt']))
+                        stats['solve'] += 1
                 # 섞기
                 mk = {}
                 for q in qs:
@@ -512,7 +563,7 @@ def check_solve(B, solve, df, data, errs, stats):
                         mk[q] = ''
                     else:
                         mk[q] = '' if k == '-' else (str(rnd.randrange(10)) if k.startswith('num:') else rnd.choice(O(q)))
-                exp = expect(keyof, qs, secs, mk)
+                exp = expect(keyof, qs, secs, mk, data.get('pts'))
                 r, got, _ = run_solve(B, solve, df, ri, si, pr, vn, mk)
                 compare(tag + ' 섞기', exp, got, keyof, qs, r, mk, errs, pr, data)
                 stats['solve'] += 1
@@ -532,7 +583,7 @@ def check_solve(B, solve, df, data, errs, stats):
                 def kb(q):
                     return b2['key'][q - b2['from']] if b2['from'] <= q <= b2['to'] else pr['key'][q - q0]
                 mk = {q: correct_marks(ka(q), row_opts(pr, data, q), i) for i, q in enumerate(qs)}
-                exp = expect(kb, qs, secs, mk)
+                exp = expect(kb, qs, secs, mk, data.get('pts'))
                 r, got, _ = run_solve(B, solve, df, ri, si, pr, a['name'], mk, switch_to=b2['name'])
                 tag = '[%s · %s → %s]' % (pr['label'], a['name'], b2['name'])
                 compare(tag + ' 바꾸기', exp, got, kb, qs, r, mk, errs, pr, data)
@@ -602,7 +653,12 @@ def selftest(B, site, cc, xd, solve, essay):
                             'key': SELF_KEY, 'variants': [{'from': 1, 'to': 2, 'name': 'ingles', 'key': ['A', 'num:-0.2']}, {'from': 1, 'to': 2, 'name': 'espanhol', 'key': ['B', 'num:3']}],
                             'files': [], 'essay': [], 'item_opts': SELF_OPTS},
                            {'label': 'T2', 'date': None, 'min': None, 'options': 'ABCDE', 'sections': [{'name_local': 'S', 'from': 1, 'to': 3}],
-                            'key': ['E', 'num:2,25', 'A'], 'variants': [], 'files': [], 'essay': []}]}
+                            'key': ['E', 'num:2,25', 'A'], 'variants': [], 'files': [], 'essay': []},
+                           # 골라 풀기(NEET Section B 꼴): 영역마다 뒤 5문항 중 먼저 답한 3개만, 무효 문항이 그 구간에 있어도
+                           {'label': 'T3', 'date': None, 'min': 5, 'sections': [{'name_local': 'P (A 1-5, B 6-10)', 'from': 1, 'to': 10, 'attempt': {'from': 6, 'to': 10, 'n': 3}},
+                                                                                {'name_local': 'C (A 11-15, B 16-20)', 'from': 11, 'to': 20, 'attempt': {'from': 16, 'to': 20, 'n': 3}}],
+                            'key': list('ABCDABCDAB') + ['C', 'D', 'A', 'B', 'C', 'D', '*', 'A', 'B', 'C'], 'variants': [], 'files': [], 'essay': []}],
+                'pts': [4, 1]}
         json.dump(data, open(os.path.join(tmp, df.lstrip('/')), 'w'))
         B2 = B
         old, n0 = B.base, len(B.jserr)

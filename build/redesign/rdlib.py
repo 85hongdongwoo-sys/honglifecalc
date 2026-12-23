@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261223d'
+ASSET_V = '20261223e'
 
 
 def esc(s):
@@ -168,7 +168,7 @@ def index_pages(root, D, hub_html):
             if rel.startswith('/%s/%s/' % (cc, D.get('cat_dir', 'categoria'))):
                 continue
             url = rel[:-len('index.html')] if f == 'index.html' else rel
-            if url == '/%s/' % cc:
+            if url == '/%s/' % cc or url in D.get('exclude', ()):  # exclude = 다른 나라 계산기(예: /es/ 안의 멕시코 LFT 계산기)는 분야에 안 넣음 (es 2026-12-23)
                 continue
             h = open(fp, encoding='utf-8', errors='ignore').read()
             if '<body' not in h:

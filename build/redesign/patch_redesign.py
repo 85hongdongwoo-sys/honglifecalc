@@ -386,7 +386,14 @@ def run(cc):
         print('redesign: %s already applied' % cc)
         return
     tpl = hub_html[hub_html.find('<head>') + 6:hub_html.find('<meta charset')]
+    if D.get('tpl_from'):
+        # 인도: 나라 첫 화면이 검색 제외(noindex·광고 코드 빠짐)라 그 머리 부분을 새 페이지에 쓰면 새 페이지까지 검색 제외가 됨 →
+        # 데이터 파일 "tpl_from" 페이지(검색에 열린 계산기)의 분석·광고 머리를 쓰고, 검색 제외 표시는 뺀다 (in 2026-12-23)
+        th = open(os.path.join(root, D['tpl_from'].lstrip('/')), encoding='utf-8').read()
+        tpl = re.sub(r'<meta name="(?:robots|googlebot)"[^>]*>\s*', '', th[th.find('<head>') + 6:th.find('<meta charset')])
     footer = re.search(r'<footer>.*?</footer>', hub_html, re.S).group(0).replace('<a href="./">', '<a href="%s">' % D['home'])
+    # 나라 첫 화면(/cc/) 기준 '../en/'·'../in/' 링크는 분야·시험 쪽(/cc/categoria/…)에서 /cc/en/ 처럼 없는 주소가 됨 → 사이트 기준 주소로 (2026-12-23)
+    footer = footer.replace('href="../', 'href="/')
     pages = R.index_pages(root, D, hub_html)
     ctx = make_ctx(D, pages)
     # exams first (adds exam pages to the index)

@@ -63,3 +63,8 @@ round 안에 다음을 추가:
 ```
 - 객관식이 없는 시험도 파일을 만들고 key=null, format.scoring="essay_rubric".
 - 공식 채점 기준(mark scheme, marking instructions, critérios, rettevejledning 등) 주소를 꼭 넣기.
+
+## 골라 푸는 구간 (2026-12-23 추가)
+영역(sections[]) 안에 `"attempt": {"from": 36, "to": 50, "n": 10}` — 그 구간은 먼저 답한 n개만 채점(NTA NEET Section B 규칙:
+10개 넘게 답하면 앞에서 먼저 답한 10개만). 덜 답하면 앞의 안 푼 문항을 빈칸으로 세고 나머지는 채점 제외.
+시험 `format.correct_marks`(+ `wrong_penalty`)가 있으면 풀기 창에 점수(맞음×점수 − 틀림×감점 / 채점 문항×점수, NEET 720)도 나온다.

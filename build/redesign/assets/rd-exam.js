@@ -15,7 +15,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
   function jl(k, def) { try { return JSON.parse(ls(k)) || def; } catch (e) { return def; } }
-  function sn(n) { return String(n || '').split(',')[0].replace(/\s+e suas Tecnologias$/, ''); }
+  function sn(n) { n = String(n || '').split(',')[0]; if (n.split('(').length > n.split(')').length) n = n.split(' (')[0]; return n.replace(/\s+e suas Tecnologias$/, ''); } /* 'Physics (A 1-35, B 36-50)' → 'Physics' — 생성기 short_sec 과 같게 (in 2026-12-23) */
   function hms(s) { s = Math.max(0, Math.round(s)); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
   if (!/^\/[a-z]{2,3}\/[a-z-]+\/[a-z0-9-]+\/data\/[a-z0-9-]+\.json$/.test(F)) { root.innerHTML = '<p style="padding:20px">—</p>'; return; }
   fetch(F).then(function (r) { return r.json(); }).then(function (D) {
@@ -110,6 +110,17 @@
       if (m) { return a.length === +m[1] && a.split('').every(function (c) { return m[2].indexOf(c) >= 0; }) ? 'ok' : 'no'; }
       return a === k.split('').sort().join('') ? 'ok' : 'no';
     }
+    /* 영역 "attempt": {from,to,n} — 그 구간은 먼저 답한 n개만 채점(모자라면 앞의 안 푼 문항을 빈칸으로), 나머지는 채점 제외 'x' (NEET Section B, in 2026-12-23) */
+    function skipSet() {
+      var sk = {};
+      secs.forEach(function (s) {
+        var a = s.attempt, ans = [], un = [], q; if (!a) return;
+        for (q = a.from; q <= a.to; q++) (st.marks[q] ? ans : un).push(q);
+        var keep = ans.slice(0, a.n).concat(un.slice(0, Math.max(0, a.n - ans.length)));
+        for (q = a.from; q <= a.to; q++) if (keep.indexOf(q) < 0) sk[q] = 1;
+      });
+      return sk;
+    }
     function drawMarks() {
       $$('.q2', grid).forEach(function (r) {
         var q = +r.getAttribute('data-q'), v = st.marks[q] || '', dis = st.only && st.only.indexOf(q) < 0;
@@ -117,9 +128,10 @@
         $$('button', r).forEach(function (b) { b.classList.toggle('on', v.indexOf(b.getAttribute('data-o')) >= 0); b.disabled = !!dis || st.done; });
         $$('input.qnum', r).forEach(function (n) { if (d.activeElement !== n) n.value = v; n.disabled = !!dis || st.done; });
       });
-      var act = st.only || qs, n = act.filter(function (q) { return st.marks[q]; }).length;
-      $('#rx-cnt').textContent = n + ' / ' + act.length;
-      $('#rx-done').classList.toggle('on', !st.done && n === act.length);
+      var sk = skipSet(), act = st.only || qs, n = act.filter(function (q) { return st.marks[q] && !sk[q]; }).length, N = act.length;
+      if (!st.only) secs.forEach(function (s) { if (s.attempt) N -= s.attempt.to - s.attempt.from + 1 - s.attempt.n; });
+      $('#rx-cnt').textContent = n + ' / ' + N;
+      $('#rx-done').classList.toggle('on', !st.done && n === N);
     }
     grid.addEventListener('input', function (e) {
       var n = e.target.closest('input.qnum'); if (!n || st.done || paused) return;
@@ -156,9 +168,9 @@
     function grade(timeup) {
       if (st.done) return;
       st.done = true; clearInterval(tick); clock();
-      var act = st.only || qs, ok = 0, no = 0, bl = 0, wrong = [], by = {};
+      var act = st.only || qs, ok = 0, no = 0, bl = 0, wrong = [], by = {}, sk = skipSet();
       act.forEach(function (q) {
-        var j = judge(q), sec = secs.filter(function (s) { return q >= s.from && q <= s.to; })[0], nm = sn(sec.name_local);
+        var j = sk[q] ? 'x' : judge(q), sec = secs.filter(function (s) { return q >= s.from && q <= s.to; })[0], nm = sn(sec.name_local);
         by[nm] = by[nm] || [0, 0];
         if (j === 'x') return;
         by[nm][1]++;
@@ -166,7 +178,7 @@
       });
       $$('.q2', grid).forEach(function (r) {
         var q = +r.getAttribute('data-q'); if (act.indexOf(q) < 0) return;
-        var j = judge(q), k = keyOf(q) || '';
+        var j = sk[q] ? 'x' : judge(q), k = keyOf(q) || '';
         r.classList.add(j === 'ok' ? 'ok' : (j === 'x' ? 'x' : 'no'));
         $$('button', r).forEach(function (b) { if (k && !/^num:|of:|^[*-]$/.test(k) && k.replace(/\|/g, '').indexOf(b.getAttribute('data-o')) >= 0) b.classList.add('key'); }); /* 보기 글자가 ア·1 등이어도 정답 표시 (jp) */
         if (/^num:/.test(k)) { var ni = r.querySelector('input.qnum'); if (ni) ni.title = k.slice(4); if (j !== 'ok') r.setAttribute('data-key', k.slice(4)); }
@@ -175,10 +187,12 @@
       var yt = function (q) { return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(C.r_video_q.replace('{exam}', D.exam).replace('{year}', D.year).replace('{q}', q)); };
       var res = $('#rx-res');
       res.innerHTML = (timeup ? '<p class="tu">' + esc(C.r_timeup) + '</p>' : '') + '<h3>' + esc(C.r_res_h) + '</h3>' +
-        '<div class="tiles"><div><small>' + esc(C.r_ok) + '</small><b>' + ok + '</b></div><div><small>' + esc(C.r_wrong) + '</small><b>' + no + '</b></div><div><small>' + esc(C.r_blank) + '</small><b>' + bl + '</b></div></div>' +
+        '<div class="tiles"><div><small>' + esc(C.r_ok) + '</small><b>' + ok + '</b></div><div><small>' + esc(C.r_wrong) + '</small><b>' + no + '</b></div><div><small>' + esc(C.r_blank) + '</small><b>' + bl + '</b></div>' +
+        (D.pts ? '<div class="sc"><small>' + esc(C.r_score || '') + '</small><b>' + (ok * D.pts[0] - no * D.pts[1]) + '</b><small class="mx">/ ' + (ok + no + bl) * D.pts[0] + '</small></div>' : '') + '</div>' + /* 점수 +맞음 −틀림 / 만점 = 채점 문항 × 맞음 점수 (NEET 720) */
         '<p class="wr"><b>' + esc(C.r_by_area) + ':</b> ' + Object.keys(by).map(function (k) { return esc(k) + ' ' + by[k][0] + '/' + by[k][1]; }).join(' · ') + '</p>' +
         (wrong.length ? '<p class="wr"><b>' + esc(C.r_wrong_list) + ':</b> ' + wrong.map(function (q) { return '<a href="' + yt(q) + '" target="_blank" rel="noopener">' + q + '</a>'; }).join(', ') + '</p>' : '') +
         '<p class="wr sm">' + esc(C.r_annulled_note) + ' · ' + hms(st.used) + '</p>' +
+        (C.r_attempt_note && secs.some(function (s) { return s.attempt; }) ? '<p class="wr sm">' + esc(C.r_attempt_note.replace('{n}', secs.filter(function (s) { return s.attempt; })[0].attempt.n)) + '</p>' : '') +
         '<div class="acts">' + (wrong.length ? '<a href="#" id="rx-redo">' + esc(C.r_redo) + '</a>' : '') + '<a href="#" id="rx-again">' + esc(C.r_again) + '</a>' +
         (wrong.length ? '<a class="yt" href="' + yt(wrong[0]) + '" target="_blank" rel="noopener">' + esc(C.r_video) + '</a>' : '') +
         (C.sisu ? '<a href="' + esc(C.sisu) + '">' + esc(C.r_sisu) + '</a>' : '') + '</div>';

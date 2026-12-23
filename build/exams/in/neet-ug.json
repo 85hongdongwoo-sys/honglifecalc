@@ -23,7 +23,7 @@
   "wrong_penalty": 1,
   "correct_marks": 4,
   "scoring": "net",
-  "notes_local": "+4 correct, −1 incorrect, 0 unanswered (Information Bulletin 2026 §4.3). Dropped / no correct option: +4 to all candidates (= annulled). More than one correct option: +4 only to those who marked any correct option (multi_correct). 2025-2026: 180 questions/720 marks. 2023-2024: 200 questions, Section B in each subject — attempt any 10 of 15 (180 counted)."
+  "notes_local": "+4 correct, −1 incorrect, 0 unanswered (Information Bulletin 2026 §4.3). Dropped / no correct option: +4 to all candidates (= annulled). More than one correct option: +4 only to those who marked any correct option (multi_correct). 2025-2026: 180 questions/720 marks. 2023-2024: 200 questions, Section B in each subject — attempt any 10 of 15 (180 counted). If more than 10 Section B questions are answered, only the first 10 answered are evaluated."
  },
  "format_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602081576322299.pdf",
  "scale_table_src": null,
@@ -1776,22 +1776,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -2018,22 +2038,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -2263,22 +2303,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -2505,22 +2565,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -2747,22 +2827,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -2989,22 +3089,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -3233,22 +3353,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -3479,22 +3619,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -3727,22 +3887,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -3975,22 +4155,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -4224,22 +4424,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -4468,22 +4688,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -4714,22 +4954,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -4958,22 +5218,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -5206,22 +5486,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -5452,22 +5752,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -5696,22 +6016,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -5940,22 +6280,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -6184,22 +6544,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [
@@ -6428,22 +6808,42 @@
     {
      "name_local": "Physics (A 1-35, B 36-50)",
      "from": 1,
-     "to": 50
+     "to": 50,
+     "attempt": {
+      "from": 36,
+      "to": 50,
+      "n": 10
+     }
     },
     {
      "name_local": "Chemistry (A 51-85, B 86-100)",
      "from": 51,
-     "to": 100
+     "to": 100,
+     "attempt": {
+      "from": 86,
+      "to": 100,
+      "n": 10
+     }
     },
     {
      "name_local": "Botany (A 101-135, B 136-150)",
      "from": 101,
-     "to": 150
+     "to": 150,
+     "attempt": {
+      "from": 136,
+      "to": 150,
+      "n": 10
+     }
     },
     {
      "name_local": "Zoology (A 151-185, B 186-200)",
      "from": 151,
-     "to": 200
+     "to": 200,
+     "attempt": {
+      "from": 186,
+      "to": 200,
+      "n": 10
+     }
     }
    ],
    "files": [

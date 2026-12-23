@@ -1,0 +1,1451 @@
+{
+ "_note": "México (/mx/) — datos del nuevo diseño. Generado con build/redesign/data/_make_mx.py (2026-12-23).",
+ "cc": "mx",
+ "lang": "es-MX",
+ "country": "México",
+ "flag": "🇲🇽",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "es-MX",
+ "thousands_sep": ",",
+ "cat_dir": "categoria",
+ "exam_dir": "examenes",
+ "notices_slug": "avisos.html",
+ "faq_slug": "preguntas-frecuentes.html",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "rules": [
+  [
+   "/mx/sueldo/",
+   "gw"
+  ],
+  [
+   "/mx/aguinaldo/",
+   "gw"
+  ],
+  [
+   "/mx/finiquito/",
+   "gw"
+  ],
+  [
+   "/mx/horas-extra/",
+   "gw"
+  ],
+  [
+   "/mx/declaracion-anual/",
+   "tax"
+  ],
+  [
+   "/mx/iva/",
+   "tax"
+  ],
+  [
+   "/mx/benefits/",
+   "benefits"
+  ],
+  [
+   "/mx/cetes/",
+   "save"
+  ],
+  [
+   "/mx/resico/",
+   "biz"
+  ],
+  [
+   "/mx/examenes/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/mx/salario-minimo-2027.html": "gw",
+  "/mx/calculadora-incapacidad-enfermedad-imss.html": "benefits",
+  "/mx/calculadora-fondo-de-emergencia.html": "save",
+  "/mx/calculadora-meta-de-ahorro.html": "save",
+  "/mx/calculadora-interes-compuesto.html": "save",
+  "/mx/calculadora-inflacion.html": "money",
+  "/mx/calculadora-pago-de-deudas.html": "money",
+  "/mx/calculadora-presupuesto-50-30-20.html": "money",
+  "/mx/calculadora-tabla-amortizacion.html": "money",
+  "/mx/calculadora-gasto-gasolina.html": "car",
+  "/mx/calculadora-descuentos.html": "tools",
+  "/mx/calculadora-consumo-electrico.html": "tools",
+  "/mx/calculadora-aciertos-examen-admision.html": "exam",
+  "/mx/calculadora-dosis-mounjaro.html": "health",
+  "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html": "tax"
+ },
+ "example_prefixes": [
+  "/mx/sueldo/sueldo-neto-",
+  "/mx/aguinaldo/",
+  "/mx/finiquito/",
+  "/mx/horas-extra/",
+  "/mx/iva/",
+  "/mx/cetes/",
+  "/mx/resico/",
+  "/mx/declaracion-anual/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultado informativo. No sustituye la valoración de un médico o profesional de la salud.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits"
+ ],
+ "legal_note": "Montos estimados; no constituyen asesoría legal ni fiscal. Confírmalos con la dependencia correspondiente.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fin de año · aguinaldo y vacaciones",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/mx/aguinaldo/",
+    "/mx/aguinaldo/isr-aguinaldo-2026.html",
+    "/mx/salario-minimo-2027.html",
+    "/mx/aguinaldo/vacaciones-y-prima-vacacional-2026.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Declaración anual e impuestos",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/mx/declaracion-anual-isr.html",
+    "/mx/calculadora-isr.html",
+    "/mx/declaracion-anual/deducciones-personales-2026-topes.html",
+    "/mx/calculadora-resico.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "PTU y admisión a la universidad",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/mx/calculadora-ptu.html",
+    "/mx/calculadora-pase-reglamentado-unam.html",
+    "/mx/calculadora-puntaje-udg.html",
+    "/mx/calculadora-cetes.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "¿Cuántos aciertos necesitas en tu examen de admisión?",
+  "text": "Convierte tus aciertos en calificación y calcula cuántos te faltan para llegar a tu meta.",
+  "href": "/mx/calculadora-aciertos-examen-admision.html",
+  "sec": "Destacado de la semana",
+  "sd": "Una calculadora que vale la pena conocer",
+  "omr_title": "Hoja de respuestas"
+ },
+ "topics": [
+  {
+   "name": "Fin de año",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/mx/aguinaldo/",
+    "/mx/aguinaldo/vacaciones-y-prima-vacacional-2026.html",
+    "/mx/salario-minimo-2027.html",
+    "/mx/aguinaldo/isr-aguinaldo-2026.html"
+   ]
+  },
+  {
+   "name": "Comprar casa",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/mx/credito-hipotecario.html",
+    "/mx/calculadora-tabla-amortizacion.html",
+    "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html"
+   ]
+  },
+  {
+   "name": "Ahorrar e invertir",
+   "icon": "ic-save.svg",
+   "items": [
+    "/mx/calculadora-cetes.html",
+    "/mx/calculadora-interes-compuesto.html",
+    "/mx/calculadora-fondo-de-emergencia.html",
+    "/mx/calculadora-meta-de-ahorro.html"
+   ]
+  },
+  {
+   "name": "Estudiar",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/mx/calculadora-pase-reglamentado-unam.html",
+    "/mx/calculadora-puntaje-udg.html",
+    "/mx/calculadora-promedio-bachillerato.html",
+    "/mx/calculadora-aciertos-examen-admision.html"
+   ]
+  },
+  {
+   "name": "Negocio propio",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/mx/calculadora-resico.html",
+    "/mx/resico/limite-3-5-millones-resico.html",
+    "/mx/iva/factura-de-honorarios-retenciones.html",
+    "/mx/calculadora-iva.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Fin de año en el trabajo",
+   "items": [
+    "/mx/sueldo/",
+    "/mx/aguinaldo/",
+    "/mx/aguinaldo/isr-aguinaldo-2026.html",
+    "/mx/calculadora-cetes.html"
+   ]
+  },
+  {
+   "title": "Salir del trabajo",
+   "items": [
+    "/mx/finiquito-calculadora.html",
+    "/mx/finiquito/isr-finiquito-y-liquidacion-2026.html",
+    "/mx/aguinaldo/prima-de-antiguedad-2026.html",
+    "/mx/calculadora-retiro-desempleo-afore.html"
+   ]
+  },
+  {
+   "title": "Horas extra y jornada",
+   "items": [
+    "/mx/calculadora-horas-extra.html",
+    "/mx/horas-extra/horas-extra-dobles-y-triples-2026.html",
+    "/mx/horas-extra/jornada-40-horas-calendario.html"
+   ]
+  },
+  {
+   "title": "Impuestos del año",
+   "items": [
+    "/mx/calculadora-isr.html",
+    "/mx/declaracion-anual-isr.html",
+    "/mx/declaracion-anual/deducciones-personales-2026-topes.html"
+   ]
+  },
+  {
+   "title": "Comprar casa",
+   "items": [
+    "/mx/credito-hipotecario.html",
+    "/mx/calculadora-tabla-amortizacion.html",
+    "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html"
+   ]
+  },
+  {
+   "title": "Hacer crecer tu dinero",
+   "items": [
+    "/mx/calculadora-fondo-de-emergencia.html",
+    "/mx/calculadora-cetes.html",
+    "/mx/calculadora-interes-compuesto.html",
+    "/mx/calculadora-meta-de-ahorro.html"
+   ]
+  },
+  {
+   "title": "Del bachillerato a la universidad",
+   "items": [
+    "/mx/calculadora-promedio-bachillerato.html",
+    "/mx/calculadora-pase-reglamentado-unam.html",
+    "/mx/calculadora-puntaje-udg.html",
+    "/mx/calculadora-aciertos-examen-admision.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Base legal",
+   [
+    [
+     "Ley Federal del Trabajo",
+     "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+    ],
+    [
+     "Ley del Seguro Social",
+     "https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm"
+    ]
+   ]
+  ],
+  [
+   "Trámites",
+   [
+    [
+     "SAT",
+     "https://www.sat.gob.mx/"
+    ],
+    [
+     "IMSS",
+     "https://www.imss.gob.mx"
+    ]
+   ]
+  ],
+  [
+   "Dependencias",
+   [
+    [
+     "Secretaría del Trabajo (STPS)",
+     "https://www.gob.mx/stps"
+    ],
+    [
+     "PROFEDET — defensa del trabajo",
+     "https://www.gob.mx/profedet"
+    ],
+    [
+     "CONASAMI — salarios mínimos",
+     "https://www.gob.mx/conasami"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "instagram",
+  "x",
+  "telegram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/mx/finiquito/isr-finiquito-y-liquidacion-2026.html": {
+   "name": "¿Cuánto ISR se paga por finiquito y liquidación?"
+  },
+  "/mx/iva/cuanto-es-el-iva-de-10000.html": {
+   "name": "¿Cuánto es el IVA de $10,000?"
+  },
+  "/mx/declaracion-anual/quien-esta-obligado-a-presentar-declaracion-anual.html": {
+   "name": "¿Quién está obligado a la declaración anual?"
+  },
+  "/mx/cetes/cuanto-gana-10000-en-cetes.html": {
+   "name": "¿Cuánto gana $10,000 en CETES en un año?"
+  },
+  "/mx/aguinaldo/fecha-limite-pago-aguinaldo-2026.html": {
+   "name": "¿Cuándo pagan el aguinaldo 2026? Fecha límite"
+  },
+  "/mx/aguinaldo/isr-aguinaldo-2026.html": {
+   "name": "ISR del aguinaldo 2026: cuánto te quitan"
+  },
+  "/mx/aguinaldo/que-hacer-si-no-me-pagan-aguinaldo.html": {
+   "name": "¿Qué hacer si no me pagan el aguinaldo?"
+  }
+ },
+ "s": {
+  "all": "Todas",
+  "all_title": "Todas las categorías",
+  "more": "Más",
+  "close": "Cerrar",
+  "home": "Inicio",
+  "search_ph": "Buscar calculadora",
+  "search_main_ph": "Ej.: aguinaldo, ISR, CETES",
+  "search_cat_ph": "Buscar: {ex}",
+  "search_btn": "Buscar",
+  "see_subcats": "Ver subcategorías",
+  "no_result": "No encontramos nada en esta categoría.",
+  "main_h1_html": "Calculadoras <em>México</em> 2026",
+  "main_lead": "Sueldo, impuestos, aguinaldo y admisión a la universidad — gratis, sin registro y desde el celular.",
+  "cnt_calcs": "calculadoras",
+  "cnt_exams": "exámenes con clave",
+  "cnt_year": "valores nuevos cuando se publiquen",
+  "mo_aria": "Cómo funciona",
+  "mo_steps": [
+   "Paso 1",
+   "Paso 2",
+   "Paso 3"
+  ],
+  "mo_t1": "Escribe tus números.",
+  "mo_f1a": "Sueldo mensual bruto ($)",
+  "mo_f1a_v": 15000,
+  "mo_f1b": "Año",
+  "mo_t2": "Ve el resultado al instante.",
+  "mo_f2": "Cada paso de la cuenta a la vista",
+  "mo_t3": "Guarda, compara e instala la app.",
+  "mo_f3a": "⤓ App de la categoría",
+  "mo_f3a_v": "Funciona sin internet",
+  "mo_f3b": "☆ Favoritos",
+  "mo_f3b_v": "Se queda en este dispositivo",
+  "sec_new": "Actualizadas hace poco",
+  "sec_new_sd": "Las calculadoras que revisamos al último",
+  "sec_top": "Las más usadas",
+  "sec_top_sd": "Gratis y sin registro.",
+  "sec_topic": "Por tema",
+  "sec_topic_sd": "Elige según lo que quieres resolver",
+  "sec_cat": "Por categoría",
+  "sec_cat_sd": "Todas las categorías de México",
+  "sec_about": "Acerca de Hong Life Calculators",
+  "about": "Calculadoras hechas con las reglas y tablas oficiales de México (Ley Federal del Trabajo, SAT, IMSS, Banxico). La cuenta se hace en tu dispositivo y no pedimos registro.",
+  "sec_share": "Guardar y compartir",
+  "share_lead": "Para volver a usarla, guárdala en favoritos o mándala a alguien.",
+  "pick_tag": "Nuevo",
+  "pick_btn": "Calcular ahora →",
+  "use_now": "Usar ahora →",
+  "use_now_btn": "Usar ahora",
+  "app_btn": "⤓ Descargar app",
+  "fav_btn": "☆ Guardar",
+  "fav_on": "★ Guardada",
+  "share_btn": "↗ Compartir",
+  "copied": "Enlace copiado",
+  "insta_tip": "Enlace copiado — pégalo en Instagram (historias o biografía).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "fav": "☆ Favoritos",
+   "copy": "Copiar enlace"
+  },
+  "chips_card": [
+   "Gratis",
+   "Sin registro"
+  ],
+  "chip_top": "La más usada",
+  "uses_default": [
+   "Cuenta rápida en el celular",
+   "Guárdala y compara después"
+  ],
+  "sub_default": "Escribe tus números y ve el resultado al instante.",
+  "cat_n": "calculadoras",
+  "cat_year": "valores nuevos cuando se publiquen",
+  "cat_zero": "cuentas por crear",
+  "cat_steps": [
+   "Escribe tus números",
+   "Ve el resultado al instante",
+   "Instala la app de la categoría y úsala sin internet"
+  ],
+  "sub_type": "Tipo",
+  "sub_ex": "Ejemplos",
+  "tab_all": "Todas",
+  "tab_calc": "Calculadoras",
+  "tab_ex": "Ejemplos",
+  "sort_top": "Más usadas",
+  "sort_new": "Más recientes",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Mis calculadoras guardadas",
+  "saved_empty": "Toca ☆ Guardar en cualquier calculadora y aparecerá aquí.",
+  "saved_note": "Se queda solo en este dispositivo.",
+  "other_cats": "Otras categorías",
+  "about_cat": "Sobre esta categoría",
+  "en_more": "{n} calculadoras más de esta categoría en inglés →",
+  "en_only": "Esta categoría todavía no tiene calculadoras en español. Mira las versiones en inglés:",
+  "crumb_cat": "Categoría",
+  "meta_cat": "Categoría",
+  "meta_where": "Dónde usarla",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Precio",
+  "meta_price_v": "gratis · sin registro",
+  "chip_updated": "Actualizada {y}",
+  "chip_offline": "Funciona sin internet",
+  "how_h": "Cómo usarla · 3 pasos",
+  "step_lbl": "PASO {n}",
+  "step1": "Llena: {fields}",
+  "step1_default": "Escribe tus números",
+  "step2": "Ve el resultado al instante, paso por paso",
+  "step3": "Guárdala en favoritos o compártela",
+  "flow_now": "(aquí)",
+  "flow_h": "Siguientes pasos",
+  "inst_h": "Instalar como app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Toca ⤓ Descargar app (o en el menú ⋮ de Chrome → Instalar app)",
+   "Confirma “Instalar”",
+   "El ícono “{cat}” aparece en tu pantalla de inicio"
+  ],
+  "inst_iphone": [
+   "Abre esta página en Safari",
+   "Toca Compartir (□↑)",
+   "Elige “Agregar a pantalla de inicio”"
+  ],
+  "inst_pc": [
+   "En Chrome o Edge, haz clic en el ícono de instalar de la barra de direcciones",
+   "O usa el menú → Instalar app",
+   "Ábrela desde el menú Inicio o el Dock"
+  ],
+  "app_note": "La app reúne las calculadoras de “{cat}” y abre incluso sin internet después de la primera visita.",
+  "similar_h": "Calculadoras parecidas",
+  "vis": [
+   "Ahora",
+   "Hoy",
+   "Ayer"
+  ],
+  "pop_tab": "Más usadas",
+  "new_tab": "Recientes",
+  "news_tabs": {
+   "news": "Noticias",
+   "dates": "Fechas",
+   "notices": "Avisos"
+  },
+  "g12_notice": "Avisos",
+  "g12_notice_s": "novedades",
+  "g12_faq": "Dudas",
+  "g12_faq_s": "preguntas",
+  "g12_req": "Pedir calculadora",
+  "g12_req_s": "sugiere",
+  "see_all": "Ver todo →",
+  "en_lbl": "en inglés",
+  "page_n": "Página {n}",
+  "notices_h1": "Avisos y novedades",
+  "notices_lead": "Las páginas del sitio que revisamos al último, con la fecha de revisión.",
+  "faq_h1": "Preguntas frecuentes",
+  "faq_lead": "Respuestas cortas sobre cómo funcionan las calculadoras.",
+  "faq": [
+   [
+    "¿Las calculadoras son gratis?",
+    "Sí. Todas son gratis y no piden registro."
+   ],
+   [
+    "¿Mis números se envían a algún lado?",
+    "No. La cuenta se hace en tu propio navegador."
+   ],
+   [
+    "¿De dónde salen las reglas y tablas?",
+    "De las fuentes oficiales citadas al pie de cada página (por ejemplo, SAT, IMSS y la Ley Federal del Trabajo)."
+   ],
+   [
+    "¿El resultado vale como documento oficial?",
+    "No. Los montos son estimaciones para planear y no constituyen asesoría. Confírmalos siempre con la dependencia correspondiente."
+   ],
+   [
+    "¿Cómo guardo una calculadora?",
+    "Toca ☆ Guardar. Aparece en “Mis calculadoras guardadas” en este dispositivo."
+   ],
+   [
+    "Encontré un error. ¿Cómo aviso?",
+    "Usa la página “Informar de un error” al pie de la página. Lo corregimos lo antes posible."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Mira esta calculadora:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "trabajo-y-sueldo",
+   "name": "Trabajo y sueldo",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Sueldo neto, aguinaldo, finiquito, horas extra y PTU con las reglas de la Ley Federal del Trabajo 2026.",
+   "about": "Calculadoras de sueldo neto, aguinaldo, finiquito y liquidación, horas extra, PTU y salario mínimo. Siguen la Ley Federal del Trabajo y las tablas oficiales de 2026 del ISR y del IMSS, y cambian a 2027 en cuanto se publiquen.",
+   "ex": "aguinaldo, finiquito, horas extra",
+   "subcats": [
+    [
+     "Sueldo neto",
+     "sueldo"
+    ],
+    [
+     "Aguinaldo",
+     "aguinaldo"
+    ],
+    [
+     "Finiquito y liquidación",
+     "finiquito|liquidacion|liquidación|antiguedad|antigüedad"
+    ],
+    [
+     "Horas extra",
+     "horas-extra|horas extra|jornada"
+    ],
+    [
+     "PTU",
+     "ptu|utilidades"
+    ],
+    [
+     "Salario mínimo",
+     "minimo|mínimo"
+    ],
+    [
+     "Vacaciones",
+     "vacacion"
+    ]
+   ],
+   "examples": [
+    [
+     "Por monto del sueldo",
+     "-\\d{4,6}\\.html|\\$\\d"
+    ],
+    [
+     "Salario mínimo",
+     "minimo|mínimo"
+    ]
+   ],
+   "folds": [
+    [
+     "Base legal",
+     [
+      [
+       "Ley Federal del Trabajo",
+       "https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm"
+      ],
+      [
+       "Ley del Seguro Social",
+       "https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "SAT",
+       "https://www.sat.gob.mx/"
+      ],
+      [
+       "IMSS",
+       "https://www.imss.gob.mx"
+      ]
+     ]
+    ],
+    [
+     "Dependencias",
+     [
+      [
+       "Secretaría del Trabajo (STPS)",
+       "https://www.gob.mx/stps"
+      ],
+      [
+       "PROFEDET — defensa del trabajo",
+       "https://www.gob.mx/profedet"
+      ],
+      [
+       "CONASAMI — salarios mínimos",
+       "https://www.gob.mx/conasami"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impuestos",
+   "name": "Impuestos",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "ISR, IVA y declaración anual con las tarifas del SAT de 2026.",
+   "about": "Calculadoras de ISR mensual, IVA de 16% y 8%, saldo a favor de la declaración anual y deducciones personales, con las tarifas del SAT vigentes en 2026.",
+   "ex": "ISR, IVA, declaración anual",
+   "subcats": [
+    [
+     "ISR",
+     "isr"
+    ],
+    [
+     "IVA",
+     "iva"
+    ],
+    [
+     "Declaración anual",
+     "declaracion|declaración|deduccion|deducción|devolucion|devolución"
+    ],
+    [
+     "Honorarios",
+     "honorarios"
+    ]
+   ],
+   "examples": [
+    [
+     "Por monto",
+     "-de-\\d|\\$\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Base legal",
+     [
+      [
+       "Ley del ISR",
+       "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+      ],
+      [
+       "Anexo 8 RMF 2026 (tarifas)",
+       "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "SAT",
+       "https://www.sat.gob.mx/"
+      ],
+      [
+       "Deducciones personales (SAT)",
+       "https://sat.gob.mx/minisitio/DeduccionesPersonales/creditos_hipotecarios.html"
+      ]
+     ]
+    ],
+    [
+     "Dependencias",
+     [
+      [
+       "Secretaría del Trabajo (STPS)",
+       "https://www.gob.mx/stps"
+      ],
+      [
+       "PROFEDET — defensa del trabajo",
+       "https://www.gob.mx/profedet"
+      ],
+      [
+       "CONASAMI — salarios mínimos",
+       "https://www.gob.mx/conasami"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "imss-y-apoyos",
+   "name": "IMSS y apoyos",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Incapacidades del IMSS, retiro por desempleo de la AFORE y programas sociales de 2026.",
+   "about": "Calculadoras de incapacidad por maternidad y por enfermedad del IMSS, retiro parcial por desempleo de la AFORE y una guía de programas sociales, con los montos oficiales de 2026.",
+   "ex": "incapacidad, AFORE, apoyos",
+   "subcats": [
+    [
+     "Incapacidad IMSS",
+     "incapacidad|imss"
+    ],
+    [
+     "AFORE",
+     "afore|retiro"
+    ],
+    [
+     "Programas sociales",
+     "benefits|programa|apoyo"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Base legal",
+     [
+      [
+       "Ley del Seguro Social",
+       "https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "IMSS",
+       "https://www.imss.gob.mx"
+      ],
+      [
+       "Secretaría de Bienestar",
+       "https://www.gob.mx/bienestar"
+      ]
+     ]
+    ],
+    [
+     "Dependencias",
+     [
+      [
+       "CONSAR — AFORE",
+       "https://www.gob.mx/consar"
+      ],
+      [
+       "Becas Benito Juárez",
+       "https://www.gob.mx/becasbenitojuarez"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "vivienda-y-credito",
+   "name": "Vivienda y crédito",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Crédito hipotecario, mensualidades y costo de comprar casa.",
+   "about": "Simulador de crédito hipotecario con mensualidades, intereses y tabla de pagos para comparar bancos, INFONAVIT y FOVISSSTE.",
+   "ex": "crédito hipotecario, mensualidad",
+   "subcats": [
+    [
+     "Crédito hipotecario",
+     "hipotec|credito|crédito"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Trámites",
+     [
+      [
+       "INFONAVIT",
+       "https://portalmx.infonavit.org.mx"
+      ],
+      [
+       "FOVISSSTE",
+       "https://www.gob.mx/fovissste"
+      ]
+     ]
+    ],
+    [
+     "Comparar",
+     [
+      [
+       "CONDUSEF",
+       "https://www.condusef.gob.mx/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "ahorro-e-inversion",
+   "name": "Ahorro e inversión",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "CETES, interés compuesto, fondo de emergencia y metas de ahorro.",
+   "about": "Calcula cuánto te dan los CETES a cada plazo, simula interés compuesto, arma tu fondo de emergencia y fija una meta de ahorro.",
+   "ex": "CETES, interés compuesto",
+   "subcats": [
+    [
+     "CETES",
+     "cetes"
+    ],
+    [
+     "Interés compuesto",
+     "interes|interés"
+    ],
+    [
+     "Metas y fondo de emergencia",
+     "meta|emergencia"
+    ]
+   ],
+   "examples": [
+    [
+     "Cuánto ganas",
+     "cuanto|cuánto|\\d{5,6}"
+    ]
+   ],
+   "folds": [
+    [
+     "Invertir",
+     [
+      [
+       "CETES Directo",
+       "https://www.cetesdirecto.com/"
+      ],
+      [
+       "Banxico",
+       "https://www.banxico.org.mx/"
+      ]
+     ]
+    ],
+    [
+     "Dependencias",
+     [
+      [
+       "CONDUSEF",
+       "https://www.condusef.gob.mx/"
+      ],
+      [
+       "CONSAR — AFORE",
+       "https://www.gob.mx/consar"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "deudas-y-presupuesto",
+   "name": "Deudas y presupuesto",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Pago de deudas, tabla de amortización, inflación y presupuesto 50/30/20.",
+   "about": "Calculadoras para salir de deudas, ver la tabla de amortización de un préstamo, medir la inflación y ordenar tu presupuesto.",
+   "ex": "deudas, presupuesto",
+   "subcats": [
+    [
+     "Deudas y préstamos",
+     "deuda|amortiz|prestamo|préstamo"
+    ],
+    [
+     "Presupuesto",
+     "presupuesto"
+    ],
+    [
+     "Inflación",
+     "inflaci"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Dependencias",
+     [
+      [
+       "CONDUSEF",
+       "https://www.condusef.gob.mx/"
+      ],
+      [
+       "Banxico",
+       "https://www.banxico.org.mx/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "negocios-y-resico",
+   "name": "Negocios y RESICO",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "RESICO, retenciones y cuentas para quien trabaja por su cuenta en México.",
+   "about": "Calculadoras para personas físicas con actividad empresarial o en RESICO: pago mensual de ISR, retención de 1.25%, límite de ingresos y renta de casa habitación.",
+   "ex": "RESICO, retención",
+   "subcats": [
+    [
+     "RESICO",
+     "resico"
+    ],
+    [
+     "Retenciones",
+     "retencion|retención"
+    ]
+   ],
+   "examples": [
+    [
+     "Por ingresos",
+     "\\$\\d|-\\d{5}|limite|límite"
+    ]
+   ],
+   "folds": [
+    [
+     "Trámites",
+     [
+      [
+       "SAT",
+       "https://www.sat.gob.mx/"
+      ]
+     ]
+    ],
+    [
+     "Base legal",
+     [
+      [
+       "Ley del ISR",
+       "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "auto",
+   "name": "Auto",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Gasto de gasolina y costos del auto en el día a día.",
+   "about": "Calcula cuánto gastas en gasolina según la distancia, el rendimiento en km/L y el precio por litro.",
+   "ex": "gasolina, km/L",
+   "subcats": [
+    [
+     "Gasolina",
+     "gasolina"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "tools",
+   "slug": "herramientas-del-dia-a-dia",
+   "name": "Herramientas del día a día",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Consumo eléctrico, descuentos y otras cuentas de todos los días.",
+   "about": "Herramientas prácticas para el día a día: consumo eléctrico de tus aparatos, descuentos en tiendas y más.",
+   "ex": "luz, descuentos",
+   "subcats": [
+    [
+     "Luz y energía",
+     "electric|eléctric|luz"
+    ],
+    [
+     "Compras",
+     "descuento"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "examenes-y-admision",
+   "name": "Exámenes y admisión",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Calculadoras de admisión de la UNAM y la UdeG, promedio de bachillerato y exámenes oficiales con clave de respuestas.",
+   "about": "Calculadoras para entrar a la universidad (pase reglamentado de la UNAM, puntaje de la UdeG, promedio de bachillerato y aciertos a calificación) y exámenes oficiales con clave de respuestas cuando estén disponibles.",
+   "ex": "UNAM, UdeG, promedio",
+   "subcats": [
+    [
+     "UNAM",
+     "unam"
+    ],
+    [
+     "UdeG",
+     "udg"
+    ],
+    [
+     "Promedios y aciertos",
+     "promedio|aciertos"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Admisión",
+     [
+      [
+       "Ceneval",
+       "https://ceneval.edu.mx/"
+      ],
+      [
+       "Pase reglamentado UNAM (DGAE)",
+       "https://repositorio.dgae.unam.mx/pdfs/Pase2026_ENP.pdf"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "acciones-y-fondos",
+   "name": "Acciones y fondos",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Rendimiento, dividendos y crecimiento de inversiones en bolsa.",
+   "about": "Calculadoras para invertir en acciones y fondos: rendimiento, dividendos y crecimiento anual.",
+   "ex": "dividendos, rendimiento",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "salud-y-bienestar",
+   "name": "Salud y bienestar",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "Salud, dosis y bienestar: resultados informativos.",
+   "about": "Calculadoras de salud y bienestar. Los resultados son informativos y no sustituyen la consulta con un médico o profesional de la salud.",
+   "ex": "dosis, salud",
+   "subcats": [
+    [
+     "Medicamentos",
+     "dosis|mounjaro"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Dependencias",
+     [
+      [
+       "Secretaría de Salud",
+       "https://www.gob.mx/salud"
+      ],
+      [
+       "COFEPRIS",
+       "https://www.gob.mx/cofepris"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "embarazo-e-hijos",
+   "name": "Embarazo e hijos",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Embarazo, bebé e hijos.",
+   "about": "Calculadoras para el embarazo y los primeros años del bebé. Los resultados son informativos y no sustituyen el seguimiento médico.",
+   "ex": "embarazo, bebé",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "matematicas-y-estadistica",
+   "name": "Matemáticas y estadística",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Porcentajes, fracciones, geometría, estadística y más.",
+   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso.",
+   "ex": "porcentaje, área",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "ciencia-e-ingenieria",
+   "name": "Ciencia e ingeniería",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Física, química e ingeniería: ley de Ohm, densidad, fuerza y más.",
+   "about": "Calculadoras de física y química con las fórmulas a la vista.",
+   "ex": "ley de Ohm, densidad",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "ti-y-programacion",
+   "name": "TI y programación",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, contraseñas y herramientas para quien trabaja en tecnología.",
+   "about": "Herramientas para tecnología: conversor de bytes, generador de contraseñas y más.",
+   "ex": "bytes, contraseña",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unidades-y-medidas",
+   "name": "Unidades y medidas",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convierte medidas de longitud, peso, temperatura y más.",
+   "about": "Conversores de unidades y medidas de todos los días.",
+   "ex": "pulgadas a cm, libras",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "juegos",
+   "name": "Juegos",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Juegos rápidos para el navegador.",
+   "about": "Juegos rápidos que corren en el navegador, sin instalar nada.",
+   "ex": "juegos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-y-empresas",
+   "name": "IA y empresas",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Costos de herramientas de IA y cuentas para empresas.",
+   "about": "Calculadoras sobre costos de inteligencia artificial y de empresas.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "exam": {
+  "solve_slug": "resolver.html",
+  "essay_slug": "redaccion.html",
+  "names": {
+   "enarm": "ENARM",
+   "exani-ii": "EXANI-II"
+  },
+  "home_h1_html": "Exámenes y admisión <b>con resultado al instante</b>",
+  "home_lead": "Calculadoras para entrar a la universidad y exámenes oficiales con clave de respuestas: los exámenes se publican aquí en cuanto confirmamos su clave con la fuente oficial.",
+  "search_ph": "Buscar: EXANI-II, ENARM, UNAM…",
+  "rows": [
+   [
+    "Admisión a la universidad",
+    "group:vestibular,outro"
+   ],
+   [
+    "Residencias médicas",
+    "group:licenca"
+   ],
+   [
+    "Atajos",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Pase reglamentado UNAM",
+    "/mx/calculadora-pase-reglamentado-unam.html"
+   ],
+   [
+    "Puntaje de admisión UdeG",
+    "/mx/calculadora-puntaje-udg.html"
+   ],
+   [
+    "Promedio de bachillerato",
+    "/mx/calculadora-promedio-bachillerato.html"
+   ],
+   [
+    "Aciertos a calificación",
+    "/mx/calculadora-aciertos-examen-admision.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "Admisión",
+   "outro": "Admisión",
+   "licenca": "Residencias y certificaciones",
+   "servidor": "Gobierno",
+   "policia": "Gobierno",
+   "militar": "Gobierno",
+   "professor": "Gobierno"
+  },
+  "tabs": [
+   "Admisión",
+   "Residencias y certificaciones",
+   "Todos"
+  ],
+  "tabs_all": "Todos",
+  "ban_new": "Nuevo: {exam} {year} con calificación al instante",
+  "ban_sub": "Clave oficial · tiempo real del examen",
+  "solve_h": "Exámenes para resolver",
+  "solve_sd": "Elige por tipo o por examen",
+  "latest_h": "Últimos exámenes publicados",
+  "most_h": "Los más resueltos",
+  "most_empty": "Cuando la gente empiece a resolver exámenes aquí, verás los más populares.",
+  "about_h": "Sobre esta sección",
+  "about": "Aquí reunimos exámenes oficiales anteriores publicados por las instituciones que los aplican, junto con su clave de respuestas oficial, para resolverlos en el navegador con el tiempo real y sin registro. Los exámenes marcados “en preparación” solo se publican cuando existe un examen y una clave oficiales que podamos revisar. Mientras tanto, usa las calculadoras de admisión de esta página.",
+  "prep": "en preparación",
+  "resolve": "▶ Resolver",
+  "write": "✎ Redactar",
+  "year_col": "Año",
+  "files_col": "Exámenes y calificación",
+  "tab_all": "Todos",
+  "essay_tab": "Redacción",
+  "list_h1": "{exam} <b>exámenes anteriores</b> {y0}–{y1}",
+  "list_title": "{exam}: exámenes anteriores {y0}–{y1} con clave de respuestas",
+  "list_desc": "Exámenes oficiales del {exam} con la clave de {org}: resuélvelos en la hoja de respuestas con el tiempo real y ve tu resultado al instante.",
+  "chips_org": "{org} · oficial",
+  "chips_q": "{n} preguntas",
+  "chips_opt": "{n} opciones",
+  "chips_days": "{n} sesiones",
+  "chips_essay": "redacción",
+  "saved_h": "⭐ Mis exámenes guardados",
+  "saved_empty": "Toca ☆ en un examen para tenerlo aquí. Se queda solo en este dispositivo.",
+  "save": "☆ Guardar examen",
+  "saved": "★ Examen guardado",
+  "round_title": "{exam} {year}: examen oficial y clave de respuestas",
+  "round_desc": "{exam} {year} oficial con la clave de respuestas de {org}.",
+  "round_h1": "{exam} {year} <b>clave de respuestas y examen de práctica</b>",
+  "round_lead": "El {exam} {year} oficial con la clave de {org}. ▶ Resolver abre una ventana nueva con el examen y la hoja de respuestas lado a lado y te califica en cuanto terminas.",
+  "applied": "aplicado el {d}",
+  "pick_part": "Elige una sección. Junto a cada una, ▶ abre el examen con la hoja de respuestas; al llenarla, se califica de inmediato.",
+  "file_prova": "Examen",
+  "file_gab": "Clave de respuestas oficial",
+  "file_essay": "Redacción — el tema está en el cuadernillo",
+  "official": "archivo oficial",
+  "whole": "▶ Examen completo {part} · {n} preguntas{t}",
+  "map_h": "Mapa de respuestas",
+  "map_hint": "toca un número para ver la respuesta",
+  "map_info": "Toca un número para ver la respuesta oficial y buscar un video con la explicación.",
+  "map_video_q": "{exam} {year} pregunta {q}",
+  "annulled": "anulada",
+  "open_item": "no se califica",
+  "gab": "resp.",
+  "k_nof": "{n} de {o}",
+  "vote_h": "¿Qué tan difícil estuvo?",
+  "vote_note": "Tu voto se queda en este dispositivo.",
+  "votes": [
+   "Muy difícil",
+   "Difícil",
+   "Normal",
+   "Fácil",
+   "Muy fácil"
+  ],
+  "how_h": "Sobre el {exam} {year}",
+  "how_resolver_h": "Cómo funciona “Resolver”",
+  "how_resolver": "Toca ▶ junto a una sección. Se abre una ventana nueva con el examen a la izquierda y la hoja de respuestas a la derecha, con un reloj del tiempo real. Puedes subrayar, resaltar y escribir sobre las páginas. Cuando se acaba el tiempo, se califica solo.",
+  "tri_h": "Por qué tu puntaje no es solo el número de aciertos",
+  "tri": "Cuando un examen usa puntajes escalados, la dificultad de cada pregunta cuenta. Por eso mostramos los aciertos por sección.",
+  "faq": [
+   [
+    "¿De dónde sale la clave de respuestas?",
+    "De la clave oficial publicada por {org}. Las preguntas anuladas cuentan como correctas."
+   ],
+   [
+    "¿Puedo resolver solo una sección?",
+    "Sí. Cada sección tiene su propio botón ▶, con el tiempo ajustado al número de preguntas."
+   ],
+   [
+    "¿Puedo descargar el examen?",
+    "Sí. El examen y la clave se abren como los archivos PDF oficiales de {org}."
+   ]
+  ],
+  "other_years": "{exam} — otras aplicaciones",
+  "see_also": "Ver también",
+  "src": "Fuente: {org} — exámenes y claves oficiales ({lic}).",
+  "lang_choice": "Sección de idioma",
+  "lang_opts": {},
+  "result_link": "/mx/calculadora-aciertos-examen-admision.html",
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pausa",
+  "r_resume": "Continuar",
+  "r_side": "⧉ Lado a lado",
+  "r_newtab": "Abrir el examen en otra pestaña",
+  "r_close": "✕ Cerrar",
+  "r_finish": "Terminar",
+  "r_card": "Hoja de respuestas",
+  "r_card_hint": "Marca tus respuestas mientras ves el examen. Toca otra vez para borrar. Cuando se acaba el tiempo, se califica solo.",
+  "r_done": "¡Contestaste todas las preguntas!",
+  "r_done_s": "Califícalo ahora o regresa a revisar.",
+  "r_done_go": "Calificar ahora",
+  "r_done_no": "Revisar",
+  "r_tools": {
+   "view": "Ver",
+   "tx": "T Texto",
+   "pen": "✎ Pluma",
+   "pen2": "Pluma roja",
+   "ul": "Subrayar",
+   "hl": "Resaltador",
+   "er": "Borrador",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Borrar todo"
+  },
+  "r_page": "pág.",
+  "r_iframe_note": "El examen se abre desde el sitio oficial. Si no aparece aquí, usa “Abrir el examen en otra pestaña” o “Lado a lado”. La pluma dibuja en una capa de práctica encima.",
+  "r_nopdf": "El cuadernillo de este examen no está publicado de forma abierta. Marca a la derecha, en la hoja de respuestas, lo que contestaste en el examen: se califica con la clave oficial.",
+  "r_res_h": "Tu resultado",
+  "r_ok": "Correctas",
+  "r_wrong": "Incorrectas",
+  "r_blank": "En blanco",
+  "r_by_area": "Por sección",
+  "r_wrong_list": "Fallaste",
+  "r_redo": "Repetir solo las que fallé",
+  "r_again": "Empezar de nuevo",
+  "r_video": "▶ Video con la explicación",
+  "r_video_q": "{exam} {year} pregunta {q} explicación",
+  "r_sisu": "Calcular mi calificación",
+  "r_whole": "Examen completo",
+  "r_hist_h": "Historial",
+  "r_hist_empty": "Aquí aparecen tus intentos calificados.",
+  "r_autosave_h": "Se guarda solo",
+  "r_autosave": [
+   "Tus respuestas y el tiempo que te queda se guardan: al volver verás “Continuar”.",
+   "Los trazos de pluma y el resaltado se guardan para cada examen.",
+   "Cada intento calificado se va al historial, con “Repetir solo las que fallé”."
+  ],
+  "r_continue": "Tienes un examen a medias. ¿Quieres seguir donde te quedaste?",
+  "r_continue_yes": "Continuar",
+  "r_continue_no": "Empezar de nuevo",
+  "r_other_years": "Mismo examen, otras aplicaciones",
+  "r_timeup": "Se acabó el tiempo. Tu examen ya está calificado.",
+  "r_annulled_note": "Las preguntas anuladas cuentan como correctas.",
+  "e_title": "{exam} {year} · Redacción",
+  "e_start": "Empezar",
+  "e_theme": "Tema",
+  "e_theme_note": "El tema y los textos de apoyo están en el cuadernillo oficial. Ábrelo para leerlos.",
+  "e_open_pdf": "Abrir el cuadernillo oficial",
+  "e_open_rubric": "Criterios oficiales de calificación",
+  "e_sheet": "Hoja de redacción",
+  "e_lines": "{n} renglones",
+  "e_modes": [
+   "Renglones",
+   "✎ Pluma",
+   "⌨ Teclado"
+  ],
+  "e_ph": "Escribe aquí, igual que en la hoja oficial…",
+  "e_count": "{l} renglones · {w} palabras",
+  "e_limit": "{lim}",
+  "e_send": "Entregar y calificar",
+  "e_self_h": "Califícate con los criterios oficiales",
+  "e_self_note": "Elige un nivel en cada criterio comparando tu texto con los criterios oficiales.",
+  "e_total": "Puntaje estimado",
+  "e_tips_h": "Antes de entregar",
+  "e_video": "▶ Videos sobre esta redacción",
+  "e_video_q": "{exam} {year} redacción explicación",
+  "e_clear": "Borrar hoja",
+  "e_saved": "Borrador guardado en este dispositivo",
+  "side_upcoming": "📅 Próximos exámenes",
+  "side_upcoming_sm": "· fechas oficiales",
+  "side_solve": "⭐ Resuelve uno ahora",
+  "side_saved": "⭐ Mis exámenes guardados",
+  "upcoming": [],
+  "t_and": " y ",
+  "t_title_0": "{ex} {y}: clave de respuestas y examen de práctica para calificar en línea",
+  "t_title_1": "{ex} {y} ({a}): clave de respuestas y examen de práctica",
+  "t_title_n": "{ex} {y}: clave de respuestas de {a} o {b}",
+  "t_desc": "{ex} {y} con la clave oficial de {org}. Resuélvelo en una hoja de respuestas en línea con el tiempo real y ve tus aciertos por sección al instante.",
+  "t_desc_cads": "",
+  "t_nq": "{n} preguntas",
+  "t_q": "preguntas",
+  "t_cad_h": "— clave y calificación",
+  "t_file_label_only": true,
+  "t_card_only": "Hoja de respuestas",
+  "t_card_only_note": "El cuadernillo no está publicado aquí: ábrelo desde el sitio oficial y marca tus respuestas en esta hoja.",
+  "t_nopt": "{n} opciones de respuesta ({a}–{b})",
+  "t_faq_tri_q": "¿Cuántos aciertos necesito en el {ex} {y}?",
+  "t_faq_tri_a": "No hay un número fijo: {tri}",
+  "t_faq_score_q": "¿Cómo se califica el {ex}?",
+  "t_secs": "{s}: preguntas {a}–{b}",
+  "t_years_q": "¿Qué años del {ex} están disponibles?",
+  "t_years_a": "Los años con examen oficial y una clave que revisamos contra la fuente oficial tienen el botón ▶. Los demás aparecen como “{prep}” hasta que revisemos la clave oficial.",
+  "t_about_ex": "Sobre el {ex}",
+  "t_ncad": "clave oficial",
+  "t_home_title": "{cat}: calculadoras de admisión y exámenes con clave | {site}",
+  "t_no_cad_faq": true,
+  "t_cad_faq_q": "¿Cómo califico el {ex} {y} de {cad}?",
+  "t_cad_faq_a": "En esta página abre la sección “{cad}” y toca ▶. La hoja de respuestas ya trae la clave oficial{ann}.",
+  "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como correctas"
+ }
+}

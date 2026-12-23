@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.59" y1="0.01" x2="0.41" y2="0.99"><stop offset="0" stop-color="#ede9fe"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="32" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="37" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="41" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="255" cy="495" rx="172" ry="138" fill="#e0e7ff" opacity="0.48"/>
+<ellipse cx="434" cy="413" rx="112" ry="72" fill="#fce7f3" opacity="0.72"/>
+<path d="M636.7 352.5Q639.2 358.9 645.7 361.5Q639.2 364.0 636.7 370.4Q634.2 364.0 627.8 361.5Q634.2 358.9 636.7 352.5z" fill="#a5b4fc"/>
+<circle cx="182" cy="63" r="4.8" fill="#a5b4fc" opacity=".85"/>
+<path d="M699.9 54.5Q702.2 60.3 707.9 62.5Q702.2 64.7 699.9 70.5Q697.7 64.7 692.0 62.5Q697.7 60.3 699.9 54.5z" fill="#ffffff"/>
+<circle cx="452" cy="192" r="6.7" fill="#c7d2fe" opacity=".85"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="320" cy="392" rx="150" ry="27.0" fill="#312e81" opacity="0.16"/>
+<g transform="translate(300 360) rotate(0) scale(1.0)"><path d="M-72 -36c14 -40 34 -52 72 -52s48 12 72 52z" fill="#7c3aed"/><path d="M-53 -38c10 -28 24 -36 48 -36v36z" fill="#7cc3f0" opacity=".9"/><path d="M7 -74c24 0 38 10 48 36h-48z" fill="#7cc3f0" opacity=".9"/><rect x="-120.0" y="-40" width="240" height="50" rx="22" fill="#7c3aed"/><rect x="98" y="-28" width="16" height="10" rx="4" fill="#f7d77e"/><rect x="-114" y="-26" width="12" height="9" rx="3" fill="#f59a8b"/><circle cx="-67" cy="12" r="28" fill="#312e81"/><circle cx="67" cy="12" r="28" fill="#312e81"/><circle cx="-67" cy="12" r="11" fill="#c7d2fe"/><circle cx="67" cy="12" r="11" fill="#c7d2fe"/></g>
+<g transform="translate(150 200) rotate(0) scale(1.0)"><path d="M-55 0a20 20 0 0 1 22 -22a29 29 0 0 1 53 -7a20 20 0 0 1 35 29z" fill="#c7d2fe"/></g>
+<g transform="translate(540 260) rotate(-6) scale(1)"><path d="M-55.0 -60.0a10 10 0 0 1 10 -10h70l30 30v110a10 10 0 0 1 -10 10h-90a10 10 0 0 1 -10 -10z" fill="#fbfaff"/><path d="M25.0 -70.0v24a6 6 0 0 0 6 6h24z" fill="#c7d2fe"/><rect x="-35.0" y="-24" width="81" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="-6" width="81" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="11" width="68" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="28" width="81" height="9" rx="4.5" fill="#a5b4fc"/></g>
+<g transform="translate(570 300) rotate(0) scale(1.0)"><circle r="26" fill="#ee7f73"/><circle r="17" fill="none" stroke="#f59a8b" stroke-width="5"/><path d="M-14 21l-6 26l20 -12l20 12l-6 -26z" fill="#ee7f73"/><path d="M0.0 -7.8L2.2 -3.0L7.4 -2.4L3.6 1.2L4.6 6.3L0.0 3.7L-4.6 6.3L-3.6 1.2L-7.4 -2.4L-2.2 -3.0z" fill="#f59a8b" stroke="#f59a8b" stroke-width="1.2" stroke-linejoin="round"/></g>
+<ellipse cx="540" cy="392" rx="50" ry="9.0" fill="#312e81" opacity="0.16"/>
+</g></g></svg>

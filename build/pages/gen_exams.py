@@ -238,6 +238,9 @@ def build(root, D, ctx, pages, tpl, footer):
             if D['exam'].get('part_strip_year') and part:
                 # 독일 'März 2026 · Gruppe A' → 부 'März' (연도는 따로 붙으므로 겹치지 않게)
                 part = re.sub(r'\s*\b%d\b\s*' % r['year'], ' ', part).strip()
+            for a_, b_ in D['exam'].get('part_sub') or []:
+                # 인도 'NEET (UG) 2025 · Test Booklet Code 45': '부' 자리에 시험 이름·연도가 들어 있어 데이터 규칙으로 지움 → '' (재시험은 'Re-exam') (in 2026-12-23)
+                part = re.sub(a_, b_, part).strip()
             groups.setdefault((r['year'], part), []).append((cad, r))
         mon = re.findall(r'\w+', MONTHS_RX.split('(')[1])
         for (y, part), lst in sorted(groups.items(), key=lambda x: (-x[0][0], -mon.index(x[0][1]) if D['exam'].get('part_from_label') and x[0][1] in mon else 0, x[0][1])):
@@ -298,7 +301,7 @@ def build(root, D, ctx, pages, tpl, footer):
             ds = [r.get('date') for _, r in pg['rounds'] if r.get('date')]
             if ds:
                 dates.append(('%s %s' % (e['exam'], YL(D, pg['year'], pg['part'], ' · ')), pg['url'], fmt_date(ds[0], D)))
-    if published:
+    if published or (ctx.get('by_cat') or {}).get(exam_cat):  # 공개 시험이 아직 없어도 점수 계산기가 있으면 시험 첫 화면을 사이트맵에 (fr 2026-12-23)
         urls.append(R.cat_url(D, exam_cat))
     info = {'n_rounds': n_rounds, 'urls': urls, 'model': model, 'published': published, 'years': years, 'dates': dates[:6], 'exam_cat': exam_cat}
     info['side'] = exam_side(D, info)
@@ -379,6 +382,10 @@ def page_data(root, D, e, pg):
            'options': (e.get('format') or {}).get('options', 'ABCDE'), 'page': pg['url'], 'list': '/%s/%s/%s/' % (D['cc'], XD(D), e['slug']),
            'scoring': (e.get('format') or {}).get('scoring', 'count'), 'rounds': [],
            'years': [[p['year'], p['url']] for p in e['_pages'] if p['part'] == pg['part']]}
+    fm = e.get('format') or {}
+    if fm.get('correct_marks'):
+        # 점수(+맞음 / −틀림)를 보여 줄 시험만 (인도 NEET +4/−1). 영역의 "attempt": {"from","to","n"} = 그 구간은 먼저 답한 n개만 채점 (NEET 2022~2024 Section B, in 2026-12-23)
+        out['pts'] = [fm['correct_marks'], fm.get('wrong_penalty') or 0]
     for cad, r in pg['rounds']:
         files = []
         for f in r.get('files') or []:

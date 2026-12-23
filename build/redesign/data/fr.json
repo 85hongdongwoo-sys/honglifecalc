@@ -1,0 +1,1767 @@
+{
+ "cc": "fr",
+ "lang": "fr-FR",
+ "country": "France",
+ "flag": "🇫🇷",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "fr-FR",
+ "cat_dir": "categorie",
+ "exam_dir": "examens",
+ "notices_slug": "nouveautes.html",
+ "faq_slug": "questions-frequentes.html",
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Tout",
+  "all_title": "Toutes les catégories",
+  "more": "Plus",
+  "close": "Fermer",
+  "home": "Accueil",
+  "search_ph": "Rechercher un calcul",
+  "search_main_ph": "ex. brut en net, chômage",
+  "search_cat_ph": "Rechercher : {ex}",
+  "search_btn": "Rechercher",
+  "see_subcats": "Sous-catégories",
+  "no_result": "Rien trouvé dans cette catégorie.",
+  "main_h1_html": "<em>Calculs</em> pour la France 2026",
+  "main_lead": "Salaire, impôts, chômage, retraite et bac – gratuit, sans inscription, aussi sur mobile.",
+  "cnt_calcs": "calculateurs",
+  "cnt_exams": "épreuves corrigées",
+  "cnt_year": "nouveaux barèmes dès leur publication",
+  "mo_aria": "Comment ça marche",
+  "mo_steps": [
+   "Étape 1",
+   "Étape 2",
+   "Étape 3"
+  ],
+  "mo_t1": "Saisissez vos chiffres.",
+  "mo_f1a": "Salaire brut mensuel (€)",
+  "mo_f1a_v": 2500,
+  "mo_f1b": "Année",
+  "mo_t2": "Le résultat s’affiche tout de suite.",
+  "mo_f2": "Chaque ligne du calcul est détaillée",
+  "mo_t3": "Enregistrez, comparez, utilisez-le comme une appli.",
+  "mo_f3a": "⤓ Appli de la catégorie",
+  "mo_f3a_v": "Fonctionne hors ligne",
+  "mo_f3b": "☆ Favoris",
+  "mo_f3b_v": "Restent sur cet appareil",
+  "sec_new": "Mis à jour récemment",
+  "sec_new_sd": "Les calculateurs que nous avons revus en dernier",
+  "sec_top": "Les plus utilisés",
+  "sec_top_sd": "Gratuits et sans inscription.",
+  "sec_topic": "Par thème",
+  "sec_topic_sd": "Choisissez ce que vous voulez vérifier",
+  "sec_cat": "Par catégorie",
+  "sec_cat_sd": "Toutes les catégories pour la France",
+  "sec_about": "À propos de Hong Life Calculators",
+  "about": "Des calculateurs fondés sur les règles et barèmes officiels en France (Code du travail, Code général des impôts, Urssaf, France Travail, Assurance retraite). Le calcul se fait sur votre appareil, sans inscription.",
+  "sec_share": "Enregistrer et partager",
+  "share_lead": "Gardez-le pour le retrouver ou envoyez-le directement à quelqu’un.",
+  "pick_tag": "Nouveau",
+  "pick_btn": "Calculer maintenant →",
+  "use_now": "Utiliser →",
+  "use_now_btn": "Utiliser maintenant",
+  "app_btn": "⤓ Installer l’appli",
+  "fav_btn": "☆ Favori",
+  "fav_on": "★ En favori",
+  "share_btn": "↗ Partager",
+  "copied": "Lien copié",
+  "insta_tip": "Lien copié – collez-le dans Instagram (story ou bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-mail",
+   "sms": "SMS",
+   "fav": "☆ Favoris",
+   "copy": "Copier le lien"
+  },
+  "chips_card": [
+   "Gratuit",
+   "Sans inscription"
+  ],
+  "chip_top": "Populaire",
+  "uses_default": [
+   "Calculer vite sur mobile",
+   "Enregistrer et comparer plus tard"
+  ],
+  "sub_default": "Saisissez vos chiffres et voyez le résultat aussitôt.",
+  "cat_n": "calculateurs",
+  "cat_year": "nouveaux barèmes dès leur publication",
+  "cat_zero": "inscription",
+  "cat_steps": [
+   "Saisir vos chiffres",
+   "Voir le résultat aussitôt",
+   "Installer l’appli de la catégorie et l’utiliser hors ligne"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Exemples",
+  "tab_all": "Tout",
+  "tab_calc": "Calculateurs",
+  "tab_ex": "Exemples",
+  "sort_top": "Les plus utilisés",
+  "sort_new": "Les plus récents",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Mes calculateurs favoris",
+  "saved_empty": "Touchez ☆ Favori sur un calculateur : il apparaîtra ici.",
+  "saved_note": "Uniquement sur cet appareil.",
+  "other_cats": "Autres catégories",
+  "about_cat": "À propos de cette catégorie",
+  "en_more": "{n} autres calculateurs de cette catégorie en anglais →",
+  "en_only": "Pas encore de calculateur en français dans cette catégorie. Voici les versions en anglais :",
+  "crumb_cat": "Catégorie",
+  "meta_cat": "Catégorie",
+  "meta_where": "Où l’utiliser",
+  "meta_where_v": "Web · Android · iPhone · PC",
+  "meta_price": "Prix",
+  "meta_price_v": "gratuit · sans inscription",
+  "chip_updated": "Mis à jour en {y}",
+  "chip_offline": "Fonctionne hors ligne",
+  "how_h": "Mode d’emploi · 3 étapes",
+  "step_lbl": "ÉTAPE {n}",
+  "step1": "Saisir : {fields}",
+  "step1_default": "Saisir vos chiffres",
+  "step2": "Voir le résultat aussitôt, ligne par ligne",
+  "step3": "Mettre en favori ou partager",
+  "flow_now": "(ici)",
+  "flow_h": "Étapes suivantes",
+  "inst_h": "Installer comme une appli",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Ordinateur"
+  ],
+  "inst_android": [
+   "Touchez ⤓ Installer l’appli (ou, dans Chrome, menu ⋮ → Installer l’application)",
+   "Confirmez « Installer »",
+   "L’icône « {cat} » apparaît sur l’écran d’accueil"
+  ],
+  "inst_iphone": [
+   "Ouvrez cette page dans Safari",
+   "Touchez Partager (□↑)",
+   "Choisissez « Sur l’écran d’accueil »"
+  ],
+  "inst_pc": [
+   "Dans Chrome ou Edge, cliquez sur l’icône d’installation dans la barre d’adresse",
+   "Ou menu → Installer l’application",
+   "Ouvrez-la ensuite depuis le menu Démarrer ou le Dock"
+  ],
+  "app_note": "L’appli regroupe les calculateurs « {cat} » et s’ouvre même sans Internet après la première visite.",
+  "similar_h": "Calculateurs proches",
+  "vis": [
+   "En ce moment",
+   "Aujourd’hui",
+   "Hier"
+  ],
+  "pop_tab": "Populaires",
+  "new_tab": "Nouveaux",
+  "news_tabs": {
+   "news": "Actus",
+   "dates": "Dates",
+   "notices": "Nouveautés"
+  },
+  "g12_notice": "Nouveautés",
+  "g12_notice_s": "Mises à jour",
+  "g12_faq": "Questions",
+  "g12_faq_s": "Réponses",
+  "g12_req": "Proposer un calcul",
+  "g12_req_s": "Suggestion",
+  "see_all": "Tout voir →",
+  "en_lbl": "en anglais",
+  "page_n": "Page {n}",
+  "notices_h1": "Nouveautés et mises à jour",
+  "notices_lead": "Les pages que nous avons revues en dernier, avec la date de mise à jour.",
+  "faq_h1": "Questions fréquentes",
+  "faq_lead": "Des réponses courtes sur le fonctionnement des calculateurs.",
+  "faq": [
+   [
+    "Les calculateurs sont-ils gratuits ?",
+    "Oui. Tous les calculateurs sont gratuits et utilisables sans inscription."
+   ],
+   [
+    "Mes données sont-elles envoyées quelque part ?",
+    "Non. Le calcul se fait directement dans votre navigateur."
+   ],
+   [
+    "D’où viennent les règles et les barèmes ?",
+    "Des sources officielles citées en bas de chaque page (par exemple Code du travail, impots.gouv.fr, Urssaf et France Travail)."
+   ],
+   [
+    "Le résultat remplace-t-il un conseil ?",
+    "Non. Les montants sont des estimations indicatives, pas un conseil fiscal ni juridique. En cas de doute, vérifiez auprès de l’organisme concerné."
+   ],
+   [
+    "Comment garder un calculateur ?",
+    "Touchez ☆ Favori. Il apparaîtra dans « Mes calculateurs favoris » sur cet appareil."
+   ],
+   [
+    "J’ai trouvé une erreur. Comment la signaler ?",
+    "Par la page « Signaler une erreur » en bas de page. Nous corrigeons dès que possible."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Regarde ce calculateur :"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "travail-et-salaire",
+   "name": "Travail et salaire",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Brut en net, taux horaire, SMIC, heures supplémentaires, congés payés, 13e mois et indemnités de départ, avec les taux 2026.",
+   "about": "Calculateurs pour passer du brut au net (et du net au brut), le taux horaire, le SMIC, les heures supplémentaires, les congés payés, le 13e mois, l’indemnité de licenciement et la rupture conventionnelle. Les cotisations suivent les taux 2026 et seront mises à jour pour 2027 dès leur publication.",
+   "ex": "brut en net, SMIC",
+   "subcats": [
+    [
+     "Brut en net",
+     "brut-net|brut-en-net|net-en-brut|salaire-annuel|par-seconde"
+    ],
+    [
+     "Taux horaire et SMIC",
+     "horaire|smic|heures-travail|centiemes"
+    ],
+    [
+     "Heures supplémentaires",
+     "heures-supplementaires"
+    ],
+    [
+     "Congés payés",
+     "conges"
+    ],
+    [
+     "13e mois",
+     "13e-mois|prime-de-noel"
+    ],
+    [
+     "Licenciement et rupture",
+     "licenciement|rupture"
+    ]
+   ],
+   "examples": [
+    [
+     "Par salaire brut",
+     "/salaire/\\d"
+    ],
+    [
+     "Par taux horaire",
+     "/horaire/\\d"
+    ],
+    [
+     "13e mois par montant",
+     "/13e-mois/"
+    ],
+    [
+     "Rupture conventionnelle",
+     "/rupture-conventionnelle/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Légifrance – Code du travail",
+       "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+      ],
+      [
+       "Service-Public.fr",
+       "https://www.service-public.fr/"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "Urssaf",
+       "https://www.urssaf.fr/"
+      ],
+      [
+       "Mon-entreprise (Urssaf)",
+       "https://mon-entreprise.urssaf.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "Ministère du Travail",
+       "https://travail-emploi.gouv.fr/"
+      ],
+      [
+       "France Travail",
+       "https://www.francetravail.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impots",
+   "name": "Impôts",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Impôt sur le revenu, TVA, flat tax, PER, crédits d’impôt, plus-value et droits de succession selon les règles 2026.",
+   "about": "Calculateurs pour l’impôt sur le revenu avec quotient familial, la TVA (20 %, 10 %, 5,5 %), la flat tax, la déduction PER, les crédits d’impôt (garde d’enfant, emploi à domicile), la plus-value immobilière, les frais de notaire et les droits de succession – selon les règles applicables en 2026.",
+   "ex": "impôt sur le revenu, TVA",
+   "subcats": [
+    [
+     "Impôt sur le revenu",
+     "impot-revenu|flat-tax|per-deduction"
+    ],
+    [
+     "TVA",
+     "tva"
+    ],
+    [
+     "Crédits d’impôt",
+     "credit-impot"
+    ],
+    [
+     "Succession et donation",
+     "succession|donation|heritage|frere|neveu"
+    ],
+    [
+     "Immobilier",
+     "notaire|plus-value"
+    ]
+   ],
+   "examples": [
+    [
+     "TVA par taux",
+     "/calcul-tva/"
+    ],
+    [
+     "Succession par cas",
+     "/droits-de-succession/"
+    ],
+    [
+     "Frais de notaire par cas",
+     "/frais-de-notaire/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Légifrance – Code général des impôts",
+       "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/"
+      ],
+      [
+       "BOFiP-Impôts",
+       "https://bofip.impots.gouv.fr/"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "impots.gouv.fr",
+       "https://www.impots.gouv.fr/"
+      ],
+      [
+       "Service-Public.fr",
+       "https://www.service-public.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "Ministère de l’Économie",
+       "https://www.economie.gouv.fr/"
+      ],
+      [
+       "Notaires de France",
+       "https://www.notaires.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "aides-et-retraite",
+   "name": "Aides et retraite",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Allocation chômage (ARE), allocations familiales, RSA, prime de rentrée et retraite de base avec les montants 2026.",
+   "about": "Calculateurs et guides pour l’allocation chômage (ARE), les allocations familiales, l’allocation de rentrée scolaire, le RSA, les indemnités journalières et la retraite de base – avec les montants officiels 2026.",
+   "ex": "chômage, retraite",
+   "subcats": [
+    [
+     "Chômage (ARE)",
+     "chomage|arce|are-"
+    ],
+    [
+     "Retraite",
+     "retraite|pension"
+    ],
+    [
+     "Famille",
+     "familiales|rentree|rsa|parent"
+    ],
+    [
+     "Ce qui change",
+     "change|aides"
+    ]
+   ],
+   "examples": [
+    [
+     "Chômage par salaire",
+     "/chomage/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Légifrance – Code de la sécurité sociale",
+       "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073189/"
+      ],
+      [
+       "Service-Public.fr",
+       "https://www.service-public.fr/"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "France Travail",
+       "https://www.francetravail.fr/"
+      ],
+      [
+       "Caf",
+       "https://www.caf.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "L’Assurance retraite",
+       "https://www.lassuranceretraite.fr/"
+      ],
+      [
+       "Info Retraite",
+       "https://www.info-retraite.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "immobilier-et-logement",
+   "name": "Immobilier et logement",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Capacité d’emprunt, prêt immobilier, apport, frais de notaire, loyer et prix au m².",
+   "about": "Calculateurs pour la capacité d’emprunt et le taux d’endettement, la mensualité d’un prêt immobilier, l’apport nécessaire, le loyer au prorata, le partage de loyer en colocation et le prix au m² – avec des exemples par revenu.",
+   "ex": "capacité d’emprunt, prêt",
+   "subcats": [
+    [
+     "Capacité d’emprunt",
+     "capacite|endettement"
+    ],
+    [
+     "Prêt immobilier",
+     "pret-immobilier|apport"
+    ],
+    [
+     "Loyer",
+     "loyer|colocation"
+    ],
+    [
+     "Surface et prix au m²",
+     "m2|surface|carrelage"
+    ]
+   ],
+   "examples": [
+    [
+     "Capacité par revenu",
+     "/capacite-d-emprunt/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Service-Public.fr",
+       "https://www.service-public.fr/"
+      ],
+      [
+       "ANIL – Information logement",
+       "https://www.anil.org/"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "Notaires de France",
+       "https://www.notaires.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "Banque de France",
+       "https://www.banque-france.fr/"
+      ],
+      [
+       "Caf – aides au logement",
+       "https://www.caf.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "epargne",
+   "name": "Épargne",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Livret A, intérêts composés, objectif d’épargne, épargne de précaution, inflation et retraite.",
+   "about": "Calculez ce que rapportent le Livret A et les intérêts composés, le temps pour atteindre un objectif d’épargne, le montant d’une épargne de précaution et le capital à prévoir pour la retraite.",
+   "ex": "Livret A, intérêts composés",
+   "subcats": [
+    [
+     "Intérêts",
+     "interets|livret|regle-de-72|apr-apy"
+    ],
+    [
+     "Objectifs",
+     "objectif|precaution|millionnaire|taux-epargne"
+    ],
+    [
+     "Retraite",
+     "retraite"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Service-Public.fr – Livret A",
+       "https://www.service-public.fr/particuliers/vosdroits/F2365"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "Banque de France",
+       "https://www.banque-france.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "Autorité des marchés financiers",
+       "https://www.amf-france.org/"
+      ],
+      [
+       "Ministère de l’Économie",
+       "https://www.economie.gouv.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "credit-et-budget",
+   "name": "Crédit et budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Simulateur de prêt, rachat de crédit, remboursement de dette, budget mensuel et patrimoine.",
+   "about": "Calculateurs pour la mensualité et le coût d’un crédit, le rachat de crédit, le remboursement de dettes, le budget mensuel (règle 50/30/20), le budget mariage et le patrimoine net.",
+   "ex": "prêt, budget",
+   "subcats": [
+    [
+     "Crédit",
+     "loan|credit|interets-simples"
+    ],
+    [
+     "Dettes",
+     "dette"
+    ],
+    [
+     "Budget",
+     "budget|abonnement"
+    ],
+    [
+     "Patrimoine",
+     "patrimoine"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "biz",
+   "slug": "micro-entreprise",
+   "name": "Micro-entreprise",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Cotisations micro-entrepreneur, ACRE, versement libératoire et rentabilité (ROI).",
+   "about": "Calculateurs pour les micro-entrepreneurs et indépendants en France : cotisations Urssaf, ACRE, versement libératoire de l’impôt et retour sur investissement (ROI).",
+   "ex": "auto-entrepreneur, ACRE",
+   "subcats": [
+    [
+     "Cotisations",
+     "cotisations|acre|versement|services|vente"
+    ],
+    [
+     "Rentabilité",
+     "roi"
+    ]
+   ],
+   "examples": [
+    [
+     "Par chiffre d’affaires",
+     "/cotisations-micro-entrepreneur/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Service-Public.fr – Micro-entrepreneur",
+       "https://entreprendre.service-public.fr/vosdroits/F23961"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "Urssaf – Auto-entrepreneur",
+       "https://www.autoentrepreneur.urssaf.fr/"
+      ],
+      [
+       "Mon-entreprise (Urssaf)",
+       "https://mon-entreprise.urssaf.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "Urssaf",
+       "https://www.urssaf.fr/"
+      ],
+      [
+       "impots.gouv.fr – Professionnels",
+       "https://www.impots.gouv.fr/professionnel"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "auto-et-carburant",
+   "name": "Auto et carburant",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Barème kilométrique, carte grise, coût du carburant, prix à la pompe et recharge électrique.",
+   "about": "Calculateurs pour le barème kilométrique 2026 (voiture, moto, électrique), la taxe régionale de la carte grise, le coût et la consommation de carburant, les stations les moins chères et les bornes de recharge.",
+   "ex": "barème kilométrique, carte grise",
+   "subcats": [
+    [
+     "Barème kilométrique",
+     "bareme|frais-reels"
+    ],
+    [
+     "Carte grise",
+     "carte-grise|chevaux"
+    ],
+    [
+     "Carburant",
+     "carburant|essence|mpg"
+    ],
+    [
+     "Recharge",
+     "recharge|electrique"
+    ]
+   ],
+   "examples": [
+    [
+     "Barème par cas",
+     "/bareme-kilometrique/"
+    ]
+   ],
+   "folds": [
+    [
+     "Textes officiels",
+     [
+      [
+       "Service-Public.fr",
+       "https://www.service-public.fr/"
+      ]
+     ]
+    ],
+    [
+     "Démarches",
+     [
+      [
+       "ANTS – Carte grise",
+       "https://immatriculation.ants.gouv.fr/"
+      ],
+      [
+       "Prix des carburants",
+       "https://www.prix-carburants.gouv.fr/"
+      ]
+     ]
+    ],
+    [
+     "Organismes",
+     [
+      [
+       "impots.gouv.fr",
+       "https://www.impots.gouv.fr/"
+      ],
+      [
+       "Sécurité routière",
+       "https://www.securite-routiere.gouv.fr/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "vie-quotidienne",
+   "name": "Vie quotidienne",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Électricité, jours entre deux dates, cuisine, animaux, textes et autres calculs du quotidien.",
+   "about": "Des calculateurs pratiques pour tous les jours : consommation électrique, nombre de jours entre deux dates, compte à rebours, chronomètre, recettes, âge du chien ou du chat, compteur de mots et plus encore.",
+   "ex": "électricité, jours, recette",
+   "subcats": [
+    [
+     "Électricité",
+     "electrique|consommation-electrique"
+    ],
+    [
+     "Dates et heures",
+     "jours|date|heure|chronometre|noel|age-calculator|minutes"
+    ],
+    [
+     "Cuisine",
+     "recette|cup|moule|riz|cafe|dinde|oeuf|pizza"
+    ],
+    [
+     "Achats",
+     "prix-au-kilo|voyage|abonnement"
+    ],
+    [
+     "Animaux",
+     "chien|chat"
+    ],
+    [
+     "Textes",
+     "mots|discours|frappe|lecture|nom-coreen|name"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "examens-et-bac",
+   "name": "Examens et bac",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Moyenne du bac, note pour une mention, rattrapage, moyenne de licence et sujets officiels en préparation.",
+   "about": "Calculateurs pour la moyenne du bac général et technologique, la note nécessaire pour une mention, le rattrapage, la moyenne de licence (ECTS) et la moyenne pondérée. Les sujets officiels du bac et du brevet avec correction sont en préparation.",
+   "ex": "moyenne du bac, mention",
+   "subcats": [
+    [
+     "Bac",
+     "bac|mention|rattrapage"
+    ],
+    [
+     "Études supérieures",
+     "licence|ects"
+    ],
+    [
+     "Moyennes et notes",
+     "moyenne|note"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "stock",
+   "slug": "bourse-et-placements",
+   "name": "Bourse et placements",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Rendement du dividende, rendement d’un placement, TCAM et simulation « si j’avais investi ».",
+   "about": "Calculateurs pour la bourse et les placements : rendement du dividende, taux de rendement avec versements, taux de croissance annuel moyen (TCAM) et simulation « si j’avais investi ».",
+   "ex": "dividende, TCAM",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "sante-et-horoscope",
+   "name": "Santé et horoscope",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "IMC, calories, sommeil, course à pied, cycle, QI, MBTI et horoscope chinois.",
+   "about": "Calculateurs santé, sport et bien-être, tests de QI et de personnalité, horoscope chinois et coréen. Les résultats sont donnés à titre indicatif et ne remplacent pas l’avis d’un médecin.",
+   "ex": "IMC, calories, allure",
+   "subcats": [
+    [
+     "Poids et nutrition",
+     "bmi|imc|calori|macro|masse|poids|metabolisme|proteines|glucides|eau|morphologie|ossature|taille-hanche"
+    ],
+    [
+     "Sport",
+     "allure|1rm|course|cardiaque|pas-|repetitions|randonnee|tapis|chrono|reaction"
+    ],
+    [
+     "Sommeil",
+     "sommeil"
+    ],
+    [
+     "Cycle et contraception",
+     "ovulation|regles|luteale|pilule|nidation|conception"
+    ],
+    [
+     "Tabac et alcool",
+     "tabac|alcool|cigarette|cafeine"
+    ],
+    [
+     "QI",
+     "iq|qi"
+    ],
+    [
+     "Personnalité",
+     "mbti|personality|compatib"
+    ],
+    [
+     "Horoscope",
+     "zodiac|saju|horoscope|annee-|pilier|kpop"
+    ]
+   ],
+   "examples": [
+    [
+     "QI par score",
+     "/iq/"
+    ],
+    [
+     "Signes par année",
+     "/zodiac/"
+    ],
+    [
+     "Piliers du jour",
+     "/saju/"
+    ],
+    [
+     "Duos MBTI",
+     "/mbti/"
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "grossesse-et-enfants",
+   "name": "Grossesse et enfants",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Date d’accouchement, indemnités maternité, croissance de bébé et calculs pour les enfants.",
+   "about": "Calculateurs pour la grossesse, les indemnités journalières maternité et les premières années de l’enfant. Les résultats sont indicatifs et ne remplacent pas le suivi médical.",
+   "ex": "date d’accouchement, bébé",
+   "subcats": [
+    [
+     "Grossesse",
+     "pregnancy|grossesse|accouchement|conception|nidation"
+    ],
+    [
+     "Maternité",
+     "maternite"
+    ],
+    [
+     "Bébé et enfant",
+     "bebe|enfant|premature|groupe-sanguin"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "maths",
+   "name": "Maths",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Pourcentages, fractions, géométrie, équations et statistiques.",
+   "about": "Calculateurs de mathématiques et de statistiques, avec le détail du calcul.",
+   "ex": "pourcentage, règle de trois",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "sciences",
+   "name": "Sciences",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physique et chimie : loi d’Ohm, masse volumique, force, gaz parfaits et plus.",
+   "about": "Calculateurs de physique et de chimie avec les formules pour suivre le raisonnement.",
+   "ex": "loi d’Ohm, masse volumique",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "informatique",
+   "name": "Informatique",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Conversion d’octets, générateur de mot de passe et autres outils techniques.",
+   "about": "Outils pour l’informatique : convertisseur d’octets et générateur de mot de passe.",
+   "ex": "octets, mot de passe",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "conversions",
+   "name": "Conversions",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Longueurs, poids, températures, tailles et formats à convertir.",
+   "about": "Convertisseurs de mesures et d’unités du quotidien – des pouces en cm aux pointures.",
+   "ex": "pouces en cm, pointure",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "jeux",
+   "name": "Jeux",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Petits jeux dans le navigateur.",
+   "about": "Des petits jeux qui se lancent directement dans le navigateur, sans installation.",
+   "ex": "jeux",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-et-entreprise",
+   "name": "IA et entreprise",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Coût des outils d’intelligence artificielle et calculs pour l’entreprise.",
+   "about": "Calculateurs sur le coût de l’intelligence artificielle et pour les entreprises.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "rules": [
+  [
+   "/fr/salaire/",
+   "gw"
+  ],
+  [
+   "/fr/horaire/",
+   "gw"
+  ],
+  [
+   "/fr/13e-mois/",
+   "gw"
+  ],
+  [
+   "/fr/rupture-conventionnelle/",
+   "gw"
+  ],
+  [
+   "/fr/calcul-tva/",
+   "tax"
+  ],
+  [
+   "/fr/droits-de-succession/",
+   "tax"
+  ],
+  [
+   "/fr/frais-de-notaire/",
+   "tax"
+  ],
+  [
+   "/fr/chomage/",
+   "benefits"
+  ],
+  [
+   "/fr/benefits/",
+   "benefits"
+  ],
+  [
+   "/fr/capacite-d-emprunt/",
+   "estate"
+  ],
+  [
+   "/fr/cotisations-micro-entrepreneur/",
+   "biz"
+  ],
+  [
+   "/fr/bareme-kilometrique/",
+   "car"
+  ],
+  [
+   "/fr/money/",
+   "money"
+  ],
+  [
+   "/fr/home/",
+   "tools"
+  ],
+  [
+   "/fr/health/",
+   "health"
+  ],
+  [
+   "/fr/iq/",
+   "health"
+  ],
+  [
+   "/fr/mbti/",
+   "health"
+  ],
+  [
+   "/fr/zodiac/",
+   "health"
+  ],
+  [
+   "/fr/saju/",
+   "health"
+  ],
+  [
+   "/fr/math/",
+   "math"
+  ],
+  [
+   "/fr/science/",
+   "sci"
+  ],
+  [
+   "/fr/tech/",
+   "tech"
+  ],
+  [
+   "/fr/convert/",
+   "conv"
+  ],
+  [
+   "/fr/examens/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/fr/age-calculator.html": "tools",
+  "/fr/calcul-budget-voyage.html": "tools",
+  "/fr/calcul-consommation-electrique-2.html": "tools",
+  "/fr/calcul-jours-entre-dates.html": "tools",
+  "/fr/chronometre-en-ligne.html": "tools",
+  "/fr/compte-a-rebours-noel.html": "tools",
+  "/fr/compteur-de-mots.html": "tools",
+  "/fr/korean-name-generator.html": "tools",
+  "/fr/calcul-heures-travail.html": "gw",
+  "/fr/allocation-rentree-scolaire.html": "benefits",
+  "/fr/rsa-parent-isole.html": "benefits",
+  "/fr/ce-qui-change-2027.html": "benefits",
+  "/fr/impot-revenu-2026.html": "tax",
+  "/fr/flat-tax-2026.html": "tax",
+  "/fr/credit-impot-emploi-domicile.html": "tax",
+  "/fr/pret-immobilier.html": "estate",
+  "/fr/calcul-epargne-retraite.html": "save",
+  "/fr/calcul-inflation.html": "save",
+  "/fr/calcul-interets-composes.html": "save",
+  "/fr/calcul-interets-composes-2.html": "save",
+  "/fr/epargne-de-precaution.html": "save",
+  "/fr/budget-50-30-20.html": "money",
+  "/fr/calcul-remboursement-dette.html": "money",
+  "/fr/bmi-calculator.html": "health",
+  "/fr/calcul-esperance-de-vie.html": "health",
+  "/fr/calcul-ovulation.html": "health",
+  "/fr/calcul-dose-mounjaro.html": "health",
+  "/fr/horoscope-coreen-2027.html": "health",
+  "/fr/test-compatibilite-kpop.html": "health",
+  "/fr/indemnites-journalieres-maternite.html": "baby",
+  "/fr/calcul-moyenne-bac.html": "exam",
+  "/fr/calculator.html": "math",
+  "/fr/percentage-calculator.html": "math",
+  "/fr/root-exponent-calculator.html": "math",
+  "/fr/scientific-calculator.html": "math",
+  "/fr/money/calcul-apport-immobilier.html": "estate",
+  "/fr/money/calcul-loyer-prorata.html": "estate",
+  "/fr/money/calcul-prix-m2.html": "estate",
+  "/fr/money/partage-loyer-colocation.html": "estate",
+  "/fr/money/calcul-capital-retraite.html": "save",
+  "/fr/money/calcul-taux-epargne.html": "save",
+  "/fr/money/convertisseur-apr-apy.html": "save",
+  "/fr/money/devenir-millionnaire.html": "save",
+  "/fr/money/interets-composes-quotidiens.html": "save",
+  "/fr/money/regle-de-72.html": "save",
+  "/fr/money/calcul-rendement-dividende.html": "stock",
+  "/fr/money/calcul-rendement-placement.html": "stock",
+  "/fr/money/calcul-tcam-cagr.html": "stock",
+  "/fr/money/si-javais-investi.html": "stock",
+  "/fr/money/calcul-roi.html": "biz",
+  "/fr/money/calcul-salaire-annuel.html": "gw",
+  "/fr/money/salaire-par-seconde.html": "gw",
+  "/fr/home/calcul-moyenne-ponderee.html": "exam",
+  "/fr/home/calcul-note-examen.html": "exam",
+  "/fr/home/note-necessaire-examen-final.html": "exam",
+  "/fr/home/calcul-consommation-carburant.html": "car",
+  "/fr/home/calcul-consommation-essence.html": "car",
+  "/fr/home/calcul-surface-m2.html": "estate",
+  "/fr/home/calcul-carrelage.html": "estate",
+  "/fr/home/convertir-heures-centiemes.html": "gw",
+  "/fr/home/calcul-cout-abonnements.html": "money",
+  "/fr/health/age-corrige-premature.html": "baby",
+  "/fr/health/calcul-taille-adulte-enfant.html": "baby",
+  "/fr/health/courbe-croissance-bebe-oms.html": "baby",
+  "/fr/health/groupe-sanguin-enfant.html": "baby",
+  "/fr/health/prise-de-poids-grossesse.html": "baby",
+  "/fr/health/quand-faire-test-grossesse.html": "baby",
+  "/fr/health/quantite-lait-bebe-par-jour.html": "baby",
+  "/fr/health/calcul-date-conception.html": "baby",
+  "/fr/health/calcul-date-nidation.html": "baby",
+  "/fr/math/calcul-percentile-qi.html": "health",
+  "/fr/convert/cholesterol-mg-dl-mmol-l.html": "health",
+  "/fr/convert/glycemie-mg-dl-mmol-l.html": "health"
+ },
+ "example_prefixes": [
+  "/fr/salaire/",
+  "/fr/horaire/",
+  "/fr/13e-mois/",
+  "/fr/rupture-conventionnelle/",
+  "/fr/calcul-tva/",
+  "/fr/droits-de-succession/",
+  "/fr/frais-de-notaire/",
+  "/fr/chomage/",
+  "/fr/capacite-d-emprunt/",
+  "/fr/cotisations-micro-entrepreneur/",
+  "/fr/bareme-kilometrique/",
+  "/fr/iq/",
+  "/fr/zodiac/",
+  "/fr/saju/",
+  "/fr/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Résultat indicatif. Il ne remplace pas un examen ni l’avis d’un médecin, d’une sage-femme ou d’un autre professionnel de santé.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits"
+ ],
+ "legal_note": "Montants estimés, sans garantie – ce n’est pas un conseil fiscal ni juridique. En cas de doute, vérifiez auprès de l’organisme concerné.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fin d’année · 13e mois et nouveautés 2027",
+   "sd": "Ce que l’on cherche le plus en ce moment",
+   "items": [
+    "/fr/prime-de-noel-13e-mois.html",
+    "/fr/ce-qui-change-2027.html",
+    "/fr/smic-2026.html",
+    "/fr/compte-a-rebours-noel.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "Déclaration de revenus",
+   "sd": "Ce que l’on cherche le plus en ce moment",
+   "items": [
+    "/fr/impot-revenu-2026.html",
+    "/fr/bareme-kilometrique-2026.html",
+    "/fr/plafond-per-deduction.html",
+    "/fr/credit-impot-garde-enfant.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Été · bac, congés et rentrée",
+   "sd": "Ce que l’on cherche le plus en ce moment",
+   "items": [
+    "/fr/note-necessaire-mention-bac.html",
+    "/fr/simulateur-rattrapage-bac.html",
+    "/fr/conges-payes.html",
+    "/fr/allocation-rentree-scolaire.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Bac : la note qu’il vous faut pour décrocher une mention",
+  "text": "Indiquez vos notes déjà connues et vos coefficients : vous voyez tout de suite la moyenne visée aux épreuves restantes pour obtenir assez bien, bien ou très bien.",
+  "href": "/fr/note-necessaire-mention-bac.html",
+  "sec": "À la une cette semaine",
+  "sd": "Ce que nous mettons en avant",
+  "omr_title": "Simulation"
+ },
+ "topics": [
+  {
+   "name": "Fin d’année",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/fr/prime-de-noel-13e-mois.html",
+    "/fr/ce-qui-change-2027.html",
+    "/fr/smic-2026.html",
+    "/fr/compte-a-rebours-noel.html"
+   ]
+  },
+  {
+   "name": "Quitter son emploi",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/fr/indemnite-rupture-conventionnelle.html",
+    "/fr/indemnite-licenciement.html",
+    "/fr/allocation-chomage.html",
+    "/fr/conges-payes.html"
+   ]
+  },
+  {
+   "name": "Acheter un logement",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/fr/capacite-d-emprunt.html",
+    "/fr/pret-immobilier.html",
+    "/fr/frais-de-notaire.html",
+    "/fr/money/calcul-apport-immobilier.html"
+   ]
+  },
+  {
+   "name": "Épargner",
+   "icon": "ic-save.svg",
+   "items": [
+    "/fr/livret-a-interets.html",
+    "/fr/calcul-interets-composes.html",
+    "/fr/calcul-objectif-epargne.html",
+    "/fr/plafond-per-deduction.html"
+   ]
+  },
+  {
+   "name": "Famille",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/fr/allocations-familiales.html",
+    "/fr/pregnancy-due-date-calculator.html",
+    "/fr/indemnites-journalieres-maternite.html",
+    "/fr/credit-impot-garde-enfant.html"
+   ]
+  },
+  {
+   "name": "Voiture",
+   "icon": "ic-car.svg",
+   "items": [
+    "/fr/bareme-kilometrique-2026.html",
+    "/fr/taxe-regionale-carte-grise.html",
+    "/fr/calcul-cout-carburant.html",
+    "/fr/carburant-moins-cher-autour-de-moi.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Comprendre son salaire",
+   "items": [
+    "/fr/salaire-brut-net.html",
+    "/fr/salaire-net-en-brut.html",
+    "/fr/heures-supplementaires.html",
+    "/fr/impot-revenu-2026.html"
+   ]
+  },
+  {
+   "title": "Fin de contrat",
+   "items": [
+    "/fr/indemnite-rupture-conventionnelle.html",
+    "/fr/indemnite-licenciement.html",
+    "/fr/allocation-chomage.html",
+    "/fr/conges-payes.html"
+   ]
+  },
+  {
+   "title": "SMIC et heures",
+   "items": [
+    "/fr/smic-2026.html",
+    "/fr/calcul-heures-travail.html",
+    "/fr/heures-supplementaires.html",
+    "/fr/prime-de-noel-13e-mois.html"
+   ]
+  },
+  {
+   "title": "Acheter un logement",
+   "items": [
+    "/fr/money/calcul-apport-immobilier.html",
+    "/fr/capacite-d-emprunt.html",
+    "/fr/pret-immobilier.html",
+    "/fr/frais-de-notaire.html"
+   ]
+  },
+  {
+   "title": "Se constituer une épargne",
+   "items": [
+    "/fr/epargne-de-precaution.html",
+    "/fr/livret-a-interets.html",
+    "/fr/calcul-interets-composes.html",
+    "/fr/calcul-epargne-retraite.html"
+   ]
+  },
+  {
+   "title": "Préparer la retraite",
+   "items": [
+    "/fr/pension-retraite.html",
+    "/fr/plafond-per-deduction.html",
+    "/fr/money/calcul-capital-retraite.html"
+   ]
+  },
+  {
+   "title": "Attendre un enfant",
+   "items": [
+    "/fr/pregnancy-due-date-calculator.html",
+    "/fr/indemnites-journalieres-maternite.html",
+    "/fr/allocations-familiales.html",
+    "/fr/credit-impot-garde-enfant.html"
+   ]
+  },
+  {
+   "title": "Voiture et trajets",
+   "items": [
+    "/fr/bareme-kilometrique-2026.html",
+    "/fr/taxe-regionale-carte-grise.html",
+    "/fr/calcul-cout-carburant.html",
+    "/fr/carte-bornes-recharge.html"
+   ]
+  },
+  {
+   "title": "Bac",
+   "items": [
+    "/fr/calcul-moyenne-bac.html",
+    "/fr/note-necessaire-mention-bac.html",
+    "/fr/simulateur-rattrapage-bac.html"
+   ]
+  },
+  {
+   "title": "Se lancer en micro-entreprise",
+   "items": [
+    "/fr/cotisations-micro-entrepreneur.html",
+    "/fr/cotisations-micro-entrepreneur/acre-2026.html",
+    "/fr/cotisations-micro-entrepreneur/versement-liberatoire.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Textes officiels",
+   [
+    [
+     "Légifrance – Code du travail",
+     "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+    ],
+    [
+     "Légifrance – Code général des impôts",
+     "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/"
+    ]
+   ]
+  ],
+  [
+   "Démarches",
+   [
+    [
+     "Service-Public.fr",
+     "https://www.service-public.fr/"
+    ],
+    [
+     "impots.gouv.fr",
+     "https://www.impots.gouv.fr/"
+    ]
+   ]
+  ],
+  [
+   "Organismes",
+   [
+    [
+     "Urssaf",
+     "https://www.urssaf.fr/"
+    ],
+    [
+     "France Travail",
+     "https://www.francetravail.fr/"
+    ],
+    [
+     "Ministère de l’Économie",
+     "https://www.economie.gouv.fr/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "email",
+  "sms",
+  "x",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/fr/korean-saju-calculator.html": {
+   "sub": "Transformez votre date, votre heure et votre lieu de naissance en huit caractères du saju coréen, puis découvrez vos Cinq Éléments et vos cycles de chance.",
+   "desc": "Calculateur gratuit de saju coréen (Quatre Piliers du destin) : saisissez votre date, votre heure et votre ville de naissance pour obtenir vos huit caractères, vos Cinq Éléments et vos cycles de chance décennaux."
+  }
+ },
+ "exam": {
+  "home_h1_html": "Examens et bac <b>sujets et calculs</b>",
+  "home_lead": "Calculez votre moyenne du bac, la note qu’il vous faut pour une mention ou le rattrapage. Les sujets officiels du bac et du brevet avec correction sont en préparation.",
+  "search_ph": "Rechercher : bac, brevet, mention…",
+  "rows": [
+   [
+    "Bac et brevet",
+    "group:vestibular,outro"
+   ],
+   [
+    "Concours",
+    "group:policia,servidor,militar,professor,licenca"
+   ],
+   [
+    "Accès direct",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Moyenne du bac",
+    "/fr/calcul-moyenne-bac.html"
+   ],
+   [
+    "Note pour une mention",
+    "/fr/note-necessaire-mention-bac.html"
+   ],
+   [
+    "Simulateur de rattrapage",
+    "/fr/simulateur-rattrapage-bac.html"
+   ],
+   [
+    "Moyenne du bac technologique",
+    "/fr/calcul-moyenne-bac-technologique.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "Bac et brevet",
+   "outro": "Bac et brevet",
+   "licenca": "Concours",
+   "servidor": "Concours",
+   "policia": "Concours",
+   "militar": "Concours",
+   "professor": "Concours"
+  },
+  "tabs": [
+   "Bac et brevet",
+   "Concours",
+   "Tout"
+  ],
+  "tabs_all": "Tout",
+  "names": {
+   "bac-francais": "Bac de français (épreuve anticipée)",
+   "bac-philosophie": "Bac de philosophie",
+   "dnb": "Brevet des collèges (DNB)",
+   "gardien-de-la-paix": "Concours de gardien de la paix"
+  },
+  "orgs": {
+   "bac-francais": "Ministère de l’Éducation nationale",
+   "bac-philosophie": "Ministère de l’Éducation nationale",
+   "dnb": "Ministère de l’Éducation nationale",
+   "gardien-de-la-paix": "Police nationale"
+  },
+  "notes": {
+   "bac-francais": "Épreuve écrite de 4 h, coefficient 5 : un sujet au choix (commentaire ou dissertation), noté sur 20.",
+   "bac-philosophie": "Épreuve écrite de 4 h : un sujet au choix parmi trois (deux dissertations, une explication de texte), noté sur 20, coefficient 8."
+  },
+  "part_strip_year": true,
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} question {q}",
+  "t_and": " et ",
+  "t_title_n": "{ex} {y} : corrigé des sujets {a} et {b}",
+  "t_title_1": "{ex} {y} sujet {a} : corrigé et correction",
+  "t_title_0": "{ex} {y}{secs} : corrigé et correction",
+  "t_desc": "{ex} {y} – {what}. Corrigé officiel{cads} : cochez vos réponses en ligne et voyez tout de suite vos bonnes réponses.",
+  "t_desc_cads": " pour les sujets {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " : corrigé et correction",
+  "t_nopt": "{n} réponses possibles ({a}–{b})",
+  "t_secs": "{s} : questions {a} à {b}",
+  "t_faq_score_q": "Comment est noté le {ex} ?",
+  "t_faq_tri_q": "Combien de bonnes réponses faut-il au {ex} {y} ?",
+  "t_faq_tri_a": "Cela dépend du barème : {tri}",
+  "t_years_q": "Quelles années du {ex} sont disponibles ?",
+  "t_years_a": "Les années dont le corrigé officiel a été vérifié ont le bouton ▶. Les autres sont marquées « {prep} » tant que nous n’avons pas vérifié le corrigé.",
+  "t_about_ex": "À propos : {ex}",
+  "t_ncad": "Sujets : {n}",
+  "t_home_title": "{cat} : moyenne, mention et sujets officiels | {site}",
+  "t_no_cad_faq": true,
+  "t_card_only": "Grille de réponses avec corrigé",
+  "t_card_only_note": "Le sujet n’est pas publié librement. Cochez les réponses que vous avez données : la correction est immédiate.",
+  "k_nof": "{n} parmi {o}",
+  "ban_new": "Nouveau : {exam} {year} à corriger",
+  "ban_sub": "Sujets : {n} · corrigé officiel · correction immédiate",
+  "solve_h": "Épreuves à corriger",
+  "solve_sd": "Choisissez par type ou par épreuve",
+  "latest_h": "Publiés récemment",
+  "most_h": "Les plus corrigés",
+  "most_empty": "Dès que des corrections auront été faites, les épreuves les plus utilisées apparaîtront ici.",
+  "about_h": "À propos de cette rubrique",
+  "about": "Nous rassemblons les sujets et corrigés publiés par le ministère de l’Éducation nationale et les vérifions avant de les mettre en ligne. En attendant, les calculateurs de moyenne et de mention vous aident à préparer le bac. Seul le jury délivre la note officielle.",
+  "prep": "en préparation",
+  "resolve": "▶ Corriger",
+  "write": "✎ Rédiger",
+  "year_col": "Année",
+  "files_col": "Sujets et correction",
+  "tab_all": "Tout",
+  "essay_tab": "Rédaction",
+  "list_h1": "{exam} <b>sujets corrigés</b> {y0}–{y1}",
+  "list_title": "{exam} : sujets et corrigés {y0}–{y1}",
+  "list_desc": "Sujets officiels du {exam} ({org}) : cochez vos réponses et voyez tout de suite vos bonnes réponses.",
+  "chips_org": "{org} · officiel",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} réponses possibles",
+  "chips_days": "{n} épreuves",
+  "chips_essay": "Rédaction",
+  "saved_h": "⭐ Mes épreuves favorites",
+  "saved_empty": "Touchez ☆ sur une épreuve pour la retrouver ici. Uniquement sur cet appareil.",
+  "save": "☆ Garder l’épreuve",
+  "saved": "★ Gardée",
+  "round_title": "{exam} {year} : sujets officiels et corrigé",
+  "round_desc": "Sujets officiels et corrigé du {exam} {year} ({org}). Cochez vos réponses et voyez tout de suite vos bonnes réponses.",
+  "round_h1": "{exam} {year} <b>corrigé par sujet</b>",
+  "round_lead": "Sujets officiels du {exam} {year} ({org}). Choisissez votre sujet ; ▶ Corriger ouvre une nouvelle fenêtre avec la grille de réponses et la correction immédiate.",
+  "applied": "Épreuve du {d}",
+  "pick_part": "Choisissez votre sujet. ▶ Corriger ouvre la grille de réponses ; une fois tout coché, la correction s’affiche.",
+  "file_prova": "Sujet",
+  "file_gab": "Corrigé officiel",
+  "file_essay": "Rédaction – sujet et documents dans le sujet officiel",
+  "official": "fichier officiel",
+  "whole": "▶ {part} en entier · {n} questions{t}",
+  "map_h": "Les réponses d’un coup d’œil",
+  "map_hint": "Touchez un numéro pour voir la réponse",
+  "map_info": "Touchez un numéro pour voir la réponse officielle et chercher une explication.",
+  "annulled": "toutes acceptées",
+  "open_item": "hors barème",
+  "gab": "Rép.",
+  "vote_h": "Comment avez-vous trouvé l’épreuve ?",
+  "vote_note": "Votre avis reste sur cet appareil.",
+  "votes": [
+   "Très difficile",
+   "Difficile",
+   "Moyenne",
+   "Facile",
+   "Très facile"
+  ],
+  "how_h": "Comment se déroule le {exam} {year}",
+  "how_resolver_h": "Comment fonctionne « Corriger »",
+  "how_resolver": "Touchez ▶ Corriger à côté de votre sujet. Une fenêtre s’ouvre avec la grille de réponses et un chronomètre. Cochez vos réponses, puis touchez « Terminer » : vous voyez tout de suite combien de réponses sont justes.",
+  "tri_h": "Pourquoi la note ne dépend pas que des bonnes réponses",
+  "tri": "Quand une épreuve est notée selon un barème pondéré, la difficulté de chaque question compte aussi. Nous affichons donc le nombre de bonnes réponses.",
+  "faq": [
+   [
+    "D’où vient le corrigé ?",
+    "Du corrigé officiel publié par le {org}. Les questions neutralisées sont comptées comme justes."
+   ],
+   [
+    "Puis-je corriger seulement une partie ?",
+    "Oui. Vous pouvez toucher « Terminer » à tout moment ; les questions non cochées comptent comme vides."
+   ],
+   [
+    "Mon sujet est différent. Est-ce que ça marche quand même ?",
+    "Choisissez votre sujet dans la liste : chaque sujet a son propre corrigé."
+   ],
+   [
+    "Le résultat me dit-il si j’ai réussi ?",
+    "Non. Vous voyez le nombre de bonnes réponses. Seul le jury délivre la note officielle."
+   ]
+  ],
+  "other_years": "{exam} – autres sessions",
+  "see_also": "Voir aussi",
+  "src": "Source : {org} – sujets et corrigés officiels ({lic}).",
+  "lang_choice": "Langue vivante",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Reprendre",
+  "r_side": "⧉ Côte à côte",
+  "r_newtab": "Ouvrir le sujet dans un nouvel onglet",
+  "r_close": "✕ Fermer",
+  "r_finish": "Terminer",
+  "r_card": "Grille de réponses",
+  "r_card_hint": "Cochez vos réponses. Touchez à nouveau pour effacer.",
+  "r_done": "Tout est coché !",
+  "r_done_s": "Corrigez maintenant ou relisez encore une fois.",
+  "r_done_go": "Corriger maintenant",
+  "r_done_no": "Relire",
+  "r_tools": {
+   "view": "Voir",
+   "tx": "T Texte",
+   "pen": "✎ Stylo",
+   "pen2": "Stylo rouge",
+   "ul": "Souligner",
+   "hl": "Surligneur",
+   "er": "Gomme",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Effacer"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "Le sujet s’ouvre depuis le site officiel. S’il ne s’affiche pas ici, utilisez « Ouvrir le sujet dans un nouvel onglet » ou « Côte à côte ». Le stylo et le surligneur dessinent sur une couche de notes par-dessus.",
+  "r_nopdf": "Le sujet de cette épreuve n’est pas publié librement. Cochez à droite les réponses que vous avez données : la correction utilise le corrigé officiel.",
+  "r_res_h": "Résultat",
+  "r_ok": "Justes",
+  "r_wrong": "Fausses",
+  "r_blank": "Vides",
+  "r_by_area": "Par partie",
+  "r_wrong_list": "Fausses ou vides",
+  "r_redo": "Refaire seulement les erreurs",
+  "r_again": "Recommencer",
+  "r_video": "▶ Chercher une vidéo d’explication",
+  "r_video_q": "{exam} {year} question {q}",
+  "r_sisu": "Calculer ma moyenne",
+  "r_hist_h": "Historique",
+  "r_hist_empty": "Vos corrections apparaîtront ici.",
+  "r_autosave_h": "Enregistré automatiquement",
+  "r_autosave": [
+   "Vos réponses et le temps restant sont gardés : la prochaine fois, « Reprendre » s’affiche.",
+   "Le stylo et le surligneur sont gardés pour chaque épreuve.",
+   "Chaque correction rejoint l’historique, avec « Refaire seulement les erreurs »."
+  ],
+  "r_continue": "Vous avez une correction en cours. La reprendre ?",
+  "r_continue_yes": "Reprendre",
+  "r_continue_no": "Recommencer",
+  "r_other_years": "Même épreuve, autres sessions",
+  "r_timeup": "Le temps est écoulé. L’épreuve a été corrigée.",
+  "r_annulled_note": "Les questions neutralisées sont comptées comme justes.",
+  "e_title": "{exam} {year} · Rédaction",
+  "e_start": "Commencer",
+  "e_theme": "Sujet",
+  "e_theme_note": "Le sujet et les documents figurent dans le sujet officiel. Ouvrez-le pour lire la consigne.",
+  "e_open_pdf": "Ouvrir le sujet officiel",
+  "e_open_rubric": "Critères d’évaluation officiels",
+  "e_sheet": "Copie",
+  "e_lines": "{n} lignes",
+  "e_modes": [
+   "Lignes",
+   "✎ Stylo",
+   "⌨ Clavier"
+  ],
+  "e_ph": "Rédigez ici comme sur la copie officielle…",
+  "e_count": "{l} lignes · {w} mots",
+  "e_limit": "{lim}",
+  "e_send": "Rendre et évaluer",
+  "e_self_h": "Auto-évaluation selon les critères officiels",
+  "e_self_note": "Pour chaque critère, choisissez le niveau atteint par votre copie au regard des critères officiels.",
+  "e_total": "Note estimée",
+  "e_tips_h": "Avant de rendre",
+  "e_video": "▶ Vidéos sur la rédaction",
+  "e_video_q": "{exam} {year} rédaction",
+  "e_clear": "Effacer la copie",
+  "e_saved": "Brouillon enregistré sur cet appareil",
+  "side_upcoming": "📅 Prochaines épreuves",
+  "side_upcoming_sm": "· dates officielles",
+  "side_solve": "⭐ À corriger maintenant",
+  "side_saved": "⭐ Mes épreuves favorites",
+  "solve_slug": "corriger.html",
+  "essay_slug": "redaction.html",
+  "result_link": "/fr/calcul-moyenne-bac.html",
+  "upcoming": []
+ }
+}
