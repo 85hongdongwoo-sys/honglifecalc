@@ -1,5 +1,5 @@
 """writes build/redesign/data/mx.json (Mexican Spanish strings for the redesign engine) — 2026-12-23"""
-import json, os
+import json, re, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -233,17 +233,17 @@ CATS = [
      "folds": [["Admisión", [["Ceneval", "https://ceneval.edu.mx/"], ["Pase reglamentado UNAM (DGAE)", "https://repositorio.dgae.unam.mx/pdfs/Pase2026_ENP.pdf"]]]]},
     # common 9 (sidebar 12-grid)
     {"id": "stock", "slug": "acciones-y-fondos", "name": "Acciones y fondos", "icon": "ic-stock.svg", "scope": "common",
-     "desc": "Rendimiento, dividendos y crecimiento de inversiones en bolsa.",
-     "about": "Calculadoras para invertir en acciones y fondos: rendimiento, dividendos y crecimiento anual.", "ex": "dividendos, rendimiento", "subcats": [], "examples": []},
+     "desc": "Rendimiento de cuentas, CETES, acciones y fondos.",
+     "about": "Herramientas para comparar dónde rinde más tu dinero (cuentas con rendimiento y CETES) y para invertir en acciones y fondos.", "ex": "cajita, rendimiento", "subcats": [["Cuentas y CETES", "rinde|cetes"]], "examples": []},
     {"id": "health", "slug": "salud-y-bienestar", "name": "Salud y bienestar", "icon": "ic-health.svg", "scope": "common",
      "desc": "Salud, dosis y bienestar: resultados informativos.",
      "about": "Calculadoras de salud y bienestar. Los resultados son informativos y no sustituyen la consulta con un médico o profesional de la salud.",
-     "ex": "dosis, salud", "subcats": [["Medicamentos", "dosis|mounjaro"]], "examples": [],
+     "ex": "IMC, dosis", "subcats": [["Peso e IMC", "imc"], ["Medicamentos", "dosis|mounjaro"]], "examples": [],
      "folds": [["Dependencias", [["Secretaría de Salud", "https://www.gob.mx/salud"], ["COFEPRIS", "https://www.gob.mx/cofepris"]]]]},
     {"id": "baby", "slug": "embarazo-e-hijos", "name": "Embarazo e hijos", "icon": "ic-baby.svg", "scope": "common",
      "desc": "Embarazo, bebé e hijos.",
      "about": "Calculadoras para el embarazo y los primeros años del bebé. Los resultados son informativos y no sustituyen el seguimiento médico.",
-     "ex": "embarazo, bebé", "subcats": [], "examples": []},
+     "ex": "semanas de embarazo", "subcats": [["Embarazo", "embarazo"]], "examples": []},
     {"id": "math", "slug": "matematicas-y-estadistica", "name": "Matemáticas y estadística", "icon": "ic-math.svg", "scope": "common",
      "desc": "Porcentajes, fracciones, geometría, estadística y más.",
      "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso.", "ex": "porcentaje, área", "subcats": [], "examples": []},
@@ -281,6 +281,10 @@ OVERRIDES = {
     M + "calculadora-aciertos-examen-admision.html": "exam",
     M + "calculadora-dosis-mounjaro.html": "health",
     M + "declaracion-anual/devolucion-isr-credito-hipotecario.html": "tax",
+    # 공용 분야 현지 도구 첫 묶음 (build/pages/mx_common1.py, 2026-12-24)
+    M + "inversion/donde-rinde-mas-mi-dinero.html": "stock",
+    M + "embarazo/semanas-de-embarazo.html": "baby",
+    M + "salud/imc.html": "health",
 }
 RULES = [[M + "sueldo/", "gw"], [M + "aguinaldo/", "gw"], [M + "finiquito/", "gw"], [M + "horas-extra/", "gw"],
          [M + "declaracion-anual/", "tax"], [M + "iva/", "tax"], [M + "benefits/", "benefits"], [M + "cetes/", "save"],
@@ -323,7 +327,8 @@ FLOWS = [
     {"title": "Horas extra y jornada", "items": [M + "calculadora-horas-extra.html", M + "horas-extra/horas-extra-dobles-y-triples-2026.html", M + "horas-extra/jornada-40-horas-calendario.html"]},
     {"title": "Impuestos del año", "items": [M + "calculadora-isr.html", M + "declaracion-anual-isr.html", M + "declaracion-anual/deducciones-personales-2026-topes.html"]},
     {"title": "Comprar casa", "items": [M + "credito-hipotecario.html", M + "calculadora-tabla-amortizacion.html", M + "declaracion-anual/devolucion-isr-credito-hipotecario.html"]},
-    {"title": "Hacer crecer tu dinero", "items": [M + "calculadora-fondo-de-emergencia.html", M + "calculadora-cetes.html", M + "calculadora-interes-compuesto.html", M + "calculadora-meta-de-ahorro.html"]},
+    {"title": "Hacer crecer tu dinero", "items": [M + "calculadora-fondo-de-emergencia.html", M + "inversion/donde-rinde-mas-mi-dinero.html", M + "calculadora-cetes.html", M + "calculadora-interes-compuesto.html", M + "calculadora-meta-de-ahorro.html"]},
+    {"title": "Embarazo y maternidad", "items": [M + "embarazo/semanas-de-embarazo.html", M + "calculadora-incapacidad-maternidad-imss.html"]},
     {"title": "Del bachillerato a la universidad", "items": [M + "calculadora-promedio-bachillerato.html", M + "calculadora-pase-reglamentado-unam.html", M + "calculadora-puntaje-udg.html", M + "calculadora-aciertos-examen-admision.html"]},
 ]
 
@@ -503,6 +508,7 @@ EXAM = {
     "t_cad_faq_q": "¿Cómo califico el {ex} {y} de {cad}?",
     "t_cad_faq_a": "En esta página abre la sección “{cad}” y toca ▶. La hoja de respuestas ya trae la clave oficial{ann}.",
     "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como correctas",
+    "t_title_s": ["{ex} {y}: clave de respuestas oficial"],  # 회차 제목 짧은 꼬리말 (미국 데이터에 새로 생긴 열쇠, 멕시코는 회차가 없어 쓰이지 않음 — 2026-12-24)
 }
 
 # every exam key that the US file has must exist (no Portuguese fallbacks on screen)
@@ -540,5 +546,10 @@ D["src_sub"] = {
                                             ["Coste del combustible", "Costo del combustible"]],
     "/mx/calculadora-consumo-electrico.html": [["\"Coste del periodo\"", "\"Costo del periodo\""], ["\"Coste al año\"", "\"Costo al año\""], ["\"Coste al día\"", "\"Costo al día\""]],
 }
+# 화면 글자에 한국어·영어 틀 글자가 남으면 멈춤 (2026-12-24)
+_txt = json.dumps(D, ensure_ascii=False)
+assert not re.search(r'[\uac00-\ud7a3]', _txt), 'hangul in mx.json'
+_vis = json.dumps([D['s'], [{k: c.get(k) for k in ('name', 'desc', 'about', 'ex')} for c in CATS], TOPICS, FLOWS], ensure_ascii=False)
+assert not re.findall(r'\b(?:the|calculator|savings|pregnancy|weight)\b', _vis, re.I), 'english words in mx.json'
 json.dump(D, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('wrote', OUT)

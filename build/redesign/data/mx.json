@@ -104,7 +104,10 @@
   "/mx/calculadora-consumo-electrico.html": "tools",
   "/mx/calculadora-aciertos-examen-admision.html": "exam",
   "/mx/calculadora-dosis-mounjaro.html": "health",
-  "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html": "tax"
+  "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html": "tax",
+  "/mx/inversion/donde-rinde-mas-mi-dinero.html": "stock",
+  "/mx/embarazo/semanas-de-embarazo.html": "baby",
+  "/mx/salud/imc.html": "health"
  },
  "example_prefixes": [
   "/mx/sueldo/sueldo-neto-",
@@ -283,9 +286,17 @@
    "title": "Hacer crecer tu dinero",
    "items": [
     "/mx/calculadora-fondo-de-emergencia.html",
+    "/mx/inversion/donde-rinde-mas-mi-dinero.html",
     "/mx/calculadora-cetes.html",
     "/mx/calculadora-interes-compuesto.html",
     "/mx/calculadora-meta-de-ahorro.html"
+   ]
+  },
+  {
+   "title": "Embarazo y maternidad",
+   "items": [
+    "/mx/embarazo/semanas-de-embarazo.html",
+    "/mx/calculadora-incapacidad-maternidad-imss.html"
    ]
   },
   {
@@ -1075,10 +1086,15 @@
    "name": "Acciones y fondos",
    "icon": "ic-stock.svg",
    "scope": "common",
-   "desc": "Rendimiento, dividendos y crecimiento de inversiones en bolsa.",
-   "about": "Calculadoras para invertir en acciones y fondos: rendimiento, dividendos y crecimiento anual.",
-   "ex": "dividendos, rendimiento",
-   "subcats": [],
+   "desc": "Rendimiento de cuentas, CETES, acciones y fondos.",
+   "about": "Herramientas para comparar dónde rinde más tu dinero (cuentas con rendimiento y CETES) y para invertir en acciones y fondos.",
+   "ex": "cajita, rendimiento",
+   "subcats": [
+    [
+     "Cuentas y CETES",
+     "rinde|cetes"
+    ]
+   ],
    "examples": []
   },
   {
@@ -1089,8 +1105,12 @@
    "scope": "common",
    "desc": "Salud, dosis y bienestar: resultados informativos.",
    "about": "Calculadoras de salud y bienestar. Los resultados son informativos y no sustituyen la consulta con un médico o profesional de la salud.",
-   "ex": "dosis, salud",
+   "ex": "IMC, dosis",
    "subcats": [
+    [
+     "Peso e IMC",
+     "imc"
+    ],
     [
      "Medicamentos",
      "dosis|mounjaro"
@@ -1121,8 +1141,13 @@
    "scope": "common",
    "desc": "Embarazo, bebé e hijos.",
    "about": "Calculadoras para el embarazo y los primeros años del bebé. Los resultados son informativos y no sustituyen el seguimiento médico.",
-   "ex": "embarazo, bebé",
-   "subcats": [],
+   "ex": "semanas de embarazo",
+   "subcats": [
+    [
+     "Embarazo",
+     "embarazo"
+    ]
+   ],
    "examples": []
   },
   {
@@ -1450,7 +1475,10 @@
   "t_no_cad_faq": true,
   "t_cad_faq_q": "¿Cómo califico el {ex} {y} de {cad}?",
   "t_cad_faq_a": "En esta página abre la sección “{cad}” y toca ▶. La hoja de respuestas ya trae la clave oficial{ann}.",
-  "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como correctas"
+  "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como correctas",
+  "t_title_s": [
+   "{ex} {y}: clave de respuestas oficial"
+  ]
  },
  "src_sub": {
   "/mx/calculadora-gasto-gasolina.html": [

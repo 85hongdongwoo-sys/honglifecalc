@@ -1,56 +1,51 @@
 {
  "cc": "ca",
- "lang": "fr-CA",
- "exam": "Mathematics 30–1 Diploma Examination (Mathématiques 30–1)",
+ "lang": "en-CA",
+ "exam": "Mathematics 30–1 Diploma Examination",
  "slug": "alberta-diploma-math-30-1",
  "group": "outro",
  "group_local": "Diploma Examination (Alberta)",
  "org": "Alberta Education",
- "official_url": null,
+ "official_url": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-diploma-exam-math-30-1-released-Items-2019.pdf",
  "applicants": null,
  "license": {
   "level": "△",
-  "text": "© Alberta Education – link + scoring only",
-  "src": "https://www.alberta.ca/system/files/edc-released-materials-2019-math-30-1.pdf",
-  "rehost": false
+  "text": "Copyright the Crown in Right of Alberta (Alberta Education) and its licensors. All rights reserved — special permission to reproduce is given only to Alberta educators, for non-profit educational use. Link + scoring only.",
+  "rehost": false,
+  "src": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-diploma-exam-math-30-1-released-Items-2019.pdf"
  },
  "format": {
   "options": "ABCD",
   "wrong_penalty": 0,
   "scoring": "count",
-  "notes_local": "Released items: 24 multiple choice + 8 numerical response + 3 written response. Written response marked '-'."
+  "notes_local": "Released items (part of the real exam): multiple choice A–D and numerical response. Only questions with one exact answer are marked."
  },
  "scale_table_src": null,
- "todo_local": "이 파일은 프랑스어판 공개본(2019년 1월). 영어판 주소와 다른 해 공개본 주소 못 찾음. lang 필드는 내용 언어 기준 fr-CA — 사이트 페이지 언어와 다를 수 있음.",
- "checked": "2026-12-23",
+ "todo_local": "2026-12-24: 프랑스어판 대신 영어판 2019 공개본으로 바꿈, 2017 공개본 추가 — 공식 PDF 정답표를 두 번 따로 읽어 일치. 2018·2020–2026 영어 공개본 주소는 검색으로 못 찾음. 시험 시간은 공개 문항(일부)이라 넣지 않음.",
+ "checked": "2026-12-24",
  "rounds": [
   {
    "year": 2019,
-   "label_local": "January 2019 Diploma Examination – Released Materials (French version)",
+   "label_local": "January 2019 Diploma Examination – Released Items",
    "date": null,
    "duration_min": null,
    "sections": [
     {
-     "name_local": "Multiple choice",
+     "name_local": "Multiple choice (MC1–MC24)",
      "from": 1,
      "to": 24
     },
     {
-     "name_local": "Numerical response",
+     "name_local": "Numerical response (NR1–NR8)",
      "from": 25,
      "to": 32
-    },
-    {
-     "name_local": "Written response",
-     "from": 33,
-     "to": 35
     }
    ],
    "files": [
     {
      "kind": "prova",
-     "url": "https://www.alberta.ca/system/files/edc-released-materials-2019-math-30-1.pdf",
-     "label_local": "Released items with key (Alberta Education)"
+     "url": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-diploma-exam-math-30-1-released-Items-2019.pdf",
+     "label_local": "Released items with answer key (Alberta Education)"
     }
    ],
    "key": [
@@ -85,33 +80,91 @@
     "num:2.25",
     "num:15",
     "num:132",
-    "-",
-    "-",
-    "-",
     "-"
    ],
-   "key_variants": {
-    "25": "numerical response: 135",
-    "26": "numerical response: 6,25",
-    "27": "numerical response: 5,95",
-    "28": "numerical response: 28",
-    "29": "numerical response: 2,25",
-    "30": "numerical response: 15",
-    "31": "numerical response: 132",
-    "32": "numerical response: 34, 43"
-   },
    "annulled": [],
-   "key_src": "https://www.alberta.ca/system/files/edc-released-materials-2019-math-30-1.pdf",
-   "key_checked": null,
-   "merged_from": [
-    "_add"
-   ]
-  }
- ],
- "merge_notes_local": [
+   "options_per_item": {
+    "32": "num"
+   },
+   "key_src": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-diploma-exam-math-30-1-released-Items-2019.pdf",
+   "key_checked": "2026-12-24",
+   "notes_local": "Answer sheet numbers 25–32 are NR1–NR8 in the booklet. NR answers with more than one correct answer or 'any order' are not marked here (shown as 'not marked'). The 3 written-response questions are not marked here."
+  },
   {
-   "from": "_add",
-   "note": "이 파일은 프랑스어판 공개본(2019년 1월). 영어판 주소와 다른 해 공개본 주소 못 찾음. lang 필드는 내용 언어 기준 fr-CA — 사이트 페이지 언어와 다를 수 있음."
+   "year": 2017,
+   "label_local": "April 2017 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice (MC1–MC28)",
+     "from": 1,
+     "to": 28
+    },
+    {
+     "name_local": "Numerical response (NR1–NR12)",
+     "from": 29,
+     "to": 40
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-released-items-2017.pdf",
+     "label_local": "Released items with answer key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "A",
+    "C",
+    "D",
+    "A",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "C",
+    "D",
+    "num:321",
+    "num:126",
+    "-",
+    "-",
+    "num:4",
+    "num:2.25",
+    "num:423",
+    "num:10.5",
+    "num:105",
+    "-",
+    "num:30",
+    "num:1890"
+   ],
+   "annulled": [],
+   "options_per_item": {
+    "31": "num",
+    "32": "num",
+    "38": "num"
+   },
+   "key_src": "https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-released-items-2017.pdf",
+   "key_checked": "2026-12-24",
+   "notes_local": "Answer sheet numbers 29–40 are NR1–NR12 in the booklet. NR answers with more than one correct answer or 'any order' are not marked here (shown as 'not marked'). "
   }
  ]
 }

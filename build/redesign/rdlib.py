@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261223k'
+ASSET_V = '20261224a'  # rd-exam.js: 글쓰기 채점 항목 공식 배점(pt) + 채점 안 하는 숫자 문항 입력 칸(ca) (2026-12-24)
 
 
 def esc(s):
@@ -324,7 +324,7 @@ def fmt_d(d, D=None):
         if D and D.get('date_order') == 'md':  # 미국식 월/일
             return '%s/%s' % (m, dd)
         if D and D.get('date_fmt'):  # 중국 12月23日 (데이터 파일 "date_fmt": "{m}月{d}日", zh 2026-12-23)
-            return D['date_fmt'].replace('{dd}', dd).replace('{mm}', m).replace('{m}', str(int(m))).replace('{d}', str(int(dd)))  # {dd}.{mm} = 05.01 (tr 2026-12-23)
+            return D['date_fmt'].replace('{mon}', D['months'][int(m) - 1] if D.get('months') else m).replace('{dd}', dd).replace('{mm}', m).replace('{m}', str(int(m))).replace('{d}', str(int(dd)))  # {dd}.{mm} = 05.01 (tr 2026-12-23), {mon} {d} = Dec 24 (데이터 파일 "months", ca 2026-12-24)
         if D and D.get('date_sep'):  # 독일 23.12.
             return '%s%s%s%s' % (dd, D['date_sep'], m, D['date_sep'])
         return '%s/%s' % (dd, m)

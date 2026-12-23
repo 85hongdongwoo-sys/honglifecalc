@@ -87,6 +87,7 @@
       html += '<div class="ar2">' + (sn(s.name_local) ? esc(sn(s.name_local)) + ' · ' : '') + s.from + '–' + s.to + '</div>';
       for (var q = s.from; q <= s.to; q++) {
         var k = keyOf(q), oq = optsOf(q), multi = k && /^[A-Z]{2,}$/.test(k) || /of:/.test(k || '') || (!!k && !/^num:/.test(k) && k.split('|').some(function (x) { return x.length > 1 && x.split('').every(function (c) { return oq.indexOf(c) >= 0; }); })); /* "14"·"CE" = 모두 골라야 정답, "14|25" = 두 개 고르는 조합 중 하나 — 숫자 보기(일본 看護師·医師)도 (jp) */ /* "14" = 둘 다 골라야 정답 (일본 看護師·薬剤師, jp) */
+        if (k === '-' && oq.join('') === 'num') { html += '<div class="q2" data-q="' + q + '" data-num="1"><span>' + q + '</span><input type="text" inputmode="text" class="qnum" maxlength="8" placeholder="—" aria-label="' + q + '"></div>'; continue; } /* 채점 안 하는 숫자 입력 문항: 시험 파일 options_per_item "num" + 정답 "-" (앨버타 NR '답 여러 개', ca 2026-12-24) */
         if (/^num:/.test(k || '')) { html += '<div class="q2" data-q="' + q + '" data-num="1"><span>' + q + '</span><input type="text" inputmode="' + (/[-.,]/.test(k) ? 'text' : 'numeric') + '" class="qnum" maxlength="' + Math.max(8, k.length) + '" aria-label="' + q + '"></div>'; continue; } /* 숫자 입력 문항 "num:040" (jp 医師, 텍사스 격자 -0.2 등) */
         html += '<div class="q2" data-q="' + q + '"' + (multi ? ' data-m="1"' : '') + '><span>' + q + '</span>' + optsOf(q).map(function (o) { return '<button type="button" data-o="' + o + '">' + o + '</button>'; }).join('') + '</div>';
       }
@@ -361,7 +362,10 @@
       running = false; clearInterval(tick); save();
       var L = count(), box = $('#ex-comp'), tot = E.marks || per * rub.length;
       /* 항목마다 최고점: 만점을 항목 수로 나눠 나머지는 앞 항목부터 1씩 (합계 = 만점; 예 6점·4항목 → 2·2·1·1) (미국 2026-12-23) */
-      function lvOf(i) { var b = Math.floor(tot / rub.length) + (i < tot % rub.length ? 1 : 0), o = []; for (var k = 0; k <= 5; k++) { var v = Math.round(b * k / 5); if (o.indexOf(v) < 0) o.push(v); } return o; }
+      /* 채점 항목 이름 끝에 공식 배점 '(10)' 이 모두 있고 합이 만점이면 그 배점을 항목 최고점으로 (포르투갈 IAVE A·B·C 10점 + 언어 14점, pt 2026-12-24) */
+      var rpts = rub.map(function (x) { var m = /\((\d+)\)\s*$/.exec(x); return m ? +m[1] : null; });
+      if (rpts.some(function (v) { return v == null; }) || rpts.reduce(function (a, v) { return a + v; }, 0) !== tot) rpts = null;
+      function lvOf(i) { var b = rpts ? rpts[i] : Math.floor(tot / rub.length) + (i < tot % rub.length ? 1 : 0), o = []; for (var k = 0; k <= 5; k++) { var v = Math.round(b * k / 5); if (o.indexOf(v) < 0) o.push(v); } return o; }
       box.innerHTML = '<h3>' + esc(C.e_self_h) + '</h3><p class="sm">' + esc(C.e_self_note) + '</p>' +
         rub.map(function (r, i) { return '<label><select data-i="' + i + '">' + lvOf(i).map(function (v) { return '<option value="' + v + '">' + v + '</option>'; }).join('') + '</select><span>' + esc(r) + '</span></label>'; }).join('') +
         (rub.length ? '<div class="rtot"><small>' + esc(C.e_total) + '</small> <b id="ex-tot">0</b> / ' + (E.marks || per * rub.length) + '</div>' : '') + /* 채점 항목이 없는 글쓰기(Revalida 서술형)는 '0 / 0' 합계를 안 보임 (check_solve 2026-12-23) */

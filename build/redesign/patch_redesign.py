@@ -29,6 +29,8 @@ def plural_n(D, key, n):
     if len(f) == 4:  # 아랍어 [1, 2, 3~10, 그 밖(0·11~)] — '1 أداة' / '2 أداتان' / '5 أدوات' / '12 أداة' (ar 2026-12-23)
         return f[0] if n == 1 else f[1] if n == 2 else f[2] if 3 <= n % 100 <= 10 else f[3]
     m10, m100 = n % 10, n % 100
+    if D.get('lang', '').startswith('pl'):  # 폴란드어: 1 kalkulator / 2–4·22–24 kalkulatory / 0·5–21·25… kalkulatorów (21 은 단수 아님, pl 2026-12-24)
+        return f[0] if n == 1 else f[1] if 2 <= m10 <= 4 and not 12 <= m100 <= 14 else f[2]
     return f[0] if m10 == 1 and m100 != 11 else f[1] if 2 <= m10 <= 4 and not 12 <= m100 <= 14 else f[2]
 
 
@@ -208,6 +210,9 @@ def decorate(D, p, ctx, pages):
     # related ring → removed (similar cards below)
     content = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', content, flags=re.S)
     tail = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', tail, flags=re.S)
+    if D.get('rel_unclosed'):  # 닫는 표시(<!--/hl:related-->)가 없는 '함께 보기' 묶음(포르투갈 옛 쪽 — 브라질 포르투갈어 쪽 링크): <nav|section class="hl-rel"> 하나만 지움 (데이터 파일 "rel_unclosed", pt 2026-12-24)
+        content = re.sub(r'<!--hl:related-->\s*<(nav|section) class="hl-rel"[^>]*>.*?</\1>', '', content, flags=re.S)
+        tail = re.sub(r'<!--hl:related-->\s*<(nav|section) class="hl-rel"[^>]*>.*?</\1>', '', tail, flags=re.S)
     if D.get('footer_sub'):  # 기존 페이지 꼬리말에도 같은 글자 바꾸기 (대만 40쪽 「홍라이프 (한국어)」 — 최종 검토 5)
         fm = re.search(r'<footer>.*?</footer>', tail, re.S)
         if fm:
@@ -344,7 +349,7 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
             '<div class="mop"><small>%s</small><div class="mf">%s<b>%s</b></div><div class="mf">%s<b>%s</b></div></div></div></section>'
             ) % (S['main_h1_html'] if not h1 else h1.group(1).replace('<b>', '<em>').replace('</b>', '</em>'), esc(S['main_lead']),
                  esc(S['search_main_ph']), esc(S['search_ph']), len(calcs), len(calcs), esc(plural_n(D, 'cnt_calcs', len(calcs))),
-                 ('<div><b data-to="%d">%d</b><small>%s</small></div>' % (n_exam_rounds, n_exam_rounds, esc(S['cnt_exams']))) if n_exam_rounds else '',
+                 ('<div><b data-to="%d">%d</b><small>%s</small></div>' % (n_exam_rounds, n_exam_rounds, esc(plural_n(D, 'cnt_exams', n_exam_rounds)))) if n_exam_rounds else '',
                  D['next_year'], D['next_year'], esc(S['cnt_year']), esc(S['mo_aria']),
                  ''.join('<span%s>%s</span>' % (' class="on"' if i == 0 else '', esc(x)) for i, x in enumerate(S['mo_steps'])),
                  esc(S['mo_t1']), esc(S['mo_f1a']), S['mo_f1a_v'], '{:,}'.format(S['mo_f1a_v']).replace(',', D.get('thousands_sep', '.')), esc(S['mo_f1b']), D['year'],

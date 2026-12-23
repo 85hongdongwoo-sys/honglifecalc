@@ -482,12 +482,13 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
     cads = [c for c, _ in pg['rounds']]
     colors = [re.sub(E.get('cad_rx', r'^Caderno\s+\d+\s*'), '', c).strip() for c in cads]  # 독일 'Gruppe A' → 'A' (cad_rx, cad_lower=false)
     colors = [x.lower() for x in colors] if E.get('cad_lower', True) else colors
-    colors_txt = ', '.join(x for x in colors if x)
+    _cu = (lambda xs: list(dict.fromkeys(xs))) if E.get('cad_uniq') else (lambda xs: xs)  # 같은 이름 묶음('Inglés · Examen 1/2' → 'Inglés')은 제목·설명에 한 번만 (exam.cad_uniq, co 2026-12-24)
+    colors_txt = ', '.join(x for x in _cu(colors) if x)
     first = pg['rounds'][0][1]
     secs = data['rounds'][0]['sections']
     sec_txt = L(D, 't_and', ' e ').join(short_sec(s['name_local']).replace(' e suas Tecnologias', '') for s in secs if s.get('name_local'))
     pl = (' ' + part) if part else ''
-    cl = [x for x in colors if x]
+    cl = [x for x in _cu(colors) if x]
     if len(cl) > 1:
         title = L(D, 't_title_n', '{ex} {y}: corrigir pelo caderno {a} ou {b}', ex=ex, y=YL(D, y, part), a=', '.join(cl[:-1]), b=cl[-1])
     elif cl:
@@ -703,7 +704,8 @@ def list_page(D, e, info, tpl, footer, side):
     if E.get('cad_nq'):  # 묶음마다 문항·보기 수가 다른 시험(칠레 PAES CL·M1 65, M2 55문항, M2 일부 A–E): 첫 묶음 값 대신 범위 '55–65', '4–5' (검토 10, 2026-12-24)
         rr = [r for p in e['_pages'] for _, r in p['rounds']]
         qs = sorted({qrange(r)[1] - qrange(r)[0] + 1 for r in rr})
-        os_ = sorted({len(r.get('options') or (e.get('format') or {}).get('options') or 'ABCDE') for r in rr})
+        os_ = sorted({len(r.get('options') or (e.get('format') or {}).get('options') or 'ABCDE') for r in rr}
+                     | {len(v) for r in rr for v in (r.get('options_per_item') or {}).values() if v != 'num'})  # 문항마다 보기 수가 다른 회차(콜롬비아 영어 A–G) — 범위에 넣음 (검토 11)
         rng = lambda v: '%d–%d' % (v[0], v[-1]) if len(v) > 1 else str(v[0])
         chips[1:3] = [X(D, 'chips_q', n=rng(qs)), X(D, 'chips_opt', n=rng(os_))]
     if len(parts) > 1:
@@ -771,11 +773,13 @@ def exam_home(D, ctx, pages, info, tpl, footer, side):
     items = []
     for y, e, p in newest:
         g = E['groups'].get(e.get('group'), E['tabs'][0])
-        secn = ' · '.join(short_sec(s['name_local']) for s in (p['rounds'][0][1].get('sections') or []))
-        subj = ' '.join(s['name_local'] for _, r in p['rounds'][:1] for s in (r.get('sections') or [])) + (' essay' if any(r.get('essay_parts') for _, r in p['rounds']) else '')
+        _rr = p['rounds'] if E.get('list_all_cads') else p['rounds'][:1]  # 한 연도 쪽에 과목이 다른 묶음이 여럿(콜롬비아 2026 수학·독해): 목록 줄·과목 거르기에 모두 (exam.list_all_cads, co 2026-12-24)
+        secn = [short_sec(s['name_local']) for _, r in _rr for s in (r.get('sections') or [])]
+        secn = ' · '.join(list(dict.fromkeys(secn)) if E.get('list_all_cads') else secn)
+        subj = ' '.join(s['name_local'] for _, r in _rr for s in (r.get('sections') or [])) + (' essay' if any(r.get('essay_parts') for _, r in p['rounds']) else '')
         items.append('<div class="xli" data-g="%s" data-y="%d" data-sub="%s" data-n="%s"><span class="yb">%d</span><span class="tx"><b>%s %s</b><span>%s · %s</span></span><a class="go" href="%s">%s</a></div>' % (
             esc(g), y, esc(subj), esc(('%s %d %s %s' % (e['exam'], y, p['part'], secn)).lower()), y, esc(e['exam']), esc(YL(D, y, p['part'], ' · ')),
-            esc(secn), esc(L(D, 't_ncad', '{n} cadernos', n=len(p['rounds']))), p['url'], esc(E['resolve'])))
+            esc(secn), esc(L(D, 't_ncad_1' if len(p['rounds']) == 1 and 't_ncad_1' in E else 't_ncad', '{n} cadernos', n=len(p['rounds']))), p['url'], esc(E['resolve'])))
     for e in info['model']:
         if not e['_pages']:
             g = E['groups'].get(e.get('group'), E['tabs'][0])
@@ -783,7 +787,8 @@ def exam_home(D, ctx, pages, info, tpl, footer, side):
                 esc(g), esc(e['exam'].lower()), esc(e['exam']), esc(e.get('org', '')), esc(E['prep'])))
     tabs = ''.join('<button type="button"%s data-g="%s">%s</button>' % (' class="on"' if i == 0 else '', '*' if (i == 3 or t == E.get('tabs_all')) else esc(t), esc(t)) for i, t in enumerate(E['tabs'][:4]))  # tabs_all = 전체 탭 이름 (탭 3개인 나라, jp)
     latest = ''.join('<a href="%s"><b>%s %s</b><span>%s</span><em>%s</em></a>' % (p['url'], esc(e['exam']), esc(YL(D, y, p['part'], ' · ')),
-                                                                                 esc(' · '.join(short_sec(s['name_local']) for s in (p['rounds'][0][1].get('sections') or []))),
+                                                                                 esc(' · '.join(dict.fromkeys(short_sec(s['name_local']) for _, r in p['rounds'] for s in (r.get('sections') or []))) if E.get('list_all_cads') else
+                                                                                     ' · '.join(short_sec(s['name_local']) for s in (p['rounds'][0][1].get('sections') or []))),
                                                                                  esc(E['resolve'])) for y, e, p in newest[:4])
     calcs = [q for q in ctx['by_cat'].get(c['id'], []) if not q.get('generated')]
     calc_html = ''

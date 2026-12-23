@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.59" y1="0.01" x2="0.41" y2="0.99"><stop offset="0" stop-color="#ede9fe"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="38" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="43" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="47" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="253" cy="-51" rx="148" ry="129" fill="#dbeafe" opacity="0.67"/>
+<ellipse cx="528" cy="409" rx="160" ry="118" fill="#ddd6fe" opacity="0.71"/>
+<ellipse cx="679" cy="411" rx="168" ry="131" fill="#c7d2fe" opacity="0.52"/>
+<path d="M271.3 227.6Q273.3 232.7 278.3 234.6Q273.3 236.6 271.3 241.7Q269.3 236.6 264.3 234.6Q269.3 232.7 271.3 227.6z" fill="#ffffff"/>
+<path d="M87.9 391.5Q90.1 397.2 95.8 399.4Q90.1 401.6 87.9 407.3Q85.7 401.6 80.0 399.4Q85.7 397.2 87.9 391.5z" fill="#ffffff"/>
+<circle cx="768" cy="38" r="4.9" fill="#a5b4fc" opacity=".85"/>
+<circle cx="243" cy="51" r="4.3" fill="#c7d2fe" opacity=".85"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<rect x="40" y="40" width="720" height="250" rx="30" fill="#312e81"/>
+<path d="M80 180C200 110 380 230 520 170S700 140 740 180" fill="none" stroke="#8b5cf6" stroke-width="24" stroke-linecap="round" opacity="0.75"/>
+<path d="M90 214C200 144 380 264 520 204S700 174 740 214" fill="none" stroke="#7cc3f0" stroke-width="18" stroke-linecap="round" opacity="0.6"/>
+<path d="M100 248C200 178 380 298 520 238S700 208 740 248" fill="none" stroke="#f4a6c6" stroke-width="12" stroke-linecap="round" opacity="0.45"/>
+<g transform="translate(260 392) rotate(0) scale(1.0)"><path d="M-220 0L-106 -171L8 0z" fill="#a5b4fc"/><path d="M-141 -120L-106 -171L-72 -120l-14 10l-11 -9l-11 10z" fill="#ffffff"/><path d="M-95 0L19 -236L133 0z" fill="#6366f1"/><path d="M-15 -165L19 -236L53 -165l-14 14l-11 -12l-11 14z" fill="#ffffff"/><path d="M0 0L114 -152L228 0z" fill="#8b5cf6"/><path d="M80 -106L114 -152L148 -106l-14 9l-11 -8l-11 9z" fill="#ffffff"/></g>
+<g transform="translate(610 392) rotate(0) scale(1.0)"><rect x="-42" y="-57" width="30" height="57" rx="8" fill="#6366f1"/><rect x="11" y="-57" width="30" height="57" rx="8" fill="#8b5cf6"/><rect x="-49" y="-80" width="99" height="23" rx="8" fill="#3730a3"/><rect x="-27" y="-118" width="53" height="38" rx="8" fill="#a5b4fc"/><rect x="-84" y="-141" width="167" height="23" rx="8" fill="#6366f1"/><rect x="-21" y="-182" width="42" height="42" rx="8" fill="#7c3aed"/></g>
+<g transform="translate(680 90) rotate(0) scale(1.0)"><path d="M5 -26A26 26 0 1 0 26 6A21 21 0 0 1 5 -26z" fill="#c7d2fe"/><circle cx="-9" cy="3" r="3" fill="#f2c14e" opacity=".6"/><circle cx="-1" cy="13" r="2" fill="#f2c14e" opacity=".6"/></g>
+<path d="M150.0 73.0Q152.0 78.0 157.0 80.0Q152.0 82.0 150.0 87.0Q148.0 82.0 143.0 80.0Q148.0 78.0 150.0 73.0z" fill="#ffffff"/>
+<path d="M420.0 63.0Q422.0 68.0 427.0 70.0Q422.0 72.0 420.0 77.0Q418.0 72.0 413.0 70.0Q418.0 68.0 420.0 63.0z" fill="#ffffff"/>
+</g></g></svg>

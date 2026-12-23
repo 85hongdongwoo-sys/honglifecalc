@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.97" y1="0.33" x2="0.03" y2="0.67"><stop offset="0" stop-color="#f5f3ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="13" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="18" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="22" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="375" cy="39" rx="157" ry="123" fill="#c7d2fe" opacity="0.74"/>
+<ellipse cx="605" cy="12" rx="118" ry="94" fill="#e0e7ff" opacity="0.45"/>
+<ellipse cx="464" cy="494" rx="122" ry="84" fill="#c7d2fe" opacity="0.52"/>
+<path d="M235.8 132.3Q238.3 138.6 244.5 141.0Q238.3 143.4 235.8 149.7Q233.4 143.4 227.1 141.0Q233.4 138.6 235.8 132.3z" fill="#f7d77e"/>
+<circle cx="440" cy="343" r="4.9" fill="#c7d2fe" opacity=".85"/>
+<path d="M611.3 212.9Q613.4 218.4 618.9 220.5Q613.4 222.7 611.3 228.2Q609.2 222.7 603.7 220.5Q609.2 218.4 611.3 212.9z" fill="#ffffff"/>
+<path d="M445.3 153.7Q448.2 161.3 455.8 164.3Q448.2 167.2 445.3 174.8Q442.3 167.2 434.8 164.3Q442.3 161.3 445.3 153.7z" fill="#a5b4fc"/>
+<path d="M620.2 172.6Q623.5 181.2 632.1 184.5Q623.5 187.9 620.2 196.5Q616.9 187.9 608.3 184.5Q616.9 181.2 620.2 172.6z" fill="#ffffff"/>
+<circle cx="257" cy="378" r="4.8" fill="#c7d2fe" opacity=".85"/>
+<path d="M96.1 375.8Q99.6 384.8 108.7 388.4Q99.6 391.9 96.1 400.9Q92.6 391.9 83.5 388.4Q92.6 384.8 96.1 375.8z" fill="#a5b4fc"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="330" cy="392" rx="170" ry="30.6" fill="#312e81" opacity="0.16"/>
+<g transform="translate(280 280) rotate(-3) scale(1)"><rect x="-100.0" y="-70.0" width="200" height="140" rx="16" fill="#fbfaff"/><path d="M-82.0 -35h164" stroke="#e0e7ff" stroke-width="3"/><path d="M-82.0 0h164" stroke="#e0e7ff" stroke-width="3"/><path d="M-82.0 35h164" stroke="#e0e7ff" stroke-width="3"/><rect x="-74" y="21" width="20" height="35" rx="6" fill="#a5b4fc"/><rect x="-42" y="0" width="20" height="56" rx="6" fill="#6366f1"/><rect x="-10" y="7" width="20" height="49" rx="6" fill="#8b5cf6"/><rect x="22" y="-21" width="20" height="77" rx="6" fill="#4f46e5"/><rect x="54" y="-45" width="20" height="101" rx="6" fill="#f59a8b"/></g>
+<g transform="translate(470 392) rotate(0) scale(1.0)"><rect x="-46" y="-16" width="92" height="16" fill="#d9a531"/><ellipse cy="0" rx="46" ry="14" fill="#d9a531"/><ellipse cy="-16" rx="46" ry="14" fill="#f2c14e"/><rect x="-46" y="-32" width="92" height="16" fill="#d9a531"/><ellipse cy="-16" rx="46" ry="14" fill="#d9a531"/><ellipse cy="-32" rx="46" ry="14" fill="#f7d77e"/><rect x="-46" y="-48" width="92" height="16" fill="#d9a531"/><ellipse cy="-32" rx="46" ry="14" fill="#d9a531"/><ellipse cy="-48" rx="46" ry="14" fill="#f2c14e"/><rect x="-46" y="-64" width="92" height="16" fill="#d9a531"/><ellipse cy="-48" rx="46" ry="14" fill="#d9a531"/><ellipse cy="-64" rx="46" ry="14" fill="#f7d77e"/><ellipse cy="-64" rx="29" ry="8" fill="none" stroke="#d9a531" stroke-width="3"/></g>
+<g transform="translate(600 260) rotate(0) scale(1.0)"><circle r="24" fill="#d9a531" cy="2.9"/><circle r="24" fill="#f7d77e"/><circle r="20" fill="none" stroke="#fbfaff" stroke-width="2.5" opacity=".85"/><path d="M-8.6 4.3L-10.1 -5.3L-4.3 -1.0L0 -8.2L4.3 -1.0L10.1 -5.3L8.6 4.3z" fill="#d9a531"/></g>
+<g transform="translate(650 330) rotate(0) scale(1.0)"><circle r="18" fill="#d9a531" cy="2.2"/><circle r="18" fill="#f7d77e"/><circle r="15" fill="none" stroke="#fbfaff" stroke-width="2.5" opacity=".85"/><path d="M-6.5 3.2L-7.6 -4.0L-3.2 -0.7L0 -6.1L3.2 -0.7L7.6 -4.0L6.5 3.2z" fill="#d9a531"/></g>
+<g transform="translate(0 0) rotate(0) scale(1.0)"><path d="M560.0 146.0Q563.9 156.1 574.0 160.0Q563.9 163.9 560.0 174.0Q556.1 163.9 546.0 160.0Q556.1 156.1 560.0 146.0z" fill="#f7d77e"/></g>
+</g></g></svg>

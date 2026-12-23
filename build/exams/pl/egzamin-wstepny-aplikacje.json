@@ -1361,14 +1361,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://prezentacja.www.gov.pl/attachment/ba171933-6008-4ad5-bacb-39604587e777",
-   "key_checked": null,
+   "key_checked": "2026-12-24",
    "listing_url": "https://www.gov.pl/web/sprawiedliwosc/zestawy-pytan-testowych-wraz-z-wykazami-prawidlowych-odpowiedzi-w-oparciu-o-ktore-przeprowadzone-zostaly-w-dniu-28-wrzesnia-2019-r-egzaminy-wstepne-na-aplikacje-adwokacka-radcowska-notarialna-i-komornicza",
    "todo_local": "정답표 첨부(gov.pl/attachment)는 목록 페이지 저장본에서만 주소를 얻어 WebFetch가 열기를 거부(허용목록) → 정답 미전사. 주소를 직접 열 수 있는 도구로 읽어 key 채울 것",
    "merged_from": [
     "_add",
     "_add2"
    ],
-   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150",
+   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150 / 2026-12-24 공식 정답표 다시 읽어 150/150 일치(pl 작업)",
    "note_local": "같은 첨부(ba171933)를 gov.pl 다른 주소(prezentacja.www.gov.pl)로 열어 읽음."
   },
   {
@@ -1590,14 +1590,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://prezentacja.www.gov.pl/attachment/6560dd2f-3576-4487-8f8c-99b3943ce459",
-   "key_checked": null,
+   "key_checked": "2026-12-24",
    "listing_url": "https://www.gov.pl/web/sprawiedliwosc/zestawy-pytan-testowych-wraz-z-wykazami-prawidlowych-odpowiedzi-w-oparciu-o-ktore-przeprowadzone-zostaly-w-dniu-28-wrzesnia-2019-r-egzaminy-wstepne-na-aplikacje-adwokacka-radcowska-notarialna-i-komornicza",
    "todo_local": "정답표 첨부(gov.pl/attachment)는 목록 페이지 저장본에서만 주소를 얻어 WebFetch가 열기를 거부(허용목록) → 정답 미전사. 주소를 직접 열 수 있는 도구로 읽어 key 채울 것",
    "merged_from": [
     "_add",
     "_add2"
    ],
-   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150",
+   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150 / 2026-12-24 공식 정답표 다시 읽어 150/150 일치(pl 작업)",
    "note_local": "같은 첨부(6560dd2f)를 prezentacja.www.gov.pl 주소로 열어 읽음."
   },
   {
@@ -1779,8 +1779,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://arch-bip.ms.gov.pl/pl/ogloszenia/download,11834,1.html",
-   "key_checked": null,
-   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150",
+   "key_checked": "2026-12-24",
+   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150 / 2026-12-24 공식 정답표 다시 읽어 150/150 일치(pl 작업)",
    "note_local": "법무부 옛 공보(BIP) 보관 사이트 arch-bip.ms.gov.pl 게시본. 시험지(…,0)는 표지·문항 수·1번만 확인.",
    "merged_from": [
     "_add2"
@@ -1960,8 +1960,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://arch-bip.ms.gov.pl/pl/ogloszenia/download,11834,3.html",
-   "key_checked": null,
-   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150",
+   "key_checked": "2026-12-24",
+   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150 / 2026-12-24 공식 정답표 다시 읽어 150/150 일치(pl 작업)",
    "note_local": "시험지는 같은 게시물의 …,2.html로 보이나(검색 결과에 나옴) 이번에 열어 보지 않음 → files에 넣지 않음.",
    "merged_from": [
     "_add2"
@@ -2141,8 +2141,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://arch-bip.ms.gov.pl/pl/ogloszenia/download,11834,5.html",
-   "key_checked": null,
-   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150",
+   "key_checked": "2026-12-24",
+   "verify_local": "2회 판독 일치(1회: 문항별 목록, 2회: 10문항 묶음 글자열) — 150/150 / 2026-12-24 공식 정답표 다시 읽어 150/150 일치(pl 작업)",
    "note_local": "정답표 제목은 'egzamin konkursowy'(당시 집행관 과정 명칭). 시험지는 …,4.html로 보이나 미열람.",
    "merged_from": [
     "_add2"

@@ -284,5 +284,39 @@
 "hub": "/jp/index.html",
 "after": "/jp/denkidai-keisan.html",
 "label": "証明写真 作成（サイズ・コンビニ印刷）"
+},
+{
+"url": "/mx/inversion/donde-rinde-mas-mi-dinero.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-cetes.html",
+"label": "Dónde rinde más tu dinero",
+"from": [
+"/mx/calculadora-cetes.html",
+"/mx/cetes/cuanto-gana-10000-en-cetes.html",
+"/mx/aguinaldo/index.html",
+"/mx/calculadora-interes-compuesto.html"
+],
+"callout": "<b>¿Cajita o CETES?</b> Compara con tu monto la Cajita Turbo de Nu, Revolut y Klar contra CETES a 28 días, con topes de $25,000 e ISR →"
+},
+{
+"url": "/mx/embarazo/semanas-de-embarazo.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Semanas de embarazo",
+"from": [
+"/mx/calculadora-incapacidad-maternidad-imss.html"
+],
+"callout": "<b>¿Qué día empieza tu incapacidad?</b> Con tu última regla calcula tus semanas, la fecha probable de parto y el inicio de los 42 días del IMSS →"
+},
+{
+"url": "/mx/salud/imc.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-dosis-mounjaro.html",
+"label": "IMC con la norma mexicana",
+"from": [
+"/mx/calculadora-dosis-mounjaro.html",
+"/mx/calculadora-incapacidad-enfermedad-imss.html"
+],
+"callout": "<b>IMC con la norma mexicana:</b> si mides menos de 1.50 m (mujer) o 1.60 m (hombre), el sobrepeso empieza en 23 →"
 }
 ]
