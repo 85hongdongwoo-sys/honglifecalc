@@ -212,7 +212,7 @@ body.rd .hlu-all ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;line-heigh
 .rd-ocat a{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--rd-line);border-radius:999px;padding:4px 12px 4px 6px;font-size:13.5px;color:var(--rd-ink)!important;text-decoration:none}
 .rd-share{display:flex;flex-wrap:wrap;gap:6px}
 .rd-share button{border:1px solid var(--rd-line);background:#fff;border-radius:10px;padding:7px 12px;font:inherit;font-size:13.5px;color:var(--rd-ink);cursor:pointer}
-.rd-share button[data-sh=whatsapp]{border-color:#c7d2fe;background:var(--rd-soft);color:#3730a3}
+.rd-share button[data-sh=whatsapp],.rd-share button[data-sh=line]{border-color:#c7d2fe;background:var(--rd-soft);color:#3730a3}
 .rd-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1e1b4b;color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;z-index:90;max-width:calc(100vw - 32px)}
 /* ---------------- calculator page */
 .rd-tcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:18px;background:#fff;border:1px solid var(--rd-line);border-radius:20px;padding:18px;margin:0 0 12px}
@@ -296,7 +296,7 @@ html body.rd .rd-calc>section.app,html body.rd .rd-calc .card{max-width:100%}
 .xgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 @media(max-width:700px){.xgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .xgrid a{border:1px solid var(--rd-line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:4px;background:#fff;text-decoration:none}
-.xgrid a b{font-size:14px;color:var(--rd-ink)}.xgrid a span{font-size:12px;color:var(--rd-mut)}.xgrid a em{font-style:normal;font-size:12px;color:var(--rd-pri);font-weight:500}
+.xgrid a b{font-size:14px;color:var(--rd-ink);overflow-wrap:anywhere;hyphens:auto}.xgrid a span{font-size:12px;color:var(--rd-mut)}.xgrid a em{font-style:normal;font-size:12px;color:var(--rd-pri);font-weight:500}
 .ytab{width:100%;border-collapse:collapse;font-size:14px}
 .ytab th{text-align:left;font-size:12px;color:var(--rd-mut);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--rd-line)}
 .ytab td{padding:10px 8px;border-bottom:1px dashed #e0e7ff;vertical-align:middle}
@@ -332,7 +332,7 @@ html body.rd .rd-calc>section.app,html body.rd .rd-calc .card{max-width:100%}
 .ggrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;max-width:470px}
 .gc2{min-height:50px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:2px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);font:inherit;color:#fff;cursor:pointer}
 .gc2[hidden]{display:none}
-.gc2 b{font-size:15px}.gc2 span{font-size:11px;color:#c7d2fe;white-space:nowrap}
+.gc2 b{font-size:15px}.gc2 span{font-size:11px;color:#c7d2fe;text-align:center;line-height:1.2;overflow-wrap:anywhere}.gc2{min-width:0}
 .gc2.sel{outline:2px solid #fff;outline-offset:1px}
 .ginfo{margin:10px 0 0;font-size:13.5px;color:#e0e7ff;line-height:1.6}.ginfo a{color:#fff}
 .vt{margin:16px 0 0}.vt p{margin:0 0 8px;font-size:14px;font-weight:500}.vt p span{font-weight:400;color:#64748b;font-size:12.5px}

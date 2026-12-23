@@ -47,7 +47,7 @@ def tool_card(D, p, hero_html):
     return ('<form class="rd-srow" action="%s" method="get" role="search"><b><img src="%s" alt="" width="22" height="22">%s</b>'
             '<input name="q" type="search" placeholder="%s" aria-label="%s"><a class="rd-sel" href="%s#subt">%s ▾</a></form>'
             '<section class="rd-tcard" data-cat="%s" data-man="%s"><div>'
-            '<nav class="rd-bc"><a href="/%s/">%s</a> › <a href="%s">%s</a> › <span>%s</span></nav>'
+            '<nav class="rd-bc"><a href="%s">%s</a> › <a href="%s">%s</a> › <span>%s</span></nav>'
             '<div class="rd-tt"><span class="ti"><img src="%s" alt="" width="40" height="40"></span><h1>%s</h1></div>'
             '<p class="rd-tp">%s</p>'
             '<div class="rd-meta"><span>%s <b>%s</b></span><span>%s <b>%s</b></span><span>%s <b>%s</b></span></div>'
@@ -57,7 +57,7 @@ def tool_card(D, p, hero_html):
             '<div class="rd-pop" hidden></div></div>%s</section>'
             ) % (cu, R.icon(cat['id'], D), esc(cat['name']), esc(T(D, 'search_cat_ph', ex=cat.get('ex', ''))), esc(T(D, 'search_ph')), cu,
                  esc(T(D, 'see_subcats')), cat['id'], R.manifest_path(D, cat['id']),
-                 D['cc'], esc(T(D, 'home')), cu, esc(cat['name']), esc(name),
+                 D['home'], esc(T(D, 'home')), cu, esc(cat['name']), esc(name),
                  R.icon(cat['id'], D), h1, esc(lead),
                  esc(T(D, 'meta_cat')), esc(cat['name']), esc(T(D, 'meta_where')), esc(T(D, 'meta_where_v')),
                  esc(T(D, 'meta_price')), esc(T(D, 'meta_price_v')), chips, note,
@@ -249,7 +249,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
         note = '<p class="rd-note">%s</p>' % esc(D['legal_note'])
     main = (
         '<section class="rd-chero"><div><div class="rd-cic"><img src="%s" alt="" width="56" height="56"></div>'
-        '<nav class="rd-bc"><a href="/%s/">%s</a> › <span>%s</span></nav><h1>%s</h1><p>%s</p></div>'
+        '<nav class="rd-bc"><a href="%s">%s</a> › <span>%s</span></nav><h1>%s</h1><p>%s</p></div>'
         '<div class="rd-ig" aria-hidden="true"><div class="nums"><div><b data-to="%d">%d</b><small>%s</small></div><div><b>%s</b><small>%s</small></div><div><b>0</b><small>%s</small></div></div>%s</div></section>'
         '<form class="rd-srow" onsubmit="return false" role="search"><b><img src="%s" alt="" width="22" height="22">%s</b><input type="search" class="rd-cq" placeholder="%s" aria-label="%s">'
         '<a class="rd-sel" href="#subt">%s ▾</a></form>%s%s'
@@ -257,7 +257,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
         '<section class="rd-sec"><h2>%s</h2><div class="rd-card rd-saved" data-empty="%s"><p class="rd-mut">%s</p></div></section>'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-ocat">%s</div></section>'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-card">%s</div></section>%s'
-    ) % (R.icon(cid, D), cc, esc(T(D, 'home')), esc(c['name']), esc(c['name']), esc(c['desc']),
+    ) % (R.icon(cid, D), D['home'], esc(T(D, 'home')), esc(c['name']), esc(c['name']), esc(c['desc']),
          n, n, esc(T(D, 'cat_n')), D['next_year'], esc(T(D, 'cat_year')), esc(T(D, 'cat_zero')),
          ''.join('<div class="st"><i>%d</i>%s</div>' % (i + 1, esc(s)) for i, s in enumerate(D['s']['cat_steps'])),
          R.icon(cid, D), esc(c['name']), esc(T(D, 'search_cat_ph', ex=c.get('ex', ''))), esc(T(D, 'search_ph')),
@@ -265,7 +265,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
          esc(T(D, 'saved_h')), esc(T(D, 'saved_empty')), esc(T(D, 'saved_empty')),
          esc(T(D, 'other_cats')), others, esc(T(D, 'about_cat')), esc(c.get('about') or c['desc']), R.share_block(D))
     title = '%s: %s %s | %s' % (c['name'], T(D, 'cat_n'), D['year'], D['site_name'])
-    ld = [R.crumb_ld([(T(D, 'home'), '/%s/' % cc), (c['name'], url)]),
+    ld = [R.crumb_ld([(T(D, 'home'), D['home']), (c['name'], url)]),
           {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': c['name'], 'description': c['desc'], 'url': R.SITE + url,
            'inLanguage': D['lang'], 'mainEntity': {'@type': 'ItemList', 'numberOfItems': n, 'itemListElement': [
                {'@type': 'ListItem', 'position': i + 1, 'url': R.SITE + q['url'], 'name': q['label']} for i, q in enumerate(items[:50])]}}]
@@ -281,7 +281,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
 # ------------------------------------------------------------------ main page
 def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     cc = D['cc']
-    fp = os.path.join(root, cc, 'index.html')
+    fp = hub_file(D)
     h = hub_html
     if 'data-rd-cc=' in h:
         return
@@ -292,6 +292,9 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     tail_scripts = ''.join(re.findall(r'<script src="/assets/(?:share)[^"]*"[^>]*></script>', h))
     allsec = re.search(r'<section class="hlu-all".*?</section>', h, re.S)
     allsec = allsec.group(0) if allsec else ''
+    # 루트(/) 첫 화면(미국)의 '나라별 계산기' 목록 + 찾기 스크립트는 그대로 둔다 (patch_root_us.py)
+    ctys = re.search(r'<section class="card" id="countries">.*?</section>(?:\s*<script>(?:(?!</script>).)*getElementById\("cq"\)(?:(?!</script>).)*</script>)?', h, re.S)
+    ctys = ctys.group(0) if ctys else ''
     h1 = re.search(r'<h1>(.*?)</h1>', h, re.S)
     calcs = [p for p in pages.values() if not p['example'] and not p.get('exam_page')]
     S = D['s']
@@ -310,7 +313,7 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
                  ('<div><b data-to="%d">%d</b><small>%s</small></div>' % (n_exam_rounds, n_exam_rounds, esc(S['cnt_exams']))) if n_exam_rounds else '',
                  D['next_year'], D['next_year'], esc(S['cnt_year']), esc(S['mo_aria']),
                  ''.join('<span%s>%s</span>' % (' class="on"' if i == 0 else '', esc(x)) for i, x in enumerate(S['mo_steps'])),
-                 esc(S['mo_t1']), esc(S['mo_f1a']), S['mo_f1a_v'], '{:,}'.format(S['mo_f1a_v']).replace(',', '.'), esc(S['mo_f1b']), D['year'],
+                 esc(S['mo_t1']), esc(S['mo_f1a']), S['mo_f1a_v'], '{:,}'.format(S['mo_f1a_v']).replace(',', D.get('thousands_sep', '.')), esc(S['mo_f1b']), D['year'],
                  esc(S['mo_t2']), esc(S['mo_f2']), esc(S['mo_t3']), esc(S['mo_f3a']), esc(S['mo_f3a_v']), esc(S['mo_f3b']), esc(S['mo_f3b_v']))
     secs.append(hero)
     if season:
@@ -325,7 +328,7 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
                     '<div>3 <i class="on">A</i><i>B</i><i>C</i><i>D</i><i>E</i></div></div></div></section>' % (
                         esc(pk['sec']), esc(pk['sd']), esc(S['pick_tag']), esc(pk['title']), esc(pk['text']), esc(pk['href']), esc(S['pick_btn']), esc(pk['omr_title'])))
     new = ''.join('<a href="%s"><img src="%s" alt="" width="36" height="36" loading="lazy"><span>%s<small>%s</small></span></a>' % (
-        esc(p['url']), R.icon(p['cat'], D), esc(p['label']), R.fmt_d(p['lastmod'])) for p in ctx['new'][:8])
+        esc(p['url']), R.icon(p['cat'], D), esc(p['label']), R.fmt_d(p['lastmod'], D)) for p in ctx['new'][:8])
     secs.append('<section class="rd-msec"><h2>%s</h2><p class="sd">%s</p><div class="rd-newr">%s</div></section>' % (esc(S['sec_new']), esc(S['sec_new_sd']), new))
     top = ctx['pop'][:8]
     secs.append('<section class="rd-msec"><h2>%s</h2><p class="sd">%s</p><div class="rd-list rd-c4">%s</div></section>' % (
@@ -349,6 +352,8 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     secs.append('<section class="rd-msec"><h2>%s</h2><div class="rd-card">%s</div></section>' % (esc(S['sec_about']), esc(S['about'])))
     if allsec:
         secs.append(allsec.replace('<section class="hlu-all"', '<section class="hlu-all rd-msec"'))
+    if ctys:
+        secs.append(ctys.replace('<section class="card" id="countries">', '<section class="card rd-msec" id="countries">', 1))
     secs.append(R.share_block(D))
     body = ('<body class="rd rd-home" data-page="hub" data-rd-cc="%s">\n%s\n<div class="rd-page rd-wide"><main class="rd-main" id="rd-main">%s</main></div>\n%s\n%s</body>\n</html>\n'
             % (cc, R.header(D, None), ''.join(secs), footer, tail_scripts))
@@ -357,18 +362,23 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
 
 def simple_page(D, ctx, tpl, footer, slug, title, lead, inner):
     url = '/%s/%s' % (D['cc'], slug)
-    head = R.new_head(D, tpl, '%s | %s' % (title, D['site_name']), lead, url, [R.crumb_ld([(T(D, 'home'), '/%s/' % D['cc']), (title, url)])])
-    main = '<section class="rd-chero rd-chero-s"><div><nav class="rd-bc"><a href="/%s/">%s</a> › <span>%s</span></nav><h1>%s</h1><p>%s</p></div></section>%s%s' % (
-        D['cc'], esc(T(D, 'home')), esc(title), esc(title), esc(lead), inner, R.share_block(D))
+    head = R.new_head(D, tpl, '%s | %s' % (title, D['site_name']), lead, url, [R.crumb_ld([(T(D, 'home'), D['home']), (title, url)])])
+    main = '<section class="rd-chero rd-chero-s"><div><nav class="rd-bc"><a href="%s">%s</a> › <span>%s</span></nav><h1>%s</h1><p>%s</p></div></section>%s%s' % (
+        D['home'], esc(T(D, 'home')), esc(title), esc(title), esc(lead), inner, R.share_block(D))
     out = R.page(D, head, main, R.sidebar(D, ctx, None), None, footer)
     open(os.path.join(root, slug), 'w', encoding='utf-8').write(out) if False else open(os.path.join(root, D['cc'], slug), 'w', encoding='utf-8').write(out)
     return url
 
 
 # ------------------------------------------------------------------ run
+def hub_file(D):
+    """나라 첫 화면 파일. 미국은 데이터 파일 "hub_file": "index.html" (루트 / 가 미국 첫 화면)"""
+    return os.path.join(root, D.get('hub_file') or os.path.join(D['cc'], 'index.html'))
+
+
 def run(cc):
     D = R.load(cc)
-    hubp = os.path.join(root, cc, 'index.html')
+    hubp = hub_file(D)
     if not os.path.exists(hubp):
         return
     hub_html = open(hubp, encoding='utf-8').read()
@@ -376,7 +386,7 @@ def run(cc):
         print('redesign: %s already applied' % cc)
         return
     tpl = hub_html[hub_html.find('<head>') + 6:hub_html.find('<meta charset')]
-    footer = re.search(r'<footer>.*?</footer>', hub_html, re.S).group(0).replace('<a href="./">', '<a href="/%s/">' % cc)
+    footer = re.search(r'<footer>.*?</footer>', hub_html, re.S).group(0).replace('<a href="./">', '<a href="%s">' % D['home'])
     pages = R.index_pages(root, D, hub_html)
     ctx = make_ctx(D, pages)
     # exams first (adds exam pages to the index)
@@ -414,10 +424,10 @@ def run(cc):
     build_main(D, ctx, pages, hub_html, n_rounds)
     # notices / FAQ pages
     rows = ''.join('<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(p['url']), esc(p['label']), esc(p['lastmod'])) for p in ctx['new'][:30])
-    new_urls.append(simple_page(D, ctx, tpl, footer, 'avisos.html', T(D, 'notices_h1'), T(D, 'notices_lead'), '<section class="rd-sec"><div class="rd-card">%s</div></section>' % rows))
+    new_urls.append(simple_page(D, ctx, tpl, footer, D.get('notices_slug', 'avisos.html'), T(D, 'notices_h1'), T(D, 'notices_lead'), '<section class="rd-sec"><div class="rd-card">%s</div></section>' % rows))
     fq = ''.join('<details class="rd-fq"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in D['s']['faq'])
     ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in D['s']['faq']]}
-    new_urls.append(simple_page(D, ctx, tpl, footer, 'duvidas.html', T(D, 'faq_h1'), T(D, 'faq_lead'), '<section class="rd-sec">%s</section><script type="application/ld+json">%s</script>' % (fq, json.dumps(ld, ensure_ascii=False))))
+    new_urls.append(simple_page(D, ctx, tpl, footer, D.get('faq_slug', 'duvidas.html'), T(D, 'faq_h1'), T(D, 'faq_lead'), '<section class="rd-sec">%s</section><script type="application/ld+json">%s</script>' % (fq, json.dumps(ld, ensure_ascii=False))))
     added = R.add_sitemap(root, new_urls)
     add_search(D, pages, new_urls)
     print('redesign %s: pages decorated %d, categories %d, exam rounds %d, new urls %d (sitemap +%d)' % (cc, deco, cats, n_rounds, len(new_urls), added))
@@ -458,7 +468,7 @@ def make_ctx(D, pages):
     calcs = [p for p in pages.values() if not p['example'] and not p['noindex'] and not p.get('round')]
     pop = sorted(calcs, key=lambda x: x['rank'])
     new = sorted([p for p in calcs if p.get('lastmod')], key=lambda x: x['lastmod'], reverse=True)
-    notices = [(p['label'], p['url'], R.fmt_d(p['lastmod'])) for p in new[:6]]
+    notices = [(p['label'], p['url'], R.fmt_d(p['lastmod'], D)) for p in new[:6]]
     return {'by_cat': by_cat, 'pop': pop, 'new': new, 'notices': notices, 'dates': [], 'news': [(n['t'], n['u'], n.get('d', '')) for n in D.get('news', [])]}
 
 

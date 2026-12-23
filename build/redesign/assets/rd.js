@@ -74,9 +74,14 @@
       whatsapp: 'https://wa.me/?text=' + enc(txt + ' ' + u),
       facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(u),
       x: 'https://twitter.com/intent/tweet?url=' + enc(u) + '&text=' + enc(t),
-      telegram: 'https://t.me/share/url?url=' + enc(u) + '&text=' + enc(t)
+      telegram: 'https://t.me/share/url?url=' + enc(u) + '&text=' + enc(t),
+      line: 'https://social-plugins.line.me/lineit/share?url=' + enc(u),  /* 일본 (jp 2026-12-23) */
+      hatena: 'https://b.hatena.ne.jp/entry/panel/?url=' + enc(u)
     };
     if (map[k]) { w.open(map[k], '_blank', 'noopener'); return; }
+    /* 문자(SMS)·이메일 — 미국 등 (2026-12-23) */
+    if (k === 'sms') { location.href = 'sms:?&body=' + enc(txt + ' ' + u); return; }
+    if (k === 'email') { location.href = 'mailto:?subject=' + enc(t) + '&body=' + enc(txt + ' ' + u); return; }
     if (k === 'fav') { var h1 = $('h1'); var now = toggleFav(path, ((h1 && h1.textContent) || t).replace(/\s+/g, ' ').trim().slice(0, 70)); syncFav(); drawSaved(); toast(now ? '★' : '☆'); return; }
     var copy = function (msg) { (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { toast(msg); }).catch(function () { w.prompt('', u); }); };
     var L = w.RD_T || {};
@@ -225,7 +230,7 @@
       var c = e.target.closest('.gc2'); if (!c || !info) return;
       $$('.gc2', m).forEach(function (x) { x.classList.toggle('sel', x === c); });
       var q = c.getAttribute('data-q'), g = c.querySelector('span').textContent;
-      var yt = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(m.getAttribute('data-ex') + ' ' + m.getAttribute('data-y') + ' questão ' + q + ' correção');
+      var vq = m.getAttribute('data-vq'), yt = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(vq ? vq.replace('{exam}', m.getAttribute('data-ex')).replace('{year}', m.getAttribute('data-y')).replace('{q}', q) : m.getAttribute('data-ex') + ' ' + m.getAttribute('data-y') + ' questão ' + q + ' correção');
       info.innerHTML = '<b>' + esc(q) + '</b> · ' + esc(g) + ' · <a href="' + yt + '" target="_blank" rel="noopener">▶ YouTube</a>';
     });
   });

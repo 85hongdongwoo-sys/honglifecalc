@@ -73,6 +73,8 @@
 - `build/exams/ready.json` 에 그 시험이 있어야 공개(`rehost` = 우리 서버 시험지 가능, `link` = 공식 주소 연결 + 채점만).
 - 회차마다: 정답이 있고 `"?"` 가 없고 `key_checked`(공식 대조 날짜)가 있어야 공개. 글쓰기만 있는 회차는 정답 없이 공개.
 - 정답 형식은 `build/exams/REVIEW_1223.md` 3-2 통일 형식으로 바꿔 쓴다(옛 형식도 읽음).
+- **배포 전 정답 끝까지 대조 필수**: 나라마다 검토할 때(시험 정답을 넣거나 고친 뒤, 생성기·풀기 창을 고친 뒤) 그 나라를 빌드한 사이트 폴더에서 `python3 build/exams/check_solve.py <사이트 폴더> <나라>` 를 돌려 끝 코드 0(모두 일치)이 나와야 배포한다. 원본 정답 = 공개 자료 = 회차 페이지 정답표 = 풀기 창 채점(만점·전부 오답·섞기·외국어 바꾸기·시간 끝) = 글쓰기 합계를 확인한다. 설명: `build/exams/CHECK_SOLVE.md`.
+- 회차 `options`(보기 글자), 문항별 `options_per_item`(`{"25":"ABCDE"}`, 시험 `format` 에도 둘 수 있음)을 읽어 풀기 창 보기 단추를 만든다. 정답 `"num:값"` = 숫자 입력 칸(쉼표 소수점·앞뒤 0 정리 후 같으면 정답), 정답표에는 값만 표시.
 - 시험지 PDF 가 `overlay/provas-pdf/<cc>/<slug>/<원래 파일 이름>` 에 있으면(라이선스가 재게시 허락할 때만) 풀기 창이 우리 서버 PDF 를 쪽마다 그려 필기 도구를 쪽마다 저장한다. 없으면 공식 주소를 창 안에 띄우고 새 탭·옆에 띄우기 단추를 준다. 내려받기: `build/exams/fetch_pdfs.py`.
 - 카드 그림: `build/redesign/card_images.json` — 계산기는 주소, 시험은 `exam:<cc>/<slug>` 또는 `exam:<cc>/<slug>-<부 이름>`(예 `exam:br/enem-1-dia`).
 
@@ -82,3 +84,14 @@
 3. `seasons`·`topics`·`flows`·`pick` 주소가 실제로 있는지 확인(없는 주소는 자동으로 빠짐)
 4. `share` 순서를 그 나라에서 많이 쓰는 곳으로
 5. 로컬 빌드 후 390px·1280px 에서 잘림 확인
+
+## 9. 선택 키 (미국 작업 2026-12-23 추가 — 없으면 브라질과 똑같이 동작)
+- `home`, `hub_file`: 나라 첫 화면 주소·파일. 미국은 `"/"`, `"index.html"` (patch_root_us.py 가 /us/ 를 / 로 옮기므로). 루트 첫 화면의 '나라별 계산기' 목록(`#countries`)은 그대로 남김.
+- `cat_dir`(기본 `categoria`), `exam_dir`(기본 `provas`): 분야·시험 폴더 이름. 미국 `category`, `exams`.
+- `notices_slug`(기본 `avisos.html`), `faq_slug`(기본 `duvidas.html`): 공지·질문 페이지 파일 이름.
+- `date_order: "md"`: 날짜를 월/일로. `thousands_sep`: 첫 화면 예시 숫자 천 단위 기호(기본 `.`).
+- `share` 에 `sms`(문자), `email` 추가 가능 — 이름은 `s.share_names` 에.
+- `exam.solve_slug`, `exam.essay_slug`: 풀기·글쓰기 창 파일 이름(기본 `resolver.html`, `redacao.html`).
+- `exam.part_from_label` (+`part_first`, `part_rx`): 회차 이름의 달 이름을 '부'로 → 한 해 여러 번 치는 시험을 회차마다 따로 페이지(`2024-october.html`), 제목은 'October 2024' 순서.
+- `exam.t_*`: 회차·목록 페이지에 박혀 있던 포르투갈어 문장(제목·설명·문항 수·보기 수·문답 등)을 나라 말로. 키 목록은 `us.json` 의 `t_` 키, 기본값은 `gen_exams.py` 의 `L()` 호출.
+- `exam.t_file_label_only`: 부 이름이 없을 때 파일 줄에 파일 이름만. `exam.r_whole`: 영역 3개 이상 전체 풀기 창 제목('Full exam').

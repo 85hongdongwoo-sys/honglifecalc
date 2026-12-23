@@ -15,10 +15,10 @@
   "rehost": false
  },
  "format": {
-  "options": "abc",
+  "options": "ABC",
   "wrong_penalty": 0,
   "scoring": "essay_rubric",
-  "notes_local": "Opgave 1: 15 multiple choice-spørgsmål (a, b, c), ét eller flere svar kan være rigtige; et spørgsmål giver kun point, hvis alle krydser er korrekte. Vægt 15 %. Resten er skriftlige caseopgaver med rettevejledning."
+  "notes_local": "Opgave 1: 15 multiple choice-spørgsmål (a, b, c), ét eller flere svar kan være rigtige; et spørgsmål giver kun point, hvis alle krydser er korrekte. Vægt 15 %. Resten er skriftlige caseopgaver med rettevejledning. (정답 표기: 대문자, 여러 글자 = 모두 골라야 정답)"
  },
  "scale_table_src": null,
  "rounds": [
@@ -603,7 +603,8 @@
    "todo_local": "선택지 d까지 있음(abcd)",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options": "ABCD"
   },
   {
    "year": 2023,
@@ -674,7 +675,8 @@
    "todo_local": "선택지 d까지 있음(abcd)",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options": "ABCD"
   },
   {
    "year": 2022,

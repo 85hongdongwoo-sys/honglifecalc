@@ -680,7 +680,8 @@
     40
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf",
-   "key_checked": "2026-12-23"
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf"
   },
   {
    "year": 2026,
@@ -898,7 +899,9 @@
     2
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf",
+   "review_note_local": "검토: 137번이 첫 판독에서 1로 읽혀 해당 구간 재판독 → 4 확정(수집값과 같음)"
   },
   {
    "year": 2025,
@@ -2003,7 +2006,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -2235,7 +2239,7 @@
     "4",
     "4",
     "3",
-    "2",
+    "3",
     "2",
     "4",
     "2",
@@ -2244,7 +2248,11 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "review_fixes_local": [
+    "196: 2 → 3 (공식 수정 최종정답(2024-07-26) 판독 — 2차 수집의 소구간 개수 규칙과도 맞음)"
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -2485,7 +2493,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -2726,7 +2735,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -2967,7 +2977,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -3208,9 +3219,10 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독(133·135·138~140번 갈림) → 126~145번 3차 판독으로 2차 판독 확정, 과목 소구간 정답 개수 검증 통과",
-   "recheck_ranges": null
+   "recheck_ranges": null,
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -3451,11 +3463,12 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(151-185)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "151-185"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -3696,13 +3709,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(101-135, 151-185, 186-200)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "101-135",
     "151-185",
     "186-200"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -3943,13 +3957,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(51-85, 86-100, 101-135)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "51-85",
     "86-100",
     "101-135"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -4190,14 +4205,15 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(51-85, 101-135, 136-150, 151-185)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "51-85",
     "101-135",
     "136-150",
     "151-185"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -4438,9 +4454,10 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독 일치",
-   "recheck_ranges": null
+   "recheck_ranges": null,
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -4681,11 +4698,12 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(151-185)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "151-185"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -4926,9 +4944,10 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독 일치",
-   "recheck_ranges": null
+   "recheck_ranges": null,
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -5169,13 +5188,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "2회 판독, 갈린 소구간(36-50, 101-135, 136-150)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "36-50",
     "101-135",
     "136-150"
-   ]
+   ],
+   "key_checked_src": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf"
   },
   {
    "year": 2024,
@@ -5420,7 +5440,8 @@
    "read_note_local": "2회 판독, 갈린 소구간(1-35)은 같은 계열 코드의 소구간별 정답 개수(검증된 Q1 기준)와 맞는 판독으로 확정",
    "recheck_ranges": [
     "1-35"
-   ]
+   ],
+   "review_note_local": "검토: 웹 열람 판독이 Q3 열을 잘못 옮겨 와 T3는 대조 못 함 → 보류"
   },
   {
    "year": 2023,
@@ -5663,7 +5684,8 @@
     2
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2023/06/2023061524.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2023/06/2023061524.pdf"
   },
   {
    "year": 2023,
@@ -5906,7 +5928,8 @@
     1
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2023/06/2023061524.pdf",
-   "key_checked": null
+   "key_checked": null,
+   "review_note_local": "검토: 공식 정답 문서를 두 번 읽었으나 판독끼리도 어긋남(48·72·74·78·79·88·146·163·168·193번이 저장값과 다르게 읽힘, 78·79·88·146·163·168은 두 판독 모두 저장값과 다름) → 대조 보류, 재판독 필요"
   },
   {
    "year": 2023,
@@ -6149,7 +6172,8 @@
     12
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2023/06/2023061524.pdf",
-   "key_checked": null
+   "key_checked": null,
+   "review_note_local": "검토: 1회 판독에서 115·138·190번이 저장값과 다름(문서 글자 추출 불안정) → 대조 보류"
   },
   {
    "year": 2023,
@@ -6392,11 +6416,12 @@
     1
    ],
    "key_src": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2023/06/2023061524.pdf",
-   "key_checked": null
+   "key_checked": null,
+   "review_note_local": "검토: 1회 판독에서 119·188·189번이 저장값과 다름(문서 글자 추출 불안정) → 대조 보류"
   },
   {
    "year": 2022,
-   "label_local": "NEET (UG) 2022",
+   "label_local": "NEET (UG) 2022 · Test Booklet Code X6 (main exam block, undated)",
    "date": null,
    "duration_min": 200,
    "sections": [
@@ -6426,30 +6451,6 @@
      "kind": "gabarito",
      "url": "https://nta.ac.in/Download/Notice/Notice_20220916163026.pdf",
      "label_local": "Final Answer Key"
-    }
-   ],
-   "key": null,
-   "annulled": [],
-   "key_src": "https://nta.ac.in/Download/Notice/Notice_20220916163026.pdf",
-   "key_checked": null
-  },
-  {
-   "year": 2022,
-   "label_local": "NEET (UG) 2022 · Test Booklet Code X6 (main exam block, undated)",
-   "date": null,
-   "duration_min": null,
-   "sections": [
-    {
-     "name_local": "",
-     "from": 1,
-     "to": 200
-    }
-   ],
-   "files": [
-    {
-     "kind": "gabarito",
-     "url": "https://nta.ac.in/Download/Notice/Notice_20220916163026.pdf",
-     "label_local": "Final Answer Key (32 undated codes + 4 codes dated 04-09-2022)"
     }
    ],
    "key": [
@@ -6654,10 +6655,10 @@
     "2",
     "4"
    ],
-   "key_variants": null,
    "annulled": [],
    "key_src": "https://nta.ac.in/Download/Notice/Notice_20220916163026.pdf",
-   "key_checked": null
+   "key_checked": null,
+   "key_variants": null
   },
   {
    "year": 2021,

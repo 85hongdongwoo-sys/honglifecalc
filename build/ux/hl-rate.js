@@ -8,7 +8,10 @@
   var P = site + ':' + location.pathname.replace(/\/index\.html$/, '/');
   var ko = /^ko/i.test(document.documentElement.lang || '') || site === 'kr';
   var PT = { q: 'Esta calculadora ajudou?', thx: 'Obrigado!', avg: 'Média', ppl: 'avaliações', ask: 'Quer sugerir algo ou apontar um erro? Só quem fez o site lê — nada é publicado.', ph: 'Ex.: quero baixar o resultado em planilha', send: 'Enviar', sent: 'Enviado — obrigado!', err: 'Tente de novo daqui a pouco.', change: 'Toque numa estrela de novo para mudar a nota.' };
-  var T = (!ko && /^pt/i.test(document.documentElement.lang || '')) ? PT : ko ? { q: '이 도구 어땠나요?', thx: '고마워요!', avg: '평균', ppl: '명', ask: '바라는 점이나 고쳤으면 하는 점이 있으면 남겨 주세요. 공개되지 않고 만든 사람에게만 전달돼요.', ph: '예: 결과를 엑셀로 받고 싶어요', send: '보내기', sent: '전달했어요. 고마워요!', err: '잠시 뒤 다시 해 주세요.', change: '별을 다시 누르면 바꿀 수 있어요.' }
+  /* 독일(/de/) 페이지 — 독일어 (2026-12-23). 다른 독일어권(/at/ /ch/)은 지금처럼 영어 그대로 */
+  var DE = (!ko && /^\/de\//.test(location.pathname)) ? { q: 'War dieser Rechner hilfreich?', thx: 'Danke!', avg: 'Durchschnitt', ppl: 'Bewertungen', ask: 'Fehlt etwas oder stimmt etwas nicht? Das liest nur der Betreiber – nichts wird veröffentlicht.', ph: 'z. B. Ergebnis als Tabelle herunterladen', send: 'Senden', sent: 'Gesendet – danke!', err: 'Bitte gleich noch einmal versuchen.', change: 'Tippe erneut auf einen Stern, um die Bewertung zu ändern.', star: ' Stern', stars: ' Sterne' } : null;
+  var JA = (!ko && /^\/jp\//.test(location.pathname)) ? { q: 'このツールは役に立ちましたか？', thx: 'ありがとうございます！', avg: '平均', ppl: '件', ask: '追加してほしい機能や直してほしい点があれば教えてください。公開されず、作成者だけが読みます。', ph: '例：結果を表で保存したい', send: '送信', sent: '送信しました。ありがとうございます！', err: 'しばらくしてからもう一度お試しください。', change: '星をもう一度押すと変更できます。', star: ' つ星', stars: ' つ星' } : null; /* 일본 (jp 2026-12-23) */
+  var T = DE ? DE : JA ? JA : (!ko && /^pt/i.test(document.documentElement.lang || '')) ? PT : ko ? { q: '이 도구 어땠나요?', thx: '고마워요!', avg: '평균', ppl: '명', ask: '바라는 점이나 고쳤으면 하는 점이 있으면 남겨 주세요. 공개되지 않고 만든 사람에게만 전달돼요.', ph: '예: 결과를 엑셀로 받고 싶어요', send: '보내기', sent: '전달했어요. 고마워요!', err: '잠시 뒤 다시 해 주세요.', change: '별을 다시 누르면 바꿀 수 있어요.' }
     : { q: 'Was this tool helpful?', thx: 'Thanks!', avg: 'Average', ppl: 'ratings', ask: 'Anything we should add or fix? Only the maker sees this — it is never published.', ph: 'e.g. Let me download the result as a spreadsheet', send: 'Send', sent: 'Sent — thank you!', err: 'Please try again in a moment.', change: 'Tap a star again to change your rating.' };
   var anchor = document.getElementById('tool') || document.getElementById('bw') || document.getElementById('sk') || document.getElementById('hl-steps') || document.getElementById('out');
   if (!anchor) return;
@@ -29,7 +32,7 @@
   var stl = document.createElement('style'); stl.textContent = css; document.head.appendChild(stl);
   var box = document.createElement('section'); box.className = 'hlrate'; box.setAttribute('aria-label', T.q);
   box.innerHTML = '<div class="r1"><b>' + T.q + '</b><span class="st" role="radiogroup" aria-label="' + T.q + '">' +
-    [1, 2, 3, 4, 5].map(function (i) { return '<button type="button" role="radio" aria-checked="false" aria-label="' + i + (ko ? '점' : ' star' + (i > 1 ? 's' : '')) + '" data-s="' + i + '">★</button>'; }).join('') +
+    [1, 2, 3, 4, 5].map(function (i) { return '<button type="button" role="radio" aria-checked="false" aria-label="' + i + (ko ? '점' : DE ? (i > 1 ? DE.stars : DE.star) : JA ? JA.star : ' star' + (i > 1 ? 's' : '')) + '" data-s="' + i + '">★</button>'; }).join('') +
     '</span><span class="av"></span></div><div class="fb" hidden><p>' + T.ask + '</p><textarea maxlength="600" placeholder="' + T.ph + '"></textarea><button type="button" class="sd">' + T.send + '</button><span class="ms" aria-live="polite"></span></div>';
   host.after(box);
   var btns = box.querySelectorAll('.st button'), av = box.querySelector('.av'), fb = box.querySelector('.fb');

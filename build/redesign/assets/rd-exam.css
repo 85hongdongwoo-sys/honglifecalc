@@ -88,3 +88,10 @@ body.rd-solve{background:#eef0f6!important}
 .comp label{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px dashed #c7d2fe;font-size:13px;line-height:1.5}
 .comp select{flex:none;height:30px;border:1px solid var(--rd-line);border-radius:8px;font:inherit}
 .rtot{font:600 24px/1.2 Inter,sans-serif;color:#312e81;margin:8px 0}.rtot small{font-size:13px;color:var(--rd-mut);font-weight:400}
+/* 숫자 입력 문항 (jp 医師 "num:040") */
+.q2 .qnum{width:86px;height:30px;border:1px solid #c7d2fe;border-radius:8px;padding:0 8px;font:inherit;font-size:14px;color:#1e1b4b;background:#fff}
+.q2[data-key]::after{content:"→ " attr(data-key);font-size:12px;color:#4f46e5;margin-left:6px}
+/* 시험지 없는 시험(정답표만 공개, 독일 Heilpraktiker): 안내만 작게, 답안 카드를 넓게 (2026-12-23) */
+.osp.nopdf{grid-template-columns:minmax(0,320px) minmax(0,1fr)}.osp.nopdf .pdfw{min-height:0;align-self:start}.osp.nopdf .ink{display:none}.osp.nopdf .pgv{min-height:0;max-height:none;flex:0 0 auto;background:#f5f3ff}
+@media(max-width:900px){.osp.nopdf{grid-template-columns:minmax(0,1fr)}}
+.ob3.many .q2{gap:3px}.ob3.many .q2 button{width:26px;height:26px;font-size:11px}

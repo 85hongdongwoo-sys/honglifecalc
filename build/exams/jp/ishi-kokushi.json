@@ -1035,14 +1035,16 @@
    },
    "annulled": [],
    "key_src": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken01/dl/seitou.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "applicants": {
     "n": 10544,
     "kind": "出願者数",
     "src": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken01/about.html"
    },
    "pass_rule_local": "必修 160/200以上・必修除く一般臨床 221/300以上・禁忌肢3問以下",
-   "note_local": "E028(=303번)은 정답표에 'A C'로 인쇄, 합격발표 페이지가 採点除外等으로 분류 → 'A/C'(둘 중 하나 정답으로 추정, 확인 필요). 문제 PDF A~F 본문만(別冊 주소 미확인)."
+   "note_local": "E028(=303번)은 정답표에 'A C'로 인쇄, 합격발표 페이지가 採点除外等으로 분류 → 'A/C'(둘 중 하나 정답으로 추정, 확인 필요). 문제 PDF A~F 본문만(別冊 주소 미확인).",
+   "key_checked_src": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken01/dl/seitou.pdf",
+   "review_note_local": "검토: 400칸 전부 공식 정답표와 일치. E028(303번)은 정답표에 A C 인쇄 + 공식 처리 문서(E028.pdf) \"複数の選択肢を正解として採点する\" → A|C(어느 것이든 정답)"
   },
   {
    "year": 2024,

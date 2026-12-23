@@ -17,13 +17,19 @@
   function jl(k, def) { try { return JSON.parse(ls(k)) || def; } catch (e) { return def; } }
   function sn(n) { return String(n || '').split(',')[0].replace(/\s+e suas Tecnologias$/, ''); }
   function hms(s) { s = Math.max(0, Math.round(s)); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
-  if (!/^\/[a-z]{2,3}\/provas\/[a-z0-9-]+\/data\/[a-z0-9-]+\.json$/.test(F)) { root.innerHTML = '<p style="padding:20px">—</p>'; return; }
+  if (!/^\/[a-z]{2,3}\/[a-z-]+\/[a-z0-9-]+\/data\/[a-z0-9-]+\.json$/.test(F)) { root.innerHTML = '<p style="padding:20px">—</p>'; return; }
   fetch(F).then(function (r) { return r.json(); }).then(function (D) {
     var R = D.rounds[RI]; if (!R) { root.innerHTML = '<p style="padding:20px">—</p>'; return; }
     if (root.getAttribute('data-kind') === 'redacao') essay(D, R); else omr(D, R);
   }).catch(function () { root.innerHTML = '<p style="padding:20px">—</p>'; });
 
-  function pdfFile(R) { var f = (R.files || []).filter(function (x) { return x.kind === 'prova'; })[0]; return f ? { url: f.local || f.url, local: !!f.local } : null; }
+  function pdfFile(R) {
+    var ps = (R.files || []).filter(function (x) { return x.kind === 'prova'; }), f = ps[0];
+    /* 영역마다 시험지가 따로인 시험(일본 医師 A問題~F問題): 영역 이름과 같은(없으면 그 이름으로 시작하는) 파일 (jp 2026-12-23) */
+    var s = SI != null && R.sections && R.sections[+SI] ? String(R.sections[+SI].name_local || '') : '';
+    if (s && ps.length > 1) f = ps.filter(function (x) { return (x.label || '') === s; })[0] || ps.filter(function (x) { return (x.label || '').indexOf(s) === 0; })[0] || f;
+    return f ? { url: f.local || f.url, local: !!f.local } : null;
+  }
 
   /* ================================================================ OMR */
   function omr(D, R) {
@@ -35,8 +41,20 @@
     var VAR = (R.variants || []).filter(function (v) { return qs.indexOf(v.from) >= 0; });
     var KEY = 'rdx:' + F + ':' + RI + ':' + (SI == null ? 'all' : SI);
     var opts = (D.options || 'ABCDE').split('');
+    /* 보기 수가 회차·문항마다 다를 때: 문항별(item_opts) > 회차(options) > 시험 (칠레 수학2 A–E, 텍사스 복수 선택·F–J 문항) */
+    function optsOf(q) { var io = R.item_opts || {}; return io[q] ? String(io[q]).split('') : (R.options ? String(R.options).split('') : opts); }
+    /* 숫자 답 정규화: 전각 숫자·공백·쉼표 소수점·앞뒤 0 ("6,25"="6.250", "040"="40", "-.2"="-0.2") */
+    function nnum(s) {
+      var t = String(s == null ? '' : s).replace(/[０-９．，－]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 65248); }).replace(/[\s\u2212\u2013]/g, function (c) { return /\s/.test(c) ? '' : '-'; });
+      if (t.indexOf('.') >= 0 && t.indexOf(',') >= 0) t = t.replace(/,/g, ''); else t = t.replace(',', '.');
+      if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t)) return t;
+      var neg = t[0] === '-'; t = t.replace(/^[+-]/, '');
+      var p = t.split('.'), i = p[0].replace(/^0+/, '') || '0', f = (p[1] || '').replace(/0+$/, '');
+      var v = i + (f ? '.' + f : ''); return (neg && v !== '0' ? '-' : '') + v;
+    }
     var partName = secs.map(function (s) { return sn(s.name_local); }).join(' + ');
-    var title = C.r_title.replace('{exam}', D.exam).replace('{year}', D.year).replace('{part}', (D.part ? D.part + ' · ' : '') + partName);
+    if (C.r_whole && secs.length > 2 && secs.length === R.sections.length) partName = C.r_whole; /* 영역 3개 이상 전체 풀기: 이름 나열 대신 (미국 2026-12-23) */
+    var title = C.r_title.replace('{exam}', D.exam).replace('{year}', D.year).replace('{part}', [D.part, partName].filter(Boolean).join(' · '));
     d.title = title + ' — ' + R.label;
     var st = { marks: {}, left: full, used: 0, done: false, only: null, vari: VAR.length ? VAR[0].name : '' };
     var saved = jl(KEY, null);
@@ -66,23 +84,28 @@
     /* answer grid */
     var grid = $('#rx-grid'), html = '';
     secs.forEach(function (s) {
-      html += '<div class="ar2">' + esc(sn(s.name_local)) + ' · ' + s.from + '–' + s.to + '</div>';
+      html += '<div class="ar2">' + (sn(s.name_local) ? esc(sn(s.name_local)) + ' · ' : '') + s.from + '–' + s.to + '</div>';
       for (var q = s.from; q <= s.to; q++) {
-        var k = keyOf(q), multi = k && /^[A-Z]{2,}$/.test(k) || /of:/.test(k || '');
-        html += '<div class="q2" data-q="' + q + '"' + (multi ? ' data-m="1"' : '') + '><span>' + q + '</span>' + opts.map(function (o) { return '<button type="button" data-o="' + o + '">' + o + '</button>'; }).join('') + '</div>';
+        var k = keyOf(q), oq = optsOf(q), multi = k && /^[A-Z]{2,}$/.test(k) || /of:/.test(k || '') || (!!k && !/^num:/.test(k) && k.split('|').some(function (x) { return x.length > 1 && x.split('').every(function (c) { return oq.indexOf(c) >= 0; }); })); /* "14"·"CE" = 모두 골라야 정답, "14|25" = 두 개 고르는 조합 중 하나 — 숫자 보기(일본 看護師·医師)도 (jp) */ /* "14" = 둘 다 골라야 정답 (일본 看護師·薬剤師, jp) */
+        if (/^num:/.test(k || '')) { html += '<div class="q2" data-q="' + q + '" data-num="1"><span>' + q + '</span><input type="text" inputmode="' + (/[-.,]/.test(k) ? 'text' : 'numeric') + '" class="qnum" maxlength="' + Math.max(8, k.length) + '" aria-label="' + q + '"></div>'; continue; } /* 숫자 입력 문항 "num:040" (jp 医師, 텍사스 격자 -0.2 등) */
+        html += '<div class="q2" data-q="' + q + '"' + (multi ? ' data-m="1"' : '') + '><span>' + q + '</span>' + optsOf(q).map(function (o) { return '<button type="button" data-o="' + o + '">' + o + '</button>'; }).join('') + '</div>';
       }
     });
     grid.innerHTML = html;
+    if (opts.length > 6) grid.classList.add('many'); /* 보기 10개(일본 基本情報 ア~コ) — 단추를 작게 */
     function keyOf(q) {
       if (VAR.length) { var v = VAR.filter(function (x) { return x.name === st.vari; })[0]; if (v && q >= v.from && q <= v.to) return v.key[q - v.from]; }
       return R.key ? R.key[q - q0] : null;
     }
     function judge(q) {
       var k = keyOf(q), a = (st.marks[q] || '').split('').sort().join('');
+      if (/^num:/.test(k || '')) { var t = nnum(st.marks[q]); return !t ? 'blank' : (t === nnum(k.slice(4)) ? 'ok' : 'no'); }
       if (k === '-') return 'x';
       if (k === '*') return 'ok';
       if (!a) return 'blank';
-      if (k.indexOf('|') >= 0) return k.split('|').indexOf(a) >= 0 ? 'ok' : 'no';
+      if (k.indexOf('|') >= 0) return k.split('|').map(function (x) { return x.split('').sort().join(''); }).indexOf(a) >= 0 ? 'ok' : 'no';
+      var m2 = /^([A-Z]+)\+(\d+)of:([A-Z]+)$/.exec(k);  /* 'B+1of:ACDE' = B 와 나머지 중 1개 (독일 Heilpraktiker) */
+      if (m2) { var fx = m2[1].split(''), rest = a.split('').filter(function (c) { return fx.indexOf(c) < 0; }); return fx.every(function (c) { return a.indexOf(c) >= 0; }) && rest.length === +m2[2] && rest.every(function (c) { return m2[3].indexOf(c) >= 0; }) ? 'ok' : 'no'; }
       var m = /^(\d+)of:(.+)$/.exec(k);
       if (m) { return a.length === +m[1] && a.split('').every(function (c) { return m[2].indexOf(c) >= 0; }) ? 'ok' : 'no'; }
       return a === k.split('').sort().join('') ? 'ok' : 'no';
@@ -92,11 +115,18 @@
         var q = +r.getAttribute('data-q'), v = st.marks[q] || '', dis = st.only && st.only.indexOf(q) < 0;
         r.classList.toggle('off', !!dis);
         $$('button', r).forEach(function (b) { b.classList.toggle('on', v.indexOf(b.getAttribute('data-o')) >= 0); b.disabled = !!dis || st.done; });
+        $$('input.qnum', r).forEach(function (n) { if (d.activeElement !== n) n.value = v; n.disabled = !!dis || st.done; });
       });
       var act = st.only || qs, n = act.filter(function (q) { return st.marks[q]; }).length;
       $('#rx-cnt').textContent = n + ' / ' + act.length;
       $('#rx-done').classList.toggle('on', !st.done && n === act.length);
     }
+    grid.addEventListener('input', function (e) {
+      var n = e.target.closest('input.qnum'); if (!n || st.done || paused) return;
+      var q = +n.closest('.q2').getAttribute('data-q'), v = n.value.trim();
+      if (v) st.marks[q] = v; else delete st.marks[q];
+      drawMarks(); save();
+    });
     grid.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-o]'); if (!b || st.done || paused) return;
       var r = b.closest('.q2'), q = +r.getAttribute('data-q'), o = b.getAttribute('data-o'), v = st.marks[q] || '';
@@ -138,7 +168,8 @@
         var q = +r.getAttribute('data-q'); if (act.indexOf(q) < 0) return;
         var j = judge(q), k = keyOf(q) || '';
         r.classList.add(j === 'ok' ? 'ok' : (j === 'x' ? 'x' : 'no'));
-        $$('button', r).forEach(function (b) { if (/^[A-Z|]+$/.test(k) && k.replace(/\|/g, '').indexOf(b.getAttribute('data-o')) >= 0) b.classList.add('key'); });
+        $$('button', r).forEach(function (b) { if (k && !/^num:|of:|^[*-]$/.test(k) && k.replace(/\|/g, '').indexOf(b.getAttribute('data-o')) >= 0) b.classList.add('key'); }); /* 보기 글자가 ア·1 등이어도 정답 표시 (jp) */
+        if (/^num:/.test(k)) { var ni = r.querySelector('input.qnum'); if (ni) ni.title = k.slice(4); if (j !== 'ok') r.setAttribute('data-key', k.slice(4)); }
       });
       drawMarks();
       var yt = function (q) { return 'https://www.youtube.com/results?search_query=' + encodeURIComponent(C.r_video_q.replace('{exam}', D.exam).replace('{year}', D.year).replace('{q}', q)); };
@@ -227,7 +258,7 @@
       var cv = d.createElement('canvas'); cv.className = 'inkc'; cv.width = wpx; cv.height = hpx; box.appendChild(cv);
       pages.push({ box: box, ink: cv, w: box.clientWidth || 800 }); var pi = pages.length - 1; bind(pi); draw(pi);
     }
-    if (!pf) { pgv.innerHTML = '<p class="sm" style="padding:16px">—</p>'; return; }
+    if (!pf) { pgv.innerHTML = '<p class="sm" style="padding:16px">' + esc(C.r_nopdf || '—') + '</p>'; if (C.r_nopdf && pgv.closest('.osp')) pgv.closest('.osp').classList.add('nopdf'); return; }
     if (pf.local) {
       var s = d.createElement('script'); s.src = '/assets/rd/pdfjs/pdf.min.js';
       s.onload = function () {
@@ -314,18 +345,19 @@
     $('#ex-clear').onclick = function () { ta.value = ''; st.ink = []; count(); drawCv(); save(); };
     function send() {
       running = false; clearInterval(tick); save();
-      var L = count(), box = $('#ex-comp'), lv = [];
-      for (var i = 0; i <= 5; i++) lv.push(Math.round(per * i / 5));
+      var L = count(), box = $('#ex-comp'), tot = E.marks || per * rub.length;
+      /* 항목마다 최고점: 만점을 항목 수로 나눠 나머지는 앞 항목부터 1씩 (합계 = 만점; 예 6점·4항목 → 2·2·1·1) (미국 2026-12-23) */
+      function lvOf(i) { var b = Math.floor(tot / rub.length) + (i < tot % rub.length ? 1 : 0), o = []; for (var k = 0; k <= 5; k++) { var v = Math.round(b * k / 5); if (o.indexOf(v) < 0) o.push(v); } return o; }
       box.innerHTML = '<h3>' + esc(C.e_self_h) + '</h3><p class="sm">' + esc(C.e_self_note) + '</p>' +
-        rub.map(function (r, i) { return '<label><select data-i="' + i + '">' + lv.map(function (v) { return '<option value="' + v + '">' + v + '</option>'; }).join('') + '</select><span>' + esc(r) + '</span></label>'; }).join('') +
-        '<div class="rtot"><small>' + esc(C.e_total) + '</small> <b id="ex-tot">0</b> / ' + (E.marks || per * rub.length) + '</div>' +
+        rub.map(function (r, i) { return '<label><select data-i="' + i + '">' + lvOf(i).map(function (v) { return '<option value="' + v + '">' + v + '</option>'; }).join('') + '</select><span>' + esc(r) + '</span></label>'; }).join('') +
+        (rub.length ? '<div class="rtot"><small>' + esc(C.e_total) + '</small> <b id="ex-tot">0</b> / ' + (E.marks || per * rub.length) + '</div>' : '') + /* 채점 항목이 없는 글쓰기(Revalida 서술형)는 '0 / 0' 합계를 안 보임 (check_solve 2026-12-23) */
         '<p class="sm">' + esc(C.e_count.replace('{l}', L).replace('{w}', (ta.value.match(/\S+/g) || []).length)) + (E.word_limit ? ' · ' + esc(E.word_limit) : '') + '</p>' +
         '<div class="rbtns"><a class="ob2" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(C.e_video_q.replace('{exam}', D.exam).replace('{year}', D.year)) + '" target="_blank" rel="noopener">' + esc(C.e_video) + '</a>' +
         (E.mark_scheme_url ? '<a class="ob2" href="' + esc(E.mark_scheme_url) + '" target="_blank" rel="noopener">' + esc(C.e_open_rubric) + '</a>' : '') + '</div>';
       box.hidden = false;
       var sc = st.score || [];
       $$('select', box).forEach(function (s, i) { if (sc[i] != null) s.value = sc[i]; });
-      var tot = function () { st.score = $$('select', box).map(function (s) { return +s.value; }); $('#ex-tot').textContent = st.score.reduce(function (a, b) { return a + b; }, 0); save(); };
+      var tot = function () { st.score = $$('select', box).map(function (s) { return +s.value; }); var et = $('#ex-tot'); if (et) et.textContent = st.score.reduce(function (a, b) { return a + b; }, 0); save(); };
       box.onchange = tot; tot(); box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
     $('#ex-send').onclick = send;

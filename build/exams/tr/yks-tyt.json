@@ -29,25 +29,6 @@
  "rounds": [
   {
    "year": 2026,
-   "label_local": "2026-YKS TYT (1. oturum)",
-   "date": "2026-06-20",
-   "duration_min": null,
-   "sections": [],
-   "files": [
-    {
-     "kind": "sayfa",
-     "url": "https://osym.gov.tr/2026-yuksekogretim-kurumlari-sinavi-2026yks-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
-     "label_local": "ÖSYM duyurusu: temel soru kitapçıkları ve cevap anahtarları"
-    }
-   ],
-   "key": null,
-   "key_variants": null,
-   "annulled": null,
-   "key_src": null,
-   "key_checked": null
-  },
-  {
-   "year": 2026,
    "label_local": "2026-YKS TYT (1. oturum) · temel soru kitapçığı",
    "date": "2026-06-20",
    "duration_min": null,
@@ -74,6 +55,11 @@
     }
    ],
    "files": [
+    {
+     "kind": "sayfa",
+     "url": "https://osym.gov.tr/2026-yuksekogretim-kurumlari-sinavi-2026yks-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
+     "label_local": "ÖSYM duyurusu: temel soru kitapçıkları ve cevap anahtarları"
+    },
     {
      "kind": "prova",
      "url": "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_tyt_2026_kitapcik_d350.pdf",
@@ -210,27 +196,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_tyt_2026_kitapcik_d350.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
-  },
-  {
-   "year": 2025,
-   "label_local": "2025-YKS TYT (1. oturum)",
-   "date": "2025-06-21",
-   "duration_min": null,
-   "sections": [],
-   "files": [
-    {
-     "kind": "sayfa",
-     "url": "https://osym.gov.tr/2025-yuksekogretim-kurumlari-sinavi-2025yks-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
-     "label_local": "ÖSYM duyurusu: temel soru kitapçıkları ve cevap anahtarları"
-    }
-   ],
-   "key": null,
-   "key_variants": null,
-   "annulled": null,
-   "key_src": null,
-   "key_checked": null
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2026/YKS/TSK/yks_tyt_2026_kitapcik_d350.pdf"
   },
   {
    "year": 2025,
@@ -260,6 +228,11 @@
     }
    ],
    "files": [
+    {
+     "kind": "sayfa",
+     "url": "https://osym.gov.tr/2025-yuksekogretim-kurumlari-sinavi-2025yks-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
+     "label_local": "ÖSYM duyurusu: temel soru kitapçıkları ve cevap anahtarları"
+    },
     {
      "kind": "prova",
      "url": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf",
@@ -396,8 +369,10 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2025/YKS/TSK/yks_tyt_2025_kitapcik_d250.pdf",
+   "review_note_local": "검토 1차 판독에서 과학 18·19번(전체 123·124)이 CD로 읽혀 재판독 → 18-D·19-C 확정(수집 2회와 같음)"
   },
   {
    "year": 2024,
@@ -729,8 +704,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2023/YKS/TSK/yks_tyt_2023_kitapcik_T23ky.pdf"
   },
   {
    "year": 2022,
@@ -896,8 +872,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2022/YKS/TSK/yks_2022_tyt.pdf"
   },
   {
    "year": 2021,
@@ -1063,8 +1040,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2021/YKS/TSK/tyt_yks_2021.pdf"
   },
   {
    "year": 2020,
@@ -1230,8 +1208,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2020/YKS/TSK/tyt_yks_2020.pdf"
   },
   {
    "year": 2019,
@@ -1399,8 +1378,9 @@
     72
    ],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치; 2019 Temel Matematik 7번 İPTAL(전체 72번)"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치; 2019 Temel Matematik 7번 İPTAL(전체 72번)",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2019/YKS/TSK/tyt_yks_2019_web.pdf"
   },
   {
    "year": 2018,
@@ -1566,8 +1546,9 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf",
-   "key_checked": null,
-   "read_note_ko": "2회 독립 판독 일치"
+   "key_checked": "2026-12-23",
+   "read_note_ko": "2회 독립 판독 일치",
+   "key_checked_src": "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf"
   }
  ],
  "todo_local": "2025·2026 정답: ÖSYM 정답 PDF 주소를 검색으로 못 찾음(osym.gov.tr 하위 페이지는 WebFetch에서 robots 오류). 2018~2023 회차 미작성. TYT 시험 시간(분)은 공식 문서에서 확인 못 해 null. 2024 키는 PDF 1회 판독(문항별 번호-정답 목록)이라 검토 에이전트 재대조 권장.",

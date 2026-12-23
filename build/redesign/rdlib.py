@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261223c'
+ASSET_V = '20261223d'
 
 
 def esc(s):
@@ -38,7 +38,8 @@ def countries():
 def load(cc):
     D = json.load(open(os.path.join(HERE, 'data', cc + '.json'), encoding='utf-8'))
     D['catmap'] = {c['id']: c for c in D['categories']}
-    D['home'] = '/%s/' % cc
+    # home = 나라 첫 화면 주소. 미국은 / (patch_root_us.py 가 /us/ 를 / 로 옮김) — 데이터 파일 "home" 으로 바꿈
+    D['home'] = D.get('home') or '/%s/' % cc
     imgs = {}
     p = os.path.join(HERE, 'card_images.json')
     if os.path.exists(p):
@@ -51,7 +52,7 @@ def load(cc):
 
 
 def cat_url(D, cid):
-    return '/%s/categoria/%s.html' % (D['cc'], D['catmap'][cid]['slug'])
+    return '/%s/%s/%s.html' % (D['cc'], D.get('cat_dir', 'categoria'), D['catmap'][cid]['slug'])
 
 
 def T(D, k, **kw):
@@ -93,7 +94,7 @@ def page_info(path_rel, h):
     faqs = []
     for q in re.findall(r'<(?:h3|summary)[^>]*>(.*?)</(?:h3|summary)>', body, re.S):
         t = strip_tags(q)
-        if t.endswith('?') and 8 < len(t) < 110 and t not in faqs:
+        if t.endswith(('?', '？')) and 8 < len(t) < 110 and t not in faqs:  # '？' = 일본어 물음표 (jp 2026-12-23)
             faqs.append(t)
     noindex = bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', h[:20000], re.I))
     refresh = bool(re.search(r'http-equiv=["\']refresh', h[:20000], re.I))
@@ -164,7 +165,7 @@ def index_pages(root, D, hub_html):
                 continue
             fp = os.path.join(d, f)
             rel = '/' + os.path.relpath(fp, root).replace(os.sep, '/')
-            if rel.startswith('/%s/categoria/' % cc):
+            if rel.startswith('/%s/%s/' % (cc, D.get('cat_dir', 'categoria'))):
                 continue
             url = rel[:-len('index.html')] if f == 'index.html' else rel
             if url == '/%s/' % cc:
@@ -179,8 +180,11 @@ def index_pages(root, D, hub_html):
             info['cat'] = classify(D, url, hub_map)
             info['example'] = is_example(D, url)
             info['label'] = hub_lab.get(url) or short_name(info['h1'] or info['title'])
+            if D.get('label_inline_fix') and not hub_lab.get(url) and info['h1']:
+                # 'Reisebudget-<b>Rechner</b>' 이 'Reisebudget- Rechner' 로 보이던 것: 글자 안 꾸밈 태그는 띄어쓰기 없이 지움 (데이터 파일 "label_inline_fix": true)
+                info['label'] = short_name(strip_tags(re.sub(r'</?(?:b|strong|em|i|span|mark|small|u)\b[^>]*>', '', info['h1_html'])))
             info['lastmod'] = lm.get(url, '')
-            info['exam_page'] = url.startswith('/%s/provas/' % cc)
+            info['exam_page'] = url.startswith('/%s/%s/' % (cc, D.get('exam_dir', 'provas')))
             pages[url] = info
     # popularity rank: popular.json hub list first, then sitemap order
     pop = []
@@ -223,7 +227,7 @@ def header(D, active=None):
         cat_url(D, c['id']), ' class="on"' if c['id'] == active else '', icon(c['id'], D), esc(c['name'])) for c in D['categories'])
     return ('<div class="brand rd-hd"><div class="in">'
             '<button type="button" class="rd-allb" aria-expanded="false" aria-controls="rd-drawer">☰ %s</button>'
-            '<a class="logo" href="/%s/"><img class="hl-mark" src="/assets/brand/symbol-small.svg" width="28" height="28" alt="">%s</a>'
+            '<a class="logo" href="%s"><img class="hl-mark" src="/assets/brand/symbol-small.svg" width="28" height="28" alt="">%s</a>'
             '<span class="flag">%s %s</span>'
             '<div class="hl-sb rd-sb" role="search" data-ph="%s"></div>'
             '</div>'
@@ -232,7 +236,7 @@ def header(D, active=None):
             '<div class="rd-morep" hidden>%s</div></nav></div>'
             '<div class="rd-drawer" id="rd-drawer" hidden><div class="rd-dw"><div class="rd-dwh"><b>%s</b><button type="button" class="rd-dwx">%s</button></div>'
             '<div class="rd-dwg">%s</div></div></div>'
-            ) % (esc(T(D, 'all')), cc, esc(D['site_name']), D['flag'], esc(D['country']), esc(T(D, 'search_ph')), esc(T(D, 'all_title')), bar,
+            ) % (esc(T(D, 'all')), D['home'], esc(D['site_name']), D['flag'], esc(D['country']), esc(T(D, 'search_ph')), esc(T(D, 'all_title')), bar,
                  esc(T(D, 'more')), more, esc(T(D, 'all_title')), esc(T(D, 'close')), allc)
 
 
@@ -269,10 +273,10 @@ def g12(D, pages_by_cat):
         n = len(pages_by_cat.get(c, []))
         out.append('<a href="%s"><img src="%s" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
             cat_url(D, c), icon(c, D), esc(D['catmap'][c]['name']), n if n else esc(T(D, 'en_lbl'))))
-    out.append('<a href="/%s/avisos.html"><img src="/assets/art/ic-look.svg" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
-        D['cc'], esc(T(D, 'g12_notice')), esc(T(D, 'g12_notice_s'))))
-    out.append('<a href="/%s/duvidas.html"><img src="/assets/art/ic-qa.svg" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
-        D['cc'], esc(T(D, 'g12_faq')), esc(T(D, 'g12_faq_s'))))
+    out.append('<a href="/%s/%s"><img src="/assets/art/ic-look.svg" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
+        D['cc'], D.get('notices_slug', 'avisos.html'), esc(T(D, 'g12_notice')), esc(T(D, 'g12_notice_s'))))
+    out.append('<a href="/%s/%s"><img src="/assets/art/ic-qa.svg" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
+        D['cc'], D.get('faq_slug', 'duvidas.html'), esc(T(D, 'g12_faq')), esc(T(D, 'g12_faq_s'))))
     out.append('<a href="%s"><img src="/assets/art/ic-tools.svg" alt="" width="46" height="46" loading="lazy"><span>%s</span><small>%s</small></a>' % (
         esc(T(D, 'req_url')), esc(T(D, 'g12_req')), esc(T(D, 'g12_req_s'))))
     return '<div class="rd-g12">%s</div>' % ''.join(out)
@@ -295,9 +299,13 @@ def visitors(D):
             '<div><small>%s</small><b data-v="yday">-</b></div></div>') % (esc(D['visitors_api']), esc(v[0]), esc(v[1]), esc(v[2]))
 
 
-def fmt_d(d):
+def fmt_d(d, D=None):
     try:
         y, m, dd = d.split('-')
+        if D and D.get('date_order') == 'md':  # 미국식 월/일
+            return '%s/%s' % (m, dd)
+        if D and D.get('date_sep'):  # 독일 23.12.
+            return '%s%s%s%s' % (dd, D['date_sep'], m, D['date_sep'])
         return '%s/%s' % (dd, m)
     except Exception:
         return d
@@ -313,7 +321,7 @@ def sidebar(D, ctx, active=None, exam=False):
     parts.append(g12(D, ctx['by_cat']))
     if not exam:
         pop = ''.join('<div class="rd-li"><a href="%s">%s</a></div>' % (esc(p['url']), esc(p['label'])) for p in ctx['pop'][:6])
-        new = ''.join('<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(p['url']), esc(p['label']), fmt_d(p['lastmod'])) for p in ctx['new'][:6])
+        new = ''.join('<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(p['url']), esc(p['label']), fmt_d(p['lastmod'], D)) for p in ctx['new'][:6])
         parts.append('<div class="rd-card rd-tabs" data-tabs><div class="rd-tb"><button type="button" class="on" data-t="0">%s</button><button type="button" data-t="1">%s</button></div>'
                      '<div data-p="0">%s</div><div data-p="1" hidden>%s</div></div>' % (esc(T(D, 'pop_tab')), esc(T(D, 'new_tab')), pop, new))
     tabs, panes = [], []
@@ -326,8 +334,8 @@ def sidebar(D, ctx, active=None, exam=False):
         panes.append('<div data-p="%d"%s>%s</div>' % (i, '' if i == 0 else ' hidden', ''.join(
             '<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(u), esc(t), esc(d)) for t, u, d in items[:6])))
     if tabs:
-        parts.append('<div class="rd-card rd-tabs" data-tabs><div class="rd-tb">%s</div>%s<a class="rd-moreln" href="/%s/avisos.html">%s</a></div>'
-                     % (''.join(tabs), ''.join(panes), D['cc'], esc(T(D, 'see_all'))))
+        parts.append('<div class="rd-card rd-tabs" data-tabs><div class="rd-tb">%s</div>%s<a class="rd-moreln" href="/%s/%s">%s</a></div>'
+                     % (''.join(tabs), ''.join(panes), D['cc'], D.get('notices_slug', 'avisos.html'), esc(T(D, 'see_all'))))
     return '<aside class="rd-side%s">%s</aside>' % (' rd-xside' if exam else '', ''.join(parts))
 
 

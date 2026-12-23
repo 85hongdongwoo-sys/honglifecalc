@@ -684,7 +684,7 @@
     "60": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2025-25-01-06-clavijero-paes-regular-competencia-lectora.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "pilot_answers": {
     "3": "D",
     "8": "D",
@@ -860,7 +860,7 @@
     "60": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2025-25-01-06-clavijero-paes-regular-m1.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "pilot_answers": {
     "17": "B",
     "53": "D",
@@ -1015,7 +1015,7 @@
     "49": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2025-25-01-06-clavijero-paes-regular-m2.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "options_note_local": "A–E (5 alternativas según el clavijero)",
    "pilot_answers": {
     "14": "D",
@@ -1029,7 +1029,8 @@
    ],
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options": "ABCDE"
   },
   {
    "year": 2024,
@@ -1195,7 +1196,7 @@
     "60": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2024-23-12-28-clavijero-paes-regular-competencia-lectora.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "pilot_answers": {
     "1": "C",
     "15": "A",
@@ -1371,7 +1372,7 @@
     "60": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2024-23-12-28-clavijero-paes-regular-m1.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "pilot_answers": {
     "27": "D",
     "34": "A",
@@ -1527,7 +1528,7 @@
     "50": 1000
    },
    "key_src": "https://demre.cl/publicaciones/pdf/2024-23-12-28-clavijero-paes-regular-m2.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "options_note_local": "A–E (5 alternativas según el clavijero)",
    "pilot_answers": {
     "2": "C",
@@ -1538,7 +1539,8 @@
    },
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options": "ABCDE"
   },
   {
    "year": 2023,
@@ -1699,7 +1701,7 @@
     "60": 1000
    },
    "key_src": "https://acceso.mineduc.cl/wp-content/uploads/2023/01/2023-22-12-29-clavijero-paes-competencia-lectora.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "pilot_answers": {
     "1": "A",
     "19": "D",
@@ -1875,7 +1877,7 @@
     "60": 1000
    },
    "key_src": "https://acceso.mineduc.cl/wp-content/uploads/2023/01/2023-22-12-29-clavijero-paes-m1.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "review_note_local": "두 번 읽어 일치. 점수표 61칸 = 65 − 시범 5. 시행일은 문서에 없음(파일 이름상 2022-11-30로 보이나 미확정이라 비움).",
    "pilot_answers": {
     "7": "D",

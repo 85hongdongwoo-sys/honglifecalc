@@ -18,7 +18,7 @@
   "options": "1234",
   "wrong_penalty": 0,
   "scoring": "scaled_table",
-  "notes_local": "35 questions, 3 hours. Part I: 24 multiple-choice (2 credits each, 48). Part II: Q25–30 (2 each). Part III: Q31–34 (4 each). Part IV: Q35 (6). Max raw score 82. Raw score → scale score via the conversion chart for that administration only. In 'key', '*' marks constructed-response questions 25–35 (scored by rubric, see essay_parts)."
+  "notes_local": "35 questions, 3 hours. Part I: 24 multiple-choice (2 credits each, 48). Part II: Q25–30 (2 each). Part III: Q31–34 (4 each). Part IV: Q35 (6). Max raw score 82. Raw score → scale score via the conversion chart for that administration only."
  },
  "scale_table_src": "https://nysedregents.org/algebraone/626/algone-62026-cc.pdf",
  "rounds": [
@@ -401,7 +401,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.nysedregents.org/algebraone/825/algone-82025-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -619,7 +619,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.nysedregents.org/Algebraone/125/algone-12025-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -801,7 +801,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nysedregents.org/Algebraone/624/algone62024-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -914,7 +914,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.nysedregents.org/Algebraone/124/algone12024-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -1027,7 +1027,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nysedregents.org:443/algebraone/823/algone82023-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -1140,7 +1140,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.nysedregents.org/Algebraone/623/algone62023-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -1324,7 +1324,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://nysedregents.org:443/algebraone/822/algone82022-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -1396,7 +1396,7 @@
     }
    ],
    "key": [
-    "1",
+    "2",
     "2",
     "2",
     "4",
@@ -1437,7 +1437,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.nysedregents.org/Algebraone/622/algone62022-sk.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -1452,6 +1452,9 @@
    "scale_table_src": "https://nysedregents.org/algebraone/622/algone62022-cc.pdf",
    "merged_from": [
     "_add"
+   ],
+   "fixes_local": [
+    "1번 1→2 (공식 채점표 두 번 읽어 확인, 2026-12-23)"
    ]
   },
   {

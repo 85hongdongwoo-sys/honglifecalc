@@ -9,16 +9,16 @@
  "official_url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/provas-e-gabaritos",
  "applicants": null,
  "license": {
-  "level": "?",
-  "text": null,
-  "src": null,
-  "rehost": false
+  "level": "○",
+  "text": "CC BY-ND 3.0 (portal gov.br/inep: \"Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada\")",
+  "src": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/provas-e-gabaritos",
+  "rehost": true
  },
  "format": {
   "options": "ABCDE",
   "wrong_penalty": 0,
   "scoring": "count",
-  "notes_local": "Ensino Médio: 4개 영역 각 30문항(보기 A~D). 영역별 합격 점수는 공식 환산 점수 기준이라 원점수만 셈."
+  "notes_local": "Ensino Médio: 4 áreas com 30 questões cada (alternativas A–D). A aprovação por área usa a nota oficial na escala do Encceja; aqui você vê o número de acertos."
  },
  "scale_table_src": null,
  "rounds": [
@@ -75,7 +75,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2026_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -134,7 +134,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_natureza.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -193,7 +193,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -252,7 +252,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_humanas.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -311,7 +311,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_ciencias_natureza.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -370,7 +370,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -429,7 +429,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_linguagens.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -548,7 +548,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_natureza.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -607,7 +607,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
@@ -666,7 +666,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_humanas.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"

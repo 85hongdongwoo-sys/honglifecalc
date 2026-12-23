@@ -18,7 +18,7 @@
   "options": "ABCD",
   "wrong_penalty": 0,
   "scoring": "scaled_table",
-  "notes_local": "50 items. Multiple-choice items keyed A–D. '*' in the key = technology-enhanced item (multiselect, drag and drop, inline choice, graphing, match table) scored by points; see key_variants for the official key text. Scale score via TEA raw score conversion table."
+  "notes_local": "50 items. Multiple-choice items keyed A–D. Technology-enhanced items (multiselect, drag and drop, inline choice, graphing, match table) are scored by points on the real test; here they are marked 'not scored'. Scale score via TEA raw score conversion table."
  },
  "scale_table_src": null,
  "rounds": [
@@ -207,10 +207,14 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/student-assessment/staar/released-test-questions/2025-staar-algebra-1-answer-key.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options_per_item": {
+    "25": "ABCDE",
+    "44": "ABCDE"
+   }
   },
   {
    "year": 2024,
@@ -303,10 +307,13 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/student-assessment/staar/released-test-questions/2024-staar-algebra-i-key.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options_per_item": {
+    "17": "ABCDE"
+   }
   },
   {
    "year": 2023,
@@ -392,11 +399,15 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/media/358026",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note": "새 형식(50문항, 기술형 포함). 2회 판독 일치. 기술형은 1차와 같이 '-' + key_variants, 복수 선택은 'AE'(모두 골라야 정답). 시험지 주소 미확보.",
    "merged_from": [
     "_add2"
-   ]
+   ],
+   "options_per_item": {
+    "24": "ABCDE",
+    "49": "ABCDE"
+   }
   },
   {
    "year": 2022,
@@ -487,10 +498,35 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/sites/default/files/2022-staar-may-algebra-I-rationales.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "options_per_item": {
+    "2": "FGHJ",
+    "4": "FGHJ",
+    "6": "FGHJ",
+    "8": "FGHJ",
+    "10": "FGHJ",
+    "12": "FGHJ",
+    "16": "FGHJ",
+    "18": "FGHJ",
+    "22": "FGHJ",
+    "24": "FGHJ",
+    "26": "FGHJ",
+    "28": "FGHJ",
+    "30": "FGHJ",
+    "32": "FGHJ",
+    "36": "FGHJ",
+    "38": "FGHJ",
+    "40": "FGHJ",
+    "44": "FGHJ",
+    "46": "FGHJ",
+    "48": "FGHJ",
+    "50": "FGHJ",
+    "52": "FGHJ",
+    "54": "FGHJ"
+   }
   },
   {
    "year": 2021,
@@ -581,12 +617,37 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/sites/default/files/2021-staar-alg-1-rationales-tagged.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add",
     "_add2"
    ],
-   "read_note": "정답표 PDF 접속 오류 → 해설 문서에서 읽음. 1–48번 2회 일치, 44–54번 뒷부분 판독(44–48 겹침 일치)."
+   "read_note": "정답표 PDF 접속 오류 → 해설 문서에서 읽음. 1–48번 2회 일치, 44–54번 뒷부분 판독(44–48 겹침 일치).",
+   "options_per_item": {
+    "2": "FGHJ",
+    "4": "FGHJ",
+    "6": "FGHJ",
+    "8": "FGHJ",
+    "10": "FGHJ",
+    "12": "FGHJ",
+    "16": "FGHJ",
+    "18": "FGHJ",
+    "22": "FGHJ",
+    "24": "FGHJ",
+    "26": "FGHJ",
+    "28": "FGHJ",
+    "30": "FGHJ",
+    "32": "FGHJ",
+    "36": "FGHJ",
+    "38": "FGHJ",
+    "40": "FGHJ",
+    "44": "FGHJ",
+    "46": "FGHJ",
+    "48": "FGHJ",
+    "50": "FGHJ",
+    "52": "FGHJ",
+    "54": "FGHJ"
+   }
   },
   {
    "year": 2019,
@@ -677,12 +738,37 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/sites/default/files/2019%20AL1%20Rationales.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add",
     "_add2"
    ],
-   "read_note": "정답표 PDF는 접속 오류 → 문항 해설 문서에서 읽음. 1–52번 2회 일치, 53–54번은 뒷부분 1회 판독."
+   "read_note": "정답표 PDF는 접속 오류 → 문항 해설 문서에서 읽음. 1–52번 2회 일치, 53–54번은 뒷부분 1회 판독.",
+   "options_per_item": {
+    "2": "FGHJ",
+    "4": "FGHJ",
+    "6": "FGHJ",
+    "8": "FGHJ",
+    "10": "FGHJ",
+    "12": "FGHJ",
+    "16": "FGHJ",
+    "18": "FGHJ",
+    "22": "FGHJ",
+    "24": "FGHJ",
+    "26": "FGHJ",
+    "28": "FGHJ",
+    "30": "FGHJ",
+    "32": "FGHJ",
+    "36": "FGHJ",
+    "38": "FGHJ",
+    "40": "FGHJ",
+    "44": "FGHJ",
+    "46": "FGHJ",
+    "48": "FGHJ",
+    "50": "FGHJ",
+    "52": "FGHJ",
+    "54": "FGHJ"
+   }
   },
   {
    "year": 2018,
@@ -773,11 +859,36 @@
    },
    "annulled": [],
    "key_src": "https://tea.texas.gov/student-assessment/staar/released-test-questions/2018-staar-algebra-i-key.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "read_note": "2회 판독 일치. 요약 도구가 짝수 문항도 A–D로 표기 → 시험지(짝수 문항 F G H J 확인)에 맞춰 위치대로 A→F, B→G, C→H, D→J 변환. 검토자 PDF 확인 권장.",
    "merged_from": [
     "_add2"
-   ]
+   ],
+   "options_per_item": {
+    "2": "FGHJ",
+    "4": "FGHJ",
+    "6": "FGHJ",
+    "8": "FGHJ",
+    "10": "FGHJ",
+    "12": "FGHJ",
+    "16": "FGHJ",
+    "18": "FGHJ",
+    "22": "FGHJ",
+    "24": "FGHJ",
+    "26": "FGHJ",
+    "28": "FGHJ",
+    "30": "FGHJ",
+    "32": "FGHJ",
+    "36": "FGHJ",
+    "38": "FGHJ",
+    "40": "FGHJ",
+    "44": "FGHJ",
+    "46": "FGHJ",
+    "48": "FGHJ",
+    "50": "FGHJ",
+    "52": "FGHJ",
+    "54": "FGHJ"
+   }
   },
   {
    "year": 2017,
@@ -872,7 +983,32 @@
    "read_note": "TEA 원본(표지 TEA·2017 저작권 표기)을 텍사스대 오스틴 교육연구센터가 게시한 사본. 2회 판독 일치. TEA 자체 주소는 검색에 안 잡힘.",
    "merged_from": [
     "_add2"
-   ]
+   ],
+   "options_per_item": {
+    "2": "FGHJ",
+    "4": "FGHJ",
+    "6": "FGHJ",
+    "8": "FGHJ",
+    "10": "FGHJ",
+    "12": "FGHJ",
+    "16": "FGHJ",
+    "18": "FGHJ",
+    "22": "FGHJ",
+    "24": "FGHJ",
+    "26": "FGHJ",
+    "28": "FGHJ",
+    "30": "FGHJ",
+    "32": "FGHJ",
+    "36": "FGHJ",
+    "38": "FGHJ",
+    "40": "FGHJ",
+    "44": "FGHJ",
+    "46": "FGHJ",
+    "48": "FGHJ",
+    "50": "FGHJ",
+    "52": "FGHJ",
+    "54": "FGHJ"
+   }
   }
  ],
  "todo_local": "2026년 정답 50문항 공식 answer key 대조 완료(객관식 39 + 기술형 11문항은 '*' 표시, 정답 내용은 key_variants). 6번은 복수 선택(2·3번째 보기) — 객관식이 아님. 9·39번 그래프 문항은 정답이 좌표 설명이라 key_variants에 요약만. 2026 시험지(문제 PDF) 주소·환산표(raw score conversion) 주소 못 찾음. 2025년은 정답·해설 주소만(내용 미확인). 다른 과목(영어 I·II, 생물, 미국사, 3–8학년 수학·읽기)은 안 만듦. 응시자 수 미확인.",

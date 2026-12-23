@@ -9,10 +9,10 @@
  "official_url": null,
  "applicants": null,
  "license": {
-  "level": "?",
-  "text": null,
-  "src": null,
-  "rehost": false
+  "level": "○",
+  "text": "CC BY-ND 3.0 (portal gov.br/inep: \"Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada\")",
+  "src": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/provas-e-gabaritos",
+  "rehost": true
  },
  "format": {
   "options": "ABCDE",
@@ -150,7 +150,7 @@
     34
    ],
    "key_src": "https://download.inep.gov.br/revalida/provas_e_gabaritos/2025_1_GB_objetiva_definitivo.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "merged_from": [
     "_add"
    ]
@@ -296,7 +296,7 @@
     60
    ],
    "key_src": "https://download.inep.gov.br/revalida/provas_e_gabaritos/2024_2_GB_objetiva.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-23",
    "essay_parts": [
     {
      "name_local": "Prova discursiva",
