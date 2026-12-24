@@ -18,7 +18,7 @@ const slimThree = { name: 'slim-three', setup(b) {
 } };
 const NOTICE = 'THIRD-PARTY-NOTICES.txt';
 const R = await build({ ...common, plugins: [slimThree], entryPoints: [join(here, 'src', 'main.jsx')], outfile: join(out, 'quake3d.js'), jsx: 'automatic', treeShaking: true, metafile: true,
-  banner: { js: '/*! honglifecalc 3D earthquake globe. Bundles React, react-dom, scheduler, @react-three/fiber, @react-three/drei, three and others (MIT). Licences: /assets/quake3d/' + NOTICE + ' */' } });
+  banner: { js: '/*! honglifecalc 3D earthquake and volcano globe. Bundles React, react-dom, scheduler, @react-three/fiber, @react-three/drei, three and others (MIT). Licences: /assets/quake3d/' + NOTICE + ' */' } });
 // 묶음에 실제로 들어간 꾸러미의 사용 허락 글(LICENSE)을 모아 알림 파일로 쓴다
 {
   const used = new Set();

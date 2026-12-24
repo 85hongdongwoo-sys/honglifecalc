@@ -1,44 +1,19 @@
 // 실시간 지진 지도 — 3D 지구본 (React Three Fiber). 단추를 누를 때만 불러온다.
-import { StrictMode, Suspense, Component, useEffect, useMemo, useRef, useState } from 'react';
+import { StrictMode, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Canvas, useFrame, useLoader, useThree } from '@react-three/fiber';
+import { Canvas, useFrame } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
-import { TextureLoader, SRGBColorSpace, BackSide, DoubleSide, Object3D, Color, BufferGeometry, Float32BufferAttribute, Vector3 } from 'three';
+import { BackSide, DoubleSide, Object3D, Color, BufferGeometry, Float32BufferAttribute } from 'three';
+import { RAD, v, Earth, Graticule, Spinner, Fit, Guard } from './globe.jsx';
+import { VolcanoApp } from './volcano.jsx';
 import { placeName } from './place.js';
 import { ringPick, ringMax, RING_T } from './rings.js';
 
-const RAD = Math.PI / 180;
-function v(lat, lon, r) {
-  const p = (90 - lat) * RAD, t = (lon + 180) * RAD;
-  return new Vector3(-r * Math.sin(p) * Math.cos(t), r * Math.cos(p), r * Math.sin(p) * Math.sin(t));
-}
 // 색: 4.5–5 청록, 5–6 남보라, 6 이상 빨강 (시안과 같음)
 const col = (m) => (m >= 6 ? 0xe24b4a : m >= 5 ? 0x8a7cf0 : 0x7fe0d6);
 // 크기·높이: 시안 공식 그대로, 4.5 아래(M2.5 보기)는 작게
 const dotR = (m) => (m >= 4.5 ? (0.008 + (m - 4.5) * 0.012) * 1.4 : 0.0112 * Math.max(0.45, (m - 2) / 2.5));
 const stalk = (m) => (m >= 4.5 ? (m - 4.2) * 0.06 : 0.018 * Math.max(0.35, (m - 2) / 2.5));
-
-function Earth({ url, onBg }) {
-  const tex = useLoader(TextureLoader, url);
-  useEffect(() => { tex.colorSpace = SRGBColorSpace; tex.anisotropy = 4; tex.needsUpdate = true; }, [tex]);
-  return (
-    <mesh onClick={(e) => { e.stopPropagation(); if (e.delta < 6) onBg(); }}>
-      <sphereGeometry args={[1, 96, 96]} />
-      <meshPhongMaterial map={tex} shininess={6} specular={0x222244} />
-    </mesh>
-  );
-}
-
-function Graticule() {
-  const geo = useMemo(() => {
-    const pos = [];
-    const seg = (a, b) => { pos.push(a.x, a.y, a.z, b.x, b.y, b.z); };
-    for (let la = -60; la <= 60; la += 30) for (let lo = -180; lo < 180; lo += 4) seg(v(la, lo, 1.002), v(la, lo + 4, 1.002));
-    for (let lo = -180; lo < 180; lo += 30) for (let la = -90; la < 90; la += 4) seg(v(la, lo, 1.002), v(la + 4, lo, 1.002));
-    const g = new BufferGeometry(); g.setAttribute('position', new Float32BufferAttribute(pos, 3)); return g;
-  }, []);
-  return <lineSegments geometry={geo}><lineBasicMaterial color={0xffffff} transparent opacity={0.08} /></lineSegments>;
-}
 
 function Quakes({ list, onPick }) {
   const dots = useRef(), halos = useRef(), hits = useRef();
@@ -122,30 +97,6 @@ function Ripples({ list, still }) {
   );
 }
 
-function Spinner({ g, spin }) {
-  useFrame((_, dt) => { if (spin.current && g.current) g.current.rotation.y += Math.min(dt, 0.1) * 0.09; });
-  return null;
-}
-
-// 휴대폰처럼 세로로 긴 상자에서는 지구가 옆으로 잘리지 않게 카메라를 조금 뒤로
-function Fit() {
-  const { camera, size } = useThree();
-  useEffect(() => {
-    const a = size.width / Math.max(1, size.height);
-    const half = Math.atan(Math.tan(20 * RAD) * Math.min(1, a));
-    const d = Math.max(3.45, 1 / Math.sin(half * 0.9));
-    camera.position.setLength(Math.min(d, 5.8));
-  }, [camera, size.width, size.height]);
-  return null;
-}
-
-class Guard extends Component {
-  constructor(p) { super(p); this.state = { bad: false }; }
-  static getDerivedStateFromError() { return { bad: true }; }
-  componentDidCatch() { this.props.onFail && this.props.onFail(); }
-  render() { return this.state.bad ? null : this.props.children; }
-}
-
 function App({ o }) {
   const { t, lang, loc } = o;
   const [list, setList] = useState(() => o.getData());
@@ -223,5 +174,11 @@ window.HLQ3D = {
     const root = createRoot(el);
     root.render(<StrictMode><App o={o} /></StrictMode>);
     return () => { root.unmount(); document.body.style.cursor = ''; };
+  },
+  // 화산 지도 (volcano.js 가 부름): { unmount, setFilter(묶음), focus(화산) } 을 돌려준다
+  mountVolcano(el, o) {
+    const root = createRoot(el), api = { setFilter() {}, focus() {} };
+    root.render(<StrictMode><VolcanoApp o={o} api={api} /></StrictMode>);
+    return { unmount() { root.unmount(); document.body.style.cursor = ''; }, setFilter: (f) => api.setFilter(f), focus: (it) => api.focus(it) };
   },
 };

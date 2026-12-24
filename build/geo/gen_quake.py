@@ -185,7 +185,7 @@ def build(cc):
             f'<h2 style="margin-top:14px">{E(t["list"])}</h2><div class="qk-tabs"><button type="button" data-sort="time" aria-pressed="true">{E(t["list"])}</button><button type="button" data-sort="near" aria-pressed="false">{E(t["nearest"])}</button><button type="button" data-sort="mag" aria-pressed="false">{E(t["strongest"])}</button></div>'
             '<ol class="qk-ol" id="qk-list"></ol></section>\n'
             f'<section class="card"><h2>{E(t["weekT"])}</h2><p>{E(cnt)}</p><div style="overflow-x:auto"><table class="qk-tbl"><thead><tr>' + ''.join(f'<th>{E(x)}</th>' for x in t['th']) + f'</tr></thead><tbody>{rows}</tbody></table></div>'
-            f'<p class="qk-note">{E(F(t["src"]))} <a href="{aurl}" target="_blank" rel="noopener">{E(agency)}</a></p></section>\n'
+            f'<p class="qk-note">{E(F(t["src"]))} <a href="{aurl}" target="_blank" rel="noopener">{E(agency)}</a></p>' + volc_link(cc) + '</section>\n'
             + (('<article class="card help">' + ex.ART + f'<h2 id="faq" style="margin-top:22px">{getattr(ex, "FAQ_H", "常见问题")}</h2>'
                 + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq) + '</article>') if ex else faq_html(faq)) + '\n</main>')
     cfg = {'cc': cc, 'center': center, 'zoom': zoom, 'lang': lang, 't': {k: t[k] for k in ('away', 'depth', 'tsu', 'felt', 'none', 'live')}, 'snap': [q for q in Q]}
@@ -202,6 +202,29 @@ def build(cc):
             h = h.replace(m.group(0), f'<html lang="{lang}-{cc.upper()}"', 1)
             open(out, 'w', encoding='utf-8').write(h)
     return made
+
+
+# 화산 지도(gen_volcano.py, 같은 3D 지구본)로 가는 링크 — 화산 자료(_site/geo/volcanoes.json)가 있을 때만, 승인된 9쪽에만
+VOLC = {'us': ('volcano-map.html', 'Volcano map: every US volcano on a 3D globe →'), 'ca': ('volcano-map.html', 'Volcanoes in Canada: map and highest peaks →'),
+        'ph': ('volcano-map.html', 'Volcanoes in the Philippines: Mayon, Taal and more →'), 'nz': ('volcano-map.html', 'NZ volcano map: Ruapehu, Taupō, Whakaari →'),
+        'in': ('volcano-map.html', 'Volcanoes in and near India: Barren Island map →'), 'en': ('volcano-map.html', 'World volcano map on a 3D globe →'),
+        'jp': ('kazan-map.html', '火山マップ：日本の活火山を地図で見る →'), 'zh': ('huoshan-ditu.html', '火山地图：中国及全球火山分布 →'),
+        'tr': ('volkan-haritasi.html', 'Volkan haritası: Türkiye’deki volkanlar →')}
+def _volc_ok(fp):
+    # 자료가 깨졌으면(읽기 실패·1,000곳 미만) 화산 쪽이 안 생기므로 링크도 붙이지 않음
+    try:
+        return len(json.load(open(fp, encoding='utf-8'))['v']) >= 1000
+    except Exception:
+        return False
+
+
+HAS_VOLC = _volc_ok(os.path.join(SITE, 'geo', 'volcanoes.json'))
+
+
+def volc_link(cc):
+    if not HAS_VOLC or cc not in VOLC:
+        return ''
+    return f'<p class="qk-note"><a href="/{cc}/{VOLC[cc][0]}">{E(VOLC[cc][1])}</a></p>'
 
 
 # 3D 지구본 단추 (build/quake3d — React Three Fiber, 누를 때만 불러옴) — 승인된 9쪽에만

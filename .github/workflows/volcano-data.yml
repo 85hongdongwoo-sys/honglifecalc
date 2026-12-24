@@ -1,0 +1,31 @@
+name: Volcano data (Smithsonian GVP Holocene list, weekly)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - build/geo/fetch_volcano.py
+      - .github/workflows/volcano-data.yml
+permissions:
+  contents: write
+  actions: write
+jobs:
+  volcano:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: build}
+      - run: python3 build/geo/fetch_volcano.py out
+      - name: Publish to data-volcano branch and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b data-volcano
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "volcano $(date -u +%F)"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data-volcano
+          gh workflow run pages.yml --ref main -R "$GITHUB_REPOSITORY" || true

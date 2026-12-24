@@ -138,6 +138,21 @@ CSS = ('<style id="au-css">#au-map{height:420px;border-radius:14px;border:1px so
        '.au-bar{display:inline-block;height:10px;border-radius:5px;vertical-align:middle;margin-right:6px}.au-dark{margin-top:10px;font-size:14px;color:#12305C;font-weight:700;overflow-wrap:anywhere}</style>')
 
 
+# 화산 지도(gen_volcano.py)로 가는 링크 — 화산 자료가 있을 때만, 화산 지도가 있는 영어 4쪽에만
+VOLC = {'us': 'Volcano map of the United States →', 'ca': 'Map of Canada’s volcanoes →', 'nz': 'Volcanoes of New Zealand on a map →', 'en': 'World volcano map →'}
+
+
+def volc_link(cc):
+    if cc not in VOLC:
+        return ''
+    try:  # 자료가 깨졌으면(읽기 실패·1,000곳 미만) 화산 쪽이 안 생기므로 링크도 붙이지 않음
+        if len(json.load(open(os.path.join(SITE, 'geo', 'volcanoes.json'), encoding='utf-8'))['v']) < 1000:
+            return ''
+    except Exception:
+        return ''
+    return f'<p class="au-note"><a href="/{cc}/volcano-map.html">{E(VOLC[cc])}</a></p>'
+
+
 def build(cc):
     lang, hemi, center, zoom, nm = C[cc]
     t = T[lang]
@@ -157,7 +172,7 @@ def build(cc):
             '<div id="au-map" role="region" aria-label="map"></div><div class="qk-leg" style="display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#5B6B82"><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#2B8A3E;margin-right:4px"></i>3–9 %</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#94D82D;margin-right:4px"></i>10–29 %</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#F08C00;margin-right:4px"></i>30–49 %</span><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#E03131;margin-right:4px"></i>50 %+</span></div>'
             f'<p class="au-note">{E(F(t["mapNote"]))}</p></section>\n'
             f'<section class="card"><h2>{E(t["kpT"])}</h2><p>{E(kptxt)}</p><table class="au-kp"><thead><tr>' + ''.join(f'<th>{E(x)}</th>' for x in t['kpCols']) + f'</tr></thead><tbody>{krows}</tbody></table>'
-            f'<p class="au-note">{E(t["src"])} <a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" target="_blank" rel="noopener">swpc.noaa.gov</a></p></section>\n'
+            f'<p class="au-note">{E(t["src"])} <a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" target="_blank" rel="noopener">swpc.noaa.gov</a></p>' + volc_link(cc) + '</section>\n'
             + faq_html(faq) + '\n</main>')
     cfg = {'center': center, 'zoom': zoom, 'hemi': hemi, 't': {k: t[k] for k in ('yes', 'no', 'darkFrom', 'noDark')}, 'verdict': t['verdict']}
     return build_page(SITE, cc, t['slug'], title, desc, body,

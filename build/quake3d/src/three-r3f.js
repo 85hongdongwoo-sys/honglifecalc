@@ -8,4 +8,6 @@ export {
   // 지구본 JSX 에 쓰는 것 (<mesh>, <sphereGeometry> …)
   Group, Mesh, InstancedMesh, LineSegments, SphereGeometry, CircleGeometry, RingGeometry, MeshPhongMaterial, MeshBasicMaterial, LineBasicMaterial,
   AmbientLight, DirectionalLight, BufferGeometry,
+  // 화산 지구본 (volcano.jsx): <coneGeometry>, <meshLambertMaterial>
+  ConeGeometry, MeshLambertMaterial,
 } from 'three';

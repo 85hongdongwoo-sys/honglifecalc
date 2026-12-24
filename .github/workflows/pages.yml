@@ -149,7 +149,9 @@ jobs:
         continue-on-error: true
         run: |
           git fetch -q --depth 1 origin data-geo && git archive FETCH_HEAD geo | tar -x -C _site
+          ( git fetch -q --depth 1 origin data-volcano && git archive FETCH_HEAD geo | tar -x -C _site ) || echo "no data-volcano branch yet (volcano-data.yml) — volcano pages skipped"
           python3 build/geo/gen_quake.py _site || true
+          [ -f build/geo/gen_volcano.py ] && python3 build/geo/gen_volcano.py _site || true
           [ -f build/geo/gen_aurora.py ] && python3 build/geo/gen_aurora.py _site || true
       - name: Korean inner pages (Apple HIG style)
         continue-on-error: true
