@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-24 batch (25): no-impression pages only — en/home and en/health how much/how long/how many; 'Calculator' kept where it is the top search (dog food, deck board, allowance, running pace, calories burned, barbell plate)
+    'en/home/turkey-thaw-time-calculator.html': (
+        'How Long to Thaw a Turkey? Fridge or Cold Water Time',
+        "Enter your frozen turkey's weight and pick fridge or cold water thawing to see how long it needs, per USDA guidance. Cook it right after a cold-water thaw."),
+    'en/home/roast-cooking-time-calculator.html': (
+        'Roast Cooking Time per kg: Beef, Lamb, Pork, Chicken',
+        'Enter the weight and pick beef, lamb, pork, chicken or turkey to see how long to roast it at about 180–190 °C (fan 160–170). Always check with a thermometer.'),
+    'en/home/rice-water-ratio-calculator.html': (
+        'Rice to Water Ratio: How Much Water for Your Rice?',
+        'Enter the weight of raw rice and pick short grain, basmati, brown or rice cooker to see how much water to add, using volume ratios from 1 : 1 to 1 : 2.'),
+    'en/home/dog-food-amount-calculator.html': (
+        'Dog Food Calculator: How Much to Feed a Dog or Cat a Day',
+        "Enter your pet's weight, life stage and the food's kcal per 100 g to see daily calories (RER × factor) and grams of food. Adjust to body condition; ask a vet."),
+    'en/home/pet-cost-calculator.html': (
+        'Cost of Owning a Dog or Cat per Year and per Month',
+        'Enter food, vet and vaccines, insurance, grooming and other costs to see what your dog or cat costs a year and a month. Add one-off costs separately.'),
+    'en/home/wine-bottles-party-calculator.html': (
+        'How Much Wine and Beer for a Party? Bottles and Cans',
+        'Enter guests who drink, hours and the wine share to see how many bottles of wine and cans of beer to buy, at 2 drinks in the first hour and 1 per hour after.'),
+    'en/home/ev-home-charging-cost-calculator.html': (
+        'Cost to Charge an EV at Home: per Charge and per 100 km',
+        "Enter the kWh to add, charging efficiency, your price per kWh and the car's kWh/100 km to see what a home charge costs, the cost per 100 km and the range added."),
+    'en/home/tumble-dryer-running-cost-calculator.html': (
+        'Dryer Cost per Load: Tumble Dryer Running Cost per Month',
+        "Enter your dryer's watts, hours per load, electricity price and loads per month to see the cost and kWh of one load and the monthly and yearly running cost."),
+    'en/home/standby-power-cost-calculator.html': (
+        'Vampire Power Cost: What Standby Devices Cost a Year',
+        'Enter the total watts your devices draw on standby and your electricity price to see the kWh and money they use over a year of 8,760 hours.'),
+    'en/home/printer-cost-per-page-calculator.html': (
+        'Printer Cost per Page: Ink or Toner Plus Paper',
+        'Enter the cartridge or toner price, its ISO page yield, the paper price and pages per month to see the cost per page and per month for your printer.'),
+    'en/home/nappy-diaper-cost-calculator.html': (
+        'Diaper Cost per Month: Nappies and Formula Budget',
+        "Enter nappies per day and their price, plus formula per day, tin price and size, to see what nappies and formula cost a month. Check your formula's scoop size."),
+    'en/home/wallpaper-calculator.html': (
+        'How Many Rolls of Wallpaper Do I Need? With Pattern Repeat',
+        'Enter the wall perimeter and height, roll width and length and the pattern repeat to see how many drops and rolls you need for a room.'),
+    'en/home/fence-calculator.html': (
+        'How Many Fence Posts Do I Need? Posts, Panels and Rails',
+        'Enter the fence length, panel or bay width and rails per bay to see the posts, panels, rails and post concrete for a straight run, where posts = bays + 1.'),
+    'en/home/deck-calculator.html': (
+        'Deck Board Calculator: How Many Boards, Joists and Screws?',
+        'Enter the deck size, board width and length, gap and joist spacing to see how many deck boards, joists and screws you need, with 5% waste added.'),
+    'en/home/caulk-sealant-calculator.html': (
+        'How Many Tubes of Caulk Do I Need for a Joint?',
+        'Enter the joint length, width and depth and the cartridge size in mL to see how many caulk or sealant cartridges to buy, with 10% extra.'),
+    'en/home/self-storage-cost-calculator.html': (
+        'What Size Storage Unit Do I Need? Size and Monthly Cost',
+        'Enter the rooms of furniture, the price per m² per month and how many months to see a suggested unit size (about 3.5 m² per room) and the total storage cost.'),
+    'en/home/pocket-money-calculator.html': (
+        'Allowance Calculator: Pocket Money Savings and Weeks to Goal',
+        'Enter a weekly allowance, the share your child saves and a goal to see savings per month and weeks to the goal. A common guide: 1 unit a week per year of age.'),
+    'en/home/water-heater-size-calculator.html': (
+        'What Size Water Heater Do I Need? Litres and Heating Time',
+        'Enter people, hot water per person per day, heater power in kW and the temperature rise to see daily hot water use, a suggested tank size and heat-up time.'),
+    'en/home/cake-pan-size-converter.html': (
+        'Cake Pan Size Conversion: Round to Square, Scale the Recipe',
+        "Enter your recipe's round pan diameter and the new round or square pan to see what to multiply the ingredients by, based on the ratio of the two pans' areas."),
+    'en/home/meat-doneness-temperature-guide.html': (
+        'Meat Temperature Chart: Safe Internal Temperatures (USDA)',
+        'Pick beef, pork, poultry, minced meat, fish or leftovers to see the USDA FSIS safe minimum internal temperature. Use a food thermometer, as colour can mislead.'),
+    'en/health/running-pace-calculator.html': (
+        'Running Pace Calculator: Pace per km and Mile From Time',
+        'Enter a distance in km and your finish time to see your pace per kilometre and per mile and your speed. Pace = time ÷ distance; 1 mile = 1.609344 km.'),
+    'en/health/pace-converter.html': (
+        'Min/km to Min/mile Pace Converter, Plus km/h and mph',
+        'Enter a pace in minutes and seconds per km to see minutes per mile, km/h, mph and 400 m lap time, for training plans, race results, watches and treadmills.'),
+    'en/health/exercise-calories-met-calculator.html': (
+        'Calories Burned Calculator: Exercise by MET and Minutes',
+        'Pick walking, jogging, cycling, swimming, jump rope or another activity, enter your weight and minutes, and see calories burned from 2011 Compendium MET values.'),
+    'en/health/barbell-plate-calculator.html': (
+        'Barbell Plate Calculator: Which Plates on Each Side?',
+        'Enter a target weight and the bar weight in kg or lb to see which plates to load on each side of the bar, heaviest first.'),
+    'en/home/lawn-seed-turf-calculator.html': (
+        'How Much Grass Seed Do I Need? Seed, Turf and Fertiliser',
+        'Enter your lawn area in m², the seed rate, turf roll size and fertiliser rate to see how much grass seed, how many turf rolls and how much fertiliser to buy.'),
     # 2026-12-23 batch (25): no-impression pages only — en/money investing, tax and budgeting; 'Calculator' kept where it is the top search (DRIP, dividend growth, stock average, CAGR, liquidation price, margin call, gas fee, expense ratio, credit card rewards, savings goal, 403b, AMT, AGI, margin interest, sinking fund, home value)
     'en/money/drip-calculator.html': (
         'Dividend Reinvestment Calculator: DRIP Growth After Tax',
