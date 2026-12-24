@@ -201,7 +201,7 @@ s = {
     "see_subcats": "查看分类", "no_result": "这个分类里没有找到。",
     "main_h1_html": "中国在线计算工具 <em>2026</em>",
     "main_lead": "到手工资、个税、房贷、退休年龄到高考位次，免费使用，不用注册，打开手机就能算。",
-    "cnt_calcs": "个工具", "cnt_exams": "套带答案的真题", "cnt_year": "有新数字就更新",
+    "cnt_calcs": "个工具", "cnt_exams": "套带官方答案的试题", "cnt_year": "有新数字就更新",
     "mo_aria": "使用方法", "mo_steps": ["第 1 步", "第 2 步", "第 3 步"],
     "mo_t1": "填入数字。", "mo_f1a": "税前月薪（元）", "mo_f1a_v": 10000, "mo_f1b": "年份",
     "mo_t2": "马上出结果。", "mo_f2": "每一项明细都列出来",
@@ -264,27 +264,61 @@ s = {
 # ------------------------------------------------------------------ 시험 분야 (공개 시험 없음 → '준비 중' + 점수 계산기)
 exam = {
     "home_h1_html": "高考·升学 <b>分数工具与真题</b>",
-    "home_lead": "高考位次百分比、新高考等级赋分、强基计划综合成绩等工具现在就能用；高考真题在线对答案功能正在准备中。",
+    "home_lead": "高考江苏卷 2017–2018 年选择题、计算机二级（NCRE）官方样题现在就能在线对答案；高考位次百分比、新高考等级赋分、强基计划综合成绩等工具也能直接用。",
     "search_ph": "搜索：高考、位次、赋分…",
-    "rows": [["高考·升学", "group:vestibular,outro"], ["资格考试", "group:policia,servidor,militar,professor,licenca"], ["快速入口", "links"]],
+    "rows": [["高考·升学", "group:vestibular,outro"], ["等级·资格考试", "group:policia,servidor,militar,professor,licenca"], ["快速入口", "links"]],
     "subjects": [],
     "links": [["高考位次百分比", z("gaokao-rank-percentile-calculator.html")], ["新高考等级赋分", z("xingaokao-level-score-calculator.html")],
               ["高考赋分计算", z("gaokao-score-conversion-calculator.html")], ["强基计划综合成绩", z("qiangji-plan-score-calculator.html")]],
-    "groups": {"vestibular": "高考·升学", "outro": "高考·升学", "licenca": "资格考试", "servidor": "资格考试", "policia": "资格考试",
-               "militar": "资格考试", "professor": "资格考试"},
-    "tabs": ["高考·升学", "全部"], "tabs_all": "全部",
-    "names": {"gaokao": "高考（普通高等学校招生全国统一考试）"},
-    "orgs": {"gaokao": "教育部教育考试院、各省级教育考试院"},
+    "groups": {"vestibular": "高考·升学", "outro": "高考·升学", "licenca": "等级·资格考试", "servidor": "等级·资格考试", "policia": "等级·资格考试",
+               "militar": "等级·资格考试", "professor": "等级·资格考试"},
+    "tabs": ["高考·升学", "等级·资格考试", "全部"], "tabs_all": "全部",
+    "names": {"gaokao": "高考（普通高等学校招生全国统一考试）",
+              # 2026-12-24 중국 공식 정답 회차 공개: 江苏省教育考试院 2017·2018 합본, 교육부 교육시험원 NCRE 样题 (build/exams/zh/REPORT_cn_publish.md)
+              "gaokao-jiangsu": "高考江苏卷", "ncre": "NCRE 计算机二级 样题"},
+    "full": {"gaokao-jiangsu": "普通高等学校招生全国统一考试 江苏卷", "ncre": "全国计算机等级考试官方样题"},
+    "orgs": {"gaokao": "教育部教育考试院、各省级教育考试院", "gaokao-jiangsu": "江苏省教育考试院", "ncre": "教育部教育考试院"},
     "notes": {"gaokao": "各省使用的试卷（全国卷或自主命题）和科目组合不同，分数和录取以本省教育考试院公布的为准。"},
     "part_strip_year": True, "cad_lower": False,
+    # 한 연도 쪽에 과목 여러 개(江苏卷 7과목, NCRE 3과목): 목록 줄·과목 거르기에 모두, 과목마다 자기 문항 수 (co·cl 방식)
+    "full_fmt": "（{full}）", "t_list_sep": "、", "list_all_cads": True, "cad_uniq": True, "cad_nq": True, "t_ncad_1": "{n} 套试卷",
+    # 시험마다 다른 글자 (gen_exams.py exam.per_exam) — NCRE 는 '真题'가 아니라 '样题'
+    "per_exam": {
+        "gaokao-jiangsu": {
+            "round_h1": "{exam} {year} <b>按科目对答案</b>",
+            "round_lead": "{exam} {year}（{org}）的官方真题选择题。选择科目，点 ▶ 对答案，会在新窗口打开答题卡，填完马上出结果。",
+            "pick_part": "选择科目。点 ▶ 对答案打开答题卡，全部填完就会显示结果。",
+            "faq": [["答案是从哪里来的？", "来自江苏省教育考试院编印的《普通高等学校招生全国统一考试试题、参考答案》，我们逐题核对过。"],
+                    ["多选题怎么算？", "答案有两个或更多字母的题（物理多项选择、化学不定项选择、生物多项选择、地理双项选择）要把这些选项全部选上、不多选才算答对。官方评分对少选另有部分得分，这里只按全对计算。"],
+                    ["可以只对一部分吗？", "可以。随时都能点“交卷”，没填的题按空白计算。"],
+                    ["结果能告诉我考了多少分吗？", "不能。这里只显示答对的题数，正式分数以江苏省教育考试院公布的为准。"]],
+        },
+        "ncre": {
+            "list_h1": "{exam} <b>官方样题与答案</b> {y0}–{y1}",
+            "list_title": "{exam}：官方样题与答案 {y0}–{y1}",
+            "list_desc": "{exam}（{org}在中国教育考试网公布，不是历次考试真题）：在线填涂答题卡，马上看到答对几题。",
+            "round_h1": "{exam} {year} <b>按科目对答案</b>",
+            "round_lead": "{exam}：{org}在中国教育考试网“试题选登”栏目公布的样题（{year}年公布），不是历次考试真题。选择科目，点 ▶ 对答案，会在新窗口打开答题卡，填完马上出结果。",
+            "pick_part": "选择科目。点 ▶ 对答案打开答题卡，全部填完就会显示结果。",
+            "ban_new": "新上线：{exam} {year} 在线对答案",
+            "src": "来源：{org}——中国教育考试网公布的官方样题及参考答案（{lic}）。",
+            "faq": [["这是真题吗？", "不是。这是{org}在中国教育考试网“试题选登”栏目公布的样题及参考答案，用来熟悉题型和难度。"],
+                    ["哪些题可以对答案？", "只有单项选择题。操作题、编程题的官方参考答案写的是“略”，所以不计分。"],
+                    ["可以只对一部分吗？", "可以。随时都能点“交卷”，没填的题按空白计算。"],
+                    ["结果能告诉我考了多少分吗？", "不能。这里只显示单项选择题答对的题数，正式成绩以{org}公布的为准。"]],
+        },
+    },
     "map_video_q": "{exam} {year} 第{q}题 解析",
     "t_and": "、",
-    "t_title_n": "{ex} {y}：{a}、{b}卷 答案与在线对答案",
-    "t_title_1": "{ex} {y} {a}卷：答案与在线对答案",
+    "t_title_n": "{ex} {y}：{a}、{b} 答案与在线对答案",
+    "t_title_1": "{ex} {y} {a}：答案与在线对答案",
+    "t_title_s": ["{ex} {y}：官方答案与在线对答案", "{ex} {y}：答案与在线对答案"],
     "t_title_0": "{ex} {y}{secs}：答案与在线对答案",
     "t_desc": "{ex} {y}——{what}。按官方答案{cads}在线填涂答题卡，马上看到答对几题。",
-    "t_desc_cads": "（{c}卷）", "t_nq": "{n} 题", "t_q": "题", "t_cad_h": "：答案与对答案",
+    "t_desc_cads": "（{c}）", "t_nq": "{n} 题", "t_q": "题", "t_cad_h": "：答案与对答案",
     "t_nopt": "{n} 个选项（{a}–{b}）", "t_secs": "{s}：第 {a}–{b} 题",
+    # 考试说明 문장부호·과목 이름 (gen_exams.py t_cf·t_fact_sep·t_secs_join·t_howfacts_n·t_secs_cad, 2026-12-24 검토)
+    "t_cf": "{c}：{f}", "t_fact_sep": "，", "t_secs_join": "；", "t_howfacts_n": "{ex} {y}——{f}。{n}", "t_secs_cad": "{c}（{l}）",
     "t_faq_score_q": "{ex}怎么计分？",
     "t_faq_tri_q": "{ex} {y}要答对多少题？", "t_faq_tri_a": "这取决于计分规则：{tri}",
     "t_years_q": "{ex}有哪些年份？",
@@ -300,7 +334,7 @@ exam = {
     "latest_h": "最近上线", "most_h": "大家最常对答案的考试",
     "most_empty": "有人对过答案之后，最常用的考试会显示在这里。",
     "about_h": "关于这个分类",
-    "about": "我们收集各级教育考试院公布的试题和答案，核对之后再上线；在此之前，可以先用位次百分比、等级赋分和强基计划工具估算成绩。录取结果以各省教育考试院和高校公布的为准。",
+    "about": "我们只收录教育考试院自己公布的试题和答案，逐题核对之后再上线：现在有高考江苏卷 2017–2018 年的选择题（江苏省教育考试院编印的《试题、参考答案》）和计算机二级（NCRE）官方样题，其他年份和省份还在准备中。估算成绩可以用位次百分比、等级赋分和强基计划工具。录取结果以各省教育考试院和高校公布的为准。",
     "prep": "准备中", "resolve": "▶ 对答案", "write": "✎ 写作文",
     "year_col": "年份", "files_col": "试卷与答案", "tab_all": "全部", "essay_tab": "作文",
     "list_h1": "{exam} <b>真题与答案</b> {y0}–{y1}",
@@ -415,5 +449,18 @@ D = {
     "exam": exam,
 }
 
+# 말 검사 (2026-12-24): 한글이 남았거나 번체자(대만·홍콩식)가 섞이면 멈춤
+import re as _re
+_txt = json.dumps({k: v for k, v in D.items() if k != '_note'}, ensure_ascii=False)  # _note 는 작업 메모(화면에 안 나옴)
+_hg = _re.findall(r'[\uac00-\ud7a3\u3131-\u318e]+', _txt)
+assert not _hg, ('한글이 남음', _hg[:10])
+try:
+    import opencc as _oc
+    _cv = _oc.OpenCC('t2s')
+    _han = ''.join(sorted(set(_re.findall(r'[\u4e00-\u9fff]', _txt))))
+    _tr = [c for c in _han if _cv.convert(c) != c and c not in '乾']  # '乾'(乾燥)는 간체에서도 씀
+    assert not _tr, ('번체자가 섞임', _tr)
+except ImportError:
+    pass
 json.dump(D, open(os.path.join(HERE, 'zh.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('zh.json', len(categories), 'categories', len(overrides), 'overrides')

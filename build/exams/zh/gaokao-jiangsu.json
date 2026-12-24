@@ -1,0 +1,977 @@
+{
+ "cc": "zh",
+ "lang": "zh-CN",
+ "exam": "普通高等学校招生全国统一考试（江苏卷）",
+ "slug": "gaokao-jiangsu",
+ "group": "vestibular",
+ "group_local": "高考",
+ "org": "江苏省教育考试院",
+ "official_url": "https://www.jseea.cn/webfile/gaokao/2018-06-10/6749.html",
+ "applicants": {
+  "n": null,
+  "year": null,
+  "kind": "报名人数",
+  "src": null
+ },
+ "license": {
+  "level": "△",
+  "text": "版权所有：江苏省教育考试院。本站只链接官方文件，只做选择题对答案",
+  "src": "https://www.jseea.cn/webfile/gaokao/2019-06-10/6776.html",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "只收选择题。英语听力1–20题为A/B/C三选一。物理多项选择、化学不定项选择、生物多项选择、地理双项选择题：答案为多个字母时须全部选对才算对（官方评分对少选另有部分得分，本工具只按全对计）。2018英语：第一部分每小题1分、第二部分每小题1分、第三部分每小题2分。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2018,
+   "label_local": "英语",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "听力（第一部分）",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "name_local": "单项填空",
+     "from": 21,
+     "to": 35
+    },
+    {
+     "name_local": "完形填空",
+     "from": 36,
+     "to": 55
+    },
+    {
+     "name_local": "阅读理解",
+     "from": 56,
+     "to": 70
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "C",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "A",
+    "A",
+    "C",
+    "B",
+    "C",
+    "B",
+    "C",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "D",
+    "A",
+    "B",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "B",
+    "D",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24",
+   "options_per_item": {
+    "1": "ABC",
+    "2": "ABC",
+    "3": "ABC",
+    "4": "ABC",
+    "5": "ABC",
+    "6": "ABC",
+    "7": "ABC",
+    "8": "ABC",
+    "9": "ABC",
+    "10": "ABC",
+    "11": "ABC",
+    "12": "ABC",
+    "13": "ABC",
+    "14": "ABC",
+    "15": "ABC",
+    "16": "ABC",
+    "17": "ABC",
+    "18": "ABC",
+    "19": "ABC",
+    "20": "ABC"
+   }
+  },
+  {
+   "year": 2018,
+   "label_local": "物理",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "name_local": "多项选择题",
+     "from": 6,
+     "to": 9
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "AD",
+    "AD",
+    "BCD",
+    "BC"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2018,
+   "label_local": "化学",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "name_local": "不定项选择题",
+     "from": 11,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "D",
+    "A",
+    "C",
+    "BD",
+    "B",
+    "C",
+    "AD",
+    "CD"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2018,
+   "label_local": "生物",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "name_local": "多项选择题",
+     "from": 21,
+     "to": 25
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D",
+    "D",
+    "C",
+    "B",
+    "D",
+    "D",
+    "B",
+    "C",
+    "BCD",
+    "BC",
+    "ABC",
+    "ACD",
+    "BCD"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2018,
+   "label_local": "政治",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 33
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "C",
+    "C",
+    "D",
+    "C",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "B",
+    "D",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2018,
+   "label_local": "历史",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "选择题",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "B",
+    "A",
+    "C",
+    "C",
+    "A",
+    "B",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2018,
+   "label_local": "地理",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 18
+    },
+    {
+     "name_local": "双项选择题",
+     "from": 19,
+     "to": 26
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "2018年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "B",
+    "A",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "D",
+    "AB",
+    "BC",
+    "AC",
+    "CD",
+    "AC",
+    "AD",
+    "AD",
+    "BD"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_173/2018/06/1806100757613.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "英语",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "听力（第一部分）",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "name_local": "单项填空",
+     "from": 21,
+     "to": 35
+    },
+    {
+     "name_local": "完形填空",
+     "from": 36,
+     "to": 55
+    },
+    {
+     "name_local": "阅读理解",
+     "from": 56,
+     "to": 70
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "A",
+    "B",
+    "D",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "A",
+    "A",
+    "C",
+    "B",
+    "C",
+    "A",
+    "D",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "A",
+    "D",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24",
+   "options_per_item": {
+    "1": "ABC",
+    "2": "ABC",
+    "3": "ABC",
+    "4": "ABC",
+    "5": "ABC",
+    "6": "ABC",
+    "7": "ABC",
+    "8": "ABC",
+    "9": "ABC",
+    "10": "ABC",
+    "11": "ABC",
+    "12": "ABC",
+    "13": "ABC",
+    "14": "ABC",
+    "15": "ABC",
+    "16": "ABC",
+    "17": "ABC",
+    "18": "ABC",
+    "19": "ABC",
+    "20": "ABC"
+   }
+  },
+  {
+   "year": 2017,
+   "label_local": "物理",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 5
+    },
+    {
+     "name_local": "多项选择题",
+     "from": 6,
+     "to": 9
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "C",
+    "A",
+    "D",
+    "BCD",
+    "BD",
+    "AC",
+    "AB"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "化学",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 10
+    },
+    {
+     "name_local": "不定项选择题",
+     "from": 11,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "C",
+    "C",
+    "B",
+    "D",
+    "C",
+    "BC",
+    "B",
+    "AD",
+    "CD"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "生物",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 20
+    },
+    {
+     "name_local": "多项选择题",
+     "from": 21,
+     "to": 25
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "BD",
+    "BCD",
+    "AC",
+    "BD",
+    "ABC"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "政治",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 33
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "A",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "历史",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "选择题",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "D",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "B",
+    "D",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  },
+  {
+   "year": 2017,
+   "label_local": "地理",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单项选择题",
+     "from": 1,
+     "to": 18
+    },
+    {
+     "name_local": "双项选择题",
+     "from": 19,
+     "to": 26
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "2017年普通高等学校招生全国统一考试试题、参考答案（江苏省教育考试院）"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+     "label_local": "参考答案（同一文件内）"
+    }
+   ],
+   "key": [
+    "D",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "D",
+    "B",
+    "A",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "AC",
+    "BD",
+    "AD",
+    "BC",
+    "CD",
+    "BC",
+    "BD",
+    "AB"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.jseea.cn/webfile/upload/old/contents/channel_1/2017/06/1706092140912.pdf",
+   "key_checked": "2026-12-24"
+  }
+ ],
+ "todo_local": "江苏省教育考试院 공식 '试题、参考答案' 합본 PDF(2017·2018, 글자 읽힘)에서 두 번 따로 읽어 일치. 2019 합본은 과목별 스캔 PDF라 글자를 읽지 못함(그림 판독 필요). 2020년 이후 공개 페이지는 찾지 못함(2021년부터 江苏는 全国卷 사용). 시험일·시간·응시자 수는 공식 문서로 확인 못 해 비움. 이 작업 환경에서 jseea.cn은 웹 읽기 도구로만 열리고 직접 내려받기는 막힘 → 시험지 재게시 불가, 공식 주소 연결만. 2026-12-24 공개 작업: 회차 이름을 과목 이름만으로(연도 쪽 하나에 7과목), 규격 밖 항목(key_status_local·source_page) 삭제 — 원래 출처 페이지는 official_url·license.src 와 같은 江苏省教育考试院 공고 페이지(2017: https://www.jseea.cn/webfile/gaokao/2017-06-09/6724.html). 정답 466개 중 이 시험 396개를 공식 PDF 글자층에서 다시 읽어 일치 확인.",
+ "checked": "2026-12-24"
+}

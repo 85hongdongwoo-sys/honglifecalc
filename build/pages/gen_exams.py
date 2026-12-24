@@ -62,6 +62,22 @@ def one_year(s, y0, y1):
     return s.replace('%d–%d' % (y0, y1), str(y0)) if y0 == y1 else s
 
 
+def pe_on(D, e):
+    """시험마다 다른 화면 글자: 데이터 파일 exam.per_exam.<slug> 를 그 시험 쪽을 만드는 동안만 exam 위에 덮음.
+    (중국 NCRE 는 '真题'가 아니라 '样题', 江苏卷은 다선택 문답 — zh 2026-12-24). 돌려준 값을 pe_off 에 넘겨 되돌림"""
+    o = (D['exam'].get('per_exam') or {}).get(e.get('slug'))
+    if not o:
+        return None
+    old = D['exam']
+    D['exam'] = dict(old, **o)
+    return old
+
+
+def pe_off(D, old):
+    if old is not None:
+        D['exam'] = old
+
+
 def load_exams(cc):
     base = os.path.join(BUILD, 'exams', cc)
     out = []
@@ -274,6 +290,7 @@ def build(root, D, ctx, pages, tpl, footer):
     urls = []
     exam_cat = next((c['id'] for c in D['categories'] if c.get('exam')), 'exam')
     for e in published:
+        _pe = pe_on(D, e)  # exam.per_exam (zh 2026-12-24)
         lu = '/%s/%s/%s/' % (cc, XD(D), e['slug'])
         urls.append(lu)
         y0, y1 = pub_years(e, years)
@@ -290,6 +307,7 @@ def build(root, D, ctx, pages, tpl, footer):
             pages[pg['url']] = {'url': pg['url'], 'title': lab, 'desc': '', 'h1': lab, 'h1_html': esc(lab), 'hp': '', 'faqs': [], 'noindex': False,
                                 'stub': False, 'labels': [], 'file': None, 'cat': exam_cat, 'example': True, 'label': lab,
                                 'lastmod': '', 'exam_page': True, 'generated': True, 'rank': 20000, 'round': True, 'hide': True}
+        pe_off(D, _pe)
     # card images from the image agent: keys "exam:<cc>/<slug>[-<part>]"
     ci = D.get('card_images', {})
     for e in published:
@@ -425,11 +443,13 @@ def write_pages(root, D, ctx, pages, tpl, footer, info):
     cc = D['cc']
     side = R.sidebar(D, ctx, info['exam_cat'], exam=True)
     for e in info['published']:
+        _pe = pe_on(D, e)  # exam.per_exam (zh 2026-12-24)
         for pg in e['_pages']:
             data = page_data(root, D, e, pg)
             write(root, pg['data'], json.dumps(data, ensure_ascii=False, separators=(',', ':')))
             write(root, pg['url'], round_page(D, e, pg, data, info, tpl, footer, side))
         write(root, '/%s/%s/%s/' % (cc, XD(D), e['slug']), list_page(D, e, info, tpl, footer, side))
+        pe_off(D, _pe)
     write(root, R.cat_url(D, info['exam_cat']), exam_home(D, ctx, pages, info, tpl, footer, side))
     write(root, '/%s/%s/%s' % (cc, XD(D), D['exam'].get('solve_slug', 'resolver.html')), solve_window(D, tpl, footer, 'resolver'))
     write(root, '/%s/%s/%s' % (cc, XD(D), D['exam'].get('essay_slug', 'redacao.html')), solve_window(D, tpl, footer, 'redacao'))
@@ -485,14 +505,15 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
     colors = [re.sub(E.get('cad_rx', r'^Caderno\s+\d+\s*'), '', c).strip() for c in cads]  # 독일 'Gruppe A' → 'A' (cad_rx, cad_lower=false)
     colors = [x.lower() for x in colors] if E.get('cad_lower', True) else colors
     _cu = (lambda xs: list(dict.fromkeys(xs))) if E.get('cad_uniq') else (lambda xs: xs)  # 같은 이름 묶음('Inglés · Examen 1/2' → 'Inglés')은 제목·설명에 한 번만 (exam.cad_uniq, co 2026-12-24)
-    colors_txt = ', '.join(x for x in _cu(colors) if x)
+    _ls = E.get('t_list_sep', ', ')  # 목록 사이 기호 (중국어 '、', zh 2026-12-24)
+    colors_txt = _ls.join(x for x in _cu(colors) if x)
     first = pg['rounds'][0][1]
     secs = data['rounds'][0]['sections']
     sec_txt = L(D, 't_and', ' e ').join(short_sec(s['name_local']).replace(' e suas Tecnologias', '') for s in secs if s.get('name_local'))
     pl = (' ' + part) if part else ''
     cl = [x for x in _cu(colors) if x]
     if len(cl) > 1:
-        title = L(D, 't_title_n', '{ex} {y}: corrigir pelo caderno {a} ou {b}', ex=ex, y=YL(D, y, part), a=', '.join(cl[:-1]), b=cl[-1])
+        title = L(D, 't_title_n', '{ex} {y}: corrigir pelo caderno {a} ou {b}', ex=ex, y=YL(D, y, part), a=_ls.join(cl[:-1]), b=cl[-1])
     elif cl:
         title = L(D, 't_title_1', '{ex} {y} caderno {a}: corrigir com gabarito oficial', ex=ex, y=YL(D, y, part), a=cl[0])
     else:
@@ -557,7 +578,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         whole = ''
         if k and len(rd['sections']) > 1:
             whole = '<a class="gfull" href="%s" target="_blank" rel="noopener">%s</a>' % (
-                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=nq, t=(' · ' + hm(dur, D)) if dur else '')))
+                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=(qrange(r)[1] - qrange(r)[0] + 1) if E.get('cad_nq') else nq, t=(' · ' + hm(dur, D)) if dur else '')))  # cad_nq: 묶음마다 자기 문항 수 (zh 2026-12-24, 江苏卷 '整套物理 · 70 题' 고침)
         grid = ''
         if k:
             stabs = ''.join('<button type="button" class="st%s" data-s="%d">%s</button>' % (' on' if si == 0 else '', si, esc(short_sec(s['name_local']))) for si, s in enumerate(rd['sections']))
@@ -632,9 +653,13 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
             f_ = ([X(D, 'applied', d=fmt_date(r['date'], D))] if r.get('date') else []) + [L(D, 't_nq', '{n} questões', n=qrange(r)[1] - qrange(r)[0] + 1)]
             if ro:
                 f_.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(ro), a=ro[0], b=ro[-1]))
-            cf.append('%s: %s' % (colors[ri] or cad, ', '.join(f_)))
-        howfacts = '%s %s — %s. %s' % (ex, YL(D, y, part), '; '.join(cf), (e.get('format') or {}).get('notes_local') or '')
+            cf.append(L(D, 't_cf', '{c}: {f}', c=colors[ri] or cad, f=L(D, 't_fact_sep', ', ').join(f_)))  # 중국어 '英语：70 题，…' (exam.t_cf·t_fact_sep, zh 2026-12-24 검토)
+        howfacts = L(D, 't_howfacts_n', '{ex} {y} — {f}. {n}', ex=ex, y=YL(D, y, part), f=L(D, 't_secs_join', '; ').join(cf), n=(e.get('format') or {}).get('notes_local') or '')
         secs_desc = '; '.join(L(D, 't_secs', '{s}: questões {a} a {b}', s=s['name_local'], a=s['from'], b=s['to']) for rd_ in data['rounds'] for s in rd_['sections'])
+        if E.get('t_secs_cad'):
+            # 묶음 이름을 앞에 (중국 NCRE '单项选择题：第 1–30 题' 이 세 번 이름 없이 나오던 것 → 'Python（单项选择题：第 1–30 题）', zh 2026-12-24 검토)
+            secs_desc = L(D, 't_secs_join', '; ').join(L(D, 't_secs_cad', '{c} ({l})', c=colors[ri] or pg['rounds'][ri][0], l=_ls.join(
+                L(D, 't_secs', '{s}: questões {a} a {b}', s=s['name_local'], a=s['from'], b=s['to']) for s in rd_['sections'])) for ri, rd_ in enumerate(data['rounds']))
     rimg = D['card_images'].get(pg['url'])
     if rimg:
         D['img_shown'].append((pg['url'], rimg))  # 그림 사이트맵용 (2026-12-23)
