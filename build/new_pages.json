@@ -354,5 +354,52 @@
 "/mx/salud/imc.html"
 ],
 "callout": "<b>Medidas de Estados Unidos:</b> pies a metros, estatura en pies y pulgadas, libras a kilos y galones a litros →"
+},
+{
+"url": "/mx/unidades/fahrenheit-a-celsius.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-consumo-electrico.html",
+"label": "Fahrenheit a Celsius",
+"from": [
+"/mx/conversor-divisas.html",
+"/mx/unidades/pies-a-metros.html",
+"/mx/calculadora-consumo-electrico.html"
+],
+"callout": "<b>Fahrenheit a Celsius:</b> el clima de Estados Unidos, la fiebre en el termómetro y la temperatura del horno en °C →"
+},
+{
+"url": "/mx/embarazo/esquema-de-vacunacion.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Esquema de vacunación",
+"from": [
+"/mx/calculadora-incapacidad-maternidad-imss.html",
+"/mx/embarazo/semanas-de-embarazo.html"
+],
+"callout": "<b>Esquema de vacunación del bebé:</b> con su fecha de nacimiento, el día de cada vacuna y la próxima cita →"
+},
+{
+"url": "/mx/matematicas/probabilidad-melate.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-isr.html",
+"label": "Probabilidad del Melate",
+"from": [
+"/mx/calculadora-isr.html",
+"/mx/declaracion-anual-isr.html",
+"/mx/matematicas/sacar-porcentaje.html"
+],
+"callout": "<b>Premios y probabilidad:</b> cuánto ISR se paga si ganas el Melate (1% o 21%) y la probabilidad exacta de cada premio →"
+},
+{
+"url": "/mx/embarazo/peso-y-talla-bebe.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Peso y talla del bebé",
+"from": [
+"/mx/embarazo/semanas-de-embarazo.html",
+"/mx/calculadora-incapacidad-maternidad-imss.html",
+"/mx/salud/imc.html"
+],
+"callout": "<b>Peso y talla del bebé:</b> su percentil y puntuación Z con las tablas de la OMS de la Cartilla →"
 }
 ]

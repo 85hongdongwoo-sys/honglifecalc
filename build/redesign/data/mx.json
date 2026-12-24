@@ -110,7 +110,11 @@
   "/mx/salud/imc.html": "health",
   "/mx/matematicas/regla-de-tres.html": "math",
   "/mx/matematicas/sacar-porcentaje.html": "math",
-  "/mx/unidades/pies-a-metros.html": "conv"
+  "/mx/unidades/pies-a-metros.html": "conv",
+  "/mx/unidades/fahrenheit-a-celsius.html": "conv",
+  "/mx/embarazo/esquema-de-vacunacion.html": "baby",
+  "/mx/matematicas/probabilidad-melate.html": "math",
+  "/mx/embarazo/peso-y-talla-bebe.html": "baby"
  },
  "example_prefixes": [
   "/mx/sueldo/sueldo-neto-",
@@ -303,6 +307,14 @@
    ]
   },
   {
+   "title": "Primeros años del bebé",
+   "items": [
+    "/mx/embarazo/esquema-de-vacunacion.html",
+    "/mx/embarazo/peso-y-talla-bebe.html",
+    "/mx/unidades/fahrenheit-a-celsius.html"
+   ]
+  },
+  {
    "title": "Porcentajes y proporciones",
    "items": [
     "/mx/matematicas/sacar-porcentaje.html",
@@ -315,6 +327,7 @@
    "title": "Medidas de Estados Unidos",
    "items": [
     "/mx/unidades/pies-a-metros.html",
+    "/mx/unidades/fahrenheit-a-celsius.html",
     "/mx/salud/imc.html",
     "/mx/conversor-divisas.html"
    ]
@@ -1159,13 +1172,21 @@
    "name": "Embarazo e hijos",
    "icon": "ic-baby.svg",
    "scope": "common",
-   "desc": "Embarazo, bebé e hijos.",
-   "about": "Calculadoras para el embarazo y los primeros años del bebé. Los resultados son informativos y no sustituyen el seguimiento médico.",
-   "ex": "semanas de embarazo",
+   "desc": "Semanas de embarazo, vacunas del bebé y peso y talla por edad.",
+   "about": "Calculadoras para el embarazo y los primeros años del bebé: semanas y fecha de parto, esquema nacional de vacunación y peso y talla con las tablas de la OMS. Los resultados son informativos y no sustituyen el seguimiento médico.",
+   "ex": "semanas de embarazo, vacunas",
    "subcats": [
     [
      "Embarazo",
-     "embarazo"
+     "semanas"
+    ],
+    [
+     "Vacunas",
+     "vacuna"
+    ],
+    [
+     "Crecimiento",
+     "talla"
     ]
    ],
    "examples": []
@@ -1176,8 +1197,8 @@
    "name": "Matemáticas y estadística",
    "icon": "ic-math.svg",
    "scope": "common",
-   "desc": "Regla de tres, porcentajes, fracciones, geometría y estadística.",
-   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso: regla de tres directa e inversa, porcentajes de aumento, propina y descuento sobre descuento.",
+   "desc": "Regla de tres, porcentajes, probabilidad y estadística.",
+   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso: regla de tres directa e inversa, porcentajes de aumento, propina, descuento sobre descuento y probabilidad contando combinaciones.",
    "ex": "regla de tres, porcentaje",
    "subcats": [
     [
@@ -1187,6 +1208,10 @@
     [
      "Porcentajes",
      "porcentaje"
+    ],
+    [
+     "Probabilidad",
+     "probabilidad"
     ]
    ],
    "examples": []
@@ -1221,13 +1246,17 @@
    "name": "Unidades y medidas",
    "icon": "ic-conv.svg",
    "scope": "common",
-   "desc": "Convierte pies, pulgadas, libras, galones y millas al sistema métrico.",
-   "about": "Conversores de unidades de todos los días, con los factores exactos: medidas de Estados Unidos (pies, pulgadas, libras, galones, millas) a metros, kilos y litros.",
-   "ex": "pies a metros, libras a kilos",
+   "desc": "Convierte pies, libras, galones, millas y grados Fahrenheit al sistema métrico.",
+   "about": "Conversores de unidades de todos los días, con los factores exactos: medidas de Estados Unidos (pies, pulgadas, libras, galones, millas) a metros, kilos y litros, y grados Fahrenheit a Celsius.",
+   "ex": "pies a metros, fahrenheit a celsius",
    "subcats": [
     [
      "Longitud y estatura",
      "pies"
+    ],
+    [
+     "Temperatura",
+     "fahrenheit"
     ]
    ],
    "examples": []
