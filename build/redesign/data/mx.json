@@ -107,7 +107,10 @@
   "/mx/declaracion-anual/devolucion-isr-credito-hipotecario.html": "tax",
   "/mx/inversion/donde-rinde-mas-mi-dinero.html": "stock",
   "/mx/embarazo/semanas-de-embarazo.html": "baby",
-  "/mx/salud/imc.html": "health"
+  "/mx/salud/imc.html": "health",
+  "/mx/matematicas/regla-de-tres.html": "math",
+  "/mx/matematicas/sacar-porcentaje.html": "math",
+  "/mx/unidades/pies-a-metros.html": "conv"
  },
  "example_prefixes": [
   "/mx/sueldo/sueldo-neto-",
@@ -297,6 +300,23 @@
    "items": [
     "/mx/embarazo/semanas-de-embarazo.html",
     "/mx/calculadora-incapacidad-maternidad-imss.html"
+   ]
+  },
+  {
+   "title": "Porcentajes y proporciones",
+   "items": [
+    "/mx/matematicas/sacar-porcentaje.html",
+    "/mx/matematicas/regla-de-tres.html",
+    "/mx/calculadora-descuentos.html",
+    "/mx/calculadora-iva.html"
+   ]
+  },
+  {
+   "title": "Medidas de Estados Unidos",
+   "items": [
+    "/mx/unidades/pies-a-metros.html",
+    "/mx/salud/imc.html",
+    "/mx/conversor-divisas.html"
    ]
   },
   {
@@ -1156,10 +1176,19 @@
    "name": "Matemáticas y estadística",
    "icon": "ic-math.svg",
    "scope": "common",
-   "desc": "Porcentajes, fracciones, geometría, estadística y más.",
-   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso.",
-   "ex": "porcentaje, área",
-   "subcats": [],
+   "desc": "Regla de tres, porcentajes, fracciones, geometría y estadística.",
+   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso: regla de tres directa e inversa, porcentajes de aumento, propina y descuento sobre descuento.",
+   "ex": "regla de tres, porcentaje",
+   "subcats": [
+    [
+     "Proporciones",
+     "regla"
+    ],
+    [
+     "Porcentajes",
+     "porcentaje"
+    ]
+   ],
    "examples": []
   },
   {
@@ -1192,10 +1221,15 @@
    "name": "Unidades y medidas",
    "icon": "ic-conv.svg",
    "scope": "common",
-   "desc": "Convierte medidas de longitud, peso, temperatura y más.",
-   "about": "Conversores de unidades y medidas de todos los días.",
-   "ex": "pulgadas a cm, libras",
-   "subcats": [],
+   "desc": "Convierte pies, pulgadas, libras, galones y millas al sistema métrico.",
+   "about": "Conversores de unidades de todos los días, con los factores exactos: medidas de Estados Unidos (pies, pulgadas, libras, galones, millas) a metros, kilos y litros.",
+   "ex": "pies a metros, libras a kilos",
+   "subcats": [
+    [
+     "Longitud y estatura",
+     "pies"
+    ]
+   ],
    "examples": []
   },
   {

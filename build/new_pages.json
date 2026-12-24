@@ -318,5 +318,41 @@
 "/mx/calculadora-incapacidad-enfermedad-imss.html"
 ],
 "callout": "<b>IMC con la norma mexicana:</b> si mides menos de 1.50 m (mujer) o 1.60 m (hombre), el sobrepeso empieza en 23 →"
+},
+{
+"url": "/mx/matematicas/regla-de-tres.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-promedio-bachillerato.html",
+"label": "Regla de tres",
+"from": [
+"/mx/calculadora-aciertos-examen-admision.html",
+"/mx/calculadora-promedio-bachillerato.html"
+],
+"callout": "<b>Regla de tres paso a paso:</b> directa o inversa, con la operación como en el cuaderno (tortillas, gasolina, recetas, albañiles) →"
+},
+{
+"url": "/mx/matematicas/sacar-porcentaje.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-descuentos.html",
+"label": "Sacar porcentaje",
+"from": [
+"/mx/calculadora-descuentos.html",
+"/mx/calculadora-iva.html",
+"/mx/salario-minimo-2027.html",
+"/mx/aguinaldo/index.html"
+],
+"callout": "<b>Sacar porcentaje:</b> cuánto es el X% de algo, cuánto subió en %, propina entre varios y descuento sobre descuento →"
+},
+{
+"url": "/mx/unidades/pies-a-metros.html",
+"hub": "/mx/index.html",
+"after": "/mx/conversor-divisas.html",
+"label": "Pies a metros",
+"from": [
+"/mx/conversor-divisas.html",
+"/mx/calculadora-gasto-gasolina.html",
+"/mx/salud/imc.html"
+],
+"callout": "<b>Medidas de Estados Unidos:</b> pies a metros, estatura en pies y pulgadas, libras a kilos y galones a litros →"
 }
 ]

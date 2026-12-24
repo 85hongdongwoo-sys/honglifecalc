@@ -245,8 +245,9 @@ CATS = [
      "about": "Calculadoras para el embarazo y los primeros años del bebé. Los resultados son informativos y no sustituyen el seguimiento médico.",
      "ex": "semanas de embarazo", "subcats": [["Embarazo", "embarazo"]], "examples": []},
     {"id": "math", "slug": "matematicas-y-estadistica", "name": "Matemáticas y estadística", "icon": "ic-math.svg", "scope": "common",
-     "desc": "Porcentajes, fracciones, geometría, estadística y más.",
-     "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso.", "ex": "porcentaje, área", "subcats": [], "examples": []},
+     "desc": "Regla de tres, porcentajes, fracciones, geometría y estadística.",
+     "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso: regla de tres directa e inversa, porcentajes de aumento, propina y descuento sobre descuento.", "ex": "regla de tres, porcentaje",
+     "subcats": [["Proporciones", "regla"], ["Porcentajes", "porcentaje"]], "examples": []},
     {"id": "sci", "slug": "ciencia-e-ingenieria", "name": "Ciencia e ingeniería", "icon": "ic-sci.svg", "scope": "common",
      "desc": "Física, química e ingeniería: ley de Ohm, densidad, fuerza y más.",
      "about": "Calculadoras de física y química con las fórmulas a la vista.", "ex": "ley de Ohm, densidad", "subcats": [], "examples": []},
@@ -254,8 +255,9 @@ CATS = [
      "desc": "Bytes, contraseñas y herramientas para quien trabaja en tecnología.",
      "about": "Herramientas para tecnología: conversor de bytes, generador de contraseñas y más.", "ex": "bytes, contraseña", "subcats": [], "examples": []},
     {"id": "conv", "slug": "unidades-y-medidas", "name": "Unidades y medidas", "icon": "ic-conv.svg", "scope": "common",
-     "desc": "Convierte medidas de longitud, peso, temperatura y más.",
-     "about": "Conversores de unidades y medidas de todos los días.", "ex": "pulgadas a cm, libras", "subcats": [], "examples": []},
+     "desc": "Convierte pies, pulgadas, libras, galones y millas al sistema métrico.",
+     "about": "Conversores de unidades de todos los días, con los factores exactos: medidas de Estados Unidos (pies, pulgadas, libras, galones, millas) a metros, kilos y litros.", "ex": "pies a metros, libras a kilos",
+     "subcats": [["Longitud y estatura", "pies"]], "examples": []},
     {"id": "games", "slug": "juegos", "name": "Juegos", "icon": "ic-games.svg", "scope": "common",
      "desc": "Juegos rápidos para el navegador.",
      "about": "Juegos rápidos que corren en el navegador, sin instalar nada.", "ex": "juegos", "subcats": [], "examples": []},
@@ -285,6 +287,10 @@ OVERRIDES = {
     M + "inversion/donde-rinde-mas-mi-dinero.html": "stock",
     M + "embarazo/semanas-de-embarazo.html": "baby",
     M + "salud/imc.html": "health",
+    # 둘째 묶음 (build/pages/mx_common2.py, 2026-12-24)
+    M + "matematicas/regla-de-tres.html": "math",
+    M + "matematicas/sacar-porcentaje.html": "math",
+    M + "unidades/pies-a-metros.html": "conv",
 }
 RULES = [[M + "sueldo/", "gw"], [M + "aguinaldo/", "gw"], [M + "finiquito/", "gw"], [M + "horas-extra/", "gw"],
          [M + "declaracion-anual/", "tax"], [M + "iva/", "tax"], [M + "benefits/", "benefits"], [M + "cetes/", "save"],
@@ -329,6 +335,8 @@ FLOWS = [
     {"title": "Comprar casa", "items": [M + "credito-hipotecario.html", M + "calculadora-tabla-amortizacion.html", M + "declaracion-anual/devolucion-isr-credito-hipotecario.html"]},
     {"title": "Hacer crecer tu dinero", "items": [M + "calculadora-fondo-de-emergencia.html", M + "inversion/donde-rinde-mas-mi-dinero.html", M + "calculadora-cetes.html", M + "calculadora-interes-compuesto.html", M + "calculadora-meta-de-ahorro.html"]},
     {"title": "Embarazo y maternidad", "items": [M + "embarazo/semanas-de-embarazo.html", M + "calculadora-incapacidad-maternidad-imss.html"]},
+    {"title": "Porcentajes y proporciones", "items": [M + "matematicas/sacar-porcentaje.html", M + "matematicas/regla-de-tres.html", M + "calculadora-descuentos.html", M + "calculadora-iva.html"]},
+    {"title": "Medidas de Estados Unidos", "items": [M + "unidades/pies-a-metros.html", M + "salud/imc.html", M + "conversor-divisas.html"]},
     {"title": "Del bachillerato a la universidad", "items": [M + "calculadora-promedio-bachillerato.html", M + "calculadora-pase-reglamentado-unam.html", M + "calculadora-puntaje-udg.html", M + "calculadora-aciertos-examen-admision.html"]},
 ]
 

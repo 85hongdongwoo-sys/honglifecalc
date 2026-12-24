@@ -20,7 +20,7 @@ def build(c):
     s = s.replace(old, url)
     s = re.sub(r'<link rel="alternate" hreflang[^>]*>', '', s)
     faq = c['faq']
-    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": H1, "url": url, "description": D, "inLanguage": c['lang'], "dateModified": CHECK},
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": H1, "url": url, "description": D, "inLanguage": c['lang'], "dateModified": c.get('check', CHECK)},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "Hong Life", "item": "https://honglifecalc.com/"},
               {"@type": "ListItem", "position": 2, "name": c['crumb'], "item": "https://honglifecalc.com/" + c['path'].split('/')[1] + '/'},
@@ -411,42 +411,47 @@ function go(){const y=N($('caI').value),a=tax(y,B26,16452,14829,181440,258482),b
          ('Government of Canada — Federal minimum wage $18.15 (March 2026)', 'https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html')],
     note='Federal amounts only; provinces set their own brackets. Estimates, not tax advice.'))
 
-# ───────────────────────── 🇲🇽 MX — tablero de propuestas (decisión en diciembre) ─────────────────────────
-MX_P = [('Coparmex', 9.9), ('Acción Ciudadana Frente a la Pobreza', 9.5), ('Banamex (estimación)', 11.0), ('CTM y CROC', 12.0), ('Conasami (factible)', 12.0), ('UNT', 13.0), ('Sector obrero en Conasami', 15.0), ('Congreso del Trabajo (máx.)', 18.0)]
-mx_rows = ''.join(f'<li><span>{n}</span><i style="--w:{p / 18 * 100:.0f}%"></i><b>{p:g}%</b><em>${315.04 * (1 + p / 100):,.2f}</em></li>' for n, p in MX_P)
+# ───────────────────────── 🇲🇽 MX — monto oficial 2027 (resolución Conasami, DOF; revisado 2026-12-24) ─────────────────────────
+# Fuente: Resolución del Consejo de Representantes de la Conasami, sesión del 7/12/2026 (sidof 5808309): ZSMG 348.12 (+10.5%, MIR 11.83 + 6.5% por fijación), ZLFN 462.91 (+5.0%, MIR 0); mensual = diario × 365 / 12.
+# 2026: sidof 5775534 — ZSMG 315.04 (+13%), ZLFN 440.87 (+5%), mensual 9,582.47 / 13,409.80.
+MX_Z = [('Zona general', 315.04, 348.12, 10.5), ('Zona Libre de la Frontera Norte', 440.87, 462.91, 5.0)]
+MXM = lambda d: d * 365 / 12
+assert abs((315.04 + 11.83) * 1.065 - 348.12) < 0.005 and abs(440.87 * 1.05 - 462.91) < 0.005 and f'{MXM(348.12):,.2f}' == '10,588.65' and f'{MXM(462.91):,.2f}' == '14,080.18'
+mx_rows = ''.join(f'<li><span>{n}</span><s>${a:,.2f}</s><b>${b:,.2f}</b><em>+${b - a:,.2f} · {p:g}%</em></li>' for n, a, b, p in MX_Z)
 PAGES.append(dict(
-    path='/mx/salario-minimo-2027.html', shell='mx/calculadora-horas-extra.html', lang='es-MX', crumb='México',
-    title='Salario mínimo 2027 en México: propuestas de 9.5% a 18% y cuándo se anuncia', h1='Salario mínimo 2027: ¿cuánto subirá?',
-    desc='Salario mínimo 2026: $315.04 diarios (frontera norte $440.87). Para 2027 las propuestas van de 9.5% a 18%; Conasami ve factible 12% (unos $352.84 diarios). El monto se anuncia a inicios de diciembre y rige desde el 1 de enero de 2027.',
-    badge='🇲🇽 Actualizado 27/11/2026', sub='Lo que se sabe antes del anuncio de Conasami y cuánto ganarías con cada propuesta.', must='id="mxP"',
+    path='/mx/salario-minimo-2027.html', shell='mx/calculadora-horas-extra.html', lang='es-MX', crumb='México', check='2026-12-24',
+    title='Salario mínimo 2027 en México: $348.12 diarios (+10.5%)', h1='Salario mínimo 2027: $348.12 diarios',
+    desc='Salario mínimo 2027 oficial: $348.12 diarios en la zona general (+10.5%) y $462.91 en la frontera norte (+5%), desde el 1 de enero de 2027. Al mes: $10,588.65 y $14,080.18. Calcula tu sueldo con el nuevo mínimo.',
+    badge='🇲🇽 Actualizado 24/12/2026', sub='Montos oficiales de la Conasami, cuánto es al mes y cuánto cambia frente a 2026.', must='id="mxZ"',
     css='<style id="y7-css">' + BASE + '''
-.mx-board{background-color:#14532D;color:#ECFDF5;border-radius:14px;padding:14px;min-width:0}.mx-board h2{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#FDE68A;margin:0 0 8px}
-.mx-board ul{list-style:none;margin:0;padding:0}.mx-board li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:baseline;padding:7px 0;border-top:1px solid rgba(255,255,255,.15)}
-.mx-board li span{font-size:14px}.mx-board li b{color:#FDE68A}.mx-board li em{font-style:normal;font-size:13px;color:#A7F3D0;font-variant-numeric:tabular-nums}
-.mx-board li i{grid-column:1/-1;height:5px;border-radius:5px;background-color:rgba(255,255,255,.12);position:relative;overflow:hidden}.mx-board li i:after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w);background-color:#F59E0B}
-.mx-now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}.mx-now div{border:2px solid #14532D;border-radius:12px;padding:10px;min-width:0}.mx-now small{display:block;font-size:12px;color:#4B5563}.mx-now b{display:block;font-size:26px;color:#14532D}
-.mx-calc{margin-top:14px;border:1px solid #E5E7EB;border-radius:14px;padding:14px}.mx-calc h2{font-size:18px;margin:0 0 8px}.mx-calc .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.mx-calc label{display:block;font-size:13px;font-weight:700}.mx-calc select,.mx-calc input{display:block;width:100%;font:inherit;font-size:17px;padding:9px;border:1px solid #D1D5DB;border-radius:8px;margin-top:4px;background-color:#fff}.mx-r{margin-top:10px;font-size:16px;line-height:1.7}
+.mx-board{background-color:#1E1B4B;color:#EEF2FF;border-radius:14px;padding:14px;min-width:0}.mx-board h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#C7D2FE;margin:0 0 8px}
+.mx-board ul{list-style:none;margin:0;padding:0}.mx-board li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:baseline;padding:8px 0;border-top:1px solid rgba(255,255,255,.15)}
+.mx-board li span{font-size:14px;min-width:0}.mx-board li s{font-size:13px;color:#A5B4FC}.mx-board li b{color:#fff;font-size:17px}.mx-board li em{grid-column:1/-1;font-style:normal;font-size:13px;color:#C4B5FD;font-variant-numeric:tabular-nums}
+.mx-board p{font-size:13px;color:#C7D2FE;margin:8px 0 0}
+.mx-now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}.mx-now div{border:2px solid #4338CA;border-radius:12px;padding:10px;min-width:0}.mx-now small{display:block;font-size:12px;color:#475569}.mx-now b{display:block;font-size:26px;color:#3730A3}
+.mx-calc{margin-top:14px;border:1px solid #E0E7FF;border-radius:14px;padding:14px}.mx-calc h2{font-size:18px;margin:0 0 8px}.mx-calc .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mx-calc label{display:block;font-size:13px;font-weight:600}.mx-calc select,.mx-calc input{display:block;width:100%;font:inherit;font-size:17px;padding:9px;border:1px solid #C7D2FE;border-radius:8px;margin-top:4px;background-color:#fff}.mx-r{margin-top:10px;font-size:16px;line-height:1.7}
 @media(max-width:560px){.mx-now,.mx-calc .row{grid-template-columns:minmax(0,1fr)}}
 </style>''',
-    app=f'''<section class="app y7" id="calc"><p class="ans">El <b>salario mínimo 2027 todavía no es oficial</b>. Hoy rige el de 2026: <b>$315.04 diarios</b> en la zona general y <b>$440.87</b> en la Zona Libre de la Frontera Norte. Para 2027 las propuestas van de <b>9.5% a 18%</b>; el presidente de la Conasami considera factible <b>12%</b> (unos <b>$352.84 diarios</b>). El monto se anuncia <b>a inicios de diciembre de 2026</b> y aplica desde el <b>1 de enero de 2027</b>.</p>
-<div class="mx-now"><div><small>Zona general 2026</small><b>$315.04</b><small>diarios · ≈ $9,577 al mes</small></div><div><small>Frontera norte 2026</small><b>$440.87</b><small>diarios · ≈ $13,402 al mes</small></div></div>
-<div class="mx-board"><h2>Propuestas para 2027 (zona general)</h2><ul>{mx_rows}</ul></div>
-<div class="mx-calc"><h2>Tu salario con cada propuesta</h2><div class="row"><label for="mxP">Aumento<select id="mxP">{''.join(f'<option value="{p:g}">{p:g}% — {n}</option>' for n, p in MX_P)}</select></label><label for="mxS">Tu salario diario 2026 ($)<input id="mxS" inputmode="decimal" value="315.04"></label></div><div class="mx-r" id="mxR"></div></div></section>''',
+    app=f'''<section class="app y7" id="calc"><p class="ans">El <b>salario mínimo 2027 ya es oficial</b>. El Consejo de Representantes de la Conasami lo fijó el 7 de diciembre de 2026 y rige desde el <b>1 de enero de 2027</b>: <b>$348.12 diarios</b> en la zona general (sube <b>10.5%</b>) y <b>$462.91</b> en la Zona Libre de la Frontera Norte (sube <b>5%</b>). Al mes equivale a <b>$10,588.65</b> y <b>$14,080.18</b>.</p>
+<div class="mx-now"><div><small>Zona general 2027</small><b>$348.12</b><small>diarios · $10,588.65 al mes</small></div><div><small>Frontera norte 2027</small><b>$462.91</b><small>diarios · $14,080.18 al mes</small></div></div>
+<div class="mx-board"><h2>De 2026 a 2027 (diario)</h2><ul>{mx_rows}</ul><p>Zona general: ($315.04 + $11.83 de MIR) × 1.065 = $348.12. En la frontera el MIR es cero.</p></div>
+<div class="mx-calc"><h2>Tu sueldo frente al mínimo 2027</h2><div class="row"><label for="mxZ"><span>Zona</span><select id="mxZ"><option value="0">Zona general</option><option value="1">Frontera norte</option></select></label><label for="mxS"><span>Tu salario diario actual ($)</span><input id="mxS" inputmode="decimal" value="315.04"></label></div><div class="mx-r" id="mxR"></div></div></section>''',
     js=r'''<script>
-(function(){'use strict';const $=i=>document.getElementById(i);const N=s=>{const x=parseFloat(String(s).replace(/[^0-9.]/g,''));return isFinite(x)?x:0};const P=x=>'$'+x.toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2});
-function go(){const p=N($('mxP').value)/100,s=N($('mxS').value),n=s*(1+p);$('mxR').innerHTML='Diario 2027: <b>'+P(n)+'</b> (+'+P(n-s)+')<br>Mensual (×30.4): <b>'+P(n*30.4)+'</b> · antes '+P(s*30.4)}$('mxP').value='12';['mxP','mxS'].forEach(i=>$(i).addEventListener('input',go));$('mxP').addEventListener('change',go);go()})();
+(function(){'use strict';const $=i=>document.getElementById(i);const N=s=>{const x=parseFloat(String(s).replace(/,(?=\d{3}(\D|$))/g,'').replace(',','.').replace(/[^0-9.]/g,''));return isFinite(x)?x:0};const P=x=>'$'+(Math.round(x*100)/100).toLocaleString('es-MX',{minimumFractionDigits:2,maximumFractionDigits:2});const Z=[[348.12,10.5],[462.91,5]];
+function go(){const z=Z[+$('mxZ').value]||Z[0],m=z[0],s=N($('mxS').value);let h='Mínimo diario 2027: <b>'+P(m)+'</b> · al mes (×365÷12): <b>'+P(m*365/12)+'</b><br>';if(!s){h+='Escribe tu salario diario.'}else if(s<m){h+='Tu salario queda <b>abajo del mínimo 2027</b>: desde el 1 de enero debe ser al menos '+P(m)+' diarios (+'+P(m-s)+'), unos '+P(m*365/12)+' al mes.'}else{h+='Tu salario ya está arriba del mínimo 2027. El aumento oficial es para el salario mínimo; para sueldos mayores depende de tu contrato. Como referencia, con '+z[1]+'% serían '+P(s*(1+z[1]/100))+' diarios ('+P(s*(1+z[1]/100)*365/12)+' al mes).'}$('mxR').innerHTML=h}['mxZ','mxS'].forEach(i=>{$(i).addEventListener('input',go);$(i).addEventListener('change',go)});go()})();
 </script>''',
-    faq_h='Preguntas frecuentes', src_h='Fuentes (consultadas el 27/11/2026)',
-    faq=[('¿Ya hay salario mínimo 2027?', 'Todavía no. Los sectores entregan propuestas hasta el 30 de noviembre y el Consejo de Representantes de la Conasami puede votar desde el 1 de diciembre; el anuncio se espera a inicios de diciembre de 2026.'),
-         ('¿Cuánto es el salario mínimo 2026?', '$315.04 diarios en la zona general (subió 13%) y $440.87 en la Zona Libre de la Frontera Norte (subió 5%).'),
-         ('¿Cuánto sería con 12%?', '$315.04 × 1.12 = $352.84 diarios, unos $10,726 al mes (×30.4).'),
-         ('¿Cuándo empieza a aplicar?', 'El nuevo salario mínimo rige desde el 1 de enero de 2027.'),
-         ('¿Cambia la jornada en 2027?', 'Según reportes, en 2027 la jornada pasa de 48 a 46 horas semanales sin reducir el sueldo, como parte de la reducción gradual hacia 40 horas.')],
-    extra='<h3 id="tbl">Salario diario y mensual por propuesta</h3>' + table(['Propuesta', 'Aumento', 'Diario 2027', 'Mensual (×30.4)'], [[n, f'{p:g}%', f'${315.04 * (1 + p / 100):,.2f}', f'${315.04 * (1 + p / 100) * 30.4:,.0f}'] for n, p in MX_P]),
-    src=[('Infobae México — Negociación del salario mínimo 2027 arranca con propuestas de 10% a más de 15% (26/11/2026)', 'https://www.infobae.com/mexico/2026/11/26/negociacion-del-salario-minimo-2027-arranca-con-propuestas-de-aumento-de-10-a-mas-de-15/'),
-         ('Bloomberg Línea — Salario mínimo en México aumentará a $315.04 diarios para 2026', 'https://www.bloomberglinea.com/latinoamerica/mexico/salario-minimo-en-mexico-aumentara-a-mxn31504-diarios-para-2026/')],
-    note='Las cifras de 2027 son propuestas y escenarios, no el monto oficial. Actualizaremos la página cuando Conasami publique la resolución.'))
+    faq_h='Preguntas frecuentes', src_h='Fuentes (consultadas el 24/12/2026)',
+    faq=[('¿Cuánto es el salario mínimo 2027?', '$348.12 diarios en la zona general y $462.91 diarios en la Zona Libre de la Frontera Norte, desde el 1 de enero de 2027. Lo fijó el Consejo de Representantes de la Conasami en su sesión del 7 de diciembre de 2026.'),
+         ('¿Cuánto subió el salario mínimo para 2027?', 'En la zona general subió 10.5% (+$33.08 diarios, de $315.04 a $348.12). En la frontera norte subió 5% (+$22.04 diarios, de $440.87 a $462.91).'),
+         ('¿Cuánto es el salario mínimo 2027 al mes?', 'La Conasami lo calcula como salario diario × 365 ÷ 12: $10,588.65 al mes en la zona general y $14,080.18 en la frontera norte. En 2026 eran $9,582.47 y $13,409.80.'),
+         ('¿Qué es el MIR y cómo se llega a $348.12?', 'El MIR (Monto Independiente de Recuperación) es una cantidad fija que se suma solo al salario mínimo. Para 2027 es de $11.83 en la zona general: ($315.04 + $11.83) × 1.065 = $348.12. En la frontera norte el MIR es cero y el aumento es de 5%.'),
+         ('¿También cambian los salarios mínimos profesionales?', 'Sí. La misma resolución fija los salarios mínimos profesionales de 2027. En la frontera norte la mayoría queda en $462.91 diarios; en la zona general van de $350.12 a $448.43. Reportero(a) y reportero(a) gráfico(a) en prensa diaria impresa: $779.53 en ambas zonas.'),
+         ('Si gano más del mínimo, ¿me tienen que subir 10.5%?', 'No necesariamente. El aumento oficial es para el salario mínimo. Si ganas más, el aumento depende de tu contrato individual o colectivo; lo que sí cuenta es que nadie puede ganar menos de $348.12 diarios (o $462.91 en la frontera) a partir del 1 de enero de 2027.')],
+    extra='<h3 id="tbl">Salario mínimo 2026 y 2027</h3>' + table(['Zona', '2026 diario', '2027 diario', 'Aumento', '2027 al mes'], [[n, f'${a:,.2f}', f'${b:,.2f}', f'{p:g}%', f'${MXM(b):,.2f}'] for n, a, b, p in MX_Z]),
+    src=[('Diario Oficial de la Federación — Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que fija los salarios mínimos generales y profesionales vigentes a partir del 1 de enero de 2027', 'https://sidof.segob.gob.mx/notas/docFuente/5808309'),
+         ('Diario Oficial de la Federación — Resolución de la Conasami con los salarios mínimos vigentes a partir del 1 de enero de 2026', 'https://sidof.segob.gob.mx/notas/docFuente/5775534')],
+    note='Montos de las resoluciones oficiales de la Conasami. El cálculo con tu salario es una referencia, no asesoría laboral.'))
 
 
 # ───────────────────────── 🇺🇸 Social Security COLA 2027 — benefit check ─────────────────────────
