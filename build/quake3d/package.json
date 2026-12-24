@@ -1,0 +1,21 @@
+{
+  "name": "honglife-quake3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "3D earthquake globe for the live earthquake map pages (React Three Fiber)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test/place.test.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.7",
+    "@react-three/fiber": "9.4.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  }
+}

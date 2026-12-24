@@ -1,6 +1,6 @@
 # 나라별 실시간 지진 지도 페이지 (USGS) — 배포 때 최근 큰 지진 표·나라별 횟수를 본문에 넣는다.
 # 사용: python3 build/geo/gen_quake.py _site
-import json, math, os, sys, time, urllib.request
+import json, math, os, re, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pagekit import B, E, build_page, faq_ld, app_ld, faq_html, register
 # 언어별 추가 본문(긴 설명·FAQ) — 지금은 zh 만 있음. 없으면 기존 페이지 그대로.
@@ -189,13 +189,30 @@ def build(cc):
             + (('<article class="card help">' + ex.ART + f'<h2 id="faq" style="margin-top:22px">{getattr(ex, "FAQ_H", "常见问题")}</h2>'
                 + ''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq) + '</article>') if ex else faq_html(faq)) + '\n</main>')
     cfg = {'cc': cc, 'center': center, 'zoom': zoom, 'lang': lang, 't': {k: t[k] for k in ('away', 'depth', 'tsu', 'felt', 'none', 'live')}, 'snap': [q for q in Q]}
-    return build_page(SITE, cc, t['slug'], title, desc, body,
+    made = build_page(SITE, cc, t['slug'], title, desc, body,
                       ld=[app_ld(title.split(' – ')[0], url, 'ReferenceApplication', {"dateModified": time.strftime('%Y-%m-%d')}), faq_ld(faq)],
                       head_extra='<link rel="stylesheet" href="/assets/leaflet/leaflet.css">' + CSS + (TOP_CSS if ex else ''),
-                      tail_extra=f'<script>window.QKCFG={json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))};</script><script src="/assets/leaflet/leaflet.js"></script><script src="/assets/quake.js" defer></script>',
+                      tail_extra=f'<script>window.QKCFG={json.dumps(cfg, ensure_ascii=False, separators=(",", ":"))};</script><script src="/assets/leaflet/leaflet.js"></script><script src="/assets/quake.js" defer></script>' + (Q3D_TAG if cc in Q3D else ''),
                       marker='data-hl-quake')
+    if made:  # 틀 쪽의 html lang 이 쪽 언어와 다르면(튀르키예: 영어 틀 en-TR) 쪽 언어로 맞춘다 → tr-TR
+        out = os.path.join(SITE, cc, t['slug'])
+        h = open(out, encoding='utf-8').read()
+        m = re.search(r'<html lang="([^"]+)"', h)
+        if m and m.group(1).split('-')[0].lower() != lang:
+            h = h.replace(m.group(0), f'<html lang="{lang}-{cc.upper()}"', 1)
+            open(out, 'w', encoding='utf-8').write(h)
+    return made
 
 
+# 3D 지구본 단추 (build/quake3d — React Three Fiber, 누를 때만 불러옴) — 승인된 9쪽에만
+Q3D = {'us', 'zh', 'jp', 'tr', 'ph', 'ca', 'nz', 'in', 'en'}
+try:
+    import hashlib
+    _q3d = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'overlay', 'assets', 'quake3d', 'quake3d-btn.js')
+    Q3D_TAG = '<script src="/assets/quake3d/quake3d-btn.js?v=' + hashlib.sha256(open(_q3d, 'rb').read()).hexdigest()[:10] + '" defer></script>'
+except Exception as e:
+    print('quake3d skipped:', e)
+    Q3D = set()
 made = [build(cc) for cc in C]
 register(SITE, made)
 print('quake pages:', sum(1 for m in made if m), 'snapshot', len(Q), SNAP)

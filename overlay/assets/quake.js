@@ -35,6 +35,7 @@
   function draw() {
     var list = data.filter(function (q) { return !st.near || !here || dist(here.lat, here.lng, q[0], q[1]) <= 500; });
     layer.clearLayers();
+    window.QKDATA = list; try { document.dispatchEvent(new CustomEvent('qk:data')); } catch (e) {} // 3D 지구본(quake3d)이 같은 자료를 쓴다
     list.slice().sort(function (a, b) { return a[3] - b[3]; }).forEach(function (q) {
       L.circleMarker([q[0], q[1]], { radius: Math.max(3, Math.min(28, Math.pow(2, q[3] - 2.2))), color: '#222', weight: .8, fillColor: col(q[4]), fillOpacity: .78 })
         .bindPopup(function () { return pop(q); }).addTo(layer);
