@@ -6,6 +6,7 @@ import { OrbitControls } from '@react-three/drei';
 import { BackSide, DoubleSide, Object3D, Color, BufferGeometry, Float32BufferAttribute } from 'three';
 import { RAD, v, Earth, Graticule, Spinner, Fit, Guard } from './globe.jsx';
 import { VolcanoApp } from './volcano.jsx';
+import { TimeApp } from './timeglobe.jsx';
 import { placeName } from './place.js';
 import { ringPick, ringMax, RING_T } from './rings.js';
 
@@ -180,5 +181,11 @@ window.HLQ3D = {
     const root = createRoot(el), api = { setFilter() {}, focus() {} };
     root.render(<StrictMode><VolcanoApp o={o} api={api} /></StrictMode>);
     return { unmount() { root.unmount(); document.body.style.cursor = ''; }, setFilter: (f) => api.setFilter(f), focus: (it) => api.focus(it) };
+  },
+  // 세계 시간·시차 (timeglobe-btn.js 가 부름): { unmount, refresh() } — refresh 는 쪽 계산기 값이 바뀌었을 때
+  mountTime(el, o) {
+    const root = createRoot(el), api = { refresh() {} };
+    root.render(<StrictMode><TimeApp o={o} api={api} /></StrictMode>);
+    return { unmount() { root.unmount(); }, refresh: () => api.refresh() };
   },
 };

@@ -10,4 +10,6 @@ export {
   AmbientLight, DirectionalLight, BufferGeometry,
   // 화산 지구본 (volcano.jsx): <coneGeometry>, <meshLambertMaterial>
   ConeGeometry, MeshLambertMaterial,
+  // 세계 시간 지구본 (timeglobe.jsx): <shaderMaterial> 낮밤 그림
+  ShaderMaterial,
 } from 'three';

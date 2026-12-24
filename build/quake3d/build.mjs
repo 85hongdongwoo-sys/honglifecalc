@@ -1,5 +1,5 @@
 // 3D 지구본 묶음 만들기: node build.mjs  (npm ci 다음)
-// 결과: overlay/assets/quake3d/quake3d.js (지구본), quake3d-btn.js (단추·불러오기)
+// 결과: overlay/assets/quake3d/quake3d.js (지구본), quake3d-btn.js (지진 단추·불러오기), timeglobe-btn.<언어>.js (세계 시간 낮밤 단추·불러오기, 쪽 언어마다 한 파일)
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -18,7 +18,7 @@ const slimThree = { name: 'slim-three', setup(b) {
 } };
 const NOTICE = 'THIRD-PARTY-NOTICES.txt';
 const R = await build({ ...common, plugins: [slimThree], entryPoints: [join(here, 'src', 'main.jsx')], outfile: join(out, 'quake3d.js'), jsx: 'automatic', treeShaking: true, metafile: true,
-  banner: { js: '/*! honglifecalc 3D earthquake and volcano globe. Bundles React, react-dom, scheduler, @react-three/fiber, @react-three/drei, three and others (MIT). Licences: /assets/quake3d/' + NOTICE + ' */' } });
+  banner: { js: '/*! honglifecalc 3D earthquake, volcano and day/night globe. Bundles React, react-dom, scheduler, @react-three/fiber, @react-three/drei, three and others (MIT). Licences: /assets/quake3d/' + NOTICE + ' */' } });
 // 묶음에 실제로 들어간 꾸러미의 사용 허락 글(LICENSE)을 모아 알림 파일로 쓴다
 {
   const used = new Set();
@@ -39,5 +39,17 @@ const R = await build({ ...common, plugins: [slimThree], entryPoints: [join(here
 }
 const ver = createHash('sha256').update(readFileSync(join(out, 'quake3d.js'))).digest('hex').slice(0, 10);
 await build({ ...common, entryPoints: [join(here, 'src', 'loader.js')], outfile: join(out, 'quake3d-btn.js'), define: { ...common.define, __Q3D_VER__: JSON.stringify(ver) } });
-for (const f of ['quake3d.js', 'quake3d-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
+// 세계 시간 낮밤 단추: 쪽 언어 글자만 담아 언어마다 한 파일 (처음 쪽을 열 때 받는 양을 작게)
+const TG_LANGS = ['en', 'ko', 'ru', 'tw', 'ja', 'hi', 'zh', 'ar'];
+const { TG } = await import('./src/timeglobe-i18n.js');
+for (const lk of TG_LANGS) {
+  const tgLang = { name: 'tg-lang', setup(b) {
+    b.onResolve({ filter: /^tg-lang$/ }, () => ({ path: 'tg-lang', namespace: 'tg' }));
+    b.onLoad({ filter: /.*/, namespace: 'tg' }, () => ({ resolveDir: join(here, 'src'), loader: 'js',
+      contents: 'export const L = ' + JSON.stringify(TG[lk]) + ';' }));
+  } };
+  await build({ ...common, plugins: [tgLang], entryPoints: [join(here, 'src', 'timeglobe-btn.js')], outfile: join(out, 'timeglobe-btn.' + lk + '.js'),
+    define: { ...common.define, __Q3D_VER__: JSON.stringify(ver), __TG_LANG__: JSON.stringify(lk) } });
+}
+for (const f of ['quake3d.js', 'quake3d-btn.js', ...TG_LANGS.map((lk) => 'timeglobe-btn.' + lk + '.js')]) console.log(f, readFileSync(join(out, f)).length, 'bytes');
 console.log('version', ver);
