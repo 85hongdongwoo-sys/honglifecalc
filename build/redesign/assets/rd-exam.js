@@ -303,7 +303,7 @@
   function essay(D, R) {
     var E = (R.essay || [])[0] || { name_local: 'Redação', rubric_local: [], marks: 1000 };
     var KEY = 'rdx-essay:' + F + ':' + RI;
-    var lines = +((/(\d+)\s*linhas/.exec(E.word_limit || '') || [])[1] || 30);
+    var lines = +((/(\d+)\s*linhas/.exec(E.word_limit || '') || [])[1] || E.lines || 30); /* E.lines: 시험 파일 글쓰기 칸 줄 수 (필리핀 변호사 시험 20문항 → 120줄, ph 2026-12-24) */
     var minL = +((/até\s*(\d+)\s*linhas/.exec(E.word_limit || '') || [])[1] || 0);
     var title = C.e_title.replace('{exam}', D.exam).replace('{year}', D.year);
     d.title = title;

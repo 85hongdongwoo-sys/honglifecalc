@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261224b'  # 최종 검토 12: au·se·ch 묶음 (hl-rate.js 스웨덴·스위스 별점, app.js 스웨덴 최근 띠·스위스 닫기 단추) (2026-12-24)
+ASSET_V = '20261224c'  # 최종 검토 13: at·ae·ph 묶음 (rd.js 오스트리아 숫자·필리핀 바이버 단추, rd-exam.js 글쓰기 칸 줄 수) (2026-12-24)
 
 
 def esc(s):

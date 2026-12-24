@@ -6,7 +6,8 @@
   var CC = B.getAttribute('data-rd-cc') || '';
   var LANG = d.documentElement.lang || 'pt-BR';
   /* 아랍어 쪽(사우디 /ar/)은 기존 쪽처럼 서양 숫자(0-9) — 'ar' 그대로면 ٠١٢ 숫자가 나옴 (ar 2026-12-23) */
-  var NUML = /^ar/i.test(LANG) ? LANG + '-u-nu-latn' : LANG;
+  /* 오스트리아(de-AT): 브라우저 기본은 천 단위 띄어쓰기(3 500) — 기존 오스트리아 쪽처럼 마침표(3.500) (at 2026-12-24) */
+  var NUML = /^ar/i.test(LANG) ? LANG + '-u-nu-latn' : /^de-AT$/i.test(LANG) ? 'de-DE' : LANG;
   var RTL = d.documentElement.dir === 'rtl';
   function $(s, r) { return (r || d).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); }
@@ -93,6 +94,8 @@
     if (k === 'sms') { location.href = 'sms:?&body=' + enc(txt + ' ' + u); return; }
     if (k === 'email') { location.href = 'mailto:?subject=' + enc(t) + '&body=' + enc(txt + ' ' + u); return; }
     if (k === 'wechat') { wxQR(u, btn); return; }
+    /* 바이버(필리핀, ph 2026-12-24): 웹 공유 주소가 없어 앱 주소 viber://forward — 컴퓨터는 링크 복사 알림도 같이 (앱이 없어도 링크는 복사됨) */
+    if (k === 'viber') { var vb = btn && btn.closest('.rd-share'), vc = vb && vb.querySelector('[data-sh=copy]'); if (!matchMedia('(pointer:coarse)').matches && navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast((vc && vc.getAttribute('data-msg')) || '✓'); }).catch(function () {}); location.href = 'viber://forward?text=' + enc(txt + ' ' + u); return; }
     /* 베트남 (vn 2026-12-23): 잘로·메신저는 웹 공유 주소가 공식 계정 번호를 요구해서 — 휴대폰은 기기 공유 창(잘로·메신저 앱이 뜸)·메신저 앱 주소, 컴퓨터는 링크 복사 + 웹 잘로·웹 메신저 열기 */
     if (k === 'zalo' || k === 'messenger') {
       var cpb = btn && btn.closest('.rd-share'), cpm = cpb && cpb.querySelector('[data-sh=copy]'), mm = (cpm && cpm.getAttribute('data-msg')) || '✓';

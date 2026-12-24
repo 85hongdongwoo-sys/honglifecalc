@@ -3,10 +3,10 @@
  "lang": "de-AT",
  "exam": "Standardisierte Reife- und Diplomprüfung (Zentralmatura) – Englisch (lebende Fremdsprache)",
  "slug": "zentralmatura-englisch",
- "group": "vestibular",
+ "group": "matura",
  "group_local": "Matura",
  "org": "Bundesministerium für Bildung (BMB) / IQS",
- "official_url": null,
+ "official_url": "https://www.matura.gv.at/",
  "applicants": null,
  "license": {
   "level": "△",
@@ -45,6 +45,7 @@
    ]
   }
  ],
- "todo_local": "matura.gv.at의 Beurteilungsraster/Korrekturmodell을 열지 못함(검색에 안 잡힘·허용목록). rundschreiben.bmbwf.gv.at 2024_06_beilage_a.pdf는 열었으나 바이너리로 읽기 실패. 채점 기준 항목·시간·단어 수 모두 미확인 — 공식 주소 확보 후 채워야 함.",
- "checked": "2026-12-23"
+ "todo_local": "matura.gv.at의 Beurteilungsraster/Korrekturmodell을 열지 못함(검색에 안 잡힘·허용목록). rundschreiben.bmbwf.gv.at 2024_06_beilage_a.pdf는 열었으나 바이너리로 읽기 실패. 채점 기준 항목·시간·단어 수 모두 미확인 — 공식 주소 확보 후 채워야 함. | 2026-12-24 재확인: matura.gv.at 는 이 작업 환경에서 열리지 않음(프록시 403, WebFetch robots.txt 읽기 실패). 공식 Korrekturheft 와 회차별 대조가 불가해 공개하지 않음(key_checked 없음). 민간 사본(mathago.at 등)은 공식 대조 자료로 쓰지 않음. 사용자가 www.matura.gv.at 접속을 허용하면 Haupttermin·Herbsttermin·Wintertermin 회차별 Korrekturheft 로 정답을 넣고 이용 조건(재게시 가능 여부) 확인 후 ready.json 에 올릴 것. 시험 날짜: 2027 Wintertermin·Haupttermin 은 BGBl. II Nr. 19/2025(RIS) 에서 확인해 at.json upcoming 에 넣음.",
+ "checked": "2026-12-24",
+ "abbr": "SRDP"
 }

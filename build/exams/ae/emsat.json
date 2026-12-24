@@ -1,11 +1,11 @@
 {
  "cc": "ae",
- "lang": "ar-AE",
- "exam": "EmSAT – اختبار الإمارات القياسي",
+ "lang": "en-AE",
+ "exam": "EmSAT (Emirates Standardised Test)",
  "slug": "emsat",
  "group": "vestibular",
- "group_local": "اختبارات القبول الجامعي",
- "org": "وزارة التربية والتعليم",
+ "group_local": "University admission",
+ "org": "Ministry of Education",
  "official_url": "https://emsat.moe.gov.ae/emsat/EmSAT_About.aspx",
  "applicants": null,
  "license": {
@@ -22,6 +22,8 @@
  },
  "scale_table_src": null,
  "rounds": [],
- "todo_local": "EmSAT 공식 소개 페이지는 '전국 표준 CBT, 대학 입학용'이라고만 함(과목·점수 척도·샘플 링크 없음). 기출·정답 비공개 → key=null, 라운드 없음. moe.gov.ae는 robots 확인 실패. 최근 대학 입학 요건 변경(EmSAT 폐지 여부) 공식 확인 못 함 — 검토 필요. 학생 가이드 PDF(emsat.moe.gov.ae/emsat/doc/...) 미열람.",
- "checked": "2026-12-23"
+ "todo_local": "2026-12-24 다시 조사: ① /ae/ 사이트 쪽은 모두 영어(en-AE)라 시험 이름·기관을 영어로 바꿈(원래 아랍어 이름 'EmSAT – اختبار الإمارات القياسي', 'وزارة التربية والتعليم'). ② EmSAT 은 2024-11-03 정부 미디어청 발표로 12학년 대학 입학용 시험이 즉시 폐지됨(교육부·고등교육부 공동, 신문 보도로 확인 — 공식 발표 원문 주소는 확인 못 함). ③ 기출 문항·정답 비공개. 공식 견본 'EmSAT Physics Sample Questions'(교육부 2017-2018 학년도, emsat.moe.gov.ae/emsat/doc/EmSAT%20Physics%20%20College%20Entry%20Exam%20Sample%20Items%20English.pdf)는 문항 아래 'Answer:' 로 정답이 적혀 있으나, 문항 글·보기가 그림이라 보기 글자 수를 확인할 수 없고, 6번이 두 번 찍혀 있어(6쪽 D, 7쪽 C) 번호가 공식 문서와 1:1 로 맞는지 판단 불가, 숫자 답 4개(22.5·0.61·32.4·2.34)는 허용 오차 정보 없음. emsat.moe.gov.ae 는 이 환경에서 직접 내려받기 차단(403) — 웹 읽기 요약으로만 봄 → 정답 대조(key_checked) 불가, 공개하지 않음. ④ 영어 학생 안내서(2021.02.15 EmSAT English Booklet)는 등록·방역 안내뿐, 견본 문항 없음. 'Achieve' 과목별 Public Test Specifications PDF 는 출제 범위 문서(정답 없음). 다음 할 일: 사람이 공식 견본 PDF 를 직접 열어 문항 번호·보기 수·정답을 대조한 뒤 rounds 에 넣고 key_checked, ready.json 에 link 로 올리고 check_solve.py ae.",
+ "checked": "2026-12-24",
+ "abbr": "EmSAT",
+ "full_local": "Emirates Standardised Test, including EmSAT Achieve"
 }

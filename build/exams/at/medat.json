@@ -3,7 +3,7 @@
  "lang": "de-AT",
  "exam": "MedAT (Aufnahmetest Medizin)",
  "slug": "medat",
- "group": "vestibular",
+ "group": "medizin",
  "group_local": "Aufnahmetest Medizin",
  "org": "Medizinische Universitäten Wien, Innsbruck, Graz und Medizinische Fakultät der JKU Linz",
  "official_url": "https://www.jku.at/news-events/presse/detail/news/medat-aufnahmeverfahren-zum-medizinstudium-16880-anmeldungen/",
@@ -39,6 +39,7 @@
    "key_checked": null
   }
  ],
- "todo_local": "테스트 부분별 가중치(%)·시간은 오늘 확인 못 함(medizinstudieren.at 미열람). 2025년 응시자 13,248명 기사도 있으나 미열람. 위치 계산기용 공식 분포표 없음.",
- "checked": "2026-12-23"
+ "todo_local": "테스트 부분별 가중치(%)·시간은 오늘 확인 못 함(medizinstudieren.at 미열람). 2025년 응시자 13,248명 기사도 있으나 미열람. 위치 계산기용 공식 분포표 없음. | 2026-12-24: 시험 문항·정답 미공개 → 계속 준비 중. 2027 시험 날짜는 공식 출처를 못 찾아 넣지 않음.",
+ "checked": "2026-12-24",
+ "abbr": "MedAT"
 }
