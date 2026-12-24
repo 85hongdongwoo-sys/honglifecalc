@@ -28,7 +28,9 @@
     /* 영역마다 시험지가 따로인 시험(일본 医師 A問題~F問題): 영역 이름과 같은(없으면 그 이름으로 시작하는) 파일 (jp 2026-12-23) */
     var s = SI != null && R.sections && R.sections[+SI] ? String(R.sections[+SI].name_local || '') : '';
     if (s && ps.length > 1) f = ps.filter(function (x) { return (x.label || '') === s; })[0] || ps.filter(function (x) { return (x.label || '').indexOf(s) === 0; })[0] || f;
-    return f ? { url: f.local || f.url, local: !!f.local } : null;
+    /* more = 같은 영역의 별책(医師 'A問題 別冊', 看護師 '午前 問題 別冊') — 우리 서버에 있으면 시험지 뒤에 이어서 그림 (2026-12-25) */
+    var more = f && f.local && f.label ? ps.filter(function (x) { return x !== f && x.local && (x.label || '').indexOf(f.label + ' ') === 0; }).map(function (x) { return x.local; }) : [];
+    return f ? { url: f.local || f.url, local: !!f.local, off: f.url, src: f.local ? R.pdf_src : null, more: more } : null; /* src = 우리 서버 PDF 의 출처·이용 조건 줄 (pdf_allow.json, 2026-12-25) */
   }
 
   /* ================================================================ OMR */
@@ -73,7 +75,7 @@
       '<button id="ik-undo" title="undo">' + esc(T.undo) + '</button><button id="ik-redo" title="redo">' + esc(T.redo) + '</button><button id="ik-clear">' + esc(T.clear) + '</button>' +
       '<i class="sep"></i><button id="pz-m">−</button><span id="pz-v">100%</span><button id="pz-p">+</button>' +
       (pf ? '<a class="ob2 nt" href="' + esc(pf.url) + '" target="_blank" rel="noopener">' + esc(C.r_newtab) + '</a>' : '') + '</div>' +
-      '<div class="pgv" id="rx-pgv"></div></div>' +
+      '<div class="pgv" id="rx-pgv"></div>' + (pf && pf.src ? '<p class="pdfsrc"><a href="' + esc(pf.off || pf.src.u) + '" target="_blank" rel="noopener">' + esc(pf.src.t) + '</a>' + (pf.src.lu ? ' · <a href="' + esc(pf.src.lu) + '" target="_blank" rel="noopener">' + esc(pf.src.lic) + '</a>' : '') + '</p>' : '') + '</div>' +
       '<div class="omr2"><h2>' + esc(C.r_card) + '</h2><p class="hint">' + esc(C.r_card_hint) + '</p><div class="donebar" id="rx-done"><b>' + esc(C.r_done) + '</b><small>' + esc(C.r_done_s) + '</small><div class="acts"><button class="ob2 pri" id="rx-go">' + esc(C.r_done_go) + '</button><button class="ob2" id="rx-no">' + esc(C.r_done_no) + '</button></div></div>' +
       '<div class="ob3" id="rx-grid"></div><div class="ores" id="rx-res"></div></div></div>' +
       '<div class="obot"><div><h3>' + esc(C.vote_h) + '</h3><div class="vs" id="rx-vote">' + C.votes.map(function (v, i) { return '<button class="vv" data-v="' + i + '"><b>' + esc(v) + '</b></button>'; }).join('') + '</div><p class="sm">' + esc(C.vote_note) + '</p></div>' +
@@ -278,7 +280,7 @@
       var s = d.createElement('script'); s.src = '/assets/rd/pdfjs/pdf.min.js';
       s.onload = function () {
         var lib = w.pdfjsLib; lib.GlobalWorkerOptions.workerSrc = '/assets/rd/pdfjs/pdf.worker.min.js';
-        lib.getDocument(pf.url).promise.then(function (doc) {
+        function one(u) { return lib.getDocument(u).promise.then(function (doc) {
           var chain = Promise.resolve();
           for (var n = 1; n <= doc.numPages; n++) (function (n) {
             chain = chain.then(function () { return doc.getPage(n).then(function (page) {
@@ -287,7 +289,9 @@
               return page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise.then(function () { addPage(box, vp.width, vp.height); });
             }); });
           })(n);
-        }).catch(function () { pgv.innerHTML = '<p class="sm" style="padding:16px"><a href="' + esc(pf.url) + '" target="_blank" rel="noopener">' + esc(C.r_newtab) + '</a></p>'; });
+          return chain;
+        }); }
+        [pf.url].concat(pf.more || []).reduce(function (p, u) { return p.then(function () { return one(u); }); }, Promise.resolve()).catch(function () { pgv.innerHTML = '<p class="sm" style="padding:16px"><a href="' + esc(pf.url) + '" target="_blank" rel="noopener">' + esc(C.r_newtab) + '</a></p>'; });
       };
       d.head.appendChild(s);
     } else {

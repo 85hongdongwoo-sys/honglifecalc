@@ -108,3 +108,4 @@ html[dir=rtl] .sheet{padding:4px 36px 0 10px}html[dir=rtl] .sheet.plain{padding-
 html[dir=rtl] .clock,html[dir=rtl] .rtot,html[dir=rtl] .tiles b{unicode-bidi:isolate}html[dir=rtl] .cnt{direction:ltr;unicode-bidi:isolate}
 html[dir=rtl] .q2 .qnum{direction:ltr;text-align:right}
 html[dir=rtl] .ifbox .inkc{left:auto;right:0}
+.pdfw .pdfsrc{margin:0;padding:6px 10px;font-size:12px;line-height:1.45;color:#4a4a85;background:#f5f3ff;border-top:1px solid #e0e7ff;overflow-wrap:anywhere}.pdfw .pdfsrc a{color:#4338ca;text-decoration:none}.pdfw .pdfsrc a:hover{text-decoration:underline} /* 우리 서버 PDF 출처 줄 (2026-12-25) */

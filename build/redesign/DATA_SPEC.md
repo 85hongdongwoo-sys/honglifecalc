@@ -76,6 +76,7 @@
 - **배포 전 정답 끝까지 대조 필수**: 나라마다 검토할 때(시험 정답을 넣거나 고친 뒤, 생성기·풀기 창을 고친 뒤) 그 나라를 빌드한 사이트 폴더에서 `python3 build/exams/check_solve.py <사이트 폴더> <나라>` 를 돌려 끝 코드 0(모두 일치)이 나와야 배포한다. 원본 정답 = 공개 자료 = 회차 페이지 정답표 = 풀기 창 채점(만점·전부 오답·섞기·외국어 바꾸기·시간 끝) = 글쓰기 합계를 확인한다. 설명: `build/exams/CHECK_SOLVE.md`.
 - 회차 `options`(보기 글자), 문항별 `options_per_item`(`{"25":"ABCDE"}`, 시험 `format` 에도 둘 수 있음)을 읽어 풀기 창 보기 단추를 만든다. 정답 `"num:값"` = 숫자 입력 칸(쉼표 소수점·앞뒤 0 정리 후 같으면 정답), 정답표에는 값만 표시.
 - 시험지 PDF 가 `overlay/provas-pdf/<cc>/<slug>/<원래 파일 이름>` 에 있으면(라이선스가 재게시 허락할 때만) 풀기 창이 우리 서버 PDF 를 쪽마다 그려 필기 도구를 쪽마다 저장한다. 없으면 공식 주소를 창 안에 띄우고 새 탭·옆에 띄우기 단추를 준다. 내려받기: `build/exams/fetch_pdfs.py`.
+  - (2026-12-25) 재게시는 `build/exams/pdf_allow.json` 허용 목록에 있는 시험만(근거·제외 조건·출처 문구 — `build/exams/REPORT_pdf_hosting.md`). 파일은 자동 작업 `pdf-data.yml` 이 `data-pdf` 브랜치에 두고 `pages.yml` 이 `_site/provas-pdf` 로 푼다(`pdf_budget.py --gate/--trim`, 1 GB 한도 넘으면 순위 낮은 것부터 빼고 공식 주소로). 우리 서버 PDF 를 쓰는 회차 자료엔 `pdf_src` 가 붙어 풀기 창 아래 출처·이용 조건 줄이 보이고, 같은 영역의 별책은 문제지 뒤에 이어서 그린다.
 - 카드 그림: `build/redesign/card_images.json` — 계산기는 주소, 시험은 `exam:<cc>/<slug>` 또는 `exam:<cc>/<slug>-<부 이름>`(예 `exam:br/enem-1-dia`).
 
 ## 8. 새 나라 체크리스트

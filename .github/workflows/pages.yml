@@ -25,6 +25,11 @@ jobs:
           if ls ogpkg/og.tar.gz.part* >/dev/null 2>&1; then cat ogpkg/og.tar.gz.part* | tar -xzf - -C _site; fi
           echo "files: $(find _site -type f | wc -l)"
           if [ -d overlay ]; then cp -r overlay/. _site/; echo "overlay: $(find overlay -type f | wc -l)"; fi
+      - name: 시험지 PDF (data-pdf 브랜치 → _site/provas-pdf, 허용 목록 build/exams/pdf_allow.json 만 남김)
+        continue-on-error: true
+        run: |
+          if git fetch -q --depth 1 origin data-pdf; then git archive FETCH_HEAD provas-pdf | tar -x -C _site && echo "pdf: $(find _site/provas-pdf -type f | wc -l) files, $(du -sh _site/provas-pdf | cut -f1)"; else echo "no data-pdf branch"; fi
+          python3 build/exams/pdf_budget.py _site --gate
       - name: 미국 시니어공제 부부 소득한도 문구 수정 ($350,000 → $250,000, 1페이지)
         run: python3 build/patch_us_senior_couple.py _site
       - name: 중고거래 계산기 산 가격 0일 때 한 달 사용 비용 마이너스 고치기 (1페이지)
@@ -260,6 +265,9 @@ jobs:
         run: python3 build/patch_ads_noindex.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)
         run: python3 build/patch_sitemap_clean.py _site
+      - name: 사이트 크기 1 GB 한도 지키기 (넘으면 우선순위 낮은 시험지 PDF 부터 빼고 풀기 창은 공식 주소로)
+        continue-on-error: true
+        run: python3 build/exams/pdf_budget.py _site --trim
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -217,13 +217,28 @@ def fmt_date(d, D=None):
         return ''
 
 
+_PDF_ALLOW = None
+
+
+def pdf_allow(cc, slug):
+    """build/exams/pdf_allow.json 'allow' 항목 (재게시 허용 근거·출처 문구) — 없으면 None (2026-12-25)"""
+    global _PDF_ALLOW
+    if _PDF_ALLOW is None:
+        A = read_json(os.path.join(BUILD, 'exams', 'pdf_allow.json')) or {}
+        _PDF_ALLOW = {(x['cc'], x['slug']): x for x in A.get('allow', [])}
+    return _PDF_ALLOW.get((cc, slug))
+
+
 def rehost_file(root, cc, slug, url):
-    if not url:
+    # 허용 목록(pdf_allow.json)에 있는 시험만, 파일 이름은 fetch_pdfs.local_name 과 같게(%20 풀고 ? 뒤 버림), 주소는 다시 %-부호화 (2026-12-25)
+    if not url or not pdf_allow(cc, slug):
         return None
-    name = url.rstrip('/').split('/')[-1]
-    rel = '/provas-pdf/%s/%s/%s' % (cc, slug, name)
-    if os.path.exists(os.path.join(root, rel.lstrip('/'))):
-        return rel
+    import urllib.parse
+    name = urllib.parse.unquote(urllib.parse.urlsplit(url).path.rstrip('/').rsplit('/', 1)[-1])
+    if not name:
+        return None
+    if os.path.exists(os.path.join(root, 'provas-pdf', cc, slug, name)):
+        return '/provas-pdf/%s/%s/%s' % (cc, slug, urllib.parse.quote(name))
     return None
 
 
@@ -429,6 +444,10 @@ def page_data(root, D, e, pg):
         out['rounds'].append({'label': cad or r.get('label_local', ''), 'date': r.get('date'), 'min': r.get('duration_min'),
                               'sections': r.get('sections') or [{'name_local': '', 'from': qrange(r)[0], 'to': qrange(r)[1]}],
                               'key': norm_key(r), 'variants': variants(r), 'files': files, 'essay': r.get('essay_parts') or []})
+        _pa = pdf_allow(D['cc'], e['slug']) if any(x['local'] for x in files) else None
+        if _pa:  # 우리 서버 PDF 를 쓸 때 풀기 창 아래 출처·이용 조건 줄 (그 나라 말 문구는 pdf_allow.json attrib, 2026-12-25)
+            out['rounds'][-1]['pdf_src'] = {'t': _pa['attrib'].replace('{label}', r.get('label_local') or cad or '').replace('{year}', str(r.get('year') or '')).replace('{org}', e.get('org', '')),
+                                            'u': next((x['url'] for x in files if x['local']), ''), 'lic': _pa.get('lic_name', ''), 'lu': _pa.get('lic_url', '')}
         # 보기 수가 시험 기본값과 다를 때: 회차 options, 문항별 options_per_item(시험 format 의 것 위에 회차 것) (2026-12-23)
         io = dict((e.get('format') or {}).get('options_per_item') or {}, **(r.get('options_per_item') or {}))
         if r.get('options'):
