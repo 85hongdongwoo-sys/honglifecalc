@@ -6,7 +6,7 @@
  "group": "vestibular",
  "group_local": "Antagning till högskolan",
  "org": "Universitets- och högskolerådet (UHR) · Umeå universitet (provkonstruktion)",
- "official_url": "https://www.studera.nu/eng/eng/higher-education-in-sweden/SweSAT/",
+ "official_url": "https://www.studera.nu/hogskoleprov/fpn/",
  "applicants": {
   "n": 56723,
   "year": 2025,
@@ -136,7 +136,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": null,
-   "key_checked": null
+   "key_checked": null,
+   "note_local": "Utprövningspass: provpass 2. Facit: studera.nu > Provfrågor och facit hösten 2024 (hogskoleprovet-facit-24b.pdf) — kunde inte öppnas härifrån, inte kontrollerat."
   },
   {
    "year": 2024,
@@ -165,7 +166,8 @@
    "key_variants": null,
    "annulled": [],
    "key_src": null,
-   "key_checked": null
+   "key_checked": null,
+   "note_local": "Utprövningspass: provpass 3. Facit: studera.nu > Provfrågor och facit våren 2024 (hogskoleprovet-facit-24a.pdf) — kunde inte öppnas härifrån, inte kontrollerat."
   },
   {
    "year": 2023,
@@ -339,7 +341,7 @@
    "year": 2020,
    "label_local": "Höstprovet 2020",
    "date": "2020-10-25",
-   "duration_min": null,
+   "duration_min": 220,
    "sections": [
     {
      "name_local": "Provpass 2 · Verbal del",
@@ -539,7 +541,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.studera.nu/globalassets/hogskoleprovet/hp-2020-10-25/facit-hp-2020-10-25.pdf",
-   "key_checked": "2026-12-23"
+   "key_checked": "2026-12-24"
   },
   {
    "year": 2019,
@@ -604,6 +606,6 @@
    "key_checked": null
   }
  ],
- "todo_local": "facit PDF은 2020-10-25 것만 검색으로 찾음(웹페치는 검색 결과 주소만 열 수 있어 studera.nu 'tidigare prov' 목록 페이지를 못 엶). 나머지 회차(2018~2026) facit·누락된 provpass·normering 주소는 studera.nu > Högskoleprovet > Öva på tidigare prov 페이지에서 직접 수집 필요. 2017년 2회, 2018 봄, 2026 가을 회차 날짜도 미확인. 2025 가을 verbal 환산표(정답수→점수)는 오늘 열어 확인함: 0–20→0.0 … 76–80→2.0, 응시 56,723명, 평균 0.84. 회차마다 utprövningspass 번호가 달라 sections를 facit 기준으로 맞춰야 함. 2020-10-25는 provpass 1이 utprövning.",
- "checked": "2026-12-23"
+ "todo_local": "2026-12-24 스웨덴 작업: [facit-hp-2020-10-25.pdf: provpass 2 (verbal), 3 (kvantitativ), 4 (verbal), 5 (kvantitativ) à 40 uppgifter = 160 svar, kontrollerat mot facit 2026-12-24. Provpass 1 = utprövningspass, ingår ej. 55 min per provpass (4 × 55 = 220).] 2020-10-25 facit 를 다시 열어 160문항 대조(일치). 그 밖 회차 facit 파일은 공식 목록 쪽(studera.nu/hogskoleprov/fpn/ — 2017~2026 회차별 'Provfrågor och facit' 쪽)에서 이름은 확인했으나(예: 2024 가을 hogskoleprovet-facit-24b.pdf, 2024 봄 -24a.pdf) 이 환경에서 파일을 열 수 없어(허용 목록 밖) 대조하지 못함 → '준비 중' 유지. UHR 은 ELF(영어 지문)를 시험 뒤 1주만 보여 줄 권리가 있다고 밝힘 → 공개 PDF 는 'utan ELF'. 재게시 허락 문구 없음 → link(공식 주소 연결)만. facit PDF은 2020-10-25 것만 검색으로 찾음(웹페치는 검색 결과 주소만 열 수 있어 studera.nu 'tidigare prov' 목록 페이지를 못 엶). 나머지 회차(2018~2026) facit·누락된 provpass·normering 주소는 studera.nu > Högskoleprovet > Öva på tidigare prov 페이지에서 직접 수집 필요. 2017년 2회, 2018 봄, 2026 가을 회차 날짜도 미확인. 2025 가을 verbal 환산표(정답수→점수)는 오늘 열어 확인함: 0–20→0.0 … 76–80→2.0, 응시 56,723명, 평균 0.84. 회차마다 utprövningspass 번호가 달라 sections를 facit 기준으로 맞춰야 함. 2020-10-25는 provpass 1이 utprövning.",
+ "checked": "2026-12-24"
 }

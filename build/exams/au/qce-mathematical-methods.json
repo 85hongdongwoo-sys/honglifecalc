@@ -56,7 +56,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p1_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -108,7 +108,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_25_ea_p2_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 2: short response",
@@ -165,7 +165,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -216,7 +216,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_24_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 2: short response",
@@ -277,7 +277,8 @@
    "annulled": [],
    "key_src": null,
    "key_checked": null,
-   "essay_parts": [
+   "paper_total_marks": 55,
+   "essay_parts_hold_local": [
     {
      "name_local": "Paper 2: short response",
      "questions": null,
@@ -292,7 +293,7 @@
      ]
     }
    ],
-   "paper_total_marks": 55
+   "essay_parts": []
   },
   {
    "year": 2022,
@@ -328,7 +329,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -380,7 +381,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_22_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 2: short response",
@@ -432,7 +433,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -484,7 +485,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_21_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 2: short response",
@@ -536,7 +537,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -587,7 +588,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_methods_20_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 2: short response",
@@ -605,6 +606,6 @@
    ]
   }
  ],
- "todo_local": "2022 P1 Q3은 marking guide에 'option C로 수정됨' 표기(C 반영). 2023 P1 marking guide 주소 못 찾음, 2023 P2 PDF에서 MC 표 추출 안 됨 → key null. 문제지(question book) PDF 주소는 2024 P1만 확보(검색 결과, 미개봉), 나머지 회차 todo. 시험 날짜·응시자 수 미확인.",
+ "todo_local": "2022 P1 Q3은 marking guide에 'option C로 수정됨' 표기(C 반영). 2023 P1 marking guide 주소 못 찾음, 2023 P2 PDF에서 MC 표 추출 안 됨 → key null. 문제지(question book) PDF 주소는 2024 P1만 확보(검색 결과, 미개봉), 나머지 회차 todo. 시험 날짜·응시자 수 미확인. | 2026-12-24 호주 담당: 공식 QCAA marking guide(검색 결과 주소)를 웹 가져오기로 다시 읽어(번호순 + 보기 글자별 묶음) 저장된 정답과 10회차 모두 일치. 2023 guide는 앞장만 읽혀 정답 없음(그대로 보류). | 2026-12-24: 객관식 정답을 공식 자료로 확인하지 못한 회차(1개)는 글쓰기만 공개되지 않도록 essay_parts 를 essay_parts_hold_local 로 옮겨 둠 — 정답 대조 후 되돌릴 것.",
  "checked": "2026-12-23"
 }

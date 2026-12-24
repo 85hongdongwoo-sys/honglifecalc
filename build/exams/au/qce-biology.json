@@ -168,7 +168,7 @@
    "annulled": [],
    "key_src": null,
    "key_checked": null,
-   "essay_parts": [
+   "essay_parts_hold_local": [
     {
      "name_local": "Paper 1: short response",
      "questions": null,
@@ -182,7 +182,8 @@
       "0 = no descriptor met · N = no response"
      ]
     }
-   ]
+   ],
+   "essay_parts": []
   },
   {
    "year": 2022,
@@ -368,6 +369,6 @@
    ]
   }
  ],
- "todo_local": "2023은 예산상 미조회 → key null. 총점: 2022 87점, 2021 92점, 2020 90점(guide 표기). 문제지 주소 todo.",
+ "todo_local": "2023은 예산상 미조회 → key null. 총점: 2022 87점, 2021 92점, 2020 90점(guide 표기). 문제지 주소 todo. | 2026-12-24: 객관식 정답을 공식 자료로 확인하지 못한 회차(1개)는 글쓰기만 공개되지 않도록 essay_parts 를 essay_parts_hold_local 로 옮겨 둠 — 정답 대조 후 되돌릴 것.",
  "checked": "2026-12-23"
 }

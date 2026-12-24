@@ -1,0 +1,1491 @@
+{
+ "_note": "Schweiz (/ch/, html lang de-CH). Erzeugt von data/_make_ch.py — im Skript ändern, nicht in dieser Datei",
+ "cc": "ch",
+ "lang": "de-CH",
+ "country": "Schweiz",
+ "flag": "🇨🇭",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "de-CH",
+ "cat_dir": "kategorie",
+ "exam_dir": "pruefungen",
+ "notices_slug": "hinweise.html",
+ "faq_slug": "fragen.html",
+ "date_sep": ".",
+ "date_fmt": "{dd}.{mm}.{y}",
+ "notices_date_local": true,
+ "thousands_sep": "’",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Ergebnis zur Information. Ersetzt keine Untersuchung oder Beratung durch eine Ärztin, einen Arzt oder andere Fachpersonen.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "stock"
+ ],
+ "legal_note": "Geschätzte Werte ohne Gewähr – keine Steuer-, Rechts- oder Anlageberatung. Prüfen Sie im Zweifel bei der Steuerverwaltung Ihres Kantons, Ihrer AHV-Ausgleichskasse, Ihrer Pensionskasse oder Ihrer Bank nach.",
+ "rules": [
+  [
+   "/ch/benefits/",
+   "benefits"
+  ],
+  [
+   "/ch/pruefungen/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/ch/brutto-netto-rechner.html": "gw",
+  "/ch/stundenlohn-ferienentschaedigung-rechner.html": "gw",
+  "/ch/ueberstunden-rechner.html": "gw",
+  "/ch/mwst-rechner.html": "tax",
+  "/ch/arbeitslosengeld-rechner.html": "benefits",
+  "/ch/mutterschaftsentschaedigung-rechner.html": "benefits",
+  "/ch/mieten-oder-kaufen-rechner.html": "estate",
+  "/ch/saeule-3a-rechner.html": "save",
+  "/ch/altersvorsorge-rechner.html": "save",
+  "/ch/sparziel-rechner.html": "save",
+  "/ch/notgroschen-rechner.html": "save",
+  "/ch/haushaltsbudget-rechner.html": "money",
+  "/ch/schuldenabbau-rechner.html": "money",
+  "/ch/vermoegen-berechnen.html": "money",
+  "/ch/auto-import-rechner.html": "car",
+  "/ch/waehrungsrechner.html": "tools",
+  "/ch/rabatt-rechner.html": "tools",
+  "/ch/tage-rechner.html": "tools",
+  "/ch/feiertage-2027.html": "tools",
+  "/ch/rendite-rechner-cagr.html": "stock",
+  "/ch/benefits/": "benefits"
+ },
+ "label_names": {
+  "/ch/brutto-netto-rechner.html": "Brutto-Netto-Lohn 2026",
+  "/ch/stundenlohn-ferienentschaedigung-rechner.html": "Stundenlohn mit Ferienzuschlag",
+  "/ch/ueberstunden-rechner.html": "Überstunden: 25 % Zuschlag",
+  "/ch/mwst-rechner.html": "MWST hinzu- und herausrechnen",
+  "/ch/arbeitslosengeld-rechner.html": "ALV-Taggeld 2026",
+  "/ch/mutterschaftsentschaedigung-rechner.html": "Mutterschaftsentschädigung (EO)",
+  "/ch/benefits/": "Sozialleistungen im Überblick",
+  "/ch/mieten-oder-kaufen-rechner.html": "Mieten oder kaufen?",
+  "/ch/saeule-3a-rechner.html": "Säule 3a: Steuerersparnis 2026",
+  "/ch/altersvorsorge-rechner.html": "Rentenlücke und Vorsorge",
+  "/ch/sparziel-rechner.html": "Sparziel: monatliche Sparrate",
+  "/ch/notgroschen-rechner.html": "Notgroschen: wie viel Reserve?",
+  "/ch/haushaltsbudget-rechner.html": "Budget 50/30/20",
+  "/ch/schuldenabbau-rechner.html": "Wann bin ich schuldenfrei?",
+  "/ch/vermoegen-berechnen.html": "Nettovermögen",
+  "/ch/auto-import-rechner.html": "Auto importieren: Abgaben",
+  "/ch/waehrungsrechner.html": "Franken umrechnen",
+  "/ch/rabatt-rechner.html": "Preis nach Rabatt",
+  "/ch/tage-rechner.html": "Tage zwischen zwei Daten",
+  "/ch/feiertage-2027.html": "Feiertage 2027 und Brückentage",
+  "/ch/rendite-rechner-cagr.html": "Jährliche Rendite (CAGR)"
+ },
+ "src_sub": {
+  "/ch/sparziel-rechner.html": [
+   [
+    "Zinsen über dem Sparerpauschbetrag (1.000 €) sind steuerpflichtig.",
+    "Zinsen sind in der Schweiz als Einkommen steuerbar; auf Bankzinsen kann die Verrechnungssteuer abgezogen werden, die Sie mit der Steuererklärung zurückfordern."
+   ]
+  ],
+  "/ch/notgroschen-rechner.html": [
+   [
+    "Der Notgroschen gehört aufs Tagesgeldkonto.",
+    "Der Notgroschen gehört auf ein Sparkonto, über das Sie jederzeit verfügen können."
+   ]
+  ],
+  "/ch/vermoegen-berechnen.html": [
+   [
+    "Konten und Tagesgeld (CHF)",
+    "Konten und Sparkonten (CHF)"
+   ],
+   [
+    "Restschuld Baufinanzierung (CHF)",
+    "Restschuld Hypothek (CHF)"
+   ],
+   [
+    "Dispo und Kreditkarten (CHF)",
+    "Kontoüberzug und Kreditkarten (CHF)"
+   ]
+  ],
+  "/ch/schuldenabbau-rechner.html": [
+   [
+    "Rückzahlung von Dispo, Kreditkarte oder Ratenkredit",
+    "Rückzahlung von Kontoüberzug, Kreditkarte oder Konsumkredit"
+   ],
+   [
+    "Dispozinsen liegen oft über 10 %. Eine Umschuldung in einen günstigeren Ratenkredit",
+    "Zinsen für Kontoüberzug und Kreditkarten liegen oft über 10 %. Eine Umschuldung in einen günstigeren Konsumkredit"
+   ]
+  ],
+  "/ch/mieten-oder-kaufen-rechner.html": [
+   [
+    "Kaufpreis, Eigenkapital, Bauzins, vergleichbare Kaltmiete und Anlagedauer eingeben.",
+    "Kaufpreis, Eigenkapital, Hypothekarzins, vergleichbare Nettomiete und Anlagedauer eingeben."
+   ],
+   [
+    "Bauzins (%)",
+    "Hypothekarzins (%)"
+   ],
+   [
+    "Instandhaltung, Grundsteuer, Versicherung (% p. a.)",
+    "Unterhalt, Liegenschaftssteuer, Versicherung (% p. a.)"
+   ],
+   [
+    "Kaufnebenkosten (Grunderwerbsteuer, Notar, Makler)",
+    "Kaufnebenkosten (Handänderungssteuer, Notariat, Grundbuch)"
+   ]
+  ],
+  "/ch/haushaltsbudget-rechner.html": [
+   [
+    "direkt nach dem Gehaltseingang",
+    "direkt nach dem Lohneingang"
+   ]
+  ],
+  "/ch/feiertage-2027.html": [
+   [
+    "Urlaubsplaner",
+    "Ferienplaner"
+   ],
+   [
+    "Urlaubstag",
+    "Ferientag"
+   ],
+   [
+    "maßgeblich",
+    "massgeblich"
+   ]
+  ],
+  "/ch/rendite-rechner-cagr.html": [
+   [
+    "gleichmäßige",
+    "gleichmässige"
+   ]
+  ],
+  "/ch/brutto-netto-rechner.html": [
+   [
+    "<td data-l=\"Abzug\">AHV (Alters- und Hinterlassenenversicherung)</td>",
+    "<td data-l=\"Abzug\">AHV (Alters- und Hinterlassenen&shy;versicherung)</td>"
+   ]
+  ],
+  "/ch/mutterschaftsentschaedigung-rechner.html": [
+   [
+    "<td data-l=\"Leistung\">Mutterschaftsentschädigung</td>",
+    "<td data-l=\"Leistung\">Mutterschafts&shy;entschädigung</td>"
+   ]
+  ],
+  "/ch/": [
+   [
+    "Arbeit &amp; Gehalt",
+    "Arbeit &amp; Lohn"
+   ]
+  ]
+ },
+ "folds_default": [
+  [
+   "Sozialversicherungen",
+   [
+    [
+     "AHV/IV – Informationsstelle",
+     "https://www.ahv-iv.ch/"
+    ]
+   ]
+  ],
+  [
+   "Steuern",
+   [
+    [
+     "Eidgenössische Steuerverwaltung (ESTV)",
+     "https://www.estv.admin.ch/"
+    ]
+   ]
+  ],
+  [
+   "Behörden",
+   [
+    [
+     "ch.ch – Behördeninformationen",
+     "https://www.ch.ch/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbeit-und-lohn",
+   "name": "Arbeit & Lohn",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Brutto-Netto mit AHV/IV/EO, ALV und Pensionskasse (BVG), Stundenlohn mit Ferienzuschlag und Überstunden für 2026.",
+   "about": "Rechner für Ihren Lohn in der Schweiz: vom Brutto- zum Nettolohn nach den Abzügen für AHV/IV/EO, ALV, Nichtberufsunfall und Pensionskasse (BVG), der Stundenlohn mit Ferienentschädigung und die Überstunden mit Zuschlag nach Art. 321c OR. Die Werte gelten für 2026 und werden für 2027 nachgeführt, sobald sie veröffentlicht sind.",
+   "ex": "Brutto-Netto, Überstunden",
+   "subcats": [
+    [
+     "Brutto-Netto",
+     "brutto-netto"
+    ],
+    [
+     "Stundenlohn & Ferien",
+     "stundenlohn|ferien"
+    ],
+    [
+     "Überstunden",
+     "ueberstunden"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Sozialversicherungen",
+     [
+      [
+       "AHV/IV – Informationsstelle",
+       "https://www.ahv-iv.ch/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Eidgenössische Steuerverwaltung (ESTV)",
+       "https://www.estv.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "steuern-und-mwst",
+   "name": "Steuern & MWST",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Mehrwertsteuer (MWST) hinzurechnen oder herausrechnen – mit Normalsatz, reduziertem Satz und Beherbergungssatz.",
+   "about": "Rechner zur Mehrwertsteuer (MWST) nach den Steuersätzen der Eidgenössischen Steuerverwaltung (ESTV): einen Betrag ohne MWST in einen Betrag mit MWST umrechnen und umgekehrt. Die Steuerersparnis mit der Säule 3a finden Sie unter «Vorsorge & Sparen», die Abgaben beim Autoimport unter «Auto & Verkehr».",
+   "ex": "MWST",
+   "subcats": [
+    [
+     "MWST",
+     "mwst"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Steuern",
+     [
+      [
+       "Eidgenössische Steuerverwaltung (ESTV)",
+       "https://www.estv.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "sozialversicherungen",
+   "name": "Sozialversicherungen",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "ALV-Taggeld, Mutterschafts- und Vaterschaftsentschädigung (EO) und staatliche Leistungen im Überblick.",
+   "about": "Rechner und Überblick zu den Schweizer Sozialversicherungen: das Taggeld der Arbeitslosenversicherung (ALV), die Mutterschafts- und Vaterschaftsentschädigung der Erwerbsersatzordnung (EO) sowie Familienzulagen, Prämienverbilligung der Krankenkasse, AHV und Ergänzungsleistungen. Massgebend sind immer die Ausgleichskasse, die Arbeitslosenkasse und die Stellen Ihres Kantons.",
+   "ex": "ALV-Taggeld, Mutterschaft",
+   "subcats": [
+    [
+     "Arbeitslosigkeit",
+     "arbeitslos"
+    ],
+    [
+     "Mutterschaft & Vaterschaft",
+     "mutterschaft"
+    ],
+    [
+     "Leistungen",
+     "benefits"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "AHV/IV/EO",
+     [
+      [
+       "AHV/IV – Informationsstelle",
+       "https://www.ahv-iv.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "wohnen-und-eigentum",
+   "name": "Wohnen & Eigentum",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Mieten oder kaufen? Wohneigentum mit Hypothek und Eigenkapital gegen die Miete vergleichen.",
+   "about": "Vergleichen Sie Wohneigentum und Miete: Eigenkapital in der eigenen Liegenschaft mit Hypothekarzins, Unterhalt und Wertsteigerung gegen ein Depot aus Eigenkapital und gesparter Differenz.",
+   "ex": "mieten oder kaufen",
+   "subcats": [
+    [
+     "Mieten oder kaufen",
+     "mieten"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Zinsen",
+     [
+      [
+       "Schweizerische Nationalbank (SNB)",
+       "https://www.snb.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "vorsorge-und-sparen",
+   "name": "Vorsorge & Sparen",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Säule 3a, Rentenlücke neben AHV und Pensionskasse, Sparziel und Notgroschen.",
+   "about": "Rechner für Ihre Vorsorge nach dem Drei-Säulen-System: Maximalbetrag und Steuerersparnis der Säule 3a, die Rentenlücke neben der AHV (1. Säule) und der Pensionskasse/BVG (2. Säule), die Sparrate für ein Sparziel und die Höhe des Notgroschens.",
+   "ex": "Säule 3a, Rentenlücke",
+   "subcats": [
+    [
+     "Säule 3a",
+     "saeule-3a"
+    ],
+    [
+     "Altersvorsorge",
+     "altersvorsorge"
+    ],
+    [
+     "Sparen",
+     "sparziel|notgroschen"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "AHV",
+     [
+      [
+       "AHV/IV – Informationsstelle",
+       "https://www.ahv-iv.ch/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Eidgenössische Steuerverwaltung (ESTV)",
+       "https://www.estv.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Zinsen",
+     [
+      [
+       "Schweizerische Nationalbank (SNB)",
+       "https://www.snb.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "budget-und-schulden",
+   "name": "Budget & Schulden",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Haushaltsbudget nach 50/30/20, Schulden abbauen und Nettovermögen.",
+   "about": "Rechner für das Haushaltsbudget nach der 50/30/20-Regel, für den Abbau von Kreditkarten- und Konsumkreditschulden und für das eigene Nettovermögen.",
+   "ex": "Budget, Schulden",
+   "subcats": [
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Schulden",
+     "schulden"
+    ],
+    [
+     "Vermögen",
+     "vermoegen"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Preise",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Zinsen",
+     [
+      [
+       "Schweizerische Nationalbank (SNB)",
+       "https://www.snb.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "auto-und-verkehr",
+   "name": "Auto & Verkehr",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Auto in die Schweiz importieren: Automobilsteuer, Mehrwertsteuer und Abgaben.",
+   "about": "Was kostet die Einfuhr eines Autos in die Schweiz? Automobilsteuer, Mehrwertsteuer und weitere Abgaben auf den Kaufpreis inklusive Transport.",
+   "ex": "Auto importieren",
+   "subcats": [
+    [
+     "Autoimport",
+     "auto-import"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Steuern",
+     [
+      [
+       "Eidgenössische Steuerverwaltung (ESTV)",
+       "https://www.estv.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "alltagshelfer",
+   "name": "Alltagshelfer",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Franken umrechnen, Preis nach Rabatt, Tage zwischen zwei Daten und Feiertage 2027.",
+   "about": "Praktische Rechner für jeden Tag: Franken mit den Referenzkursen in andere Währungen umrechnen, den Preis nach Rabatt, die Tage und Werktage zwischen zwei Daten sowie die Feiertage 2027 mit Brückentagen.",
+   "ex": "CHF, Rabatt, Tage",
+   "subcats": [
+    [
+     "Währung",
+     "waehrung"
+    ],
+    [
+     "Einkaufen",
+     "rabatt"
+    ],
+    [
+     "Datum & Feiertage",
+     "tage|feiertage"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Wechselkurse",
+     [
+      [
+       "Schweizerische Nationalbank (SNB)",
+       "https://www.snb.ch/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "pruefungen-und-studium",
+   "name": "Prüfungen & Studium",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Eignungstest für das Medizinstudium (EMS) bei Numerus clausus: Auswertung in Vorbereitung.",
+   "about": "Hier sammeln wir amtliche Prüfungen zum Auswerten. Den Eignungstest für das Medizinstudium (EMS), der bei Numerus clausus über die Zulassung entscheidet, führt das Zentrum für Testentwicklung und Diagnostik (ZTD) der Universität Freiburg im Auftrag von swissuniversities durch. Die Testaufgaben werden nicht frei veröffentlicht – die Auswertung schalten wir erst frei, wenn eine amtliche Testversion mit amtlichen Lösungen frei zugänglich ist und wir sie geprüft haben.",
+   "ex": "EMS",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "EMS",
+     [
+      [
+       "ZTD Universität Freiburg – EMS",
+       "https://www.unifr.ch/ztd/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "ch.ch – Behördeninformationen",
+       "https://www.ch.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "rendite-und-anlagen",
+   "name": "Rendite & Anlagen",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Durchschnittliche jährliche Rendite (CAGR) einer Geldanlage.",
+   "about": "Rechner für Geldanlagen: die durchschnittliche jährliche Rendite (CAGR) aus Anfangs- und Endwert. Vergangene Renditen sind keine Garantie für die Zukunft.",
+   "ex": "Rendite, CAGR",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Zinsen",
+     [
+      [
+       "Schweizerische Nationalbank (SNB)",
+       "https://www.snb.ch/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Bundesamt für Statistik (BFS)",
+       "https://www.bfs.admin.ch/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Eidgenössische Steuerverwaltung (ESTV)",
+       "https://www.estv.admin.ch/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "gesundheit",
+   "name": "Gesundheit",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, Kalorien, Schlaf und Sport.",
+   "about": "Rechner zu Gesundheit und Sport. Die Ergebnisse dienen der Information und ersetzen keinen ärztlichen Rat.",
+   "ex": "BMI, Kalorien",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "schwangerschaft-und-kinder",
+   "name": "Schwangerschaft & Kinder",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Geburtstermin, Eisprung und Rechner für Babys und Kinder.",
+   "about": "Rechner für Schwangerschaft und die ersten Jahre mit Kind. Die Ergebnisse ersetzen keine ärztliche Begleitung.",
+   "ex": "Geburtstermin",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "mathe-und-statistik",
+   "name": "Mathe & Statistik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Prozente, Brüche, Geometrie, Gleichungen und Statistik.",
+   "about": "Rechner für Mathematik und Statistik – mit dem Rechenweg.",
+   "ex": "Prozent, Dreisatz",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "naturwissenschaft",
+   "name": "Naturwissenschaft",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physik und Chemie: ohmsches Gesetz, Dichte, Kraft und mehr.",
+   "about": "Rechner für Physik und Chemie mit den Formeln zum Nachvollziehen.",
+   "ex": "Ohmsches Gesetz",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-und-technik",
+   "name": "IT & Technik",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes umrechnen, Passwörter erzeugen und mehr.",
+   "about": "Werkzeuge für IT und Technik.",
+   "ex": "Byte, Passwort",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "einheiten-umrechnen",
+   "name": "Einheiten umrechnen",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Längen, Gewicht, Temperatur und Grössen umrechnen.",
+   "about": "Umrechner für Masse und Einheiten im Alltag.",
+   "ex": "Zoll in cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spiele-und-sport",
+   "name": "Spiele & Sport",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Kleine Spiele und Sportstatistik im Browser.",
+   "about": "Kleine Spiele und Sportrechner, die direkt im Browser laufen – ohne Installation.",
+   "ex": "Spiele",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ki-und-unternehmen",
+   "name": "KI & Unternehmen",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Kosten von KI-Werkzeugen und Rechnungen für Unternehmen.",
+   "about": "Rechner zu Kosten von künstlicher Intelligenz und für Unternehmen.",
+   "ex": "KI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Jahreswechsel · Säule 3a und neue Werte 2027",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/ch/saeule-3a-rechner.html",
+    "/ch/feiertage-2027.html",
+    "/ch/brutto-netto-rechner.html",
+    "/ch/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Frühling · Steuererklärung und Vorsorge",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/ch/saeule-3a-rechner.html",
+    "/ch/vermoegen-berechnen.html",
+    "/ch/mwst-rechner.html",
+    "/ch/sparziel-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Sommer · Ferien und Reisen",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/ch/stundenlohn-ferienentschaedigung-rechner.html",
+    "/ch/waehrungsrechner.html",
+    "/ch/feiertage-2027.html",
+    "/ch/tage-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Herbst · Vorsorge und Budget",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/ch/altersvorsorge-rechner.html",
+    "/ch/saeule-3a-rechner.html",
+    "/ch/notgroschen-rechner.html",
+    "/ch/haushaltsbudget-rechner.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Lohn",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/ch/brutto-netto-rechner.html",
+    "/ch/stundenlohn-ferienentschaedigung-rechner.html",
+    "/ch/ueberstunden-rechner.html",
+    "/ch/arbeitslosengeld-rechner.html"
+   ]
+  },
+  {
+   "name": "Vorsorge",
+   "icon": "ic-save.svg",
+   "items": [
+    "/ch/saeule-3a-rechner.html",
+    "/ch/altersvorsorge-rechner.html",
+    "/ch/sparziel-rechner.html",
+    "/ch/rendite-rechner-cagr.html"
+   ]
+  },
+  {
+   "name": "Familie & Leistungen",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/ch/mutterschaftsentschaedigung-rechner.html",
+    "/ch/benefits/",
+    "/ch/arbeitslosengeld-rechner.html",
+    "/ch/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "name": "Geld im Griff",
+   "icon": "ic-money.svg",
+   "items": [
+    "/ch/haushaltsbudget-rechner.html",
+    "/ch/schuldenabbau-rechner.html",
+    "/ch/notgroschen-rechner.html",
+    "/ch/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "name": "Einkaufen & Reisen",
+   "icon": "ic-tools.svg",
+   "items": [
+    "/ch/rabatt-rechner.html",
+    "/ch/mwst-rechner.html",
+    "/ch/waehrungsrechner.html",
+    "/ch/auto-import-rechner.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Lohn verstehen",
+   "items": [
+    "/ch/brutto-netto-rechner.html",
+    "/ch/stundenlohn-ferienentschaedigung-rechner.html",
+    "/ch/ueberstunden-rechner.html"
+   ]
+  },
+  {
+   "title": "Stelle verloren",
+   "items": [
+    "/ch/arbeitslosengeld-rechner.html",
+    "/ch/notgroschen-rechner.html",
+    "/ch/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "title": "Nachwuchs",
+   "items": [
+    "/ch/mutterschaftsentschaedigung-rechner.html",
+    "/ch/benefits/",
+    "/ch/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "title": "Vorsorge aufbauen",
+   "items": [
+    "/ch/saeule-3a-rechner.html",
+    "/ch/altersvorsorge-rechner.html",
+    "/ch/rendite-rechner-cagr.html"
+   ]
+  },
+  {
+   "title": "Sparen",
+   "items": [
+    "/ch/notgroschen-rechner.html",
+    "/ch/sparziel-rechner.html",
+    "/ch/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "title": "Schulden abbauen",
+   "items": [
+    "/ch/haushaltsbudget-rechner.html",
+    "/ch/schuldenabbau-rechner.html",
+    "/ch/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "title": "Wohnen",
+   "items": [
+    "/ch/sparziel-rechner.html",
+    "/ch/mieten-oder-kaufen-rechner.html",
+    "/ch/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "title": "Einkaufen",
+   "items": [
+    "/ch/rabatt-rechner.html",
+    "/ch/mwst-rechner.html",
+    "/ch/waehrungsrechner.html"
+   ]
+  },
+  {
+   "title": "Auto importieren",
+   "items": [
+    "/ch/waehrungsrechner.html",
+    "/ch/auto-import-rechner.html",
+    "/ch/mwst-rechner.html"
+   ]
+  },
+  {
+   "title": "Ferien planen",
+   "items": [
+    "/ch/feiertage-2027.html",
+    "/ch/tage-rechner.html",
+    "/ch/waehrungsrechner.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Alle",
+  "all_title": "Alle Kategorien",
+  "more": "Mehr",
+  "close": "Schliessen",
+  "home": "Start",
+  "search_ph": "Rechner suchen",
+  "search_main_ph": "z. B. Brutto-Netto, Säule 3a",
+  "search_cat_ph": "Suchen: {ex}",
+  "search_btn": "Suchen",
+  "see_subcats": "Unterkategorien",
+  "no_result": "In dieser Kategorie nichts gefunden.",
+  "main_h1_html": "<em>Rechner</em> für die Schweiz 2026",
+  "main_lead": "Lohn, AHV, Säule 3a, MWST und Sozialversicherungen – kostenlos, ohne Anmeldung, auch auf dem Handy.",
+  "cnt_calcs": "Rechner",
+  "cnt_exams": "Prüfungen zum Auswerten",
+  "cnt_year": "neue Werte, sobald veröffentlicht",
+  "mo_aria": "So funktioniert es",
+  "mo_steps": [
+   "Schritt 1",
+   "Schritt 2",
+   "Schritt 3"
+  ],
+  "mo_t1": "Zahlen eingeben.",
+  "mo_f1a": "Bruttolohn (CHF)",
+  "mo_f1a_v": 6500,
+  "mo_f1b": "Jahr",
+  "mo_t2": "Ergebnis sofort sehen.",
+  "mo_f2": "Jede Rechenzeile sichtbar",
+  "mo_t3": "Speichern, vergleichen, als App nutzen.",
+  "mo_f3a": "⤓ App der Kategorie",
+  "mo_f3a_v": "Funktioniert offline",
+  "mo_f3b": "☆ Merkliste",
+  "mo_f3b_v": "Bleibt auf diesem Gerät",
+  "sec_new": "Zuletzt aktualisiert",
+  "sec_new_sd": "Die Rechner, die wir zuletzt überarbeitet haben",
+  "sec_top": "Am häufigsten genutzt",
+  "sec_top_sd": "Kostenlos und ohne Anmeldung.",
+  "sec_topic": "Nach Thema",
+  "sec_topic_sd": "Wählen Sie, was Sie gerade klären möchten",
+  "sec_cat": "Nach Kategorie",
+  "sec_cat_sd": "Alle Kategorien für die Schweiz",
+  "sec_about": "Über Hong Life Calculators",
+  "about": "Rechner nach den amtlichen Regeln und Werten in der Schweiz (AHV/IV/EO, ALV, BVG, Säule 3a und MWST der ESTV). Die Berechnung läuft auf Ihrem Gerät, eine Anmeldung ist nicht nötig.",
+  "sec_share": "Speichern und teilen",
+  "share_lead": "Zum Wiederfinden merken oder direkt an jemanden schicken.",
+  "pick_tag": "Neu",
+  "pick_btn": "Jetzt auswerten →",
+  "use_now": "Jetzt nutzen →",
+  "use_now_btn": "Jetzt nutzen",
+  "app_btn": "⤓ App laden",
+  "fav_btn": "☆ Merken",
+  "fav_on": "★ Gemerkt",
+  "share_btn": "↗ Teilen",
+  "copied": "Link kopiert",
+  "insta_tip": "Link kopiert – in Instagram einfügen (Story oder Bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-Mail",
+   "sms": "SMS",
+   "fav": "☆ Merkliste",
+   "copy": "Link kopieren"
+  },
+  "chips_card": [
+   "Kostenlos",
+   "Ohne Anmeldung"
+  ],
+  "chip_top": "Beliebt",
+  "uses_default": [
+   "Schnell auf dem Handy rechnen",
+   "Speichern und später vergleichen"
+  ],
+  "sub_default": "Zahlen eingeben und das Ergebnis sofort sehen.",
+  "cat_n": "Rechner",
+  "cat_year": "neue Werte, sobald veröffentlicht",
+  "cat_zero": "Anmeldung",
+  "cat_steps": [
+   "Zahlen eingeben",
+   "Ergebnis sofort sehen",
+   "App der Kategorie installieren und offline nutzen"
+  ],
+  "sub_type": "Art",
+  "sub_ex": "Beispiele",
+  "tab_all": "Alle",
+  "tab_calc": "Rechner",
+  "tab_ex": "Beispiele",
+  "sort_top": "Beliebteste",
+  "sort_new": "Neueste",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Meine gemerkten Rechner",
+  "saved_empty": "Tippen Sie bei einem Rechner auf ☆ Merken – er erscheint dann hier.",
+  "saved_note": "Bleibt nur auf diesem Gerät.",
+  "other_cats": "Weitere Kategorien",
+  "about_cat": "Über diese Kategorie",
+  "en_more": "Weitere {n} Rechner dieser Kategorie auf Englisch →",
+  "en_only": "Für diese Kategorie gibt es noch keine Rechner auf Deutsch. Hier geht es zu den englischen Versionen:",
+  "crumb_cat": "Kategorie",
+  "meta_cat": "Kategorie",
+  "meta_where": "Nutzbar",
+  "meta_where_v": "Web · Android · iPhone · PC",
+  "meta_price": "Preis",
+  "meta_price_v": "kostenlos · ohne Anmeldung",
+  "chip_updated": "Stand {y}",
+  "chip_offline": "Funktioniert offline",
+  "how_h": "So geht's · 3 Schritte",
+  "step_lbl": "SCHRITT {n}",
+  "step1": "Eingeben: {fields}",
+  "step1_default": "Ihre Zahlen eingeben",
+  "step2": "Ergebnis sofort sehen, Zeile für Zeile",
+  "step3": "Merken oder teilen",
+  "flow_now": "(hier)",
+  "flow_h": "Nächste Schritte",
+  "inst_h": "Als App installieren",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Auf ⤓ App laden tippen (oder in Chrome Menü ⋮ → App installieren)",
+   "«Installieren» bestätigen",
+   "Das Symbol «{cat}» erscheint auf dem Startbildschirm"
+  ],
+  "inst_iphone": [
+   "Diese Seite in Safari öffnen",
+   "Auf Teilen (□↑) tippen",
+   "«Zum Home-Bildschirm» wählen"
+  ],
+  "inst_pc": [
+   "In Chrome oder Edge auf das Installieren-Symbol in der Adressleiste klicken",
+   "Oder Menü → App installieren",
+   "Über das Startmenü oder das Dock öffnen"
+  ],
+  "app_note": "Die App bündelt die Rechner aus «{cat}» und öffnet nach dem ersten Besuch auch ohne Internet.",
+  "similar_h": "Ähnliche Rechner",
+  "vis": [
+   "Jetzt",
+   "Heute",
+   "Gestern"
+  ],
+  "pop_tab": "Beliebt",
+  "new_tab": "Neu",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Termine",
+   "notices": "Hinweise"
+  },
+  "g12_notice": "Hinweise",
+  "g12_notice_s": "Neuigkeiten",
+  "g12_faq": "Fragen",
+  "g12_faq_s": "Antworten",
+  "g12_req": "Rechner wünschen",
+  "g12_req_s": "Vorschlag",
+  "see_all": "Alle ansehen →",
+  "en_lbl": "auf Englisch",
+  "page_n": "Seite {n}",
+  "notices_h1": "Hinweise und Neuigkeiten",
+  "notices_lead": "Die Seiten, die wir zuletzt überarbeitet haben – mit Datum der Überarbeitung.",
+  "faq_h1": "Häufige Fragen",
+  "faq_lead": "Kurze Antworten dazu, wie die Rechner funktionieren.",
+  "faq": [
+   [
+    "Sind die Rechner kostenlos?",
+    "Ja. Alle Rechner sind kostenlos und ohne Anmeldung nutzbar."
+   ],
+   [
+    "Werden meine Eingaben irgendwohin gesendet?",
+    "Nein. Die Berechnung läuft direkt in Ihrem Browser."
+   ],
+   [
+    "Woher stammen Regeln und Werte?",
+    "Aus den amtlichen Quellen, die unten auf jeder Seite genannt sind – zum Beispiel AHV/IV, die Eidgenössische Steuerverwaltung (ESTV), das SECO und das Bundesamt für Statistik."
+   ],
+   [
+    "Ersetzt das Ergebnis eine Beratung?",
+    "Nein. Die Werte sind Schätzungen zur Orientierung und keine Steuer- oder Rechtsberatung. Prüfen Sie im Zweifel bei der zuständigen Stelle Ihres Kantons, Ihrer Ausgleichskasse oder Ihrer Pensionskasse nach."
+   ],
+   [
+    "Wie merke ich mir einen Rechner?",
+    "Tippen Sie auf ☆ Merken. Der Rechner erscheint dann unter «Meine gemerkten Rechner» auf diesem Gerät."
+   ],
+   [
+    "Ich habe einen Fehler gefunden. Wie melde ich ihn?",
+    "Über die Seite «Fehler melden» unten auf jeder Seite. Wir korrigieren so schnell wie möglich."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Schau dir diesen Rechner an:",
+  "cat_title_n": "Werkzeuge"
+ },
+ "exam": {
+  "home_h1_html": "Prüfungen & Studium: <b>EMS und Numerus clausus</b>",
+  "home_lead": "Eignungstest für das Medizinstudium (EMS) von swissuniversities und dem ZTD der Universität Freiburg: Die Auswertung ist in Vorbereitung. Wir schalten sie erst frei, wenn eine amtliche Testversion mit amtlichen Lösungen frei zugänglich ist und wir jede Antwort damit abgeglichen haben.",
+  "search_ph": "Prüfung suchen: EMS",
+  "rows": [
+   [
+    "Eignungstest Medizin",
+    "group:vestibular"
+   ],
+   [
+    "Direkt zu",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [],
+  "result_link": "",
+  "groups": {
+   "vestibular": "Eignungstest Medizin",
+   "outro": "Weitere Prüfungen",
+   "licenca": "Weitere Prüfungen",
+   "servidor": "Weitere Prüfungen"
+  },
+  "tabs": [
+   "Eignungstest Medizin",
+   "Alle"
+  ],
+  "part_strip_year": true,
+  "cad_rx": "^Gruppe\\s+",
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} Frage {q}",
+  "t_and": " und ",
+  "t_title_n": "{ex} {y}: Lösungsschlüssel Gruppe {a} und {b} auswerten",
+  "t_title_1": "{ex} {y} Gruppe {a}: Lösungsschlüssel und Auswertung",
+  "t_title_0": "{ex} {y}{secs}: Lösungsschlüssel und Auswertung",
+  "t_title_s": [
+   "{ex} {y}: Lösungsschlüssel"
+  ],
+  "t_desc": "{ex} {y} – {what}. Amtlicher Lösungsschlüssel{cads}: Antworten online ankreuzen und sofort sehen, wie viele richtig sind.",
+  "t_desc_cads": " für Gruppe {c}",
+  "t_nq": "{n} Fragen",
+  "t_q": "Fragen",
+  "t_cad_h": ": Lösungsschlüssel und Auswertung",
+  "t_nopt": "{n} Antwortmöglichkeiten ({a}–{b})",
+  "t_secs": "{s}: Fragen {a} bis {b}",
+  "t_faq_score_q": "Wie wird der {ex} bewertet?",
+  "t_faq_tri_q": "Wie viele richtige Antworten brauche ich in der {ex} {y}?",
+  "t_faq_tri_a": "Das hängt von der Wertung ab: {tri}",
+  "t_years_q": "Welche Jahre des {ex} gibt es hier?",
+  "t_years_a": "Jahre mit amtlichem, von uns abgeglichenem Lösungsschlüssel haben die Schaltfläche ▶. Die übrigen stehen als «{prep}» da, bis wir den Lösungsschlüssel geprüft haben.",
+  "t_about_ex": "Über den {ex}",
+  "t_ncad": "Gruppen: {n}",
+  "t_home_title": "{cat}: EMS, Numerus clausus | {site}",
+  "t_cad_faq_q": "Wie werte ich die {ex} {y} für {cad} aus?",
+  "t_cad_faq_a": "Öffnen Sie auf dieser Seite den Abschnitt «{cad}» und tippen Sie auf ▶. Der Antwortbogen enthält bereits den amtlichen Lösungsschlüssel dieser Gruppe{ann}.",
+  "t_cad_faq_ann": "; Fragen, die aus der Wertung genommen wurden ({q}), zählen als richtig",
+  "t_card_only": "Antwortbogen mit Lösungsschlüssel",
+  "t_card_only_note": "Der Fragebogen selbst ist nicht frei veröffentlicht. Kreuzen Sie Ihre Antworten aus der Prüfung an – die Auswertung kommt sofort.",
+  "ban_new": "Neu: {exam} {year} zum Auswerten",
+  "ban_sub": "Gruppen: {n} · amtlicher Lösungsschlüssel · Auswertung sofort",
+  "solve_h": "Prüfungen zum Auswerten",
+  "solve_sd": "Nach Art oder Prüfung wählen",
+  "latest_h": "Zuletzt veröffentlicht",
+  "most_h": "Am häufigsten ausgewertet",
+  "most_empty": "Sobald es Auswertungen gibt, erscheinen hier die meistgenutzten Prüfungen.",
+  "about_h": "Über diesen Bereich",
+  "about": "Wir sammeln amtliche Prüfungen, deren Aufgaben und Lösungen die zuständigen Stellen frei veröffentlichen, und gleichen jede Lösung ab. Sie kreuzen Ihre Antworten im Browser an, ohne Anmeldung, und sehen sofort, wie viele richtig sind. Über die Zulassung zum Medizinstudium entscheiden allein die Hochschulen und swissuniversities.",
+  "prep": "in Vorbereitung",
+  "resolve": "▶ Auswerten",
+  "write": "✎ Schreiben",
+  "year_col": "Jahr",
+  "files_col": "Prüfungen und Auswertung",
+  "tab_all": "Alle",
+  "essay_tab": "Aufsatz",
+  "list_h1": "{exam} <b>Lösungsschlüssel</b> {y0}–{y1}",
+  "list_title": "{exam}: Lösungsschlüssel {y0}–{y1} – Antworten auswerten",
+  "list_desc": "Amtliche Lösungsschlüssel der {exam} ({org}): Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "chips_org": "{org} · amtlich",
+  "chips_q": "{n} Fragen",
+  "chips_opt": "{n} Antwortmöglichkeiten",
+  "chips_days": "{n} Termine",
+  "chips_essay": "Aufsatz",
+  "saved_h": "⭐ Meine gemerkten Prüfungen",
+  "saved_empty": "Tippen Sie bei einer Prüfung auf ☆, um sie hier zu sammeln. Bleibt nur auf diesem Gerät.",
+  "save": "☆ Prüfung merken",
+  "saved": "★ Gemerkt",
+  "round_title": "{exam} {year}: amtliche Lösungsschlüssel zum Auswerten",
+  "round_desc": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "round_h1": "{exam} {year} <b>Lösungsschlüssel nach Gruppe</b>",
+  "round_lead": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Wählen Sie Ihre Gruppe; ▶ Auswerten öffnet ein neues Fenster mit dem Antwortbogen, die Auswertung kommt sofort.",
+  "applied": "Prüfung am {d}",
+  "pick_part": "Wählen Sie Ihre Gruppe (A oder B, steht auf Ihrem Fragebogen). ▶ Auswerten öffnet den Antwortbogen; sobald alles angekreuzt ist, kommt die Auswertung.",
+  "file_prova": "Prüfung",
+  "file_gab": "Amtlicher Lösungsschlüssel",
+  "file_essay": "Aufsatz – Thema und Texte im Prüfungsheft",
+  "official": "amtliche Datei",
+  "whole": "▶ {part} komplett · {n} Fragen{t}",
+  "map_h": "Lösungen im Überblick",
+  "map_hint": "Nummer antippen, um die Lösung zu sehen",
+  "map_info": "Tippen Sie auf eine Nummer, um die amtliche Lösung zu sehen und eine Erklärung zu suchen.",
+  "annulled": "alle richtig",
+  "open_item": "offen",
+  "gab": "Lsg.",
+  "vote_h": "Wie war die Prüfung?",
+  "vote_note": "Ihre Stimme bleibt auf diesem Gerät.",
+  "votes": [
+   "Sehr schwer",
+   "Schwer",
+   "Mittel",
+   "Leicht",
+   "Sehr leicht"
+  ],
+  "how_h": "So ist die {exam} {year} aufgebaut",
+  "how_resolver_h": "So funktioniert «Auswerten»",
+  "how_resolver": "Tippen Sie neben Ihrer Gruppe auf ▶ Auswerten. Es öffnet sich ein Fenster mit dem Antwortbogen und einer Uhr. Kreuzen Sie Ihre Antworten aus der Prüfung an – bei Mehrfachauswahl auch zwei Buchstaben. Mit «Abgeben» sehen Sie sofort, wie viele Fragen richtig sind.",
+  "tri_h": "Warum die Note nicht nur aus richtigen Antworten besteht",
+  "tri": "Wenn eine Prüfung skaliert bewertet wird, zählt auch der Schwierigkeitsgrad jeder Aufgabe. Wir zeigen deshalb die Zahl der richtigen Antworten.",
+  "faq": [
+   [
+    "Woher stammt der Lösungsschlüssel?",
+    "Aus den amtlichen Lösungen, die {org} veröffentlicht hat."
+   ],
+   [
+    "Kann ich auch nur einen Teil auswerten?",
+    "Ja. Sie können jederzeit «Abgeben» wählen; nicht angekreuzte Fragen zählen dann als leer."
+   ],
+   [
+    "Gibt es verschiedene Testversionen?",
+    "Ja. Wählen Sie die Version in der Liste – jede Version hat ihre eigenen Lösungen."
+   ],
+   [
+    "Sagt mir das Ergebnis, ob ich einen Studienplatz bekomme?",
+    "Nein. Sie sehen die Zahl der richtigen Antworten. Über die Zulassung entscheiden allein die Hochschulen und swissuniversities."
+   ]
+  ],
+  "other_years": "{exam} – weitere Termine",
+  "see_also": "Siehe auch",
+  "src": "Quelle: {org} – amtliche Lösungsschlüssel ({lic}).",
+  "lang_choice": "Fremdsprache",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Weiter",
+  "r_side": "⧉ Nebeneinander",
+  "r_newtab": "Prüfung in neuem Tab öffnen",
+  "r_close": "✕ Schliessen",
+  "r_finish": "Abgeben",
+  "r_card": "Antwortbogen",
+  "r_card_hint": "Kreuzen Sie Ihre Antworten an. Erneut tippen löscht das Kreuz. Bei Mehrfachauswahl können Sie zwei Buchstaben wählen.",
+  "r_done": "Alles angekreuzt!",
+  "r_done_s": "Jetzt abgeben oder noch einmal prüfen.",
+  "r_done_go": "Jetzt auswerten",
+  "r_done_no": "Prüfen",
+  "r_tools": {
+   "view": "Ansehen",
+   "tx": "T Text",
+   "pen": "✎ Stift",
+   "pen2": "Roter Stift",
+   "ul": "Unterstreichen",
+   "hl": "Textmarker",
+   "er": "Radierer",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Leeren"
+  },
+  "r_page": "S.",
+  "r_iframe_note": "Die Prüfung öffnet sich von der amtlichen Seite. Wird sie hier nicht angezeigt, nutzen Sie «Prüfung in neuem Tab öffnen» oder «Nebeneinander». Stift und Marker zeichnen auf einer Notizebene darüber.",
+  "r_nopdf": "Der Fragebogen dieser Prüfung ist nicht frei veröffentlicht. Kreuzen Sie rechts im Antwortbogen Ihre Antworten aus der Prüfung an – die Auswertung nutzt den amtlichen Lösungsschlüssel.",
+  "r_res_h": "Ergebnis",
+  "r_ok": "Richtig",
+  "r_wrong": "Falsch",
+  "r_blank": "Leer",
+  "r_by_area": "Nach Teil",
+  "r_wrong_list": "Falsch oder leer",
+  "r_redo": "Nur die falschen wiederholen",
+  "r_again": "Neu beginnen",
+  "r_video": "▶ Erklärvideo suchen",
+  "r_video_q": "{exam} {year} Frage {q}",
+  "r_sisu": "Note berechnen",
+  "r_hist_h": "Verlauf",
+  "r_hist_empty": "Ihre Auswertungen erscheinen hier.",
+  "r_autosave_h": "Automatisch gespeichert",
+  "r_autosave": [
+   "Kreuze und Restzeit bleiben gespeichert – beim nächsten Mal erscheint «Weiter».",
+   "Stift und Marker bleiben je Prüfung erhalten.",
+   "Jede Auswertung landet im Verlauf, mit «Nur die falschen wiederholen»."
+  ],
+  "r_continue": "Sie haben eine angefangene Auswertung. Dort weitermachen?",
+  "r_continue_yes": "Weitermachen",
+  "r_continue_no": "Neu beginnen",
+  "r_other_years": "Gleiche Prüfung, andere Termine",
+  "r_timeup": "Die Zeit ist um. Die Prüfung wurde ausgewertet.",
+  "r_annulled_note": "Fragen, die aus der Wertung genommen wurden, zählen als richtig.",
+  "e_title": "{exam} {year} · Aufsatz",
+  "e_start": "Starten",
+  "e_theme": "Thema",
+  "e_theme_note": "Thema und Materialien stehen im amtlichen Prüfungsheft. Öffnen Sie die Prüfung, um die Aufgabe zu lesen.",
+  "e_open_pdf": "Amtliches Prüfungsheft öffnen",
+  "e_open_rubric": "Amtlicher Erwartungshorizont",
+  "e_sheet": "Aufsatzbogen",
+  "e_lines": "{n} Zeilen",
+  "e_modes": [
+   "Zeilen",
+   "✎ Stift",
+   "⌨ Tastatur"
+  ],
+  "e_ph": "Hier schreiben wie auf dem amtlichen Bogen…",
+  "e_count": "{l} Zeilen · {w} Wörter",
+  "e_limit": "{lim}",
+  "e_send": "Abgeben und bewerten",
+  "e_self_h": "Selbst bewerten nach den amtlichen Kriterien",
+  "e_self_note": "Wählen Sie für jedes Kriterium die Stufe, die Ihr Text im Vergleich mit dem Erwartungshorizont erreicht.",
+  "e_total": "Geschätzte Punktzahl",
+  "e_tips_h": "Vor dem Abgeben",
+  "e_video": "▶ Videos zum Aufsatz",
+  "e_video_q": "{exam} {year} Aufsatz",
+  "e_clear": "Bogen leeren",
+  "e_saved": "Entwurf auf diesem Gerät gespeichert",
+  "side_upcoming": "📅 Nächste Termine",
+  "side_upcoming_sm": "· amtliche Termine",
+  "side_solve": "⭐ Jetzt auswerten",
+  "side_saved": "⭐ Meine gemerkten Prüfungen",
+  "solve_slug": "auswerten.html",
+  "essay_slug": "aufsatz.html",
+  "upcoming": [
+   {
+    "name": "Anmeldung Medizinstudium",
+    "what": "bei swissuniversities (Studienjahr 2027/28)",
+    "date": "2027-02-15",
+    "src": "https://www.uzh.ch/cmsssl/de/studies/application/medicine/bachelor.html"
+   }
+  ],
+  "tabs_all": "Alle",
+  "names": {
+   "ems": "Eignungstest für das Medizinstudium (EMS)"
+  },
+  "orgs": {
+   "ems": "ZTD Universität Freiburg · swissuniversities"
+  },
+  "abbr": {
+   "ems": "EMS"
+  },
+  "notes": {
+   "ems": "Eintägiger Eignungstest bei Numerus clausus für Human-, Zahn- und Veterinärmedizin sowie Chiropraktik. Die Testaufgaben werden nicht frei veröffentlicht; die Auswertung öffnet erst, wenn eine amtliche Testversion mit amtlichen Lösungen frei zugänglich und geprüft ist."
+  },
+  "r_dec": ","
+ }
+}

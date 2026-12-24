@@ -488,7 +488,7 @@ def run(cc):
             deco += 1
     build_main(D, ctx, pages, hub_html, n_rounds)
     # notices / FAQ pages
-    rows = ''.join('<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(p['url']), esc(p['label']), esc(p['lastmod'])) for p in ctx['new'][:30])
+    rows = ''.join('<div class="rd-li"><a href="%s">%s</a><span>%s</span></div>' % (esc(p['url']), esc(p['label']), esc(R.fmt_d(p['lastmod'], D) if D.get('notices_date_local') else p['lastmod'])) for p in ctx['new'][:30])  # 공지 날짜를 나라 꼴로 (데이터 파일 "notices_date_local", ch 24.12.2026)
     new_urls.append(simple_page(D, ctx, tpl, footer, D.get('notices_slug', 'avisos.html'), T(D, 'notices_h1'), T(D, 'notices_lead'), '<section class="rd-sec"><div class="rd-card">%s</div></section>' % rows))
     fq = ''.join('<details class="rd-fq"><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in D['s']['faq'])
     ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in D['s']['faq']]}

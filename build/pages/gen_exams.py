@@ -190,6 +190,8 @@ def fmt_date(d, D=None):
         y, m, dd = d.split('-')
         if D and D.get('lang', '').startswith('ja'):  # 일본은 연/월/일 (2026/02/07) — 최종 검토 2026-12-23
             return '%s/%s/%s' % (y, m, dd)
+        if D and D.get('date_iso'):  # 스웨덴 2026-12-23 (데이터 파일 "date_iso": true, se 2026-12-24)
+            return d
         if D and D.get('date_order') == 'md':
             return '%s/%s/%s' % (m, dd, y)
         if D and D.get('date_sep'):  # 독일 등 23.12.2026 (데이터 파일 "date_sep": ".")
@@ -580,9 +582,9 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         vt = ''
         if rd['variants']:
             vt = ' · ' + ', '.join('%d–%d: %s' % (v['from'], v['to'], E['lang_opts'].get(v['name'], v['name'])) for v in rd['variants'])
-        blocks.append(('<section class="gt rd-cad" id="%s"><h2>%s%s %s' + esc(L(D, 't_cad_h', ': gabarito e correção')) + '</h2><p class="subs">%s <span>· %d %s%s%s</span></p>'
+        blocks.append(('<section class="gt rd-cad" id="%s"><h2>%s%s%s%s' + esc(L(D, 't_cad_h', ': gabarito e correção')) + '</h2><p class="subs">%s <span>· %d %s%s%s</span></p>'
                       '<div class="gb gfiles">%s</div>%s%s</section>') % (
-                          aid, esc(ex), ' ' + esc(YL(D, y, part)), esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
+                          aid, esc(ex), ' ' + esc(YL(D, y, part)), '' if (not cad and E.get('cad_trim')) else ' ', esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
                           ' · '.join('%s (%d–%d)' % (esc(short_sec(s['name_local'])), s['from'], s['to']) for s in rd['sections']),
                           (qrange(r)[1] - qrange(r)[0] + 1) if E.get('cad_nq') else nq, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
         if data.get('options') is None:  # 글쓰기만 있는 시험(보기·문항 없음, 이탈리아 Maturità 1차): '(1–0) · 0 문항' 줄을 빼기 (it 2026-12-23)

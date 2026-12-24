@@ -71,7 +71,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_physics_25_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -132,7 +132,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_physics_24_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -173,7 +173,7 @@
    "annulled": [],
    "key_src": null,
    "key_checked": null,
-   "essay_parts": [
+   "essay_parts_hold_local": [
     {
      "name_local": "Paper 1: short response",
      "questions": null,
@@ -187,7 +187,8 @@
       "0 = no descriptor met · N = no response"
      ]
     }
-   ]
+   ],
+   "essay_parts": []
   },
   {
    "year": 2022,
@@ -233,7 +234,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_physics_22_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -299,7 +300,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_physics_21_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -360,7 +361,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_physics_20_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-24",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
@@ -378,6 +379,6 @@
    ]
   }
  ],
- "todo_local": "2023 PDF는 MC 표 추출 안 됨 → key null. 2025·2024 guide는 MC 표에 paper 표기 없음(Paper 1 앞). 문제지 주소는 2025·2021만(검색 결과, 미개봉).",
+ "todo_local": "2023 PDF는 MC 표 추출 안 됨 → key null. 2025·2024 guide는 MC 표에 paper 표기 없음(Paper 1 앞). 문제지 주소는 2025·2021만(검색 결과, 미개봉). | 2026-12-24 호주 담당: 공식 QCAA marking guide(검색 결과 주소)를 웹 가져오기로 다시 읽어(번호순 + 보기 글자별 묶음) 저장된 정답과 5회차 모두 일치. 2023 guide는 앞장만 읽혀 정답 없음(그대로 보류). | 2026-12-24: 객관식 정답을 공식 자료로 확인하지 못한 회차(1개)는 글쓰기만 공개되지 않도록 essay_parts 를 essay_parts_hold_local 로 옮겨 둠 — 정답 대조 후 되돌릴 것.",
  "checked": "2026-12-23"
 }
