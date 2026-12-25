@@ -1,0 +1,2782 @@
+{
+ "rounds": {
+  "2026|2º dia · Caderno 5 Amarelo": [
+   {
+    "n": 91,
+    "answer": "D",
+    "area": "Física",
+    "why": "Pela física clássica, uma carga acelerada irradia energia, então o elétron iria se aproximando do núcleo em espiral. Como F = k·e²/r², a força cresce quando r diminui. Perto do núcleo a queda de r é cada vez mais rápida e a dependência com 1/r² acentua o efeito, por isso a curva sobe com inclinação crescente.",
+    "wrong": {
+     "A": "Força constante exigiria raio constante, ou seja, órbita circular estável.",
+     "B": "A força aumenta, não diminui, quando o elétron se aproxima do núcleo.",
+     "C": "O crescimento não é linear, pois a força varia com o inverso do quadrado da distância.",
+     "E": "Uma força que cai com o tempo indicaria elétron se afastando do núcleo."
+    },
+    "key": [
+     "Lei de Coulomb",
+     "Modelo de Rutherford"
+    ],
+    "summary": "Espiral para dentro: r cai, F = ke²/r² cresce cada vez mais rápido."
+   },
+   {
+    "n": 92,
+    "answer": "E",
+    "area": "Física",
+    "why": "Somando todo o calor dissipado: 10·100 + 20·150 + 2·500 + 20·200 = 9 000 W. Para a temperatura não mudar, o aparelho deve retirar exatamente essa potência. Convertendo: 9 000 ÷ 0,3 = 30 000 Btu/h.",
+    "wrong": {
+     "B": "Corresponde a 3 000 W, só a parcela dos computadores."
+    },
+    "key": [
+     "Potência térmica",
+     "Conversão de unidades"
+    ],
+    "summary": "9 000 W de calor ÷ 0,3 = 30 000 Btu/h."
+   },
+   {
+    "n": 93,
+    "answer": "C",
+    "area": "Física",
+    "why": "A parte orgânica coletada é 45% de 196 mil toneladas: 0,45 · 1,96×10⁸ kg = 8,82×10⁷ kg por dia. Isso gera 8,82×10⁷ ÷ 20 = 4,41×10⁶ m³ de biogás. A energia é 4,41×10⁶ · 1,2 ≈ 5,3×10⁶ kWh.",
+    "wrong": {
+     "A": "Resulta de usar toda a massa coletada, e não só os 45% orgânicos.",
+     "D": "Aparece ao considerar ainda apenas os 60% que vão para aterros, mas a pergunta supõe o uso de todo o orgânico coletado.",
+     "E": "Aparece ao tomar só os 40% destinados irregularmente."
+    },
+    "key": [
+     "Porcentagem",
+     "Biogás",
+     "Energia"
+    ],
+    "summary": "0,45 × 196 mil t → 4,41×10⁶ m³ → 5,3×10⁶ kWh."
+   },
+   {
+    "n": 94,
+    "answer": "E",
+    "area": "Física",
+    "why": "Como o momento total é zero, a partícula alfa e o nêutron saem com momentos de mesmo módulo. Com K = p²/(2m), a energia fica inversamente proporcional à massa: a alfa tem massa 4m e o nêutron, m. O nêutron leva então 4/5 da energia: 0,8 · 20 = 16 MeV.",
+    "wrong": {
+     "A": "Essa é a energia da partícula alfa (1/5 do total).",
+     "B": "Dividir ao meio só valeria se as massas fossem iguais.",
+     "D": "Resulta de repartir 3/4 e 1/4, em vez de 4/5 e 1/5."
+    },
+    "key": [
+     "Conservação do momento linear",
+     "Energia cinética"
+    ],
+    "summary": "Momentos iguais: a partícula mais leve fica com 4/5 da energia, 16 MeV."
+   },
+   {
+    "n": 95,
+    "answer": "D",
+    "area": "Física",
+    "why": "A 800 K, Rs = 20·[1 + 0,002·500] = 40 Ω. No ramo de A, dois resistores de 40 Ω dividem os 12 V, e V_A = 6 V. No ramo de B, V_B = 12·20/(40 + 20) = 4 V. A diferença é 6 − 4 = 2 V.",
+    "wrong": {
+     "B": "É o potencial do ponto B em relação ao terra, não a diferença entre A e B."
+    },
+    "key": [
+     "Divisor de tensão",
+     "Ponte de resistores"
+    ],
+    "summary": "Rs = 40 Ω → V_A = 6 V, V_B = 4 V → 2,0 V."
+   },
+   {
+    "n": 96,
+    "answer": "E",
+    "area": "Física",
+    "why": "O pulso percorre ida e volta: 2 · 75 = 150 km. Com velocidade de 300 000 km/s, t = 150 ÷ 300 000 = 5,0×10⁻⁴ s.",
+    "key": [
+     "Reflexão de ondas",
+     "Velocidade da luz"
+    ],
+    "summary": "Ida e volta: 150 km ÷ 3×10⁵ km/s = 5×10⁻⁴ s."
+   },
+   {
+    "n": 97,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "As bactérias que vivem nos nódulos das raízes de leguminosas fixam o N₂ do ar, transformando-o em amônia e derivados que a planta consegue usar. Com esse fornecimento biológico, sobra menos necessidade de adubo nitrogenado.",
+    "wrong": {
+     "A": "O ganho vem do nitrogênio do ar, não de facilitar a entrada de nitrito já presente no solo.",
+     "B": "O ponto de partida é o gás N₂, e não íons capturados do meio.",
+     "D": "Decompor matéria orgânica é papel de outros microrganismos do solo, não dos fixadores em nódulos.",
+     "E": "Isso descreve a amonificação, etapa feita por decompositores."
+    },
+    "key": [
+     "Fixação biológica de nitrogênio",
+     "Mutualismo"
+    ],
+    "summary": "Bactérias dos nódulos fixam N₂ e dispensam parte do adubo."
+   },
+   {
+    "n": 98,
+    "answer": "B",
+    "area": "Química",
+    "why": "Aquecer as folhas em água dissolve os princípios ativos: é uma extração por solvente. Passar por funil com algodão retém os sólidos: filtração. Girar em alta rotação para depositar partículas finas e recolher o sobrenadante é centrifugação.",
+    "wrong": {
+     "A": "A extração ocorre primeiro, e a rotação intensa não é decantação simples.",
+     "C": "Não houve vaporização seguida de condensação nem formação de precipitado.",
+     "D": "A ordem está trocada: a centrifugação foi a última etapa.",
+     "E": "Nenhum sólido foi precipitado no início; houve extração com água quente."
+    },
+    "key": [
+     "Separação de misturas",
+     "Extração"
+    ],
+    "summary": "Água quente extrai, algodão filtra, rotação centrifuga."
+   },
+   {
+    "n": 99,
+    "answer": "C",
+    "area": "Física",
+    "why": "As lâmpadas A e B estão em paralelo, e esse conjunto fica em série com C, D e as baterias. O amperímetro i₂ mede a corrente total, enquanto i₁ mede só a que passa por A. Se B queimar, resta um único caminho e toda a corrente atravessa A, logo i₁ = i₂ ≠ 0.",
+    "wrong": {
+     "A": "Com tudo aceso, a corrente se divide entre A e B, e i₁ é metade de i₂.",
+     "B": "Com A queimada, i₁ é zero, enquanto i₂ não é.",
+     "D": "C está em série com o resto; se queimar, as duas correntes são nulas.",
+     "E": "D também está em série; queimada, zera todo o circuito."
+    },
+    "key": [
+     "Associação série-paralelo",
+     "Corrente elétrica"
+    ],
+    "summary": "Sem B, a corrente de A é a própria corrente total."
+   },
+   {
+    "n": 100,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "A camada espessa de queratina torna a pele quase impermeável, o que reduz a perda de água por evaporação. Isso permitiu que os répteis vivessem longe da água sem ressecar.",
+    "wrong": {
+     "A": "A locomoção depende de esqueleto e músculos, não da queratina da pele.",
+     "B": "Répteis são ectotérmicos; a pele queratinizada não mantém a temperatura constante.",
+     "D": "A pele grossa dificulta trocas gasosas, que passam a ser pulmonares.",
+     "E": "A excreção de ácido úrico é feita pelos rins e independe da pele."
+    },
+    "key": [
+     "Adaptação ao ambiente terrestre",
+     "Queratina"
+    ],
+    "summary": "Pele queratinizada = menos perda de água."
+   },
+   {
+    "n": 101,
+    "answer": "C",
+    "area": "Química",
+    "why": "A hidrólise da linamarina com aquecimento acaba liberando HCN. Esse ácido é muito volátil, escapando com o vapor, e também se dissolve na água do cozimento, que é separada do alimento. Assim o veneno deixa a mandioca.",
+    "wrong": {
+     "A": "Um dos produtos é o HCN, altamente tóxico.",
+     "B": "A segurança vem da saída do HCN, não de inibição da enzima.",
+     "D": "A linamarina é um glicosídeo pouco volátil; ela é hidrolisada, não evaporada.",
+     "E": "Quem catalisa é a enzima linamarase; o calor apenas favorece o processo."
+    },
+    "key": [
+     "Hidrólise",
+     "Volatilidade",
+     "Solubilidade"
+    ],
+    "summary": "O HCN formado evapora e se dissolve na água, saindo do alimento."
+   },
+   {
+    "n": 102,
+    "answer": "C",
+    "area": "Química",
+    "why": "Na oxidação, os componentes do petróleo reagem com o oxigênio e formam substâncias novas, o que caracteriza transformação química. Espalhar, evaporar, dispersar e sedimentar mudam a posição ou o estado físico, sem alterar as moléculas.",
+    "wrong": {
+     "A": "Espalhamento só aumenta a área da mancha.",
+     "B": "Evaporação é mudança de estado físico.",
+     "D": "Dispersão apenas divide o óleo em gotículas.",
+     "E": "Sedimentação é deslocamento do material para o fundo."
+    },
+    "key": [
+     "Transformações químicas e físicas",
+     "Oxidação"
+    ],
+    "summary": "Só a oxidação gera novas substâncias."
+   },
+   {
+    "n": 103,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "Animais filtradores passam grande volume de água pelo corpo e retêm partículas junto com os metais pesados. Por ficarem fixos no local, sua contaminação reflete a do próprio manguezal, o que faz do sururu um bom bioindicador.",
+    "wrong": {
+     "A": "O peixe se desloca, e sua contaminação pode vir de outras áreas.",
+     "B": "A ave percorre grandes distâncias e não representa um ponto específico.",
+     "D": "O caranguejo come folhas e insetos, então reflete pouco o que está na água.",
+     "E": "É um predador móvel, difícil de amostrar e que não filtra a água."
+    },
+    "key": [
+     "Bioindicador",
+     "Bioacumulação"
+    ],
+    "summary": "Molusco fixo e filtrador acumula o que há na água."
+   },
+   {
+    "n": 104,
+    "answer": "C",
+    "area": "Química",
+    "why": "A linha AB está abaixo do ponto triplo, pressão em que não existe fase líquida. Ao aquecer, ela cruza apenas a curva que separa sólido de vapor, portanto a água sublima.",
+    "wrong": {
+     "A": "Fusão exigiria pressão acima do ponto triplo.",
+     "B": "O ponto A está na região sólida, não na líquida.",
+     "D": "Solidificação ocorre com resfriamento, e aqui a temperatura aumenta.",
+     "E": "O trajeto termina no gás, não começa nele."
+    },
+    "key": [
+     "Diagrama de fases",
+     "Sublimação"
+    ],
+    "summary": "Abaixo do ponto triplo, aquecer leva do sólido direto ao gás."
+   },
+   {
+    "n": 105,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "A seleção natural não cria características: ela apenas favorece algumas entre as que já existem. As possibilidades disponíveis são, portanto, as diferenças entre os indivíduos da população, originadas por mutação e recombinação.",
+    "wrong": {
+     "A": "Fluxo gênico é a troca de genes entre populações, só uma das fontes de variação.",
+     "B": "Caracteres adquiridos em vida não são herdados.",
+     "C": "O hábitat é o cenário que seleciona, não aquilo que é selecionado.",
+     "E": "Viver em grupo é uma característica particular, não o conjunto de opções sob seleção."
+    },
+    "key": [
+     "Seleção natural",
+     "Variabilidade"
+    ],
+    "summary": "A seleção age sobre a variação já existente."
+   },
+   {
+    "n": 106,
+    "answer": "A",
+    "area": "Química",
+    "why": "Calculando o Nox do N: em NH₃ e NH₄⁺ ele vale −3. Nas outras espécies é maior: N₂ (0), N₂O (+1), NO₂⁻ (+3), NO₂ (+4) e NO₃⁻ (+5). O menor valor está em NH₃ na atmosfera e em NH₄⁺ na litosfera.",
+    "wrong": {
+     "B": "Nox +4 e +3, ambos positivos.",
+     "C": "Nox +1 e +5; este último é o maior de todos.",
+     "D": "NH₃ está certo, mas em NO₃⁻ o nitrogênio tem Nox +5.",
+     "E": "NH₄⁺ está certo, mas em NO₂ o Nox é +4."
+    },
+    "key": [
+     "Número de oxidação",
+     "Ciclo do nitrogênio"
+    ],
+    "summary": "N com Nox −3: NH₃ no ar e NH₄⁺ no solo."
+   },
+   {
+    "n": 107,
+    "answer": "E",
+    "area": "Química",
+    "why": "Um litro de água tem 1 000 g, pois a densidade é 1,0 g/mL. A massa molar é 2·1 + 16 = 18 g/mol. Então a concentração é 1 000 ÷ 18 ≈ 55,6 mol/L, próxima de 56, qualquer que seja o volume tomado.",
+    "wrong": {
+     "A": "É 1/18, a quantidade em mol por mililitro.",
+     "B": "É o número de mols contido nos 25 mL (25/18), não a concentração.",
+     "C": "Confunde massa molar com concentração.",
+     "D": "É a quantidade em mol nos 500 mL (500/18), não por litro."
+    },
+    "key": [
+     "Concentração molar",
+     "Propriedade intensiva"
+    ],
+    "summary": "1 000 g/L ÷ 18 g/mol ≈ 56 mol/L."
+   },
+   {
+    "n": 108,
+    "answer": "C",
+    "area": "Química",
+    "why": "O primeiro passo é a reunião das moléculas em um tubo por atração entre partes apolares. A única parte apolar é a longa cadeia de carbono e hidrogênio da região I, cujas interações são forças de van der Waals do tipo dipolo induzido.",
+    "wrong": {
+     "A": "A região II tem grupos amida, polares, e não é ela que inicia a agregação.",
+     "B": "Contatos com íons vêm depois, na ligação com cálcio e células.",
+     "D": "O autoagrupamento usa forças intermoleculares, sem formar ligações covalentes.",
+     "E": "A cadeia alquílica não faz ligação de hidrogênio."
+    },
+    "key": [
+     "Forças intermoleculares",
+     "Interações hidrofóbicas"
+    ],
+    "summary": "Tudo começa com as caudas apolares se atraindo por van der Waals."
+   },
+   {
+    "n": 109,
+    "answer": "E",
+    "area": "Biologia",
+    "why": "O CO₂ liberado na queima do etanol pode ser reabsorvido pela fotossíntese na safra seguinte de cana. O carbono circula entre atmosfera e planta, em vez de ser acrescentado a partir de reservas fósseis.",
+    "wrong": {
+     "A": "A cana é exigente em nutrientes e pode empobrecer o solo.",
+     "B": "A queimada mata microrganismos e prejudica o solo.",
+     "C": "Há emissão de gases de efeito estufa no plantio, na queima e no transporte.",
+     "D": "A cana é de origem asiática e as monoculturas reduzem a biodiversidade."
+    },
+    "key": [
+     "Ciclo do carbono",
+     "Biocombustíveis"
+    ],
+    "summary": "O CO₂ do etanol volta para a cana pela fotossíntese."
+   },
+   {
+    "n": 110,
+    "answer": "E",
+    "area": "Química",
+    "why": "A água leva embora o que é polar ou iônico: etanol, glicerol, sabão e, em parte, o monoglicerídeo, que tem duas hidroxilas. O éster etílico V tem cadeia longa e nenhum grupo OH, é praticamente apolar e fica na fase orgânica: é o próprio biodiesel.",
+    "wrong": {
+     "A": "O etanol se mistura à água em qualquer proporção.",
+     "B": "As duas hidroxilas dão caráter anfifílico ao composto, favorecendo sua remoção nas lavagens.",
+     "C": "O glicerol, com três OH, é muito solúvel em água.",
+     "D": "O sal de ácido graxo é iônico e sai com a água como sabão."
+    },
+    "key": [
+     "Polaridade e solubilidade",
+     "Biodiesel"
+    ],
+    "summary": "O éster etílico, apolar, não é levado pela água."
+   },
+   {
+    "n": 111,
+    "answer": "A",
+    "area": "Física",
+    "why": "O urânio é um minério finito, que não se repõe na escala de tempo humana, logo a fonte é não renovável. A fissão acontece dentro do reator e não depende de chuva, vento ou sol para produzir energia.",
+    "wrong": {
+     "B": "É renovável e depende do regime de chuvas.",
+     "C": "É renovável e depende da insolação.",
+     "D": "A biomassa é renovável, pois pode ser replantada.",
+     "E": "É renovável e depende do vento."
+    },
+    "key": [
+     "Fontes de energia",
+     "Fissão nuclear"
+    ],
+    "summary": "Urânio: não renovável e independente do clima."
+   },
+   {
+    "n": 112,
+    "answer": "B",
+    "area": "Biologia",
+    "why": "O gene da bactéria faz o milho produzir uma proteína tóxica para as lagartas. Com menos folhas e espigas comidas, a perda diminui e se colhe mais na mesma área.",
+    "wrong": {
+     "A": "A técnica protege a planta viva; não trata do custo de replantar.",
+     "C": "Transgênico é o milho, não a lagarta.",
+     "D": "O efeito é o contrário: precisa-se de menos inseticida.",
+     "E": "O gene confere resistência a insetos e não altera a necessidade de nutrientes."
+    },
+    "key": [
+     "Transgenia",
+     "Milho Bt"
+    ],
+    "summary": "Milho Bt resiste às lagartas e rende mais."
+   },
+   {
+    "n": 113,
+    "answer": "D",
+    "area": "Física",
+    "why": "No modo fundamental, f·L é constante para a mesma corda. Assim, f = 660 · 60 ÷ 45 = 880 Hz. No quadro, 880 Hz corresponde ao Lá da 5ª oitava.",
+    "wrong": {
+     "B": "Mi é a nota da corda solta, com 60 cm.",
+     "E": "Si tem 990 Hz, o que pediria comprimento de 40 cm."
+    },
+    "key": [
+     "Cordas vibrantes",
+     "Frequência"
+    ],
+    "summary": "660 × 60/45 = 880 Hz: Lá."
+   },
+   {
+    "n": 114,
+    "answer": "B",
+    "area": "Física",
+    "why": "O protótipo gasta 1 kWh = 3,6×10⁶ J em 10⁴ m, ou 360 J/m. Dividindo por 4 ocupantes, são 90 J por metro e por passageiro. No gráfico, apenas o velomóvel (18) e a bicicleta (60) têm gasto menor.",
+    "wrong": {
+     "C": "É o resultado de esquecer a divisão pelos 4 passageiros: 360 J/m deixaria quatro meios abaixo."
+    },
+    "key": [
+     "Eficiência energética",
+     "Conversão kWh–J"
+    ],
+    "summary": "90 J/m por passageiro: só velomóvel e bicicleta gastam menos."
+   },
+   {
+    "n": 115,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "Para surgir o pigmento rosa é preciso ao menos um alelo A, que fornece a enzima X. Para parar no rosa, sem chegar ao vermelho, a planta deve ser bb e não ter a enzima Y. O genótipo Aabb reúne as duas condições.",
+    "wrong": {
+     "A": "Com A e B presentes, a via vai até o vermelho.",
+     "B": "Sem A não há pigmento algum: flor branca.",
+     "C": "Tem as duas enzimas, logo é vermelha.",
+     "E": "aa bloqueia a via no início, e a flor é branca."
+    },
+    "key": [
+     "Epistasia",
+     "Via metabólica"
+    ],
+    "summary": "Rosa = A_ bb."
+   },
+   {
+    "n": 116,
+    "answer": "C",
+    "area": "Química",
+    "why": "Pilhas e baterias jogadas no lixo comum ou no solo se rompem e liberam metais pesados como mercúrio, chumbo e cádmio. A chuva arrasta esses íons pelo solo até a água subterrânea.",
+    "wrong": {
+     "A": "A queima de combustíveis polui principalmente o ar.",
+     "B": "Compostos de enxofre no ar causam sobretudo chuva ácida.",
+     "D": "O derramamento em alto-mar atinge a água do mar, não o lençol freático.",
+     "E": "Queimadas afetam o ar e a fertilidade do solo."
+    },
+    "key": [
+     "Metais pesados",
+     "Lençol freático"
+    ],
+    "summary": "Metais de pilhas descartadas infiltram-se até a água subterrânea."
+   },
+   {
+    "n": 117,
+    "answer": "B",
+    "area": "Química",
+    "why": "Há 5,2 ÷ 52 = 0,10 mol de Cr³⁺. Como 2 mol de cromo formam 1 mol de Cr₂O₃, obtém-se 0,05 mol, ou seja, 0,05 · 152 = 7,6 g no caso ideal. Com 90% de rendimento: 0,9 · 7,6 = 6,84 g ≈ 6,8 g.",
+    "wrong": {
+     "C": "É a massa teórica, sem aplicar o rendimento de 90%.",
+     "D": "Resulta de dividir 7,6 por 0,9 em vez de multiplicar.",
+     "E": "Usa proporção 1:1 entre Cr e Cr₂O₃ em vez de 2:1."
+    },
+    "key": [
+     "Estequiometria",
+     "Rendimento"
+    ],
+    "summary": "0,05 mol × 152 g/mol × 0,9 ≈ 6,8 g."
+   },
+   {
+    "n": 118,
+    "answer": "A",
+    "area": "Física",
+    "why": "No nível da separação, as duas colunas exercem a mesma pressão: d_A·h_A = d_B·h_B. A quantidade de B não mudou e o tubo tem a mesma largura, então h_B continua igual; logo h_A também. O líquido A acrescentado apenas desce, empurra a interface e faz B subir no outro ramo.",
+    "wrong": {
+     "B": "Se só h_A crescesse, as pressões deixariam de se igualar no nível da interface.",
+     "C": "h_B não aumenta, pois não se colocou mais líquido B.",
+     "D": "h_B não muda, e h_A não pode diminuir com as mesmas densidades.",
+     "E": "h_B depende apenas do volume de B, que é o mesmo."
+    },
+    "key": [
+     "Teorema de Stevin",
+     "Vasos comunicantes"
+    ],
+    "summary": "d_A·h_A = d_B·h_B com h_B fixo: nada muda."
+   },
+   {
+    "n": 119,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "O algodoeiro é autotrófico: monta sua celulose a partir do CO₂ do ar, pela fotossíntese. A bactéria é heterotrófica e precisa receber açúcares prontos no meio de cultura, que servem de fonte de carbono para formar o polímero.",
+    "wrong": {
+     "A": "Retirar carbono do ar é o que faz a planta, não a bactéria.",
+     "B": "Fotólise da água só ocorre em organismos fotossintetizantes que liberam O₂.",
+     "C": "A união das glicoses é por desidratação, com saída de água, nos dois casos.",
+     "E": "Sintetizar macromoléculas é anabolismo, não catabolismo."
+    },
+    "key": [
+     "Autotrofia e heterotrofia",
+     "Celulose"
+    ],
+    "summary": "A bactéria precisa de açúcar pronto; a planta usa CO₂."
+   },
+   {
+    "n": 120,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "A gema apical produz auxina, que mantém dormentes as gemas laterais. Quando as lagartas a comem, essa inibição acaba e os ramos laterais começam a brotar, como numa poda.",
+    "wrong": {
+     "A": "As folhas continuam presentes e fazendo fotossíntese.",
+     "B": "O solo é úmido e as raízes estão intactas; não falta água.",
+     "D": "O meristema apical retirado não se refaz; o crescimento passa às gemas laterais.",
+     "E": "Há crescimento visível das gemas laterais."
+    },
+    "key": [
+     "Dominância apical",
+     "Auxina"
+    ],
+    "summary": "Sem gema apical, as gemas laterais brotam."
+   },
+   {
+    "n": 121,
+    "answer": "E",
+    "area": "Física",
+    "why": "A 1 m, a intensidade é I = 6 ÷ (4·3·1²) = 0,5 W/m². Sobre uma folha de 4×10⁻⁴ m² chegam 0,5 · 4×10⁻⁴ = 2×10⁻⁴ J a cada segundo. Em 650 nm o gráfico indica 60% de absorção: 0,6 · 2×10⁻⁴ = 1,2×10⁻⁴ J.",
+    "wrong": {
+     "C": "É a energia incidente, sem considerar que só 60% é absorvida.",
+     "D": "Usaria cerca de 90% de absorção, valor do pico azul e não o de 650 nm."
+    },
+    "key": [
+     "Intensidade luminosa",
+     "Espectro de absorção"
+    ],
+    "summary": "0,5 W/m² × 4×10⁻⁴ m² × 60% = 1,2×10⁻⁴ J/s."
+   },
+   {
+    "n": 122,
+    "answer": "B",
+    "area": "Biologia",
+    "why": "Os cromossomos do clone vêm do núcleo diploide da célula somática de B, com os dois alelos de cada gene nuclear. Por isso, uma condição em homozigose recessiva já estava no genótipo de B. A ovelha A forneceu o óvulo sem núcleo e C, apenas o útero.",
+    "wrong": {
+     "A": "O núcleo de A foi retirado; ela contribui só com citoplasma e DNA mitocondrial.",
+     "C": "C apenas gesta o embrião, sem transmitir genes.",
+     "D": "Nenhuma das duas fornece DNA nuclear ao clone.",
+     "E": "A não pode ser a origem, já que seu núcleo foi descartado."
+    },
+    "key": [
+     "Clonagem reprodutiva",
+     "DNA nuclear"
+    ],
+    "summary": "O DNA nuclear do clone é todo de B."
+   },
+   {
+    "n": 123,
+    "answer": "A",
+    "area": "Química",
+    "why": "Pôr água no leite baixa sua densidade, que é maior que a da água. O amido adicionado aumenta a massa dispersa por volume e leva a densidade de volta ao valor esperado, escondendo a fraude nesse teste.",
+    "wrong": {
+     "B": "Amido é carboidrato, não lipídeo.",
+     "C": "O amido é praticamente neutro.",
+     "D": "Amido não combate microrganismos; até serve de alimento a eles.",
+     "E": "Amido não age como antioxidante nem conservante."
+    },
+    "key": [
+     "Densidade",
+     "Adulteração do leite"
+    ],
+    "summary": "O amido recompõe a densidade reduzida pela água."
+   },
+   {
+    "n": 124,
+    "answer": "A",
+    "area": "Biologia",
+    "why": "A pesca continua, mas com época limitada e respeito ao período de reprodução. Assim, retira-se do ambiente só o que a população consegue repor, garantindo renda e recuperação da espécie: é o extrativismo sustentável.",
+    "wrong": {
+     "B": "Os peixes seguem em seu ambiente natural; nenhum foi criado.",
+     "C": "Não há escolha de reprodutores para obter certas características.",
+     "D": "Não se eliminam predadores; regula-se a captura humana.",
+     "E": "A reprodução ocorre livre na natureza, protegida pelo defeso."
+    },
+    "key": [
+     "Manejo sustentável",
+     "Defeso"
+    ],
+    "summary": "Pescar com limite e respeitar o defeso conserva o pirarucu."
+   },
+   {
+    "n": 125,
+    "answer": "B",
+    "area": "Biologia",
+    "why": "Para saber o que foi afetado e agir depois do alagamento, é preciso conhecer quais espécies viviam ali e em que quantidade. O levantamento e o acompanhamento da biodiversidade servem de base para resgates e para proteger as espécies endêmicas.",
+    "wrong": {
+     "A": "Potabilidade interessa ao abastecimento, não à conservação da fauna e da flora.",
+     "C": "Espécies exóticas aumentariam o desequilíbrio.",
+     "D": "Favorecer espécies de lago não protege as nativas afetadas.",
+     "E": "Espécies endêmicas não têm outro lugar para onde ir."
+    },
+    "key": [
+     "Impacto ambiental",
+     "Biodiversidade",
+     "Endemismo"
+    ],
+    "summary": "Conhecer a biodiversidade local orienta o manejo após o impacto."
+   },
+   {
+    "n": 126,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "O Aedes aegypti põe ovos junto à água parada, e suas larvas se desenvolvem dentro dela. A água retida na base das folhas das bromélias foi vista como possível criadouro, e por isso as plantas foram eliminadas.",
+    "wrong": {
+     "A": "O problema apontado é o acúmulo de água, não o abrigo de adultos.",
+     "B": "O acasalamento não depende do formato das folhas.",
+     "D": "Os adultos se alimentam de seiva e, no caso das fêmeas, de sangue.",
+     "E": "O vírus é transmitido pela picada, não pela água."
+    },
+    "key": [
+     "Ciclo do Aedes aegypti",
+     "Prevenção da dengue"
+    ],
+    "summary": "Água parada nas folhas pode abrigar larvas."
+   },
+   {
+    "n": 127,
+    "answer": "E",
+    "area": "Biologia",
+    "why": "A célula 1 reconhece a bactéria por anticorpos em sua superfície e, ativada, origina a célula 2, que libera muitos anticorpos. Um linfócito B que se torna secretor de anticorpos é um plasmócito.",
+    "wrong": {
+     "A": "Basófilos agem em alergias e não secretam anticorpos.",
+     "B": "Linfócitos T auxiliares liberam citocinas, não anticorpos.",
+     "C": "O desenho não mostra fagocitose, e sim secreção de anticorpos.",
+     "D": "Linfócitos T citotóxicos atacam células do corpo infectadas, não secretam anticorpos."
+    },
+    "key": [
+     "Imunidade humoral",
+     "Plasmócito"
+    ],
+    "summary": "Quem secreta anticorpos é o plasmócito."
+   },
+   {
+    "n": 128,
+    "answer": "A",
+    "area": "Física",
+    "why": "As gotas de água da neblina desviam a luz do farol em todas as direções. Parte dela volta para os olhos do motorista e pouca chega à pista e retorna, o que reduz o contraste e a visibilidade.",
+    "wrong": {
+     "B": "Polarizar a luz não a impediria de iluminar a pista.",
+     "C": "O problema está nas gotas suspensas no caminho da luz, não no vidro do farol.",
+     "D": "Gotas de água não se dissolvem no ar; estão suspensas.",
+     "E": "O farol emite a mesma potência; muda o caminho da luz."
+    },
+    "key": [
+     "Espalhamento da luz",
+     "Neblina"
+    ],
+    "summary": "A neblina espalha a luz do farol."
+   },
+   {
+    "n": 129,
+    "answer": "A",
+    "area": "Química",
+    "why": "No grupo 1, o carbono da ponta tem ligação dupla com O e uma ligação com H: aldeído. No grupo 2, um oxigênio liga dois carbonos: éter. No grupo 3, a hidroxila está presa diretamente ao anel aromático: fenol.",
+    "wrong": {
+     "B": "Cetona teria C=O entre dois carbonos, e éster exigiria C=O junto ao oxigênio.",
+     "C": "O grupo 1 tem H no carbono da carbonila e o 2 não tem carbonila.",
+     "D": "OH ligado a anel aromático é fenol, não álcool.",
+     "E": "Não há nitrogênio na molécula, logo não há amina."
+    },
+    "key": [
+     "Funções orgânicas"
+    ],
+    "summary": "Vanilina: aldeído, éter e fenol."
+   },
+   {
+    "n": 130,
+    "answer": "A",
+    "area": "Física",
+    "why": "A vazão que chega é aproximadamente a mesma, e vazão = área × velocidade. Ao tapar parte da saída, a área diminui e a velocidade do jato aumenta. Com maior velocidade de lançamento, a água vai mais longe.",
+    "wrong": {
+     "B": "A água é praticamente incompressível; sua densidade não muda.",
+     "C": "O volume lançado por segundo não cresce ao se estreitar a saída.",
+     "D": "A massa que sai também não aumenta.",
+     "E": "A vazão se mantém ou até cai um pouco com a obstrução."
+    },
+    "key": [
+     "Equação da continuidade",
+     "Lançamento"
+    ],
+    "summary": "Menos área de saída, mais velocidade, maior alcance."
+   },
+   {
+    "n": 131,
+    "answer": "E",
+    "area": "Química",
+    "why": "O H₂ perde elétrons de um lado, formando H⁺, que atravessa a membrana; os elétrons passam pelo circuito. Do outro lado, O₂, H⁺ e elétrons se juntam e formam água. Somando as etapas, elétrons e H⁺ se cancelam: 2 H₂ + O₂ → 2 H₂O.",
+    "wrong": {
+     "A": "É a autoionização da água, que não envolve H₂ nem O₂.",
+     "B": "O produto é água, e não íons O²⁻ livres; além disso a carga não está balanceada.",
+     "C": "Água é produto, não reagente, e elétrons não aparecem na equação global.",
+     "D": "H⁺ é intermediário e H₂ é consumido, não formado."
+    },
+    "key": [
+     "Célula a combustível",
+     "Oxirredução"
+    ],
+    "summary": "Hidrogênio + oxigênio → água + energia elétrica."
+   },
+   {
+    "n": 132,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "Cada embrião veio de uma fecundação própria, com óvulo e espermatozoide diferentes, então os gêmeos são dizigóticos. O sexo de cada um depende do seu espermatozoide (X ou Y), podendo coincidir ou não. O congelamento não altera isso.",
+    "wrong": {
+     "A": "Dizigóticos não precisam ter o mesmo sexo.",
+     "B": "Monozigóticos surgem da divisão de um único embrião, o que não aconteceu.",
+     "C": "Eles podem ser de sexos diferentes, mas não obrigatoriamente.",
+     "E": "Não vieram de um só zigoto."
+    },
+    "key": [
+     "Gêmeos dizigóticos",
+     "Fertilização in vitro"
+    ],
+    "summary": "Dois zigotos: gêmeos fraternos, com sexos iguais ou não."
+   },
+   {
+    "n": 133,
+    "answer": "D",
+    "area": "Física",
+    "why": "Ligada: 158 W · 4 h = 632 Wh. Em espera: 1 W · 20 h = 20 Wh. A fração é 20 ÷ (632 + 20) = 20/652 ≈ 0,031, cerca de 3%.",
+    "wrong": {
+     "B": "É 1/158, comparação só das potências, sem considerar os tempos."
+    },
+    "key": [
+     "Energia elétrica",
+     "Porcentagem"
+    ],
+    "summary": "20 Wh em 652 Wh ≈ 3%."
+   },
+   {
+    "n": 134,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "O treino em altitude melhora a oferta e o uso de oxigênio pelos músculos. Com mais piruvato indo para as mitocôndrias, menos dele vira lactato. No teste de esforço, isso aparece como menor nível de lactato no sangue.",
+    "wrong": {
+     "A": "Glicemia mais alta não indica maior uso da via aeróbica.",
+     "B": "O teor de proteínas do sangue não mede a via energética usada.",
+     "D": "O ar rarefeito estimula a produção de hemácias, que aumentam.",
+     "E": "Na via aeróbica o piruvato é consumido, não se acumula."
+    },
+    "key": [
+     "Respiração aeróbica",
+     "Fermentação láctica"
+    ],
+    "summary": "Mais respiração aeróbica, menos lactato."
+   },
+   {
+    "n": 135,
+    "answer": "B",
+    "area": "Química",
+    "why": "Divide-se o calor liberado pelo número de carbonos da fórmula. Etanol: 1 368/2 = 684; metano: 890; metanol: 726; acetileno: 1 301/2 = 650,5; carvão: 355 kJ por mol de C. O maior é o do metano.",
+    "wrong": {
+     "A": "Libera mais por mol de combustível, mas tem 2 carbonos: 684 kJ por mol de C.",
+     "C": "Fornece 726 kJ por mol de C, menos que o metano.",
+     "D": "Com 2 carbonos, rende só 650,5 kJ por mol de C.",
+     "E": "Tem o menor valor da lista: 355 kJ por mol de C."
+    },
+    "key": [
+     "Entalpia de combustão",
+     "Eficiência por carbono"
+    ],
+    "summary": "Metano: 890 kJ por mol de carbono, o maior."
+   },
+   {
+    "n": 136,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "A fração 3/4 vale 0,75. Somando à parte inteira: 22 + 0,75 = 22,75 polegadas.",
+    "wrong": {
+     "D": "É 22 · 3/4: multiplica em vez de somar a fração."
+    },
+    "key": [
+     "Número misto",
+     "Decimal"
+    ],
+    "summary": "22 + 3/4 = 22,75."
+   },
+   {
+    "n": 137,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Se F = f, no ano passado M = 1,5f e o custo total foi 2,5f. Agora M = 0,7 · 1,5f = 1,05f e F = 1,45f, cuja soma é também 2,5f. Como o custo total não mudou, o mesmo V exige o mesmo L.",
+    "wrong": {
+     "A": "Vem de somar −30% e +45% diretamente, ignorando que M e F têm valores diferentes.",
+     "B": "É a média simples de −30% e +45%, sem ponderar pelos custos."
+    },
+    "key": [
+     "Porcentagem",
+     "Expressões algébricas"
+    ],
+    "summary": "1,05f + 1,45f = 2,5f: custo e lucro não mudam."
+   },
+   {
+    "n": 138,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Aplicando cada taxa ao valor pago: 5% de 6 = 0,30; 20% de 5 = 1,00; 25% de 16 = 4,00. A soma é 0,30 + 1,00 + 4,00 = R$ 5,30.",
+    "wrong": {
+     "B": "Usa o preço unitário e esquece que há duas unidades de leite e de refrigerante."
+    },
+    "key": [
+     "Porcentagem"
+    ],
+    "summary": "0,30 + 1,00 + 4,00 = 5,30."
+   },
+   {
+    "n": 139,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Sendo s a quantidade de suaves (igual à de fortes), t de tradicionais e e de extrafortes: t + 2s + e = 12, com t ≥ 2, s ≥ 1 e e ≥ 1. Para s = 1, 2, 3 e 4 há 8, 6, 4 e 2 possibilidades de (t, e). Total: 8 + 6 + 4 + 2 = 20 kits.",
+    "key": [
+     "Contagem",
+     "Equação com restrições"
+    ],
+    "summary": "8 + 6 + 4 + 2 = 20 kits."
+   },
+   {
+    "n": 140,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O grupo O é o que falta: 100% − 25% − 25% − 30% = 20%. AB⁺ representa 0,30 · 0,60 = 0,18 e O⁻, 0,20 · 0,40 = 0,08. Como não há sobreposição, a probabilidade é 0,18 + 0,08 = 0,26.",
+    "wrong": {
+     "A": "Soma 0,18 + 0,12, usando O⁺ no lugar de O⁻.",
+     "E": "Multiplica 0,18 por 0,08, mas \"ou\" entre casos exclusivos pede soma."
+    },
+    "key": [
+     "Probabilidade",
+     "Eventos exclusivos"
+    ],
+    "summary": "0,18 (AB⁺) + 0,08 (O⁻) = 0,26."
+   },
+   {
+    "n": 141,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Mb/s significa megabits por segundo. Megabit mede quantidade (volume) de dados e segundo mede tempo, portanto a taxa é volume de dados dividido por tempo.",
+    "wrong": {
+     "B": "Não há medida de distância na unidade.",
+     "C": "Está invertida: daria segundos por megabit.",
+     "D": "Nenhuma das duas grandezas aparece em Mb/s.",
+     "E": "Isso seria velocidade de deslocamento, como m/s."
+    },
+    "key": [
+     "Grandezas e unidades",
+     "Razão"
+    ],
+    "summary": "Mb/s = dados ÷ tempo."
+   },
+   {
+    "n": 142,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Numa pirâmide, o número de arestas é o dobro do número de lados da base: 10 arestas indicam base pentagonal. Ao colar, a base da pirâmide e uma base do prisma somem. Restam 5 faces laterais da pirâmide, 5 do prisma e 1 base: 11 faces.",
+    "wrong": {
+     "B": "Conta também as duas faces coladas, que ficam internas."
+    },
+    "key": [
+     "Poliedros",
+     "Arestas e faces"
+    ],
+    "summary": "5 + 5 + 1 = 11 faces."
+   },
+   {
+    "n": 143,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O menor círculo que contém o quadrado é o que passa pelos quatro vértices. De C(7; 3) e D(5; 7) obtém-se A(1; 5) e B(3; 1); o centro, ponto médio de AC, é (4; 4), e r² = 3² + 1² = 10. Desenvolvendo (x − 4)² + (y − 4)² = 10: x² + y² − 8x − 8y + 22 = 0.",
+    "wrong": {
+     "A": "Tem o raio certo, mas o centro na origem.",
+     "C": "O centro seria (8; 6), fora do centro do quadrado.",
+     "D": "O centro seria (6; 5), ponto médio do lado CD.",
+     "E": "Os sinais dão centro (−4; −4), e o raio está mal colocado."
+    },
+    "key": [
+     "Equação da circunferência",
+     "Quadrado inscrito"
+    ],
+    "summary": "Centro (4; 4) e r² = 10."
+   },
+   {
+    "n": 144,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Em ordem crescente: 44, 44, 48, 52, 56, 62. Com seis valores, a mediana é a média dos dois centrais: (48 + 52) ÷ 2 = 50.",
+    "wrong": {
+     "A": "É a moda, o valor mais repetido.",
+     "B": "É a média de março e abril (44 e 48) na tabela, sem ordenar os dados.",
+     "D": "É a média aritmética dos seis valores (306 ÷ 6)."
+    },
+    "key": [
+     "Mediana"
+    ],
+    "summary": "(48 + 52)/2 = 50."
+   },
+   {
+    "n": 145,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "A faixa sombreada tem a mesma altura da bancada, então a razão entre áreas é igual à razão entre larguras. A nova largura é 35% de 200 = 70 cm. O aumento é 70 − 5 = 65 cm.",
+    "wrong": {
+     "E": "É a nova largura total, não o quanto ela aumenta."
+    },
+    "key": [
+     "Porcentagem",
+     "Área do retângulo"
+    ],
+    "summary": "70 − 5 = 65 cm."
+   },
+   {
+    "n": 146,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "O ponto mais alto da curva vermelha está no dia 4, perto de 19 °C. O ponto mais baixo da curva azul está no dia 2, perto de 1 °C.",
+    "wrong": {
+     "A": "No dia 10 está a menor máxima e no dia 5, a maior mínima.",
+     "B": "O dia 2 está certo, mas no dia 10 a máxima é a menor do período.",
+     "C": "Nenhum dos dois dias corresponde aos extremos pedidos.",
+     "D": "O dia 4 está certo, mas no dia 5 ocorre a maior temperatura mínima."
+    },
+    "key": [
+     "Leitura de gráficos"
+    ],
+    "summary": "Pico da máxima no dia 4, fundo da mínima no dia 2."
+   },
+   {
+    "n": 147,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Por dia são 7,5 dL = 0,75 L; em 30 dias, 0,75 · 30 = 22,5 L. O custo é 22,5 · 1,98 = R$ 44,55.",
+    "wrong": {
+     "B": "É a quantidade de litros no mês, não o custo.",
+     "E": "Converte errado, como se 7,5 dL fossem 7,5 L."
+    },
+    "key": [
+     "Conversão de unidades",
+     "Multiplicação"
+    ],
+    "summary": "22,5 L × 1,98 = 44,55."
+   },
+   {
+    "n": 148,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "O tabuleiro mede 4·3·10² + (20² − 3·10²) = 1 200 + 100 = 1 300 cm². Para o disco ficar inteiro em um círculo, seu centro deve estar a no máximo 10 − r do centro dele: área 4·3·(10 − r)². De 12(10 − r)²/1 300 < 0,6 vem (10 − r)² < 65, ou r > 1,94. O menor inteiro é 2.",
+    "wrong": {
+     "B": "Também atende à condição (cerca de 33%), mas não é o menor valor."
+    },
+    "key": [
+     "Probabilidade geométrica",
+     "Área do círculo"
+    ],
+    "summary": "(10 − r)² < 65 → r mínimo = 2 cm."
+   },
+   {
+    "n": 149,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Carro I: 1 200/48 · 20 + 1 800/32 · 20 = 500 + 1 125 = 1 625 MJ. Carro II: 1 200/50 · 25 + 1 800/45 · 25 = 600 + 1 000 = 1 600 MJ. O carro II gasta menos.",
+    "wrong": {
+     "A": "Esse valor não corresponde ao consumo nos 3 000 km.",
+     "B": "600 MJ é a parcela de cidade do carro II.",
+     "C": "O valor do carro I está certo, mas é maior que o do II.",
+     "D": "64 é só o número de trechos (24 + 40), sem multiplicar por 25 MJ."
+    },
+    "key": [
+     "Razão e proporção"
+    ],
+    "summary": "1 625 MJ contra 1 600 MJ: carro II."
+   },
+   {
+    "n": 150,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Tempo = distância ÷ velocidade. No trajeto I: 100/50 = 2 h. No II: 120/80 = 1,5 h = 90 minutos, que é o menor tempo.",
+    "wrong": {
+     "A": "Ser mais curto não garante ser mais rápido; aqui leva 2 h.",
+     "B": "100/50 dá 2 horas, não 30 minutos.",
+     "C": "Somar comprimento e velocidade não informa o tempo.",
+     "D": "O trajeto está certo, mas a diferença entre as duas grandezas não mede tempo."
+    },
+    "key": [
+     "Velocidade média"
+    ],
+    "summary": "II: 120 ÷ 80 = 1,5 h = 90 min."
+   },
+   {
+    "n": 151,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Cada parte é proporcional a investimento × tempo. Em milhares de reais vezes meses: 5·6 = 30, 4·18 = 72 e 6·18 = 108, total 210. Quem saiu recebe 30/210 = 1/7 de 21 000, isto é, R$ 3 000,00.",
+    "wrong": {
+     "E": "Divide o lucro igualmente entre os três sócios."
+    },
+    "key": [
+     "Divisão proporcional"
+    ],
+    "summary": "30/210 de 21 000 = 3 000."
+   },
+   {
+    "n": 152,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "O vértice está em x = −4,8/(2·(−0,24)) = 10, com y = 24; então D₁ = √(10² + 24²) = 26. Em x = 15, y = −54 + 72 = 18, e D₂ = √(15² + 18²) = √549 ≈ 23,4. Com D₁ ≥ 25 e D₂ entre 23 e 25, o nível é 4.",
+    "wrong": {
+     "A": "Exigiria as duas distâncias menores que 23.",
+     "B": "Exigiria D₂ < 23, mas ela é cerca de 23,4.",
+     "C": "Exigiria D₁ < 25, mas ela vale 26; 24 é só a altura do vértice.",
+     "E": "Exigiria D₂ ≥ 25."
+    },
+    "key": [
+     "Vértice da parábola",
+     "Distância entre pontos"
+    ],
+    "summary": "D₁ = 26 e D₂ ≈ 23,4 → nível 4."
+   },
+   {
+    "n": 154,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "À vista, sobram 1 000, que rendem dois meses: 1 000 · 1,01² = 1 020,10. Parcelado, restam 60 000 → 60 600 − 30 000 = 30 600 → 30 906 − 30 000 = 906. O saldo maior é R$ 1 020,10.",
+    "wrong": {
+     "A": "Esquece os juros sobre o que ficou aplicado.",
+     "B": "Conta apenas um mês de rendimento."
+    },
+    "key": [
+     "Juros compostos"
+    ],
+    "summary": "1 000 × 1,01² = 1 020,10 > 906."
+   },
+   {
+    "n": 155,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Ao sair da loja, o carro passa a valer 80 000 · 0,90 = 72 000. Depois, perder 12% ao ano equivale a multiplicar por 0,88 a cada ano. Logo V = 72 000 · 0,88ᵗ.",
+    "wrong": {
+     "B": "0,12 é a parte perdida, não a que permanece.",
+     "C": "Soma 10% e 12% numa só taxa e a repete todo ano.",
+     "D": "Usa a taxa de perda somada como se fosse o que resta.",
+     "E": "Ignora a queda inicial de 10% e usa a fração perdida."
+    },
+    "key": [
+     "Função exponencial",
+     "Taxa percentual"
+    ],
+    "summary": "72 000 iniciais, fator 0,88 por ano."
+   },
+   {
+    "n": 156,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Um milímetro tem 1 000 micrômetros. Então 0,75 µm = 0,75 · 10⁻³ mm = 7,5 × 10⁻⁴ mm.",
+    "wrong": {
+     "E": "É o valor em metros: 0,75 · 10⁻⁶ m."
+    },
+    "key": [
+     "Notação científica",
+     "Unidades de comprimento"
+    ],
+    "summary": "0,75 × 10⁻³ mm = 7,5 × 10⁻⁴ mm."
+   },
+   {
+    "n": 157,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Um trilhão é mil bilhões: 10³ · 10⁹ = 10¹². O denominador é o 1 seguido de 12 zeros.",
+    "wrong": {
+     "A": "9 zeros correspondem a um bilhão.",
+     "E": "15 zeros correspondem a um quatrilhão."
+    },
+    "key": [
+     "Potências de 10"
+    ],
+    "summary": "1 trilhão = 10¹², 12 zeros."
+   },
+   {
+    "n": 158,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "D₁ (coluna 1) dá maior nota, 4, a C₃. D₂ escolhe, entre os restantes, C₁, com 4. D₃ escolhe C₅, com 3, e D₄ fica com C₂, com 4 contra 2 de C₄. Sobra C₄ para D₅.",
+    "wrong": {
+     "A": "C₁ já foi escolhido por D₂.",
+     "B": "C₂ já foi escolhido por D₄.",
+     "C": "C₃ já foi escolhido por D₁.",
+     "E": "C₅ tem a maior nota de D₅, mas já havia sido escolhido por D₃."
+    },
+    "key": [
+     "Matrizes",
+     "Leitura de tabela"
+    ],
+    "summary": "C₃, C₁, C₅, C₂ saem antes; resta C₄."
+   },
+   {
+    "n": 159,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "As x blusas, pagas em dinheiro, dão 10x. São 1 800 − x vestidos: 1/3 rende R$ 30 e 2/3, no cartão, rendem R$ 27. Em média, 10 + 18 = 28 reais por vestido. Total: 10x + 28(1 800 − x) = 50 400 − 18x.",
+    "wrong": {
+     "D": "Troca as frações: supõe 2/3 em dinheiro e 1/3 no cartão (29 reais por vestido).",
+     "E": "Ignora o desconto do cartão e usa R$ 30 em todos os vestidos."
+    },
+    "key": [
+     "Função afim",
+     "Porcentagem"
+    ],
+    "summary": "10x + 28(1 800 − x) = 50 400 − 18x."
+   },
+   {
+    "n": 160,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "O canteiro I tem lados 10 e 80/10 = 8 m. O triângulo retângulo tem hipotenusa 10 e cateto 8, logo o outro cateto, lado maior de III, é 6 m. Como a razão entre os lados é 0,8, as áreas são II = 8 · 6,4 = 51,2 e III = 6 · 4,8 = 28,8. A diferença é 22,4 m².",
+    "wrong": {
+     "E": "Trata os canteiros como quadrados: 64 − 36."
+    },
+    "key": [
+     "Semelhança",
+     "Teorema de Pitágoras"
+    ],
+    "summary": "51,2 − 28,8 = 22,40 m²."
+   },
+   {
+    "n": 161,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Como todos têm quatro semestres, a menor média é a da menor soma. As somas são: I = 25, II = 25, III = 26, IV = 24 e V = 26. A criança IV tem média 24/4 = 6.",
+    "wrong": {
+     "A": "Soma 25, média 6,25.",
+     "B": "Soma 25, média 6,25.",
+     "C": "Soma 26, média 6,5.",
+     "E": "Soma 26, média 6,5."
+    },
+    "key": [
+     "Média aritmética"
+    ],
+    "summary": "Criança IV: 24 doses, média 6."
+   },
+   {
+    "n": 162,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Com f(t) = at² + bt + 30, os pontos (1; 31,5) e (2; 32) dão a + b = 1,5 e 4a + 2b = 2. Daí a = −0,5 e b = 2. Em 2026, t = 5: f(5) = −12,5 + 10 + 30 = 27,5.",
+    "wrong": {
+     "C": "É o valor em t = 4 (2025), pela simetria da parábola."
+    },
+    "key": [
+     "Função quadrática"
+    ],
+    "summary": "f(t) = −0,5t² + 2t + 30; f(5) = 27,5."
+   },
+   {
+    "n": 163,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Das vendas: 6c + 15f = 780 e 5c + 8f = 470, com solução c = 30 e f = 40. José recebeu 4 · 30 = 120 pela calabresa; os outros 400 vieram de 400/40 = 10 pizzas de frango. Total: 4 + 10 = 14.",
+    "key": [
+     "Sistema linear"
+    ],
+    "summary": "4 de calabresa + 10 de frango = 14."
+   },
+   {
+    "n": 164,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "O centro da bola só chega a 3 cm das bordas, então ele se move num quadrado de 200 cm de lado. Com ângulos iguais nas batidas, todos os trechos têm a mesma inclinação m. Na horizontal o centro anda 100 + 200 + 100 = 400 cm; na vertical desce de 143 a 3 e sobe de 3 a 203: 340 cm. Logo m = 0,85, e no primeiro trecho a bola desce 85 cm: d = 143 − 85 = 58 cm.",
+    "wrong": {
+     "B": "É 58 − 3, a distância da bola até a borda, e não do seu centro, como na figura.",
+     "D": "Soma 3 cm do raio que já estão incluídos na medida."
+    },
+    "key": [
+     "Reflexão",
+     "Semelhança de triângulos"
+    ],
+    "summary": "Descida total proporcional: 143 − 0,85 · 100 = 58 cm."
+   },
+   {
+    "n": 165,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "A manta é a diferença entre dois cilindros. Material I: 3·(11² − 10²)·100 = 6 300 cm³, custo 6,3 · 26 = R$ 163,80. Material II: 3·(12² − 10²)·100 = 13 200 cm³, custo 13,2 · 12 = R$ 158,40. O II sai R$ 5,40 mais barato.",
+    "wrong": {
+     "A": "Espessura menor não basta: o preço por volume é bem maior.",
+     "B": "O custo de I é maior, não menor.",
+     "C": "O preço por cm³ sozinho não decide, pois o volume do II é maior.",
+     "D": "A diferença correta entre 163,80 e 158,40 é 5,40."
+    },
+    "key": [
+     "Volume do cilindro",
+     "Custo"
+    ],
+    "summary": "163,80 − 158,40 = 5,40 a favor do II."
+   },
+   {
+    "n": 166,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Na malha, o refeitório ocupa 10 cm por 20 cm. Na escala 1 : 80, isso corresponde a 8 m por 16 m, ou 128 m². Com redução de 25%: 0,75 · 128 = 96 m².",
+    "wrong": {
+     "A": "Resulta de aumentar 25% em vez de reduzir (1,25 · 128)."
+    },
+    "key": [
+     "Escala",
+     "Porcentagem",
+     "Área"
+    ],
+    "summary": "8 m × 16 m × 0,75 = 96 m²."
+   },
+   {
+    "n": 167,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "O registro coincide quando o número do dia é igual ao do mês: 01/01, 02/02, ..., 12/12. São 12 datas entre 365 igualmente prováveis: 12/365.",
+    "wrong": {
+     "B": "Não há 30 datas com dia igual ao mês, pois só existem 12 meses.",
+     "C": "144 conta todas as datas com dia até 12, que são ambíguas, mas não iguais nos dois formatos.",
+     "D": "Consideraria uma data em cada doze, mas é uma por mês.",
+     "E": "O total de casos é 365, não 30."
+    },
+    "key": [
+     "Probabilidade"
+    ],
+    "summary": "Uma data por mês: 12/365."
+   },
+   {
+    "n": 168,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Olhando perpendicularmente a α, cada andar ocupa até 3 larguras de bloco. De baixo para cima: dois blocos nas pontas com vão no meio; andar completo; só o bloco central; andar completo; dois blocos, deixando vazia a posição da esquerda. A silhueta com essa sequência é a da letra E.",
+    "wrong": {
+     "A": "Falta o vão entre os dois blocos do andar de baixo.",
+     "B": "O topo não é completo, e o andar de baixo tem vão.",
+     "C": "O bloco do meio da pilha é central, não lateral.",
+     "D": "Os andares aparecem deslocados, mas os andares completos ficam alinhados."
+    },
+    "key": [
+     "Projeção ortogonal",
+     "Visão espacial"
+    ],
+    "summary": "Vão embaixo, bloco central no meio e topo deslocado: E."
+   },
+   {
+    "n": 169,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Quem tirou 5 acertou tudo, e no N5 as alternativas A, B, C e E têm 0%: o gabarito é D. No N4, D tem 100% − (0 + 5 + 20 + 15)% = 60%. Somando cada grupo pelo seu peso: 20%·0 + 15%·10% + 15%·20% + 30%·25% + 10%·60% + 10%·100% = 1,5 + 3 + 7,5 + 6 + 10 = 28%.",
+    "wrong": {
+     "A": "Conta apenas o grupo N5.",
+     "B": "Soma só os grupos N0 a N3 (1,5 + 3 + 7,5) e esquece N4 e N5."
+    },
+    "key": [
+     "Média ponderada",
+     "Gráficos"
+    ],
+    "summary": "Gabarito D; total ponderado = 28%."
+   },
+   {
+    "n": 170,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Todas as distribuições são simétricas, com média 0, então o desvio padrão cresce quando as notas ficam longe de 0. O usuário 2 só tem notas −1 e 1, os extremos: desvio 1, o maior possível. Os demais têm notas em valores intermediários.",
+    "wrong": {
+     "A": "Todas as notas são 0: desvio nulo, o menor de todos.",
+     "C": "Notas espalhadas por igual: desvio de cerca de 0,71.",
+     "D": "Notas concentradas no centro: desvio de cerca de 0,55.",
+     "E": "Há notas fora dos extremos: desvio de cerca de 0,82."
+    },
+    "key": [
+     "Desvio padrão"
+    ],
+    "summary": "Só notas extremas → maior dispersão."
+   },
+   {
+    "n": 172,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O consumo atual é (480 + 30) ÷ 30 = 17 milhões de m³ por dia. Pela meta, só se gastam 75% do volume útil em 30 dias: 360 ÷ 30 = 12 milhões por dia. A redução é 17 − 12 = 5 milhões.",
+    "wrong": {
+     "D": "Esquece a reserva técnica no consumo atual: 16 − 12 = 4."
+    },
+    "key": [
+     "Porcentagem",
+     "Média diária"
+    ],
+    "summary": "17 − 12 = 5 milhões de m³/dia."
+   },
+   {
+    "n": 173,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Sendo L o comprimento, paredes e teto somam 2·2,8·(3 + L) + 3L = 16,8 + 8,6L. Descontam-se a porta (2,2 m²) e as janelas (2 · 1,5 = 3 m²). De 16,8 + 8,6L − 5,2 = 41,7 vem 8,6L = 30,1 e L = 3,5 m.",
+    "wrong": {
+     "A": "É a altura do quarto; usada como comprimento, daria área menor."
+    },
+    "key": [
+     "Área lateral",
+     "Equação do 1º grau"
+    ],
+    "summary": "8,6L = 30,1 → L = 3,5 m."
+   },
+   {
+    "n": 174,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Cada linha da malha vale 3 500 ÷ 7 = 500, então janeiro teve 2 000 e fevereiro, 3 000: média 2 500. Para novembro e dezembro: E(11) = 1 500 + 2 000·1,079 = 3 658 e E(12) = 1 500 + 2 000·1,114 = 3 728, média 3 693. A diferença é 3 693 − 2 500 = 1 193.",
+    "key": [
+     "Logaritmo",
+     "Média",
+     "Leitura de gráfico"
+    ],
+    "summary": "3 693 − 2 500 = 1 193."
+   },
+   {
+    "n": 175,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Se θ é o ângulo entre OM e OP, o triângulo OPT é retângulo em P e OT = 2/sen θ, com θ = πt/60. Perto de t = 0 o seno é quase zero e c cresce sem limite; quando t chega a 30, sen θ = 1 e c tende a 2. A curva cai rápido e depois suaviza até 2.",
+    "wrong": {
+     "A": "A reta vertical diria que tudo ocorre em um único instante.",
+     "B": "A queda não é linear e o valor final não é 0.",
+     "C": "O valor final é 2, mas a variação não é linear.",
+     "D": "O formato lembra o correto, mas c não chega a 0: em N, T coincide com N e OT = 2."
+    },
+    "key": [
+     "Trigonometria no triângulo retângulo",
+     "Gráfico de função"
+    ],
+    "summary": "c = 2/sen(πt/60): cai de valores enormes até 2."
+   },
+   {
+    "n": 176,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "O móvel em L cabe em um quadrado de 3,5 m de lado, então a cozinha avança 1,5 m para a esquerda e 1,5 m para baixo. O quarto, para continuar retangular, fica 4 × 2,5 = 10 m². A sala tinha 6,5·4 − 2·2 = 22 m²; perde 1,5·2 = 3 m² e ganha a faixa de 0,5·1,5 = 0,75 m² que sobrou do quarto: 19,75 m².",
+    "wrong": {
+     "C": "Esquece que a sobra de 0,75 m² do quarto passa para a sala, e assim o quarto não fica retangular."
+    },
+    "key": [
+     "Área de figuras planas",
+     "Planta baixa"
+    ],
+    "summary": "Sala 22 − 3 + 0,75 = 19,75; quarto 4 × 2,5 = 10."
+   },
+   {
+    "n": 177,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "A obra tem 85 · 73 = 6 205 cm². A razão entre as áreas é 62,05/6 205 = 1/100. Como a razão entre áreas é o quadrado da escala, a escala é 1 : 10.",
+    "wrong": {
+     "E": "100 é a razão entre as áreas; a escala compara comprimentos."
+    },
+    "key": [
+     "Escala",
+     "Razão entre áreas"
+    ],
+    "summary": "√(1/100) = 1/10."
+   },
+   {
+    "n": 178,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "A cada giro a moto avança o comprimento da roda: dianteira 3 · 0,8 = 2,4 m; traseira 3 · 0,6 = 1,8 m. Em 3 600 m são 1 500 e 2 000 giros. A traseira dá 500 giros a mais.",
+    "wrong": {
+     "C": "É o total de giros da roda dianteira, não a diferença."
+    },
+    "key": [
+     "Comprimento da circunferência"
+    ],
+    "summary": "2 000 − 1 500 = 500 giros."
+   },
+   {
+    "n": 179,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Pelo princípio multiplicativo, 3 (P–Q) · x (Q–R) · y (R–S) · 2 (S–T) = 30, então x·y = 30/(3·2) = 5. Como 5 é primo e x > y, tem-se x = 5 e y = 1. Logo a quantidade pedida é igual a 30/(3 × 2).",
+    "wrong": {
+     "B": "As etapas são sucessivas; os números de estradas se multiplicam, não se somam.",
+     "C": "Desconta só as duas estradas S–T e esquece as três de P–Q.",
+     "D": "Subtrair não desfaz uma multiplicação de possibilidades.",
+     "E": "Soma e subtrai, quando a contagem é multiplicativa."
+    },
+    "key": [
+     "Princípio multiplicativo"
+    ],
+    "summary": "x·y = 5 com x > y → x = 5."
+   },
+   {
+    "n": 180,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "A massa de 71 kg está na linha 71 a 80, e a altura de 1,71 m, na coluna 1,71 a 1,80. Nessa célula há D-30 e D-33, com D-30 em negrito, que é a mais adequada.",
+    "wrong": {
+     "A": "D-26 só aparece para massas menores.",
+     "B": "D-28 em negrito é da linha de 61 a 70 kg ou da coluna até 1,70 m.",
+     "D": "D-33 é a segunda opção dessa célula, sem destaque.",
+     "E": "D-36 é indicada para pessoas mais pesadas e altas."
+    },
+    "key": [
+     "Leitura de tabela"
+    ],
+    "summary": "Linha 71–80, coluna 1,71–1,80: D-30."
+   }
+  ],
+  "2025|2º dia · Caderno 5 Amarelo": [
+   {
+    "n": 91,
+    "answer": "C",
+    "area": "Física",
+    "why": "Fluido é líquido ou gás, como o ar. A irradiação leva energia por ondas eletromagnéticas, sobretudo no infravermelho, e acontece até no vácuo. Por isso é o único processo da lista que aquece a mariposa sem precisar do ar.",
+    "wrong": {
+     "A": "Reflexão é mudança de direção da onda ao bater em uma superfície, não um processo de transferência de calor.",
+     "B": "Refração é a passagem da luz de um meio para outro.",
+     "D": "Dispersão é a separação da luz em cores.",
+     "E": "Convecção depende justamente do movimento de um fluido."
+    },
+    "key": [
+     "Transferência de calor",
+     "Irradiação"
+    ],
+    "summary": "Irradiação dispensa meio material."
+   },
+   {
+    "n": 92,
+    "answer": "B",
+    "area": "Biologia",
+    "why": "Esses sapos não fabricam o veneno: eles o acumulam a partir dos insetos que comem na natureza. No cativeiro a dieta é outra, sem a fonte das toxinas, e o animal cresce sem veneno.",
+    "wrong": {
+     "A": "A umidade não fornece as substâncias tóxicas.",
+     "C": "O animal não perdeu a capacidade por adaptação; faltou a matéria-prima.",
+     "D": "O comportamento não é a origem do veneno.",
+     "E": "Animais capturados também deixam de ser tóxicos, o que descarta causa genética."
+    },
+    "key": [
+     "Cadeia alimentar",
+     "Toxinas da dieta"
+    ],
+    "summary": "Sem a presa tóxica, não há veneno."
+   },
+   {
+    "n": 93,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "O vírus inativado não causa a doença, mas seus antígenos são reconhecidos pelo sistema imune. O corpo passa a produzir anticorpos, que são proteínas capazes de neutralizar o vírus, e forma células de memória.",
+    "wrong": {
+     "A": "O antígeno não destrói o vírus; ele estimula a defesa.",
+     "B": "Aglutinar é ação de anticorpos, não do antígeno.",
+     "C": "Imunoglobulinas prontas estão no soro, não na vacina.",
+     "E": "A vacina faz surgir novos anticorpos, em vez de manter os que já existiam."
+    },
+    "key": [
+     "Vacina",
+     "Imunização ativa"
+    ],
+    "summary": "Antígeno na vacina → o corpo produz anticorpos."
+   },
+   {
+    "n": 94,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "O capim-gordura invade grandes áreas e disputa luz, água e nutrientes com as plantas locais. Como leva vantagem, com o tempo as nativas perdem espaço e a diversidade do Cerrado cai.",
+    "wrong": {
+     "A": "A dominância de uma única espécie reduz os nichos.",
+     "B": "Assoreamento vem de erosão e acúmulo de sedimentos, não da competição entre plantas.",
+     "C": "A cobertura por capim não impede a água de entrar no solo.",
+     "E": "O capim seco é combustível e tende a intensificar o fogo."
+    },
+    "key": [
+     "Espécie exótica invasora",
+     "Competição"
+    ],
+    "summary": "Invasora competitiva reduz as espécies nativas."
+   },
+   {
+    "n": 95,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "O lagarto vive em deserto, com clima seco e comida escassa em parte do ano. No Brasil, o ambiente mais parecido é a Caatinga, semiárida e com longas estiagens, onde adaptações semelhantes seriam vantajosas.",
+    "wrong": {
+     "A": "O Cerrado tem estação seca, mas chove bem mais que no semiárido.",
+     "B": "Os Pampas são campos de clima subtropical, com chuva o ano todo.",
+     "D": "A restinga é litorânea e úmida.",
+     "E": "O Pantanal é uma planície alagável, com alimento abundante."
+    },
+    "key": [
+     "Adaptação",
+     "Biomas brasileiros"
+    ],
+    "summary": "Deserto lembra a Caatinga, o bioma semiárido."
+   },
+   {
+    "n": 96,
+    "answer": "D",
+    "area": "Química",
+    "why": "Na destilação a água vira vapor e depois é condensada, deixando os sais para trás. O resultado é água quase sem íons, útil em laboratório e em baterias, mas inadequada para beber no lugar da água comum.",
+    "wrong": {
+     "A": "Água dura é o oposto: rica em cálcio e magnésio.",
+     "B": "Água pesada é formada com deutério.",
+     "C": "O nome não indica retirada de sais.",
+     "E": "Água oxigenada é solução de peróxido de hidrogênio."
+    },
+    "key": [
+     "Destilação",
+     "Separação de misturas"
+    ],
+    "summary": "Água sem sais dissolvidos = destilada."
+   },
+   {
+    "n": 97,
+    "answer": "A",
+    "area": "Biologia",
+    "why": "No escuro a pupila se abre para captar mais luz. Quando o flash dispara, não há tempo de ela se fechar, e muita luz entra, chega à retina e volta refletida com a cor dos vasos sanguíneos.",
+    "wrong": {
+     "B": "No escuro a pupila fica aberta, não retraída.",
+     "C": "A pupila retraída deixaria entrar menos luz.",
+     "D": "A pupila não se retrai no escuro, e o efeito não depende de menos luz nos cones.",
+     "E": "Pupila dilatada deixa entrar mais luz de todas as cores, não menos."
+    },
+    "key": [
+     "Olho humano",
+     "Pupila"
+    ],
+    "summary": "Pupila aberta + flash = reflexo vermelho da retina."
+   },
+   {
+    "n": 98,
+    "answer": "E",
+    "area": "Biologia",
+    "why": "A toxina fica nas gônadas e vísceras. Se esses órgãos forem retirados inteiros, ela não se espalha pela carne que será servida. Como resiste ao calor, essa é a medida eficaz.",
+    "wrong": {
+     "A": "O cativeiro, por si só, não garante peixe sem toxina.",
+     "B": "O modo de pesca não muda o conteúdo dos órgãos.",
+     "C": "A toxina é termoestável: cozinhar ou fritar não a destrói.",
+     "D": "Higiene evita micróbios, mas não elimina uma toxina do próprio peixe."
+    },
+    "key": [
+     "Toxinas",
+     "Termoestabilidade"
+    ],
+    "summary": "Retirar as vísceras sem rompê-las evita contaminar a carne."
+   },
+   {
+    "n": 99,
+    "answer": "A",
+    "area": "Biologia",
+    "why": "Enzimas que trabalham em meio ácido e quebram macromoléculas ficam nos lisossomos. Se falta a lipase ácida, as gorduras englobadas não são digeridas e se acumulam nessas organelas.",
+    "wrong": {
+     "B": "Ribossomos sintetizam proteínas, não digerem lipídeos.",
+     "C": "Mitocôndrias produzem ATP e não abrigam hidrolases ácidas.",
+     "D": "Peroxissomos oxidam ácidos graxos e degradam H₂O₂, mas não contêm a lipase ácida.",
+     "E": "O retículo liso sintetiza lipídeos, em vez de digeri-los."
+    },
+    "key": [
+     "Lisossomos",
+     "Digestão intracelular"
+    ],
+    "summary": "Enzima ácida de digestão = lisossomo."
+   },
+   {
+    "n": 100,
+    "answer": "A",
+    "area": "Biologia",
+    "why": "A pergunta é sobre retirar o CO₂ que já está no ar. Árvores em crescimento fazem isso pela fotossíntese, guardando o carbono na madeira. As outras medidas só evitam emissões novas.",
+    "wrong": {
+     "B": "Usinas eólicas evitam emissões, mas não retiram gás do ar.",
+     "C": "A energia solar reduz emissões futuras, sem remover CO₂.",
+     "D": "Deixar o combustível no solo evita acrescentar carbono, mas não o retira.",
+     "E": "Menos lixo diminui emissões, porém não captura CO₂."
+    },
+    "key": [
+     "Sequestro de carbono",
+     "Fotossíntese"
+    ],
+    "summary": "Só as árvores retiram CO₂ já emitido."
+   },
+   {
+    "n": 101,
+    "answer": "A",
+    "area": "Física",
+    "why": "A cor emitida passa do vermelho-laranja para o verde, com frequência maior. Como o comprimento de onda é inversamente proporcional à frequência, o pico deve ir de cerca de 600 nm para um valor menor, perto de 550 nm. Só o gráfico A mostra esse deslocamento para a esquerda.",
+    "wrong": {
+     "B": "O pico vai para comprimentos maiores, ou seja, mais vermelho.",
+     "C": "O pico continua em 600 nm; só a intensidade cai.",
+     "D": "O pico continua em 600 nm; só a intensidade aumenta.",
+     "E": "As duas curvas coincidem, o que indicaria ausência de mudança de cor."
+    },
+    "key": [
+     "Relação λ e frequência",
+     "Espectro visível"
+    ],
+    "summary": "Frequência maior → pico em λ menor (verde)."
+   },
+   {
+    "n": 102,
+    "answer": "E",
+    "area": "Biologia",
+    "why": "Os filhotes exibem ao mesmo tempo as pintas e a faixa, sinal de codominância; cada um tem um alelo de cada tipo. Cruzando dois heterozigotos obtém-se 1/4 só com pintas, 2/4 com os dois padrões e 1/4 só com faixa.",
+    "wrong": {
+     "A": "Exigiria pais homozigotos para pintas.",
+     "B": "Exigiria pais homozigotos para faixa.",
+     "C": "Nem todos herdam os dois alelos; metade é homozigota.",
+     "D": "Faltam os heterozigotos, que são metade da prole."
+    },
+    "key": [
+     "Codominância",
+     "Proporção 1:2:1"
+    ],
+    "summary": "Heterozigoto × heterozigoto: 1 pintas : 2 ambos : 1 faixa."
+   },
+   {
+    "n": 103,
+    "answer": "C",
+    "area": "Física",
+    "why": "Com a caixa deslizando, o atrito é cinético: f = μ·N. No plano inclinado, N depende só do peso e da inclinação, e a rugosidade é a mesma. Como a força do trabalhador é paralela ao movimento, ela não altera N, e o atrito fica constante mesmo quando ele puxa com menos força.",
+    "wrong": {
+     "A": "O atrito cinético não acompanha as mudanças da força aplicada.",
+     "B": "O pico lembra a passagem do repouso ao movimento, mas a caixa já está deslizando.",
+     "D": "Reduzir a força aplicada não reduz o atrito cinético.",
+     "E": "μ e N não mudam ao longo do plano, logo não há subida nem queda."
+    },
+    "key": [
+     "Atrito cinético",
+     "Plano inclinado"
+    ],
+    "summary": "f = μN: constante durante todo o plano."
+   },
+   {
+    "n": 104,
+    "answer": "B",
+    "area": "Física",
+    "why": "A força elétrica é F = q·E. Como o elétron tem carga negativa, a força aponta contra o campo: E é para cima, F é para baixo. O feixe se desvia para baixo e atinge o ponto 2.",
+    "wrong": {
+     "A": "Seria o destino de uma carga positiva.",
+     "C": "O campo é vertical, então não há desvio lateral.",
+     "D": "O campo é vertical, então não há desvio lateral.",
+     "E": "O centro só seria atingido sem campo na região B."
+    },
+    "key": [
+     "Força elétrica",
+     "Campo elétrico uniforme"
+    ],
+    "summary": "Carga negativa desvia no sentido oposto ao campo."
+   },
+   {
+    "n": 105,
+    "answer": "B",
+    "area": "Física",
+    "why": "A taça tem frequências próprias de vibração. Se a voz contém uma frequência igual a uma delas, ocorre ressonância: a taça absorve energia a cada ciclo, vibra cada vez mais e quebra.",
+    "wrong": {
+     "A": "Reflexão apenas devolve a onda e não acumula energia na taça.",
+     "C": "A velocidade do som no ar é a mesma para qualquer voz.",
+     "D": "O fenômeno está certo, mas o que precisa coincidir é a frequência, não o timbre.",
+     "E": "Amplitude liga-se à intensidade, descartada pelo próprio texto, e reflexão não quebra a taça."
+    },
+    "key": [
+     "Ressonância",
+     "Frequência natural"
+    ],
+    "summary": "Frequência da voz = frequência natural da taça."
+   },
+   {
+    "n": 106,
+    "answer": "C",
+    "area": "Química",
+    "why": "Contando os átomos da figura, o borneol tem 10 carbonos e fórmula C₁₀H₁₈O. Ao virar cetona, um álcool secundário perde 2 hidrogênios: um do OH e outro do carbono vizinho a ele. Resta C₁₀H₁₆O.",
+    "wrong": {
+     "A": "Falta um carbono; são 7 no esqueleto e 3 metilas.",
+     "B": "Tem carbono a menos e número ímpar de H, impossível para um composto só com C, H e O.",
+     "D": "A oxidação do álcool não acrescenta oxigênio à molécula.",
+     "E": "Mantém os 18 H e soma um O, o que não corresponde a uma cetona."
+    },
+    "key": [
+     "Oxidação de álcoois",
+     "Fórmula molecular"
+    ],
+    "summary": "C₁₀H₁₈O − 2 H = C₁₀H₁₆O."
+   },
+   {
+    "n": 107,
+    "answer": "E",
+    "area": "Química",
+    "why": "Se a refrigeração falha, a água volta mais quente ao ambiente. Gases se dissolvem menos em água quente, então sobra menos oxigênio para peixes e outros seres aquáticos.",
+    "wrong": {
+     "A": "O aquecimento por si não acidifica o ambiente de forma relevante.",
+     "B": "O circuito de refrigeração leva apenas água, sem gases poluentes.",
+     "C": "O combustível nuclear fica no reator, isolado desse circuito.",
+     "D": "O material radioativo está no circuito primário, que não se mistura à água de refrigeração."
+    },
+    "key": [
+     "Poluição térmica",
+     "Solubilidade de gases"
+    ],
+    "summary": "Água mais quente dissolve menos O₂."
+   },
+   {
+    "n": 108,
+    "answer": "A",
+    "area": "Química",
+    "why": "Hoje o ácido nítrico é HNO₃ e o cloreto de cálcio, CaCl₂. Na escrita antiga, N vira Az e os números ficam no alto: HAzO³ e CaCl².",
+    "wrong": {
+     "B": "O número 3 pertence ao oxigênio, e o 2, ao cloro.",
+     "C": "A primeira fórmula tem átomos a mais e a segunda tem cloro a menos.",
+     "D": "O número está no Az, e K é o símbolo do potássio.",
+     "E": "HAzO² seria o ácido nitroso, e KCl é cloreto de potássio."
+    },
+    "key": [
+     "Fórmulas químicas",
+     "Nomenclatura"
+    ],
+    "summary": "N → Az e índice no alto: HAzO³ e CaCl²."
+   },
+   {
+    "n": 109,
+    "answer": "E",
+    "area": "Química",
+    "why": "Comparando as estruturas, o ácido anacárdico perde o grupo carboxila (COOH), que sai na forma de CO₂, e no lugar fica um hidrogênio. A perda de CO₂ por um ácido carboxílico é a descarboxilação.",
+    "wrong": {
+     "A": "Não há água como reagente quebrando a molécula.",
+     "B": "Nenhum grupo fenila foi acrescentado; o anel já existia.",
+     "C": "Não se formou éster nem houve reação com álcool.",
+     "D": "Não foi adicionado H₂ a ligações duplas."
+    },
+    "key": [
+     "Descarboxilação",
+     "Ácido carboxílico"
+    ],
+    "summary": "COOH sai como CO₂."
+   },
+   {
+    "n": 110,
+    "answer": "E",
+    "area": "Química",
+    "why": "O número de meias-vidas é 26,5 ÷ 5,3 = 5. A cada uma a massa cai à metade: 2,00 ÷ 2⁵ = 2,00 ÷ 32 = 0,0625 mg, próxima de 0,06 mg.",
+    "wrong": {
+     "B": "É a massa depois de só uma meia-vida.",
+     "C": "Divide a massa por 5, como se a queda fosse linear.",
+     "D": "É a massa depois de 4 meias-vidas (0,125 mg)."
+    },
+    "key": [
+     "Meia-vida",
+     "Decaimento radioativo"
+    ],
+    "summary": "2,00/2⁵ ≈ 0,06 mg."
+   },
+   {
+    "n": 111,
+    "answer": "B",
+    "area": "Biologia",
+    "why": "As sobras são ricas em nitrogênio e fósforo. Despejadas em rios e lagos, alimentariam a multiplicação de algas, seguida de consumo do oxigênio e morte de peixes: a eutrofização. Usadas como adubo no solo, elas não têm esse destino.",
+    "wrong": {
+     "A": "O problema das sobras é o excesso de nutrientes, não de toxinas que se acumulam em plantas.",
+     "C": "A camada de ozônio é afetada por gases como os CFCs.",
+     "D": "Inversão térmica é um fenômeno atmosférico, sem ligação com o adubo.",
+     "E": "Chuva ácida vem de óxidos de enxofre e de nitrogênio no ar."
+    },
+    "key": [
+     "Eutrofização",
+     "Biodigestor"
+    ],
+    "summary": "Nutriente no solo, e não na água, evita eutrofização."
+   },
+   {
+    "n": 112,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "A vitamina A é necessária para formar a rodopsina, pigmento da retina usado para enxergar com pouca luz. Sua falta causa cegueira noturna, e o betacaroteno do arroz é transformado nessa vitamina.",
+    "wrong": {
+     "A": "Hemofilia é hereditária e ligada à coagulação.",
+     "B": "Escorbuto resulta da falta de vitamina C.",
+     "C": "Raquitismo está ligado à falta de vitamina D.",
+     "E": "Anemia perniciosa se relaciona à vitamina B12."
+    },
+    "key": [
+     "Vitaminas",
+     "Transgênicos"
+    ],
+    "summary": "Vitamina A ↔ cegueira noturna."
+   },
+   {
+    "n": 113,
+    "answer": "E",
+    "area": "Física",
+    "why": "A fonte fornece 1,2U e o aparelho precisa de U, logo 0,2U deve ficar em outro componente, ligado em série. Em série a corrente é a mesma, e as tensões são proporcionais às resistências: R_P/R_C = 0,2U/U, ou R_P = 0,2 R_C.",
+    "wrong": {
+     "A": "Em paralelo, o aparelho receberia a tensão inteira da fonte.",
+     "B": "Em paralelo não há redução de tensão no aparelho.",
+     "C": "O aparelho ficaria com só 1,2U/2,2 ≈ 0,55U.",
+     "D": "O aparelho ficaria com só 1,2U/3,2 ≈ 0,38U."
+    },
+    "key": [
+     "Divisor de tensão",
+     "Associação em série"
+    ],
+    "summary": "Série com R_P = 0,2 R_C absorve os 20% extras."
+   },
+   {
+    "n": 114,
+    "answer": "E",
+    "area": "Química",
+    "why": "São 9 300 ÷ 93 = 100 mol de Nb. Pela equação, 10 mol de Al geram 6 mol de Nb, então são necessários 166,7 mol de Al, ou 166,7 · 27 = 4 500 g. Com 10% de excesso: 4,5 · 1,1 = 4,95 kg ≈ 5,0 kg.",
+    "wrong": {
+     "A": "Usa proporção 1:1 entre Al e Nb.",
+     "B": "Usa proporção 1:1 e soma o excesso de 10%.",
+     "C": "Desconta 10% em vez de acrescentar.",
+     "D": "É a massa estequiométrica, sem o excesso."
+    },
+    "key": [
+     "Estequiometria",
+     "Reagente em excesso"
+    ],
+    "summary": "4,5 kg × 1,1 ≈ 5,0 kg de Al."
+   },
+   {
+    "n": 116,
+    "answer": "A",
+    "area": "Química",
+    "why": "A camada mais externa é o surfactante, com longas cadeias cheias de flúor voltadas para o líquido. Essas cadeias interagem muito pouco com o óleo, que não se espalha sobre elas e fica barrado ali, enquanto a água segue pela malha.",
+    "wrong": {
+     "B": "O polímero tem cargas positivas e afinidade com espécies polares ou iônicas, não com óleo.",
+     "C": "A sílica é polar e carregada; sua função é dar rugosidade e firmeza ao revestimento.",
+     "D": "Também é uma camada carregada e está abaixo das outras.",
+     "E": "A malha é o suporte; seus furos deixam o líquido passar."
+    },
+    "key": [
+     "Polaridade",
+     "Surfactante"
+    ],
+    "summary": "A barreira ao óleo está nas cadeias fluoradas do surfactante."
+   },
+   {
+    "n": 117,
+    "answer": "B",
+    "area": "Química",
+    "why": "A solubilidade em água cresce com o número de grupos capazes de fazer ligação de hidrogênio. O estriol tem três hidroxilas, mais que os demais, e por isso interage melhor com a água.",
+    "wrong": {
+     "A": "Tem duas hidroxilas, uma a menos.",
+     "C": "Tem uma hidroxila e uma carbonila, que só recebe ligações de hidrogênio.",
+     "D": "Tem duas hidroxilas e ainda um grupo etinila, apolar.",
+     "E": "Tem só uma hidroxila, além de carbonila e etinila."
+    },
+    "key": [
+     "Ligação de hidrogênio",
+     "Solubilidade"
+    ],
+    "summary": "Três OH: o estriol é o mais solúvel."
+   },
+   {
+    "n": 118,
+    "answer": "B",
+    "area": "Física",
+    "why": "O caso mais difícil é o invasor mais rápido, a 5,0 m/s. Para atravessar por completo o feixe, o corpo deve percorrer a própria espessura mais o diâmetro do feixe: 20 + 15 = 35 cm. O tempo é 0,35 ÷ 5,0 = 0,07 s = 70 ms.",
+    "wrong": {
+     "A": "Considera só os 15 cm do feixe (0,15/5) e esquece a espessura do corpo.",
+     "C": "Corresponde a percorrer 15 cm a 0,5 m/s, o movimento mais lento.",
+     "D": "Corresponde a percorrer 20 cm a 0,5 m/s, o movimento mais lento.",
+     "E": "Usa os 35 cm, mas com a menor velocidade, 0,5 m/s."
+    },
+    "key": [
+     "Movimento uniforme"
+    ],
+    "summary": "(0,20 + 0,15)/5,0 = 70 ms."
+   },
+   {
+    "n": 119,
+    "answer": "B",
+    "area": "Química",
+    "why": "A dimetilamina é uma amina, portanto uma base. O ácido acético do vinagre a neutraliza e forma um sal, que é iônico e praticamente não evapora. Assim ela deixa de passar para o ar com o calor do dia.",
+    "wrong": {
+     "A": "A água só dilui; a amina continua volátil.",
+     "C": "O óleo não reage com a amina.",
+     "D": "O sal de cozinha é neutro e não a neutraliza.",
+     "E": "O bicarbonato tem caráter básico, como a amina, e não a neutraliza de modo eficaz."
+    },
+    "key": [
+     "Neutralização",
+     "Aminas"
+    ],
+    "summary": "Base + ácido do vinagre → sal não volátil."
+   },
+   {
+    "n": 120,
+    "answer": "D",
+    "area": "Física",
+    "why": "O campo magnético variável atravessa o fundo metálico da panela e, pela lei de Faraday, induz nele correntes elétricas. A resistência do metal transforma essa energia em calor, o chamado efeito Joule. Por isso só a panela esquenta diretamente.",
+    "wrong": {
+     "A": "Magnetizar a panela não é o objetivo; o calor vem sobretudo das correntes induzidas.",
+     "B": "Os átomos não são transportados pelo campo; o que circula são elétrons.",
+     "C": "O aquecimento não vem de radiação absorvida, mas de correntes no metal.",
+     "E": "Convecção do ar não é o mecanismo de aquecimento da panela."
+    },
+    "key": [
+     "Indução eletromagnética",
+     "Efeito Joule"
+    ],
+    "summary": "Campo variável → corrente induzida → calor na panela."
+   },
+   {
+    "n": 122,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "O ambiente é extremo e restrito a certas áreas ricas em ferro. A seleção favorece organismos muito especializados, que não ocorrem em outros lugares: são as espécies endêmicas.",
+    "wrong": {
+     "A": "Exóticas vêm de fora e não evoluíram sob essas condições.",
+     "B": "Migratórias não têm distribuição restrita.",
+     "D": "Dominância refere-se à abundância, não à distribuição restrita.",
+     "E": "Generalistas vivem em muitos ambientes, o contrário do caso."
+    },
+    "key": [
+     "Endemismo",
+     "Seleção natural"
+    ],
+    "summary": "Ambiente isolado e extremo → espécies endêmicas."
+   },
+   {
+    "n": 123,
+    "answer": "D",
+    "area": "Química",
+    "why": "Pelo princípio de Le Châtelier, aumentar um reagente desloca o equilíbrio para os produtos. Mais Cl₂ no sistema leva à formação de mais TiCl₄.",
+    "wrong": {
+     "A": "Há 2 mol de gás de cada lado, e a pressão total não desloca o equilíbrio.",
+     "B": "A reação é endotérmica; esfriar favorece os reagentes.",
+     "C": "O₂ é produto; aumentá-lo desloca para a esquerda.",
+     "E": "TiO₂ é sólido e sua quantidade não altera o equilíbrio."
+    },
+    "key": [
+     "Le Châtelier",
+     "Equilíbrio químico"
+    ],
+    "summary": "Mais Cl₂ desloca para o TiCl₄."
+   },
+   {
+    "n": 124,
+    "answer": "C",
+    "area": "Física",
+    "why": "A pressão de uma pilha uniforme é p = d·g·h. Igualando ao limite: 10⁴ = 1 250 · 10 · h, logo h = 0,80 m. A área se cancela, pois peso e área crescem juntos.",
+    "key": [
+     "Pressão",
+     "Densidade"
+    ],
+    "summary": "h = 10⁴/(1 250·10) = 0,80 m."
+   },
+   {
+    "n": 125,
+    "answer": "B",
+    "area": "Física",
+    "why": "Em cada placa, 34 = 40 − r·7,5 dá r = 0,8 Ω. A bomba aceita de 95 a 105 V, e três placas em série fornecem 3 · 34 = 102 V em operação. O gerador equivalente soma as fems e as resistências: 120 V e 2,4 Ω.",
+    "wrong": {
+     "A": "136 V e 3,2 Ω correspondem a quatro placas e usam a tensão de operação no lugar da fem.",
+     "C": "A fem está certa, mas 5,3 Ω vem de 40/7,5, que não é a resistência interna total.",
+     "D": "102 V é a tensão com corrente, não a fem do gerador.",
+     "E": "Erra tanto a fem quanto a resistência interna."
+    },
+    "key": [
+     "Gerador real",
+     "Associação de geradores"
+    ],
+    "summary": "3 placas: 120 V e 3 × 0,8 = 2,4 Ω."
+   },
+   {
+    "n": 126,
+    "answer": "B",
+    "area": "Química",
+    "why": "No escurecimento, a prata se oxida com sulfeto e o O₂ se reduz: 1,23 − (−0,69) = +1,92 V. Na limpeza, o Ag₂S se reduz e o alumínio se oxida: −0,69 − (−1,68) = +0,99 V. Ambos são positivos, coerentes com processos espontâneos.",
+    "wrong": {
+     "A": "+0,54 V vem de somar 1,23 e −0,69, sem trocar o sinal da oxidação.",
+     "C": "Valor negativo indicaria processo não espontâneo, e o escurecimento ocorre sozinho.",
+     "D": "Não resultam da diferença entre os potenciais das semirreações envolvidas.",
+     "E": "A limpeza ocorre espontaneamente e não pode ter valor negativo."
+    },
+    "key": [
+     "Potencial de redução",
+     "Oxirredução"
+    ],
+    "summary": "+1,92 V ao escurecer e +0,99 V ao limpar."
+   },
+   {
+    "n": 127,
+    "answer": "B",
+    "area": "Química",
+    "why": "A quantidade de gás é n = PV/RT = 4,00/(0,082 · 453) ≈ 0,108 mol. Cada mol do sal gera 3 mol de gases, o que dá 0,0359 mol de sal, ou 2,84 g. Como o rendimento é de 80%: 2,84 ÷ 0,8 ≈ 3,5 g.",
+    "wrong": {
+     "A": "Multiplica por 0,8 em vez de dividir."
+    },
+    "key": [
+     "Gás ideal",
+     "Estequiometria",
+     "Rendimento"
+    ],
+    "summary": "0,108/3 × 79 ÷ 0,8 ≈ 3,5 g."
+   },
+   {
+    "n": 128,
+    "answer": "D",
+    "area": "Física",
+    "why": "Em 6 min = 0,1 h, a velocidade em relação ao solo deve ser 200 km/h para Leste, 200 para Norte e 10 para cima. A velocidade em relação ao ar é essa menos a do vento. Leste: 200 − 30 = 170; Norte: 200 + 20 = 220; vertical: 10 + 1 = 11 km/h.",
+    "wrong": {
+     "A": "Soma o vento em vez de compensá-lo e ainda inverte sentidos.",
+     "B": "Soma o vento à velocidade desejada, em vez de subtraí-lo.",
+     "C": "Ignora o vento e troca Leste por Oeste.",
+     "E": "O vento para Sul exige mais velocidade para Norte, não menos."
+    },
+    "key": [
+     "Velocidade relativa",
+     "Composição de movimentos"
+    ],
+    "summary": "v(ar) = v(solo) − v(vento) = (170 L, 220 N, 11 para cima)."
+   },
+   {
+    "n": 129,
+    "answer": "C",
+    "area": "Química",
+    "why": "A enzima cria um caminho com energia de ativação menor, o que abaixa o pico da curva. As energias de A e de B não mudam, e por isso o ΔH é o mesmo. O gráfico C tem início e fim iguais, com pico pontilhado mais baixo.",
+    "wrong": {
+     "A": "A enzima não altera a energia do reagente.",
+     "B": "A enzima não altera a energia do produto.",
+     "D": "O pico mais alto representaria um inibidor, não um catalisador.",
+     "E": "Reagente e produto teriam energias diferentes, o que a enzima não faz."
+    },
+    "key": [
+     "Catálise",
+     "Energia de ativação"
+    ],
+    "summary": "Mesmo começo e fim, pico menor."
+   },
+   {
+    "n": 130,
+    "answer": "E",
+    "area": "Física",
+    "why": "Sensibilidade é quanto a resistência muda para cada grau, ou seja, a inclinação B da reta. O sensor 2 varia cerca de 150 Ω no intervalo e o 5, cerca de 80 Ω. Os outros mudam menos: cerca de 58 Ω no 4, 22 Ω no 3 e 5 Ω no 1.",
+    "wrong": {
+     "A": "O sensor 1 tem resistência alta, mas quase não varia: é o menos sensível.",
+     "B": "São as duas retas menos inclinadas.",
+     "C": "A reta do sensor 3 é pouco inclinada.",
+     "D": "O sensor 4 varia menos que o 5."
+    },
+    "key": [
+     "Coeficiente angular",
+     "Resistência e temperatura"
+    ],
+    "summary": "Maior inclinação = maior sensibilidade: 2 e 5."
+   },
+   {
+    "n": 131,
+    "answer": "A",
+    "area": "Biologia",
+    "why": "O melhor resultado foi contra moluscos aquáticos. Caramujos de água doce são hospedeiros intermediários do Schistosoma; eliminá-los interrompe o ciclo e controla a esquistossomose, mesmo sem ação direta sobre o verme.",
+    "wrong": {
+     "B": "O vetor da febre amarela é mosquito, e a ação sobre larvas foi baixa ou média.",
+     "C": "A bactéria da coqueluche não foi testada.",
+     "D": "Contra o bacilo de Koch, a eficiência foi apenas média.",
+     "E": "Contra larvas de Aedes aegypti, a eficiência foi baixa."
+    },
+    "key": [
+     "Esquistossomose",
+     "Hospedeiro intermediário"
+    ],
+    "summary": "Matar o caramujo corta o ciclo do esquistossomo."
+   },
+   {
+    "n": 132,
+    "answer": "D",
+    "area": "Química",
+    "why": "Adsorção é a fixação de partículas na superfície de um sólido. Os muitos poros de vários tamanhos dão ao carvão ativado uma área superficial enorme, com mais locais para prender as impurezas.",
+    "wrong": {
+     "A": "Ter mais massa não cria mais locais de fixação.",
+     "B": "Dureza é resistência a riscos, sem relação com adsorver.",
+     "C": "O carvão ativado é até menos denso, por ser poroso.",
+     "E": "Conduzir eletricidade não influi na retenção das impurezas."
+    },
+    "key": [
+     "Adsorção",
+     "Área superficial"
+    ],
+    "summary": "Mais poros, mais superfície, mais adsorção."
+   },
+   {
+    "n": 133,
+    "answer": "D",
+    "area": "Biologia",
+    "why": "A E. coli modificada mantém seu próprio genoma, incluindo os genes do metabolismo, e recebe os do relógio da cianobactéria. Como ela não tinha ciclo circadiano, os únicos genes desse tipo são os de S. elongatus.",
+    "wrong": {
+     "A": "Faltam os genes que foram inseridos.",
+     "B": "E. coli não possui genes de ciclo circadiano.",
+     "C": "Foram transferidos os genes do relógio, não os do metabolismo da cianobactéria, e E. coli não tem relógio.",
+     "E": "A segunda parte está errada: E. coli não tem ciclo circadiano próprio."
+    },
+    "key": [
+     "Transgênico",
+     "Ciclo circadiano"
+    ],
+    "summary": "Genoma da E. coli + relógio da cianobactéria."
+   },
+   {
+    "n": 134,
+    "answer": "C",
+    "area": "Biologia",
+    "why": "A glândula uropigial, na base da cauda, produz uma secreção oleosa que a ave espalha nas penas. Esse óleo repele a água; com menos secreção, as penas encharcam, a ave perde flutuação e se afoga.",
+    "wrong": {
+     "A": "O papo armazena alimento e não protege as penas.",
+     "B": "O problema não é falta de penas, e sim penas molhadas.",
+     "D": "A membrana entre os dedos ajuda a nadar, sem relação com encharcar.",
+     "E": "Os ossos pneumáticos reduzem o peso, mas não evitam que as penas se molhem."
+    },
+    "key": [
+     "Glândula uropigial",
+     "Adaptações das aves"
+    ],
+    "summary": "Sem óleo uropigial, as penas encharcam."
+   },
+   {
+    "n": 135,
+    "answer": "D",
+    "area": "Física",
+    "why": "A régua suporta P = 110 · 20 = 2 200 W. Computador e ar-condicionado somam 1 350 W. Com a impressora chega a 2 010 W e funciona; com a cafeteira iria a 2 250 W, e o fusível queima. Sem fusível, as tentativas seguintes não acontecem: só 1 atividade.",
+    "wrong": {
+     "A": "A cafeteira já ultrapassa o limite.",
+     "B": "Conta luminária e secador, mas o fusível já havia queimado na 2ª tentativa.",
+     "C": "Conta uma atividade depois da queima do fusível.",
+     "E": "A impressão funciona, pois 2 010 W é menor que 2 200 W."
+    },
+    "key": [
+     "Potência elétrica",
+     "Fusível"
+    ],
+    "summary": "1 350 + 660 passa; 1 350 + 900 queima o fusível."
+   },
+   {
+    "n": 136,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "A ciclovia mede 2·3·1 000 = 6 000 m. Cada policial cobre 200 m para cada lado, 400 m no total. São necessários 6 000 ÷ 400 = 15 policiais.",
+    "wrong": {
+     "D": "Considera que cada policial protege só 200 m.",
+     "B": "É o resultado aproximado de cobrir apenas meia volta (3 000 m)."
+    },
+    "key": [
+     "Comprimento da circunferência"
+    ],
+    "summary": "6 000 ÷ 400 = 15."
+   },
+   {
+    "n": 137,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "S₂ ocupa 0,05% de 10 L, isto é, 0,005 L, e não muda. Na nova solução esse volume deve ser 0,10% do total: 0,005 ÷ 0,001 = 5 L. Foram retirados 10 − 5 = 5 L de S₁.",
+    "wrong": {
+     "A": "É o volume de S₂, não o retirado."
+    },
+    "key": [
+     "Porcentagem"
+    ],
+    "summary": "O percentual de S₂ dobra, então o total cai à metade: saem 5 L."
+   },
+   {
+    "n": 138,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "O descarte fixo é 10 200 − 9 900 = 300 L e não depende do volume enviado. O novo pedido é 2 · 10 000 = 20 000 L. A distribuidora deve enviar 20 000 + 300 = 20 300 L.",
+    "wrong": {
+     "A": "Soma só os 100 L que faltaram na entrega anterior.",
+     "B": "Soma os 200 L enviados a mais antes, que foram insuficientes.",
+     "D": "Dobra os 10 200 L, como se o acréscimo fosse proporcional.",
+     "E": "Dobra o descarte, que na verdade é fixo."
+    },
+    "key": [
+     "Função afim"
+    ],
+    "summary": "20 000 + 300 = 20 300 L."
+   },
+   {
+    "n": 139,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Em ordem: 320, 340, 350, 360, 380, 380, 390, 390, 390, 400. São dez valores, e a mediana é a média do 5º e do 6º: (380 + 380)/2 = 380 MB/s.",
+    "wrong": {
+     "A": "Resulta de tomar os dois do meio da tabela sem ordenar: (340 + 380)/2.",
+     "B": "É a média aritmética dos dez valores.",
+     "D": "É a moda, o valor que mais aparece.",
+     "E": "É o maior valor."
+    },
+    "key": [
+     "Mediana"
+    ],
+    "summary": "5º e 6º valores são 380."
+   },
+   {
+    "n": 140,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Multiplica-se o número de porções pelo sódio de cada uma. Batata: 510 mg; palitos: 2 004; multigrãos: 2 112; polvilho: 1 050; água e sal: 830. O menor total é o da batata chips.",
+    "wrong": {
+     "B": "Tem 2 004 mg no pacote.",
+     "C": "Tem 2 112 mg, o maior total.",
+     "D": "Tem 1 050 mg no pacote.",
+     "E": "Tem o menor sódio por porção, mas o pacote soma 830 mg."
+    },
+    "key": [
+     "Multiplicação",
+     "Comparação"
+    ],
+    "summary": "3 × 170 = 510 mg, o menor total."
+   },
+   {
+    "n": 141,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "As faces visíveis formam quatro grupos congruentes: a base livre do prisma, os 6 retângulos laterais, os 6 trapézios do tronco e a base menor do tronco. As bases coladas ficam escondidas. São 4 cores.",
+    "wrong": {
+     "E": "Trata os dois hexágonos como iguais, mas a base menor do tronco é menor que a do prisma.",
+     "C": "Conta as faces laterais de um dos sólidos, não os grupos de congruência."
+    },
+    "key": [
+     "Poliedros",
+     "Congruência"
+    ],
+    "summary": "Hexágono maior, retângulos, trapézios, hexágono menor: 4."
+   },
+   {
+    "n": 142,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "De t₁ a t₂ a curva desce de f₁ até f₂. Depois de t₂ a linha é horizontal, ou seja, a frequência não muda mais.",
+    "wrong": {
+     "A": "Só é constante antes de t₁ e depois de t₂.",
+     "B": "A frequência não aumenta com o tempo.",
+     "C": "Uma grandeza inversamente proporcional continuaria caindo e não teria trecho horizontal.",
+     "E": "Depois de t₂ não há queda, e entre t₁ e t₂ a curva não é uma reta."
+    },
+    "key": [
+     "Leitura de gráfico",
+     "Função decrescente"
+    ],
+    "summary": "Cai até t₂ e fica constante."
+   },
+   {
+    "n": 143,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "A diferença é 10,00 − 9,58 = 0,42 segundo.",
+    "wrong": {
+     "E": "Soma 1 segundo a mais no empréstimo da subtração.",
+     "C": "Erra em um décimo no empréstimo da subtração."
+    },
+    "key": [
+     "Subtração de decimais"
+    ],
+    "summary": "10,00 − 9,58 = 0,42."
+   },
+   {
+    "n": 144,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Pela malha inicial, o cubo ocupa x de 5 a 6, y de 1 a 2 e z de 6 a 7. Aproximar-se do plano yz diminui x em 3; afastar-se de xz aumenta y em 5; aproximar-se de xy diminui z em 4. Ele fica com x de 2 a 3, y de 6 a 7 e z de 2 a 3, como na figura E.",
+    "wrong": {
+     "A": "A projeção em yz está uma unidade alta demais (z de 3 a 4).",
+     "B": "Está em y de 4 a 5, com deslocamento insuficiente.",
+     "C": "Está em y de 5 a 6, como se o cubo partisse de y = 0.",
+     "D": "Está em y de 5 a 6, uma unidade a menos que o devido."
+    },
+    "key": [
+     "Geometria espacial",
+     "Projeção ortogonal"
+    ],
+    "summary": "x − 3, y + 5, z − 4 → (2–3, 6–7, 2–3)."
+   },
+   {
+    "n": 145,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "90% dos internautas usam redes sociais e, desses, 40% são homens. A probabilidade é 0,90 · 0,40 = 0,36 = 36/100.",
+    "wrong": {
+     "C": "É a proporção de homens só entre os que usam redes, não entre todos os internautas.",
+     "D": "Mistura o percentual de homens com o de usuários como se fosse uma razão."
+    },
+    "key": [
+     "Probabilidade",
+     "Porcentagem"
+    ],
+    "summary": "0,9 × 0,4 = 36/100."
+   },
+   {
+    "n": 146,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Em uma semana são 7 · 30 = 210 km, que gastam 210 ÷ 13 ≈ 16,2 m³. O menor cilindro que comporta isso é o de 17 m³, e por ser o menor suficiente é também o mais barato.",
+    "wrong": {
+     "B": "14 m³ só rendem 182 km, menos que os 210 da semana.",
+     "D": "Atende, mas é mais caro que o de 17 m³.",
+     "E": "Atende, mas é o mais caro."
+    },
+    "key": [
+     "Proporção"
+    ],
+    "summary": "210/13 ≈ 16,2 → 17 m³."
+   },
+   {
+    "n": 147,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Os pontos à mesma distância de V e T formam a mediatriz de VT. Em um quadrado, ela é a reta da outra diagonal, SU. Com S(6; 2) e V(8; 6), obtém-se U(4; 8); a inclinação é (8 − 2)/(4 − 6) = −3, e y = −3x + 20.",
+    "wrong": {
+     "B": "Tem a inclinação certa, mas em x = 6 daria −2, sem passar por S.",
+     "C": "Não passa por S: em x = 6 daria −38.",
+     "D": "A inclinação deve ser negativa; em x = 6 daria 34.",
+     "E": "Passa por S, mas não por U: em x = 4 daria −4."
+    },
+    "key": [
+     "Mediatriz",
+     "Equação da reta"
+    ],
+    "summary": "Reta SU: y = −3x + 20."
+   },
+   {
+    "n": 148,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "Somam-se as duas barras e compara-se com a demanda. Ficção: 200 para 160; autoajuda: 130 para cerca de 136; romance: cerca de 145 para 140; biografia: cerca de 95 para 80. Só falta livro de autoajuda.",
+    "wrong": {
+     "A": "Tem a maior demanda, mas o estoque de 200 a cobre.",
+     "B": "Demanda menor não significa falta de estoque.",
+     "D": "O estoque é o menor, mas ainda supera a demanda.",
+     "E": "Importa o estoque total do gênero, que atende à demanda."
+    },
+    "key": [
+     "Leitura de gráfico"
+    ],
+    "summary": "Autoajuda: 130 em estoque < 136 de demanda."
+   },
+   {
+    "n": 149,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "O total de 2024 foi 280 + 80 + 20 + 20 = 400 matrículas. Aplicando os 10% do francês em 2023: 0,10 · 400 = 40.",
+    "wrong": {
+     "A": "Calcula 10% das 20 matrículas de francês, e não do total.",
+     "C": "Repete o número de 2024 sem aplicar o percentual de 2023.",
+     "D": "Aumenta 10% sobre as 20 matrículas de 2024."
+    },
+    "key": [
+     "Porcentagem",
+     "Gráficos"
+    ],
+    "summary": "10% de 400 = 40."
+   },
+   {
+    "n": 150,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "O comprimento real é a medida na tela vezes o denominador da escala: I: 900 cm; II: 1 500; III: 3 000; IV: 2 100; V: 2 000. O maior é o III, com 30 m.",
+    "wrong": {
+     "A": "Tem o maior desenho, mas são só 9 m reais.",
+     "B": "São 15 m.",
+     "D": "São 21 m.",
+     "E": "Tem a maior redução, mas são 20 m."
+    },
+    "key": [
+     "Escala"
+    ],
+    "summary": "5 × 600 = 3 000 cm, o maior."
+   },
+   {
+    "n": 151,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Na planificação há 25 triângulos, 5 quadrados, 1 pentágono e 1 decágono: F = 32. Cada aresta pertence a duas faces, então A = (75 + 20 + 5 + 10)/2 = 55. Por Euler, V = 55 − 32 + 2 = 25.",
+    "wrong": {
+     "C": "É o número de arestas.",
+     "E": "É a soma dos lados das faces, sem dividir por 2."
+    },
+    "key": [
+     "Relação de Euler",
+     "Poliedros"
+    ],
+    "summary": "V = A − F + 2 = 55 − 32 + 2 = 25."
+   },
+   {
+    "n": 152,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Antes eram 3 · 6 = 18 horas de trabalho por dia, com 720/18 = 40 tijolos por hora. Agora são 5 · 9 = 45 horas, que rendem 45 · 40 = 1 800 tijolos.",
+    "wrong": {
+     "B": "Considera só o aumento de horas (720 · 9/6).",
+     "C": "Considera só o aumento de funcionários (720 · 5/3)."
+    },
+    "key": [
+     "Regra de três composta"
+    ],
+    "summary": "40 tijolos/h × 45 h = 1 800."
+   },
+   {
+    "n": 153,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Montando na ordem: andar 2, setor 08, funcionário 109 e manhã 0. O código é 2-08-109-0, ou 2081090.",
+    "wrong": {
+     "A": "A ordem dos campos está trocada.",
+     "B": "Começa por 0, mas o primeiro dígito deveria ser o andar, 2.",
+     "C": "Começa por outro campo, e não pelo andar.",
+     "E": "O setor deve ter dois dígitos, 08, e não 8 seguido do funcionário."
+    },
+    "key": [
+     "Códigos numéricos"
+    ],
+    "summary": "2 | 08 | 109 | 0."
+   },
+   {
+    "n": 154,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Quatro envelopes podem ser distribuídos de 4! = 24 formas igualmente prováveis. Só uma devolve cada celular ao dono: 1/24.",
+    "wrong": {
+     "C": "Usa 4² no lugar de 4!.",
+     "E": "Usa 4⁴, como se um envelope pudesse ir para mais de uma pessoa.",
+     "B": "Soma 4 + 3 + 2 + 1 em vez de multiplicar."
+    },
+    "key": [
+     "Permutação",
+     "Probabilidade"
+    ],
+    "summary": "1/4! = 1/24."
+   },
+   {
+    "n": 155,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "No gráfico de barras, basquete ocupa 1 + 3 + 4 = 8 intervalos da grade, que valem 80 alunos: 10 por intervalo. Futebol tem 7 + 6 + 5 = 18 intervalos, 180 alunos, e é metade do gráfico de setores. O total é 360.",
+    "wrong": {
+     "A": "Toma os 360 do total como se fossem só a metade.",
+     "C": "Trata o setor de basquete como exatamente 1/4 do círculo, mas ele é menor."
+    },
+    "key": [
+     "Leitura de gráficos",
+     "Proporção"
+    ],
+    "summary": "180 é metade → total 360."
+   },
+   {
+    "n": 156,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Como ST e QR são iguais e paralelos, TR é igual e paralelo a SQ. No triângulo SPQ, PS = PQ = 4 h de navegação, com ângulo de 20° + 110° = 130°. Pela lei dos cossenos: SQ² = 16 + 16 + 2·16·0,64 = 52,48, e SQ ≈ 7,24 h ≈ 7 h 15 min. Os ângulos da base medem 25°; de S, a direção de P é 160, e 160 − 25 = 135.",
+    "wrong": {
+     "B": "O tempo está certo, mas 45 é nordeste, e R fica a sudeste de T.",
+     "C": "Soma tempos dos trechos em vez de calcular a distância em linha reta.",
+     "D": "Seis horas não resulta da lei dos cossenos; a distância equivale a cerca de 7,24 h.",
+     "E": "Erra a direção e o tempo."
+    },
+    "key": [
+     "Lei dos cossenos",
+     "Rumos"
+    ],
+    "summary": "√52,48 ≈ 7,24 h na direção 135."
+   },
+   {
+    "n": 157,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "No grupo 4, a média é 25 e o desvio padrão é 1. Com 11 mulheres, a soma dos quadrados dos desvios é 11 · 1² = 11. Uma idade fora do intervalo de 20 a 30 já contribuiria com mais de 5² = 25, o que é impossível. Logo, todas têm entre 20 e 30 anos.",
+    "wrong": {
+     "A": "Com desvio 10, muitas idades podem estar longe de 25.",
+     "B": "A mediana 25 só garante a posição central; o desvio 9 permite idades bem afastadas.",
+     "C": "A moda informa apenas a idade mais repetida.",
+     "E": "As idades vão de 20 a 35, e a maioria pode ter mais de 30."
+    },
+    "key": [
+     "Desvio padrão",
+     "Medidas de posição"
+    ],
+    "summary": "Média 25 com desvio 1: idades coladas em 25."
+   },
+   {
+    "n": 158,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Para o pace de 281 s/km, o tempo total é 5 · 281 = 1 405 s. Já se passaram 1 132 s, então restam 273 s para o 5º trecho. Em relação ao 4º, são 288 − 273 = 15 s a menos.",
+    "key": [
+     "Média aritmética"
+    ],
+    "summary": "288 − (1 405 − 1 132) = 15."
+   },
+   {
+    "n": 159,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "A distância entre as assíntotas é o período: 2π. Como o período da tangente é π/p, vem p = 1/2. O ponto central está no meio delas, T = 5/2, onde a tangente vale 0 e D = 30. Assim D = 30 + tg[½(T − 5/2)].",
+    "wrong": {
+     "A": "Troca os papéis: 30 é a altura central, não o fator de T.",
+     "B": "Usa 4 como altura central e 30 como fator de T.",
+     "C": "Usa 2,5 como fator e desloca para o lado errado.",
+     "D": "O centro ficaria em T = 5, e o gráfico mostra 2,5."
+    },
+    "key": [
+     "Função tangente",
+     "Período"
+    ],
+    "summary": "Período 2π → p = ½; centro (2,5; 30)."
+   },
+   {
+    "n": 160,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Fazendo o caminho ao contrário: a casa do amigo está no segundo quarteirão a oeste da rua por onde João subiu, então o quarteirão de João está duas colunas a leste do de A. Ele subiu três quarteirões, portanto mora três linhas abaixo. Isso leva ao quadrado P.",
+    "wrong": {
+     "B": "Q está ao norte de A, mas João caminhou para o norte até chegar lá.",
+     "C": "R está a oeste de A, e João precisou ir para oeste.",
+     "D": "S está na mesma linha de A, sem os três quarteirões para o norte.",
+     "E": "T está três colunas a leste; o amigo ficaria no terceiro quarteirão."
+    },
+    "key": [
+     "Localização",
+     "Pontos cardeais"
+    ],
+    "summary": "Duas colunas a leste e três linhas ao sul de A: P."
+   },
+   {
+    "n": 161,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "Reciclar custa R$ 500 por tonelada; pelo petróleo, 500/0,05 = R$ 10 000. O gasto atual é 110·10 000 + 80·500 = 1 140 000, e a meta é no máximo 570 000 para 190 t. De 500x + 10 000(190 − x) ≤ 570 000 resulta x ≥ 140.",
+    "wrong": {
+     "D": "Atinge a meta, mas não é o mínimo.",
+     "A": "Com 135 t recicladas o custo seria R$ 617 500, acima da meta."
+    },
+    "key": [
+     "Inequação do 1º grau",
+     "Porcentagem"
+    ],
+    "summary": "1 900 000 − 9 500x ≤ 570 000 → x ≥ 140."
+   },
+   {
+    "n": 162,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O presidente pode ser qualquer uma das 20 pessoas. Excluído o casal dele, sobram 18 para secretário e, excluído outro casal, 16 para tesoureiro. Total: 20 × 18 × 16.",
+    "wrong": {
+     "A": "Escolhe os casais, mas esquece que cada um tem duas pessoas possíveis.",
+     "C": "Elimina só a pessoa escolhida, e não o par dela.",
+     "D": "Multiplica por 2 uma vez, quando seria uma vez para cada cargo.",
+     "E": "O fator 2 é desnecessário: os cargos já foram distinguidos."
+    },
+    "key": [
+     "Princípio multiplicativo"
+    ],
+    "summary": "20 × 18 × 16."
+   },
+   {
+    "n": 163,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Na mesma unidade, 30 m = 3 000 cm. A razão é 20 : 3 000 = 1 : 150.",
+    "wrong": {
+     "A": "Divide 30 por 20 sem converter metros em centímetros.",
+     "D": "100 é só o fator de conversão de metro para centímetro."
+    },
+    "key": [
+     "Escala"
+    ],
+    "summary": "20 cm : 3 000 cm = 1 : 150."
+   },
+   {
+    "n": 164,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "\"1,59 vezes a concentração de folga\" significa T = 1,59 · F. Dividindo por F, T/F = 1,59.",
+    "wrong": {
+     "A": "Trata o fator como uma soma.",
+     "B": "Soma em vez de multiplicar e ainda inverte as variáveis.",
+     "D": "Inverte a razão: diria que a folga tem mais cortisol.",
+     "E": "O produto não expressa quantas vezes um valor é maior que o outro."
+    },
+    "key": [
+     "Razão"
+    ],
+    "summary": "T = 1,59F → T/F = 1,59."
+   },
+   {
+    "n": 165,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "O seguro passa a 36 · 1,2 = 43,20 por veículo, ou 5 184 no total. O valor a arrecadar é 14 240 + 5 184 + 10 000 = 29 424. Dividindo por 120 vagas: R$ 245,20.",
+    "wrong": {
+     "A": "Não chega a cobrir as despesas somadas ao lucro de R$ 10 000,00."
+    },
+    "key": [
+     "Equação do 1º grau",
+     "Porcentagem"
+    ],
+    "summary": "29 424 ÷ 120 = 245,20."
+   },
+   {
+    "n": 166,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Como 1 cm³ = 1 mL, o pote contém 20 000 mL. Assim, 20 000 ÷ 250 = 80 taças.",
+    "wrong": {
+     "B": "Erra por um fator 10 na divisão ou na conversão.",
+     "E": "Erra por um fator 10 na divisão ou na conversão."
+    },
+    "key": [
+     "Volume e capacidade"
+    ],
+    "summary": "20 000 mL ÷ 250 mL = 80."
+   },
+   {
+    "n": 167,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "A produção é área × sacas por hectare × 0,05 t. Resultam 200·40·0,05 = 400; 220·30·0,05 = 330; 250·45·0,05 = 562,5, em duas safras; e 200·50·0,05 = 500 toneladas. São os valores do gráfico A.",
+    "wrong": {
+     "B": "Mostra só a produtividade em sacas por hectare.",
+     "C": "Mostra só a área cultivada.",
+     "D": "Soma área e produtividade em vez de multiplicar.",
+     "E": "Não converte corretamente as sacas de 50 kg em toneladas: usa 8 000 sacas como 8."
+    },
+    "key": [
+     "Multiplicação",
+     "Gráfico de linhas"
+    ],
+    "summary": "400; 330; 562,5; 562,5; 500 t."
+   },
+   {
+    "n": 168,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O círculo tem área 3,1 · 3² = 27,9 cm² e o quadrado, com diagonal de 6 cm, 6²/2 = 18 cm². A diferença é 9,9 cm². Com 0,3 cm de espessura e 100 medalhas: 9,9 · 0,3 · 100 = 297 cm³.",
+    "wrong": {
+     "D": "Esquece a espessura: 9,9 · 100."
+    },
+    "key": [
+     "Volume",
+     "Quadrado inscrito"
+    ],
+    "summary": "(27,9 − 18) × 0,3 × 100 = 297 cm³."
+   },
+   {
+    "n": 169,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "João vence se seu número j for maior ou igual aos dois de Artur, o que ocorre em j² dos 36 casos. Somando j de 1 a 6: 1 + 4 + 9 + 16 + 25 + 36 = 91 em 216. Artur vence nos outros 125: probabilidade 125/216, maior que a metade.",
+    "wrong": {
+     "A": "Conta 2/3 por ter dois dos três dados, ignorando que empates favorecem João.",
+     "B": "Não corresponde à contagem, e João não é o favorito.",
+     "C": "91/216 é a probabilidade de João, não a de Artur.",
+     "D": "O valor de João está certo, mas é menor que 125/216."
+    },
+    "key": [
+     "Probabilidade",
+     "Evento complementar"
+    ],
+    "summary": "Artur: 1 − 91/216 = 125/216."
+   },
+   {
+    "n": 170,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "A luminância é intensidade dividida pelo quadrado da distância. Em unidades: candela dividida por metro ao quadrado, cd/m².",
+    "wrong": {
+     "B": "A razão está invertida.",
+     "C": "Falta elevar o metro ao quadrado.",
+     "D": "Está invertida e sem o quadrado.",
+     "E": "O quadrado é da distância, não da intensidade, e a razão está invertida."
+    },
+    "key": [
+     "Unidades de medida",
+     "Razão"
+    ],
+    "summary": "cd ÷ m² = cd/m²."
+   },
+   {
+    "n": 171,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "Em cada rodada o jogador 1 dá 1 moeda e recebe 4, com saldo +3. Partindo de 100, depois de n rodadas ele tem 100 + 3n.",
+    "wrong": {
+     "A": "Soma o ganho da primeira rodada ao valor inicial e usa 4 por rodada.",
+     "B": "Já inclui a primeira rodada em 103 e a conta de novo.",
+     "C": "Esquece a moeda que ele entrega a cada rodada.",
+     "E": "Desconta a moeda entregue uma única vez."
+    },
+    "key": [
+     "Progressão aritmética",
+     "Função afim"
+    ],
+    "summary": "+4 − 1 = +3 por rodada."
+   },
+   {
+    "n": 172,
+    "answer": "D",
+    "area": "Matemática",
+    "why": "A 60 km/h os gráficos indicam 10 km/m³ de GNV e 8 km/L de gasolina. Para 120 km em cada: GNV, 12 m³ · 2 = R$ 24; gasolina, 15 L · 3 = R$ 45. A diferença é R$ 21.",
+    "key": [
+     "Leitura de gráfico",
+     "Proporção"
+    ],
+    "summary": "45 − 24 = 21."
+   },
+   {
+    "n": 173,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "Custo = 20 teóricas + 10 práticas + aluguel. I: 200 + 800 + 400 = 1 400; II: 600 + 500 + 200 = 1 300; III: 400 + 400 + 400 = 1 200. A mais barata é a III.",
+    "wrong": {
+     "A": "O cálculo está certo, mas é a mais cara.",
+     "B": "Soma só os valores unitários, sem multiplicar pelo número de aulas.",
+     "C": "O cálculo está certo, mas a III custa menos.",
+     "D": "Soma só os valores unitários (20 + 40 + 400)."
+    },
+    "key": [
+     "Expressões numéricas"
+    ],
+    "summary": "III: 1 200, o menor custo."
+   },
+   {
+    "n": 174,
+    "answer": "B",
+    "area": "Matemática",
+    "why": "O volume até o nível da boia é 2,5 · 1,5 · 2 = 7,5 L. Como devem sobrar ao menos 5 L de água, as garrafas podem ocupar até 2,5 L. Cada uma ocupa 0,3 L: 2,5/0,3 ≈ 8,3, logo no máximo 8.",
+    "key": [
+     "Volume do paralelepípedo"
+    ],
+    "summary": "2,5 L ÷ 0,3 L → 8 garrafas."
+   },
+   {
+    "n": 175,
+    "answer": "E",
+    "area": "Matemática",
+    "why": "A maior torta tem 32 cm de diâmetro. Com 1 cm livre de cada lado, a base precisa de 32 + 2 = 34 cm. Isso é 34 − 14 = 20 cm a mais que a caixa original.",
+    "wrong": {
+     "A": "Trata 16 cm como diâmetro, e não como raio.",
+     "B": "Dimensiona pela torta menor (raio 12): 26 − 14.",
+     "D": "Esquece a folga de 1 cm em cada lado."
+    },
+    "key": [
+     "Circunferência inscrita",
+     "Medidas"
+    ],
+    "summary": "34 − 14 = 20 cm."
+   },
+   {
+    "n": 176,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "O produto −(t + 1)(t − 19) é uma parábola com raízes −1 e 19 e máximo em t = 9, dentro das 10 horas, valendo 10 · 10 = 100. A condição é 4·log(100K) ≤ 10, ou 100K ≤ 10^2,5. Logo K ≤ 10^0,5.",
+    "wrong": {
+     "C": "Não corresponde ao maior valor do produto no período de funcionamento.",
+     "D": "Usa t = 10 (produto 99); em t = 9 a pressão passaria de 10 atm."
+    },
+    "key": [
+     "Logaritmo",
+     "Vértice da parábola"
+    ],
+    "summary": "Máximo 100 em t = 9 → K = 10^0,5."
+   },
+   {
+    "n": 177,
+    "answer": "A",
+    "area": "Matemática",
+    "why": "Cada seção é um semicírculo, de área 3r²/2. Projeto 1: 3·36/2 + 3·9/2 = 54 + 13,5 = 67,5 m². Projeto 2: diâmetro 18 m, r = 9, área 3·81/2 = 121,5 m². O menor é o projeto 1.",
+    "wrong": {
+     "B": "O cálculo está certo, mas essa área é maior.",
+     "C": "135 m² é a área dos círculos inteiros.",
+     "D": "243 m² é a área do círculo inteiro e, mesmo assim, é a maior.",
+     "E": "As larguras somadas são iguais, mas as áreas crescem com o quadrado do raio."
+    },
+    "key": [
+     "Área do círculo"
+    ],
+    "summary": "67,5 m² < 121,5 m²."
+   },
+   {
+    "n": 179,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "O mais velho recebe a bicicleta ou o celular (2 modos) e mais 2 dos outros 6 presentes: C(6,2) = 15. Dos 5 restantes, incluído o item que ele não ganhou, o mais novo recebe 3: C(5,3) = 10. O do meio fica com os 2 finais. Total: 2 · 15 · 10 = 300.",
+    "wrong": {
+     "E": "Conta todas as distribuições, C(8,3)·C(5,3) = 560, sem a restrição."
+    },
+    "key": [
+     "Combinação",
+     "Princípio multiplicativo"
+    ],
+    "summary": "2 × 15 × 10 = 300."
+   },
+   {
+    "n": 180,
+    "answer": "C",
+    "area": "Matemática",
+    "why": "No segundo tempo ele correu 4,5 km em 45 min, ou 0,1 km/min. Na prorrogação de 30 min, no mesmo ritmo, correu 3 km. O total é 4,5 + 3 = 7,5 km.",
+    "wrong": {
+     "A": "Conta só o segundo tempo.",
+     "D": "Dobra a distância, como se a prorrogação durasse 45 min.",
+     "E": "Conta também o primeiro tempo, em que ele não jogou."
+    },
+    "key": [
+     "Velocidade média",
+     "Proporção"
+    ],
+    "summary": "4,5 + 0,1 × 30 = 7,5 km."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

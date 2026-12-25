@@ -1,0 +1,599 @@
+{
+ "rounds": {
+  "2025|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Integration",
+    "why": "An antiderivative of 3x² is x³. Substituting the limits gives [x³] from 1 to 2 = 2³ − 1³ = 8 − 1 = 7.",
+    "wrong": {
+     "A": "9 comes from adding 8 and 1 instead of subtracting."
+    },
+    "key": [
+     "Definite integral",
+     "Power rule"
+    ],
+    "summary": "∫₁² 3x² dx = 8 − 1 = 7."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Logarithmic functions",
+    "why": "ln(x) answers the question 'e to what power gives x?'. Since e raised to any real power is positive, x must be greater than 0. There is no upper limit, so the domain is 0 < x < ∞.",
+    "wrong": {
+     "B": "Zero is not allowed, because no power of e equals 0.",
+     "C": "Logs of negative numbers are not real.",
+     "D": "All real numbers is the range of ln(x), not its domain."
+    },
+    "key": [
+     "Domain",
+     "Natural logarithm"
+    ],
+    "summary": "ln(x) exists only for x > 0."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Sampling",
+    "why": "Bias is lowest when every resident has the same chance of being chosen. A random number generator does this because neither the interviewer nor the resident influences the selection. The other methods all favour a particular group.",
+    "wrong": {
+     "A": "Shoppers near an existing dog park are not typical of all residents.",
+     "B": "People who click a survey link choose themselves, which is volunteer bias.",
+     "C": "Dog park visitors are more likely to support a new park, whichever day is picked."
+    },
+    "key": [
+     "Random sampling",
+     "Bias"
+    ],
+    "summary": "Random selection from all residents gives the least bias."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Logarithmic equations",
+    "why": "Adding logs multiplies their arguments, so ln(x) + ln(2) = ln(2x). Then ln(2x) = ln(8) means 2x = 8. Hence x = 4, which is positive and therefore valid.",
+    "wrong": {
+     "C": "6 comes from 8 − 2: adding logs multiplies the arguments, it does not add them.",
+     "D": "10 comes from 8 + 2, which is not a log law."
+    },
+    "key": [
+     "Log laws",
+     "Solving log equations"
+    ],
+    "summary": "2x = 8, so x = 4."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Sample proportions",
+    "why": "The standard deviation of a sample proportion is √(p(1−p)/n), so it shrinks as n grows. The sample of n = 80 is by far the largest, so its proportion is expected to be closest to the true one. That proportion is 1/5.",
+    "wrong": {
+     "A": "This comes from the smallest sample, n = 10, which varies the most.",
+     "B": "This comes from only 15 draws.",
+     "C": "This comes from only 20 draws, far fewer than 80."
+    },
+    "key": [
+     "Sample proportion",
+     "Effect of sample size"
+    ],
+    "summary": "The largest sample (n = 80) gives the best estimate, 1/5."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Trigonometry",
+    "why": "With two sides and the angle between them, use Area = ½ab sin C. That gives ½ × 4 × 4 × sin 120° = 8 × √3/2 = 4√3 m².",
+    "wrong": {
+     "A": "8 leaves out sin 120°.",
+     "B": "4 uses cos 60° = ½ (or sin 30°) instead of sin 120° = √3/2.",
+     "C": "8√3 forgets the factor of ½ in the area rule."
+    },
+    "key": [
+     "Area of a triangle",
+     "Exact values"
+    ],
+    "summary": "Area = ½(4)(4) sin 120° = 4√3 m²."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Area under a curve",
+    "why": "The curve y = 4x³ is below the x-axis for x < 0 and above it for x > 0, so split the area at 0. From −1 to 0 the integral is [x⁴] = 0 − 1 = −1, an area of 1. From 0 to 2 it is 2⁴ − 0 = 16. The total area is 1 + 16 = 17 units².",
+    "wrong": {
+     "B": "15 is the plain integral from −1 to 2, which lets the negative part cancel some of the area."
+    },
+    "key": [
+     "Signed area",
+     "Definite integral"
+    ],
+    "summary": "Split at x = 0: 1 + 16 = 17 units²."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Integration",
+    "why": "For a linear denominator, ∫ 1/(ax + b) dx = (1/a) ln(ax + b) + c when ax + b > 0. Here a = 7 and b = −4, so the result is (1/7) ln(7x − 4) + c. Differentiating it gives (1/7) × 7/(7x − 4) = 1/(7x − 4), as required.",
+    "wrong": {
+     "B": "The constant −4 does not belong in the multiplier; only the coefficient of x matters.",
+     "C": "This multiplies by 7 instead of dividing by 7.",
+     "D": "This ignores the factor of 7 produced by the chain rule."
+    },
+    "key": [
+     "Integral of 1/(ax + b)",
+     "Reverse chain rule"
+    ],
+    "summary": "Divide by the coefficient of x: (1/7) ln(7x − 4) + c."
+   }
+  ],
+  "2025|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Integration",
+    "why": "Raise the power by one and divide by the new power: ∫ 10.4x³ dx = (10.4/4)x⁴ + c. Since 10.4 ÷ 4 = 2.6, the answer is 2.6x⁴ + c.",
+    "wrong": {
+     "B": "6.4 comes from 10.4 − 4 instead of 10.4 ÷ 4.",
+     "C": "14.4 comes from 10.4 + 4.",
+     "D": "41.6 comes from multiplying by 4 instead of dividing."
+    },
+    "key": [
+     "Power rule for integration"
+    ],
+    "summary": "10.4 ÷ 4 = 2.6, so 2.6x⁴ + c."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "A confidence interval is a statement about the unknown population proportion. The interval (0.5, 0.7) says that, with 95% confidence, between 50% and 70% of all the service's customers prefer movies. The 95% describes how reliable the method is, not how often people like movies.",
+    "wrong": {
+     "B": "50% to 70% is a range for a proportion, not a probability.",
+     "C": "The interval does not measure how much of the time a person prefers movies.",
+     "D": "95% is the confidence level, not a share of time."
+    },
+    "key": [
+     "Interpreting confidence intervals"
+    ],
+    "summary": "95% confident that the population proportion lies between 0.5 and 0.7."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Exponential functions",
+    "why": "The derivative of eˣ is eˣ. So at every point the gradient has the same value as the function itself. For example, at x = 0 both the height and the gradient are 1.",
+    "wrong": {
+     "A": "eˣ grows without bound as x → ∞.",
+     "B": "At x = 0, y = e⁰ = 1, not e.",
+     "C": "The asymptote is the horizontal line y = 0."
+    },
+    "key": [
+     "Derivative of eˣ"
+    ],
+    "summary": "d/dx(eˣ) = eˣ, so gradient = function value."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Trigonometric equations",
+    "why": "cos θ = −0.6 is negative, so θ lies in quadrants 2 and 3. The first solution is θ = cos⁻¹(−0.6) ≈ 126.87°. The second is 360° − 126.87° = 233.13°.",
+    "wrong": {
+     "A": "53.13° has a positive cosine, 0.6.",
+     "B": "53.13° has a positive cosine, 0.6.",
+     "C": "306.87° is in quadrant 4, where cosine is positive."
+    },
+    "key": [
+     "Unit circle",
+     "Symmetry of cosine"
+    ],
+    "summary": "θ ≈ 126.87° or 360° − 126.87° = 233.13°."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Motion and integration",
+    "why": "Integrate twice, with both constants zero because the object starts from rest at the origin. From a = 16 − t² + t³ we get v = 16t − t³/3 + t⁴/4, then x = 8t² − t⁴/12 + t⁵/20. At t = 1.5, x = 18 − 0.4219 + 0.3797 ≈ 17.958.",
+    "wrong": {
+     "B": "17.125 is the acceleration at t = 1.5, not the displacement.",
+     "D": "24.141 is the velocity at t = 1.5; one more integration is needed."
+    },
+    "key": [
+     "Acceleration to displacement",
+     "Initial conditions"
+    ],
+    "summary": "Integrate acceleration twice: x(1.5) ≈ 17.958."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Binomial distribution",
+    "why": "The table gives the probability of success as p = 0.4. For six independent trials, P(2 successes) = ⁶C₂ (0.4)²(0.6)⁴ = 15 × 0.16 × 0.1296 ≈ 0.311.",
+    "wrong": {
+     "A": "0.138 swaps the roles of success and failure (p = 0.6).",
+     "B": "0.160 is only 0.4², which ignores the failures and the arrangements."
+    },
+    "key": [
+     "Bernoulli trials",
+     "Binomial probability"
+    ],
+    "summary": "15 × 0.4² × 0.6⁴ ≈ 0.311."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Differentiation",
+    "why": "For y = ln(4x), dy/dx = 4/(4x) = 1/x. At x = 0.8 the tangent has gradient 1/0.8 = 1.25. A perpendicular line has the negative reciprocal gradient, −1/1.25 = −0.80.",
+    "wrong": {
+     "A": "−1.25 changes the sign but does not take the reciprocal.",
+     "C": "0.80 takes the reciprocal but forgets the negative sign.",
+     "D": "1.25 is the gradient of the tangent itself."
+    },
+    "key": [
+     "Derivative of ln(kx)",
+     "Perpendicular gradients"
+    ],
+    "summary": "Tangent gradient 1.25, so perpendicular gradient −0.80."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Trigonometric models",
+    "why": "Differentiate T = 25 − 7cos(πt/12) to get T′ = (7π/12) sin(πt/12). At 11:30 am, t = 5.5 hours after 6:00 am. With the calculator in radians, T′(5.5) = (7π/12) sin(5.5π/12) ≈ 1.817 °C per hour.",
+    "wrong": {
+     "A": "1.833 is just 7π/12, the largest possible rate, reached at t = 6."
+    },
+    "key": [
+     "Derivative of cosine",
+     "Radian mode"
+    ],
+    "summary": "T′(5.5) = (7π/12) sin(5.5π/12) ≈ 1.817."
+   }
+  ],
+  "2024|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Binomial distribution",
+    "why": "The mean of a binomial distribution is μ = np. With n = 8 attempts and p = 0.72, μ = 8 × 0.72 = 5.76 hits.",
+    "wrong": {
+     "A": "1.61 is the variance, np(1 − p).",
+     "B": "2.24 is the mean number of misses, 8 × 0.28."
+    },
+    "key": [
+     "Binomial mean"
+    ],
+    "summary": "np = 8 × 0.72 = 5.76."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Bernoulli distribution",
+    "why": "The probability of rolling a four is p = 1/6. The variance of a Bernoulli variable is p(1 − p) = 1/6 × 5/6 = 5/36 = 0.1388…, which is 0.138 with the 8 repeating.",
+    "wrong": {
+     "A": "0.0277… is 1/36, which squares p.",
+     "C": "0.1666… is p itself, the mean.",
+     "D": "0.8333… is 1 − p, the probability of failure."
+    },
+    "key": [
+     "Bernoulli variance"
+    ],
+    "summary": "p(1 − p) = 5/36 = 0.1388…"
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Normal distribution",
+    "why": "About 99.7% of a normal distribution lies within three standard deviations of the mean. Here 3σ = 39 g, so the range is 300 ± 39, which is 261 g to 339 g.",
+    "wrong": {
+     "A": "287 to 313 g is within one standard deviation, which holds about 68%.",
+     "B": "274 to 326 g is within two standard deviations, which holds about 95%.",
+     "C": "261 to 326 g runs from −3σ to +2σ, which is about 97.6%."
+    },
+    "key": [
+     "68–95–99.7 rule"
+    ],
+    "summary": "99.7% lie in 300 ± 3(13) = 261 g to 339 g."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Area under a curve",
+    "why": "Factorising, x² − x − 6 = (x − 3)(x + 2), so the curve crosses the axis at x = 3. From 1 to 3 the integral is about −7.33, and from 3 to 5 it is about 12.67. Adding the sizes gives 7.33 + 12.67 = 20.00 units².",
+    "wrong": {
+     "A": "5.33 is the plain integral from 1 to 5, where the negative part cancels.",
+     "B": "7.33 is only the part below the axis.",
+     "C": "12.67 is only the part above the axis."
+    },
+    "key": [
+     "Signed area",
+     "x-intercepts"
+    ],
+    "summary": "Split at x = 3: 7.33 + 12.67 = 20.00."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Motion and integration",
+    "why": "Change in displacement is the integral of velocity: ∫₄⁵ (0.4t² + 3t) dt = [0.4t³/3 + 1.5t²] from 4 to 5. That is 54.17 − 32.53 ≈ 21.63 m.",
+    "wrong": {
+     "C": "32.53 is the value of the antiderivative at t = 4 only.",
+     "D": "54.17 is the displacement over the whole first 5 seconds."
+    },
+    "key": [
+     "Displacement from velocity"
+    ],
+    "summary": "∫₄⁵ v dt = 54.17 − 32.53 ≈ 21.63."
+   }
+  ],
+  "2022|Paper 1 · Technology-free": [
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Binomial distribution",
+    "why": "A binomial variable needs independent trials with the same chance of success each time. Drawing marbles without replacement changes what is left in the bag, so the chance of red changes from draw to draw. That context is not binomial.",
+    "wrong": {
+     "A": "Coin tosses are independent with a constant probability of heads.",
+     "B": "Each person can be treated as an independent trial with the same probability.",
+     "C": "The shots are independent and each is a hit or a miss."
+    },
+    "key": [
+     "Conditions for a binomial distribution"
+    ],
+    "summary": "No replacement means p changes, so it is not binomial."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Area under a curve",
+    "why": "The curve y = 9 − x² meets the x-axis at x = −3 and x = 3. The area is ∫₋₃³ (9 − x²) dx = [9x − x³/3] = 18 − (−18) = 36 units².",
+    "wrong": {
+     "B": "18 is only the half from 0 to 3.",
+     "D": "54 is ∫₋₃³ 9 dx, without subtracting the x² part."
+    },
+    "key": [
+     "Definite integral",
+     "x-intercepts"
+    ],
+    "summary": "∫₋₃³ (9 − x²) dx = 36 units²."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Normal distribution",
+    "why": "Convert to z-scores: (950 − 1200)/100 = −2.5 and (1300 − 1200)/100 = 1. Take off both tails: 1 − 0.0062 − 0.1587 = 0.8351.",
+    "wrong": {
+     "D": "0.8413 is P(Z ≤ 1) and still includes the left tail."
+    },
+    "key": [
+     "z-scores",
+     "Normal probabilities"
+    ],
+    "summary": "1 − 0.0062 − 0.1587 = 0.8351."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Radian measure",
+    "why": "A segment is a sector with the triangle removed. In radians the sector has area ½r²θ and the triangle has area ½r² sin θ. Subtracting gives (r²/2)(θ − sin θ).",
+    "wrong": {
+     "A": "The factor π/180 is only needed when θ is in degrees.",
+     "D": "½r²θ is the whole sector; the triangle has not been removed."
+    },
+    "key": [
+     "Area of a segment",
+     "Radians"
+    ],
+    "summary": "Sector − triangle = (r²/2)(θ − sin θ)."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "The sample size is 80 + 120 = 200, so p̂ = 80/200 = 0.4. For 95% confidence use z = 1.96. The margin of error is 1.96√(0.4(1 − 0.4)/200).",
+    "wrong": {
+     "B": "0.95 is the confidence level; the z-value is 1.96.",
+     "C": "0.67 is 80/120, which compares the two groups instead of using the total of 200.",
+     "D": "Both the proportion and the z-value are wrong."
+    },
+    "key": [
+     "Margin of error",
+     "Sample proportion"
+    ],
+    "summary": "p̂ = 0.4, n = 200, z = 1.96."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Trapezoidal rule",
+    "why": "With four strips from 0 to 4, h = 1. For f(x) = √(2x + 1), the heights are 1, √3, √5, √7 and 3. The rule gives ½[1 + 3 + 2(√3 + √5 + √7)] = 2 + √3 + √5 + √7.",
+    "wrong": {
+     "B": "The ½ cancels the 2 in front of the middle heights.",
+     "C": "This leaves out the factor h/2 = ½.",
+     "D": "The end heights 1 + 3 = 4 must also be halved."
+    },
+    "key": [
+     "Trapezoidal rule"
+    ],
+    "summary": "½[1 + 3 + 2(√3 + √5 + √7)] = 2 + √3 + √5 + √7."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Sampling",
+    "why": "In a random sample every member of the population has an equal chance of being chosen. The other methods may be easier to run, but they do not meet that condition.",
+    "wrong": {
+     "A": "Taking every 100th name is systematic sampling.",
+     "B": "Volunteers choose themselves, which causes bias.",
+     "C": "Matching subgroup proportions describes stratified sampling."
+    },
+    "key": [
+     "Random sampling"
+    ],
+    "summary": "Equal chance for every adult = random sample."
+   }
+  ],
+  "2022|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Motion and differentiation",
+    "why": "Velocity is the derivative of position: x = cos(4t) gives v = −4 sin(4t). At t = 5, in radian mode, v = −4 sin(20) ≈ −4 × 0.9129 ≈ −3.6518 cm s⁻¹.",
+    "wrong": {
+     "B": "0.4081 is cos(20), the position, not the velocity.",
+     "C": "−0.9129 is −sin(20), without the factor of 4 from the chain rule."
+    },
+    "key": [
+     "Chain rule",
+     "Velocity"
+    ],
+    "summary": "v = −4 sin(20) ≈ −3.6518."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Sample proportions",
+    "why": "The standard deviation of p̂ is √(p(1 − p)/n). Rearranging, n = p(1 − p)/σ² = (0.15 × 0.85)/0.0345² ≈ 107.1. So the sample size is about 107.",
+    "key": [
+     "Distribution of sample proportions"
+    ],
+    "summary": "n = 0.1275/0.0345² ≈ 107."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Continuous random variables",
+    "why": "The density ½cos x is symmetric about 0, so the mean is 0. The variance is ∫ x² × ½cos x dx from −π/2 to π/2 = π²/4 − 2 ≈ 0.467. The standard deviation is √0.467 ≈ 0.684.",
+    "wrong": {
+     "A": "0.467 is the variance; take the square root."
+    },
+    "key": [
+     "Variance of a density",
+     "Standard deviation"
+    ],
+    "summary": "√(π²/4 − 2) ≈ 0.684."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Normal distribution",
+    "why": "If 80% of cups exceed the value, then 20% are below it. The z-value with 20% to its left is about −0.8416. So the volume is 60 + 3(−0.8416) ≈ 57.5 mL.",
+    "wrong": {
+     "D": "62.5 mL has 80% of cups below it, not above it."
+    },
+    "key": [
+     "Inverse normal"
+    ],
+    "summary": "60 − 0.8416 × 3 ≈ 57.5 mL."
+   },
+   {
+    "n": 7,
+    "answer": "D",
+    "area": "Motion and integration",
+    "why": "The marble moves in one direction because v ≥ 0, so distance is the integral of velocity. ∫₀⁴ 2 ln(t + 1) dt = 2[(t + 1) ln(t + 1) − t] from 0 to 4 = 2(5 ln 5 − 4) ≈ 8.09 m.",
+    "wrong": {
+     "A": "0.40 is the acceleration at t = 4, from 2/(t + 1).",
+     "C": "3.22 is the velocity at t = 4, 2 ln 5."
+    },
+    "key": [
+     "Displacement from velocity"
+    ],
+    "summary": "2(5 ln 5 − 4) ≈ 8.09 m."
+   }
+  ],
+  "2020|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Differentiation",
+    "why": "The limit of (aʰ − 1)/h as h → 0 is ln a. With a = 12, ln 12 ≈ 2.485, which is closest to 2.5. Trying a small value such as h = 0.001 on a calculator confirms this.",
+    "wrong": {
+     "B": "A limit of 1.0 happens only when the base is e."
+    },
+    "key": [
+     "Limit definition",
+     "ln a"
+    ],
+    "summary": "ln 12 ≈ 2.5."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Logarithms",
+    "why": "Rearrange 0.2 = −log₁₀[H⁺] to log₁₀[H⁺] = −0.2. Then [H⁺] = 10^(−0.2) ≈ 0.63 mol/L.",
+    "wrong": {
+     "C": "0.70 is −log₁₀(0.2), which puts the pH inside the log.",
+     "D": "1.58 is 10^(0.2), without the negative sign."
+    },
+    "key": [
+     "Logarithm to index form"
+    ],
+    "summary": "10^(−0.2) ≈ 0.63."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Area under a curve",
+    "why": "The curve y = xeˣ is below the axis for x < 0 and above it for x > 0, so split at 0. An antiderivative is (x − 1)eˣ. The areas are |∫₋₁⁰| = 1 − 2/e ≈ 0.264 and ∫₀¹ = 1, for a total of about 1.26.",
+    "wrong": {
+     "A": "0.74 is the plain integral, where the negative part cancels."
+    },
+    "key": [
+     "Signed area",
+     "Definite integral"
+    ],
+    "summary": "0.264 + 1 ≈ 1.26."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Integration of rates",
+    "why": "The total leaked is ∫₀¹⁰ 9000e^(−0.2t) dt = [−45 000e^(−0.2t)] from 0 to 10. This is 45 000(1 − e⁻²) ≈ 38 910 litres.",
+    "wrong": {
+     "C": "7782 is r(0) − r(10), the drop in the leak rate, not the amount leaked."
+    },
+    "key": [
+     "Total change from a rate"
+    ],
+    "summary": "45 000(1 − e⁻²) ≈ 38 910 L."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Binomial distribution",
+    "why": "Let n = 20 and p = 0.1. Then P(X = 2) = ²⁰C₂ (0.1)²(0.9)¹⁸ = 190 × 0.01 × 0.1501 ≈ 0.2852.",
+    "wrong": {
+     "C": "0.3917 is the probability of at most one defective shoe.",
+     "D": "0.6083 is the probability of at least two."
+    },
+    "key": [
+     "Binomial probability"
+    ],
+    "summary": "190 × 0.1² × 0.9¹⁸ ≈ 0.2852."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Motion and differentiation",
+    "why": "Differentiate twice. By the product rule, v = ln(t) + 1 − 1 = ln(t), so a = 1/t. At t = 3, a = 1/3 ≈ 0.33 m/s².",
+    "wrong": {
+     "C": "The sign is wrong: 1/t is positive for t > 0."
+    },
+    "key": [
+     "Second derivative",
+     "Product rule"
+    ],
+    "summary": "v = ln t, a = 1/t = 1/3."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Second derivative",
+    "why": "Concavity changes where y″ = 0 and changes sign. Here y′ = 3x² + 12x + 7 + 2 sin x and y″ = 6x + 12 + 2 cos x. Solving 6x + 12 + 2 cos x = 0 on a calculator in radian mode gives x ≈ −1.89.",
+    "key": [
+     "Point of inflection"
+    ],
+    "summary": "6x + 12 + 2 cos x = 0 gives x ≈ −1.89."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

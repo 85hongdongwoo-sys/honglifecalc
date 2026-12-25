@@ -1,0 +1,368 @@
+{
+ "rounds": {
+  "2025|Paper 1 · Technology-free": [
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Vector functions",
+    "why": "Let x = sin t and y = cos t. Then x² + y² = sin²t + cos²t = 1, which is a circle of radius 1 centred at the origin. The path is therefore circular.",
+    "wrong": {
+     "A": "A hyperbola would need a difference of squares, such as x² − y² = 1.",
+     "B": "A parabola has only one squared variable.",
+     "C": "The two components have the same amplitude, so the ellipse is in fact a circle."
+    },
+    "key": [
+     "Parametric to Cartesian form",
+     "Pythagorean identity"
+    ],
+    "summary": "x² + y² = 1 is a circle."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Complex polynomials",
+    "why": "Non-real roots are guaranteed to come in conjugate pairs only when all coefficients are real, so p and q cannot be i. With p = q = 1, P(z) = z³ + z² + z + 1 = (z + 1)(z² + 1). Its roots are −1, i and −i, which include a conjugate pair.",
+    "wrong": {
+     "B": "q = i is not real, so the conjugate root theorem does not apply.",
+     "C": "p = i is not real, so the conjugate root theorem does not apply.",
+     "D": "Neither p nor q is real."
+    },
+    "key": [
+     "Conjugate root theorem"
+    ],
+    "summary": "Real coefficients: (z + 1)(z² + 1) has roots −1, ±i."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "The distribution of sample means is centred on the population mean, so E(X̄) = μ whatever the sample size. Only the spread depends on n: the standard deviation is σ/√n.",
+    "wrong": {
+     "A": "The centre is not divided by n, and x̄ is only one sample's result.",
+     "B": "Dividing by n affects the variance (σ²/n), not the mean.",
+     "C": "x̄ changes from sample to sample; the long-run centre is μ."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "E(X̄) = μ."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "The width of the interval is 2zs/√n, so with z and s fixed it is proportional to 1/√n. Doubling the width means √n must halve, from √16 = 4 to 2. So the second sample has n = 2² = 4.",
+    "wrong": {
+     "A": "2 is the new value of √n, not n.",
+     "C": "Halving n only widens the interval by a factor of √2.",
+     "D": "A sample of 64 would halve the width instead of doubling it."
+    },
+    "key": [
+     "Width of a confidence interval",
+     "Inverse square root"
+    ],
+    "summary": "Double the width means a quarter of the sample: 16 ÷ 4 = 4."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Complex numbers",
+    "why": "This is the triangle inequality. On an Argand diagram z₁, z₂ and z₁ + z₂ form the sides of a triangle, and one side can never be longer than the other two together. So |z₁ + z₂| ≤ |z₁| + |z₂| always.",
+    "wrong": {
+     "A": "Equality needs the two numbers to point the same way (or one to be 0); z₁ = 1, z₂ = −1 gives 0 ≠ 2.",
+     "B": "They can be equal, for example z₁ = z₂ = 1.",
+     "D": "z₁ = 1, z₂ = −1 gives 0 on the left and 2 on the right."
+    },
+    "key": [
+     "Triangle inequality",
+     "Modulus"
+    ],
+    "summary": "Triangle inequality: |z₁ + z₂| ≤ |z₁| + |z₂|."
+   }
+  ],
+  "2025|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Inverse trigonometry",
+    "why": "arctan(2) is the angle whose tangent is 2. In degree mode, tan⁻¹(2) ≈ 63.43°, which rounds to 63°.",
+    "wrong": {
+     "A": "1 comes from radian mode: tan⁻¹(2) ≈ 1.107 radians."
+    },
+    "key": [
+     "Inverse tangent",
+     "Calculator mode"
+    ],
+    "summary": "tan⁻¹(2) ≈ 63.43° ≈ 63°."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Vector cross product",
+    "why": "The unit vectors follow the cycle i → j → k → i. Going forwards round the cycle gives the next vector, so j × k = i. Reversing the order changes the sign.",
+    "wrong": {
+     "A": "Any vector crossed with itself gives the zero vector.",
+     "B": "i and k are perpendicular, so their cross product is not zero; i × k = −j.",
+     "C": "j × i goes backwards round the cycle, so it equals −k."
+    },
+    "key": [
+     "Cross product",
+     "Right-hand rule"
+    ],
+    "summary": "j × k = i."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Complex roots",
+    "why": "The solutions of z³ = 1 are cis(0), cis(2π/3) and cis(−2π/3). They all lie on the unit circle and are equally spaced, 120° apart. Joining them gives a triangle with three equal sides.",
+    "wrong": {
+     "A": "The angles between the roots at the centre are all 120°, so each corner angle is 60°.",
+     "C": "All three sides are equal, so 'equilateral' is the precise description.",
+     "D": "Equal spacing makes the sides equal, not different."
+    },
+    "key": [
+     "Roots of unity"
+    ],
+    "summary": "Cube roots of 1 are 120° apart, so the triangle is equilateral."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is σ/√n. Here that is 7.42/√15 = 7.42/3.873 ≈ 1.92 cm.",
+    "wrong": {
+     "A": "0.49 divides by 15 instead of √15."
+    },
+    "key": [
+     "Standard deviation of the sample mean"
+    ],
+    "summary": "7.42/√15 ≈ 1.92."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Implicit differentiation",
+    "why": "Differentiate y² = 4x implicitly: 2y (dy/dx) = 4, so dy/dx = 2/y. At y = 1 the gradient is 2/1 = 2.",
+    "wrong": {
+     "A": "4 forgets the factor 2y that comes from differentiating y².",
+     "C": "0.5 is the reciprocal, dx/dy.",
+     "D": "0.25 is the x-coordinate of the point, not the gradient."
+    },
+    "key": [
+     "Implicit differentiation"
+    ],
+    "summary": "dy/dx = 2/y = 2 at y = 1."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Three-dimensional geometry",
+    "why": "The plane containing the x- and y-axes is z = 0. A sphere that just touches this plane has a radius equal to the distance from its centre to the plane. The centre (3, 4, 6) is 6 units above z = 0, so the radius is 6.",
+    "wrong": {
+     "A": "3 is the distance to the plane x = 0.",
+     "B": "4 is the distance to the plane y = 0.",
+     "C": "5 = √(3² + 4²) is the distance from the centre to the z-axis."
+    },
+    "key": [
+     "Sphere tangent to a plane"
+    ],
+    "summary": "Radius = height of the centre above z = 0 = 6."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "Half the width of the interval is (150.12 − 149.68)/2 = 0.22. This equals z × s/√n = z × 0.845/√40 ≈ 0.1336z. So z ≈ 0.22/0.1336 ≈ 1.65.",
+    "wrong": {
+     "C": "1.96 is the usual 95% value, but here it would give a margin of about 0.26, not 0.22.",
+     "D": "2.58 is the usual 99% value and would give a wider interval."
+    },
+    "key": [
+     "Margin of error",
+     "z-value"
+    ],
+    "summary": "z = 0.22 ÷ (0.845/√40) ≈ 1.65."
+   }
+  ],
+  "2024|Paper 2 · Technology-active": [
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "A 95% interval leaves 2.5% in each tail of the standard normal curve. So z is the value with 97.5% of the area to its left, which is 1.96 to two decimal places.",
+    "wrong": {
+     "A": "0.95 is the confidence level, not a z-value.",
+     "B": "1.64 leaves 5% in each tail, which is a 90% interval.",
+     "D": "2.58 is the value for 99% confidence."
+    },
+    "key": [
+     "z-value for 95% confidence"
+    ],
+    "summary": "P(Z < z) = 0.975 gives z ≈ 1.96."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "Sample means have the same centre as the population, so the mean is 250 g. Their standard deviation is σ/√n = 1.5/√5 ≈ 0.67 g.",
+    "wrong": {
+     "A": "The mean is not divided by 5, and the spread should use √5.",
+     "B": "The spread is right, but the mean stays at 250 g.",
+     "C": "0.3 g divides by 5 instead of √5."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "Mean 250 g, standard deviation 1.5/√5 ≈ 0.67 g."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Vectors and forces",
+    "why": "The directions 120° and −160° (the same as 200°) are 80° apart. For the resultant, R² = 1.21² + 1.30² + 2(1.21)(1.30) cos 80° ≈ 3.700. So R ≈ 1.92 N.",
+    "wrong": {
+     "C": "2.51 N adds the magnitudes, which only works when the forces point the same way.",
+     "D": "3.70 is R² before taking the square root."
+    },
+    "key": [
+     "Resultant force",
+     "Polar form"
+    ],
+    "summary": "R = √3.700 ≈ 1.92 N."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Confidence intervals",
+    "why": "The sample mean is at the centre of the interval: (3.3 + 4.1)/2 = 3.7. The four values must then add to 4 × 3.7 = 14.8. The missing value is 14.8 − (3.4 + 3.6 + 3.9) = 14.8 − 10.9 = 3.9.",
+    "wrong": {
+     "B": "3.7 is the sample mean, not the missing value."
+    },
+    "key": [
+     "Centre of a confidence interval"
+    ],
+    "summary": "Mean 3.7, total 14.8, so the missing value is 3.9."
+   }
+  ],
+  "2022|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Complex numbers",
+    "why": "Two complex numbers are equal only when their real parts match and their imaginary parts match. Comparing a + 3i with −3 + bi gives a = −3 and b = 3.",
+    "wrong": {
+     "A": "The imaginary part of z is +3, so b = 3.",
+     "C": "The real and imaginary parts have been swapped.",
+     "D": "The real part of w is −3, so a = −3."
+    },
+    "key": [
+     "Equality of complex numbers"
+    ],
+    "summary": "Match real and imaginary parts: a = −3, b = 3."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Sample means",
+    "why": "The sample mean x̄ is worked out from whichever values land in the sample, so a new sample usually gives a new x̄. The population mean μ is a fixed number.",
+    "wrong": {
+     "A": "A random variable X can have any distribution.",
+     "B": "The sample mean is only approximately normal, and only for large samples, unless X itself is normal.",
+     "D": "μ belongs to the whole population, so sampling does not change it."
+    },
+    "key": [
+     "Statistic and parameter"
+    ],
+    "summary": "x̄ varies between samples; μ does not."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Vectors in three dimensions",
+    "why": "A sphere with centre (h, k, l) and radius r has equation (x − h)² + (y − k)² + (z − l)² = r². With centre (−2, 3, −4), the brackets are (x + 2), (y − 3) and (z + 4). The right side is 9² = 81.",
+    "wrong": {
+     "A": "The signs are reversed and the radius has not been squared.",
+     "B": "The radius has not been squared.",
+     "C": "The signs are reversed, so the centre would be (2, −3, 4)."
+    },
+    "key": [
+     "Equation of a sphere"
+    ],
+    "summary": "(x + 2)² + (y − 3)² + (z + 4)² = 81."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "The mean of the sampling distribution equals the population mean, 36. Its standard deviation is σ/√n = 4/√9 = 4/3.",
+    "wrong": {
+     "A": "The mean should be 36, and the spread divides by √9, not 9.",
+     "B": "4 is the population standard deviation, not the mean.",
+     "C": "4/9 divides by n instead of √n."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "Mean 36, standard deviation 4/√9 = 4/3."
+   }
+  ],
+  "2022|Paper 2 · Technology-active": [
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Matrices and ranking",
+    "why": "Add the entries in each row of M + M² + M³ to get a score for each team. A calculator gives P 59, Q 61, R 38, S 97 and T 37. From highest to lowest the order is S, Q, P, R, T.",
+    "wrong": {
+     "B": "R (38) finishes just ahead of T (37).",
+     "C": "Q (61) finishes ahead of P (59), and R ahead of T.",
+     "D": "Q (61) finishes ahead of P (59) once second- and third-order results count."
+    },
+    "key": [
+     "Dominance matrix",
+     "Matrix powers"
+    ],
+    "summary": "Row sums 97, 61, 59, 38, 37: S, Q, P, R, T."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Exponential distribution",
+    "why": "The mean is 1/λ = 15, so λ = 1/15. For an exponential variable P(X > x) = e^(−λx). So P(8 ≤ X ≤ 17) = e^(−8/15) − e^(−17/15) ≈ 0.587 − 0.322 = 0.26.",
+    "key": [
+     "Exponential distribution"
+    ],
+    "summary": "e^(−8/15) − e^(−17/15) ≈ 0.26."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "The interval is x̄ ± z s/√n. The margin is 1.5 × 0.14/√50 ≈ 0.03. So the interval is 1.52 ± 0.03, or ($1.49, $1.55).",
+    "wrong": {
+     "B": "A margin of 0.04 matches z = 1.96, not z = 1.5."
+    },
+    "key": [
+     "Confidence interval for a mean"
+    ],
+    "summary": "1.52 ± 0.03 = ($1.49, $1.55)."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is 1.47/√45 ≈ 0.219. The z-score of 4 is (4 − 3.79)/0.219 ≈ 0.96. Then P(Z > 0.96) ≈ 0.17.",
+    "wrong": {
+     "C": "0.83 is the probability of being below 4.",
+     "D": "0.96 is the z-score, not the probability."
+    },
+    "key": [
+     "Distribution of sample means",
+     "z-scores"
+    ],
+    "summary": "z ≈ 0.96, so P(X̄ > 4) ≈ 0.17."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

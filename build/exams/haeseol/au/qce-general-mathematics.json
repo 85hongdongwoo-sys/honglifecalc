@@ -1,0 +1,639 @@
+{
+ "rounds": {
+  "2025|Paper 1": [
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Sequences",
+    "why": "In an arithmetic sequence you add the same amount each time. From −3.5 to −7.0 is −3.5, and from −7.0 to −10.5 is also −3.5. Only this option has a constant difference.",
+    "wrong": {
+     "B": "Each term is multiplied by −2, so this is geometric.",
+     "C": "The differences are −10.5 and +17.5, so they are not constant.",
+     "D": "Each term is doubled, so this is geometric."
+    },
+    "key": [
+     "Arithmetic sequence",
+     "Common difference"
+    ],
+    "summary": "Constant difference of −3.5."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Networks",
+    "why": "Euler's formula for a connected planar graph is v + f − e = 2. With v = 3 and e = 5, f = 2 − 3 + 5 = 4.",
+    "wrong": {
+     "A": "8 just adds the edges and vertices.",
+     "D": "2 subtracts vertices from edges but forgets to add 2."
+    },
+    "key": [
+     "Euler's formula"
+    ],
+    "summary": "f = 2 + 5 − 3 = 4."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Geometric sequences",
+    "why": "Each bounce multiplies the height by 0.75. After three bounces the height is 25.6 × 0.75³ = 25.6 × 0.421875 = 10.8 m.",
+    "wrong": {
+     "A": "8.1 m is the height after the fourth bounce.",
+     "C": "14.4 m is the height after the second bounce.",
+     "D": "19.2 m is the height after the first bounce."
+    },
+    "key": [
+     "Geometric decay"
+    ],
+    "summary": "25.6 × 0.75³ = 10.8 m."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Bivariate data",
+    "why": "The correlation coefficient 0.92 is close to 1, so the association is strong. The model y = 4.6x − 35 is a straight line, so the association is described as linear.",
+    "wrong": {
+     "A": "A weak association would have r much closer to 0.",
+     "C": "0.92 is strong, and the model is a straight line.",
+     "D": "The equation has no curved term, so it is linear."
+    },
+    "key": [
+     "Correlation coefficient"
+    ],
+    "summary": "r = 0.92 with a straight-line model: strong and linear."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Time zones",
+    "why": "Coordinated Universal Time (UTC) is the standard that clocks around the world are set from. Local times are given as offsets from it, such as UTC +10 for Queensland.",
+    "wrong": {
+     "A": "UTC is linked to the prime meridian, not to solar time at the equator.",
+     "C": "The Date Line is near 180° longitude, on the opposite side of the world from the prime meridian.",
+     "D": "Zones west of the Date Line are ahead of GMT, but those to its east are behind."
+    },
+    "key": [
+     "UTC",
+     "International Date Line"
+    ],
+    "summary": "UTC is the worldwide time standard."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Two-way tables",
+    "why": "The question is only about Years 10–12, so the total is 82 + 120 = 202 students. The percentage preferring 8 am is 82/202 × 100 ≈ 40.6%.",
+    "wrong": {
+     "A": "20.5% divides by all 400 students surveyed.",
+     "B": "39.8% is 82 out of the 206 students who chose 8 am."
+    },
+    "key": [
+     "Two-way tables",
+     "Row percentages"
+    ],
+    "summary": "82 ÷ 202 ≈ 40.6%."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Allocation",
+    "why": "Give each athlete a different stage and compare totals. Athlete 1 bike (70), athlete 2 swim (30) and athlete 3 run (50) gives 70 + 30 + 50 = 150 minutes. All other allocations take longer; the next best is 170 minutes.",
+    "wrong": {
+     "A": "60 + 30 + 80 = 170 minutes.",
+     "B": "50 + 90 + 50 = 190 minutes.",
+     "D": "50 + 70 + 80 = 200 minutes."
+    },
+    "key": [
+     "Optimal allocation"
+    ],
+    "summary": "Bike, swim, run: 70 + 30 + 50 = 150 minutes."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Time zones",
+    "why": "With daylight saving, New Zealand is at GMT +13. Western Australia stays at GMT +8, which is 13 − 8 = 5 hours behind. Five hours before midday is 7 am.",
+    "wrong": {
+     "B": "9 am moves daylight saving the wrong way: 11 − 8 = 3 hours.",
+     "C": "Western Australia is west of New Zealand, so its time is earlier, not later.",
+     "D": "This adds the 5 hours instead of subtracting them."
+    },
+    "key": [
+     "Time difference",
+     "Daylight saving"
+    ],
+    "summary": "12 noon − 5 hours = 7 am."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "Earth geometry",
+    "why": "Both places are on the same meridian, so use the angular distance between latitudes. They are on opposite sides of the equator, so add: 18.7° + 12.4° = 31.1°. Then D = 111.2 × 31.1 ≈ 3458 km.",
+    "wrong": {
+     "B": "701 km subtracts the latitudes, but one is north and one is south."
+    },
+    "key": [
+     "Distance along a meridian"
+    ],
+    "summary": "111.2 × 31.1 ≈ 3458 km."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Finance",
+    "why": "The quarterly rate is 0.0364/4 = 0.0091. The effective annual rate is (1 + 0.0091)⁴ − 1 ≈ 0.0369 = 3.69%. The two-year term does not matter, because the rate is per year.",
+    "wrong": {
+     "C": "7.28% is just 2 × 3.64%.",
+     "D": "7.52% is the total growth over two years, not one."
+    },
+    "key": [
+     "Effective annual rate"
+    ],
+    "summary": "(1.0091)⁴ − 1 ≈ 3.69%."
+   }
+  ],
+  "2024|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Earth geometry",
+    "why": "Latitude comes first and is measured north or south of the equator. Longitude comes second and is measured east or west of the prime meridian. So the place is 28° north of the equator and 16° west of the prime meridian.",
+    "wrong": {
+     "A": "This swaps the two reference lines.",
+     "C": "Latitude is measured from the equator, not the Date Line.",
+     "D": "Longitude is measured from the prime meridian, not the Date Line."
+    },
+    "key": [
+     "Latitude and longitude"
+    ],
+    "summary": "Latitude from the equator, longitude from the prime meridian."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Networks",
+    "why": "A walk that never repeats an edge is a trail. Vertices may be repeated, and 'open' means it starts and ends at different vertices.",
+    "wrong": {
+     "A": "A bridge is an edge whose removal disconnects the graph.",
+     "B": "A loop is an edge that joins a vertex to itself.",
+     "C": "A path does not repeat vertices either."
+    },
+    "key": [
+     "Trail",
+     "Path"
+    ],
+    "summary": "No repeated edges, vertices may repeat: a trail."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Bivariate data",
+    "why": "The coefficient of determination R² gives the share of variation in the response variable that the linear association explains. So R² = 0.36 means 36% of the total variation in y is explained by its linear link with x. The other 64% is due to other factors.",
+    "wrong": {
+     "A": "This has the variables reversed; x is the explanatory variable.",
+     "C": "R² is about variation in the data, not a share of predicted outcomes.",
+     "D": "The variation explained is in y, not x."
+    },
+    "key": [
+     "Coefficient of determination"
+    ],
+    "summary": "R² = 0.36: 36% of the variation is explained by the linear association."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Earth geometry",
+    "why": "Uluru is in Australia, which lies south of the equator and east of the prime meridian. The coordinates must therefore have S and E. Only 25° S 131° E does.",
+    "wrong": {
+     "A": "N would put the place in the northern hemisphere.",
+     "B": "Both directions are wrong for Australia.",
+     "D": "W would put the place in the Pacific Ocean, not Australia."
+    },
+    "key": [
+     "Latitude and longitude"
+    ],
+    "summary": "Australia is south and east: 25° S 131° E."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Time series",
+    "why": "A 5-point moving average for Friday uses Friday with the two days either side, Wednesday to Sunday. That is (24.6 + 25.2 + 25.6 + 25.7 + 25.9)/5 = 127/5 = 25.4 °C.",
+    "wrong": {
+     "C": "25.6 is Friday's own temperature, not the average."
+    },
+    "key": [
+     "Moving average"
+    ],
+    "summary": "Average of Wednesday to Sunday = 25.4 °C."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Project networks",
+    "why": "Float time is latest start time minus earliest start time. For activity W that is 4 − 0 = 4 minutes, so W can start up to 4 minutes late without delaying the project.",
+    "wrong": {
+     "A": "Zero float would mean W is on the critical path.",
+     "B": "1 minute is the duration of W.",
+     "D": "5 is the latest finish time of W (4 + 1)."
+    },
+    "key": [
+     "Float time"
+    ],
+    "summary": "Float = LST − EST = 4 − 0 = 4."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Geometric sequences",
+    "why": "Use the rule tₙ = 240 × 0.5ⁿ⁻¹. The first rebound is t₁ = 240 and the third is t₃ = 240 × 0.5² = 60. The difference is 240 − 60 = 180.",
+    "wrong": {
+     "A": "90 uses 0.5ⁿ instead of 0.5ⁿ⁻¹: 120 − 30.",
+     "B": "120 is the difference between the first and second rebounds.",
+     "D": "210 is the difference between the first and fourth rebounds."
+    },
+    "key": [
+     "Geometric sequence"
+    ],
+    "summary": "240 − 60 = 180."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Geometric sequences",
+    "why": "The common ratio is −900/1000 = −0.9. The fourth term is t₄ = 1000 × (−0.9)³ = 1000 × (−0.729) = −729.",
+    "wrong": {
+     "A": "An odd power of a negative number is negative, so the sign is wrong.",
+     "C": "−700 treats the sizes as dropping by 100 each time, but they are multiplied by 0.9."
+    },
+    "key": [
+     "Common ratio"
+    ],
+    "summary": "1000 × (−0.9)³ = −729."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Time zones",
+    "why": "The Earth turns 15° each hour, so two hours is about 30° of longitude. Phnom Penh is behind Osaka, so it is further west: 135° − 30° = 105° E.",
+    "wrong": {
+     "A": "5° N is a latitude, not a longitude.",
+     "B": "65° N is a latitude, not a longitude.",
+     "D": "165° E is east of Osaka, so its time would be ahead."
+    },
+    "key": [
+     "Longitude and time"
+    ],
+    "summary": "135° E − 30° = 105° E."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Bivariate data",
+    "why": "The correlation coefficient is that sum multiplied by 1/(n − 1). With 10 points, r = −4.5/9 = −0.50. The sign stays negative because y tends to fall as x rises.",
+    "wrong": {
+     "B": "−0.45 divides by 10 instead of n − 1 = 9.",
+     "C": "This divides by 10 and loses the negative sign.",
+     "D": "This loses the negative sign."
+    },
+    "key": [
+     "Correlation coefficient"
+    ],
+    "summary": "r = −4.5 ÷ (10 − 1) = −0.50."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Seasonal indices",
+    "why": "Four quarterly indices must add to 4, so the Quarter 4 index is 4 − (0.6 + 0.8 + 1.0) = 1.6. To remove the seasonal effect, divide: 7200/1.6 = $4500.",
+    "wrong": {
+     "D": "$11 520 multiplies by 1.6 instead of dividing."
+    },
+    "key": [
+     "Seasonal index",
+     "Deseasonalising"
+    ],
+    "summary": "Index 1.6, so 7200 ÷ 1.6 = $4500."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Finance",
+    "why": "The effective annual rate is (1 + i/n)ⁿ − 1. It depends only on the nominal annual rate i and the number of compounding periods n. The size of the repayments changes how fast the loan is paid off, but not the rate.",
+    "wrong": {
+     "A": "The nominal rate i is in the formula.",
+     "B": "How often interest is charged sets the compounding, which is in the formula.",
+     "D": "The number of compounding periods n is in the formula."
+    },
+    "key": [
+     "Effective annual rate"
+    ],
+    "summary": "Repayment size is not in (1 + i/n)ⁿ − 1."
+   }
+  ],
+  "2022|Paper 1": [
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Bivariate data",
+    "why": "The explanatory variable is the one that helps explain a change in the other. Hotter days lead people to buy more ice cream, so temperature is explanatory and ice cream sales are the response. The order in this option is therefore right.",
+    "wrong": {
+     "A": "A car's maker does not naturally explain its colour.",
+     "B": "Breed does not explain how often names occur.",
+     "C": "The order is reversed: fertiliser explains plant growth."
+    },
+    "key": [
+     "Explanatory and response variables"
+    ],
+    "summary": "Temperature explains ice cream sales."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Linear models",
+    "why": "Substitute h = 5 into the fitted line: t = 26.781 + 12.974 × 5 = 26.781 + 64.87 = 91.651. To the nearest whole number this is 92 free throws.",
+    "wrong": {
+     "B": "65 leaves out the constant 26.781.",
+     "C": "91 rounds 91.651 down instead of to the nearest whole number."
+    },
+    "key": [
+     "Prediction from a fitted line"
+    ],
+    "summary": "26.781 + 64.87 ≈ 92."
+   },
+   {
+    "n": 13,
+    "answer": "D",
+    "area": "Two-way tables",
+    "why": "Check which way the percentages add to 100. The Machinery unsatisfactory group splits into 10% and 90%, so the percentages are out of each Machinery group. So the 10% means that, of students unsatisfactory in Machinery, 10% were satisfactory in Electrical.",
+    "wrong": {
+     "A": "The percentages are within Machinery groups, not out of all students.",
+     "B": "The 10% is part of the unsatisfactory group, not the size of that group.",
+     "C": "This treats satisfactory in Electrical as the whole, but 80% + 10% does not make 100%."
+    },
+    "key": [
+     "Conditional percentages"
+    ],
+    "summary": "10% + 90% = 100% within Machinery unsatisfactory."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Earth geometry",
+    "why": "Along a meridian, distance = 111.2 × angular distance. Since 556/111.2 = 5, the places must be 5° apart on the same longitude. 2° N and 3° S are 2 + 3 = 5° apart.",
+    "wrong": {
+     "B": "2° N and 3° N are only 1° apart, about 111 km.",
+     "C": "25° N and 30° S are 55° apart, about 6116 km.",
+     "D": "5° of longitude at latitude 25° is only about 504 km, because the circles of latitude shrink away from the equator."
+    },
+    "key": [
+     "Distance along a meridian"
+    ],
+    "summary": "556 ÷ 111.2 = 5° = 2° + 3°."
+   }
+  ],
+  "2021|Paper 1": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Time series",
+    "why": "The first smoothed value averages days 1 to 3 and the second averages days 2 to 4. That is (10 + 18 + 32)/3 = 60/3 = 20.",
+    "wrong": {
+     "A": "32 is a raw value from the data.",
+     "D": "18 is the original day 3 value before smoothing."
+    },
+    "key": [
+     "Moving average"
+    ],
+    "summary": "(10 + 18 + 32) ÷ 3 = 20."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Two-way tables",
+    "why": "Look only at students who chose comedy: 20 + 24 + 36 = 80. Those in Year 9 or higher number 24 + 36 = 60. The percentage is 60/80 = 75%.",
+    "wrong": {
+     "A": "25% is the Years 7–8 share, 20/80.",
+     "B": "30% is the Years 9–10 share only, 24/80.",
+     "C": "60 is the number of students, not the percentage."
+    },
+    "key": [
+     "Column percentages"
+    ],
+    "summary": "60 ÷ 80 = 75%."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Association and causation",
+    "why": "A confounding variable is an extra factor, other than the explanatory variable, that also affects the response. It can make two variables look directly linked when they are not.",
+    "wrong": {
+     "A": "That describes a discrete variable.",
+     "B": "That describes a controlled variable.",
+     "C": "That describes the explanatory variable."
+    },
+    "key": [
+     "Confounding variable"
+    ],
+    "summary": "An extra variable that also influences the response."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Linear models",
+    "why": "Substitute x = 25 into each equation and look for y = 20. For y = −7.2x + 200, y = −180 + 200 = 20. The others give 25, 35 and 6.25.",
+    "wrong": {
+     "B": "−6(25) + 175 = 25.",
+     "C": "−5(25) + 160 = 35.",
+     "D": "−3.75(25) + 100 = 6.25."
+    },
+    "key": [
+     "Extrapolation"
+    ],
+    "summary": "−7.2(25) + 200 = 20."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Networks",
+    "why": "Each game is one edge joining two teams. Every team has three ticks, so there are 6 × 3 = 18 ticks. Each game is ticked twice, once for each team, so there are 18/2 = 9 edges.",
+    "wrong": {
+     "A": "6 is the number of teams (vertices).",
+     "C": "15 would mean every team had played every other team.",
+     "D": "18 counts every game twice."
+    },
+    "key": [
+     "Degree sum",
+     "Adjacency table"
+    ],
+    "summary": "18 ticks ÷ 2 = 9 edges."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Time zones",
+    "why": "The longitudes differ by 165° − 120° = 45°, and the Earth turns 15° per hour, so the gap is 3 hours. City A is further west, so the sun rises there later. City A therefore sees sunrise 3 hours after City B.",
+    "wrong": {
+     "A": "1 hour comes from using latitude (15° apart) instead of longitude.",
+     "B": "1 hour comes from using latitude (15° apart) instead of longitude.",
+     "C": "The sun rises first in the east, which is City B."
+    },
+    "key": [
+     "Longitude and time"
+    ],
+    "summary": "45° ÷ 15° = 3 hours, and west is later."
+   },
+   {
+    "n": 11,
+    "answer": "B",
+    "area": "Bivariate data",
+    "why": "Bivariate data records two variables for each subject. Here each household has a number of people and an amount of water used, which can be compared. The other options record one variable only.",
+    "wrong": {
+     "A": "Only one variable, the rating, is recorded.",
+     "C": "Only one variable, the number of cars, is recorded.",
+     "D": "Only one variable, the time spent, is recorded."
+    },
+    "key": [
+     "Bivariate data"
+    ],
+    "summary": "Two variables per household: people and water use."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "Networks",
+    "why": "A spanning tree joins every vertex with no cycles, so a tree with n vertices has n − 1 edges. This means it always has one more vertex than edges.",
+    "wrong": {
+     "A": "A loop is a cycle, and trees have none.",
+     "B": "A tree has no cycles by definition.",
+     "C": "Edges of equal weight can give more than one minimum spanning tree."
+    },
+    "key": [
+     "Minimum spanning tree"
+    ],
+    "summary": "A tree has n vertices and n − 1 edges."
+   },
+   {
+    "n": 14,
+    "answer": "A",
+    "area": "Growth and decay",
+    "why": "Growth of 12% a year means multiplying by 1.12 each year. After 10 years the population is 15 480 × 1.12¹⁰ ≈ 15 480 × 3.1058 ≈ 48 079.",
+    "wrong": {
+     "B": "34 056 adds a flat 12% of the original ten times, which is simple growth.",
+     "C": "18 576 is 15 480 × 1.2, not ten years of 12% growth.",
+     "D": "17 338 is the population after only one year."
+    },
+    "key": [
+     "Compound growth"
+    ],
+    "summary": "15 480 × 1.12¹⁰ ≈ 48 079."
+   },
+   {
+    "n": 15,
+    "answer": "B",
+    "area": "Finance",
+    "why": "Compare effective annual rates using (1 + i/n)ⁿ − 1. Monthly at 5.95% gives (1 + 0.0595/12)¹² − 1 ≈ 6.115%. The others give about 6.109% (A), 6.105% (C) and 6.080% (D), so B is best.",
+    "wrong": {
+     "A": "Effective rate about 6.109%.",
+     "C": "Effective rate about 6.105%.",
+     "D": "The highest nominal rate, but compounding only twice a year gives about 6.080%."
+    },
+    "key": [
+     "Effective annual rate"
+    ],
+    "summary": "Effective rates: B ≈ 6.115% is highest."
+   }
+  ],
+  "2020|Paper 1": [
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Time zones",
+    "why": "NSW on daylight saving is UTC +11, so 10:00 am there is 11 pm UTC the day before. SA also has daylight saving, at UTC +10:30, so it is 30 minutes behind: 9:30 am. QLD has no daylight saving and stays at UTC +10, one hour behind: 9:00 am.",
+    "wrong": {
+     "B": "QLD is behind NSW in summer, not ahead.",
+     "C": "SA is west of NSW, so its time is earlier, not later.",
+     "D": "Both places are behind NSW, not ahead."
+    },
+    "key": [
+     "Australian time zones",
+     "Daylight saving"
+    ],
+    "summary": "SA 30 minutes behind, QLD 1 hour behind."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Sequences",
+    "why": "Subtract any term from the one after it: 2 − 4 = −2, and 0 − 2 = −2. The common difference is −2 because the sequence decreases.",
+    "wrong": {
+     "A": "4 is the first term.",
+     "B": "The sequence is decreasing, so the difference is negative.",
+     "D": "−4 is the last term shown."
+    },
+    "key": [
+     "Common difference"
+    ],
+    "summary": "2 − 4 = −2."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Least-squares line",
+    "why": "The gradient is b = r × s_y/s_x = 0.926 × 41.7/2.3 ≈ 16.79. The intercept is a = ȳ − b x̄ = 68.6 − 16.789 × 5.2 ≈ −18.70. So y = 16.79x − 18.70.",
+    "wrong": {
+     "A": "The intercept swaps x̄ and ȳ: 5.2 − 16.79 × 68.6.",
+     "C": "The gradient has s_x and s_y the wrong way round.",
+     "D": "The gradient has s_x and s_y the wrong way round, and the means are swapped too."
+    },
+    "key": [
+     "Least-squares line"
+    ],
+    "summary": "b ≈ 16.79 and a ≈ −18.70."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Finance",
+    "why": "The quarterly rate is 6%/4 = 1.5%, and 6 months is two quarters. After one quarter: 10 000 × 1.015 − 700 = $9450. After two: 9450 × 1.015 − 700 = $8891.75.",
+    "wrong": {
+     "C": "$8900 charges interest on the original $10 000 both times: 10 000 + 300 − 1400."
+    },
+    "key": [
+     "Reducing balance loan"
+    ],
+    "summary": "9450 × 1.015 − 700 = $8891.75."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Association and causation",
+    "why": "Both quantities rise together, so the association is positive. Neither one causes the other; hot weather is likely to increase both.",
+    "wrong": {
+     "A": "Buying ice blocks does not cause fan sales to change.",
+     "B": "Rising together does not prove that one causes the other.",
+     "C": "A negative association would mean one falls as the other rises."
+    },
+    "key": [
+     "Association and causation"
+    ],
+    "summary": "They rise together: positive association, not causation."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Two-way tables",
+    "why": "Consider students only: 48 + 12 = 60. Of these, 12 prefer to drive, so the percentage is 12/60 = 20%.",
+    "wrong": {
+     "A": "12 is the number of students, not the percentage.",
+     "B": "15% is 12 out of all 80 people, which includes staff.",
+     "D": "40% is 12 out of the 30 people who drive."
+    },
+    "key": [
+     "Row percentages"
+    ],
+    "summary": "12 ÷ 60 = 20%."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

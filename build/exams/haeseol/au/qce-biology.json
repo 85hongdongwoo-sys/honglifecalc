@@ -1,0 +1,1159 @@
+{
+ "rounds": {
+  "2025|Paper 1": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "DNA",
+    "why": "DNA bases pair in a fixed way: adenine with thymine, and guanine with cytosine. A and T are held together by two hydrogen bonds.",
+    "wrong": {
+     "A": "Uracil pairs with adenine in RNA, not when DNA is copied.",
+     "B": "Guanine pairs with cytosine.",
+     "D": "Cytosine pairs with guanine."
+    },
+    "key": [
+     "Complementary base pairing"
+    ],
+    "summary": "In DNA, A pairs with T."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Population ecology",
+    "why": "Near carrying capacity, food, space and mates run short. Members of the same species compete for them, which is intraspecific competition. Births drop or deaths rise, so growth slows.",
+    "wrong": {
+     "A": "More competition slows growth; it doesn't speed it up.",
+     "B": "Growth doesn't increase near carrying capacity.",
+     "D": "Interspecific competition is between different species, but crowding here is within one population."
+    },
+    "key": [
+     "Carrying capacity",
+     "Intraspecific competition"
+    ],
+    "summary": "Competition within the species slows growth near carrying capacity."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Protein synthesis",
+    "why": "Each tRNA carries a specific amino acid and has a three-base anticodon. The anticodon pairs with the matching codon on the mRNA, so the amino acids are added in the right order.",
+    "wrong": {
+     "A": "The template for mRNA is a strand of DNA.",
+     "C": "mRNA leaves the nucleus through nuclear pores without tRNA carrying it.",
+     "D": "mRNA is the copy of the instructions read by the ribosome."
+    },
+    "key": [
+     "Translation",
+     "Anticodon"
+    ],
+    "summary": "tRNA matches amino acids to mRNA codons."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Meiosis",
+    "why": "DNA has already been copied, but homologous chromosomes have not yet separated at metaphase I. The cell still has 46 chromosomes, each with two chromatids. A gene is on both homologues, so there are 2 × 2 = 4 copies.",
+    "wrong": {
+     "A": "23 with one copy describes a finished gamete.",
+     "B": "23 chromosomes with two copies fits a cell after meiosis I.",
+     "C": "46 with two copies fits a body cell before DNA replication."
+    },
+    "key": [
+     "Metaphase I",
+     "Sister chromatids"
+    ],
+    "summary": "46 chromosomes and 4 copies of each gene."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Population genetics",
+    "why": "Each person has two alleles, so 433 individuals have 866. The b alleles are 220 (from Bb) + 2 × 85 (from bb) = 390. Frequency = 390 ÷ 866 = 0.45, or 45%.",
+    "wrong": {
+     "A": "This does not match 390 of 866 alleles.",
+     "B": "This is the share of bb individuals (85 ÷ 433), not the allele frequency.",
+     "C": "This is lower than the 45% found by counting alleles."
+    },
+    "key": [
+     "Allele frequency"
+    ],
+    "summary": "(220 + 2 × 85) / 866 = 45%."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Nutrient cycles",
+    "why": "Respiration breaks down glucose and releases both carbon dioxide and water. It therefore returns matter to both the carbon cycle and the water cycle.",
+    "wrong": {
+     "B": "Evaporation moves water only.",
+     "C": "Transpiration is the loss of water vapour from plants.",
+     "D": "Precipitation is water falling as rain, hail or snow."
+    },
+    "key": [
+     "Carbon cycle",
+     "Water cycle"
+    ],
+    "summary": "Respiration releases both CO₂ and H₂O."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Evolution",
+    "why": "With little gene flow, new alleles are not shared between the groups. If the selection pressures also differ, each group adapts in its own way. Over time they can become too different to interbreed.",
+    "wrong": {
+     "A": "Similar pressures tend to keep the groups alike.",
+     "B": "Gene flow mixes alleles, and similar pressures favour the same traits.",
+     "D": "High gene flow keeps blending the populations together."
+    },
+    "key": [
+     "Speciation",
+     "Gene flow"
+    ],
+    "summary": "Low gene flow plus different selection favours speciation."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Ecosystems",
+    "why": "An ecoregion is a large area with its own mix of climate, geology, landforms and living communities. Australia is divided into many such regions for conservation planning.",
+    "wrong": {
+     "A": "A niche is the role of a species, not an area.",
+     "C": "Environment is a general word for surroundings.",
+     "D": "A microhabitat is a very small area, such as under a log."
+    },
+    "key": [
+     "Ecoregions"
+    ],
+    "summary": "Large and distinct in climate, landforms and communities: ecoregion."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Inheritance",
+    "why": "Most sex-linked genes are on the X chromosome. Males are XY, so a single recessive allele on their only X will show. Females need two copies, one on each X.",
+    "wrong": {
+     "A": "The Y chromosome usually lacks the gene; having just one X is what matters.",
+     "B": "A second X can carry a dominant allele that masks the recessive one.",
+     "D": "Not having a Y does not make females more likely to show the trait."
+    },
+    "key": [
+     "Sex-linked inheritance"
+    ],
+    "summary": "One X means one recessive allele is enough in males."
+   },
+   {
+    "n": 11,
+    "answer": "C",
+    "area": "Biodiversity",
+    "why": "Relative abundance is one species' count divided by the total. The total is 220 + 123 + 62 + 145 = 550, so W = 220 ÷ 550 = 0.40.",
+    "wrong": {
+     "A": "This is 220 ÷ 1000, not divided by the actual total.",
+     "B": "This assumes all four species are equally common.",
+     "D": "This is 220 ÷ 330, which leaves W out of the total."
+    },
+    "key": [
+     "Relative abundance"
+    ],
+    "summary": "220 / 550 = 0.40."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Classification",
+    "why": "The phylogenetic species concept groups organisms by their evolutionary history. A species is a set of organisms that share a common ancestor, often worked out from DNA.",
+    "wrong": {
+     "A": "The biological concept depends on being able to breed and have fertile offspring.",
+     "B": "The ecological concept depends on the niche a species fills.",
+     "D": "The morphological concept depends on physical features."
+    },
+    "key": [
+     "Species concepts"
+    ],
+    "summary": "Phylogenetic = shared ancestry."
+   },
+   {
+    "n": 15,
+    "answer": "B",
+    "area": "Biotechnology",
+    "why": "Sequencing reads the exact order of A, T, G and C along a piece of DNA.",
+    "wrong": {
+     "A": "Profiling compares fragment patterns between individuals.",
+     "C": "Gel electrophoresis separates fragments by size.",
+     "D": "PCR makes many copies of a DNA section."
+    },
+    "key": [
+     "DNA sequencing"
+    ],
+    "summary": "Sequencing gives the order of bases."
+   },
+   {
+    "n": 16,
+    "answer": "A",
+    "area": "Evolution",
+    "why": "Compare the haploid numbers of the parents. In mating I the female has n = 32 and the male has 2n = 62, so n = 31. Different chromosome numbers suggest two species, and the offspring would have 32 + 31 = 63 chromosomes.",
+    "wrong": {
+     "B": "Both parents have n = 31, so they fit the same species.",
+     "C": "n = 31 and 2n = 62 are the same chromosome set.",
+     "D": "2n = 64 and n = 32 are the same chromosome set."
+    },
+    "key": [
+     "Interspecific hybrid",
+     "Haploid and diploid"
+    ],
+    "summary": "n = 32 with n = 31 gives a 63-chromosome hybrid."
+   },
+   {
+    "n": 17,
+    "answer": "A",
+    "area": "Evolution",
+    "why": "Coevolution happens when two closely linked species shape each other's evolution. A flower and its pollinator developing matching shapes is a typical example.",
+    "wrong": {
+     "B": "Parallel evolution is related species evolving in similar ways separately.",
+     "C": "Divergent evolution is related groups becoming more different.",
+     "D": "Convergent evolution is unrelated species becoming alike in similar environments."
+    },
+    "key": [
+     "Coevolution"
+    ],
+    "summary": "Two species evolving in response to each other."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Mutations",
+    "why": "HOX genes control the body plan of the embryo. A frameshift changes every codon after the mutation, which usually ruins the protein. Together these are the most likely to stop an embryo developing.",
+    "wrong": {
+     "A": "A point mutation may change only one amino acid, or none.",
+     "B": "SRY affects male sex development, and a point mutation is usually milder.",
+     "D": "Losing SRY affects sex development, but the embryo can still survive."
+    },
+    "key": [
+     "HOX genes",
+     "Frameshift mutation"
+    ],
+    "summary": "A frameshift in a body-plan gene does the most harm."
+   },
+   {
+    "n": 19,
+    "answer": "D",
+    "area": "Meiosis",
+    "why": "In meiosis I, each homologous pair lines up independently of the others, with the maternal or paternal chromosome facing either pole. This gives gametes many different mixes of chromosomes.",
+    "wrong": {
+     "A": "Cytokinesis is the splitting of the cytoplasm.",
+     "B": "Crossing over swaps sections between homologous chromatids.",
+     "C": "Recombination refers to new allele combinations within chromosomes made by crossing over."
+    },
+    "key": [
+     "Independent assortment"
+    ],
+    "summary": "Random line-up of homologous pairs mixes chromosomes."
+   }
+  ],
+  "2024|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Classification",
+    "why": "A clade contains one ancestor and every descendant of that ancestor. On a cladogram, it is a whole branch that you could remove with one cut.",
+    "wrong": {
+     "B": "'Subgroup' is a general word without this specific meaning.",
+     "C": "A population is members of one species living in one area.",
+     "D": "A community is all the populations living in one area."
+    },
+    "key": [
+     "Clade"
+    ],
+    "summary": "One ancestor plus all of its descendants."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Biotechnology",
+    "why": "PCR copies a chosen section of DNA again and again. This gives enough DNA for profiling, even from a very small sample.",
+    "wrong": {
+     "A": "Restriction enzymes cut DNA at specific sites.",
+     "C": "Sequencing determines the order of nucleotides.",
+     "D": "Gel electrophoresis separates fragments by size."
+    },
+    "key": [
+     "Polymerase chain reaction"
+    ],
+    "summary": "PCR amplifies DNA."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Meiosis",
+    "why": "In spermatogenesis, one starting cell gives four working sperm. In oogenesis the cytoplasm is shared unevenly, so one large ovum forms along with small polar bodies.",
+    "wrong": {
+     "A": "Both processes make haploid gametes.",
+     "C": "Sperm production starts at puberty, while oogenesis begins before birth.",
+     "D": "Both start with diploid cells."
+    },
+    "key": [
+     "Spermatogenesis",
+     "Oogenesis"
+    ],
+    "summary": "Four sperm but only one ovum."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Succession",
+    "why": "Pioneer species colonise bare ground with poor soil. Fast germination lets them get established quickly, and nitrogen-fixing bacteria supply nitrogen that the soil doesn't have.",
+    "wrong": {
+     "A": "Nitrogen fixing helps, but slow germination makes it a poor coloniser.",
+     "B": "It has neither feature.",
+     "D": "It germinates quickly but would struggle in nitrogen-poor soil."
+    },
+    "key": [
+     "Pioneer species",
+     "Nitrogen fixation"
+    ],
+    "summary": "Fast germination plus nitrogen fixing suits bare ground."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Classification",
+    "why": "The biological species concept is about interbreeding to produce fertile offspring. Organisms such as bacteria that reproduce asexually do not interbreed, so the definition can't be applied to them.",
+    "wrong": {
+     "B": "Reproductive isolation is exactly what this concept uses.",
+     "C": "Look-alike species can still be separated by testing whether they interbreed.",
+     "D": "Different chromosome numbers usually prevent fertile offspring, which fits this concept."
+    },
+    "key": [
+     "Biological species concept"
+    ],
+    "summary": "It does not work for asexual organisms."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Mutations",
+    "why": "An allele is a version of a gene with a different base sequence. Only a change in the DNA itself, such as a point mutation, can create a new one.",
+    "wrong": {
+     "B": "Non-disjunction changes the number of chromosomes, not the gene's sequence.",
+     "C": "Random fertilisation reshuffles alleles that already exist.",
+     "D": "Independent assortment makes new combinations, not new alleles."
+    },
+    "key": [
+     "Mutation",
+     "Source of new alleles"
+    ],
+    "summary": "New alleles come from mutation."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Classification",
+    "why": "The Linnaean levels run kingdom, phylum, class, order, family, genus, species. Sharing a level means sharing every broader level above it, so the same class means the same phylum.",
+    "wrong": {
+     "A": "Order is narrower than class, so it may differ.",
+     "B": "Genus is much narrower than class.",
+     "C": "Family is also narrower than class."
+    },
+    "key": [
+     "Linnaean hierarchy"
+    ],
+    "summary": "Same class means same phylum."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "DNA",
+    "why": "Histones are proteins that DNA winds around. This packs about two metres of DNA tightly enough to fit inside a cell nucleus.",
+    "wrong": {
+     "A": "DNA polymerase adds nucleotides.",
+     "B": "Initiator proteins bind the DNA where replication starts.",
+     "D": "Ribosomes join amino acids during translation."
+    },
+    "key": [
+     "Histones",
+     "Chromosome structure"
+    ],
+    "summary": "Histones package DNA."
+   },
+   {
+    "n": 11,
+    "answer": "B",
+    "area": "Inheritance",
+    "why": "In polygenic inheritance, many genes each add a small effect to one trait. This produces a smooth range of phenotypes, such as human height or skin colour.",
+    "wrong": {
+     "A": "Codominance shows both alleles of one gene clearly.",
+     "C": "Incomplete dominance gives a blended phenotype from one gene.",
+     "D": "Multiple alleles are different versions of one gene, which give separate categories."
+    },
+    "key": [
+     "Polygenic inheritance",
+     "Continuous variation"
+    ],
+    "summary": "Many genes adding up give continuous variation."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Ecosystems",
+    "why": "A niche covers how a species lives: what it eats, when it is active, where it lives and how it interacts with others. It is more than just a location.",
+    "wrong": {
+     "B": "An ecoregion is a large geographic area.",
+     "C": "Environment means the surroundings, not the organism's role.",
+     "D": "A microhabitat is a small living space and does not include the role."
+    },
+    "key": [
+     "Ecological niche"
+    ],
+    "summary": "Niche = role plus space."
+   },
+   {
+    "n": 14,
+    "answer": "A",
+    "area": "Population ecology",
+    "why": "r-strategists put their energy into producing lots of offspring quickly, with little care for each one. K-strategists have fewer young and look after them more.",
+    "wrong": {
+     "B": "Long lifespans are typical of K-strategists.",
+     "C": "r-strategists mature early.",
+     "D": "r-strategists do well in changing or unstable habitats."
+    },
+    "key": [
+     "r- and K-selection"
+    ],
+    "summary": "r-strategists have many offspring."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Biotechnology",
+    "why": "Making recombinant DNA is a cut-and-paste job. Restriction enzymes cut, a plasmid carries the gene and ligase joins the pieces. Transcription factors control gene expression, so they aren't needed.",
+    "wrong": {
+     "A": "Ligase is needed to join the gene to the plasmid.",
+     "B": "A plasmid vector carries the inserted gene.",
+     "C": "Restriction enzymes cut the gene and the plasmid."
+    },
+    "key": [
+     "Recombinant DNA"
+    ],
+    "summary": "Transcription factors control genes; they do not cut or join DNA."
+   },
+   {
+    "n": 19,
+    "answer": "D",
+    "area": "Evolution",
+    "why": "In convergent evolution, unrelated species face similar conditions and end up with similar features. Shark and dolphin body shapes are a well-known example.",
+    "wrong": {
+     "A": "Coevolution is two species affecting each other's evolution.",
+     "B": "Parallel evolution involves more closely related species.",
+     "C": "Divergent evolution makes related species less alike."
+    },
+    "key": [
+     "Convergent evolution",
+     "Analogous structures"
+    ],
+    "summary": "Unrelated species, similar structures: convergent."
+   }
+  ],
+  "2022|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "DNA",
+    "why": "A gene is a length of DNA that codes for a product and is passed from parent to offspring. This makes it the basic unit of heredity.",
+    "wrong": {
+     "B": "A genome is all of an organism's genetic material.",
+     "C": "A nucleotide is a building block of DNA and carries no trait by itself.",
+     "D": "A chromosome holds many genes."
+    },
+    "key": [
+     "Gene"
+    ],
+    "summary": "The gene is the unit of heredity."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Biotechnology",
+    "why": "DNA ligase forms bonds in the sugar–phosphate backbone. In genetic engineering it seals the inserted gene into the cut plasmid.",
+    "wrong": {
+     "A": "Cutting is done by restriction enzymes.",
+     "C": "Isolation means extracting the DNA, which does not involve joining.",
+     "D": "Transformation is getting the plasmid into a host cell."
+    },
+    "key": [
+     "DNA ligase",
+     "Recombinant DNA"
+    ],
+    "summary": "Ligase joins DNA fragments."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Biodiversity",
+    "why": "Richness is the number of species, and evenness is how similar their numbers are. Community IV has all six species, with counts only ranging from 12 to 18. No other community matches it on both.",
+    "wrong": {
+     "A": "It has five species and is dominated by A and F.",
+     "B": "It has five species, and over half of its individuals are F.",
+     "C": "It has six species, but the counts vary widely from 2 to 51."
+    },
+    "key": [
+     "Species richness",
+     "Species evenness"
+    ],
+    "summary": "Six species in similar numbers: community IV."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Population ecology",
+    "why": "The Lincoln index is N = M × n ÷ m, where M is the number marked first, n is the second catch and m is the marked ones in it. N = 36 × 24 ÷ 18 = 48 frogs.",
+    "wrong": {
+     "A": "This is 36 × 18 ÷ 24, with the second catch and recaptures swapped.",
+     "C": "This does not match 36 × 24 ÷ 18.",
+     "D": "This just adds the two catches, 36 + 24."
+    },
+    "key": [
+     "Lincoln index",
+     "Capture–recapture"
+    ],
+    "summary": "N = 36 × 24 / 18 = 48."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "DNA replication",
+    "why": "Helicase moves along the double helix and breaks the hydrogen bonds between base pairs. This separates the strands so that each can act as a template.",
+    "wrong": {
+     "A": "Initiator proteins bind to the origin of replication.",
+     "B": "DNA polymerase adds the complementary bases.",
+     "D": "DNA ligase joins DNA strands."
+    },
+    "key": [
+     "Helicase"
+    ],
+    "summary": "Helicase unwinds and separates the strands."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Inheritance",
+    "why": "'Poly' means many and 'genic' means genes. In polygenic inheritance, several genes work together on a single characteristic, such as height.",
+    "wrong": {
+     "A": "Several alleles of one gene is multiple allele inheritance.",
+     "B": "The genes don't need to have the same alleles.",
+     "D": "One gene affecting many characteristics is the reverse."
+    },
+    "key": [
+     "Polygenic inheritance"
+    ],
+    "summary": "Many genes, one characteristic."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Evolution",
+    "why": "These wings do the same job but evolved separately and are built differently. Similar pressure for flight led unrelated groups to a similar solution, which is convergent evolution.",
+    "wrong": {
+     "A": "These animals did not evolve in response to each other.",
+     "B": "Parallel evolution involves closely related groups starting from similar structures.",
+     "C": "Divergent evolution starts from a shared structure that becomes different."
+    },
+    "key": [
+     "Convergent evolution",
+     "Analogous structures"
+    ],
+    "summary": "Separately evolved wings are convergent."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Molecular evolution",
+    "why": "Count the differences between species I and each of the others. Species V differs at just one amino acid (A instead of G at position 9). Fewer differences mean a more recent common ancestor.",
+    "wrong": {
+     "A": "Species II differs from I at two positions.",
+     "B": "Species III differs at five positions.",
+     "C": "Species IV differs at three positions."
+    },
+    "key": [
+     "Protein sequence comparison"
+    ],
+    "summary": "Fewest differences: species V, with one."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "Evolution",
+    "why": "While populations keep exchanging genes, they stay one species. Once gene flow stops, their gene pools change separately and they can become reproductively isolated.",
+    "wrong": {
+     "A": "A gene pool that is too small leads towards extinction.",
+     "B": "Changes in allele frequency can happen within a single species.",
+     "C": "Genetic drift continues in all finite populations and can help speciation."
+    },
+    "key": [
+     "Speciation",
+     "Gene flow"
+    ],
+    "summary": "Speciation needs gene flow to stop."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Mutations",
+    "why": "The mRNA codons change from AUG AAG UUU GGC AUC to AUG AAG UUU GCA UCG. One G has gone, and everything after it has moved along one place. That missing mRNA G comes from a C deleted from the DNA template strand.",
+    "wrong": {
+     "B": "An insertion would make the sequence longer and shift it the other way.",
+     "C": "A substitution changes one base without moving the rest.",
+     "D": "A substitution would leave the later codons unchanged."
+    },
+    "key": [
+     "Frameshift",
+     "Deletion"
+    ],
+    "summary": "Losing a template C removes a G from the mRNA."
+   },
+   {
+    "n": 14,
+    "answer": "D",
+    "area": "Meiosis",
+    "why": "A secondary oocyte begins meiosis II and then pauses at metaphase II. It finishes dividing only if a sperm fertilises it.",
+    "wrong": {
+     "A": "Primary oocytes pause at prophase I, before ovulation.",
+     "B": "The secondary oocyte passes prophase II before it stops.",
+     "C": "Metaphase I happens in the primary oocyte."
+    },
+    "key": [
+     "Oogenesis",
+     "Meiotic arrest"
+    ],
+    "summary": "Secondary oocytes wait at metaphase II."
+   },
+   {
+    "n": 15,
+    "answer": "D",
+    "area": "Gene expression",
+    "why": "Identical twins share all their genes, while non-identical twins share about half. If both types match equally often, genes make little difference, so the environment must be having a strong effect.",
+    "wrong": {
+     "A": "Higher concordance in identical twins points to genetic influence.",
+     "B": "Being seen only in non-identical twins would not fit an environmental cause affecting both types.",
+     "C": "Being seen only in identical twins would suggest strong genetic control."
+    },
+    "key": [
+     "Twin studies",
+     "Concordance"
+    ],
+    "summary": "Similar concordance points to the environment."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Sampling",
+    "why": "If each student decides differently what counts as 'inside' a quadrat, the results are skewed. One agreed rule makes everyone count the same way, which reduces bias.",
+    "wrong": {
+     "A": "A rule is for consistency, not speed.",
+     "B": "Statistical uncertainty is reduced by taking more samples.",
+     "C": "Sampling every stratum depends on where quadrats are placed."
+    },
+    "key": [
+     "Quadrats",
+     "Counting criteria"
+    ],
+    "summary": "Agreed counting rules reduce bias."
+   },
+   {
+    "n": 18,
+    "answer": "A",
+    "area": "Species interactions",
+    "why": "Two species that need exactly the same resources can't live together forever. The better competitor pushes the other out. So the principle is about species sharing the same niche.",
+    "wrong": {
+     "B": "Many species share a habitat by using different resources.",
+     "C": "Species can share an environment and still have different niches.",
+     "D": "Species at the same trophic level may eat different foods."
+    },
+    "key": [
+     "Competitive exclusion principle",
+     "Niche"
+    ],
+    "summary": "No two species can hold the same niche for long."
+   }
+  ],
+  "2021|Paper 1": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Mutations",
+    "why": "Only sperm and egg cells pass DNA to the next generation. A mutation in one of these sex cells can end up in every cell of the offspring.",
+    "wrong": {
+     "A": "Mature mammalian red blood cells have no nucleus and are not passed on.",
+     "B": "Mutations in body cells affect only that individual.",
+     "C": "Nerve cells are body cells, so their DNA is not inherited."
+    },
+    "key": [
+     "Germline mutation"
+    ],
+    "summary": "Mutations are inherited only through sex cells."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Succession",
+    "why": "Ecological succession is the general name for a community changing in species over time. Primary and secondary succession are two types of it.",
+    "wrong": {
+     "A": "Cyclic succession is a specific repeating pattern.",
+     "B": "Primary succession refers only to starting from bare ground with no soil.",
+     "D": "Secondary succession refers only to recovery after a disturbance."
+    },
+    "key": [
+     "Ecological succession"
+    ],
+    "summary": "Ecological succession is the broad term."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Energy flow",
+    "why": "Biomass is a snapshot at one moment. Phytoplankton are eaten or die quickly, so little is present at once, but they reproduce so fast that they can still support a larger mass of zooplankton.",
+    "wrong": {
+     "A": "Zooplankton are consumers and do not photosynthesise.",
+     "B": "Phytoplankton are producers and don't prey on each other.",
+     "C": "More predators would lower zooplankton biomass, not raise it."
+    },
+    "key": [
+     "Biomass pyramids",
+     "Turnover rate"
+    ],
+    "summary": "Fast-growing, short-lived producers can support more consumers."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Population ecology",
+    "why": "Carrying capacity depends on what the ecosystem can supply, such as food, water and space. Less room for nests means the area can support fewer penguins.",
+    "wrong": {
+     "A": "Pathogens affect how many penguins there are, not the space and resources available.",
+     "B": "Fewer mates lowers the birth rate but not the capacity of the habitat.",
+     "D": "An introduced disease changes survival rates, not the resources available."
+    },
+    "key": [
+     "Carrying capacity",
+     "Limiting factors"
+    ],
+    "summary": "Carrying capacity changes when resources such as space change."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Natural selection",
+    "why": "The most common colour moved from one end of the range (dark green) towards another (straw yellow). When selection favours one extreme and the average shifts, it is directional.",
+    "wrong": {
+     "A": "Diversifying selection favours several different phenotypes.",
+     "C": "Stabilising selection keeps the middle phenotype most common.",
+     "D": "Disruptive selection favours both extremes at the same time."
+    },
+    "key": [
+     "Directional selection"
+    ],
+    "summary": "The average shifts one way: directional."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Ecosystems",
+    "why": "A habitat is simply where an organism lives, such as a creek or a eucalypt forest.",
+    "wrong": {
+     "A": "A niche also includes the organism's role.",
+     "C": "A community is all the species living in an area.",
+     "D": "Environment covers all of the surroundings and conditions, not specifically where it lives."
+    },
+    "key": [
+     "Habitat"
+    ],
+    "summary": "Habitat = where an organism lives."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Evolution",
+    "why": "The same basic bone pattern in different mammals and birds shows they inherited it from a common ancestor. The limbs were then changed for different uses, which is divergent evolution.",
+    "wrong": {
+     "A": "Convergent evolution gives similar functions from different structures.",
+     "C": "Parallel evolution is related species developing similar features separately.",
+     "D": "Coevolution needs two species that shape each other's evolution."
+    },
+    "key": [
+     "Divergent evolution",
+     "Homologous structures"
+    ],
+    "summary": "Same bones with different uses: divergent evolution."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Succession",
+    "why": "Primary succession starts where there is no soil and no living things. A fresh lava field is bare rock, so pioneers such as lichens must begin the process.",
+    "wrong": {
+     "B": "Soil remains after a crop is harvested.",
+     "C": "Fire leaves soil, seeds and roots behind.",
+     "D": "A cyclone damages plants but leaves the soil."
+    },
+    "key": [
+     "Primary succession"
+    ],
+    "summary": "No soil means primary succession."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Gene expression",
+    "why": "Transcription factors are proteins that bind near a gene and help switch it on or off. This controls how much product is made and so affects the phenotype.",
+    "wrong": {
+     "B": "Random fertilisation affects which genotype forms, not how genes are controlled.",
+     "C": "DNA polymerase copies DNA.",
+     "D": "Helicase unwinds DNA."
+    },
+    "key": [
+     "Transcription factors",
+     "Gene regulation"
+    ],
+    "summary": "Transcription factors switch genes on or off."
+   },
+   {
+    "n": 13,
+    "answer": "C",
+    "area": "Meiosis",
+    "why": "Spermatogenesis makes sperm, so it happens in the testes. Meiosis divides the cytoplasm evenly, giving four working haploid sperm from each starting cell.",
+    "wrong": {
+     "A": "One gamete with polar bodies is the result of oogenesis.",
+     "B": "Sperm are not made in the ovaries.",
+     "D": "This describes oogenesis."
+    },
+    "key": [
+     "Spermatogenesis"
+    ],
+    "summary": "Testes and four functional sperm."
+   },
+   {
+    "n": 14,
+    "answer": "B",
+    "area": "Mutations",
+    "why": "A frameshift happens when bases are added or lost in numbers that are not a multiple of three. This can occur when DNA is copied incorrectly during replication.",
+    "wrong": {
+     "A": "Non-disjunction changes the number of whole chromosomes.",
+     "C": "Swapping one base leaves the reading frame unchanged.",
+     "D": "Heat damages the DNA molecule but isn't a typical cause of adding or losing bases."
+    },
+    "key": [
+     "Frameshift mutation"
+    ],
+    "summary": "Added or lost bases during replication shift the frame."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Chromosomal conditions",
+    "why": "2n − 1 = 45 means one chromosome is missing, which is a monosomy. It must involve an autosome (pairs 1–22). In the table, only monosomy 5, cri du chat, fits both.",
+    "wrong": {
+     "B": "Down syndrome is a trisomy, giving 47 chromosomes.",
+     "C": "Klinefelter syndrome is a trisomy of the sex chromosomes.",
+     "D": "Turner syndrome is a monosomy, but of a sex chromosome."
+    },
+    "key": [
+     "Monosomy",
+     "Autosomes"
+    ],
+    "summary": "Autosomal and one chromosome short: monosomy 5."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Evolution",
+    "why": "The dingoes are still one species, so this is change on a small scale, or microevolution. The small group carried only some of the original alleles, and chance then had a big effect. This is genetic drift, through the founder effect.",
+    "wrong": {
+     "A": "Gene flow would keep the two groups similar.",
+     "B": "No new species has formed, and the groups aren't exchanging genes.",
+     "D": "Drift is right, but the change is within a species, not macroevolution."
+    },
+    "key": [
+     "Founder effect",
+     "Genetic drift"
+    ],
+    "summary": "A small founding group shows microevolution by drift."
+   },
+   {
+    "n": 18,
+    "answer": "B",
+    "area": "Natural selection",
+    "why": "A selection pressure is something in the environment that affects which individuals survive and breed. A change in weather patterns can favour some traits over others.",
+    "wrong": {
+     "A": "Fur colour is a trait that selection acts on.",
+     "C": "Disease resistance is a trait; the disease would be the pressure.",
+     "D": "Being better at finding food is a trait, not an outside pressure."
+    },
+    "key": [
+     "Selection pressure"
+    ],
+    "summary": "Pressures come from the environment, not from the trait."
+   },
+   {
+    "n": 19,
+    "answer": "B",
+    "area": "DNA replication",
+    "why": "DNA polymerase moves along each exposed template strand. It adds nucleotides that match the template, A with T and G with C, to build the new strand.",
+    "wrong": {
+     "A": "Helicase breaks the hydrogen bonds.",
+     "C": "Ligase seals the gaps in the backbone.",
+     "D": "Primase makes the RNA primers."
+    },
+    "key": [
+     "DNA polymerase"
+    ],
+    "summary": "DNA polymerase adds matching nucleotides."
+   },
+   {
+    "n": 20,
+    "answer": "C",
+    "area": "Ecosystems",
+    "why": "A keystone species has a much bigger effect on its ecosystem than its numbers suggest. If it is removed, the ecosystem can change dramatically because nothing else fills its role.",
+    "wrong": {
+     "A": "Some are top predators, but others, such as pollinators, are not.",
+     "B": "Major producers are important because of their large biomass, which is a different idea.",
+     "D": "Many of its effects on other species are indirect."
+    },
+    "key": [
+     "Keystone species"
+    ],
+    "summary": "A keystone species has a unique, crucial role."
+   }
+  ],
+  "2020|Paper 1": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "DNA",
+    "why": "Prokaryotes have no nucleus or membrane-bound organelles. Their circular DNA lies free in the cytosol, without being wound around histones as in eukaryotes.",
+    "wrong": {
+     "A": "Prokaryotes have no mitochondria.",
+     "B": "Prokaryotes have no chloroplasts.",
+     "C": "Prokaryotes have no nucleus."
+    },
+    "key": [
+     "Prokaryotic DNA"
+    ],
+    "summary": "Prokaryotic DNA is free in the cytosol."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Inheritance",
+    "why": "When many genes add to one trait, there are lots of small steps between the extremes. The result is a smooth range of phenotypes, known as continuous variation.",
+    "wrong": {
+     "B": "Sex-linked traits usually fall into clear categories.",
+     "C": "Multiple alleles of one gene give separate groups, such as ABO blood types.",
+     "D": "Incomplete dominance gives three distinct phenotypes."
+    },
+    "key": [
+     "Polygenic inheritance",
+     "Continuous variation"
+    ],
+    "summary": "Many genes give continuous variation."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "DNA",
+    "why": "A genome is the complete set of an organism's genetic material. It includes coding and non-coding DNA on all of the chromosomes.",
+    "wrong": {
+     "A": "The unit of heredity is a gene.",
+     "C": "A sequence of triplets that codes for a product describes a gene.",
+     "D": "The combination of alleles for a trait is a genotype."
+    },
+    "key": [
+     "Genome"
+    ],
+    "summary": "Genome = all of the genetic material."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Population ecology",
+    "why": "Carrying capacity is the largest population of a species that an area can keep going over the long term. It is set by resources such as food, water and space.",
+    "wrong": {
+     "A": "This describes producer biomass, not population size.",
+     "C": "Carrying capacity applies to any species, not only top predators.",
+     "D": "It refers to one species' population, not many species together."
+    },
+    "key": [
+     "Carrying capacity"
+    ],
+    "summary": "The population size resources can support indefinitely."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Succession",
+    "why": "As a community matures, long-lived, slow-growing K-selected species replace fast-breeding ones. Larger organisms such as trees also store more material, so total biomass rises too.",
+    "wrong": {
+     "A": "Biomass builds up during succession; it doesn't fall.",
+     "B": "K-selected species become more common, not less.",
+     "D": "Both trends run the wrong way for a maturing community."
+    },
+    "key": [
+     "Climax community",
+     "K-selection"
+    ],
+    "summary": "K-selected species and biomass both increase."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Energy flow",
+    "why": "Subtract every energy loss from the incoming sunlight. 42.3 − (31.2 + 2.1 + 6.1 + 2.1) = 42.3 − 41.5 = 0.8 kJ. Only a small share of the sunlight is stored.",
+    "wrong": {
+     "B": "This is higher than the 0.8 kJ left after all four losses.",
+     "C": "This subtracts only the reflected light (42.3 − 6.1).",
+     "D": "This adds evaporation to the sunlight (42.3 + 31.2) instead of subtracting it."
+    },
+    "key": [
+     "Energy budget"
+    ],
+    "summary": "42.3 − 41.5 = 0.8 kJ."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Population ecology",
+    "why": "Growth rate = (births − deaths + immigration − emigration) ÷ starting population. The 2017 start is the 2016 final figure of 1100. So (290 − 167 + 182 − 140) ÷ 1100 = 165 ÷ 1100 = 15.0%.",
+    "wrong": {
+     "A": "This does not match 165 ÷ 1100.",
+     "C": "This is about 290 ÷ 1100, which counts births only.",
+     "D": "A net gain of 165 is far less than 86.9% of 1100."
+    },
+    "key": [
+     "Population growth rate"
+    ],
+    "summary": "165 / 1100 = 15.0%."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Biotechnology",
+    "why": "PCR copies chosen sections of DNA, and gel electrophoresis sorts them by length. The result is a pattern of fragments that can be compared between people.",
+    "wrong": {
+     "A": "Profiling usually uses non-coding repeated sections rather than genes.",
+     "B": "Only selected short regions are compared, not whole genomes.",
+     "D": "Finding exact mutation sites needs sequencing."
+    },
+    "key": [
+     "DNA profiling"
+    ],
+    "summary": "DNA profiling compares fragment patterns."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Classification",
+    "why": "Linnaeus worked in the 1700s, before evolution or DNA were understood. He grouped organisms by features he could see.",
+    "wrong": {
+     "B": "Common ancestry was used only after Darwin's work.",
+     "C": "Molecular evidence became available in the 20th century.",
+     "D": "His system was based on physical structures, not on how organisms reproduce."
+    },
+    "key": [
+     "Linnaean system"
+    ],
+    "summary": "Linnaeus classified by physical features."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "DNA",
+    "why": "In DNA, adenine always pairs with thymine through two hydrogen bonds. Guanine pairs with cytosine through three.",
+    "wrong": {
+     "A": "Uracil replaces thymine in RNA, not DNA.",
+     "B": "Guanine pairs with cytosine.",
+     "C": "Cytosine pairs with guanine."
+    },
+    "key": [
+     "Complementary base pairing"
+    ],
+    "summary": "A pairs with T."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Protein synthesis",
+    "why": "RNA polymerase attaches to a gene and builds an mRNA copy from the DNA template. This is transcription.",
+    "wrong": {
+     "B": "Helicase unwinds DNA during replication.",
+     "C": "Transfer RNA works in translation, at the ribosome.",
+     "D": "Amino acids are joined during translation."
+    },
+    "key": [
+     "Transcription",
+     "RNA polymerase"
+    ],
+    "summary": "RNA polymerase makes the mRNA."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Cladistics",
+    "why": "Cladistics assumes that organisms share ancestry, that features change over time and that lineages split in two. The option about populations dividing into two groups is that last assumption.",
+    "wrong": {
+     "A": "Cladistics assumes that all organisms are related by descent.",
+     "B": "It assumes that characteristics change over time.",
+     "D": "Only shared derived features count as evidence, not the total number in common."
+    },
+    "key": [
+     "Assumptions of cladistics"
+    ],
+    "summary": "Lineages split into two."
+   },
+   {
+    "n": 17,
+    "answer": "C",
+    "area": "Chromosomal conditions",
+    "why": "XXY means there is one extra sex chromosome, or three in the 23rd set. The table lists trisomy 23 as Klinefelter syndrome.",
+    "wrong": {
+     "A": "Cri du chat is linked to chromosome 5.",
+     "B": "Down syndrome is an extra chromosome 21.",
+     "D": "Turner syndrome is a missing sex chromosome (X only)."
+    },
+    "key": [
+     "Trisomy",
+     "Sex chromosomes"
+    ],
+    "summary": "XXY is Klinefelter syndrome."
+   },
+   {
+    "n": 19,
+    "answer": "B",
+    "area": "Molecular evolution",
+    "why": "Compare each sequence with the human one, position by position. Sequence B differs at only one place (Lys instead of His). The more alike the sequences, the closer the relationship.",
+    "wrong": {
+     "A": "It differs at two positions.",
+     "C": "It differs at three positions.",
+     "D": "It differs at two positions."
+    },
+    "key": [
+     "Protein sequence comparison"
+    ],
+    "summary": "Only one difference makes B the closest."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Evolution",
+    "why": "Macroevolution is microevolution added up over a very long time. The same processes, including mutation, gene flow and genetic drift, are at work in both.",
+    "wrong": {
+     "A": "Mutation is shared, but it is not the only process.",
+     "B": "This leaves out genetic drift.",
+     "C": "This leaves out mutation, the source of new alleles."
+    },
+    "key": [
+     "Microevolution",
+     "Macroevolution"
+    ],
+    "summary": "Both use the same processes over different timescales."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}
