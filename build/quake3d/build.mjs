@@ -53,3 +53,9 @@ for (const lk of TG_LANGS) {
 }
 for (const f of ['quake3d.js', 'quake3d-btn.js', ...TG_LANGS.map((lk) => 'timeglobe-btn.' + lk + '.js')]) console.log(f, readFileSync(join(out, f)).length, 'bytes');
 console.log('version', ver);
+// 교육용 3D 4종(물통·태양계·상자·주사위): three.js 만 묶은 edu3d.js + 단추 edu3d-btn.js (ko·en 글자 함께, 작음)
+await build({ ...common, entryPoints: [join(here, 'src', 'edu3d.js')], outfile: join(out, 'edu3d.js'), treeShaking: true,
+  banner: { js: '/*! honglifecalc 3D learning views (water tank, solar system, box net, dice). Bundles three.js (MIT, Copyright 2010-2024 three.js authors). */' } });
+const ever = createHash('sha256').update(readFileSync(join(out, 'edu3d.js'))).digest('hex').slice(0, 10);
+await build({ ...common, entryPoints: [join(here, 'src', 'edu3d-btn.js')], outfile: join(out, 'edu3d-btn.js'), define: { ...common.define, __E3_VER__: JSON.stringify(ever) } });
+for (const f of ['edu3d.js', 'edu3d-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
