@@ -59,7 +59,7 @@ def section(D, e, pg, contact='/contact.html'):
         out.append('<h3 class="hs-sub">%s <small>%s</small></h3>' % (esc(cad or t['h']), esc(t['cnt'].format(k=len(its), n=n))))
         for x in its:
             a = esc(x['answer'].replace('|', '/'))
-            w = ''.join('<li><b>%s</b> %s</li>' % (esc(k), esc(v)) for k, v in (x.get('wrong') or {}).items() if v and k != x['answer'])
+            w = ''.join('<li><b>%s</b> %s</li>' % (esc(k), esc(v)) for k, v in (x.get('wrong') or {}).items() if v and k not in x['answer'].split('|'))
             out.append('<details class="hs-q" id="hs-%d-%d"><summary><b>%s</b><span class="hs-a">%s</span>%s</summary><div class="hs-b"><p><b>%s</b><br>%s</p>%s%s%s</div></details>' % (
                 ri, x['n'], esc(t['q'].format(n=x['n'])), esc(t['a']).format(a=a), ('<span class="hs-ar">%s</span>' % esc(x['area'])) if x.get('area') else '',
                 esc(t['why']).format(a=a), esc(x['why']), ('<p><b>%s</b></p><ul>%s</ul>' % (esc(t['wrong']), w)) if w else '',
