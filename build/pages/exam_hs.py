@@ -20,6 +20,11 @@ T_ = {
 }
 
 
+def tone(e):
+    """정답표·해설 바탕색 — 시험마다 다르게(파란 바탕만 쓰지 않기, 사용자 요청 2026-12-26). hsw 먹색 · hsp 자두 · hst 짙은 청록 · hsr 와인"""
+    return ('hsw', 'hsp', 'hst', 'hsr')[sum(map(ord, e['slug'])) % 4]
+
+
 def load(cc, slug):
     k = (cc, slug)
     if k not in _c:
@@ -62,5 +67,5 @@ def section(D, e, pg, contact='/contact.html'):
                 ('<div class="hs-k">%s</div>' % ''.join('<span>%s</span>' % esc(k) for k in x['key'][:4])) if x.get('key') else ''))
     if not out:
         return ''
-    return '<section class="cardx hs-sec" id="hs"><h2>%s</h2><p class="hs-note">%s</p>%s</section>' % (
-        esc(t['h']), esc(t['note']).replace('{c}', '<a href="%s">%s</a>' % (contact, esc(t['c']))), ''.join(out))
+    return '<section class="cardx hs-sec %s" id="hs"><h2>%s</h2><p class="hs-note">%s</p>%s</section>' % (
+        tone(e), esc(t['h']), esc(t['note']).replace('{c}', '<a href="%s">%s</a>' % (contact, esc(t['c']))), ''.join(out))

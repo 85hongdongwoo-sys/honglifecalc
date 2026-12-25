@@ -9,6 +9,7 @@
     "test": "node test/place.test.mjs"
   },
   "dependencies": {
+    "@dimforge/rapier3d-compat": "0.14.0",
     "@react-three/drei": "10.7.7",
     "@react-three/fiber": "9.4.2",
     "react": "19.2.3",

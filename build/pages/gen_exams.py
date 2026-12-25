@@ -250,7 +250,8 @@ def build(root, D, ctx, pages, tpl, footer):
     ready = (read_json(os.path.join(BUILD, 'exams', 'ready.json')) or {}).get(cc, {})
     exams = load_exams(cc)
     this_year = datetime.date.today().year
-    years = list(range(this_year, this_year - YEARS, -1))
+    top_y = max([this_year] + [r['year'] for e_ in exams for r in e_.get('rounds', []) if isinstance(r.get('year'), int) and r['year'] <= this_year + 1 and publishable(r)])  # 칠레 PAES 는 입학 연도로 적어 내년 회차가 있음 (2026-12-26)
+    years = list(range(top_y, this_year - YEARS, -1))
     if D['exam'].get('year_min'):  # 시험이 생긴 해부터만 연도 줄·표 (칠레 PAES 는 2023년부터 — 그 앞은 PSU·PDT, exam.year_min) (cl 2026-12-23)
         years = [y for y in years if y >= D['exam']['year_min']]
     model = []
@@ -627,9 +628,9 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         vt = ''
         if rd['variants']:
             vt = ' · ' + ', '.join('%d–%d: %s' % (v['from'], v['to'], E['lang_opts'].get(v['name'], v['name'])) for v in rd['variants'])
-        blocks.append(('<section class="gt rd-cad" id="%s"><h2>%s%s%s%s' + esc(L(D, 't_cad_h', ': gabarito e correção')) + '</h2><p class="subs">%s <span>· %d %s%s%s</span></p>'
+        blocks.append(('<section class="gt rd-cad %s" id="%s"><h2>%s%s%s%s' + esc(L(D, 't_cad_h', ': gabarito e correção')) + '</h2><p class="subs">%s <span>· %d %s%s%s</span></p>'
                       '<div class="gb gfiles">%s</div>%s%s</section>') % (
-                          aid, esc(ex), ' ' + esc(YL(D, y, part)), '' if (not cad and E.get('cad_trim')) else ' ', esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
+                          HS.tone(e), aid, esc(ex), ' ' + esc(YL(D, y, part)), '' if (not cad and E.get('cad_trim')) else ' ', esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
                           ' · '.join('%s (%d–%d)' % (esc(short_sec(s['name_local'])), s['from'], s['to']) for s in rd['sections']),
                           qrange(r)[1] - qrange(r)[0] + 1, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
         if data.get('options') is None:  # 글쓰기만 있는 시험(보기·문항 없음, 이탈리아 Maturità 1차): '(1–0) · 0 문항' 줄을 빼기 (it 2026-12-23)

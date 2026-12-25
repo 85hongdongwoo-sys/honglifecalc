@@ -290,7 +290,7 @@ def check_page(site, data, df, cfg, links, errs):
         errs.append('회차 페이지 없음 %s' % data['page'])
         return
     h = open(fp, encoding='utf-8').read()
-    blocks = re.split(r'<section class="gt rd-cad"', h)[1:]
+    blocks = re.split(r'<section class="gt rd-cad(?: hs[wptr])?"', h)[1:]
     if len(blocks) != len(data['rounds']):
         errs.append('페이지 caderno 칸 %d ≠ 자료 %d' % (len(blocks), len(data['rounds'])))
     for ri, (b, pr) in enumerate(zip(blocks, data['rounds'])):

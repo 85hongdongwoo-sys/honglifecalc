@@ -302,7 +302,7 @@ html body.rd .rd-calc>section.app,html body.rd .rd-calc .card{max-width:100%}
 .ytab td{padding:10px 8px;border-bottom:1px dashed #e0e7ff;vertical-align:middle}
 .ytab td.y{font-weight:600;color:#312e81;width:64px}
 .ytab .gomr{display:inline-flex;margin:2px 4px 2px 0}.ytab .gomr[hidden]{display:none}
-.ytab .prep{font-size:12.5px;color:#94a3b8}
+.ytab .prep{font-size:12.5px;color:#64748b}
 .chips2{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips2 span{font-size:12.5px;border:1px solid #e0e7ff;background:#f5f3ff;border-radius:12px;padding:3px 10px;color:#3730a3}
 .rd-rks{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
 .rd-rks .rk{min-height:40px;padding:0 18px;border-radius:20px;border:1px solid #c7d2fe;background:#fff;color:var(--rd-ink)!important;font-size:15px;display:inline-flex;align-items:center;text-decoration:none}
@@ -318,7 +318,7 @@ html body.rd .rd-calc>section.app,html body.rd .rd-calc .card{max-width:100%}
 .gfiles{padding:2px 14px}
 .gf{padding:12px 0;border-bottom:1px dashed #c7d2fe}.gf:last-child{border-bottom:0}
 .gfl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.gfl .pdf{flex:none;font-size:10px;font-weight:600;color:#fff;background:#6366f1;border-radius:5px;padding:2px 5px}
+.gfl .pdf{flex:none;font-size:10px;font-weight:600;color:#fff;background:#4f46e5;border-radius:5px;padding:2px 5px}
 .gfl>a.nm{flex:1 1 200px;min-width:0;font-weight:500;font-size:14.5px;line-height:1.35;color:#3730a3!important;text-decoration:none}
 .gomr{flex:none;height:28px;padding:0 11px;white-space:nowrap;border-radius:14px;background:var(--rd-pri);color:#fff!important;font-size:12px;font-weight:500;display:inline-flex;align-items:center;text-decoration:none}
 .gomr.es{background:#7c3aed}
@@ -452,15 +452,19 @@ html[dir=rtl] .rd-cnt b,html[dir=rtl] .rd-ig .nums b,html[dir=rtl] .rd-mo .mf b{
 .gmap .gc2.hs{border-color:#c3c9e8;background:#fff}.gmap .gc2.sel{outline-color:#8088c9;background:#eef0fa}
 .gmap .ginfo{color:#5b5f86}.gmap .ginfo a{color:#4a4fb8}
 .hs-q{border-color:#d9ddf0}.hs-q.hs-hit{outline-color:#8088c9}
-/* 정답표·해설: 같은 어두운 색(저채도 남색)·밝은 글씨 (사용자 요청 2026-12-25 "해설쪽은 어둡게 하고 밝은 글씨") */
-.gmap,.hs-sec{background:#2c3048;border-color:#2c3048;color:#eceefa}
-.gmap h3,html:not(#rd0) body.rd .hs-sec h2,html:not(#rd0) body.rd .hs-sec h3{color:#fff}.gmap .bh span{color:#bfc5e2}
-.gmap .stabs .st{border-color:#565c80;background:transparent;color:#e3e6f6}.gmap .stabs .st.on{background:#dfe3f6;border-color:#dfe3f6;color:#2c3048}
-.gmap .gc2,.gmap .gc2.hs{border-color:#4f5577;background:#383d5a;color:#fff}.gmap .gc2 span{color:#c6cbe6}
-.gmap .gc2.sel{outline-color:#aab3ea;background:#474d72}.gmap .ginfo{color:#d3d8ef}.gmap .ginfo a{color:#fff}
-.hs-sec .hs-note{color:#c9cee8!important}.hs-sec .hs-note a{color:#fff}.hs-sec .hs-sub small{color:#bfc5e2}
-.hs-sec .hs-q{background:#383d5a;border-color:#4f5577}.hs-sec .hs-q>summary b{color:#fff}
-.hs-sec .hs-a{color:#c3cbff}.hs-sec .hs-ar{color:#d3d8ef;border-color:#626991}
-.hs-sec .hs-q[open]>summary{border-bottom-color:#565c80}.hs-sec .hs-b p,.hs-sec .hs-b li{color:#eceefa}
-.hs-sec .hs-b p b,.hs-sec .hs-b li b{color:#c3cbff}.hs-sec .hs-k span{background:#4b5176;color:#eceefa}
-.hs-sec .hs-q.hs-hit{outline-color:#aab3ea}
+/* 정답표·해설: 같은 어두운 색(시험마다 다른 색)·밝은 글씨 (사용자 요청 2026-12-25 "해설쪽은 어둡게 하고 밝은 글씨") */
+.gmap,.hs-sec{background:var(--hb);border-color:var(--hb);color:#f4f2f0}
+.gmap h3,html:not(#rd0) body.rd .hs-sec h2,html:not(#rd0) body.rd .hs-sec h3{color:#fff}.gmap .bh span{color:#cfcac8}
+.gmap .stabs .st{border-color:var(--hl);background:transparent;color:#f0edeb}.gmap .stabs .st.on{background:#f1eeec;border-color:#f1eeec;color:var(--hb)}
+.gmap .gc2,.gmap .gc2.hs{border-color:var(--hl);background:var(--hc);color:#fff}.gmap .gc2 span{color:#d3cecb}
+.gmap .gc2.sel{outline-color:var(--ha);background:var(--hs)}.gmap .ginfo{color:#dcd7d4}.gmap .ginfo a{color:#fff}
+.hs-sec .hs-note{color:#dbd6d3!important}.hs-sec .hs-note a{color:#fff}.hs-sec .hs-sub small{color:#cfcac8}
+.hs-sec .hs-q{background:var(--hc);border-color:var(--hl)}.hs-sec .hs-q>summary b{color:#fff}
+.hs-sec .hs-a{color:var(--ha)}.hs-sec .hs-ar{color:#dcd7d4;border-color:var(--hl)}
+.hs-sec .hs-q[open]>summary{border-bottom-color:var(--hl)}.hs-sec .hs-b p,.hs-sec .hs-b li{color:#f4f2f0}
+.hs-sec .hs-b p b,.hs-sec .hs-b li b{color:var(--ha)}.hs-sec .hs-k span{background:var(--hs);color:#f4f2f0}
+.hs-sec .hs-q.hs-hit{outline-color:var(--ha)}
+.gmap,.hs-sec{--hb:#27272b;--hc:#35353a;--hl:#55555d;--hs:#4a4a52;--ha:#f0c3b4}
+.hsp .gmap,.hs-sec.hsp{--hb:#392236;--hc:#4b3047;--hl:#6d4c68;--hs:#623f5d;--ha:#f3bfdc}
+.hst .gmap,.hs-sec.hst{--hb:#123539;--hc:#1d464b;--hl:#37686e;--hs:#2b5a60;--ha:#a5e0dc}
+.hsr .gmap,.hs-sec.hsr{--hb:#421f29;--hc:#562c38;--hl:#7b4653;--hs:#6c3946;--ha:#f8bcc0}

@@ -59,3 +59,23 @@ await build({ ...common, entryPoints: [join(here, 'src', 'edu3d.js')], outfile: 
 const ever = createHash('sha256').update(readFileSync(join(out, 'edu3d.js'))).digest('hex').slice(0, 10);
 await build({ ...common, entryPoints: [join(here, 'src', 'edu3d-btn.js')], outfile: join(out, 'edu3d-btn.js'), define: { ...common.define, __E3_VER__: JSON.stringify(ever) } });
 for (const f of ['edu3d.js', 'edu3d-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
+// 움직이는 3D 8종: 화면 sim3d.js(three) + 물리 sim3d-phys.js(rapier, 필요한 화면만) + 단추 sim3d-btn.js.
+// rapier 는 Apache-2.0 이라 위 MIT 검사와 따로, 사용 허락 글도 따로(THIRD-PARTY-NOTICES-sim3d.txt) 둔다
+{
+  const N3 = 'THIRD-PARTY-NOTICES-sim3d.txt', LIC = { three: 'MIT', '@dimforge/rapier3d-compat': 'Apache-2.0' }, used = new Set();
+  const mk = async (f, what) => {
+    const r = await build({ ...common, entryPoints: [join(here, 'src', f)], outfile: join(out, f), treeShaking: true, metafile: true, banner: { js: '/*! honglifecalc 3D motion views. Bundles ' + what + '. Licences: /assets/quake3d/' + N3 + ' */' } });
+    for (const o of Object.values(r.metafile.outputs)) for (const [k, v] of Object.entries(o.inputs)) { const m = /^(.*node_modules\/((?:@[^/]+\/)?[^/]+))\//.exec(k); if (m && v.bytesInOutput > 0) used.add(m[2]); }
+    return createHash('sha256').update(readFileSync(join(out, f))).digest('hex').slice(0, 10);
+  };
+  const v1 = await mk('sim3d.js', 'three.js (MIT)'), v2 = await mk('sim3d-phys.js', 'Rapier physics engine @dimforge/rapier3d-compat (Apache-2.0)');
+  let txt = 'Third-party software in /assets/quake3d/sim3d.js and /assets/quake3d/sim3d-phys.js (unmodified, bundled and minified)\n\nEarth image (earth-1024.jpg): NASA Visible Earth, Blue Marble (public domain, courtesy NASA).\n';
+  for (const p of [...used].sort()) {
+    const dir = join(here, 'node_modules', p), pk = JSON.parse(readFileSync(join(dir, 'package.json'), 'utf8'));
+    if (!LIC[p] || pk.license !== LIC[p]) throw new Error('licence check failed: ' + p + ' ' + pk.license);
+    txt += '\n' + '='.repeat(72) + '\n' + p + ' ' + pk.version + ' (' + pk.license + ')\n' + '='.repeat(72) + '\n' + readFileSync(join(dir, 'LICENSE'), 'utf8').trim() + '\n';
+  }
+  writeFileSync(join(out, N3), txt);
+  await build({ ...common, entryPoints: [join(here, 'src', 'sim3d-btn.js')], outfile: join(out, 'sim3d-btn.js'), define: { ...common.define, __S3_VER__: JSON.stringify(v1), __S3P_VER__: JSON.stringify(v2) } });
+  for (const f of ['sim3d.js', 'sim3d-phys.js', 'sim3d-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
+}
