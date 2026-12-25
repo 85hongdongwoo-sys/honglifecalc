@@ -15,7 +15,11 @@ RULES = [
 ]
 SAME = [(re.compile(r',\s*"sameAs"\s*:\s*\[\s*"' + D + r'/?"\s*\]'), ''),
         (re.compile(r'"' + D + r'/?"\s*,\s*'), ''), (re.compile(r',\s*"' + D + r'/?"'), '')]
-TEXT = [(' (honglife.co.kr)', ''), ('（honglife.co.kr）', '')]
+# 이름만 남은 안내(링크는 이미 풀림)도 없앰 — 사용자 지시 2026-12-25 "연결이나 링크도 지워, 각자 별개로"
+NAME = '홍라이프 도구'
+NAME_CARD = re.compile(r'<section class="card">\s*<div class="hc-x"[^>]*>(?:(?!</section>).)*?' + NAME + r'(?:(?!</section>).)*?</section>\s*', re.S)
+NAME_SENT = re.compile(r'(?<=[.>!?])\s*[^<>.!?]*' + NAME + r'[^<>.!?]*[.!?]')
+TEXT = [('(honglife.co.kr)', ''), (' (honglife.co.kr)', ''), ('（honglife.co.kr）', '')]
 UNWRAP = re.compile(r'<a\b[^>]*href="' + D + r'[^"]*"[^>]*>(.*?)</a>', re.S)
 n = left = 0
 for dp, _, fs in os.walk(root):
@@ -27,7 +31,7 @@ for dp, _, fs in os.walk(root):
             s = open(p, encoding='utf-8').read()
         except Exception:
             continue
-        if 'honglife.co.kr' not in s:
+        if 'honglife.co.kr' not in s and NAME not in s:
             continue
         o = s
         for r in RULES:
@@ -37,7 +41,8 @@ for dp, _, fs in os.walk(root):
         s = UNWRAP.sub(r'\1', s)
         for a, b in TEXT:
             s = s.replace(a, b)
+        s = NAME_SENT.sub('', NAME_CARD.sub('', s))
         if s != o:
             open(p, 'w', encoding='utf-8').write(s); n += 1
-        left += len(re.findall(r'href="' + D, s))
+        left += s.count(NAME) + len(re.findall(r'href="' + D, s))
 print('tools-site links removed in pages:', n, '| links left:', left)

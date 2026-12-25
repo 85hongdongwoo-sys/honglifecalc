@@ -14,7 +14,8 @@
   "encceja": "rehost",
   "revalida": "rehost",
   "oab-1-fase": "link",
-  "cnu": "link"
+  "cnu": "link",
+  "cfc-exame-suficiencia": "link"
  },
  "jp": {
   "ishi-kokushi": "rehost",
@@ -28,7 +29,15 @@
   "texas-staar-algebra-1": "link",
   "ny-regents-algebra-1": "link",
   "ny-regents-english-language-arts": "link",
-  "irs-special-enrollment-examination": "link"
+  "irs-special-enrollment-examination": "link",
+  "texas-staar-biology": "link",
+  "texas-staar-us-history": "link",
+  "texas-staar-english-1": "link",
+  "texas-staar-english-2": "link",
+  "ny-regents-geometry": "link",
+  "ny-regents-algebra-2": "link",
+  "ny-regents-living-environment": "link",
+  "ny-regents-us-history": "link"
  },
  "cl": {
   "paes": "link"
@@ -51,7 +60,8 @@
  },
  "in": {
   "neet-ug": "link",
-  "clat": "link"
+  "clat": "link",
+  "ctet": "link"
  },
  "it": {
   "maturita-prima-prova": "link"
@@ -75,5 +85,8 @@
  "zh": {
   "gaokao-jiangsu": "link",
   "ncre": "link"
+ },
+ "dk": {
+  "advokateksamen": "link"
  }
 }

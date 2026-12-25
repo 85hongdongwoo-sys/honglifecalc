@@ -273,6 +273,8 @@ jobs:
       - name: 부피·행성·상자·주사위 12쪽에 「3D로 보기」 단추 (build/quake3d, 누를 때만 불러옴) (2026-12-25)
         continue-on-error: true
         run: python3 build/patch_edu3d.py _site
+      - name: 도구 사이트 링크·이름 안내 마지막 확인 (두 사이트는 연결하지 않음, 2026-12-25)
+        run: python3 build/patch_no_tools_link.py _site
       - name: 사이트 크기 줄이기 (같은 큰 style·script 덩어리 공용 파일로, 엔진 수학·도우미 줄 공용, 주석·공백, 설명 그림 글꼴 물려받기, 안 쓰는 og 그림) — 보이는 글자·메타·JSON-LD 그대로
         run: python3 build/patch_minify.py _site
       - name: 사이트 크기 1 GB 한도 지키기 (넘으면 우선순위 낮은 시험지 PDF 부터 빼고 풀기 창은 공식 주소로)

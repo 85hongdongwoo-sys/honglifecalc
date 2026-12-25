@@ -25,6 +25,73 @@
  "checked": "2026-12-24",
  "rounds": [
   {
+   "year": 2022,
+   "label_local": "2022 Diploma Examinations Program – Practice Test",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice (MC1–MC24)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response (NR1–NR8)",
+     "from": 25,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/custom_downloaded_images/edc-mathematics-30-1-practice-test.pdf",
+     "label_local": "Practice test with answer key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "B",
+    "D",
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "-",
+    "num:7.5",
+    "num:67",
+    "num:2.68",
+    "num:2.88",
+    "num:3",
+    "num:27",
+    "num:38"
+   ],
+   "annulled": [],
+   "options_per_item": {
+    "25": "num"
+   },
+   "key_src": "https://www.alberta.ca/system/files/custom_downloaded_images/edc-mathematics-30-1-practice-test.pdf",
+   "key_checked": "2026-12-25",
+   "notes_local": "Official practice test, not a past examination sitting. Answer sheet numbers 25–32 are NR1–NR8 in the booklet. NR1 has six accepted answers in the official key and is not marked here (shown as 'not marked'). The 3 written-response questions are not marked here.",
+   "read_note": "2회 판독 일치 · NR1 공식 인정값 167/176/617/816/861/681"
+  },
+  {
    "year": 2019,
    "label_local": "January 2019 Diploma Examination – Released Items",
    "date": null,

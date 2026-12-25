@@ -248,16 +248,37 @@
    ],
    "files": [
     {
+     "kind": "prova",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_general_21_ea_p1_question_response.pdf",
+     "label_local": "Paper 1 question and response book — QCAA"
+    },
+    {
      "kind": "gabarito",
      "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_general_21_ea_mark_guide_pub.pdf",
      "label_local": "Marking guide — QCAA"
     }
    ],
-   "key": null,
+   "key": [
+    "C",
+    "B",
+    "D",
+    "D",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "C",
+    "A",
+    "B"
+   ],
    "key_variants": null,
    "annulled": [],
-   "key_src": null,
-   "key_checked": null,
+   "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_general_21_ea_mark_guide_pub.pdf",
+   "key_checked": "2026-12-25",
    "essay_parts_hold_local": [
     {
      "name_local": "Paper 1: short response",
@@ -273,7 +294,22 @@
      ]
     }
    ],
-   "essay_parts": []
+   "essay_parts": [
+    {
+     "name_local": "Paper 1: short response",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/mathematics/snr_maths_general_21_ea_mark_guide_pub.pdf",
+     "rubric_local": [
+      "Marking guide: marks per expected response element",
+      "Allow FT (follow-through) marks",
+      "0 = no descriptor met · N = no response"
+     ]
+    }
+   ],
+   "read_note_local": "번호순 1회 + 보기 글자별 묶음 1회 일치(15문항). 앞선 작업의 1~13번 판독과도 일치. 정답이 확인돼 essay_parts_hold_local 을 essay_parts 로 되돌림."
   },
   {
    "year": 2020,

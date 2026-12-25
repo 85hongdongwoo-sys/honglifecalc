@@ -1,0 +1,66 @@
+"""문항별 해설 (2026-12-25) — 홍라이프 도구 기출 해설과 같은 방식·같은 모양.
+자료: build/exams/haeseol/<cc>/<slug>.json  {"made":날짜, "rounds": {'연도|회차 label_local': [ {n, answer, area, why, wrong{보기:글}, key[], summary} … ]}}
+      정답을 모르는 상태로 풀어 공식 정답과 같은 답을 낸 문항만 들어 있다(build/exams/haeseol_merge.py 가 걸러 넣음).
+화면: 회차 쪽 정답표 번호를 누르면 그 문항 해설이 펼쳐진다. 풀기 창 채점 결과의 '틀린 문항' 번호도 해설로 이어진다.
+글자는 언어마다 T_ 에. 언어가 없으면 해설을 넣지 않는다(다른 나라 말이 섞이지 않게)."""
+import json, os
+from html import escape as esc
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+HDIR = os.path.join(os.path.dirname(HERE), 'exams', 'haeseol')
+_c = {}
+
+T_ = {
+    'ja': dict(h='問題ごとの解説', q='問{n}', a='正答 {a}', why='{a}が正解の理由', wrong='ほかの選択肢', summ='ひとことまとめ', cnt='{k} / {n}問', hint='番号を押すと正答と解説',
+               note='上の正答一覧で番号を押すと、その問題の解説が開きます。解説はAIが正答を知らない状態で先に解き、公式の正答と同じ答えになった問題だけを載せています。公式の解説ではありません。まちがいを見つけたら{c}からお知らせください。すぐに直します。', c='お問い合わせ', mark='解説'),
+    'en': dict(h='Answer explanations', q='Question {n}', a='Answer {a}', why='Why {a} is right', wrong='The other choices', summ='In one line', cnt='{k} of {n} questions', hint='Tap a number for the answer and explanation',
+               note='Tap a number in the answer map above to open its explanation. An AI solved each question without seeing the key, and only questions where it reached the official answer are explained here. These are not official explanations. Spotted a mistake? {c} and we will fix it.', c='Tell us', mark='why'),
+    'pt': dict(h='Resolução comentada', q='Questão {n}', a='Gabarito {a}', why='Por que é {a}', wrong='As outras alternativas', summ='Em uma linha', cnt='{k} de {n} questões', hint='Toque no número para ver gabarito e comentário',
+               note='Toque em um número do mapa de gabarito acima para abrir o comentário da questão. Uma IA resolveu cada questão sem ver o gabarito, e aqui só entram as questões em que ela chegou à resposta oficial. Não são comentários oficiais. Achou um erro? {c} que a gente corrige.', c='Avise', mark='comentário'),
+}
+
+
+def load(cc, slug):
+    k = (cc, slug)
+    if k not in _c:
+        p = os.path.join(HDIR, cc, slug + '.json')
+        _c[k] = json.load(open(p, encoding='utf-8'))['rounds'] if os.path.exists(p) else {}
+    return _c[k]
+
+
+def tx(D):
+    return T_.get((D.get('lang') or '')[:2])
+
+
+def items(D, e, r):
+    return (load(D['cc'], e['slug']).get('%s|%s' % (r.get('year'), r.get('label_local'))) or []) if tx(D) else []
+
+
+def nums(D, e, r):
+    return [x['n'] for x in items(D, e, r)]
+
+
+def section(D, e, pg, contact='/contact.html'):
+    t = tx(D)
+    if not t:
+        return ''
+    out = []
+    for ri, (cad, r) in enumerate(pg['rounds']):
+        its = items(D, e, r)
+        if not its:
+            continue
+        s = r.get('sections') or []
+        n = (s[-1]['to'] - s[0]['from'] + 1) if s else len(r.get('key') or [])
+        out.append('<h3 class="hs-sub">%s <small>%s</small></h3>' % (esc(cad or t['h']), esc(t['cnt'].format(k=len(its), n=n))))
+        for x in its:
+            a = esc(x['answer'].replace('|', '/'))
+            w = ''.join('<li><b>%s</b> %s</li>' % (esc(k), esc(v)) for k, v in (x.get('wrong') or {}).items() if v and k != x['answer'])
+            out.append('<details class="hs-q" id="hs-%d-%d"><summary><b>%s</b><span class="hs-a">%s</span>%s</summary><div class="hs-b"><p><b>%s</b><br>%s</p>%s%s%s</div></details>' % (
+                ri, x['n'], esc(t['q'].format(n=x['n'])), esc(t['a']).format(a=a), ('<span class="hs-ar">%s</span>' % esc(x['area'])) if x.get('area') else '',
+                esc(t['why']).format(a=a), esc(x['why']), ('<p><b>%s</b></p><ul>%s</ul>' % (esc(t['wrong']), w)) if w else '',
+                ('<p><b>%s</b><br>%s</p>' % (esc(t['summ']), esc(x['summary']))) if x.get('summary') else '',
+                ('<div class="hs-k">%s</div>' % ''.join('<span>%s</span>' % esc(k) for k in x['key'][:4])) if x.get('key') else ''))
+    if not out:
+        return ''
+    return '<section class="cardx hs-sec" id="hs"><h2>%s</h2><p class="hs-note">%s</p>%s</section>' % (
+        esc(t['h']), esc(t['note']).replace('{c}', '<a href="%s">%s</a>' % (contact, esc(t['c']))), ''.join(out))

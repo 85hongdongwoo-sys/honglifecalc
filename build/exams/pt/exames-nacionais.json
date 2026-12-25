@@ -406,6 +406,74 @@
      ]
     }
    ]
+  },
+  {
+   "year": 2017,
+   "label_local": "1.ª fase",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Grupo II (escolha múltipla)",
+     "from": 1,
+     "to": 7
+    }
+   ],
+   "files": [
+    {
+     "kind": "criterios",
+     "url": "https://iave.pt/wp-content/uploads/2020/04/EX-Port639-F1-2017-CC-VD.pdf",
+     "label_local": "Critérios de classificação"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "A",
+    "D",
+    "A",
+    "B",
+    "A"
+   ],
+   "annulled": [],
+   "key_src": "https://iave.pt/wp-content/uploads/2020/04/EX-Port639-F1-2017-CC-VD.pdf",
+   "key_checked": "2026-12-25",
+   "key_variants": {
+    "1-7:versao1": [
+     "C",
+     "D",
+     "A",
+     "D",
+     "A",
+     "B",
+     "A"
+    ],
+    "1-7:versao2": [
+     "B",
+     "C",
+     "B",
+     "A",
+     "D",
+     "A",
+     "D"
+    ]
+   },
+   "essay_parts": [
+    {
+     "name_local": "Grupo III",
+     "questions": "III",
+     "marks": 50,
+     "time_min": null,
+     "word_limit": "menos de 80 palavras = 0 pontos; fora dos limites pedidos, desconta-se 1 ponto por palavra (máx. 5)",
+     "mark_scheme_url": "https://iave.pt/wp-content/uploads/2020/04/EX-Port639-F1-2017-CC-VD.pdf",
+     "rubric_local": [
+      "A. Tema e tipologia (15)",
+      "B. Estrutura e coesão (10)",
+      "C. Léxico e adequação do discurso (5)",
+      "Correção linguística (20)"
+     ]
+    }
+   ]
   }
  ],
  "todo_local": "2026-12-24 pt 작업: 6회차 Grupo II 객관식 정답을 IAVE 공식 critérios(위 key_src)와 직접 대조 — 판 1·판 2 모두 일치(2022 는 새로 채움). 2024 는 VT·VD 두 판 모두 같은 정답, 2026 은 7월 EduQA 판(eduqa.pt/wp-content/uploads/2026/07/portugues_prova_639_cc.pdf)과도 같음. Grupo III 채점 항목(A·B·C 각 10점·언어 14점, 2019·2018 은 8·8·8·16)과 글자 수 규칙(80 낱말 미만 0점, 범위 밖 낱말당 1점·최대 5점) 대조. Grupo I 은 글쓰기 창에서 뺌(선택·서술 섞임, 채점 기준이 문항마다 다름). 시험지 주소는 2026 판 1 만 검색으로 확인 — 나머지 해는 답안 카드만.",

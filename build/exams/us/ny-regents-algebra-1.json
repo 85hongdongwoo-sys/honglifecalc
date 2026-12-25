@@ -702,6 +702,26 @@
    "files": [
     {
      "kind": "prova",
+     "url": "https://www.nysedregents.org/algebraone/824/algone82024-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/algebraone/824/algone82024-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/algebraone/824/algone82024-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/algebraone/824/algone82024-cc.pdf",
+     "label_local": "Conversion chart"
+    },
+    {
+     "kind": "prova",
      "url": "https://nysedregents.org/algebraone/824/algone82024-exam.pdf",
      "label_local": "Test booklet"
     },
@@ -721,11 +741,47 @@
      "label_local": "Conversion chart"
     }
    ],
-   "key": null,
+   "key": [
+    "4",
+    "1",
+    "4",
+    "2",
+    "1",
+    "4",
+    "4",
+    "2",
+    "3",
+    "3",
+    "3",
+    "1",
+    "4",
+    "3",
+    "4",
+    "3",
+    "4",
+    "1",
+    "4",
+    "2",
+    "3",
+    "2",
+    "3",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
    "key_variants": null,
    "annulled": null,
-   "key_src": null,
-   "key_checked": null,
+   "key_src": "https://www.nysedregents.org/algebraone/824/algone82024-sk.pdf",
+   "key_checked": "2026-12-25",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
@@ -733,7 +789,7 @@
      "marks": 34,
      "time_min": null,
      "word_limit": null,
-     "mark_scheme_url": "https://nysedregents.org/algebraone/824/algone82024-rg.pdf",
+     "mark_scheme_url": "https://www.nysedregents.org/algebraone/824/algone82024-rg.pdf",
      "rubric_local": [
       "2-credit items: 2/1/0",
       "4-credit items: 4–0",
@@ -741,7 +797,8 @@
      ]
     }
    ],
-   "scale_table_src": "https://nysedregents.org/algebraone/824/algone82024-cc.pdf"
+   "scale_table_src": "https://www.nysedregents.org/algebraone/824/algone82024-cc.pdf",
+   "read_note": "2회 판독 일치"
   },
   {
    "year": 2024,
@@ -1207,20 +1264,40 @@
     {
      "name_local": "Part II (2 credits each)",
      "from": 25,
-     "to": 30
+     "to": 32
     },
     {
      "name_local": "Part III (4 credits each)",
-     "from": 31,
-     "to": 34
+     "from": 33,
+     "to": 36
     },
     {
      "name_local": "Part IV (6 credits)",
-     "from": 35,
-     "to": 35
+     "from": 37,
+     "to": 37
     }
    ],
    "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/algebraone/123/algone12023-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/algebraone/123/algone12023-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/algebraone/123/algone12023-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/algebraone/123/algone12023-cc.pdf",
+     "label_local": "Conversion chart"
+    },
     {
      "kind": "prova",
      "url": "https://nysedregents.org/algebraone/123/algone12023-exam.pdf",
@@ -1242,27 +1319,66 @@
      "label_local": "Conversion chart"
     }
    ],
-   "key": null,
+   "key": [
+    "1",
+    "4",
+    "3",
+    "2",
+    "1",
+    "3",
+    "2",
+    "1",
+    "2",
+    "1",
+    "3",
+    "4",
+    "4",
+    "1",
+    "2",
+    "2",
+    "1",
+    "2",
+    "4",
+    "1",
+    "2",
+    "3",
+    "4",
+    "2",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
    "key_variants": null,
    "annulled": null,
-   "key_src": null,
-   "key_checked": null,
+   "key_src": "https://www.nysedregents.org/algebraone/123/algone12023-sk.pdf",
+   "key_checked": "2026-12-25",
    "essay_parts": [
     {
      "name_local": "Parts II–IV constructed response",
-     "questions": "25-35",
-     "marks": 34,
+     "questions": "25-37",
+     "marks": 38,
      "time_min": null,
      "word_limit": null,
-     "mark_scheme_url": "https://nysedregents.org/algebraone/123/algone12023-rg.pdf",
+     "mark_scheme_url": "https://www.nysedregents.org/algebraone/123/algone12023-rg.pdf",
      "rubric_local": [
       "2-credit items: 2/1/0",
       "4-credit items: 4–0",
-      "Q35: 6–0"
+      "Q37: 6–0"
      ]
     }
    ],
-   "scale_table_src": "https://nysedregents.org/algebraone/123/algone12023-cc.pdf"
+   "scale_table_src": "https://www.nysedregents.org/algebraone/123/algone12023-cc.pdf",
+   "read_note": "2회 판독 일치 · 기존 파일의 sections(35문항)는 틀림: 공식 scoring key 는 37문항(25–32 2점, 33–36 4점, 37 6점)"
   },
   {
    "year": 2022,
@@ -2253,18 +2369,88 @@
    "files": [
     {
      "kind": "prova",
+     "url": "https://www.nysedregents.org/algebraone/617/algone62017-examp.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/algebraone/617/algone62017-rg.pdf",
+     "label_local": "Scoring key and rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/algebraone/617/algone62017-ccr.pdf",
+     "label_local": "Conversion chart"
+    },
+    {
+     "kind": "prova",
      "url": "https://nysedregents.org:443/algebraone/617/algone62017-examp.pdf",
      "label_local": "Official file"
     }
    ],
-   "key": null,
+   "key": [
+    "3",
+    "2",
+    "4",
+    "2",
+    "1",
+    "3",
+    "1",
+    "1",
+    "3",
+    "3",
+    "1",
+    "2",
+    "4",
+    "1",
+    "4",
+    "4",
+    "3",
+    "2",
+    "1",
+    "4",
+    "3",
+    "2",
+    "3",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
    "key_variants": null,
    "annulled": [],
-   "key_src": null,
-   "key_checked": null,
+   "key_src": "https://www.nysedregents.org/algebraone/617/algone62017-rg.pdf",
+   "key_checked": "2026-12-25",
    "merged_from": [
     "_add"
-   ]
+   ],
+   "scale_table_src": "https://www.nysedregents.org/algebraone/617/algone62017-ccr.pdf",
+   "essay_parts": [
+    {
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-37",
+     "marks": 38,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nysedregents.org/algebraone/617/algone62017-rg.pdf",
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q37: 6–0"
+     ]
+    }
+   ],
+   "read_note": "2회 판독 일치"
   },
   {
    "year": 2017,

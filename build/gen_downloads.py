@@ -103,8 +103,8 @@ T = {
 <li>받은 파일이 맞는지 확인하려면 위 표의 SHA-256 값과 비교해 보세요.</li>
 </ul>
 </section>
-<section class="card"><h2 id="s4">설치하기 싫다면 웹으로도 돼요</h2>
-<p>설치 없이 브라우저(크롬·엣지·사파리 PC)에서 바로 녹화하는 <a href="https://honglife.co.kr/convert/screen-record.html">웹 화면 녹화</a>도 있어요. 프로그램은 녹화하는 동안 영상을 1초마다 파일로 바로 저장해서, 긴 녹화도 메모리가 부족해지지 않는다는 점이 달라요.</p>
+<section class="card"><h2 id="s4">녹화 파일은 이렇게 저장돼요</h2>
+<p>이 프로그램은 녹화하는 동안 영상을 1초마다 파일로 바로 저장해요. 그래서 긴 녹화도 메모리가 부족해지지 않아요.</p>
 <p class="note">휴대폰은 기본 기능을 쓰세요. 아이폰은 제어 센터의 ‘화면 기록’, 안드로이드는 빠른 설정의 ‘화면 녹화’예요.</p>
 </section>''',
     'faq': [
@@ -269,8 +269,8 @@ T = {
 <li>To check your download, compare its SHA-256 checksum with the table above.</li>
 </ul>
 </section>
-<section class="card"><h2 id="s4">Rather not install anything?</h2>
-<p>Use our <a href="https://honglife.co.kr/convert/screen-record.html">web screen recorder</a> (Korean page) in Chrome, Edge or Safari on a computer. The program is different in one way: it writes the video to a file every second while you record, so long recordings don't run out of memory.</p>
+<section class="card"><h2 id="s4">How your recordings are saved</h2>
+<p>The program writes the video to a file every second while you record, so long recordings don't run out of memory.</p>
 <p class="note">On phones, use the built-in tools: Screen Recording in Control Center on iPhone, or Screen record in Quick Settings on Android.</p>
 </section>''',
     'faq': [

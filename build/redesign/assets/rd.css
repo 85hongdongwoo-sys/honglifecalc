@@ -431,3 +431,36 @@ html[dir=rtl] details.gmap>summary h3::before{content:"◂ "}html[dir=rtl] detai
 /* 숫자 입력 칸·금액은 왼쪽에서 오른쪽으로 쓰되 오른쪽 정렬 (기존 /ar/ 쪽과 같은 방식) */
 html[dir=rtl] body.rd input[type=number],html[dir=rtl] body.rd input[inputmode=decimal],html[dir=rtl] body.rd input[inputmode=numeric]{direction:ltr;text-align:right}
 html[dir=rtl] .rd-cnt b,html[dir=rtl] .rd-ig .nums b,html[dir=rtl] .rd-mo .mf b{unicode-bidi:isolate}
+
+/* 문항별 해설 (2026-12-25, 도구 사이트 기출 해설과 같은 모양) */
+.hs-note{font-size:13.5px!important;color:#475569!important;margin:0 0 6px}
+.hs-sub{font-size:16px;font-weight:500;margin:18px 0 8px}.hs-sub small{font-size:12.5px;font-weight:400;color:var(--rd-mut)}
+.hs-q{border:1px solid #c7d2fe;border-radius:12px;margin:8px 0;background:#fff;scroll-margin-top:122px}
+.hs-q>summary{cursor:pointer;list-style:none;padding:12px 14px;display:flex;gap:6px 9px;flex-wrap:wrap;align-items:center;line-height:1.5}
+.hs-q>summary::-webkit-details-marker{display:none}.hs-q>summary b{font-weight:500;color:var(--rd-ink)}
+.hs-a{font-size:13.5px;color:#4338ca}.hs-ar{font-size:12px;color:#5b5f86;border:1px solid #dadef2;border-radius:999px;padding:1px 9px}
+.hs-q[open]>summary{border-bottom:1px dashed #dadef2}.hs-b{padding:12px 14px 14px;overflow-wrap:anywhere}
+.hs-b p{margin:0 0 9px}.hs-b p b,.hs-b li b{font-weight:500;color:#312e81}.hs-b ul{margin:0 0 9px;padding-inline-start:18px}.hs-b li{margin:3px 0}
+.hs-k{display:flex;flex-wrap:wrap;gap:6px}.hs-k span{font-size:12px;background:#eef0ff;color:#3f4499;border-radius:999px;padding:2px 10px}
+.hs-q.hs-hit{outline:2px solid #6366f1}
+.gc2.hs{border-color:#a5b4fc;background:rgba(199,210,254,.2)}
+/* 정답표: 진한 보라 대신 해설 카드와 같은 연한 색 (사용자 요청 2026-12-25) */
+.gmap{background:#f7f8fd;border:1px solid #d9ddf0;color:var(--rd-ink)}
+.gmap h3{color:#33375e}.gmap .bh span{color:#5b5f86}
+.gmap .stabs .st{border-color:#d0d5ec;background:#fff;color:#4a4f7a}.gmap .stabs .st.on{background:#e4e7f7;border-color:#c3c9e8;color:#33375e}
+.gmap .gc2{border-color:#d9ddf0;background:#fff;color:#33375e}.gmap .gc2 span{color:#5b5f86}
+.gmap .gc2.hs{border-color:#c3c9e8;background:#fff}.gmap .gc2.sel{outline-color:#8088c9;background:#eef0fa}
+.gmap .ginfo{color:#5b5f86}.gmap .ginfo a{color:#4a4fb8}
+.hs-q{border-color:#d9ddf0}.hs-q.hs-hit{outline-color:#8088c9}
+/* 정답표·해설: 같은 어두운 색(저채도 남색)·밝은 글씨 (사용자 요청 2026-12-25 "해설쪽은 어둡게 하고 밝은 글씨") */
+.gmap,.hs-sec{background:#2c3048;border-color:#2c3048;color:#eceefa}
+.gmap h3,html:not(#rd0) body.rd .hs-sec h2,html:not(#rd0) body.rd .hs-sec h3{color:#fff}.gmap .bh span{color:#bfc5e2}
+.gmap .stabs .st{border-color:#565c80;background:transparent;color:#e3e6f6}.gmap .stabs .st.on{background:#dfe3f6;border-color:#dfe3f6;color:#2c3048}
+.gmap .gc2,.gmap .gc2.hs{border-color:#4f5577;background:#383d5a;color:#fff}.gmap .gc2 span{color:#c6cbe6}
+.gmap .gc2.sel{outline-color:#aab3ea;background:#474d72}.gmap .ginfo{color:#d3d8ef}.gmap .ginfo a{color:#fff}
+.hs-sec .hs-note{color:#c9cee8!important}.hs-sec .hs-note a{color:#fff}.hs-sec .hs-sub small{color:#bfc5e2}
+.hs-sec .hs-q{background:#383d5a;border-color:#4f5577}.hs-sec .hs-q>summary b{color:#fff}
+.hs-sec .hs-a{color:#c3cbff}.hs-sec .hs-ar{color:#d3d8ef;border-color:#626991}
+.hs-sec .hs-q[open]>summary{border-bottom-color:#565c80}.hs-sec .hs-b p,.hs-sec .hs-b li{color:#eceefa}
+.hs-sec .hs-b p b,.hs-sec .hs-b li b{color:#c3cbff}.hs-sec .hs-k span{background:#4b5176;color:#eceefa}
+.hs-sec .hs-q.hs-hit{outline-color:#aab3ea}

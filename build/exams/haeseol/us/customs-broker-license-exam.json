@@ -1,0 +1,2572 @@
+{
+ "rounds": {
+  "2024|October 2024": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "Since the modernized broker rules took effect, there is only one kind of permit: the national permit. 19 CFR 111.2(b) treats that single permit as enough authority to conduct customs business anywhere in the U.S. customs territory. The old district permits are gone.",
+    "wrong": {
+     "B": "Associations and corporations get an organizational license; there is no separate permit type for them.",
+     "C": "Partnerships also get a license, not a special partnership permit.",
+     "D": "A license alone is not enough. A broker who conducts customs business for others also needs the national permit."
+    },
+    "key": [
+     "National permit",
+     "License vs. permit"
+    ],
+    "summary": "One national permit covers customs business throughout the customs territory."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "19 CFR 111.28 places the duty of responsible supervision and control on sole proprietors, on licensed partners, and, for an association or corporation, on its licensed officers. Two conditions must both be met: the person is an officer and the person holds a license. Every individual who meets both shares the duty.",
+    "wrong": {
+     "A": "A licensed employee who is not an officer does not carry this duty under the rule.",
+     "B": "The duty is not limited to the license or permit qualifier; it covers all licensed officers.",
+     "C": "Officers without a broker license are outside this requirement."
+    },
+    "key": [
+     "Responsible supervision and control",
+     "Licensed officers"
+    ],
+    "summary": "In a corporate brokerage, every licensed officer must supervise the customs business."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "Angel is knowingly giving Customs a false invoice, so Shady cannot take part in the filing. The rules on advice to clients in 19 CFR 111.39 bar a broker from passing on information it knows is false. A broker that drops a client over an attempt to use it to defraud the Government must document the matter and report the termination to CBP.",
+    "wrong": {
+     "B": "Filing with the right value this time still keeps Shady working for a client it knows is running a fraud scheme and skips the report to CBP.",
+     "C": "The scheme does involve CBP, because false values are being declared on entry documents.",
+     "D": "Overpaying duty does not make a false invoice legal; the declared value is still knowingly untrue."
+    },
+    "key": [
+     "Client fraud",
+     "Termination report to CBP",
+     "Due diligence"
+    ],
+    "summary": "Document the fraud, end the relationship, and report it to CBP."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "Under the status report rule in 19 CFR 111.30, a broker who misses the filing is suspended and then has 60 calendar days from the date of the suspension notice to file and pay. If those 60 days pass without action, the license is revoked by operation of law. The first day after the cure period is day 61.",
+    "wrong": {
+     "A": "The cure period is 60 calendar days, not 30 business days.",
+     "B": "No revocation date of March 31 exists; missing the filing window leads to suspension first.",
+     "D": "Revocation happens automatically when the 60 days run out, not when a notice is published."
+    },
+    "key": [
+     "Triennial status report",
+     "Suspension",
+     "Revocation by operation of law"
+    ],
+    "summary": "60 calendar days to cure after the suspension notice, so revocation comes on day 61."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "19 CFR 111.19(b)(8) requires a national permit application to include a supervision plan. The plan explains how the broker will exercise responsible supervision and control over work done under the permit.",
+    "wrong": {
+     "B": "A regulation proposal is a rulemaking document and has nothing to do with a permit application.",
+     "C": "The status report is the periodic filing made every three years by brokers who already hold a license.",
+     "D": "\"Control strategy\" is not a term used in the permit rules."
+    },
+    "key": [
+     "National permit application",
+     "Supervision plan"
+    ],
+    "summary": "A national permit application must come with a supervision plan."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "Every broker names a recordkeeping contact. Under 19 CFR 111.25, that contact must produce the requested records within 30 calendar days, or within a longer period if DHS allows one. The question says no extra time was given, so the limit is 30 days.",
+    "wrong": {
+     "A": "Ten days is too short; it matches the deadline for reporting an address change, not for producing records.",
+     "B": "The records rule does not use a 15-day limit.",
+     "D": "Sixty days would need an extension from DHS."
+    },
+    "key": [
+     "Recordkeeping contact",
+     "30 calendar days"
+    ],
+    "summary": "Records must be produced within 30 calendar days of the request."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "19 CFR 163.7(a) lets a Center director issue a summons, and it can be served on anyone who filed an entry or has custody of the records. The entries are less than three years old, so they are still inside the 5-year retention period in 19 CFR 163.4(a). Losing the client or the power of attorney does not end the broker's own duty to keep and produce the records.",
+    "wrong": {
+     "B": "A Center director is one of the officials authorized to issue a summons, so an auditor's or agent's signature is not needed.",
+     "C": "The summons names the broker, so the broker cannot pass the obligation on to its former client.",
+     "D": "Retention runs for years from the date of entry and does not stop when the client relationship ends."
+    },
+    "key": [
+     "Customs summons",
+     "5-year retention",
+     "Former client"
+    ],
+    "summary": "A broker must answer a valid summons for entries it filed, even after the client leaves."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "When a brokerage closes for good, 19 CFR 111.30 requires written notice to CBP of who will hold the business records. For an association or corporation, that duty falls on each officer who is an individually licensed broker. Crimson, Blue, and Yellow are all licensed and all officers, so each one is responsible.",
+    "wrong": {
+     "A": "Being the license qualifier does not make Blue the only responsible person.",
+     "B": "Ownership share does not decide who must notify CBP.",
+     "C": "Being the permit qualifier does not shift the whole duty to Yellow."
+    },
+    "key": [
+     "Termination of brokerage",
+     "Records custodian",
+     "Licensed officers"
+    ],
+    "summary": "All individually licensed officers must tell CBP who holds the records."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "A customs broker acts through people, so its employees may sign or certify an entry when the broker has authorized them by power of attorney. Employment alone, or access to the filing software, does not give signing authority. The broker must also have been properly designated by the owner, purchaser, or consignee.",
+    "wrong": {
+     "A": "Being an employee is not enough; the broker must have granted that employee authority.",
+     "B": "A software login is a technical permission, not legal authority to sign for the broker.",
+     "D": "A nominal consignee that is not the owner or purchaser cannot make entry in its own name; it must designate a broker."
+    },
+    "key": [
+     "Signing authority",
+     "Employee power of attorney",
+     "Nominal consignee"
+    ],
+    "summary": "Only broker employees holding the broker's power of attorney may sign or certify."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "The question asks for the false statement. For a limited partnership, 19 CFR 141.39(a)(2) requires the power of attorney to name only the general partners who can bind the firm, unless the partnership agreement says otherwise. Limited partners do not have to be listed, so statement A is wrong.",
+    "wrong": {
+     "B": "This is true: a copy of the limited partnership agreement must accompany the power of attorney.",
+     "C": "This is true: 19 CFR 141.34 limits a partnership's power of attorney to two years.",
+     "D": "This is true: the broker needs a valid power of attorney running directly from the importer."
+    },
+    "key": [
+     "Limited partnership POA",
+     "General partners",
+     "2-year limit"
+    ],
+    "summary": "A limited partnership POA names the general partners, not every limited partner."
+   },
+   {
+    "n": 11,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "A power of attorney from a partnership can last no more than two years from the date it is signed (19 CFR 141.34). One signed on October 27, 2024 must therefore end by October 27, 2026. An expiration date of October 31, 2026 is a few days too long.",
+    "wrong": {
+     "A": "Corporations may choose any term, including exactly two years.",
+     "B": "A limited power of attorney can be restricted to certain ports.",
+     "D": "A limited power of attorney can cover only certain acts, such as protests."
+    },
+    "key": [
+     "POA duration",
+     "Partnership 2-year limit"
+    ],
+    "summary": "Partnership POAs cannot run past two years; other POAs have no set limit."
+   },
+   {
+    "n": 12,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "Section II of Appendix C to 19 CFR Part 171 sets a $10,000 penalty when someone falsely claims to be a licensed broker or shows a continuing course of conduct. Sam did both. The guidelines give no mitigation for unlicensed customs business unless the violator proves an inability to pay, and Sam can pay.",
+    "wrong": {
+     "A": "$250 is the figure for a simpler first violation, without the false claim of being licensed.",
+     "B": "$1,000 is the figure for a repeat of those simpler violations.",
+     "D": "$10,000 is generally the ceiling for this type of violation; the number of clients does not triple it."
+    },
+    "key": [
+     "19 USC 1641(b)(6)",
+     "Appendix C to Part 171",
+     "No mitigation"
+    ],
+    "summary": "Posing as a licensed broker brings the full $10,000 with no mitigation if you can pay."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "A petitioner normally gets a longer time to respond. When fewer than 180 days remain before the statute of limitations can be raised, 19 CFR 171.2(e) lets the Fines, Penalties, and Forfeitures Officer shorten it. The shortened period still cannot be less than 7 working days.",
+    "wrong": {
+     "B": "The rule counts working days, so weekends do not count toward the 7.",
+     "C": "Ten business days is longer than the minimum the rule sets.",
+     "D": "Thirty working days would defeat the purpose of the shortened period."
+    },
+    "key": [
+     "Petition for relief",
+     "Statute of limitations",
+     "7 working days"
+    ],
+    "summary": "With under 180 days left, the petition period can be cut to 7 working days."
+   },
+   {
+    "n": 14,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "19 USC 1595a(c) sorts merchandise into two groups: goods that must be seized and goods that may be seized. Stolen, smuggled, or clandestinely imported goods are in the mandatory group. The other three choices are situations where seizure is discretionary.",
+    "wrong": {
+     "B": "Trademark, copyright, and trade name violations are in the \"may be seized\" group under this statute.",
+     "C": "Intentional violations of the marking law are also in the \"may be seized\" group.",
+     "D": "Goods missing a required license may be seized, but this statute does not make it automatic."
+    },
+    "key": [
+     "Mandatory vs. permissive seizure",
+     "19 USC 1595a(c)"
+    ],
+    "summary": "Smuggled or stolen goods must be seized; the other violations may be."
+   },
+   {
+    "n": 15,
+    "answer": "B",
+    "area": "Broker Compliance",
+    "why": "19 CFR 111.91(a) caps the monetary penalty against a broker at a total of $30,000 for the violations covered in one action. The cap applies to the total, so adding more violations to the same notice does not raise it.",
+    "wrong": {
+     "A": "$25,000 is below the actual cap.",
+     "C": "$50,000 is above the cap.",
+     "D": "$100,000 is far above the cap."
+    },
+    "key": [
+     "Broker penalty cap",
+     "19 USC 1641"
+    ],
+    "summary": "Broker penalties top out at $30,000 in total."
+   },
+   {
+    "n": 16,
+    "answer": "D",
+    "area": "Practical Exercise",
+    "why": "The question asks for the false statement. The seal mentioned in 19 CFR 113.37(g)(1)(v) belongs on the power of attorney a corporate surety files for its bond agents. That rule is about bonds, not about an importer's power of attorney to a broker, so Echo's document does not need a corporate seal under it.",
+    "wrong": {
+     "A": "This is true: for a nonresident principal, 19 CFR 141.36 looks for a resident agent authorized to accept service of process.",
+     "B": "This is true: 19 CFR 141.37 calls for papers showing the signer's authority when the corporation is not qualified to do business in the state.",
+     "C": "This is true: the notice about paying duties must be on or attached to the power of attorney under 19 CFR 111.29(b)."
+    },
+    "key": [
+     "Nonresident corporation POA",
+     "Service of process",
+     "Surety seal rule"
+    ],
+    "summary": "The Part 113 seal rule is for corporate sureties, not importers' POAs."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Practical Exercise",
+    "why": "Echo is making formal entries above the de minimis level, so it needs an importer number. As a Canadian company with no U.S. tax number, it can have its broker file CBP Form 5106 and ask for a Customs Assigned Number. That number goes in Box 23 of the entry summary.",
+    "wrong": {
+     "A": "Echo's entries are over $1,000 and filed on Form 7501, so the section 321 exemption from registration does not help.",
+     "B": "CBP does not issue Employer Identification Numbers; the IRS does.",
+     "C": "A Canadian corporation number is not an accepted format for a U.S. importer number."
+    },
+    "key": [
+     "CBP Form 5106",
+     "Customs Assigned Number",
+     "Importer of record"
+    ],
+    "summary": "A foreign importer without a U.S. tax ID gets a Customs Assigned Number through Form 5106."
+   },
+   {
+    "n": 19,
+    "answer": "B",
+    "area": "Practical Exercise",
+    "why": "The paper is of Australian origin, and relabeling the boxes in Canada does not change that. The correct entry type for goods subject to antidumping duty is type 03, not type 01. NBB should quickly fix the rejected summary by changing the type, origin, and case number and paying the additional duty.",
+    "wrong": {
+     "A": "Having paid duty does not stop CBP from rejecting a summary that carries false origin data.",
+     "C": "A Form 29 rate advance is CBP's own notice of action, not a way for the filer to buy time.",
+     "D": "Waiting 300 days ignores the rejection, and a summary that has been rejected cannot be fixed by PSC."
+    },
+    "key": [
+     "Entry type 03",
+     "Rejected entry summary",
+     "Country of origin"
+    ],
+    "summary": "Relabeled Australian paper is still Australian: refile as type 03 with the AD duty right away."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Practical Exercise",
+    "why": "Under 19 CFR 144.37(a), goods withdrawn from a warehouse for export move on an in-bond application, and Form 7501 comes into play for goods traveling under a TIR carnet. No carnet is used here. The paper is leaving a North Dakota warehouse for Canada, so the in-bond Transportation and Exportation entry is the right choice from the list.",
+    "wrong": {
+     "A": "Type 22 is a rewarehouse entry, used when goods move into another bonded warehouse.",
+     "B": "Type 31 is a warehouse withdrawal for consumption, but these goods are being exported.",
+     "C": "Type 34 is a consumption withdrawal of goods subject to AD/CVD, and Canadian paper is not covered by the AD case."
+    },
+    "key": [
+     "Withdrawal for exportation",
+     "In-bond T&E",
+     "Warehouse entry types"
+    ],
+    "summary": "Warehouse goods going back to Canada without a carnet leave on a T&E in-bond entry."
+   },
+   {
+    "n": 21,
+    "answer": "C",
+    "area": "Modernized Drawback",
+    "why": "19 CFR 190.28 gives the right to claim manufacturing drawback to the exporter (or destroyer). Others in the chain, such as the manufacturer or importer, can claim only if the exporter signs that right over by certification. The question says no assignment was made.",
+    "wrong": {
+     "A": "The producer can claim only if the exporter assigns the right.",
+     "B": "The importer paid the duty, but still needs an assignment from the exporter.",
+     "D": "Despite the name \"manufacturing drawback,\" the manufacturer has no automatic right to claim."
+    },
+    "key": [
+     "Manufacturing drawback claimant",
+     "Exporter",
+     "Certification"
+    ],
+    "summary": "With no assignment, the exporter holds the right to manufacturing drawback."
+   },
+   {
+    "n": 22,
+    "answer": "C",
+    "area": "Modernized Drawback",
+    "why": "19 CFR 190.15 sets the retention period for drawback records at three years after the claim is liquidated, or longer if another law requires it. The clock starts at liquidation, not at importation. Do not mix this up with the older payment-based wording elsewhere in the regulations.",
+    "wrong": {
+     "A": "Five years from importation is the time limit for filing a drawback claim, not for keeping its records.",
+     "B": "The modernized rule counts from liquidation, not from the date CBP pays the claim.",
+     "D": "Both the length and the starting point are wrong."
+    },
+    "key": [
+     "Drawback recordkeeping",
+     "Three years after liquidation"
+    ],
+    "summary": "Keep drawback records for three years after the claim liquidates."
+   },
+   {
+    "n": 23,
+    "answer": "C",
+    "area": "Modernized Drawback",
+    "why": "19 CFR 190.10(b) lists what transfer records must show, including the parties, the delivery date, the import entry and line number, the quantity, the duties paid, the importation date, and a description. The date of entry is not on that list. Importation and entry are separate events, and the rule asks only for the first.",
+    "wrong": {
+     "A": "A description of the merchandise delivered is on the list.",
+     "B": "The date of importation is on the list.",
+     "D": "The import entry number and line item number are on the list."
+    },
+    "key": [
+     "Transfer of merchandise",
+     "Required records"
+    ],
+    "summary": "Transfer records need the date of importation, not the date of entry."
+   },
+   {
+    "n": 24,
+    "answer": "A",
+    "area": "Modernized Drawback",
+    "why": "All three boot styles were on the same entry summary line. Under 19 CFR 190.10(c), the calculation method used on the first claim for a line controls every later claim on that line. Boots-4-U filed first with per unit averaging, so Discount must use the same average: $9,881.25 ÷ 1,000 pairs = about $9.88 duty per pair, before the 99% limit.",
+    "wrong": {
+     "B": "This uses the invoice cost of the brown boots, but the first claim already locked in averaging.",
+     "C": "The domestic resale price of $135 has nothing to do with the duty paid at import.",
+     "D": "This leaves out the controlling rule, which is that the per unit averaging method carries over from the first claim."
+    },
+    "key": [
+     "Per unit averaging",
+     "First filed claim controls",
+     "Transferee"
+    ],
+    "summary": "The first claim on an entry line fixes the refund method for all later claims."
+   },
+   {
+    "n": 25,
+    "answer": "B",
+    "area": "Modernized Drawback",
+    "why": "The definitions in 19 CFR 190.2 describe a drawback claim as a package: the drawback entry plus the related documents that together ask CBP for payment. The claim is the request, while drawback itself is the refund that results from it.",
+    "wrong": {
+     "A": "This describes drawback, meaning the refund, rather than the claim.",
+     "C": "This describes CBP moving work among its drawback offices.",
+     "D": "This describes a supporting certificate or notice about the article, not the whole claim."
+    },
+    "key": [
+     "Definition of drawback claim",
+     "Drawback vs. claim"
+    ],
+    "summary": "Drawback is the refund; a drawback claim is the filing package that requests it."
+   },
+   {
+    "n": 26,
+    "answer": "D",
+    "area": "Classification",
+    "why": "Heading 9620 names monopods, bipods, tripods, and similar articles, so a camera tripod is described there directly. Under GRI 1, a heading that names the article beats a general material heading. The plastic construction then leads to the plastics line within that heading.",
+    "wrong": {
+     "A": "3926 is a leftover heading for plastic articles not described anywhere else.",
+     "B": "8525 covers the cameras, not a separate stand.",
+     "C": "9006 covers photographic cameras and their parts, and tripods now have a heading of their own."
+    },
+    "key": [
+     "GRI 1",
+     "Heading 9620",
+     "Tripods"
+    ],
+    "summary": "Tripods have their own heading, 9620."
+   },
+   {
+    "n": 27,
+    "answer": "B",
+    "area": "Classification",
+    "why": "The gift box meets all three tests. Its contents fall in different headings, they work together for one activity (bathing), and the box is ready to sell to a shopper without repacking. Goods that meet these tests can be classified together as a retail set under GRI 3(b).",
+    "wrong": {
+     "A": "All three polishes fall in the same heading, so there are not two articles of different headings.",
+     "C": "Bulk shipping boxes with 50 of each item must be repacked before retail sale.",
+     "D": "The eight coasters all fall in the same heading."
+    },
+    "key": [
+     "Retail sets",
+     "GRI 3(b)",
+     "Different headings"
+    ],
+    "summary": "A set needs different headings, a shared purpose, and retail-ready packing."
+   },
+   {
+    "n": 28,
+    "answer": "C",
+    "area": "Classification",
+    "why": "Heading 6702 covers artificial flowers of any material. The notes to Chapter 67 keep artificial flowers out of the feather heading, 6701, even when they are made of feathers. Within 6702, there is a specific line for flowers made of feathers.",
+    "wrong": {
+     "A": "6701 is for feathers and feather articles, but artificial flowers are carved out of it.",
+     "B": "This is also in 6701, so the same exclusion applies.",
+     "D": "This is the leftover line for other materials; feathers have their own line."
+    },
+    "key": [
+     "Chapter 67 notes",
+     "Artificial flowers",
+     "Feathers"
+    ],
+    "summary": "Feather flowers are still artificial flowers: heading 6702, feather line."
+   },
+   {
+    "n": 29,
+    "answer": "B",
+    "area": "Classification",
+    "why": "Chapter 62 has a size rule: a scarf-type article that is square or nearly square, with no side over 60 cm, is classified as a handkerchief in 6213. At 59 cm by 60 cm, this one just fits. Polyester is a man-made fiber, not silk, which rules out the silk line.",
+    "wrong": {
+     "A": "This line is for silk or silk waste, and the item is 100% polyester.",
+     "C": "6214 is for shawls and scarves that are larger than the handkerchief limit.",
+     "D": "This is also in 6214, so the size rule excludes it."
+    },
+    "key": [
+     "60 cm rule",
+     "Handkerchiefs vs. scarves",
+     "Chapter 62 notes"
+    ],
+    "summary": "Square and no side over 60 cm means handkerchief, whatever the invoice calls it."
+   },
+   {
+    "n": 30,
+    "answer": "A",
+    "area": "Classification",
+    "why": "The HTSUS defines cough drops by their active ingredient. Each dose must contain at least 5 mg of menthol, of eucalyptol, or of the two combined. A candy below that level is ordinary sugar confectionery.",
+    "wrong": {
+     "B": "The minimum is 5 mg per dose, not 10 mg.",
+     "C": "The test measures menthol or eucalyptol, not raw sugar.",
+     "D": "This wording comes from the sugar syrup provisions and has nothing to do with cough drops."
+    },
+    "key": [
+     "Chapter 17",
+     "Cough drops",
+     "Menthol and eucalyptol"
+    ],
+    "summary": "Cough drops need at least 5 mg of menthol and/or eucalyptol per dose."
+   },
+   {
+    "n": 31,
+    "answer": "C",
+    "area": "Classification",
+    "why": "Heading 6904 covers ceramic building bricks. These are solid ceramic bricks used for building, so they fit there under GRI 1. The other choices describe different materials or a different shape of ceramic product.",
+    "wrong": {
+     "A": "2515 is for marble and similar natural stone.",
+     "B": "6802 is for worked building stone, not fired clay.",
+     "D": "6907 is for ceramic tiles and paving, not bricks."
+    },
+    "key": [
+     "GRI 1",
+     "Ceramic building bricks"
+    ],
+    "summary": "Ceramic building bricks go in heading 6904."
+   },
+   {
+    "n": 32,
+    "answer": "B",
+    "area": "Classification",
+    "why": "A knit fabric coated with rubber and weighing no more than 1,500 g/m² is a rubberized textile fabric of heading 5906. Heading 6113 covers garments made up of knit fabrics of headings 5903, 5906, or 5907. That makes 6113 the right heading, even though the garment is used for water sports.",
+    "wrong": {
+     "A": "6112 covers track suits, ski suits, and swimwear, but the rubberized fabric sends this top to 6113.",
+     "C": "6114 is the leftover heading for other knit garments, and 6113 describes this one specifically.",
+     "D": "This is also in 6114, so the same problem applies."
+    },
+    "key": [
+     "Rubberized textile fabric",
+     "Heading 6113",
+     "Coated knit garments"
+    ],
+    "summary": "Garments of rubberized knit fabric go in 6113."
+   },
+   {
+    "n": 33,
+    "answer": "D",
+    "area": "Classification",
+    "why": "Heading 8711 separates electric motorcycles from those with piston engines, so the choice is within 8711.60. That subheading splits by motor power at 250 watts. A motor of 80 kW is 80,000 watts, far above the limit, so the higher-power line applies.",
+    "wrong": {
+     "A": "8711.20 is for motorcycles with small gasoline piston engines.",
+     "B": "8711.50 is for motorcycles with large piston engines over 800 cc.",
+     "C": "This line is for electric motors of 250 watts or less."
+    },
+    "key": [
+     "Electric motorcycles",
+     "Unit conversion",
+     "250-watt split"
+    ],
+    "summary": "80 kW = 80,000 W, so use the electric line above 250 W."
+   },
+   {
+    "n": 34,
+    "answer": "B",
+    "area": "Classification",
+    "why": "This is a small cabinet with doors and shelves, designed to stand on the floor and hold plants. The Chapter 94 notes treat articles built to stand on the floor or ground as furniture. It is not a building that someone assembles and enters. Its wooden frame gives it its essential character, which points to other wooden furniture in 9403.60.",
+    "wrong": {
+     "A": "4421 is for other wood articles not described elsewhere, and furniture is described in 9403.",
+     "C": "9406.10 is for prefabricated wooden buildings, and a 48-inch cabinet is not a building.",
+     "D": "This is also a prefabricated building line, and it is for materials other than wood."
+    },
+    "key": [
+     "Furniture vs. prefabricated building",
+     "Essential character",
+     "Chapter 94 notes"
+    ],
+    "summary": "A floor-standing plant cabinet with shelves is wooden furniture, not a building."
+   },
+   {
+    "n": 35,
+    "answer": "C",
+    "area": "Classification",
+    "why": "Men's woven cotton pajamas have two units of quantity in the tariff: dozens and kilograms. Both must be reported. The total weight is 25 dozen × 5 kg = 125 kg.",
+    "wrong": {
+     "A": "This gives the weight of only one dozen and leaves out the count.",
+     "B": "This leaves out the second unit, kilograms.",
+     "D": "5 kg is the weight per dozen, not the shipment total."
+    },
+    "key": [
+     "Two reporting units",
+     "Net weight"
+    ],
+    "summary": "Report both units: 25 dozen and 125 kg."
+   },
+   {
+    "n": 36,
+    "answer": "D",
+    "area": "Classification",
+    "why": "These mats are molded to fit passenger vehicles, so they are accessories identifiable for motor vehicles under heading 8708. TPE is a plastic-type material, not vulcanized rubber, so the rubber floor mat line does not fit. None of the other choices matches the material.",
+    "wrong": {
+     "A": "3918.10 is for floor coverings made of vinyl chloride polymers, and TPE is a different material.",
+     "B": "4016.91 requires vulcanized rubber.",
+     "C": "5704 is for felt textile floor coverings."
+    },
+    "key": [
+     "Vehicle accessories",
+     "Material requirements",
+     "TPE"
+    ],
+    "summary": "Shaped TPE car mats are vehicle accessories of heading 8708."
+   },
+   {
+    "n": 37,
+    "answer": "B",
+    "area": "Classification",
+    "why": "Subheading 8536.70 covers connectors for optical fibers. In the tariff, that means devices that only line up fibers mechanically, end to end. Unit B does exactly this and leaves the signal alone, while the others split or boost it.",
+    "wrong": {
+     "A": "This unit splits a cable into several strands instead of joining fibers end to end.",
+     "C": "An amplifying circuit makes this an active signal device, not a simple connector.",
+     "D": "Repeater circuits regenerate the signal, which goes beyond mechanical alignment."
+    },
+    "key": [
+     "Optical fiber connectors",
+     "Mechanical alignment only"
+    ],
+    "summary": "8536.70 connectors only align fibers; they never process the signal."
+   },
+   {
+    "n": 38,
+    "answer": "C",
+    "area": "Classification",
+    "why": "The packaging says these drilled metal shapes are for making jewelry, so they are beads rather than finished jewelry or dice. Heading 8308 names beads and spangles of base metal, and zinc is a base metal. The temporary wire is only packing.",
+    "wrong": {
+     "A": "7117 covers imitation jewelry, but loose beads on a temporary wire cannot be worn yet.",
+     "B": "7901 covers unwrought zinc, not finished articles.",
+     "D": "They look like dice, but the drilled hole and stated use show that they are beads."
+    },
+    "key": [
+     "Base metal beads",
+     "Temporary stringing",
+     "Heading 8308"
+    ],
+    "summary": "Zinc beads for making jewelry go in 8308, not with jewelry or games."
+   },
+   {
+    "n": 39,
+    "answer": "B",
+    "area": "Classification",
+    "why": "The machine is an arrangement of valves whose main job is mixing and dispensing drinks. CBP ruling HQ H317696 classified very similar dispensers this way: Note 3 to Section XVI looks to the principal function, and the solenoid valves perform it. That leads to the solenoid valve line of 8481.80.90.",
+    "wrong": {
+     "A": "The unit has no refrigerating equipment; it only uses ice from a separate machine.",
+     "C": "This is the leftover valve line, and CBP found it wrong because the solenoid valves do the key work.",
+     "D": "8509 is for household appliances, but this machine is for restaurants and stores."
+    },
+    "key": [
+     "Principal function",
+     "Section XVI Note 3",
+     "Solenoid valves"
+    ],
+    "summary": "Dispensers that work through solenoid valves are classified as solenoid valves."
+   },
+   {
+    "n": 40,
+    "answer": "B",
+    "area": "Classification",
+    "why": "Acrylic buttons not covered with textile fall in 9606.21.40. Goods from the U.S. Virgin Islands can often enter free, but Additional U.S. Note 2 to Chapter 96 makes an exception for buttons made from foreign blanks. They pay the rate of the country the blanks came from, so France's column 1 rate applies: 0.3¢ per line per gross + 4.6%.",
+    "wrong": {
+     "A": "9606.21.20 is for casein buttons, not acrylic.",
+     "C": "The classification is right, but the note takes away the free rate because the blanks are French.",
+     "D": "9606.29.20 is for acrylic buttons covered with textile."
+    },
+    "key": [
+     "Insular possessions",
+     "Additional U.S. Note 2, Chapter 96",
+     "Button blanks"
+    ],
+    "summary": "USVI buttons made from French blanks pay the French rate."
+   },
+   {
+    "n": 41,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 144.36(d) lists what the in-bond application for a warehouse withdrawal must show, including the original entry details, the entered value, and estimated duties. The statement of quantity remaining comes from 19 CFR 144.32. Visa, permit, or license numbers are not on that list; under 19 CFR 18.1(d)(1)(iii) they may be provided.",
+    "wrong": {
+     "A": "The original entry number, dates, and port are required.",
+     "B": "The withdrawal must state the quantity that stays in the warehouse.",
+     "D": "The entered value is specifically required."
+    },
+    "key": [
+     "Withdrawal for transportation",
+     "In-bond application data"
+    ],
+    "summary": "Visa and permit data is optional; entry details, quantity, and value are required."
+   },
+   {
+    "n": 42,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 144.33 requires whole packages to be withdrawn, or for bulk goods at least 1 ton (or everything, if less than 1 ton was imported). Withdrawing 3 tons of a 6-ton bulk lot easily meets the bulk rule. The other choices all break open a package.",
+    "wrong": {
+     "B": "Half a bale is less than a whole bale, whatever it weighs.",
+     "C": "One fourth of a cask is less than a whole cask.",
+     "D": "The three-quarters of a box is only part of a package."
+    },
+    "key": [
+     "Minimum withdrawal quantity",
+     "Whole package rule",
+     "1-ton bulk rule"
+    ],
+    "summary": "Withdraw whole packages, or at least 1 ton in bulk."
+   },
+   {
+    "n": 43,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 133.22(c) gives the ways to free goods detained for a copying or simulating mark: remove the mark, show that the trademark owner or its designee imported the goods, get the owner's written consent, or use the one-item personal exemption. Paying a fine is not one of them. Fines based on the genuine goods' value belong to the counterfeit rules.",
+    "wrong": {
+     "B": "Written consent from the trademark owner is an accepted ground for release.",
+     "C": "Removing the mark so it cannot be restored is an accepted ground for release.",
+     "D": "The one-item personal exemption is an accepted ground for release."
+    },
+    "key": [
+     "Copying or simulating marks",
+     "Release from detention"
+    ],
+    "summary": "You cannot buy your way out of a detention with a fine."
+   },
+   {
+    "n": 44,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 146.25(a) gives the zone operator 90 days after the end of the zone year to prepare the annual reconciliation report. The port director may grant more time for reasonable cause.",
+    "wrong": {
+     "A": "Thirty days is too short.",
+     "B": "Sixty days is still short of the period allowed.",
+     "D": "An operator would need an extension to take 120 days."
+    },
+    "key": [
+     "FTZ annual reconciliation",
+     "90 days"
+    ],
+    "summary": "The FTZ reconciliation report is due within 90 days of year-end."
+   },
+   {
+    "n": 45,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "Goods placed in a zone in zone-restricted status are there only to be exported, destroyed, or stored. Because they cannot normally return to U.S. commerce, 19 CFR 146.44(c)(1) lets them be treated as exported for customs law purposes. That is what allows the drawback claim.",
+    "wrong": {
+     "A": "Nonprivileged foreign status still lets goods enter U.S. commerce later, so it is not an export.",
+     "B": "Privileged foreign status only locks in the classification and rate.",
+     "D": "Domestic status means the goods can move freely back into the U.S. market."
+    },
+    "key": [
+     "Zone-restricted status",
+     "Deemed exportation",
+     "Drawback"
+    ],
+    "summary": "Zone-restricted status counts as an export for drawback."
+   },
+   {
+    "n": 46,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 146.53(a)(3) calls for a written report when a shortage reaches 1% or more of the lot and the duties and taxes would be $100 or more. Here the duties and taxes are $500, so the money test is met. The quantity threshold is therefore 1%.",
+    "wrong": {
+     "B": "A shortage would have to be reported long before it reached 5%.",
+     "C": "10% is ten times the actual threshold.",
+     "D": "20% is far above the actual threshold."
+    },
+    "key": [
+     "FTZ shortages",
+     "1% and $100 tests"
+    ],
+    "summary": "Report an FTZ shortage of 1% or more when $100 or more in duty is at stake."
+   },
+   {
+    "n": 47,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Under 19 CFR 142.15, a late entry summary triggers an immediate demand for liquidated damages. With a single entry bond, the demand is for the entire bond amount. The importer can then ask for relief through the petition process.",
+    "wrong": {
+     "A": "Domestic value penalties belong to other violations; this is a breach of the bond.",
+     "C": "The released goods still need a summary, so the entry is not just canceled and returned.",
+     "D": "The rule calls for a liquidated damages demand, not an instant liquidation."
+    },
+    "key": [
+     "Late entry summary",
+     "Liquidated damages",
+     "Single entry bond"
+    ],
+    "summary": "Late summary + single entry bond = demand for the full bond amount."
+   },
+   {
+    "n": 48,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Duties are due within 10 working days of entry (19 CFR 142.12(b)). Counting from January 9 and skipping weekends and the January 15 holiday gives January 24, 2024. A 1520(d) claim is due within one year of importation, or January 8, 2025. A protest is due within 180 days of liquidation (19 CFR 174.12(e)), and March 15 + 180 days = September 11, 2024.",
+    "wrong": {
+     "A": "January 19 is when the importer actually paid, not the due date, and the 1520(d) date wrongly uses the protest deadline.",
+     "C": "January 22 comes from miscounting working days, and the 1520(d) year runs from importation, not entry.",
+     "D": "January 23 ignores the January 15 holiday, and the 1520(d) year does not run from the payment date."
+    },
+    "key": [
+     "10 working days",
+     "One year for 1520(d)",
+     "180-day protest"
+    ],
+    "summary": "Three clocks: 10 working days from entry, one year from import, 180 days from liquidation."
+   },
+   {
+    "n": 49,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "The importer first gets the goods through customs release, then files the summary and pays estimated duties. The quantity error is fixed by post summary correction, which is possible only before liquidation. CBP then liquidates, and a protest can only follow that decision. The order is III, II, IV, I, V.",
+    "wrong": {
+     "B": "A correction cannot come before the payment, and a protest cannot come before liquidation.",
+     "C": "Liquidation is close to the last step, not the first.",
+     "D": "There is nothing to correct before the goods are released and the summary is filed."
+    },
+    "key": [
+     "Entry life cycle",
+     "PSC before liquidation",
+     "Protest after liquidation"
+    ],
+    "summary": "Release, pay, correct, liquidate, protest."
+   },
+   {
+    "n": 50,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "CBP Form 4811, Special Address Notification, is the form an importer uses to have refunds and bills mailed to someone else, such as its broker. The broker's number also has to appear in the reference number box on the entry summary, which was done here.",
+    "wrong": {
+     "B": "Form 5106 creates or updates the importer's own identity record.",
+     "C": "Form 3347 is the owner's declaration used when a nominal consignee makes entry.",
+     "D": "Form 6059B is the card travelers fill out on arrival."
+    },
+    "key": [
+     "CBP Form 4811",
+     "Refund address"
+    ],
+    "summary": "Use Form 4811 to send refund checks in care of a broker."
+   },
+   {
+    "n": 51,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 141.5 gives 15 calendar days after landing to make entry. For goods moving in bond, the clock starts on arrival at the port of destination. Goods left unentered after that are headed for general order.",
+    "wrong": {
+     "B": "Thirty days applies to in-bond transit time, not to making entry.",
+     "C": "Sixty days is well past the entry deadline.",
+     "D": "Ninety days is well past the entry deadline."
+    },
+    "key": [
+     "Time to enter",
+     "15 calendar days",
+     "General order"
+    ],
+    "summary": "Make entry within 15 calendar days of landing."
+   },
+   {
+    "n": 52,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "Normally the duty rate is set at the time of entry for consumption. Goods moving under an immediate transportation entry follow a different rule in 19 CFR 141.69(b). They take the rate in effect when the IT entry was accepted at the original port, as long as they are entered at the designated port and did not go to general order.",
+    "wrong": {
+     "B": "This is the general rule, but the IT rule overrides it here.",
+     "C": "The goods are being entered for consumption, so they do owe duty.",
+     "D": "The export date does not set the duty rate under this rule."
+    },
+    "key": [
+     "Immediate transportation",
+     "Applicable rate date",
+     "Section 232"
+    ],
+    "summary": "IT goods keep the duty rate from the day the IT entry was accepted."
+   },
+   {
+    "n": 53,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "A PSC corrects an entry summary that CBP has accepted but not yet finalized. The summary must be accepted, fully paid, and in CBP control, and it must not be under CBP review or liquidated. Once an entry liquidates, the route changes to a protest.",
+    "wrong": {
+     "A": "A summary under CBP review cannot be corrected by PSC.",
+     "B": "A liquidated entry is too late for a PSC.",
+     "C": "The summary must be accepted, and it must not be liquidated."
+    },
+    "key": [
+     "Post-summary correction",
+     "Accepted status",
+     "Unliquidated entry"
+    ],
+    "summary": "PSC: accepted, paid, in CBP control, not under review, not liquidated."
+   },
+   {
+    "n": 54,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "An old vase from Egypt could be protected cultural property. Section 12.104g lists the countries whose archaeological and ethnological material is under U.S. import restrictions, so it is the place to check. Buying it from a bazaar vendor does not settle whether it can be imported.",
+    "wrong": {
+     "A": "19 CFR 12.41 deals with prohibited films.",
+     "B": "19 CFR 12.42 deals with goods made by forced, convict, or indentured labor.",
+     "C": "19 CFR 12.45 deals with prison-labor products."
+    },
+    "key": [
+     "Cultural property",
+     "Archaeological material",
+     "Import restrictions"
+    ],
+    "summary": "Check 19 CFR 12.104g for cultural property restrictions."
+   },
+   {
+    "n": 55,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "An importer with unpaid Customs bills gets written notice and 10 working days to pay them, a period also seen in 19 CFR 142.26(a). If the bills stay unpaid, the importer loses the benefit of release before payment. CBP then holds each shipment until the entry summary, Form 7501, is filed with estimated duties.",
+    "wrong": {
+     "A": "Form 19 is the protest form, and 5 days is too short.",
+     "B": "The 10 days are right, but Form 78 is not the entry summary.",
+     "D": "Form 3461 is the release form and carries no duty payment, and 30 days is too long."
+    },
+    "key": [
+     "Delinquent bills",
+     "10 working days",
+     "CBP Form 7501"
+    ],
+    "summary": "Unpaid bills after 10 working days: no release without a 7501 and duties."
+   },
+   {
+    "n": 56,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "Commercial shipments worth $2,500 or less can generally use informal entry, type 11. Above that amount, a formal entry with a bond is needed. The question rules out special exemptions, so the general limit applies.",
+    "wrong": {
+     "A": "$250 was the limit for certain restricted goods in the past, not the general one.",
+     "B": "$800 is the de minimis limit for section 321 shipments.",
+     "C": "$1,500 is not the current limit."
+    },
+    "key": [
+     "Informal entry",
+     "$2,500 limit",
+     "Entry type 11"
+    ],
+    "summary": "Informal entry goes up to $2,500."
+   },
+   {
+    "n": 57,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "A protest needs a CBP decision that the law allows you to challenge. 19 CFR 174.11(b)(8) lists CBP's refusal to reliquidate an entry under 19 USC 1520(d), which covers a denied post-importation preference claim. The Peru agreement claim fits that description.",
+    "wrong": {
+     "A": "The entry has not liquidated, so there is no final decision yet; a PSC is the right tool.",
+     "B": "Protests can be amended only within the 180-day filing period, and day 200 is too late.",
+     "C": "The claimant was paid, so there is no refusal to challenge."
+    },
+    "key": [
+     "Protestable decisions",
+     "19 USC 1520(d)",
+     "19 CFR 174.11"
+    ],
+    "summary": "A denied 1520(d) claim can be protested."
+   },
+   {
+    "n": 58,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 113.37(a) points to Treasury Department Circular 570 for the list of approved corporate sureties. The Circular also shows the largest amount each surety may write. CBP will not accept a corporate surety that is not on it.",
+    "wrong": {
+     "A": "The Customs Bulletin publishes rulings, decisions, and notices.",
+     "C": "The ACE document explains entry summary processing rules.",
+     "D": "The regulations point to the Circular and do not print the list of sureties."
+    },
+    "key": [
+     "Corporate surety",
+     "Circular 570"
+    ],
+    "summary": "Approved sureties and their limits are in Treasury Circular 570."
+   },
+   {
+    "n": 59,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "Custodians such as warehouse operators and bonded carriers hold merchandise on an ongoing basis. 19 CFR 113.63 therefore requires the basic custodial bond to be continuous. Other bond types can also be written for a single transaction.",
+    "wrong": {
+     "A": "19 CFR 113.62 lets an importation and entry bond cover one transaction or be continuous.",
+     "B": "An international carrier bond is not limited to continuous form.",
+     "D": "A bond for repayment of erroneous drawback can also cover a single transaction."
+    },
+    "key": [
+     "Basic custodial bond",
+     "Continuous vs. single transaction"
+    ],
+    "summary": "A custodial bond must be continuous."
+   },
+   {
+    "n": 60,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 113.26(a) lets a continuous bond application be filed up to 60 days before the requested effective date. For March 1, 2025, that window opens on December 31, 2024. Any earlier filing would be premature.",
+    "wrong": {
+     "B": "45 days is allowed, but it is not the earliest date.",
+     "C": "30 days is allowed, but it is not the earliest date.",
+     "D": "15 days is allowed, but it is not the earliest date."
+    },
+    "key": [
+     "Continuous bond application",
+     "60-day window"
+    ],
+    "summary": "File a continuous bond up to 60 days before it takes effect."
+   },
+   {
+    "n": 61,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "The scissors were already finished in China, and adding rubber grips in Germany does not make a new article, so the origin stays China. Scissors are also on the special list in 19 CFR 134.43(a). Articles on that list need durable marking such as die stamping, molding, etching, or engraving.",
+    "wrong": {
+     "A": "The marking must name the country, not a city, and a hangtag is not one of the required methods.",
+     "B": "The country is right, but a sticker is not durable enough for scissors.",
+     "D": "German grips do not substantially transform finished Chinese scissors."
+    },
+    "key": [
+     "Special marking methods",
+     "Substantial transformation",
+     "Scissors"
+    ],
+    "summary": "Finished in China, so die stamp \"Made in China.\""
+   },
+   {
+    "n": 62,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "For most textile goods, 19 CFR 102.21(c)(3)(ii) assigns origin to the single country where the garment was wholly assembled. The shirts were sewn together in Israel. Goods of Israel are handled under separate rules, but those also give weight to sewing all the cut pieces together, so the result is still Israel.",
+    "wrong": {
+     "A": "Growing the seeds has no bearing on where a sewn garment originates.",
+     "B": "Growing the cotton is an early step, and the material was transformed later.",
+     "C": "Weaving and cutting took place there, but assembly of the shirt decides origin."
+    },
+    "key": [
+     "Textile origin rules",
+     "Wholly assembled",
+     "Israel"
+    ],
+    "summary": "A sewn shirt takes the origin of the place where it was assembled."
+   },
+   {
+    "n": 63,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "\"Wholly obtained or produced\" is for goods that come entirely from one country, such as minerals mined or crops harvested there. A car built with imported parts contains foreign material, so it fails the test. It could still count as American under other origin rules, but not under this one.",
+    "wrong": {
+     "A": "Minerals extracted in the country are a standard example.",
+     "B": "Vegetables harvested in the country qualify, wherever they are sold.",
+     "C": "Goods taken from outer space by a U.S. person also count."
+    },
+    "key": [
+     "Wholly obtained or produced",
+     "Foreign content"
+    ],
+    "summary": "Imported parts mean the good is not wholly obtained."
+   },
+   {
+    "n": 64,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Cut flowers are plant products, so they need a USDA release before they can move. 19 CFR 12.11 sets out the entry and release steps for plants and plant products, including the notice of arrival. That matches what the question describes.",
+    "wrong": {
+     "A": "Part 4 is about vessels, not flowers.",
+     "C": "19 CFR 12.91 belongs to the rules on electronic products.",
+     "D": "Part 141 covers general entry matters, not the release of plant products."
+    },
+    "key": [
+     "Plants and plant products",
+     "Notice of arrival",
+     "USDA"
+    ],
+    "summary": "Cut flowers follow the plant product rule in 19 CFR 12.11."
+   },
+   {
+    "n": 65,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "TSCA is the law on chemical substances. At import, it covers chemicals in bulk, chemicals in mixtures, and articles that contain them. Importers may have to certify that the shipment complies with TSCA or is not subject to it.",
+    "wrong": {
+     "A": "This describes the Food, Drug, and Cosmetic Act.",
+     "B": "This describes the controlled substances laws.",
+     "D": "This describes the pesticide law, FIFRA."
+    },
+    "key": [
+     "TSCA",
+     "Chemical substances"
+    ],
+    "summary": "TSCA covers chemicals in bulk, in mixtures, and in articles."
+   },
+   {
+    "n": 66,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 182.111(a) sets the USMCA test for samples of negligible value. The samples must be worth no more than one U.S. dollar, individually or in total as shipped, or be marked or damaged so they cannot be sold. Of the choices, only the $1 value matches.",
+    "wrong": {
+     "A": "$5 is above the one-dollar limit.",
+     "B": "$1,000 is far above the limit.",
+     "D": "The marking has to make the sample unsuitable for sale; one still fit for sale does not qualify."
+    },
+    "key": [
+     "Commercial samples",
+     "Negligible value",
+     "USMCA"
+    ],
+    "summary": "Negligible value means $1 or less, or a sample spoiled for sale."
+   },
+   {
+    "n": 67,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "Under the Singapore agreement, crops grown in the territory of a party are treated as originating there. It does not matter that the seeds came from another country. Growing the crop is what counts.",
+    "wrong": {
+     "A": "Growing crops is agricultural production, not manufacturing in the seed country.",
+     "B": "The source of the seeds does not decide origin.",
+     "D": "The harvesting method makes no difference."
+    },
+    "key": [
+     "U.S.–Singapore FTA",
+     "Agricultural goods",
+     "Imported seeds"
+    ],
+    "summary": "Crops originate where they are grown, not where the seeds came from."
+   },
+   {
+    "n": 68,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "Most AD/CVD cases start when a U.S. industry files a petition. Commerce's rules treat the proceeding as beginning on that filing date. The investigation itself starts later, when Commerce publishes its notice of initiation.",
+    "wrong": {
+     "A": "Rescinding an initiation ends a step; it does not start the case.",
+     "C": "That starts the investigation, which is only one segment of the proceeding.",
+     "D": "A sunset review happens years later, after an order exists."
+    },
+    "key": [
+     "AD/CVD proceeding",
+     "Petition",
+     "Investigation"
+    ],
+    "summary": "A proceeding starts with the petition; the investigation comes later."
+   },
+   {
+    "n": 69,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 165.27(a) says CBP's evasion determination must rest on substantial evidence. That is a different test from the \"reasonable suspicion\" CBP needs for interim measures earlier in the case.",
+    "wrong": {
+     "A": "Probable cause is a standard used for searches and seizures.",
+     "B": "Clear and convincing evidence is a stricter test and is not used here.",
+     "C": "Preponderance of the evidence is the usual civil court test, not the one in Part 165."
+    },
+    "key": [
+     "EAPA",
+     "Substantial evidence"
+    ],
+    "summary": "EAPA evasion findings need substantial evidence."
+   },
+   {
+    "n": 70,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 165.13(a) allows CBP to combine several allegations, even against more than one importer, into a single investigation. The decision is up to CBP. If the parties have already been told of the investigation, CBP also notifies them of the consolidation.",
+    "wrong": {
+     "A": "Consolidation joins cases for one investigation; it is not done after a determination has already been issued.",
+     "B": "The rule expressly covers allegations against more than one importer.",
+     "C": "No request from another agency is needed."
+    },
+    "key": [
+     "EAPA consolidation",
+     "CBP discretion"
+    ],
+    "summary": "CBP may combine evasion allegations at its discretion."
+   },
+   {
+    "n": 71,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "Under 19 CFR 132.6, the reduced tariff-rate quota rates do not apply to goods from countries listed in General Note 3(b) of the HTSUS. Those are the column 2 countries. Belarus lost its normal trade status in 2022 and is on that list.",
+    "wrong": {
+     "A": "Mongolia has normal trade relations with the United States.",
+     "B": "South Africa has normal trade relations with the United States.",
+     "D": "Syria faces other sanctions but is not a column 2 country."
+    },
+    "key": [
+     "Column 2 countries",
+     "General Note 3(b)",
+     "Tariff-rate quota"
+    ],
+    "summary": "Column 2 countries such as Belarus cannot use the reduced quota rates."
+   },
+   {
+    "n": 72,
+    "answer": "A",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 132.1(a) defines an absolute quota as a hard limit on the number of units that can come in during a set period. Once it fills, no more can be entered until it reopens. The question describes that kind of cap.",
+    "wrong": {
+     "B": "\"Qualitative quota\" is not a category in the regulations.",
+     "C": "A tariff-rate quota does not block extra goods; they just pay a higher rate.",
+     "D": "\"Priority\" refers to order of filing, not to a type of quota."
+    },
+    "key": [
+     "Absolute quota",
+     "Tariff-rate quota"
+    ],
+    "summary": "An absolute quota limits quantity; a tariff-rate quota limits the low rate."
+   },
+   {
+    "n": 73,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "Additional U.S. Note 2 to Chapter 18 covers chocolate with over 5.5 percent butterfat and reserves minimum access for certain countries. The share of about 3.38 million kg belongs to the United Kingdom. Ireland, the largest, has about 4.29 million kg.",
+    "wrong": {
+     "A": "Australia's share is 2,000,000 kg.",
+     "B": "Ireland's share is larger, at about 4.29 million kg.",
+     "C": "The Netherlands has a small share of about 45,000 kg."
+    },
+    "key": [
+     "Additional U.S. Note 2, Chapter 18",
+     "Chocolate quota"
+    ],
+    "summary": "The 3.38 million kg chocolate share belongs to the United Kingdom."
+   },
+   {
+    "n": 74,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "The real price of the toys was $8,250. Acme paid only $6,500 in cash because the factory used the rest to settle its $1,750 debt to Acme. Under 19 CFR 152.103(a)(2), that offset counts as an indirect payment: $6,500 + $1,750 = $8,250. The $500 for international freight and insurance is left out.",
+    "wrong": {
+     "A": "This leaves out the $1,750 debt that was part of the price.",
+     "B": "This adds freight and insurance but still leaves out the debt.",
+     "D": "This includes the debt but wrongly adds the $500 freight and insurance."
+    },
+    "key": [
+     "Indirect payment",
+     "Debt offset",
+     "CIF deductions"
+    ],
+    "summary": "Debt forgiven as part of the price is part of transaction value."
+   },
+   {
+    "n": 75,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "Russia lost normal trade relations in 2022, so its goods moved to column 2 rates. Proclamation 10523 then raised the rate on certain Russian metal products to 70% ad valorem under heading 9903.90.09, from April 1, 2023. That rate replaces the lower one and is not stacked on top of it.",
+    "wrong": {
+     "A": "3% is the column 1 general rate, which Russia no longer gets.",
+     "B": "13.5% is the ordinary column 2 rate, now replaced by the higher one.",
+     "D": "83.5% adds 70% to 13.5%, but the 70% rate takes the place of the old rate."
+    },
+    "key": [
+     "Column 2",
+     "Heading 9903.90.09",
+     "Russian Federation"
+    ],
+    "summary": "Russian aluminum products pay 70%, in place of the normal column 2 rate."
+   },
+   {
+    "n": 76,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "Under 19 CFR 152.102(i), similar merchandise comes from the same country and the same producer as the goods being appraised. It must also be close in characteristics and materials and be commercially interchangeable. Choice C captures the country and producer tests.",
+    "wrong": {
+     "A": "Goods using free or low-cost foreign design work from the buyer are carved out of the definition.",
+     "B": "Coming from the same industry describes goods of the same class or kind, which is a looser group.",
+     "D": "Goods alike in all respects are identical merchandise, not similar merchandise."
+    },
+    "key": [
+     "Similar merchandise",
+     "Identical merchandise"
+    ],
+    "summary": "Similar goods: same country, same producer, interchangeable."
+   },
+   {
+    "n": 77,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 152.103(b)(1) lists the additions to price: packing, selling commissions, assists, required royalties, and resale proceeds going back to the seller. International shipping is not on the list. When the buyer pays it separately, it stays out of transaction value.",
+    "wrong": {
+     "A": "Design work done outside the United States and supplied free is an assist, so it is added.",
+     "B": "A royalty the buyer must pay as a condition of the sale is added.",
+     "C": "Machines given free to the manufacturer for production are assists, so they are added."
+    },
+    "key": [
+     "Additions to price",
+     "Assists",
+     "International freight"
+    ],
+    "summary": "Assists and required royalties are added; international freight is not."
+   },
+   {
+    "n": 78,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 152.102(g) lists related persons: family members, employer and employee, partners, officers, and anyone holding 5 percent or more of an organization's stock. A surety only guarantees the importer's bond. That is a business contract and is not on the list.",
+    "wrong": {
+     "A": "Employer and employee are on the list.",
+     "C": "Grandparents and grandchildren are family members, so they are related.",
+     "D": "Holding 5 percent is enough to meet the test."
+    },
+    "key": [
+     "Related persons",
+     "5 percent test"
+    ],
+    "summary": "A bond surety is not a related person."
+   },
+   {
+    "n": 79,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "Special tariff programs are shown by symbols in the rate column of the HTSUS. The letter K stands for the Agreement on Trade in Pharmaceutical Products. The importer puts it in front of the tariff number to claim the free rate.",
+    "wrong": {
+     "A": "A+ is the GSP symbol for least-developed countries.",
+     "B": "B is for the Automotive Products Trade Act.",
+     "C": "C is for the Agreement on Trade in Civil Aircraft."
+    },
+    "key": [
+     "Special program indicators",
+     "Pharmaceutical agreement"
+    ],
+    "summary": "K is for pharmaceuticals, B for auto products, C for civil aircraft."
+   },
+   {
+    "n": 80,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "A mold given free to the manufacturer is an assist. Under 19 CFR 152.103(d)(2), its original cost is reduced for earlier use by the importer: $180,000 × 1/3 = $60,000. The cost of getting it to the factory is then added: $60,000 + $1,600 = $61,600.",
+    "wrong": {
+     "A": "A free production mold is an assist, so its value is not zero.",
+     "C": "This ignores the two-thirds of the mold's life already used and the freight.",
+     "D": "This adds the freight but does not reduce the cost for earlier use."
+    },
+    "key": [
+     "Assist",
+     "Prior use",
+     "Transportation cost"
+    ],
+    "summary": "Used mold: remaining value plus freight to the factory, or $61,600."
+   }
+  ],
+  "2024|May 2024": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "The question asks for the false statement. The status report is a triennial filing: 19 CFR 111.30 requires it every third year after 1985, not every year. The annual user fee is also separate from the report and applies only to brokers with a national permit (19 CFR 111.96(c)).",
+    "wrong": {
+     "A": "This is true: the annual user fee goes with the national permit.",
+     "B": "This is true: the report and its fee are due every three years.",
+     "C": "This is true: 19 CFR 111.96(a) sets one fee for individuals and a higher one for organizations."
+    },
+    "key": [
+     "Triennial status report",
+     "Annual permit user fee"
+    ],
+    "summary": "The status report comes every three years; the permit user fee comes every year."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "CBP Form 5106 is the record that creates or updates an importer's identity, including its name. The change belongs to the importer, so it goes to the Center that manages the importer's account, the Automotive and Aerospace Center. The broker's own processing Center is not involved.",
+    "wrong": {
+     "A": "Form 5291 is a power of attorney, not a name change form.",
+     "B": "An importer certifying statement does not update the importer's identity record.",
+     "D": "19 CFR 111.30(c) is for a change in the broker's own name, not its client's."
+    },
+    "key": [
+     "CBP Form 5106",
+     "Importer identity",
+     "Center assignment"
+    ],
+    "summary": "Change an importer's name with Form 5106, sent to the importer's Center."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "19 CFR 141.34 has one special time limit: a power of attorney from a partnership lasts no more than two years from the date it is signed. Every other grantor, such as a corporation or an individual, may give one for an unlimited period.",
+    "wrong": {
+     "A": "This reverses the rule.",
+     "B": "The two-year limit applies only to partnerships.",
+     "D": "The partnership limit is two years, not five."
+    },
+    "key": [
+     "POA duration",
+     "Partnership limit"
+    ],
+    "summary": "Partnership POA: two years at most. All others: no limit required."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "19 CFR 163.5(b)(1) requires written notice to the Regulatory Audit office in Charlotte, North Carolina, before switching to another storage method. The notice must be given at least 30 calendar days before the change. It is advance notice, not a report after the fact.",
+    "wrong": {
+     "B": "Notice must come before the change, and it goes to a different office.",
+     "C": "The Broker Management Branch is the wrong office, and 60 days is not the required period.",
+     "D": "The notice must be given before the switch, not within 15 days after it."
+    },
+    "key": [
+     "Alternative storage",
+     "Advance notice",
+     "Regulatory Audit"
+    ],
+    "summary": "Tell Regulatory Audit in Charlotte at least 30 days before going digital."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "Five years is the general rule for entry records, but 19 CFR 163.4(b) has several exceptions. One covers a consignee that is not the owner or purchaser and appoints a broker: its records for an informal entry are kept for only two years from the entry date. Choice D states that exception correctly.",
+    "wrong": {
+     "A": "Records for low-value articles admitted free under 19 USC 1321(a)(2) are kept for two years, not five.",
+     "B": "Packing lists are kept for 60 calendar days, not 90.",
+     "C": "The drawback period is three years, not five."
+    },
+    "key": [
+     "Record retention",
+     "Informal entry exception"
+    ],
+    "summary": "Informal entry records of a non-owner consignee: two years."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Broker Compliance",
+    "why": "19 CFR 111.17(a) sets the first step after a license denial. The applicant sends more information or arguments in writing to the appropriate Executive Director, Office of Trade, who must receive them within 60 calendar days of the denial. The later steps go to the Executive Assistant Commissioner and then to the Court of International Trade.",
+    "wrong": {
+     "A": "The Executive Assistant Commissioner is the second level of review, and the limit is 60 days, not 90.",
+     "C": "Court comes only after both levels of review inside CBP.",
+     "D": "The limit is 60 days, and the filing goes to the Executive Director."
+    },
+    "key": [
+     "License denial",
+     "Appeal levels",
+     "60 calendar days"
+    ],
+    "summary": "First appeal: Executive Director, Office of Trade, within 60 days."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "Responsible supervision under 19 CFR 111.28 includes keeping CBP able to reach someone who knows the brokerage's business. Smith left the contact spot empty after Johnson was let go, and CBP could not reach the firm for more than six months. That points to a real failure of control.",
+    "wrong": {
+     "B": "A licensed broker visits twice a week under an approved supervision plan, which shows active oversight.",
+     "C": "National was deceived; the violation concerns knowingly employing a felon.",
+     "D": "The broker paid within a short time and handled the funds as the client authorized."
+    },
+    "key": [
+     "Responsible supervision and control",
+     "Point of contact"
+    ],
+    "summary": "Leaving CBP with no working contact for months signals poor supervision."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "Under 19 CFR 111.30, missing the triennial report leads first to suspension. The broker can fix it by filing the report and paying the fee within 60 calendar days of the date of the suspension notice. If not, the license is revoked by operation of law.",
+    "wrong": {
+     "A": "No separate penalty is needed for reinstatement, and six months is too long.",
+     "B": "Filing the report without the fee is not enough, and the period is 60 days, not 10.",
+     "C": "The solution is to file and pay, not to appeal."
+    },
+    "key": [
+     "Status report",
+     "Suspension cure",
+     "60 calendar days"
+    ],
+    "summary": "File and pay within 60 days of the suspension notice to be reinstated."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "An organization can work only through a licensed individual. For its national permit under 19 CFR 111.19, the applicant must name an individually licensed broker it employs, who will exercise responsible supervision and control over the permit's activities. Choice A describes that person.",
+    "wrong": {
+     "B": "A passing exam grade lets someone apply early, but the permit cannot be issued if the license is denied.",
+     "C": "District permits no longer exist, and only a national permit is available.",
+     "D": "An employee without a license cannot take on clients and do customs business independently."
+    },
+    "key": [
+     "National permit qualifier",
+     "Organizational broker"
+    ],
+    "summary": "An organization's national permit needs a licensed employee who supervises the work."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Broker Compliance",
+    "why": "19 CFR 111.21 requires a broker to report a known breach of its customs records electronically to CBP's Security Operations Center. The notice is due within 72 hours of discovery. It must include any importer numbers known to be compromised.",
+    "wrong": {
+     "B": "Electronic notice is enough; a mailed copy is not also required.",
+     "C": "The notice goes to the CBP SOC, not to the broker's processing Center.",
+     "D": "Ten days is too long, and the Executive Assistant Commissioner is the wrong recipient."
+    },
+    "key": [
+     "Data breach",
+     "72 hours",
+     "CBP SOC"
+    ],
+    "summary": "Report a records breach electronically to CBP SOC within 72 hours."
+   },
+   {
+    "n": 12,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "The question asks for the false statement. The conflict of interest rule in 19 CFR 111.31 does restrict a broker that imports the same kind of goods as its client. However, it allows the work when the client has full knowledge of the facts, so \"without exception\" makes the statement false.",
+    "wrong": {
+     "A": "This is true: 19 CFR 111.29 gives five working days when the money arrives after the due date.",
+     "B": "This is true: client records are confidential.",
+     "D": "This is true: 19 CFR 111.28 requires responsible supervision and control."
+    },
+    "key": [
+     "Conflict of interest",
+     "Client knowledge exception"
+    ],
+    "summary": "A broker may serve a competing importer if the client knows all the facts."
+   },
+   {
+    "n": 13,
+    "answer": "D",
+    "area": "Broker Compliance",
+    "why": "The question asks what is not required. ABI is an electronic tool for sending data to CBP; it is useful, but it is not a legal condition for acting as a broker. The license, the permit, a licensed officer, and the client's power of attorney are legal conditions.",
+    "wrong": {
+     "A": "A corporation needs at least one officer who holds an individual license, and 19 CFR 111.45(a) revokes its license if it goes 120 days without one.",
+     "B": "Acting for others requires both a license and a national permit.",
+     "C": "19 CFR 141.46 requires a valid power of attorney before the broker acts for the client."
+    },
+    "key": [
+     "Corporate broker requirements",
+     "ABI"
+    ],
+    "summary": "License, permit, licensed officer, and POA are required; ABI is a tool."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "19 CFR 174.3(a) requires a protest-specific or unlimited power of attorney when an agent files for someone else. It then excuses attorneys at law and customs brokers, including a broker's authorized employees. Any other agent needs one.",
+    "wrong": {
+     "A": "An importer acting for itself is not using an agent.",
+     "B": "Attorneys at law are excused from this requirement.",
+     "D": "Agents who are neither attorneys nor brokers do need one."
+    },
+    "key": [
+     "Protest filing",
+     "Power of attorney exceptions"
+    ],
+    "summary": "Only agents who are not attorneys or brokers need a protest POA."
+   },
+   {
+    "n": 15,
+    "answer": "C",
+    "area": "Broker Compliance",
+    "why": "Both people broke the law, under different statutes. Rose counseled a client to violate the law, and 19 CFR 111.91(a) caps a broker's penalty at $30,000. Shady failed to declare the diamonds, and that penalty under 19 USC 1497 can equal the value of the goods, 18 × $2,500 = $45,000. Duty-free goods must still be declared.",
+    "wrong": {
+     "A": "The two violations are separate, so the broker can be penalized too.",
+     "B": "The broker's penalty cannot go over $30,000.",
+     "D": "Section 1641 penalizes the broker, not the client jointly, and the $30,000 cap does not protect the client."
+    },
+    "key": [
+     "Failure to declare",
+     "Broker penalty cap",
+     "19 USC 1497"
+    ],
+    "summary": "Broker: up to $30,000. Client: up to the $45,000 value of the goods."
+   },
+   {
+    "n": 16,
+    "answer": "B",
+    "area": "Practical Exercise",
+    "why": "19 CFR 141.86(a)(10) lists country of origin among the details every commercial invoice must show. The manifest and the air waybill track the movement of cargo and do not carry this requirement in the same way. A press made in Italy also stays Italian even though it was shipped from Beijing.",
+    "wrong": {
+     "A": "The manifest describes the cargo and its route; origin is an invoice requirement.",
+     "C": "19 CFR 141.11 deals with the right to make entry, not with origin on the waybill.",
+     "D": "The port of departure does not decide origin; the place of manufacture does."
+    },
+    "key": [
+     "Invoice requirements",
+     "Country of origin"
+    ],
+    "summary": "Country of origin must appear on the commercial invoice."
+   },
+   {
+    "n": 17,
+    "answer": "B",
+    "area": "Practical Exercise",
+    "why": "Goods moving in bond are the responsibility of the carrier whose bond covers the move. 19 CFR 18.8(a) makes the party whose bond is obligated on the transportation entry liable for any breach. Exact Trucking was named as the bonded carrier on the Form 7512, so it answers for the wrong delivery.",
+    "wrong": {
+     "A": "Shark Airlines finished its part when the cargo was handed over in Boston.",
+     "C": "The broker prepared the form, but its bond did not cover the transport.",
+     "D": "The importer received the goods but was not the bonded carrier."
+    },
+    "key": [
+     "In-bond movement",
+     "Bonded carrier liability"
+    ],
+    "summary": "The bonded carrier on the in-bond entry pays for misdelivery."
+   },
+   {
+    "n": 18,
+    "answer": "D",
+    "area": "Practical Exercise",
+    "why": "19 CFR 111.29(b) requires brokers to tell clients in writing that paying the broker does not free the importer from its duty debt. The notice goes on or with the power of attorney, and active clients must also get it at least once in every 12-month period. Statements III and IV match those two rules.",
+    "wrong": {
+     "A": "The regulations do require the notice.",
+     "B": "It does not have to be printed on every invoice.",
+     "C": "The yearly notice is right, but the every-invoice rule is not."
+    },
+    "key": [
+     "Notice to client",
+     "Method of payment",
+     "12-month notice"
+    ],
+    "summary": "The payment notice goes with the POA and at least once every 12 months."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Practical Exercise",
+    "why": "19 CFR 152.103(a)(4) says to disregard any rebate or price decrease made after the goods are imported. The press was imported on January 17, and the rebate was paid on January 29, after BQ Printers paid the invoice. The rebate therefore does not change transaction value in either direction.",
+    "wrong": {
+     "B": "A rebate lowers what the buyer pays, so it would never be added.",
+     "C": "If the rebate is disregarded, it cannot be deducted.",
+     "D": "It was discussed earlier, but the money was paid only after importation."
+    },
+    "key": [
+     "Post-importation rebate",
+     "Transaction value"
+    ],
+    "summary": "A rebate paid after importation is ignored."
+   },
+   {
+    "n": 20,
+    "answer": "C",
+    "area": "Practical Exercise",
+    "why": "The broker charged as if the press came from China. An Italian press owes no Section 301 duty, so the $4,500 was not due. The Harbor Maintenance Fee of $75 was also wrong because the press arrived by air. The overcharge is $4,500 + $75 = $4,575; the MPF of $207.84 (0.3464% × $60,000) was correct.",
+    "wrong": {
+     "A": "This removes only the harbor fee and leaves in the Section 301 duty.",
+     "B": "This is the MPF, which was properly charged.",
+     "D": "This also refunds the MPF, which is still owed on Italian goods."
+    },
+    "key": [
+     "Section 301 duty",
+     "Harbor Maintenance Fee",
+     "MPF"
+    ],
+    "summary": "No Section 301 duty for Italy and no HMF by air: $4,575 overcharged."
+   },
+   {
+    "n": 21,
+    "answer": "B",
+    "area": "Modernized Drawback",
+    "why": "Under 19 CFR 190.2, \"manufacture\" includes work that makes merchandise fit for a particular use, even if no new article results. Heat treating and coating made the pistons fit for motorcycle engines, so they were manufactured. Unused merchandise drawback is not available for goods manufactured in the United States.",
+    "wrong": {
+     "A": "Work that makes goods fit for a particular use counts as manufacture.",
+     "C": "This was more than a small adjustment, because the pistons were not fit for use before it.",
+     "D": "The pistons were exported as pistons, not built into engines, and manufacture would weigh against this claim anyway."
+    },
+    "key": [
+     "Fit for a particular use",
+     "Manufacture",
+     "Unused merchandise drawback"
+    ],
+    "summary": "Making goods fit for use is manufacture, so unused merchandise drawback fails."
+   },
+   {
+    "n": 22,
+    "answer": "B",
+    "area": "Modernized Drawback",
+    "why": "19 CFR 190.5 treats the Guantanamo Bay Naval Station as foreign territory for drawback. Goods sent there can therefore count as exported. The other three are U.S. territories with less favorable treatment.",
+    "wrong": {
+     "A": "American Samoa is an insular possession, where drawback is generally not allowed.",
+     "C": "Puerto Rico is inside the customs territory, so shipping there is not an export.",
+     "D": "The U.S. Virgin Islands are an insular possession, where drawback is generally not allowed."
+    },
+    "key": [
+     "Foreign territory for drawback",
+     "Guantanamo Bay"
+    ],
+    "summary": "For drawback, Guantanamo Bay counts as foreign territory."
+   },
+   {
+    "n": 23,
+    "answer": "B",
+    "area": "Modernized Drawback",
+    "why": "Drawback penalties depend on how serious the conduct was. For fraud, the top penalty is three times the actual or potential loss of revenue. Negligence carries lower percentages.",
+    "wrong": {
+     "A": "One times the loss is too low for fraud.",
+     "C": "Five times the loss is above the legal maximum.",
+     "D": "Twenty percent is a negligence-level figure."
+    },
+    "key": [
+     "Drawback fraud",
+     "Loss of revenue"
+    ],
+    "summary": "Drawback fraud can cost up to three times the lost revenue."
+   },
+   {
+    "n": 25,
+    "answer": "A",
+    "area": "Modernized Drawback",
+    "why": "19 CFR 190.3(a) lists ordinary customs duties in one paragraph and marking duties in a separate one. Marking duties may still qualify for drawback, but they are not part of \"ordinary customs duties.\" The question asks for the item outside that group.",
+    "wrong": {
+     "B": "Prior disclosure payments are listed within ordinary customs duties.",
+     "C": "Duties on entries whose liquidation is final are listed within ordinary customs duties.",
+     "D": "Duties restored under 19 USC 1592(d) are listed within ordinary customs duties."
+    },
+    "key": [
+     "Ordinary customs duties",
+     "Marking duties"
+    ],
+    "summary": "Marking duties are listed separately from ordinary customs duties."
+   },
+   {
+    "n": 26,
+    "answer": "D",
+    "area": "Classification",
+    "why": "All the plies are thin sheets under 6 mm, so this is veneer plywood of 4412.3x. The outer plies are birch, a listed nonconiferous wood, which leads to 4412.33. The birch line at the top covers panels that are bare or have a clear coating. Here the opaque resin hides the grain, so the panel falls to the \"other\" line, 4412.33.5700.",
+    "wrong": {
+     "A": "4412.31 requires at least one outer ply of tropical wood.",
+     "B": "This is also a tropical wood subheading.",
+     "C": "This birch line does not cover an opaque coating that hides the wood grain."
+    },
+    "key": [
+     "Outer ply species",
+     "Surface covering",
+     "Opaque vs. clear"
+    ],
+    "summary": "Birch outer plies with an opaque coating go in the \"other\" line of 4412.33."
+   },
+   {
+    "n": 27,
+    "answer": "A",
+    "area": "Classification",
+    "why": "In Chapter 64, sports footwear includes shoes made for a sport that have cleats or a provision for attaching them. These football shoes meet that definition. With leather uppers and plastic soles, they fall in 6403.19, the sports footwear subheading.",
+    "wrong": {
+     "B": "6403.91 covers other ankle-covering leather shoes, but the sports line comes first.",
+     "C": "6403.99 covers other leather shoes that do not cover the ankle.",
+     "D": "6404 requires uppers of textile material."
+    },
+    "key": [
+     "Sports footwear",
+     "Provision for cleats",
+     "Leather uppers"
+    ],
+    "summary": "Leather football shoes with a place for cleats are sports footwear: 6403.19."
+   },
+   {
+    "n": 28,
+    "answer": "A",
+    "area": "Classification",
+    "why": "The notes to Chapter 64 send textile footwear with no outer sole attached to the upper back to the textile section. This bootie is knit cotton without a sewn-on outer sole, so it is treated as a baby garment. Knit cotton babies' garments and accessories go in 6111.20.",
+    "wrong": {
+     "B": "6111.30 is for synthetic fibers, and the bootie is cotton.",
+     "C": "6405.20 is for footwear with textile uppers that has an applied outer sole.",
+     "D": "This is also a footwear line, so the same chapter note rules it out."
+    },
+    "key": [
+     "Outer sole test",
+     "Babies' garments",
+     "Chapter 64 notes"
+    ],
+    "summary": "With no attached outer sole, a cotton bootie is a baby garment."
+   },
+   {
+    "n": 29,
+    "answer": "D",
+    "area": "Classification",
+    "why": "The pieces lock together into one sofa, so they are classified as a single seat. The frame is plywood, which is wood, and it is upholstered in fabric. That leads to 9401.61, upholstered seats with wooden frames.",
+    "wrong": {
+     "A": "9401.71 is for upholstered seats with metal frames.",
+     "B": "9401.31 is for swivel seats with adjustable height.",
+     "C": "9401.79 is for seats with metal frames that are not upholstered."
+    },
+    "key": [
+     "Upholstered seats",
+     "Wooden frame",
+     "Modular furniture"
+    ],
+    "summary": "Wood frame plus upholstery means 9401.61."
+   },
+   {
+    "n": 30,
+    "answer": "C",
+    "area": "Classification",
+    "why": "Heading 6811 covers articles of cellulose fiber-cement and similar materials. The tiles contain no asbestos, which leads to the 6811.8x group. Within that group, 6811.82 names sheets, panels, tiles, and similar articles.",
+    "wrong": {
+     "A": "6808 covers boards of vegetable fiber or wood waste bonded with cement or plaster.",
+     "B": "6810 covers ordinary cement or concrete tiles, not cellulose fiber-cement.",
+     "D": "6811.89 is for other fiber-cement articles, and tiles are named earlier."
+    },
+    "key": [
+     "Fiber-cement",
+     "Asbestos-free",
+     "Tiles"
+    ],
+    "summary": "Asbestos-free fiber-cement tiles go in 6811.82."
+   },
+   {
+    "n": 31,
+    "answer": "B",
+    "area": "Classification",
+    "why": "The button and the chime work together as one wireless doorbell. Heading 8531 covers electric sound signaling apparatus, and 8531.80.15 names doorbells, chimes, buzzers, and similar items. The two parts are imported together, so they are classified as one item.",
+    "wrong": {
+     "A": "8512 is for signaling equipment used on cycles and motor vehicles.",
+     "C": "This is a leftover line for other signaling apparatus, but doorbells have their own.",
+     "D": "8538 is for parts, and this is a complete doorbell."
+    },
+    "key": [
+     "Sound signaling apparatus",
+     "Doorbells",
+     "Functional unit"
+    ],
+    "summary": "A wireless doorbell set goes in the doorbell line of 8531.80."
+   },
+   {
+    "n": 32,
+    "answer": "C",
+    "area": "Classification",
+    "why": "This is a machine for restaurants that prepares food by shaving and mixing it. Heading 8438 covers machinery for the industrial preparation of food. The machine shaves and aerates food into a frozen texture, and nothing in the description says it has refrigerating equipment.",
+    "wrong": {
+     "A": "8208 covers knives and blades for machines, not the whole machine.",
+     "B": "8418 requires refrigerating or freezing equipment, and the description does not mention any.",
+     "D": "8509 is for household appliances, but this one is built for commercial kitchens."
+    },
+    "key": [
+     "Commercial food machinery",
+     "Domestic vs. commercial use"
+    ],
+    "summary": "Commercial food processing machines go in 8438, not with household appliances."
+   },
+   {
+    "n": 33,
+    "answer": "C",
+    "area": "Classification",
+    "why": "7308.30 names doors for structures of iron or steel. These doors give access to the foundation and tower, so they are parts of a structure, not of the generator machinery. Carbon steel is not stainless, so the \"other\" line applies.",
+    "wrong": {
+     "A": "This line is for stainless steel doors.",
+     "B": "8412 covers engines and motors and their parts, and an access door does nothing to run the turbine.",
+     "D": "7325 is for cast articles of iron or steel not described elsewhere."
+    },
+    "key": [
+     "Doors of steel",
+     "Structure vs. machine part"
+    ],
+    "summary": "Steel access doors are classified as doors, even on a wind turbine."
+   },
+   {
+    "n": 34,
+    "answer": "C",
+    "area": "Classification",
+    "why": "Heading 4201 covers saddlery and harness for any animal, in any material. Inside it, one line is only for dog equipment such as leashes, collars, and harnesses. A cat harness is not dog equipment, so it goes in the \"other\" line, 4201.00.6000.",
+    "wrong": {
+     "A": "4112 covers prepared leather, not finished articles.",
+     "B": "This line is limited to dog equipment.",
+     "D": "4205 is for other leather articles not covered by a more specific heading."
+    },
+    "key": [
+     "Heading 4201",
+     "Animal harness",
+     "Dog line vs. other"
+    ],
+    "summary": "Dog harnesses have their own line; cat harnesses go in \"other.\""
+   },
+   {
+    "n": 35,
+    "answer": "A",
+    "area": "Classification",
+    "why": "The active ingredient is a toxin, and the product is an injection prescribed to treat migraines. Heading 3002 covers toxins, cultures of microorganisms, and similar products. The albumin and salt are only small amounts of stabilizer, so they do not control the classification.",
+    "wrong": {
+     "B": "3304 is for cosmetics, but this product is prescribed as a medical treatment.",
+     "C": "3502 is for albumins, which make up only 0.025% of the product.",
+     "D": "3924 is for plastic household articles."
+    },
+    "key": [
+     "Toxins",
+     "Heading 3002",
+     "Medical use"
+    ],
+    "summary": "Botulinum toxin for migraines is classified as a toxin in heading 3002."
+   },
+   {
+    "n": 36,
+    "answer": "B",
+    "area": "Classification",
+    "why": "Heading 2501 covers salt, including table salt, whether it comes from mines or the sea. Adding a little iodine does not change what it is. It has just one tariff line, so there is nothing more to choose.",
+    "wrong": {
+     "A": "2103 is for sauces and mixed seasonings, and plain iodized salt is neither.",
+     "C": "2801 is for iodine itself, not salt with a trace of it.",
+     "D": "2829 is for chlorates and similar chemicals; table salt is sodium chloride."
+    },
+    "key": [
+     "Heading 2501",
+     "Table salt"
+    ],
+    "summary": "Iodized sea salt is still salt: heading 2501."
+   },
+   {
+    "n": 37,
+    "answer": "D",
+    "area": "Classification",
+    "why": "The code depends on two facts not given in the question. Subheading 8507.60 is only for lithium-ion batteries, so the chemistry must be known. The .0010 suffix is for batteries that power electric vehicles of certain 8703 subheadings, so the vehicle's classification matters too.",
+    "wrong": {
+     "A": "The chemistry confirms only the first six digits, not the vehicle-use suffix.",
+     "B": "The vehicle subheading alone does not show that the battery is lithium-ion.",
+     "C": "The battery's shape makes no difference to this code."
+    },
+    "key": [
+     "Lithium-ion batteries",
+     "Vehicle subheading",
+     "Statistical suffix"
+    ],
+    "summary": "You need both the chemistry and the vehicle's HTS subheading."
+   },
+   {
+    "n": 38,
+    "answer": "B",
+    "area": "Classification",
+    "why": "When a tariff provision depends on use, the Additional U.S. Rules of Interpretation look at principal use in the United States. That use is measured at the date of importation, or just before it. What happens to the goods later does not change the classification.",
+    "wrong": {
+     "A": "The date of export from the other country is not the reference point.",
+     "C": "The rule looks to importation and the time just before it, not after entry.",
+     "D": "The three-year period relates to proving actual use, which is a different rule."
+    },
+    "key": [
+     "Principal use",
+     "Date of importation"
+    ],
+    "summary": "Principal use is judged at, or just before, importation."
+   },
+   {
+    "n": 39,
+    "answer": "B",
+    "area": "Classification",
+    "why": "The tariff's organic reporting numbers rely on certain recognized standards. Those are the USDA National Organic Program and the foreign programs accepted alongside it, such as those of Canada and the European Union. The Mexican regulation is not among them, so it cannot support the organic number.",
+    "wrong": {
+     "A": "The USDA program is the main U.S. organic standard.",
+     "C": "The Canadian organic program is one of the recognized standards.",
+     "D": "The European Union organic program is one of the recognized standards."
+    },
+    "key": [
+     "Certified organic",
+     "Statistical reporting",
+     "Recognized standards"
+    ],
+    "summary": "Organic numbers accept U.S., Canadian, and EU standards, but not Mexico's."
+   },
+   {
+    "n": 40,
+    "answer": "D",
+    "area": "Classification",
+    "why": "HTS numbers get more specific from left to right. The first two digits are the chapter, the first four are the heading, and the digits through eight are the subheading. The last two are the statistical suffix. That gives A4, B1, C2, D3.",
+    "wrong": {
+     "A": "Two digits make a chapter, not a heading.",
+     "B": "The first two digits are not a statistical suffix.",
+     "C": "Four digits make a heading, and eight digits make a subheading, so B and C are reversed."
+    },
+    "key": [
+     "HTS structure",
+     "Chapter, heading, subheading",
+     "Statistical suffix"
+    ],
+    "summary": "2 digits: chapter; 4: heading; 6 to 8: subheading; last 2: suffix."
+   },
+   {
+    "n": 41,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "CBP sizes a continuous bond by looking at past duty amounts. 19 CFR 113.11(b)(1)(ii) asks for the ordinary duties plus estimated other taxes on everything the applicant imported in the calendar year before the application. Sean Reno did import that year, so it must report those figures.",
+    "wrong": {
+     "A": "CBP asks for the amounts, not for copies of the old bonds.",
+     "B": "A continuous bond covers many future entries, so exact descriptions and classifications are not required.",
+     "D": "An estimate for the current year is used only if there were no imports the year before."
+    },
+    "key": [
+     "Continuous bond application",
+     "Prior-year duties"
+    ],
+    "summary": "Report the duties and taxes from the prior calendar year."
+   },
+   {
+    "n": 42,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "The bond is a contract among the importer (principal), the surety, and CBP (beneficiary). The broker is not a party to it. Changing brokers does not affect the importer's bond, which stays in force until it is terminated.",
+    "wrong": {
+     "A": "The importer can keep Kitchen Sink as its surety whatever broker it uses.",
+     "B": "A continuous bond already covers the June shipment.",
+     "C": "A broker cannot swap the surety on the importer's bond."
+    },
+    "key": [
+     "Parties to a bond",
+     "Changing brokers"
+    ],
+    "summary": "A new broker does not mean a new bond."
+   },
+   {
+    "n": 43,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "The form shows a bond signed on December 27, 2023, but with an effective date of February 1, 2024. A continuous bond covers transactions from its effective date onward (19 CFR 113.26(c)). The shipment in choice B arrives ten days after January 31, about February 10, so it is the only one covered.",
+    "wrong": {
+     "A": "The December 2023 shipment came before the bond took effect.",
+     "C": "This entry was filed on January 31, one day too early; liquidation later does not help.",
+     "D": "The shipment arrived and cleared on January 20, before the effective date."
+    },
+    "key": [
+     "Bond effective date",
+     "Execution date"
+    ],
+    "summary": "Go by the bond's effective date, not the date it was signed."
+   },
+   {
+    "n": 44,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 18.1(i) gives in-bond merchandise 30 days to reach its destination port or port of exportation. If more time is needed, a written request goes to the port director at that end of the trip. That is where the goods are due and where CBP is expecting them.",
+    "wrong": {
+     "A": "The origin port has already released the shipment and does not handle the extension.",
+     "B": "The carrier may ask for an extension, but it cannot grant one.",
+     "D": "The importer has no authority to extend a CBP deadline."
+    },
+    "key": [
+     "In-bond transit time",
+     "30 days",
+     "Extension request"
+    ],
+    "summary": "Ask the destination or export port director for more in-bond time."
+   },
+   {
+    "n": 45,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Under 19 CFR 146.82(b)(2), once an operator asks for a hearing on a proposed suspension, it must be held within 30 days of the request. It takes place before a hearing officer.",
+    "wrong": {
+     "A": "Seven days is shorter than the rule sets.",
+     "C": "Sixty days is too late.",
+     "D": "Ninety days is too late."
+    },
+    "key": [
+     "FTZ suspension",
+     "Hearing deadline"
+    ],
+    "summary": "The FTZ suspension hearing takes place within 30 days of the request."
+   },
+   {
+    "n": 46,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 158.23 gives the importer 30 days to apply for relief from duty on goods lost to fire or another casualty in customs custody. The clock starts when the importer discovers the loss. The supporting evidence has a longer deadline of 90 days.",
+    "wrong": {
+     "B": "The clock runs from discovery of the loss, not from the warehouse entry date.",
+     "C": "The importer's discovery counts, not the proprietor's, and 90 days is the period for evidence.",
+     "D": "Ninety days is the evidence deadline, not the application deadline."
+    },
+    "key": [
+     "Casualty in warehouse",
+     "Abatement or refund",
+     "30 days from discovery"
+    ],
+    "summary": "Apply within 30 days of discovering the loss."
+   },
+   {
+    "n": 47,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 144.5 lets merchandise stay in a bonded warehouse for up to five years. The time runs from the date of importation, not from the date it entered the warehouse. More time is possible only with an extension.",
+    "wrong": {
+     "A": "One year is too short.",
+     "B": "Both the length and the starting point are wrong.",
+     "C": "The length is right, but the time runs from importation."
+    },
+    "key": [
+     "Warehousing period",
+     "Date of importation"
+    ],
+    "summary": "Bonded warehouse limit: five years from importation."
+   },
+   {
+    "n": 48,
+    "answer": "D",
+    "area": "Entry / Entry Summary",
+    "why": "The ways to get release from detention are in 19 CFR 133.22(c): remove the mark, show that the trademark owner or its designee is the importer, get written consent, or claim the personal exemption. A \"physically and materially different\" label is not on that list. That label solves a different problem: genuine gray market goods.",
+    "wrong": {
+     "A": "Removing the mark permanently is an accepted way to obtain release.",
+     "B": "The personal use exemption is accepted once CBP allows it.",
+     "C": "Goods imported by the trademark owner or its designee can be released."
+    },
+    "key": [
+     "Copying or simulating marks",
+     "Gray market label"
+    ],
+    "summary": "The disclaimer label is for gray market goods, not copied marks."
+   },
+   {
+    "n": 49,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "Under 19 CFR 134.1(b), work done in another country changes the origin only if it substantially transforms the goods. In Japan, the raw materials lost their separate identity and became a new product: a finished sauce. The sauce is therefore a product of Japan.",
+    "wrong": {
+     "A": "Chinese garlic, chili, and ginger are no longer separate products once blended.",
+     "B": "One Thai ingredient does not decide the origin of the sauce.",
+     "D": "The U.S. ingredients were also transformed in Japan."
+    },
+    "key": [
+     "Substantial transformation",
+     "Food mixtures"
+    ],
+    "summary": "Ingredients turned into a new product take the origin of the place of mixing."
+   },
+   {
+    "n": 51,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 141.1(a) ties liability for duty to importation. For goods arriving by vessel, that is when the ship comes into a U.S. customs port intending to unload there. The paperwork comes later and does not create the liability.",
+    "wrong": {
+     "B": "Leaving a foreign port is too early, because the goods have not been imported yet.",
+     "C": "Release comes after the liability already exists.",
+     "D": "The entry summary is when duty is reported and paid, not when it first accrues."
+    },
+    "key": [
+     "Accrual of duties",
+     "Date of importation"
+    ],
+    "summary": "Duty accrues when the ship arrives in port intending to unload."
+   },
+   {
+    "n": 52,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "The cargo lands in Milwaukee, moves to Chicago without entering U.S. commerce, and leaves for Saudi Arabia. That is an in-bond movement for transportation and exportation. CBP Form 7512 is the in-bond application.",
+    "wrong": {
+     "A": "Form 7509 is the air cargo manifest.",
+     "B": "Form 214 is used to admit goods to a foreign trade zone.",
+     "D": "Form 214B is part of the foreign trade zone paperwork."
+    },
+    "key": [
+     "In-bond application",
+     "CBP Form 7512",
+     "T&E"
+    ],
+    "summary": "In-bond movements use CBP Form 7512."
+   },
+   {
+    "n": 53,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "A PSC can fix most of the data on an entry summary, such as origin, description, and tariff number. The port of entry is one of the few basic items that identify where the entry was made. It stays fixed and cannot be changed by a PSC.",
+    "wrong": {
+     "A": "Country of origin can be corrected, and it often is.",
+     "B": "The merchandise description can be corrected.",
+     "D": "The tariff number can be corrected."
+    },
+    "key": [
+     "Post-summary correction",
+     "Fixed data elements"
+    ],
+    "summary": "A PSC can change what was imported, not the port of entry."
+   },
+   {
+    "n": 54,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "The Harbor Maintenance Fee is 0.125 percent of the value of commercial cargo loaded or unloaded at covered ports. For example, a $100,000 shipment pays $125. It applies to cargo moved by vessel, not by air.",
+    "wrong": {
+     "B": "0.3464 percent is the merchandise processing fee rate.",
+     "C": "0.215 percent is not the HMF rate.",
+     "D": "1.25 percent is ten times too high."
+    },
+    "key": [
+     "Harbor Maintenance Fee",
+     "MPF"
+    ],
+    "summary": "HMF: 0.125%. MPF: 0.3464%."
+   },
+   {
+    "n": 55,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Reconciliation lets an importer settle open issues, such as value, after the entry. CBP needs security for that whole time, so the importer must have a continuous bond along with a reconciliation rider. Both must be on file for each importer number when the entries are flagged.",
+    "wrong": {
+     "A": "Single transaction bonds do not meet the requirement.",
+     "C": "The entries must be covered by a continuous bond, not a single transaction bond.",
+     "D": "The surety and bond must match across the flagged entries; it cannot be just any continuous bond."
+    },
+    "key": [
+     "Reconciliation",
+     "Continuous bond",
+     "Bond rider"
+    ],
+    "summary": "Reconciliation needs a continuous bond with a reconciliation rider."
+   },
+   {
+    "n": 56,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "Honeybee imports are tightly limited to keep out bee diseases. 19 CFR 12.32 lets the U.S. Department of Agriculture import them for experimental or scientific purposes. Anyone else is limited to countries considered free of dangerous bee diseases.",
+    "wrong": {
+     "A": "A university's scientific need does not give it the same open permission.",
+     "C": "The rule gives no such authority to a beekeeping association.",
+     "D": "The restriction is based on disease, not on quotas."
+    },
+    "key": [
+     "Honeybees",
+     "USDA"
+    ],
+    "summary": "Only USDA can import honeybees from any country for research."
+   },
+   {
+    "n": 57,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "Entering goods on behalf of someone else is customs business. A freight forwarder with no interest in the goods has no right of its own to present the carnet. It may do so only if it holds a customs broker license.",
+    "wrong": {
+     "A": "Being a nominal consignee does not provide the authority the forwarder lacks.",
+     "B": "The ultimate consignee has an interest in the goods, unlike the forwarder described here.",
+     "D": "Carrier status lets a company move the goods, not make entry for others."
+    },
+    "key": [
+     "Carnet",
+     "Right to make entry",
+     "Customs business"
+    ],
+    "summary": "A forwarder with no interest in the goods needs a broker license to present a carnet."
+   },
+   {
+    "n": 58,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "The date is the trap. 19 CFR 174.11(b)(7) allows a protest when CBP refuses to reliquidate under 19 USC 1520(c), but only for entries made before December 18, 2004. Choice C says 2006, so it does not match the rule. The other choices are all listed as protestable.",
+    "wrong": {
+     "A": "Classification, rate, and amount of duty are listed in 19 CFR 174.11(b)(2).",
+     "B": "Appraised value is listed in 19 CFR 174.11(b)(1).",
+     "D": "Liquidation, reliquidation, or a change to an entry is listed in 19 CFR 174.11(b)(5)."
+    },
+    "key": [
+     "Matters subject to protest",
+     "19 USC 1520(c)"
+    ],
+    "summary": "The 1520(c) protest ends with entries made before December 18, 2004, not 2006."
+   },
+   {
+    "n": 59,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "The USMCA certification is about who made the goods, what they are, and how they qualify. It does not need the MID, which is an entry summary code. A blanket certification does need a date range and tariff classification, and a broker acting for an importer has to identify itself and that importer.",
+    "wrong": {
+     "A": "A blanket certificate must show the period it covers.",
+     "C": "The tariff classification of the goods is a basic part of the certification.",
+     "D": "The broker must be linked to the importer that has no portal account."
+    },
+    "key": [
+     "USMCA certification",
+     "Blanket period",
+     "MID"
+    ],
+    "summary": "The MID belongs on the entry summary, not on the USMCA certificate."
+   },
+   {
+    "n": 60,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "A successful KORUS claim removes the duty and the merchandise processing fee, because originating Korean goods are exempt from both. The harbor maintenance fee pays for port use and is not refunded. Interest runs from the date of payment to the date of liquidation.",
+    "wrong": {
+     "A": "The harbor maintenance fee is not refunded under the agreement.",
+     "C": "The harbor fee is not refunded, and interest runs from payment to liquidation.",
+     "D": "The 99% figure comes from drawback, and interest is payable on this refund."
+    },
+    "key": [
+     "KORUS",
+     "Post-importation claim",
+     "MPF and HMF"
+    ],
+    "summary": "KORUS refunds the duty and MPF with interest, but not the HMF."
+   },
+   {
+    "n": 61,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "19 CFR 141.11 lists the documents that prove the right to make entry. An extract from a bill of lading is accepted only when the carrier has certified it as genuine. An uncertified extract proves nothing, so choice B is the exception.",
+    "wrong": {
+     "A": "A properly endorsed bill of lading or air waybill is the standard proof.",
+     "C": "A certified duplicate with the carrier's certificate is accepted.",
+     "D": "A shipping receipt is accepted when the actual consignee makes entry in person."
+    },
+    "key": [
+     "Right to make entry",
+     "Carrier certification"
+    ],
+    "summary": "An extract counts only if the carrier has certified it."
+   },
+   {
+    "n": 62,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "Entry is due 15 calendar days after arrival (19 CFR 141.5): February 15 + 15 = March 1, 2024. A PSC is allowed up to 300 days from the date of entry: February 16 + 300 = December 12, 2024. A protest is due 180 days after liquidation (19 CFR 174.12(e)): April 26 + 180 = October 23, 2024.",
+    "wrong": {
+     "B": "These dates repeat the arrival and PSC filing dates instead of counting the deadlines.",
+     "C": "March 7 is past the 15-day limit, and July 25 is only 90 days after liquidation.",
+     "D": "The first and last dates are right, but December 10 is two days short of 300 days."
+    },
+    "key": [
+     "15-day entry deadline",
+     "300-day PSC limit",
+     "180-day protest"
+    ],
+    "summary": "15 days to enter, 300 days for a PSC, 180 days to protest."
+   },
+   {
+    "n": 63,
+    "answer": "B",
+    "area": "Entry / Entry Summary",
+    "why": "The form has room for only one destination code. When goods go to more than one state, use the two-letter postal code of the place receiving the greatest value. That gives the best single picture of where the shipment is going.",
+    "wrong": {
+     "A": "Use the greatest value, not the least, and use the code rather than the full name.",
+     "C": "\"MULTI\" is not an accepted state code.",
+     "D": "Only one destination is reported, not a list."
+    },
+    "key": [
+     "State of destination",
+     "CBP Form 7501"
+    ],
+    "summary": "Report the two-letter code of the state receiving the most value."
+   },
+   {
+    "n": 64,
+    "answer": "C",
+    "area": "Entry / Entry Summary",
+    "why": "Merchandise should be entered within 15 calendar days (19 CFR 141.5). If it is not, whoever has custody of the goods must tell CBP so they can be sent to general order. That notice is due within 20 calendar days.",
+    "wrong": {
+     "A": "Five days is before the entry period even ends.",
+     "B": "Ten days is also inside the 15-day entry period.",
+     "D": "Thirty days is too late."
+    },
+    "key": [
+     "Unentered merchandise",
+     "General order",
+     "20-day notice"
+    ],
+    "summary": "15 days to make entry, 20 days for the custodian to notify CBP."
+   },
+   {
+    "n": 65,
+    "answer": "A",
+    "area": "Entry / Entry Summary",
+    "why": "The Secret Service protects against counterfeiting, including of foreign money. Under 19 CFR 12.48, counterfeit coins, securities, and similar items are seized and delivered to its nearest representative. A die that can stamp the image of a Canadian two-dollar coin fits that group.",
+    "wrong": {
+     "B": "Treasonous matter is prohibited, but it does not go to the Secret Service.",
+     "C": "White phosphorus matches are banned, but not because of counterfeiting.",
+     "D": "Switchblades are handled under their own rules, not by the Secret Service."
+    },
+    "key": [
+     "Counterfeiting",
+     "Secret Service"
+    ],
+    "summary": "Coin dies go to the Secret Service."
+   },
+   {
+    "n": 66,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "Selling in the United States below fair value is dumping, so the petition leads to an antidumping investigation. The case also requires injury, or the threat of it, to a U.S. industry.",
+    "wrong": {
+     "A": "A scope inquiry decides whether a product is covered by an existing order.",
+     "C": "A countervailing duty case is about foreign government subsidies, not low prices.",
+     "D": "A sunset review happens about five years after an order is issued."
+    },
+    "key": [
+     "Dumping",
+     "Less than fair value"
+    ],
+    "summary": "Less than fair value means antidumping; subsidies mean countervailing."
+   },
+   {
+    "n": 67,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "AD/CVD orders do not last forever without review. Every five years, a sunset review asks whether dumping or subsidies would probably continue or return if the order ended. If not, the order can be revoked.",
+    "wrong": {
+     "A": "A changed circumstances review happens when new facts call for one, not on a five-year schedule.",
+     "C": "A preliminary determination is an early step in the original investigation.",
+     "D": "Terminating an investigation ends the case; it is not a periodic review."
+    },
+    "key": [
+     "Sunset review",
+     "Five-year cycle"
+    ],
+    "summary": "A sunset review tests every five years whether the order is still needed."
+   },
+   {
+    "n": 68,
+    "answer": "A",
+    "area": "Valuation & Duty Assessment",
+    "why": "Reasonable suspicion leads to interim measures under 19 CFR 165.24, such as suspending or extending liquidation. Asking Commerce for the right duty rates comes later. Under 19 CFR 165.28(b), that happens after CBP has actually decided that evasion took place.",
+    "wrong": {
+     "B": "Suspending liquidation of newer entries is an interim measure.",
+     "C": "Extending liquidation of older entries is an interim measure.",
+     "D": "Notice to the parties within five business days is part of the interim step."
+    },
+    "key": [
+     "Interim measures",
+     "Reasonable suspicion",
+     "EAPA"
+    ],
+    "summary": "Commerce is asked for rates after a finding of evasion, not at the suspicion stage."
+   },
+   {
+    "n": 69,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "A restriction on where goods may be resold does not rule out transaction value (19 CFR 152.103(j)(1)(i)). Advertising that the buyer does on its own account is not a payment to the seller either (19 CFR 152.103(a)(2)). The transaction value is therefore the contract price, $50,000.",
+    "wrong": {
+     "A": "Geographic resale limits are a specific exception to the restriction rule.",
+     "C": "The price is stated, and nothing has to be added.",
+     "D": "The $5,000 is the buyer's own advertising cost, not part of the price."
+    },
+    "key": [
+     "Geographic restriction",
+     "Buyer's advertising"
+    ],
+    "summary": "A resale area limit and the buyer's own advertising do not change the $50,000."
+   },
+   {
+    "n": 70,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "Design and engineering work counts as an assist only when it is done outside the United States (19 CFR 152.102(a)(1)(iv)). The schematic came from a U.S. firm, so it is not added. Materials, molds, and production tools count wherever they come from.",
+    "wrong": {
+     "A": "Wood that becomes part of the hammer is a material assist.",
+     "B": "A mold used to make the goods is an assist.",
+     "D": "A machine tool used in production is an assist."
+    },
+    "key": [
+     "Assists",
+     "U.S. design exception"
+    ],
+    "summary": "U.S. design work is not an assist; materials, molds, and tools are."
+   },
+   {
+    "n": 71,
+    "answer": "A",
+    "area": "Valuation & Duty Assessment",
+    "why": "Most Favored Nation treatment is the column 1 general rate in the HTSUS. Dried paprika is in heading 0904, and its general rate is 3¢ per kilogram. The first step is to find the paprika line, not the lines for other peppers.",
+    "wrong": {
+     "B": "5 cents is not the general rate for dried paprika.",
+     "C": "11 cents is not the general rate for dried paprika.",
+     "D": "66 cents is far above the general rate."
+    },
+    "key": [
+     "Column 1 general rate",
+     "Paprika"
+    ],
+    "summary": "Dried paprika pays 3¢/kg in column 1 general."
+   },
+   {
+    "n": 72,
+    "answer": "A",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 152.108 lists values that can never be used for appraisement. One is the price of goods in the exporting country's own domestic market. U.S. customs value is built on sales for export to the United States instead.",
+    "wrong": {
+     "B": "This matches how transaction value is defined, whatever method set the price.",
+     "C": "Computed value is a proper fallback method.",
+     "D": "Deductive value is a proper method when the earlier ones cannot be used."
+    },
+    "key": [
+     "Prohibited bases of appraisement",
+     "Valuation hierarchy"
+    ],
+    "summary": "The exporter's home market price can never be the customs value."
+   },
+   {
+    "n": 74,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "A commission paid to the buyer's own agent is a buying commission, and it is not added to the price. Caribbean Trading was hired by Needless Markup to shop on its behalf, so its 7% fee is a buying commission. Commissions tied to the seller are treated differently.",
+    "wrong": {
+     "A": "The translator works for the manufacturer, so this is a selling commission.",
+     "B": "We Sell finds customers for the manufacturer, so its cut is a selling commission.",
+     "C": "Part of the inspection fee goes back to the seller, so the arrangement benefits the seller."
+    },
+    "key": [
+     "Buying commission",
+     "Selling commission"
+    ],
+    "summary": "Buying commissions stay out of value; selling commissions go in."
+   },
+   {
+    "n": 75,
+    "answer": "C",
+    "area": "Valuation & Duty Assessment",
+    "why": "19 CFR 152.3 covers goods that do not match the invoice. Duty is assessed on what CBP actually finds. When the mismatch is an honest mistake with no intent to defraud, the goods are not forfeited.",
+    "wrong": {
+     "A": "The invoice is wrong, so it cannot control the duty.",
+     "B": "The rule still has duty assessed on the goods; it does not just suspend it.",
+     "D": "No rule says to pick the higher of the two rates."
+    },
+    "key": [
+     "Merchandise not invoiced",
+     "Honest mistake"
+    ],
+    "summary": "Duty follows the goods found, not the mistaken invoice."
+   },
+   {
+    "n": 76,
+    "answer": "A",
+    "area": "Valuation & Duty Assessment",
+    "why": "Goods returned after repair are dutiable on the value of the repair, even when the repair was free under warranty: 15 × $120 = $1,800. Repairs done in Canada or Mexico can come back duty-free under 19 CFR 182.112(a). That applies whatever the goods' origin, so the Swedish stoves qualify.",
+    "wrong": {
+     "B": "The duty-free repair rule does not depend on where the goods were made.",
+     "C": "A free warranty repair still has a value that must be declared.",
+     "D": "The repair value is $1,800, and the 5.7% rate does not apply to a USMCA repair."
+    },
+    "key": [
+     "Subheading 9802.00.40",
+     "Warranty repair",
+     "USMCA repairs"
+    ],
+    "summary": "Value the free repair at $1,800; the USMCA rate is free regardless of origin."
+   },
+   {
+    "n": 77,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "Transaction value starts with the price paid or payable and adds five items listed in 19 CFR 152.103(b)(1). They are packing costs, selling commissions, assists, certain royalties or license fees, and proceeds going back to the seller. Choice D has all five.",
+    "wrong": {
+     "A": "The price alone leaves out the required additions.",
+     "B": "Buying commissions are not added; selling commissions are.",
+     "C": "U.S. inland freight is not an addition, and this choice leaves out assists and proceeds."
+    },
+    "key": [
+     "Transaction value",
+     "Five additions"
+    ],
+    "summary": "Price + packing, selling commissions, assists, royalties, and proceeds."
+   },
+   {
+    "n": 78,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "The question asks for the false statement. Quota goods follow the rate set by their entry, not the rate on the day of liquidation, which may come many months later. Liquidation finalizes the duty; it does not choose the rate date.",
+    "wrong": {
+     "A": "This is true: the time of entry generally sets the rate.",
+     "B": "This is true: 19 CFR 141.69(a) uses the rate at withdrawal for warehoused goods.",
+     "C": "This is true: for informal mail entries, the rate is fixed when CBP finishes preparing the entry."
+    },
+    "key": [
+     "Applicable duty rate",
+     "Time of entry",
+     "Quota merchandise"
+    ],
+    "summary": "Duty rates are fixed at entry or withdrawal, never at liquidation."
+   },
+   {
+    "n": 79,
+    "answer": "B",
+    "area": "Valuation & Duty Assessment",
+    "why": "Regional value content shows how much of a product's value comes from North America. The USMCA gives two formulas: transaction value and net cost. Net cost is required for some goods, such as many automotive products.",
+    "wrong": {
+     "A": "De minimis is a tolerance for small amounts of foreign material, not an RVC formula.",
+     "C": "De minimis is not an RVC formula.",
+     "D": "Computed value is an appraisement method for customs value, not an RVC formula."
+    },
+    "key": [
+     "Regional value content",
+     "Transaction value method",
+     "Net cost method"
+    ],
+    "summary": "USMCA RVC uses either transaction value or net cost."
+   },
+   {
+    "n": 80,
+    "answer": "D",
+    "area": "Valuation & Duty Assessment",
+    "why": "An absolute quota that has filled blocks any more goods from being entered for consumption. Under 19 CFR 132.5(c), the extra goods can be entered for warehouse or placed in a foreign trade zone until the next quota period. They can also be exported or destroyed under CBP supervision.",
+    "wrong": {
+     "A": "Paying a higher rate works only for a tariff-rate quota, not an absolute one.",
+     "B": "Shipping through Pakistan does not change the Indian origin, and claiming otherwise would be false.",
+     "C": "Pakistan has no say over a quota on Indian goods."
+    },
+    "key": [
+     "Absolute quota",
+     "Bonded warehouse",
+     "Over-quota goods"
+    ],
+    "summary": "When an absolute quota closes, hold the goods in a bonded warehouse."
+   }
+  ]
+ },
+ "made": "2026-12-25"
+}

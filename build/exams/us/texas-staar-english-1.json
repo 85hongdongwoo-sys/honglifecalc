@@ -1,0 +1,128 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "STAAR English I (End-of-Course)",
+ "slug": "texas-staar-english-1",
+ "group": "outro",
+ "group_local": "State Assessment (Texas)",
+ "org": "Texas Education Agency (TEA)",
+ "official_url": "https://tea.texas.gov/data-reports/staar/staar-released-test-questions",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© Texas Education Agency – link to official released tests and score only",
+  "src": "https://tea.texas.gov/data-reports/staar/staar-released-test-questions",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "52 items depending on the year. Multiple-choice items keyed A–D; multiselect items need every keyed letter. Multipart, technology-enhanced and constructed-response items are scored by points on the real test; here they are marked 'not scored'."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "2026 STAAR English I Released Test",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "English I",
+     "from": 1,
+     "to": 52
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://tea.texas.gov/data-reports/staar/released-test-questions/2026-staar-english-i-answer-key.pdf",
+     "label_local": "Answer key"
+    },
+    {
+     "kind": "rationale",
+     "url": "https://tea.texas.gov/data-reports/staar/released-test-questions/2026-staar-english-i-rationales.pdf",
+     "label_local": "Rationales"
+    },
+    {
+     "kind": "prova",
+     "url": "https://txpt.cambiumtds.com/student/?testId=TXPT-GEN-PRAC-EOC-ELA-English_I_2026-9&grade=9",
+     "label_local": "Online test form (TEA practice site)"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "D",
+    "B",
+    "A",
+    "AE",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "-",
+    "D",
+    "A",
+    "C",
+    "C",
+    "A",
+    "-",
+    "D",
+    "C",
+    "-",
+    "B",
+    "B",
+    "A",
+    "A",
+    "-",
+    "B",
+    "-",
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "D",
+    "A",
+    "D",
+    "-",
+    "B",
+    "D",
+    "B",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D"
+   ],
+   "key_variants": {
+    "9": "multiselect, 2pt: A, E",
+    "16": "short constructed response (TEA scoring guide), 2pt",
+    "22": "text entry, 1pt: embarrassment",
+    "25": "multipart: Part A A; Part B B (2pt)",
+    "30": "extended constructed response, 10pt (TEA scoring guide)",
+    "32": "short constructed response (TEA scoring guide), 1pt",
+    "43": "inline choice, 1pt: Ridgefield Nature Preserve"
+   },
+   "annulled": [],
+   "key_src": "https://tea.texas.gov/data-reports/staar/released-test-questions/2026-staar-english-i-answer-key.pdf",
+   "key_checked": "2026-12-25",
+   "read_note": "2회 판독 일치(번호순 / 거꾸로). 객관식·복수 선택 글자만 대조 대상, 기술형·서술형 요약(key_variants)은 참고용.",
+   "options_per_item": {
+    "9": "ABCDE"
+   }
+  }
+ ],
+ "todo_local": "정답은 TEA 공식 answer key 를 두 번 읽어 대조. '-' = 채점 제외(기술형·multipart·서술형), 내용은 key_variants 요약. 복수 선택 문항의 보기 개수(ABCDE)는 대수 I 파일 방식을 따른 것이라 시험 화면에서 확인 필요. 환산표 주소·응시자 수 미확인. 2025년 정답 PDF 는 공식 목록에 있으나 열기 거부(검색에 안 뜸). 2024·2023년은 시도하지 않음, 2017~2022 는 조사 안 함(호출 한도).",
+ "checked": "2026-12-25"
+}

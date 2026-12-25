@@ -18,6 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BUILD = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(BUILD, 'redesign'))
 import rdlib as R  # noqa
+sys.path.insert(0, HERE)
+import exam_hs as HS  # noqa  문항별 해설 (2026-12-25)
 from rdlib import esc, X, T  # noqa
 
 YEARS = 10
@@ -444,6 +446,8 @@ def page_data(root, D, e, pg):
         out['rounds'].append({'label': cad or r.get('label_local', ''), 'date': r.get('date'), 'min': r.get('duration_min'),
                               'sections': r.get('sections') or [{'name_local': '', 'from': qrange(r)[0], 'to': qrange(r)[1]}],
                               'key': norm_key(r), 'variants': variants(r), 'files': files, 'essay': r.get('essay_parts') or []})
+        if HS.nums(D, e, r):  # 해설 있는 문항 번호 — 풀기 창 결과에서 해설로 잇기 (2026-12-25)
+            out['rounds'][-1]['hs'] = HS.nums(D, e, r)
         _pa = pdf_allow(D['cc'], e['slug']) if any(x['local'] for x in files) else None
         if _pa:  # 우리 서버 PDF 를 쓸 때 풀기 창 아래 출처·이용 조건 줄 (그 나라 말 문구는 pdf_allow.json attrib, 2026-12-25)
             out['rounds'][-1]['pdf_src'] = {'t': _pa['attrib'].replace('{label}', r.get('label_local') or cad or '').replace('{year}', str(r.get('year') or '')).replace('{org}', e.get('org', '')),
@@ -597,12 +601,13 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         whole = ''
         if k and len(rd['sections']) > 1:
             whole = '<a class="gfull" href="%s" target="_blank" rel="noopener">%s</a>' % (
-                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=(qrange(r)[1] - qrange(r)[0] + 1) if E.get('cad_nq') else nq, t=(' · ' + hm(dur, D)) if dur else '')))  # cad_nq: 묶음마다 자기 문항 수 (zh 2026-12-24, 江苏卷 '整套物理 · 70 题' 고침)
+                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=qrange(r)[1] - qrange(r)[0] + 1, t=(' · ' + hm(dur, D)) if dur else '')))  # cad_nq: 묶음마다 자기 문항 수 (zh 2026-12-24, 江苏卷 '整套物理 · 70 题' 고침)
         grid = ''
         if k:
             stabs = ''.join('<button type="button" class="st%s" data-s="%d">%s</button>' % (' on' if si == 0 else '', si, esc(short_sec(s['name_local']))) for si, s in enumerate(rd['sections']))
             if len(rd['sections']) == 1 and not rd['sections'][0].get('name_local'):
                 stabs = ''  # 이름 없는 영역 하나(宅建 50문항): 빈 탭 단추를 만들지 않음 (jp)
+            hsn = set(HS.nums(D, e, r))
             cells = []
             for si, s in enumerate(rd['sections']):
                 for q in range(s['from'], s['to'] + 1):
@@ -614,10 +619,10 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                     if m_of:  # '2of:ADE' 원문 대신 '2 aus ADE' (최종 검토 2026-12-23, de Heilpraktiker)
                         fm = L(D, 'k_nof', {'de': '{n} aus {o}', 'ja': '{o}から{n}つ', 'pt': '{n} de {o}'}.get(D['lang'][:2], '{n} of {o}'), n=m_of.group(2), o=m_of.group(3))
                         lab = (m_of.group(1) + ' + ' + fm) if m_of.group(1) else fm
-                    cells.append('<button type="button" class="gc2" data-s="%d" data-q="%d"%s><b>%d</b><span>%s %s</span></button>' % (
-                        si, q, '' if si == 0 else ' hidden', q, esc(E['gab']), esc(lab)))
-            grid = (('<details class="gb gmap" data-ex="%s" data-y="%d"' + ((' data-vq="%s"' % esc(E['map_video_q'])) if E.get('map_video_q') else '') + '%s><summary class="bh"><h3>%s</h3><span>%s</span></summary><div class="stabs">%s</div>'
-                    '<div class="ggrid">%s</div><p class="ginfo">%s</p></details>') % (esc(ex), y, ' open' if ri == 0 else '', esc('%s — %s' % (E['map_h'], cad) if cad else E['map_h']), esc(E['map_hint']), stabs, ''.join(cells), esc(E['map_info'])))
+                    cells.append('<button type="button" class="gc2%s" data-s="%d" data-q="%d"%s><b>%d</b><span>%s %s</span></button>' % (
+                        ' hs' if q in hsn else '', si, q, '' if si == 0 else ' hidden', q, esc(E['gab']), esc(lab)))
+            grid = (('<details class="gb gmap" data-ri="' + str(ri) + '" data-ex="%s" data-y="%d"' + ((' data-vq="%s"' % esc(E['map_video_q'])) if E.get('map_video_q') else '') + '%s><summary class="bh"><h3>%s</h3><span>%s</span></summary><div class="stabs">%s</div>'
+                    '<div class="ggrid">%s</div><p class="ginfo">%s</p></details>') % (esc(ex), y, ' open' if ri == 0 else '', esc('%s — %s' % (E['map_h'], cad) if cad else E['map_h']), esc(HS.tx(D)['hint'] if hsn else E['map_hint']), stabs, ''.join(cells), esc(E['map_info'])))
         ann_txt = (' · %s: %s' % (E['annulled'], ', '.join(ann))) if ann else ''
         vt = ''
         if rd['variants']:
@@ -626,7 +631,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                       '<div class="gb gfiles">%s</div>%s%s</section>') % (
                           aid, esc(ex), ' ' + esc(YL(D, y, part)), '' if (not cad and E.get('cad_trim')) else ' ', esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
                           ' · '.join('%s (%d–%d)' % (esc(short_sec(s['name_local'])), s['from'], s['to']) for s in rd['sections']),
-                          (qrange(r)[1] - qrange(r)[0] + 1) if E.get('cad_nq') else nq, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
+                          qrange(r)[1] - qrange(r)[0] + 1, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
         if data.get('options') is None:  # 글쓰기만 있는 시험(보기·문항 없음, 이탈리아 Maturità 1차): '(1–0) · 0 문항' 줄을 빼기 (it 2026-12-23)
             blocks[-1] = re.sub(r'<p class="subs">.*?</p>', '', blocks[-1], count=1, flags=re.S)
         if cad and E.get('t_cad_faq_q'):
@@ -691,6 +696,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
             + ('<nav class="rd-cadnav">%s</nav>' % ''.join('<a href="#%s">%s</a>' % (R.slugify(c) or 'r%d' % i, esc(c)) for i, c in enumerate(cads)) if len(cads) > 1 else '')
             + '<p class="rd-mut">%s</p>' % esc(E['pick_part'])
             + ''.join(blocks)
+            + HS.section(D, e, pg)
             + vote
             + '<section class="cardx"><h2>%s</h2><p>%s</p><p>%s</p><h2>%s</h2><p>%s</p>%s</section>' % (
                 esc(X(D, 'how_h', exam=ex, year=YL(D, y, part))), esc(howfacts), esc(secs_desc), esc(E['how_resolver_h']), esc(E['how_resolver']),

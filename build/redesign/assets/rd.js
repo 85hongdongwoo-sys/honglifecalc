@@ -261,6 +261,10 @@
   }
   var yl = $('.rd-ylist');
   if (yl) $$('.xtabs button', yl).forEach(function (b) { b.addEventListener('click', function () { $$('.xtabs button', yl).forEach(function (x) { x.classList.toggle('on', x === b); }); var t = b.getAttribute('data-t'); $$('.gomr', yl).forEach(function (g) { g.hidden = !(t === 'all' || g.getAttribute('data-t') === t); }); }); });
+  /* 문항별 해설: 번호를 누르거나 #hs-회차-번호 로 들어오면 그 해설을 펼침 (2026-12-25) */
+  var hsOpen = function (d) { d.open = true; $$('.hs-hit').forEach(function (x) { x.classList.remove('hs-hit'); }); d.classList.add('hs-hit'); setTimeout(function () { d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
+  var hsHash = function () { var d = /^#hs-\d+-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (d) hsOpen(d); };
+  hsHash(); window.addEventListener('hashchange', hsHash);
   $$('.gmap').forEach(function (m) {
     var info = $('.ginfo', m), base = info ? info.innerHTML : '';
     $$('.st', m).forEach(function (b) { b.addEventListener('click', function () { $$('.st', m).forEach(function (x) { x.classList.toggle('on', x === b); }); $$('.gc2', m).forEach(function (c) { c.hidden = c.getAttribute('data-s') !== b.getAttribute('data-s'); }); }); });
@@ -270,6 +274,8 @@
       var q = c.getAttribute('data-q'), g = c.querySelector('span').textContent;
       var vq = m.getAttribute('data-vq'), yt = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(vq ? vq.replace('{exam}', m.getAttribute('data-ex')).replace('{year}', m.getAttribute('data-y')).replace('{q}', q) : m.getAttribute('data-ex') + ' ' + m.getAttribute('data-y') + ' questão ' + q + ' correção');
       info.innerHTML = '<b>' + esc(q) + '</b> · ' + esc(g) + ' · <a href="' + yt + '" target="_blank" rel="noopener">▶ YouTube</a>';
+      var hd = document.getElementById('hs-' + m.getAttribute('data-ri') + '-' + q);
+      if (hd) hsOpen(hd);
     });
   });
   $$('[data-vote]').forEach(function (v) {

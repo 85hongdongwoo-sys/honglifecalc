@@ -23,7 +23,7 @@ import gen_exams as G  # noqa: E402  (생성기 자신의 정리 함수를 그�
 import rdlib as R  # noqa: E402
 
 KNOWN_ROUND = {'year', 'label_local', 'date', 'duration_min', 'sections', 'files', 'key', 'key_items', 'key_multi', 'multi_correct',
-               'withdrawn', 'annulled', 'key_variants', 'key_src', 'key_checked', 'essay_parts', 'merged_from', 'key_status_local',
+               'withdrawn', 'annulled', 'key_variants', 'key_src', 'key_checked', 'essay_parts', 'merged_from', 'key_status_local', 'key_note_local', 'set_local', 'citations',
                'notes_local', 'applicants', 'label', 'todo_local', 'options', 'options_per_item', 'pilot_answers', 'label_alt_local', 'key_checked_src'}
 # 채점에 영향을 주는데 norm_key 가 읽지 않는 칸 → 반영 안 됐으면 어긋남
 DROP_FIELDS = ('excluded_items', 'pilot_items')
@@ -298,7 +298,7 @@ def check_page(site, data, df, cfg, links, errs):
         k = pr.get('key')
         q0 = pr['sections'][0]['from']
         if k:
-            cells = re.findall(r'<button type="button" class="gc2" data-s="(\d+)" data-q="(\d+)"[^>]*><b>(\d+)</b><span>([^<]*)</span>', b)
+            cells = re.findall(r'<button type="button" class="gc2(?: hs)?" data-s="(\d+)" data-q="(\d+)"[^>]*><b>(\d+)</b><span>([^<]*)</span>', b)
             seen = {}
             for s, q, q2, lab in cells:
                 q = int(q)
@@ -396,6 +396,12 @@ class Browser:
             pg.clock.install()
             pg.goto(self.base + path, wait_until='domcontentloaded')
             return ctx, pg
+        self.n = getattr(self, 'n', 0) + 1
+        if self.n % 40 == 0:  # 한 탭을 오래 쓰면 메모리가 2 GB 넘게 자라 창이 꺼짐 → 40쪽마다 새 창 (2026-12-25)
+            self.ctx.close()
+            self.ctx = self._ctx()
+            self.pg = self.ctx.new_page()
+            self.pg.on('pageerror', lambda e: self.jserr.append(str(e)))
         self.pg.goto(self.base + path, wait_until='domcontentloaded')
         return None, self.pg
 
