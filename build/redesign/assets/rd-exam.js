@@ -181,7 +181,7 @@
         ri.value = n.value; ri.dispatchEvent(new Event('input', { bubbles: true }));
       });
       /* 전체 답안에서 문항 번호를 누르면 그 문항이 '지금 문항'이 됨 */
-      grid.addEventListener('click', function (e) { var r = e.target.closest('.q2'); if (r) { cur = +r.getAttribute('data-q'); } });
+      grid.addEventListener('click', function (e) { var r = e.target.closest('.q2'); if (r) { cur = +r.getAttribute('data-q'); dockSync(); } });
       var mqf = function () { root.classList.toggle('hasdock', MQ.matches && !st.done); if (!MQ.matches) open(false); };
       if (MQ.addEventListener) MQ.addEventListener('change', mqf); else if (MQ.addListener) MQ.addListener(mqf);
     }
@@ -191,7 +191,7 @@
       root.classList.toggle('hasdock', MQ.matches && !st.done);
       if (st.done) { omrBoxClose(); return; }
       var row = grid.querySelector('.q2[data-q="' + cur + '"]'), v = st.marks[cur] || '', sk = skipSet();
-      $('#dk-n').textContent = cur + ' / ' + A[A.length - 1];
+      var ix = A.indexOf(cur) + 1; $('#dk-n').textContent = ix === cur ? cur + ' / ' + A.length : cur + ' · ' + ix + ' / ' + A.length;
       $('#dk-c').textContent = $('#rx-cnt').textContent;
       var oh = '';
       if (row && row.querySelector('input.qnum')) oh = '<input type="text" class="mdin" inputmode="' + esc(row.querySelector('input.qnum').getAttribute('inputmode') || 'text') + '" value="' + esc(v) + '" aria-label="' + cur + '">';
@@ -257,7 +257,7 @@
       var rd = $('#rx-redo'); if (rd) rd.onclick = function (e) { e.preventDefault(); redo(wrong); };
       $('#rx-again').onclick = function (e) { e.preventDefault(); ls(KEY, null); location.reload(); };
     }
-    function redo(list) {
+    function redo(list) { if (typeof cur !== 'undefined' && list && list.length) cur = list[0];
       $$('.q2', grid).forEach(function (r) { r.classList.remove('ok', 'no', 'x'); $$('button', r).forEach(function (b) { b.classList.remove('key'); }); });
       list.forEach(function (q) { delete st.marks[q]; });
       st.only = list; st.done = false; st.used = 0; st.left = full ? Math.max(60, Math.round(full * list.length / qs.length)) : 0;
