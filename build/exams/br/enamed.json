@@ -303,13 +303,13 @@
    "files": [
     {
      "kind": "gabarito",
-     "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1.pdf",
+     "url": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
      "label_local": "Gabarito definitivo"
     }
    ],
    "key": [
     "A",
-    "*",
+    "-",
     "A",
     "D",
     "C",
@@ -347,7 +347,7 @@
     "D",
     "D",
     "D",
-    "*",
+    "-",
     "C",
     "D",
     "*",
@@ -395,7 +395,7 @@
     "B",
     "D",
     "B",
-    "*",
+    "-",
     "A",
     "C",
     "B",
@@ -411,21 +411,23 @@
    ],
    "key_variants": null,
    "annulled": [
-    2,
     7,
     9,
     10,
     11,
-    40,
     43,
     76,
-    88,
     100
    ],
-   "key_src": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1.pdf",
-   "key_checked": null,
+   "key_src": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_1_v2.pdf",
+   "key_checked": "2026-12-25",
    "merged_from": [
     "_add"
+   ],
+   "excluded_items": [
+    2,
+    40,
+    88
    ]
   },
   {
@@ -560,7 +562,7 @@
     93
    ],
    "key_src": "https://download.inep.gov.br/enamed/provas_e_gabaritos/2025_gabarito_caderno_2_v2.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "excluded_items": [
     13,
     52,
@@ -571,7 +573,7 @@
    ]
   }
  ],
- "todo_local": "2026 정답(Gabarito Definitivo) 두 caderno를 Inep PDF에서 읽음, 두 caderno의 글자 분포 일치 확인. 무효(Anulada): 1권 26·60, 2권 48·75. '통계 모형 부적합으로 결과 계산에서 제외(desconsiderada)' 문항: 1권 12·33·67·80(4개), 2권 27·68·88(3개)로 읽혀 개수가 다름 — 검토 에이전트가 PDF 각주를 다시 확인해 주세요(이 문항은 annulled에 넣지 않음). 공식 시험 페이지 URL·날짜·응시자 수·2025 회차는 못 찾음. 시험지 PDF(2026_caderno_N.pdf)는 검색 결과로만 확인하고 열어보지 않음.",
+ "todo_local": "2026 정답(Gabarito Definitivo) 두 caderno를 Inep PDF에서 읽음, 두 caderno의 글자 분포 일치 확인. 무효(Anulada): 1권 26·60, 2권 48·75. '통계 모형 부적합으로 결과 계산에서 제외(desconsiderada)' 문항: 1권 12·33·67·80(4개), 2권 27·68·88(3개)로 읽혀 개수가 다름 — 검토 에이전트가 PDF 각주를 다시 확인해 주세요(이 문항은 annulled에 넣지 않음). 공식 시험 페이지 URL·날짜·응시자 수·2025 회차는 못 찾음. 시험지 PDF(2026_caderno_N.pdf)는 검색 결과로만 확인하고 열어보지 않음. [2026-12-25] 2025 두 caderno를 Inep 'GABARITO DEFINITIVO'(v2 PDF)와 대조 — 글자 전부 일치. 1권 2·40·88은 '통계 모형 부적합 제외(Excluída)'라 annulled(*)→excluded_items(-)로 고침(2권 13·52·90과 같은 처리). 1권 10번·2권 60번은 행정 무효(Anulada administrativamente).",
  "checked": "2026-12-23",
  "merge_notes_local": [
   {

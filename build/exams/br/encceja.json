@@ -488,7 +488,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2023_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "review_note_local": "공식 파일 표지에 \"Amarela\" 표기 — 색깔별 시험지가 따로 있을 수 있음, 검토 필요",
    "merged_from": [
@@ -730,7 +730,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_natureza.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
    "merged_from": [
@@ -795,7 +795,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_matematica.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
    "merged_from": [
@@ -860,7 +860,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_humanas.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
    "merged_from": [
@@ -920,14 +920,14 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://download.inep.gov.br/educacao_basica/encceja/gabaritos/brasil/2019/medio/EM_PROVA_IV_CHT_TARDE.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
    "merged_from": [
     "_add2"
    ]
   }
  ],
- "todo_local": "이번 작업 예산(브라질 WebFetch ~40회)을 ENEM 2024~2026 전 caderno에 써서 미작성. Inep 공식 provas-e-gabaritos에 정답 공개됨(뉴스: agenciagov 2025-08 'divulgados os gabaritos do Encceja 2025'). Inep 자료라 CC BY-ND 3.0 재게시 가능할 것으로 보이나 확인 전이라 rehost=false.",
+ "todo_local": "이번 작업 예산(브라질 WebFetch ~40회)을 ENEM 2024~2026 전 caderno에 써서 미작성. Inep 공식 provas-e-gabaritos에 정답 공개됨(뉴스: agenciagov 2025-08 'divulgados os gabaritos do Encceja 2025'). Inep 자료라 CC BY-ND 3.0 재게시 가능할 것으로 보이나 확인 전이라 rehost=false. [2026-12-25] 남은 5개(2023 EM 수학, 2020 EM 자연·수학·인문, 2019 EM 인문) Inep 공식 GB PDF와 대조 — 전부 일치.",
  "checked": "2026-12-23",
  "merge_notes_local": [
   {

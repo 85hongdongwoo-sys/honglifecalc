@@ -203,6 +203,6 @@
    "exam_code": "106190"
   }
  ],
- "todo_local": "考選部 파일 핸들러(wHandExamQandA_File.ashx, t=Q 시험지 / t=S 과목 정답 / t=A 정답 清冊 / t=M 更正答案)는 이 세션의 WebFetch에서 모두 '您所輸入的網址並不存在' 오류 페이지로 응답해 정답을 하나도 읽지 못함(115080·114080·112090·111090 등 여러 주소로 시험). data.gov.tw 170565 CSV(https://wwwc.moex.gov.tw/main/Exam/wHandExamQandA_CSV.ashx)도 wwwc 도메인 robots 오류로 못 받음. → 서버(셸)에서 CSV를 받아 t=A(정답 清冊, 시험별 1개 PDF)를 내려받아 파싱하는 방식으로 채워야 함. key는 모두 null. 회차 목록 주소(wFrmExamQandASearch.aspx?y=..&e=..)는 검색 결과로 확인한 공식 주소이며, 직접 열어 본 것은 표시한 것만. 115년(2026) 시험은 공식 목록에 이름만 확인(코드 미확인). 년도별 코드는 검색 결과의 공식 주소에서 읽은 것이며 시험명과의 대응은 검색 결과 제목 기준(페이지 미열람) — 검토 필요.",
- "checked": "2026-12-23"
+ "todo_local": "考選部 파일 핸들러(wHandExamQandA_File.ashx, t=Q 시험지 / t=S 과목 정답 / t=A 정답 清冊 / t=M 更正答案)는 이 세션의 WebFetch에서 모두 '您所輸入的網址並不存在' 오류 페이지로 응답해 정답을 하나도 읽지 못함(115080·114080·112090·111090 등 여러 주소로 시험). data.gov.tw 170565 CSV(https://wwwc.moex.gov.tw/main/Exam/wHandExamQandA_CSV.ashx)도 wwwc 도메인 robots 오류로 못 받음. → 서버(셸)에서 CSV를 받아 t=A(정답 清冊, 시험별 1개 PDF)를 내려받아 파싱하는 방식으로 채워야 함. key는 모두 null. 회차 목록 주소(wFrmExamQandASearch.aspx?y=..&e=..)는 검색 결과로 확인한 공식 주소이며, 직접 열어 본 것은 표시한 것만. 115년(2026) 시험은 공식 목록에 이름만 확인(코드 미확인). 년도별 코드는 검색 결과의 공식 주소에서 읽은 것이며 시험명과의 대응은 검색 결과 제목 기준(페이지 미열람) — 검토 필요. / [2026-12-25 B] 이 작업 환경에서 wwwq.moex.gov.tw는 셸 직접 접속이 프록시 정책으로 차단(403)되고, WebFetch는 검색 결과로 주소가 확인돼도 '網址並不存在' 오류 페이지만 받음 → 정답 대조 불가. 우회(미러·캐시) 안 함. 허용 목록에 wwwq.moex.gov.tw·wwwc.moex.gov.tw 추가 후 t=A 清冊 PDF를 셸로 받아 파싱 필요.",
+ "checked": "2026-12-25"
 }

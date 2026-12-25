@@ -321,7 +321,7 @@
    ]
   }
  ],
- "todo_local": "MC 15문항은 Paper 1만(Paper 2는 MC 없음). 2025 guide는 MC 표에 paper 표기 없음(Paper 1 앞에 위치). 2022·2021은 Q1–13만 읽힘(2022: BCADBCCBDDDAA, 2021: CBDDCAABCDBDC), Q14–15 PDF 추출 공백 → 전체 key null, 원본 PDF로 확인 필요. 2023 PDF는 MC 표 추출 안 됨. 2020 guide 주소 못 찾음. | 2026-12-24: 객관식 정답을 공식 자료로 확인하지 못한 회차(2개)는 글쓰기만 공개되지 않도록 essay_parts 를 essay_parts_hold_local 로 옮겨 둠 — 정답 대조 후 되돌릴 것.",
+ "todo_local": "MC 15문항은 Paper 1만(Paper 2는 MC 없음). 2025 guide는 MC 표에 paper 표기 없음(Paper 1 앞에 위치). 2022·2021은 Q1–13만 읽힘(2022: BCADBCCBDDDAA, 2021: CBDDCAABCDBDC), Q14–15 PDF 추출 공백 → 전체 key null, 원본 PDF로 확인 필요. 2023 PDF는 MC 표 추출 안 됨. 2020 guide 주소 못 찾음. | 2026-12-24: 객관식 정답을 공식 자료로 확인하지 못한 회차(2개)는 글쓰기만 공개되지 않도록 essay_parts 를 essay_parts_hold_local 로 옮겨 둠 — 정답 대조 후 되돌릴 것. | 2026-12-25: 2023 marking guide 를 WebFetch 로 열면 앞부분(평가 목표·채점 규칙)만 나오고 객관식 정답표가 잘려 대조 불가, qcaa.qld.edu.au 직접 접속은 프록시 차단 → 2023 회차 key null 유지.",
  "checked": "2026-12-23",
  "merge_notes_local": [
   {

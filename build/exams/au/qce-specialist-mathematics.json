@@ -557,7 +557,7 @@
    ]
   }
  ],
- "todo_local": "2023·2021 marking guide 주소를 검색에서 못 찾아(허용 목록 밖) key null. 문제지 PDF 주소 todo. 날짜·응시자 수 미확인.",
+ "todo_local": "2023·2021 marking guide 주소를 검색에서 못 찾아(허용 목록 밖) key null. 문제지 PDF 주소 todo. 날짜·응시자 수 미확인. | 2026-12-25: 2023 marking guide 를 WebFetch 로 열면 앞부분(평가 목표·채점 규칙)만 나오고 객관식 정답표가 잘려 대조 불가, qcaa.qld.edu.au 직접 접속은 프록시 차단 → 2023 회차 key null 유지.",
  "checked": "2026-12-23",
  "merge_notes_local": [
   {

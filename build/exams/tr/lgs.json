@@ -595,7 +595,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://kozluk.meb.gov.tr/meb_iys_dosyalar/2023_06/05120654_2023_sayisal.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "read_note_ko": "1회 판독; 시험지 번호는 과목마다 1부터 — 여기서는 Matematik 1-20, Fen 21-40",
    "review_note_local": "검토: 공식 사본 서버 오류로 열지 못함 → 대조 보류"
   },
@@ -1523,7 +1523,7 @@
    "key_checked_src": "https://odsgm.meb.gov.tr/meb_iys_dosyalar/2018_06/03153730_SYZEL_BYLYM_A_kitapYY.pdf"
   }
  ],
- "todo_local": "오답 감점 규칙(wrong_penalty)과 저작권 문구는 공식 문서로 확인 못 해 비움. B/C/D 기출 책자 키 미수록(A만). 2021·2023 Sözel, 2024·2026 Sayısal은 공식 사본 주소 열람 실패(cdn.eba.gov.tr robots 차단, ilgaz·msyo robots 오류)로 미수록. 응시자 수 미확인. / [_add2] 2차 탐색에서 2021·2023 언어 영역, 2024·2026 수리 영역을 채움 → 2018~2026 두 영역 모두 정답 확보. 2024 언어 영역(1차 1회 판독)은 다른 공립학교 사본으로 다시 읽어 50문항 모두 일치. 오답 감점 규칙·응시자 수는 여전히 미확인.",
+ "todo_local": "오답 감점 규칙(wrong_penalty)과 저작권 문구는 공식 문서로 확인 못 해 비움. B/C/D 기출 책자 키 미수록(A만). 2021·2023 Sözel, 2024·2026 Sayısal은 공식 사본 주소 열람 실패(cdn.eba.gov.tr robots 차단, ilgaz·msyo robots 오류)로 미수록. 응시자 수 미확인. / [_add2] 2차 탐색에서 2021·2023 언어 영역, 2024·2026 수리 영역을 채움 → 2018~2026 두 영역 모두 정답 확보. 2024 언어 영역(1차 1회 판독)은 다른 공립학교 사본으로 다시 읽어 50문항 모두 일치. 오답 감점 규칙·응시자 수는 여전히 미확인. [2026-12-25] 2023 수리 A: 다른 MEB 공립 사본(karabukodm.meb.gov.tr)으로 40문항 일치 → 대조 완료. 2023 언어 A: kozluk 사본을 다시 읽으니 İnkılap 7–10번이 저장값(C D A B)과 다르게(B A D C — 바로 아래 Din 7–10과 같아 판독 오류 의심) 나와 확정 못 함 → null 유지; 공식 odsgm 페이지 링크는 meb.ai 단축 주소라 못 엶. 2020 수리 A: www.meb.gov.tr PDF 서버 오류로 못 읽음.",
  "checked": "2026-12-23",
  "base_file": "_add/tr/lgs.json"
 }

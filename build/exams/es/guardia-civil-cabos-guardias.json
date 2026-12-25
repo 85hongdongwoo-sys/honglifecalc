@@ -370,7 +370,7 @@
    ],
    "annulled": [],
    "key_src": "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/PLANTILLAS-INGRESO_CABOS_-Y_GUARDIAS.-2026-2.pdf",
-   "key_checked": null,
+   "key_checked": "2026-12-25",
    "key_variants": {
     "reserva:21": "A"
    }
@@ -583,7 +583,7 @@
    ],
    "annulled": [],
    "key_src": "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/pdfs/2026/PLANTILLAS-INGRESO_CABOS_-Y_GUARDIAS.-2026-2.pdf",
-   "key_checked": null
+   "key_checked": "2026-12-25"
   },
   {
    "year": 2022,
@@ -631,7 +631,7 @@
    ]
   }
  ],
- "todo_local": "정답은 공식 PDF(guardiacivil.es)를 WebFetch 텍스트 추출로 1회 읽은 것 → key_checked=null, 리뷰어가 PDF 원본과 육안 대조 필요. PDF에 'provisional/definitiva' 표기 없음(무효 문항 표시도 없음). 모델 B 적성검사 = 모델 A의 41–80+1–40 순서(일치 확인). 문제지(cuestionario) 공식 주소 못 찾음. 철자·문법(apto/no apto, X 표시) 키는 미수록. 2016–2025 회차 미수집(2022 파일 INGRESO_GC_2022_2A/3B.PDF가 검색에 나옴—열어보지 않음). 응시자 수 없음. guardiacivil.es는 내무부 aviso legal과 같은 조건으로 보고 rehost=true(내무부 지시 기준) — GC 사이트 자체 법적고지는 미확인. [검토 2026-12-23] 지식 A·B(각 100), 영어 A(20), 적성 A(80) 공식 정답표와 전부 일치. 지식 예비 문항 101-105(B C D B D, A·B 공통)는 key에 없음 — 무효 문항 대체용이라 생성기에서 처리 필요. 영어 B·적성 B는 대조 안 함.",
+ "todo_local": "정답은 공식 PDF(guardiacivil.es)를 WebFetch 텍스트 추출로 1회 읽은 것 → key_checked=null, 리뷰어가 PDF 원본과 육안 대조 필요. PDF에 'provisional/definitiva' 표기 없음(무효 문항 표시도 없음). 모델 B 적성검사 = 모델 A의 41–80+1–40 순서(일치 확인). 문제지(cuestionario) 공식 주소 못 찾음. 철자·문법(apto/no apto, X 표시) 키는 미수록. 2016–2025 회차 미수집(2022 파일 INGRESO_GC_2022_2A/3B.PDF가 검색에 나옴—열어보지 않음). 응시자 수 없음. guardiacivil.es는 내무부 aviso legal과 같은 조건으로 보고 rehost=true(내무부 지시 기준) — GC 사이트 자체 법적고지는 미확인. [검토 2026-12-23] 지식 A·B(각 100), 영어 A(20), 적성 A(80) 공식 정답표와 전부 일치. 지식 예비 문항 101-105(B C D B D, A·B 공통)는 key에 없음 — 무효 문항 대체용이라 생성기에서 처리 필요. 영어 B·적성 B는 대조 안 함. [2026-12-25] 영어 B(20)·적성 B(80) 공식 PDF와 대조 일치(WebFetch 텍스트). 2022 모델 2A/3B 정답·2016–2025 회차: web.guardiacivil.es 는 curl 차단(프록시 403), WebFetch만 검색 결과 주소로 가능.",
  "checked": "2026-12-23",
  "merge_notes_local": [
   {
