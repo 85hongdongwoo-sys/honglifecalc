@@ -307,7 +307,7 @@ def check_page(site, data, df, cfg, links, errs):
                 shown = cfg['annulled'] if v == '*' else (cfg['open_item'] if v == '-' else (v[4:] if v.startswith('num:') else v.replace('|', '/')))
                 want = '%s %s' % (cfg['gab'], shown)
                 lab = lab.replace('&amp;', '&').replace('&lt;', '<').replace('&gt;', '>').replace('&quot;', '"').replace('&#x27;', "'")
-                m_of = re.match(r'^(?:([A-Z]+)\+)?(\d+)of:([A-Z]+)$', v)
+                m_of = re.match(r'^(?:([A-Z]+)\+)?(\d+)of:([A-Z0-9]+)$', v)
                 if m_of:  # '2of:ADE' 는 그 나라 말로 '2 aus ADE' 처럼 보임 (gen_exams.py 최종 검토 2026-12-23)
                     want = lab if (lab.startswith(cfg['gab'] + ' ') and all(x in lab for x in m_of.groups() if x) and 'of:' not in lab) else want
                 if lab != want or int(q2) != q:

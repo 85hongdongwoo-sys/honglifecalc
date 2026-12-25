@@ -610,7 +610,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                     lab = E['annulled'] if v == '*' else (E['open_item'] if v == '-' else (v[4:] if v.startswith('num:') else v.replace('|', '/')))
                     if v.startswith('num:'):
                         lab = v[4:]  # 숫자 입력 문항 (jp 医師 A074 "num:040")
-                    m_of = re.match(r'^(?:([A-Z]+)\+)?(\d+)of:([A-Z]+)$', v)
+                    m_of = re.match(r'^(?:([A-Z]+)\+)?(\d+)of:([A-Z0-9]+)$', v)
                     if m_of:  # '2of:ADE' 원문 대신 '2 aus ADE' (최종 검토 2026-12-23, de Heilpraktiker)
                         fm = L(D, 'k_nof', {'de': '{n} aus {o}', 'ja': '{o}から{n}つ', 'pt': '{n} de {o}'}.get(D['lang'][:2], '{n} of {o}'), n=m_of.group(2), o=m_of.group(3))
                         lab = (m_of.group(1) + ' + ' + fm) if m_of.group(1) else fm
