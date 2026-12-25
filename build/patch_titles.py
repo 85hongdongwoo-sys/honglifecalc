@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-25 batch (25): no-impression pages only — au/ca/nz/ph/sg/uk money and tax 'how much'; 'Calculator' kept where it is the top search (annual leave, WFH deduction, FHSS, GIC, NZ petrol, 50/30/20, UCAS, rent increase, interest rate)
+    'au/annual-leave-calculator.html': (
+        'Annual Leave Calculator Australia: How Much Have I Accrued?',
+        'Work out annual leave accrued (4 weeks a year, 5 for shiftworkers), what it is worth with 17.5% loading, and the payout and tax when your job ends.'),
+    'au/work-from-home-deduction-calculator.html': (
+        'WFH Deduction Calculator 2025-26: ATO 70c Fixed Rate',
+        'Work out your work from home deduction at the ATO fixed rate of 70c an hour, the tax it saves, the records you need and the 2026-27 $1,000 standard deduction.'),
+    'au/capital-gains-tax-calculator.html': (
+        'How Much Capital Gains Tax Will I Pay? Australia 2026-27',
+        'Enter your taxable income, the gain, any losses and whether you held it 12+ months to see CGT on shares, crypto or property, with the long-held asset discount.'),
+    'au/fhss-calculator.html': (
+        'FHSS Calculator: How Much Can I Save for a First Home?',
+        'Enter your salary and extra before-tax contributions (up to $15,000 a year counts) to see what FHSS could save for a first home, compared with a bank.'),
+    'au/hourly-to-salary-calculator.html': (
+        'Hourly Rate to Annual Salary: Australia 2026-27 Pay',
+        'Turn an hourly rate into annual, monthly, fortnightly and weekly pay, then see take-home after tax and Medicare with super on top. Enter your rate and hours.'),
+    'au/net-worth-calculator.html': (
+        'What Is My Net Worth? Australia, With Super and HELP Debt',
+        'Add up what you own, including super, and what you owe, including HELP debt, to see your net worth, home equity and debt-to-asset ratio, with worked examples.'),
+    'ca/gic-calculator.html': (
+        'GIC Calculator Canada 2026: How Much Interest Will I Earn?',
+        'Enter your deposit, rate and term to see the interest your GIC earns, compound or simple, and the tax in a regular account vs a TFSA, with CDIC limits.'),
+    'ca/luxury-tax-calculator.html': (
+        'Luxury Tax Canada: How Much on a Car Over $100,000?',
+        "Enter the price and your GST/HST rate to see Canada's luxury tax: the lesser of 10% of the price or 20% of the amount over $100,000, plus GST/HST on top."),
+    'ca/marginal-tax-rate-calculator.html': (
+        'What Is My Marginal Tax Rate? Canada 2026 by Province',
+        'Enter taxable income and province to see your 2026 combined marginal and average tax rate, the rate on capital gains and the tax on your next $1,000 of income.'),
+    'ca/net-worth-calculator.html': (
+        'Net Worth by Age in Canada: How Do You Compare?',
+        'Add up assets minus debts to see your net worth and debt-to-asset ratio, then compare it with Statistics Canada medians by age, family type and province.'),
+    'ca/oas-clawback-calculator.html': (
+        'OAS Clawback 2026: How Much Will I Repay Above $95,323?',
+        'Enter your 2026 net income and monthly OAS to see how much the 15% recovery tax takes back above $95,323, and the income where OAS disappears.'),
+    'ca/overtime-pay-calculator.html': (
+        'Overtime Pay in Canada 2026: Time and a Half by Province',
+        "Enter your hourly wage, hours and days worked to see overtime under your province's daily and weekly rules, including BC double time and NB and NL fixed rates."),
+    'ca/self-employed-tax-calculator.html': (
+        'Self-Employed Tax Canada 2026: How Much to Set Aside?',
+        'Enter net self-employment income and province to see 2026 income tax and CPP, how much to put aside each month, CPP and CPP2 maximums and instalment dates.'),
+    'ca/capital-gains-tax-calculator.html': (
+        'Capital Gains Tax Ontario 2026: How Much Will I Pay?',
+        'Enter your other income, the gain and the account type to see the tax on a capital gain in Ontario, with the inclusion rate, brackets and surtax.'),
+    'ca/canada-groceries-essentials-benefit-calculator.html': (
+        'Canada Groceries and Essentials Benefit: How Much Do I Get?',
+        'Enter marital status, children under 19 and 2025 family net income to estimate your payments from July 2026 to June 2027 under the enhanced GST/HST credit.'),
+    'ca/child-care-expense-deduction-calculator.html': (
+        'Child Care Expense Deduction: How Much Can I Claim?',
+        "Enter your child care costs, your children's ages and your income to see the deduction on line 21400 and the tax it saves in your province."),
+    'nz/fuel-cost-calculator.html': (
+        'Petrol Cost Calculator NZ: Trip Cost, Return and RUC',
+        'Enter distance, L/100 km and price per litre to see the litres and cost of a one-way or return trip, cost per person and RUC for diesel cars and EVs.'),
+    'ph/merit-scholarship-score-calculator.html': (
+        'Bagong Pilipinas Merit Scholarship: Check Your BPMSP Score',
+        "Enter your SHS GWA and parents' income to estimate your CHED ranking score (GWA × 70% + income × 30%, +10 for Special Equity Groups) and check eligibility."),
+    'ph/sss-unemployment-benefit-calculator.html': (
+        'SSS Unemployment Benefit 2026: How Much Will I Get?',
+        'Check if you qualify for the SSS involuntary separation benefit and what you get: 50% of your average monthly salary credit for up to 2 months (RA 11199).'),
+    'ph/estate-tax-calculator.html': (
+        'Estate Tax Philippines: How Much Will the Estate Pay?',
+        "Enter exclusive and conjugal property, deductions and the family home to compute estate tax on the net estate after the standard deduction and spouse's share."),
+    'sg/retirement-savings-calculator.html': (
+        'How Much Do I Need to Retire in Singapore? With CPF LIFE',
+        'Enter your yearly spending, expected CPF LIFE payout and withdrawal rate (as in the 4% rule) to see the nest egg you need, with 2026 CPF retirement sums.'),
+    'uk/50-30-20-budget-calculator.html': (
+        '50/30/20 Budget Calculator UK: Split Your Take-Home Pay',
+        'Enter your monthly take-home pay to split it into needs, wants and savings with the 50/30/20 rule, with UK salary examples and what to do if needs run over.'),
+    'uk/ucas-points-calculator.html': (
+        'UCAS Points Calculator 2027: A Levels, AS, EPQ, Highers',
+        'Pick your grades to add up UCAS Tariff points for 2026 and 2027 entry: A levels, AS, EPQ, Scottish Highers, Advanced Highers and Grade 8 music.'),
+    'en/money/rent-increase-calculator.html': (
+        'Rent Increase Calculator: New Rent by Percentage and Cap',
+        "Enter your current rent, deposit and the proposed increase in % to see the new rent and deposit, and check it against a legal cap such as Korea's 5%."),
+    'en/money/interest-rate-calculator.html': (
+        "Interest Rate Calculator: Find a Loan's Rate From Payments",
+        'Enter the loan amount, monthly payment and number of payments to work out the interest rate a loan really carries.'),
     # 2026-12-24 batch (25): no-impression pages only — en/home and en/health how much/how long/how many; 'Calculator' kept where it is the top search (dog food, deck board, allowance, running pace, calories burned, barbell plate)
     'en/home/turkey-thaw-time-calculator.html': (
         'How Long to Thaw a Turkey? Fridge or Cold Water Time',
