@@ -9,7 +9,7 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261225p'  # 시험지 PDF 출처 줄(rd-exam.js·css, 2026-12-25) / 이전: 최종 검토 13: at·ae·ph 묶음 (rd.js 오스트리아 숫자·필리핀 바이버 단추, rd-exam.js 글쓰기 칸 줄 수) (2026-12-24)
+ASSET_V = '20261225q'  # 시험지 PDF 출처 줄(rd-exam.js·css, 2026-12-25) / 이전: 최종 검토 13: at·ae·ph 묶음 (rd.js 오스트리아 숫자·필리핀 바이버 단추, rd-exam.js 글쓰기 칸 줄 수) (2026-12-24)
 
 
 def esc(s):

@@ -135,6 +135,7 @@
       if (!st.only) secs.forEach(function (s) { if (s.attempt) N -= s.attempt.to - s.attempt.from + 1 - s.attempt.n; });
       $('#rx-cnt').textContent = n + ' / ' + N;
       $('#rx-done').classList.toggle('on', !st.done && n === N);
+      if (typeof dockSync === 'function') dockSync();
     }
     grid.addEventListener('input', function (e) {
       var n = e.target.closest('input.qnum'); if (!n || st.done || paused) return;
@@ -151,6 +152,57 @@
     });
     if ($('#rx-var')) { $('#rx-var').value = st.vari; $('#rx-var').onchange = function () { st.vari = this.value; save(); }; }
     function save() { if (!st.done) ls(KEY, JSON.stringify(st)); }
+    /* 휴대폰 답안 칸 (2026-12-25): 화면 아래에 늘 붙어 있는 현재 문항 줄 + '전체 답안' 펼치기. 실제 답은 아래 답안 카드(grid) 단추를 대신 눌러 똑같이 저장·채점 */
+    var MQ = w.matchMedia ? w.matchMedia('(max-width:900px)') : null, dk = null, cur = qs[0];
+    if (MQ && grid.querySelector('.q2 button[data-o],.q2 input.qnum')) {
+      dk = d.createElement('div'); dk.className = 'mdock'; dk.id = 'rx-dock';
+      dk.innerHTML = '<div class="mdh"><b id="dk-n"></b><span id="dk-c"></span></div><div class="mdr"><button type="button" class="mdn" data-d="-1" aria-label="prev">◀</button><div class="mdo" id="dk-o"></div><button type="button" class="mdn" data-d="1" aria-label="next">▶</button></div>' +
+        '<div class="mdd" id="dk-d"></div><button type="button" class="mdf" id="dk-f">' + esc(C.r_card) + ' ▲</button>';
+      root.appendChild(dk);
+      var omrBox = root.querySelector('.omr2'), shade = d.createElement('div'); shade.className = 'mdshade'; root.appendChild(shade);
+      var closeB = d.createElement('button'); closeB.type = 'button'; closeB.className = 'mdx'; closeB.textContent = '▼'; closeB.setAttribute('aria-label', 'close'); omrBox.insertBefore(closeB, omrBox.firstChild);
+      function act0() { return st.only || qs; }
+      function open(on) { omrBox.classList.toggle('msheet', on); shade.classList.toggle('on', on); d.documentElement.classList.toggle('mdlock', on); if (on) { var r = grid.querySelector('.q2[data-q="' + cur + '"]'); if (r) r.scrollIntoView({ block: 'center' }); } }
+      $('#dk-f').onclick = function () { open(true); };
+      closeB.onclick = shade.onclick = function () { open(false); };
+      dk.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b || paused) return;
+        var A = act0(), i = A.indexOf(cur);
+        if (b.classList.contains('mdn')) { cur = A[Math.min(A.length - 1, Math.max(0, i + +b.getAttribute('data-d')))]; dockSync(); return; }
+        if (b.hasAttribute('data-j')) { cur = +b.getAttribute('data-j'); dockSync(); return; }
+        var o = b.getAttribute('data-o'); if (!o || st.done) return;
+        var row = grid.querySelector('.q2[data-q="' + cur + '"]'), rb = row && row.querySelector('button[data-o="' + o + '"]'); if (!rb) return;
+        rb.click();
+        if (!row.getAttribute('data-m') && st.marks[cur] && i < A.length - 1) setTimeout(function () { cur = A[i + 1]; dockSync(); }, 180);
+      });
+      dk.addEventListener('input', function (e) {
+        var n = e.target.closest('input'); if (!n) return;
+        var ri = grid.querySelector('.q2[data-q="' + cur + '"] input.qnum'); if (!ri) return;
+        ri.value = n.value; ri.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      /* 전체 답안에서 문항 번호를 누르면 그 문항이 '지금 문항'이 됨 */
+      grid.addEventListener('click', function (e) { var r = e.target.closest('.q2'); if (r) { cur = +r.getAttribute('data-q'); } });
+      var mqf = function () { root.classList.toggle('hasdock', MQ.matches && !st.done); if (!MQ.matches) open(false); };
+      if (MQ.addEventListener) MQ.addEventListener('change', mqf); else if (MQ.addListener) MQ.addListener(mqf);
+    }
+    function dockSync() {
+      if (!dk) return;
+      var A = st.only || qs; if (A.indexOf(cur) < 0) cur = A[0];
+      root.classList.toggle('hasdock', MQ.matches && !st.done);
+      if (st.done) { omrBoxClose(); return; }
+      var row = grid.querySelector('.q2[data-q="' + cur + '"]'), v = st.marks[cur] || '', sk = skipSet();
+      $('#dk-n').textContent = cur + ' / ' + A[A.length - 1];
+      $('#dk-c').textContent = $('#rx-cnt').textContent;
+      var oh = '';
+      if (row && row.querySelector('input.qnum')) oh = '<input type="text" class="mdin" inputmode="' + esc(row.querySelector('input.qnum').getAttribute('inputmode') || 'text') + '" value="' + esc(v) + '" aria-label="' + cur + '">';
+      else if (row) oh = $$('button[data-o]', row).map(function (b) { var o = b.getAttribute('data-o'); return '<button type="button" class="mdb' + (v.indexOf(o) >= 0 ? ' on' : '') + '" data-o="' + esc(o) + '">' + esc(o) + '</button>'; }).join('');
+      var box = $('#dk-o'); if (!(box.firstChild && box.firstChild.tagName === 'INPUT' && d.activeElement === box.firstChild)) box.innerHTML = oh;
+      box.classList.toggle('many', !!row && $$('button[data-o]', row).length > 5);
+      var dd = $('#dk-d');
+      dd.innerHTML = A.map(function (q) { return '<button type="button" data-j="' + q + '" class="' + (st.marks[q] && !sk[q] ? 'f' : '') + (q === cur ? ' c' : '') + '">' + q + '</button>'; }).join('');
+      var c = dd.querySelector('.c'); if (c) dd.scrollLeft = c.offsetLeft - dd.clientWidth / 2 + c.offsetWidth / 2;
+    }
+    function omrBoxClose() { var b = root.querySelector('.omr2'); if (b) b.classList.remove('msheet'); var sh = root.querySelector('.mdshade'); if (sh) sh.classList.remove('on'); d.documentElement.classList.remove('mdlock'); root.classList.remove('hasdock'); }
 
     /* timer */
     var paused = false, last = Date.now(), tick;

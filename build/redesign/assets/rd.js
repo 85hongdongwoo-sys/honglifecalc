@@ -289,3 +289,13 @@
     }).catch(function () {});
   }
 })();
+/* 시험 '바로 풀기': PC에서는 도구 사이트(honglife.co.kr)처럼 큰 새 창으로 열기, 휴대폰은 그대로 새 탭 (2026-12-25) */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.gomr,a.gfull'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (!window.matchMedia || !window.matchMedia('(min-width:901px)').matches) return;
+    var W = Math.min(1400, screen.availWidth || 1280), H = screen.availHeight || 800;
+    var x = window.open(a.href, 'rdxsolve', 'left=0,top=0,width=' + W + ',height=' + H);
+    if (x) { e.preventDefault(); try { x.focus(); } catch (_) {} }
+  });
+})();
