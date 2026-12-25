@@ -34,21 +34,76 @@
    "duration_min": null,
    "sections": [
     {
-     "name_local": "必須問題",
+     "name_local": "1日目① 必須問題",
      "from": 1,
      "to": 90
     },
     {
-     "name_local": "一般問題（薬学理論問題・薬学実践問題）",
+     "name_local": "1日目② 薬学理論問題",
      "from": 91,
+     "to": 150
+    },
+    {
+     "name_local": "1日目③ 薬学理論問題",
+     "from": 151,
+     "to": 195
+    },
+    {
+     "name_local": "2日目① 薬学実践問題",
+     "from": 196,
+     "to": 245
+    },
+    {
+     "name_local": "2日目② 薬学実践問題",
+     "from": 246,
+     "to": 285
+    },
+    {
+     "name_local": "2日目③ 薬学実践問題",
+     "from": 286,
      "to": 345
     }
    ],
    "files": [
     {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677927.pdf",
+     "label_local": "1日目① 必須問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677928.pdf",
+     "label_local": "1日目② 薬学理論問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677929.pdf",
+     "label_local": "1日目③ 薬学理論問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677930.pdf",
+     "label_local": "2日目① 薬学実践問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677931.pdf",
+     "label_local": "2日目② 薬学実践問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001677932.pdf",
+     "label_local": "2日目③ 薬学実践問題"
+    },
+    {
      "kind": "gabarito",
      "url": "https://www.mhlw.go.jp/content/11121000/001678033.pdf",
      "label_local": "合格基準・正答"
+    },
+    {
+     "kind": "errata",
+     "url": "https://www.mhlw.go.jp/content/001677936.pdf",
+     "label_local": "正誤表"
     }
    ],
    "key": [
@@ -338,7 +393,7 @@
     "14",
     "4",
     "25",
-    "?",
+    "2of:123",
     "23",
     "3",
     "15",
@@ -401,7 +456,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.mhlw.go.jp/content/11121000/001678033.pdf",
-   "key_checked": "2026-12-23"
+   "key_checked": "2026-12-25"
   },
   {
    "year": 2025,
@@ -410,26 +465,71 @@
    "duration_min": null,
    "sections": [
     {
-     "name_local": "必須問題",
+     "name_local": "1日目① 必須問題",
      "from": 1,
      "to": 90
     },
     {
-     "name_local": "一般問題（薬学理論問題・薬学実践問題）",
+     "name_local": "1日目② 薬学理論問題",
      "from": 91,
+     "to": 150
+    },
+    {
+     "name_local": "1日目③ 薬学理論問題",
+     "from": 151,
+     "to": 195
+    },
+    {
+     "name_local": "2日目① 薬学実践問題",
+     "from": 196,
+     "to": 245
+    },
+    {
+     "name_local": "2日目② 薬学実践問題",
+     "from": 246,
+     "to": 285
+    },
+    {
+     "name_local": "2日目③ 薬学実践問題",
+     "from": 286,
      "to": 345
     }
    ],
    "files": [
     {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455149.pdf",
+     "label_local": "1日目① 必須問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455152.pdf",
+     "label_local": "1日目② 薬学理論問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455159.pdf",
+     "label_local": "1日目③ 薬学理論問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455160.pdf",
+     "label_local": "2日目① 薬学実践問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455161.pdf",
+     "label_local": "2日目② 薬学実践問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.mhlw.go.jp/content/001455162.pdf",
+     "label_local": "2日目③ 薬学実践問題"
+    },
+    {
      "kind": "gabarito",
      "url": "https://www.mhlw.go.jp/content/001458551.pdf",
      "label_local": "合格基準及び正答について（資料2）"
-    },
-    {
-     "kind": "lista",
-     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000198928.html",
-     "label_local": "第110回 問題及び解答 페이지(미열람)"
     }
    ],
    "key": [
@@ -1026,6 +1126,6 @@
    "note_local": "공식 목록 쪽(薬剤師国家試験のページ)에서 회차별 쪽 주소 확인. 회차별 쪽은 이 세션에서 열람 거부 → 시험지·정답 문서 주소 미확보."
   }
  ],
- "todo_local": "key는 345칸 배열. 정답칸이 빈 문항 92·199·287은 '?'로 둠 — PDF에 '解なし'·'※いずれか２つ選択で正解とする'·'1,2,3※' 주석이 있으나 어느 문항인지 판독 못 함(686점=343문항이라 2문항 제외 처리 추정 — 확인 필요). 문제 PDF 주소(1日目①~2日目③)는 시험 페이지에서 아직 안 읽어 files에 없음. 출원자 수 PDF(001677949.pdf) 미확인. 시험일 2026-02-21·22. [검토 2026-12-23] 공식 문서(https://www.mhlw.go.jp/content/11121000/001677816.pdf): 問92·問199는 「採点対象から除外する」(채점 제외, 만점에서 빠짐) → \"-\"로 표시. 問287은 「複数の選択肢を正解として採点する」인데 어느 선택지인지 문서에 없음 → \"?\" 유지(정답표의 \"1,2,3※ いずれか２つ選択で正解\"이 287번일 가능성 높으나 확정 못 함). / [_add] 과거 회차 페이지 주소(공식 목록에서 확인): 109回 0000198926, 108回 0000198925, 107回 0000198924, 106回 0000198923, 102回 0000168886 (https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/…html). 검색 결과에 안 떠서 열지 못함 → 정답 미수집. / [_add2] 2025(第110回)는 _add에 정답 345칸이 이미 있음 → 이 파일의 2025 회차는 쪽 주소만 보충(fills_existing).",
+ "todo_local": "第109~102回: 정답 미수집(공식 페이지 주소만 확인: 109回 0000198926, 108回 0000198925, 107回 0000198924, 106回 0000198923, 102回 0000168886). 問287(第111回)은 공식 자료 001677949.pdf 로 \"1,2,3 いずれか２つ選択で正解\" 확정(2026-12-25).",
  "checked": "2026-12-23"
 }
