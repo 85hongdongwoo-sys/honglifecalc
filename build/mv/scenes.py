@@ -18,7 +18,7 @@ from manim import *
 
 # 바탕색은 영상마다 다르게 (파란 바탕만 쓰지 않기, 2026-12-26) — render.py 가 MV_NAME 을 넘김
 import os
-BGS = {'compound': '#3a2036', 'loan': '#26262a', 'quadratic': '#103438', 'pythagoras': '#431f2a', 'unitcircle': '#1b1b1e', 'normal': '#3f2230', 'derivative': '#133a36', 'matrix': '#33203f'}
+BGS = {'compound': '#3a2036', 'loan': '#26262a', 'quadratic': '#103438', 'pythagoras': '#431f2a', 'unitcircle': '#1b1b1e', 'normal': '#3f2230', 'derivative': '#133a36', 'matrix': '#33203f', 'monty': '#2b3620'}
 BG, TXT = BGS.get(os.environ.get('MV_NAME'), '#26262a'), '#f4f2f0'
 ICE, BLUE_, VIO, PINK_ = '#c3cbff', '#8fb4ff', '#b9a5f5', '#f4bcd3'
 GRID, AXIS = '#66606a', '#aaa3a8'
@@ -556,3 +556,58 @@ class matrix(Base):
             self.play(FadeIn(eq), run_time=.4); self.wait(2.2)
             self.play(FadeOut(VGroup(nR, mR, nL, mL, eq)), back(), run_time=.9)
         self.wait(.3)
+
+
+# ---------- 9 몬티 홀 ----------
+class monty(Base):
+    def construct(self):
+        import random
+        X, Y, W, H = (-5.6, -3.7, -1.8), -1.2, 1.35, 2.7
+
+        def door(x, c=ICE):
+            return VGroup(RoundedRectangle(corner_radius=.1, width=W, height=H, stroke_width=3, stroke_color=c, fill_color=c, fill_opacity=.2).move_to([x, Y + H / 2, 0]),
+                          Dot([x + W * .33, Y + H * .47, 0], radius=.06, color=c))
+
+        def cross(x):
+            return VGroup(seg(x - .28, Y + 1.1, x + .28, Y + 1.66, PINK_, 7), seg(x - .28, Y + 1.66, x + .28, Y + 1.1, PINK_, 7))
+        ds = [door(x) for x in X]
+        p = [frac('1', '3', x, Y + H + .95, .38, TXT) for x in X]
+        self.play(*[FadeIn(d) for d in ds], run_time=.7)
+        self.play(*[FadeIn(q) for q in p], run_time=.7)
+        self.wait(.6)
+        pick = RoundedRectangle(corner_radius=.16, width=W + .3, height=H + .3, stroke_width=6, color=PINK_).move_to([X[0], Y + H / 2, 0])
+        self.play(Create(pick), p[0].animate.set_color(PINK_), run_time=.8)
+        self.wait(.4)
+        ln = VGroup(seg(X[1] - .67, Y - .3, X[2] + .67, Y - .3, BLUE_, 4), seg(X[1] - .67, Y - .3, X[1] - .67, Y - .12, BLUE_, 4), seg(X[2] + .67, Y - .3, X[2] + .67, Y - .12, BLUE_, 4))
+        two = frac('2', '3', (X[1] + X[2]) / 2, Y - 1.2, .46, BLUE_)
+        self.play(FadeOut(p[1]), FadeOut(p[2]), Create(ln), FadeIn(two), run_time=1)
+        self.wait(1)
+        x3 = cross(X[2])
+        self.play(ds[2].animate.set_opacity(.12), FadeIn(x3), run_time=.9)
+        self.wait(.7)
+        big = frac('2', '3', X[1], Y + H + 1.02, .5, BLUE_)
+        self.play(FadeOut(ln), Transform(two, big), run_time=1.1)
+        self.wait(.6)
+        arc = CurvedArrow([X[0], Y - .3, 0], [X[1], Y - .3, 0], angle=1.1, color=BLUE_, stroke_width=6, tip_length=.24)
+        sw = RoundedRectangle(corner_radius=.16, width=W + .3, height=H + .3, stroke_width=6, color=BLUE_).move_to([X[1], Y + H / 2, 0])
+        self.play(Create(arc), FadeIn(sw), run_time=1)
+        self.wait(.5)
+        # 300판을 해 보면 1/3, 2/3 로 모인다
+        rng, st, a, N = random.Random(7), [], 0, 300
+        for i in range(1, N + 1):
+            a += rng.randrange(3) == rng.randrange(3); st.append(a / i)
+        x0, x1, y0, k = .75, 5.55, -2.5, 4.9
+        ax = VGroup(seg(x0, y0, x1, y0), seg(x0, y0, x0, y0 + k))
+        gl = VGroup(*[DashedLine([x0, y0 + k * v, 0], [x1, y0 + k * v, 0], color=GRID, stroke_width=3) for v in (1 / 3, 2 / 3)])
+        lb = VGroup(frac('1', '3', x1 + .55, y0 + k / 3, .36, PINK_), frac('2', '3', x1 + .55, y0 + k * 2 / 3, .36, BLUE_))
+        self.play(FadeIn(ax), FadeIn(gl), FadeIn(lb), run_time=.8)
+        n = ValueTracker(1)
+
+        def lines():
+            m = max(2, int(n.get_value()))
+            xs = [x0 + (x1 - x0) * i / N for i in range(1, m + 1)]
+            return [poly([(x, y0 + k * v) for x, v in zip(xs, st)], PINK_, 5), poly([(x, y0 + k * (1 - v)) for x, v in zip(xs, st)], BLUE_, 5),
+                    T(f'<i>n</i> = {m}', x1, y0 - .72, .42, ICE, 'r')]
+        self.add(redraw(lines))
+        self.play(n.animate.set_value(N), run_time=6.5, rate_func=linear)
+        self.wait(2.4)

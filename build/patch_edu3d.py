@@ -21,13 +21,18 @@ PAGES = {
     'math/dice-probability-calculator.html': ('dice', {'nn'}),
 }
 LANGS = ['en', 'ko']
+# 물통(부피 바꾸기)·주사위는 다른 언어 쪽에도: 폴더 → <html lang> 앞부분 (2026-12-27)
+MORE = {'jp': 'ja', 'zh': 'zh-hans', 'tw': 'zh-hant', 'ru': 'ru', 'hi': 'hi', 'ar': 'ar'}
+MORE_REL = {'convert/volume-converter.html', 'math/dice-roller-calculator.html', 'math/dice-probability-calculator.html'}
 
 
 def main():
     v = hashlib.sha256(open(BTN, 'rb').read()).hexdigest()[:10]
     done = 0
-    for lang in LANGS:
+    for lang in LANGS + list(MORE):
         for rel, (kind, need) in PAGES.items():
+            if lang in MORE and rel not in MORE_REL:
+                continue
             p = os.path.join(ROOT, lang, rel)
             if not os.path.exists(p):
                 continue
@@ -35,7 +40,7 @@ def main():
             if 'edu3d-btn.js' in s:
                 done += 1; continue
             hl = re.search(r'<html[^>]*\blang="([^"]+)"', s)
-            if not hl or not hl.group(1).lower().startswith(lang):
+            if not hl or not hl.group(1).lower().startswith(MORE.get(lang, lang)):
                 raise SystemExit('edu3d: unexpected lang in ' + p)
             ids = set(re.findall(r'<(?:input|select)[^>]*\bid="(\w+)"', s))
             if not need <= ids or 'id="out"' not in s:
@@ -47,8 +52,8 @@ def main():
             open(p, 'w', encoding='utf-8').write(s)
             done += 1
     print('edu3d: %d pages' % done)
-    if done < 12:
-        raise SystemExit('edu3d: expected 12 pages')
+    if done < 30:
+        raise SystemExit('edu3d: expected 30 pages')
 
 
 if __name__ == '__main__':

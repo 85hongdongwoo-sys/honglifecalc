@@ -1,5 +1,6 @@
 // 「3D로 보기」 단추 — 부피·행성·상자·주사위 계산기 결과(#out) 아래에 붙이고, 그 자리가 보일 때(또는 누를 때)만 edu3d.js(three.js 3D 화면)를 불러온다.
 // <script src="/assets/quake3d/edu3d-btn.js?v=…" data-e3="tank|solar|box|dice" defer> — 글자는 쪽 언어(html lang: ko / 그 밖은 영어)
+import { XT } from './edu3d-lang.js';
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var me = document.currentScript || document.querySelector('script[data-e3]');
@@ -32,6 +33,8 @@
     roll1: 'Roll once', roll100: 'Roll 100 times', now: 'This roll', count: 'Rolls', best: 'Most likely sum', sum: 'Sum', allSame: 'all equal (16.7% each)', only6: 'The 3D view uses six-sided dice; the calculator above uses the sides you chose.',
     diceNote: 'Bars: share you rolled · dashes: exact probability (six-sided dice, up to 5)',
   };
+  var HL = (document.documentElement.lang || '').toLowerCase(), xt = XT[/^zh-(hant|tw|hk)/.test(HL) ? 'zh-hant' : HL.slice(0, 2)];
+  if (xt && xt.btn[kind]) for (var xk in xt) T[xk] = xt[xk];
   var n = function (id) { var e = $(id); if (!e) return NaN; var v = parseFloat(String(e.value).replace(/,/g, '')); return isFinite(v) ? v : NaN; };
   var TOL = { l: 1, ml: 0.001, m3: 1000, ft3: 28.3168, in3: 0.0163871, cm3: 0.001, usgal: 3.78541, ukgal: 4.54609 };
   var PLM = { 0: -1, 1: 0, 2: 1, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: -1 }, PLA = { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: -1 }; // 몸무게 쪽: 0 달 … 8 명왕성 / 나이 쪽: 0 수성 … 8 명왕성
@@ -56,7 +59,7 @@
     'html:root body #e3-btn{position:static;min-height:30px;height:auto;width:auto;min-width:0;margin:0;letter-spacing:0;text-transform:none;font:inherit;font-size:12.5px;font-weight:400;line-height:1.2;padding:6px 12px;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;box-shadow:0 1px 3px rgba(28,33,64,.10)}' +
     'html:root body #e3-btn:hover{background:#f3f2ff}html:root body #e3-btn[aria-expanded=true]{background:#efeefe}' +
     '.e3-box{margin:10px 0 0;border:1px solid #e3e5f4;border-radius:14px;overflow:hidden;background:#fff}' +
-    '.e3-cv{position:relative;height:420px;background:#eef0fc;overflow:hidden}.e3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.e3-cv{height:330px}}' +
+    '.e3-cv{direction:ltr;position:relative;height:420px;background:#eef0fc;overflow:hidden}.e3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.e3-cv{height:330px}}' +
     '.e3-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5b6290;font-size:13px}' +
     '.e3-hint{position:absolute;left:10px;bottom:8px;font-size:12px;color:#6b70a0;pointer-events:none}.e3-dark .e3-hint{color:#aab0e0}.e3-dark .e3-wait{color:#cfd2f5}' +
     '.e3-ctl{position:absolute;right:10px;top:10px;z-index:2}html:root body .e3-ctl button{min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-size:12px;font-weight:400;padding:5px 10px;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}' +
@@ -66,7 +69,7 @@
     'html:root body .e3-sl input{width:160px;max-width:46vw;margin:0;padding:0;min-height:0;height:auto;accent-color:#6a6fd6;box-shadow:none;border:0}' +
     'html:root body .e3-go{min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-size:12.5px;font-weight:400;padding:6px 12px;border-radius:8px;border:1px solid #c9c5f3;background:#f6f6ff;color:#3c3489;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}' +
     '.e3-rd{display:flex;flex-wrap:wrap;gap:4px 18px;color:#1c2140}.e3-rd b{font-weight:500;color:#3c3489}' +
-    '.e3-bars{display:flex;align-items:flex-end;gap:3px;height:90px;border-bottom:1px solid #e3e5f4}.e3-bars i{flex:1;background:#6a6fd6;opacity:.85;border-radius:3px 3px 0 0;position:relative}' +
+    '.e3-bars,.e3-bx{direction:ltr}.e3-bars{display:flex;align-items:flex-end;gap:3px;height:90px;border-bottom:1px solid #e3e5f4}.e3-bars i{flex:1;background:#6a6fd6;opacity:.85;border-radius:3px 3px 0 0;position:relative}' +
     '.e3-bars i::after{content:"";position:absolute;left:0;right:0;bottom:var(--t);border-top:2px dashed #d6456b}.e3-bx{display:flex;justify-content:space-between;font-size:12px;color:#7a80aa}' +
     '.e3-nt{flex:1 1 100%;font-size:12px;color:#7a80aa;margin:0}.e3-hold{min-height:104px;box-sizing:border-box}.e3-cv[data-k=dice]+.e3-hold{min-height:236px}@media (max-width:600px){.e3-hold{min-height:140px}.e3-cv[data-k=solar]+.e3-hold{min-height:184px}.e3-cv[data-k=dice]+.e3-hold{min-height:240px}}.e3-note{display:none;font-size:13px;color:#5b6290;margin:8px 0 0}';
   document.head.appendChild(css);

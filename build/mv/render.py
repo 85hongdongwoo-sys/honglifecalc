@@ -9,7 +9,7 @@ OUT = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'overlay', 'assets', 
 TMP = os.environ.get('MV_TMP', '/tmp/mv')
 # 이름 → 대표 장면(초)
 POSTER = {'compound': 17, 'loan': 11, 'quadratic': 1.5, 'pythagoras': 17.5, 'unitcircle': 17.6,
-          'normal': 9, 'derivative': 19.2, 'matrix': 7.8}
+          'normal': 9, 'derivative': 19.2, 'matrix': 7.8, 'monty': 19.5}
 MAX_MP4, MAX_WEBP = 600_000, 40_000
 
 

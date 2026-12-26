@@ -69,6 +69,11 @@ WORDS = {
     'jp/math/probability-calculator.html': [('P(A and B), independent', 'AかつB（独立）'), ('P(A or B), independent', 'AまたはB（独立）'), ('P(exactly one), independent', 'ちょうど一方（独立）'), ('P(neither), independent', 'どちらでもない（独立）'), ('P(not A)', 'Aでない')],
     'jp/math/pie-chart-calculator.html': [('Rent 1200', '家賃 1200'), ('Food 450', '食費 450'), ('Transport 200', '交通費 200'), ('Utilities 150', '光熱費 150'), ('Savings 300', '貯金 300'), ('Other 200', 'その他 200')],
 }
+# 도형의 높이가 '사람 키·길이'로 옮겨진 말 고치기 (2026-12-27)
+for _l, _a, _b in (('jp', '身長', '高さ'), ('zh', '身高', '高'), ('tw', '身高', '高'), ('ru', 'Рост', 'Высота'), ('hi', 'लंबाई', 'ऊँचाई'), ('nl', 'Lengte', 'Hoogte'), ('ar', 'الطول', 'الارتفاع')):
+    for _p in ('cone', 'trapezoid', 'cylinder', 'area-of-triangle'):
+        WORDS.setdefault('%s/math/%s-calculator.html' % (_l, _p), []).extend((x % _a, x % _b) for x in (
+            '<span>%s</span><input', 'HLesc("%s")', ' %s</span></div>', '>%s</text>', '>%s → ', '<th>%s</th>'))
 n = 0
 for dp, dn, fn in os.walk(GDIR):
     for f in fn:

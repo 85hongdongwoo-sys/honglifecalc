@@ -5,14 +5,14 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import * as M from './sim3d-math.js';
 import { collSetup, HIT, AFTER } from './sim3d-sim.js';
-import { KO, EN } from './sim3d-text.js';
+import { KO, EN, pick } from './sim3d-text.js';
 
 const VIO = 0x7c81d8, BLU = 0x7ba0e4, ROSE = 0xc7769c, INK = 0x4a4f9e, PALE = 0xdfe1f7, LINE = 0xb9bdec;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 물체 색도 화면마다 다르게 — 남보라(색상 0.66)에서 옮기는 정도 (2026-12-26). 싣기는 색 설명표가 있어 그대로
-const HUES = { projectile: 0.28, incline: 0.27, collision: 0.86, pendulum: 0.3, spring: 0.32, buoyancy: 0.31, stair: 0.85, roof: 0.33 };
+const HUES = { projectile: 0.28, incline: 0.27, collision: 0.86, pendulum: 0.3, spring: 0.32, buoyancy: 0.31, stair: 0.85, roof: 0.33, cylinder: 0.82, spiral: 0.08 };
 let hue = 0;
 const std = (color, o) => new THREE.MeshStandardMaterial({ color: new THREE.Color(color).offsetHSL(hue, 0, 0), roughness: 0.65, ...o });
 
@@ -325,6 +325,57 @@ D.moon = {
   },
 };
 
+D.cylinder = {
+  ids: ['r', 'h'], calc: (v) => M.cylinder(v), live: 1,
+  sl: { k: 'h', u: '', range: (x) => { const e = 10 ** Math.floor(Math.log10(Math.max(x, 1e-9))); return [e * 0.5, Math.max(x * 2, e * 2), e / 10]; } },
+  rows: (t, f, v, r) => [[t.vol, f(r.V, 2)], [t.side, f(r.side, 2)], [t.total, f(r.total, 2)]],
+  build(S, t, f0, v, r) {
+    const f = (x) => (x !== 0 && Math.abs(x) < 1 ? (+x.toPrecision(3)).toLocaleString(t.loc, { maximumSignificantDigits: 3 }) : f0(x, 2));
+    const K = 5 / Math.max(r.w, v.h + 4 * v.r), R = v.r * K, H = v.h * K, W = r.w * K, N = 96;
+    const sm = std(VIO, { side: THREE.DoubleSide, roughness: 0.5 }), dm = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), gm = new THREE.PlaneGeometry(1, 1, N, 1), side = S.add(new THREE.Mesh(gm, sm)); side.frustumCulled = false;
+    const cap = [1, -1].map(() => S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), dm)));
+    const rl = S.line([V3(0, 0, 0), V3(0, 0, 0)], 0xffffff, 0.95), tr = S.tag('r = ' + f(v.r, 2), V3(0, 0, 0)), th = S.tag('h = ' + f(v.h, 2), V3(0, 0, 0)), tw = S.tag('2πr = ' + f(r.w, 2), V3(0, 0, 0)), ta = S.tag('πr² = ' + f(Math.PI * v.r * v.r, 2), V3(0, 0, 0));
+    const T0 = 1.6, T1 = 4.6; let was = -1;
+    return { dur: 5.2, draw(tm) {
+      const g = ease((tm - T0) / (T1 - T0)); if (g === was) return; was = g;
+      // 옆면: 앞쪽 세로줄은 그대로 두고 뒤에서 갈라 편다(곡률 (1−g)/R)
+      const k = (1 - g) / R, p = gm.attributes.position;
+      for (let i = 0; i <= N; i++) { const s = (i / N - 0.5) * W, x = k > 1e-4 ? Math.sin(s * k) / k : s, z = k > 1e-4 ? (Math.cos(s * k) - 1) / k : 0; p.setXYZ(i, x, H, z + R); p.setXYZ(i + N + 1, x, 0, z + R); }
+      p.needsUpdate = true; gm.computeVertexNormals();
+      const a = (g * Math.PI) / 2, sn = Math.sin(a) * R, cs = Math.cos(a) * R;
+      cap[0].position.set(0, H + sn, R - cs); cap[0].rotation.x = a - Math.PI / 2; cap[1].position.set(0, -sn, R - cs); cap[1].rotation.x = Math.PI / 2 - a;
+      const q = rl.geometry.attributes.position, c = cap[0].position, u = 0.012; q.setXYZ(0, c.x, c.y + u * (1 - g), c.z + u); q.setXYZ(1, R, c.y + u * (1 - g), c.z + u); q.needsUpdate = true;
+      tr.at.set(R * 0.5, c.y + 0.16 * (1 - g), c.z + 0.05); th.at.set(g < 0.5 ? R * 1.05 : W / 2, H / 2, R); tw.at.set(0, H * 0.5, R + 0.05); tw.on = g > 0.6; ta.at.set(0, -sn, R + 0.05); ta.on = g > 0.85;
+      const X = R + (W / 2 - R) * g, Y = 2 * R * g; S.frame(V3(-X, -Y, R - 2 * R * (1 - g) - 0.01), V3(X, H + Y, R), V3(0.35 * (1 - g), 0.5 * (1 - g) + 0.04, 1), 1.12 + 0.1 * (1 - g));
+      S.hud(g >= 1 ? t.net : '');
+    } };
+  },
+};
+
+D.spiral = {
+  ids: ['fh', 'sd', 'cd', 'ang', 'tt'], calc: (v) => { const r = M.spiral(v); return r && r.nr <= 200 ? r : null; }, many: (v) => v.fh > 48000, live: 1, sl: { k: 'ang', lo: 15, hi: 45, st: 0.5, u: '°' },
+  rows: (t, f, v, r) => [[t.risers, f(r.nr, 0)], [t.riser, f(r.rs, 0) + ' mm'], [t.turnAll, f(r.turn, 0) + '°'], [t.tread, f(r.tread, 0) + ' mm'], [t.clear, f(r.width, 0) + ' mm'], [t.headroom, f(r.head, 0) + ' mm']],
+  build(S, t, f, v, r) {
+    const K = 5 / Math.max(v.fh + 900, v.sd), R = (v.sd / 2) * K, C = Math.max(v.cd / 2, 12) * K, n = r.nr, Rs = r.rs * K, H = v.fh * K, A = (v.ang * Math.PI) / 180, th = Math.max(Math.min(v.tt * K, Rs * 0.8), 0.012), rail = 900 * K;
+    S.ground(20, 20); S.add(new THREE.Mesh(new THREE.CylinderGeometry(C, C, H + rail, 28), std(0x9fa3cf))).position.y = (H + rail) / 2;
+    // 부채꼴 디딤판: 모양 하나를 돌려 가며 쓴다. 마지막은 층참(90°)
+    const fan = (a) => { const s = new THREE.Shape(); s.absarc(0, 0, R, 0, a, false); s.absarc(0, 0, C * 0.9, a, 0, true); const g = new THREE.ExtrudeGeometry(s, { depth: th, bevelEnabled: false, curveSegments: 14 }); g.rotateX(-Math.PI / 2); return g; };
+    const g0 = fan(A * 0.985), m1 = std(0xa9adea), m2 = std(0xc3c7f4), tr = []; for (let i = 0; i < n - 1; i++) { const m = S.add(new THREE.Mesh(g0, i % 2 ? m1 : m2)); m.rotation.y = i * A; tr.push(m); }
+    const top = S.add(new THREE.Mesh(fan(Math.PI / 2), std(0x8d91d8))); top.rotation.y = (n - 1) * A; top.position.y = H - th;
+    const at = (u, rad) => { const a = u * A; return V3(Math.cos(a) * rad, 0, -Math.sin(a) * rad); }, hp = []; for (let i = 0; i <= (n - 1) * 6; i++) { const u = i / 6, q = at(u, R * 0.97); q.y = (u + 0.5) * Rs + rail; hp.push(q); }
+    if (hp.length > 1) S.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hp), Math.min(600, hp.length * 2), Math.max(0.018, 22 * K), 8), std(ROSE)));
+    const pg = new THREE.CylinderGeometry(9 * K, 9 * K, rail, 6), pm = std(0xd9c3d6); for (let i = 0; i < n - 1; i++) { const q = at(i + 0.5, R * 0.97), m = S.add(new THREE.Mesh(pg, pm)); m.position.set(q.x, (i + 1) * Rs + rail / 2, q.z); }
+    const ph = 1700 * K, man = new THREE.Group(), body = new THREE.Mesh(new THREE.CapsuleGeometry(ph * 0.08, ph * 0.62, 6, 16), std(ROSE)), hd = new THREE.Mesh(new THREE.SphereGeometry(ph * 0.075, 20, 14), std(0xe3b9cb)); body.position.y = ph * 0.4; hd.position.y = ph * 0.9; body.castShadow = hd.castShadow = true; man.add(body, hd); S.g.add(man);
+    S.dim(V3(-R - 0.3, 0, 0), V3(-R - 0.3, H, 0), f(v.fh, 0) + ' mm', V3(0.09, 0, 0)); S.dim(V3(-R, 0, R + 0.35), V3(R, 0, R + 0.35), f(v.sd, 0) + ' mm', V3(0, 0, 0.09));
+    const walk = Math.min((v.cd / 2 + 304.8) * K, R * 0.75), T0 = 1.2, st = Math.min(0.5, 9 / n), D0 = T0 + st * (n + 0.8);
+    S.frame(V3(-R - 0.35, 0, -R), V3(R, H + ph * 1.04, R + 0.4), V3(0.35, 0.34, 1), 1.05);
+    return { dur: D0, draw(tm) {
+      for (let i = 0; i < n - 1; i++) { const g = ease((tm - (i / n) * 0.8) / 0.4); tr[i].scale.setScalar(Math.max(1e-3, g)); tr[i].position.y = ((i + 1) * Rs - th) * (0.6 + 0.4 * g); }
+      const u = Math.max(0, Math.min(n, (tm - T0) / st)), i = Math.floor(u), k = u - i, p = at(i - 0.5 + ease(k), walk); man.position.set(p.x, Math.min(n, i + ease(k * 1.7)) * Rs + Math.sin(Math.PI * k) * Rs * 0.25, p.z); S.hud(tm > T0 ? t.step(Math.min(n, Math.round(u)), n) : '');
+    } };
+  },
+};
+
 D.geo = {
   ids: ['M', 'T', 'R'], dark: 1, sl: { k: 'T', u: '', fmt: (t, x, f) => f(x, 2) + t.h, range: (x) => { const st = x > 200 ? 1 : 0.1; return [Math.max(st, Math.round((x * 0.1) / st) * st), Math.ceil((x * 2) / st) * st, st]; } }, calc: (v) => M.geo(v),
   rows: (t, f, v, r) => [[t.orbit, f(r.r, 0) + ' km'], [t.alt, r.alt > 0 ? f(r.alt, 0) + ' km' : t.inside], [t.vel, f(r.speed, 3) + ' km/s'], [t.ratio, f(r.r / v.R, 2) + t.x]],
@@ -345,7 +396,7 @@ D.geo = {
 
 function mount(kind, box, o) {
   hue = HUES[kind] || 0;
-  const t = o.ko ? KO : EN, d = D[kind], S = stage(box, o, t, d.dark, kind), f = (n, k = 1) => { const x = Number(n); if (!Number.isFinite(x)) return '—'; const r = +x.toFixed(k); return Math.abs(x) >= 1e15 || (x !== 0 && Math.abs(x) < 0.5 * 10 ** -k) ? x.toPrecision(3) : (r === 0 ? 0 : r).toLocaleString(t.loc, { maximumFractionDigits: k }); };
+  const t = o.lang ? pick(o.lang) : o.ko ? KO : EN, d = D[kind], S = stage(box, o, t, d.dark, kind), f = (n, k = 1) => { const x = Number(n); if (!Number.isFinite(x)) return '—'; const r = +x.toFixed(k); return Math.abs(x) >= 1e15 || (x !== 0 && Math.abs(x) < 0.5 * 10 ** -k) ? x.toPrecision(3) : (r === 0 ? 0 : r).toLocaleString(t.loc, { maximumFractionDigits: k }); };
   f.fix = (n, k) => n.toLocaleString(t.loc, { minimumFractionDigits: k, maximumFractionDigits: k });
   S.lastTag = null;
   { const tag = S.tag; let lt = null; S.tag = (...a) => (lt = tag(...a)); S.lastTag = () => lt; }
@@ -359,7 +410,7 @@ function mount(kind, box, o) {
   function numbers() {
     res = d.calc(v); lab(); rg.setAttribute('aria-valuetext', ot.textContent);
     const lg = res && d.legend ? d.legend(t, res) : [];
-    out.innerHTML = res ? '<div class="s3-rd">' + d.rows(t, f, v, res).map(([a, b]) => '<span>' + esc(a) + ' <b>' + esc(b) + '</b></span>').join('') + '</div>' + (lg.length ? '<div class="s3-lg">' + lg.map(([c, x]) => '<span><i style="background:#' + c.toString(16).padStart(6, '0') + '"></i>' + esc(x) + '</span>').join('') + '</div>' : '') : '<p class="s3-nt">' + esc(t.bad) + '</p>';
+    out.innerHTML = res ? '<div class="s3-rd">' + d.rows(t, f, v, res).map(([a, b]) => '<span>' + esc(a) + ' <b>' + esc(b) + '</b></span>').join('') + '</div>' + (lg.length ? '<div class="s3-lg">' + lg.map(([c, x]) => '<span><i style="background:#' + c.toString(16).padStart(6, '0') + '"></i>' + esc(x) + '</span>').join('') + '</div>' : '') : '<p class="s3-nt">' + esc(d.many && d.many(v) ? t.tooMany : t.bad) + '</p>';
     wn.textContent = v[sl.k] !== base[sl.k] ? t.only3d : ''; wn.style.display = wn.textContent ? '' : 'none';
   }
   function draw(end) { S.clear(); S.used = null; if (!res) { S.act({ dur: 0, draw() {} }, true); return; } const a = d.build(S, t, f, v, res, o.phys, base); S.act(a, end || still()); if (still() && a.loop) S.seek(0); if (still() && !a.loop) S.seek(a.dur); }

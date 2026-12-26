@@ -102,6 +102,18 @@ export function roof({ fp, fw, pt, ov }) {
   return { area: ((fp + 2 * ov) * (fw + 2 * ov)) / c, rise12: Math.tan(pt * RAD) * 12, rafter: (fw / 2 + ov) / c, ridge: (fw / 2) * Math.tan(pt * RAD) };
 }
 
+// 원기둥 (쪽 계산기와 같은 식)
+export function cylinder({ r, h }) {
+  if (!fin(r, h) || r <= 0 || h <= 0) return null;
+  return { V: Math.PI * r * r * h, side: 2 * Math.PI * r * h, total: 2 * Math.PI * r * (r + h), w: 2 * Math.PI * r };
+}
+// 나선 계단: 단 높이는 241.3 mm(IRC) 이하가 되게 나눔, 보행선은 기둥에서 304.8 mm
+export function spiral({ fh, sd, cd, ang, tt }) {
+  if (!fin(fh, sd, cd, ang, tt) || fh <= 0 || sd <= 0 || ang <= 0 || ang > 45 || cd < 0 || tt < 0 || cd >= sd) return null;
+  const nr = Math.ceil(fh / 241.3 - 1e-9), rs = fh / nr;
+  return { nr, rs, turn: (nr - 1) * ang, tread: ((cd / 2 + 304.8) * ang * Math.PI) / 180, width: (sd - cd) / 2, head: (360 / ang) * rs - tt };
+}
+
 // 8. 달 모양·정지궤도
 export function moon({ y, mo, dd, add = 0 }) {
   if (!fin(y, mo, dd)) return null;

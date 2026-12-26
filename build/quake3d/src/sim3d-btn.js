@@ -7,10 +7,21 @@
   var kind = me && me.getAttribute('data-s3'), out = $('out');
   if (!kind || !out || $('s3-btn')) return;
   var ko = /^ko/i.test(document.documentElement.lang || '');
-  var B = ko ? { pack: '싣는 모습 3D로 보기', projectile: '날아가는 모습 3D로 보기', incline: '미끄러짐 3D로 보기', collision: '충돌 3D로 보기', pendulum: '진자 3D로 보기', spring: '용수철 3D로 보기', buoyancy: '뜨는지 3D로 보기', stair: '계단 3D로 보기', roof: '지붕 3D로 보기', moon: '달 위치 3D로 보기', geo: '정지궤도 3D로 보기' }
-    : { pack: 'See the loading in 3D', projectile: 'See the flight in 3D', incline: 'See it slide in 3D', collision: 'See the collision in 3D', pendulum: 'See the pendulum in 3D', spring: 'See the spring in 3D', buoyancy: 'See it float in 3D', stair: 'See the stairs in 3D', roof: 'See the roof in 3D', moon: 'See the Moon in 3D', geo: 'See the orbit in 3D' };
+  var B = ko ? { pack: '싣는 모습 3D로 보기', projectile: '날아가는 모습 3D로 보기', incline: '미끄러짐 3D로 보기', collision: '충돌 3D로 보기', pendulum: '진자 3D로 보기', spring: '용수철 3D로 보기', buoyancy: '뜨는지 3D로 보기', stair: '계단 3D로 보기', roof: '지붕 3D로 보기', moon: '달 위치 3D로 보기', geo: '정지궤도 3D로 보기', cylinder: '원기둥 3D로 펼쳐 보기', spiral: '나선 계단 3D로 보기' }
+    : { pack: 'See the loading in 3D', projectile: 'See the flight in 3D', incline: 'See it slide in 3D', collision: 'See the collision in 3D', pendulum: 'See the pendulum in 3D', spring: 'See the spring in 3D', buoyancy: 'See it float in 3D', stair: 'See the stairs in 3D', roof: 'See the roof in 3D', moon: 'See the Moon in 3D', geo: 'See the orbit in 3D', cylinder: 'Unroll the cylinder in 3D', spiral: 'See the spiral stairs in 3D' };
   var T = ko ? { hide: '3D 접기', hintT: '옆으로 밀어 돌리기 · 두 손가락으로 확대', hintP: '끌어서 돌리기 · 누른 뒤 휠로 확대', loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '지금은 3D 화면을 열 수 없어요. 잠시 뒤 다시 누르거나 쪽을 새로고침해 주세요. 계속 안 되면 크롬 같은 다른 브라우저에서 열어 보세요. 계산은 그대로 쓸 수 있어요.', close: '접기' }
     : { hide: 'Hide 3D', hintT: 'Swipe sideways to turn · pinch to zoom', hintP: 'Drag to turn · click, then scroll to zoom', loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'The 3D view cannot open right now. Try again in a moment or reload the page. If it still fails, open the page in another browser. The calculator keeps working.', close: 'Hide' };
+  // 원기둥만 쓰는 다른 언어 글자
+  var HL = (document.documentElement.lang || '').toLowerCase(), XL = {
+    ja: ['3Dで展開図を見る', '3Dを閉じる', '横にスワイプで回す・2本指で拡大', 'ドラッグで回す・クリック後にホイールで拡大', '3Dを読み込み中…', '3Dを読み込めませんでした。少し待ってからもう一度押してください。', '今は3Dを開けません。少し待ってからもう一度押すか、ページを再読み込みしてください。計算はそのまま使えます。', '閉じる'],
+    'zh-hant': ['用 3D 看展開圖', '收起 3D', '左右滑動旋轉・兩指縮放', '拖曳旋轉・點一下後用滾輪縮放', '3D 載入中…', '3D 載入失敗，請稍後再按一次。', '目前無法開啟 3D，請稍後再按一次或重新整理。計算功能不受影響。', '收起'],
+    zh: ['用 3D 看展开图', '收起 3D', '左右滑动旋转 · 双指缩放', '拖动旋转 · 点一下后用滚轮缩放', '3D 加载中…', '3D 加载失败，请稍后再点一次。', '暂时打不开 3D，请稍后再点一次或刷新页面。计算功能不受影响。', '收起'],
+    ru: ['Развернуть цилиндр в 3D', 'Скрыть 3D', 'Проведите вбок, чтобы повернуть · двумя пальцами — масштаб', 'Тяните, чтобы повернуть · щёлкните и крутите колесо для масштаба', 'Загрузка 3D…', 'Не удалось загрузить 3D. Попробуйте ещё раз чуть позже.', 'Сейчас 3D открыть не получается. Попробуйте ещё раз или обновите страницу. Калькулятор работает как обычно.', 'Скрыть'],
+    hi: ['3D में खोलकर देखें', '3D बंद करें', 'घुमाने के लिए बगल में स्वाइप करें · दो उँगलियों से ज़ूम', 'घुमाने के लिए खींचें · क्लिक करके व्हील से ज़ूम', '3D लोड हो रहा है…', '3D लोड नहीं हुआ। थोड़ी देर बाद फिर दबाएँ।', 'अभी 3D नहीं खुल सकता। थोड़ी देर बाद फिर दबाएँ या पेज रीलोड करें। कैलकुलेटर वैसे ही काम करेगा।', 'बंद करें'],
+    nl: ['Rol de cilinder uit in 3D', '3D verbergen', 'Veeg opzij om te draaien · knijp om te zoomen', 'Sleep om te draaien · klik en scrol om te zoomen', '3D wordt geladen…', '3D kon niet worden geladen. Probeer het zo nog eens.', '3D kan nu niet worden geopend. Probeer het opnieuw of ververs de pagina. De berekening blijft werken.', 'Verberg'],
+    ar: ['افرد الأسطوانة بعرض ثلاثي الأبعاد', 'إخفاء العرض', 'اسحب جانبيًا للتدوير · بإصبعين للتكبير', 'اسحب للتدوير · انقر ثم استخدم العجلة للتكبير', 'جارٍ تحميل العرض…', 'تعذّر تحميل العرض. حاول مرة أخرى بعد قليل.', 'لا يمكن فتح العرض ثلاثي الأبعاد الآن. حاول مرة أخرى أو أعد تحميل الصفحة. الحاسبة تعمل كالمعتاد.', 'إخفاء'],
+  }[/^zh-(hant|tw|hk)/.test(HL) ? 'zh-hant' : HL.slice(0, 2)];
+  if (XL && kind === 'cylinder') { B[kind] = XL[0]; T = { hide: XL[1], hintT: XL[2], hintP: XL[3], loading: XL[4], fail: XL[5], noGL: XL[6], close: XL[7] }; }
   if (!B[kind]) return;
   var small = 'min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-weight:400;line-height:1.2;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;text-transform:none;letter-spacing:0;';
   var css = document.createElement('style');
@@ -19,8 +30,8 @@
     'html:root body #s3-btn{position:static;' + small + 'font-size:12.5px;padding:6px 12px;box-shadow:0 1px 3px rgba(28,33,64,.10)}' +
     'html:root body #s3-btn:hover{background:#f3f2ff}html:root body #s3-btn[aria-expanded=true]{background:#efeefe}' +
     '.s3-box{margin:10px 0 0;border:1px solid #e3e5f4;border-radius:14px;overflow:hidden;background:#fff}' +
-    '.s3-cv{position:relative;height:420px;background:linear-gradient(#e9ebfb,#f5f6fe);overflow:hidden}.s3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.s3-cv{height:340px}}' +
-    '.s3-cv[data-k=pack]{background:linear-gradient(#f9dfe9,#fef5f9)}.s3-cv[data-k=projectile]{background:linear-gradient(#efe0f5,#faf5fd)}.s3-cv[data-k=incline]{background:linear-gradient(#f8e1e7,#fdf4f6)}.s3-cv[data-k=collision]{background:linear-gradient(#e6e1ef,#f7f5fb)}.s3-cv[data-k=pendulum]{background:linear-gradient(#efe3f3,#faf5fb)}.s3-cv[data-k=spring]{background:linear-gradient(#fde0dc,#fef6f4)}.s3-cv[data-k=buoyancy]{background:linear-gradient(#f7e2ee,#fdf5fa)}.s3-cv[data-k=stair]{background:linear-gradient(#ebe8ec,#f9f8fa)}.s3-cv[data-k=roof]{background:linear-gradient(#fbdfd6,#fef5f1)}' +
+    '.s3-cv{direction:ltr;position:relative;height:420px;background:linear-gradient(#e9ebfb,#f5f6fe);overflow:hidden}.s3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.s3-cv{height:340px}}' +
+    '.s3-cv[data-k=pack]{background:linear-gradient(#f9dfe9,#fef5f9)}.s3-cv[data-k=projectile]{background:linear-gradient(#efe0f5,#faf5fd)}.s3-cv[data-k=incline]{background:linear-gradient(#f8e1e7,#fdf4f6)}.s3-cv[data-k=collision]{background:linear-gradient(#e6e1ef,#f7f5fb)}.s3-cv[data-k=pendulum]{background:linear-gradient(#efe3f3,#faf5fb)}.s3-cv[data-k=spring]{background:linear-gradient(#fde0dc,#fef6f4)}.s3-cv[data-k=buoyancy]{background:linear-gradient(#f7e2ee,#fdf5fa)}.s3-cv[data-k=stair]{background:linear-gradient(#ebe8ec,#f9f8fa)}.s3-cv[data-k=cylinder]{background:linear-gradient(#f4e0f0,#fcf5fa)}.s3-cv[data-k=spiral]{background:linear-gradient(#f7e2e8,#fdf6f8)}.s3-cv[data-k=roof]{background:linear-gradient(#fbdfd6,#fef5f1)}' +
     '.s3-cv.s3-dark{background:radial-gradient(ellipse at 50% 40%,#171c40 0%,#070913 75%)}' +
     '.s3-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5b6290;font-size:13px}' +
     '.s3-hint,.s3-hud{position:absolute;left:10px;font-size:12px;line-height:1.4;color:#6b70a0;pointer-events:none}.s3-hint{bottom:8px}.s3-hud{top:12px;max-width:calc(100% - 140px);color:#3c3489;font-variant-numeric:tabular-nums}.s3-dark .s3-hint{color:#aab0e0}.s3-dark .s3-hud{color:#dfe1ff}' +
@@ -83,7 +94,7 @@
     var phys = /^(pack|projectile|incline|collision)$/.test(kind) ? load('sim3d-phys.js', __S3P_VER__, 'HLSIMPHYS').catch(function () { return null; }) : null;
     Promise.all([load('sim3d.js', __S3_VER__, 'HLSIM3D'), phys]).then(function (r) {
       if (box !== my) return;
-      try { app = r[0].mount(kind, box, { ko: ko, close: T.close, phys: r[1], onClose: fold }); ready(); }
+      try { app = r[0].mount(kind, box, { ko: ko, lang: HL, close: T.close, phys: r[1], onClose: fold }); ready(); }
       catch (e) { fail(auto, T.fail); }
     }, function () { if (box === my) fail(auto, T.fail); });
   }

@@ -25,16 +25,22 @@ PAGES = {
     'home/roof-pitch-area-calculator.html': ('roof', {'fp', 'fw', 'pt', 'ov'}),
     'science/moon-phase-calculator.html': ('moon', {'y', 'mo', 'dd'}),
     'science/geostationary-orbit-calculator.html': ('geo', {'M', 'T', 'R'}),
+    'home/spiral-staircase-calculator.html': ('spiral', {'fh', 'sd', 'cd', 'ang', 'tt'}),
+    'math/cylinder-calculator.html': ('cylinder', {'r', 'h'}),
 }
+# 한국어·영어 밖의 언어까지 붙이는 것: 폴더 → <html lang> 앞부분
+MORE = {'cylinder': {'jp': 'ja', 'zh': 'zh-hans', 'tw': 'zh-hant', 'ru': 'ru', 'hi': 'hi', 'nl': 'nl', 'ar': 'ar'}}
 LANGS = ['en', 'ko']
-EXPECT = 23
+EXPECT = 34
 
 
 def main():
     v = hashlib.sha256(open(BTN, 'rb').read()).hexdigest()[:10]
     done = 0
-    for lang in LANGS:
+    for lang in LANGS + sorted({l for m in MORE.values() for l in m}):
         for rel, (kind, need) in PAGES.items():
+            if lang not in LANGS and lang not in MORE.get(kind, {}):
+                continue
             p = os.path.join(ROOT, lang, rel)
             if not os.path.exists(p):
                 continue
@@ -42,7 +48,7 @@ def main():
             if 'sim3d-btn.js' in s:
                 done += 1; continue
             hl = re.search(r'<html[^>]*\blang="([^"]+)"', s)
-            if not hl or not hl.group(1).lower().startswith(lang):
+            if not hl or not hl.group(1).lower().startswith(MORE.get(kind, {}).get(lang, lang)):
                 raise SystemExit('sim3d: unexpected lang in ' + p)
             ids = set(re.findall(r'<(?:input|select)[^>]*\bid="(\w+)"', s))
             if not need <= ids or 'id="out"' not in s:

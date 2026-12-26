@@ -16,6 +16,7 @@ MV = os.path.join(REPO, 'overlay', 'assets', 'mv')
 META = json.load(open(os.path.join(REPO, 'build', 'mv', 'meta.json')))
 SITE = 'https://honglifecalc.com'
 DATE = '2026-12-25T00:00:00+09:00'
+DATES = {'monty': '2026-12-27T00:00:00+09:00'}
 
 LANGS = ['en', 'ko', 'ru', 'tw', 'jp', 'hi', 'zh', 'nl', 'ar']
 # 쪽 폴더 → <html lang> 앞부분 (다르면 멈춤)
@@ -32,6 +33,7 @@ COMMON = {
     'math/derivative-calculator-polynomial': ('derivative', 'derivative'),
     'math/matrix-multiplication-calculator': ('matrix', 'matrix'),
     'math/vector-calculator': ('matrix', 'vector'),
+    'math/monty-hall-problem-calculator': ('monty', 'monty'),
 }
 # 검색에 열려 있는 복리·대출 상환 쪽 (각 최대 6)
 EXTRA = {
@@ -44,6 +46,24 @@ EXTRA = {
 MIN_PAGES = 50      # 이보다 적으면 쪽 모양이 바뀐 것이므로 멈춤
 
 T = {
+ 'monty': {
+  'en': ('Why switching wins 2 times out of 3',
+         'Your first pick (pink) is right 1 time in 3, so the other two doors share the remaining 2/3. The host knows where the car is and always opens a losing door, and that whole 2/3 moves to the door left closed (blue). In 300 played games the win rates settle near 1/3 for staying and 2/3 for switching.'),
+  'ko': ('바꾸면 왜 3번 중 2번 이길까',
+         '처음 고른 문(분홍)이 맞을 확률은 1/3이고, 나머지 두 문이 2/3를 나눠 갖습니다. 진행자는 답을 알고 꽝인 문만 열기 때문에, 그 2/3가 남은 문(파랑) 하나로 모입니다. 300판을 해 보면 그대로 둘 때는 1/3, 바꿀 때는 2/3 근처로 모입니다.'),
+  'ru': ('Почему смена двери выигрывает в 2 случаях из 3',
+         'Первый выбор (розовый) верен в 1 случае из 3, а на две другие двери приходится 2/3. Ведущий знает, где приз, и всегда открывает проигрышную дверь, поэтому все 2/3 переходят к оставшейся закрытой двери (синий). За 300 игр доля побед приближается к 1/3, если не менять выбор, и к 2/3, если менять.'),
+  'tw': ('為什麼換門，3 次會贏 2 次',
+         '一開始選的門（粉紅）有 1/3 機率是對的，另外兩扇門合起來是 2/3。主持人知道答案，只會打開沒有獎的門，所以這 2/3 全部落到剩下那扇門（藍色）。玩 300 局後，不換的勝率接近 1/3，換門則接近 2/3。'),
+  'jp': ('ドアを変えると、なぜ3回に2回当たる？',
+         '最初に選んだドア（ピンク）が当たりの確率は1/3で、残り2枚を合わせると2/3です。司会者は答えを知っていて、必ずはずれのドアを開けるため、その2/3が残った1枚（青）に集まります。300回試すと、変えない場合は1/3、変える場合は2/3の近くに落ち着きます。'),
+  'hi': ('दरवाज़ा बदलने पर 3 में से 2 बार जीत क्यों',
+         'पहली पसंद (गुलाबी) के सही होने की संभावना 1/3 है और बाकी दो दरवाज़ों की मिलाकर 2/3। होस्ट को जवाब पता होता है और वह हमेशा हारने वाला दरवाज़ा खोलता है, इसलिए पूरा 2/3 बचे हुए बंद दरवाज़े (नीला) पर आ जाता है। 300 खेलों में न बदलने पर जीत 1/3 और बदलने पर 2/3 के पास पहुँचती है।'),
+  'zh': ('为什么换门，3 次能赢 2 次',
+         '一开始选的门（粉色）有 1/3 概率是对的，另外两扇门合起来是 2/3。主持人知道答案，只会打开没有奖的门，所以这 2/3 全部落到剩下那扇门（蓝色）。玩 300 局后，不换的胜率接近 1/3，换门则接近 2/3。'),
+  'ar': ('لماذا يفوز من يبدّل الباب مرتين من كل ثلاث؟',
+         'احتمال أن يكون اختيارك الأول (الوردي) صحيحًا هو الثلث، وللبابين الآخرين معًا الثلثان. المقدّم يعرف الجواب ويفتح دائمًا بابًا خاسرًا، فينتقل الثلثان كاملين إلى الباب المغلق الباقي (الأزرق). بعد 300 جولة تقترب نسبة الفوز من الثلث لمن لا يبدّل، ومن الثلثين لمن يبدّل.'),
+ },
  'compound': {
   'en': ('Simple vs compound interest over 30 years',
          'Both bars start at 100 and grow at 8% a year. Simple interest (purple) adds the same 8 each time and reaches 340; compound interest (blue) also earns interest on past interest and reaches 1,006. The gap barely shows for the first ten years, so when you use the calculator, try changing the number of years as well as the rate.'),
@@ -204,7 +224,7 @@ def block(vid, key, lang, hl, url):
     m, t = '/assets/mv/%s.mp4' % vid, '/assets/mv/%s.webp' % vid
     m += '?v=' + ver(os.path.join(MV, vid + '.mp4')); t += '?v=' + ver(os.path.join(MV, vid + '.webp'))
     ld = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': title, 'description': cap,
-          'thumbnailUrl': [SITE + t], 'uploadDate': DATE, 'duration': 'PT%dS' % round(META[vid]['dur']),
+          'thumbnailUrl': [SITE + t], 'uploadDate': DATES.get(vid, DATE), 'duration': 'PT%dS' % round(META[vid]['dur']),
           'contentUrl': SITE + m, 'url': url, 'inLanguage': hl}
     e = html.escape
     if lang == 'ar':                              # 오른쪽부터 쓰는 글 안의 공식은 왼쪽부터 읽히게 묶음
