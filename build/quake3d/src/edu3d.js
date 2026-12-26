@@ -36,16 +36,16 @@ const num = (loc) => (n, d = 1) => Number(n).toLocaleString(loc, { maximumFracti
 
 // 1. 물통 — 리터를 넣으면 물이 차오름
 function tank(box, o) {
-  const t = o.t, f = num(t.loc), S = stage(box, [0, 2.2, 4.2], t, o.onClose);
+  const t = o.t, f = num(t.loc), S = stage(box, [0, 2.2, 4.2], t, o.onClose, ['linear-gradient(#0c3a4e,#04161f)', 1]);
   S.o.target.set(0, 0.9, 0);
   const R = 0.8, H = 1.8;
   const glass = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 64, 1, true), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.22, roughness: 0.05, side: THREE.DoubleSide }));
   glass.position.y = H / 2; S.s.add(glass);
-  const rim = new THREE.Mesh(new THREE.TorusGeometry(R, 0.02, 8, 64), new THREE.MeshStandardMaterial({ color: VIOLET })); rim.rotation.x = Math.PI / 2; rim.position.y = H; S.s.add(rim);
-  S.s.add(new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.04, 64), new THREE.MeshStandardMaterial({ color: VIOLET })));
+  const rim = new THREE.Mesh(new THREE.TorusGeometry(R, 0.02, 8, 64), new THREE.MeshStandardMaterial({ color: 0xf4f4f8 })); rim.rotation.x = Math.PI / 2; rim.position.y = H; S.s.add(rim);
+  S.s.add(new THREE.Mesh(new THREE.CylinderGeometry(R, R, 0.04, 64), new THREE.MeshStandardMaterial({ color: 0xf4f4f8 })));
   const water = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.97, R * 0.97, 1, 64), new THREE.MeshPhysicalMaterial({ color: 0x5b8cf0, transparent: true, opacity: 0.75, roughness: 0.1 }));
   S.s.add(water);
-  for (let i = 1; i <= 4; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.012, 0.012), new THREE.MeshBasicMaterial({ color: VIOLET })); m.position.set(R + 0.08, H * i / 5, 0); S.s.add(m); }
+  for (let i = 1; i <= 4; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.012, 0.012), new THREE.MeshBasicMaterial({ color: 0xf4f4f8 })); m.position.set(R + 0.08, H * i / 5, 0); S.s.add(m); }
   const L0 = Math.max(0, o.read().liters || 0), pickC = (t.tanks.find(([v]) => v >= L0) || t.tanks[t.tanks.length - 1])[0];
   S.bar.innerHTML = '<label class="e3-sel">' + esc(t.tankSize) + ' <select data-c>' + t.tanks.map(([v, n]) => '<option value="' + v + '"' + (v === pickC ? ' selected' : '') + '>' + esc(n) + '</option>').join('') + '</select></label><div data-r></div><p class="e3-nt">' + esc(t.tankNote) + '</p>';
   const sel = S.bar.querySelector('[data-c]'), out = S.bar.querySelector('[data-r]');
@@ -74,7 +74,7 @@ const PL = [ // [크기(지구=1), 거리 AU, 중력(지구=1) = 계산기 쪽�
   [4.01, 19.2, 0.886133, 0x8fd6e0, 30685.4],
   [3.88, 30.05, 1.121688, 0x4a6ef0, 60189.018]];
 function solar(box, o) {
-  const t = o.t, f = num(t.loc), S = stage(box, [0, 38, 58], t, o.onClose, ['radial-gradient(ellipse at 50% 40%,#141a3a 0%,#05070f 70%)', 1]);
+  const t = o.t, f = num(t.loc), S = stage(box, [0, 38, 58], t, o.onClose, ['#000', 1]);
   { const g = new THREE.BufferGeometry(), N = 1800, a = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const u = Math.random() * 2 - 1, th = Math.random() * 6.283, r = 900 + Math.random() * 600, q = Math.sqrt(1 - u * u); a[i * 3] = r * q * Math.cos(th); a[i * 3 + 1] = r * u; a[i * 3 + 2] = r * q * Math.sin(th); } g.setAttribute('position', new THREE.BufferAttribute(a, 3)); S.s.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0xdfe3ff, size: 1.6, sizeAttenuation: false }))); }
   const sun = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), new THREE.MeshBasicMaterial({ color: 0xffc94a })); S.s.add(sun);
   S.s.add(new THREE.PointLight(0xffffff, 3, 0, 0));
@@ -114,11 +114,11 @@ function solar(box, o) {
 
 // 3. 상자 전개도 — 가로·세로·높이 그대로, 막대로 접기
 function boxNet(box, o) {
-  const t = o.t, f = num(t.loc), S = stage(box, [4.2, 5, 5.6], t, o.onClose, ['#f1efea']);
-  const mat = new THREE.MeshStandardMaterial({ color: 0xc8a273, side: THREE.DoubleSide, roughness: 0.92 });
-  const edge = new THREE.LineBasicMaterial({ color: 0x8a6a42 });
+  const t = o.t, f = num(t.loc), S = stage(box, [4.2, 5, 5.6], t, o.onClose, ['#000', 1]);
+  const mat = new THREE.MeshStandardMaterial({ color: 0xa9a3ea, side: THREE.DoubleSide, roughness: 0.92 });
+  const edge = new THREE.LineBasicMaterial({ color: 0xffffff });
   const root = new THREE.Group(); S.s.add(root);
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(20, 20), new THREE.MeshStandardMaterial({ color: 0xf4f2ee, roughness: 1 })); ground.rotation.x = -Math.PI / 2; ground.position.y = -0.002; S.s.add(ground);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(20, 20), new THREE.MeshBasicMaterial({ color: 0x000000 })); ground.rotation.x = -Math.PI / 2; ground.position.y = -0.002; S.s.add(ground);
   const panel = (w, h) => { const g = new THREE.Group(); const p = new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat); p.rotation.x = -Math.PI / 2; p.position.z = -h / 2; g.add(p); const e = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(w, h)), edge); e.rotation.x = -Math.PI / 2; e.position.z = -h / 2; e.position.y = 0.001; g.add(e); return g; };
   S.bar.innerHTML = '<label class="e3-sl">' + esc(t.fold) + ' <input type="range" min="0" max="1" step="0.01" value="0.6" data-f></label><div data-r></div><p class="e3-nt">' + esc(t.boxNote) + '</p>';
   const fd = S.bar.querySelector('[data-f]'), out = S.bar.querySelector('[data-r]');
@@ -151,8 +151,8 @@ function boxNet(box, o) {
 
 // 4. 주사위 — 굴리기, 100번 굴리기, 합의 분포(막대)와 이론 확률(점선)
 function dice(box, o) {
-  const t = o.t, f = num(t.loc), S = stage(box, [0, 7.5, 3.8], t, o.onClose, ['#1c2150', 1]);
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshStandardMaterial({ color: 0x252b63, roughness: 0.95 })); floor.rotation.x = -Math.PI / 2; S.s.add(floor);
+  const t = o.t, f = num(t.loc), S = stage(box, [0, 7.5, 3.8], t, o.onClose, ['#000', 1]);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshBasicMaterial({ color: 0x000000 })); floor.rotation.x = -Math.PI / 2; S.s.add(floor);
   const face = (n) => {
     const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 128, 128); g.fillStyle = n === 1 ? '#d6456b' : '#3b3f9a';
     const P = { 1: [[64, 64]], 2: [[34, 34], [94, 94]], 3: [[30, 30], [64, 64], [98, 98]], 4: [[34, 34], [94, 34], [34, 94], [94, 94]], 5: [[32, 32], [96, 32], [64, 64], [32, 96], [96, 96]], 6: [[34, 28], [94, 28], [34, 64], [94, 64], [34, 100], [94, 100]] }[n];

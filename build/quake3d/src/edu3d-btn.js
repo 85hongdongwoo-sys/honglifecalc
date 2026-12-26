@@ -59,9 +59,9 @@ import { XT } from './edu3d-lang.js';
     'html:root body #e3-btn{position:static;min-height:30px;height:auto;width:auto;min-width:0;margin:0;letter-spacing:0;text-transform:none;font:inherit;font-size:12.5px;font-weight:400;line-height:1.2;padding:6px 12px;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;box-shadow:0 1px 3px rgba(28,33,64,.10)}' +
     'html:root body #e3-btn:hover{background:#f3f2ff}html:root body #e3-btn[aria-expanded=true]{background:#efeefe}' +
     '.e3-box{margin:10px 0 0;border:1px solid #e3e5f4;border-radius:14px;overflow:hidden;background:#fff}' +
-    '.e3-cv{direction:ltr;position:relative;height:420px;background:#eef0fc;overflow:hidden}.e3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.e3-cv{height:330px}}' +
-    '.e3-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5b6290;font-size:13px}' +
-    '.e3-hint{position:absolute;left:10px;bottom:8px;font-size:12px;color:#6b70a0;pointer-events:none}.e3-dark .e3-hint{color:#aab0e0}.e3-dark .e3-wait{color:#cfd2f5}' +
+    '.e3-cv{direction:ltr;position:relative;height:420px;background:#000;overflow:hidden}.e3-cv canvas{display:block;width:100%;height:100%;touch-action:none}@media (max-width:600px){.e3-cv{height:330px}}' +
+    '.e3-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px}' +
+    '.e3-hint{position:absolute;left:10px;bottom:8px;font-size:12px;color:#6b70a0;pointer-events:none}.e3-dark .e3-hint{color:#d8d6de}' +
     '.e3-ctl{position:absolute;right:10px;top:10px;z-index:2}html:root body .e3-ctl button{min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-size:12px;font-weight:400;padding:5px 10px;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;box-shadow:none;text-transform:none;letter-spacing:0}' +
     '.e3-bar{padding:10px 14px 12px;font-size:13px;color:#5b6290;line-height:1.55;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}' +
     '.e3-bar>div{flex:1 1 100%}.e3-sl,.e3-sel{display:flex;align-items:center;gap:8px;margin:0;font-weight:400;flex-wrap:wrap}' +

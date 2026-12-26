@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""물리·모양·천문 계산기 23쪽(영어 12 + 한국어 11)에 움직이는 「3D로 보기」 단추 스크립트 1줄을 붙인다 (2026-12-25).
+"""물리·모양·천문·도형 계산기 56쪽에 움직이는 「3D로 보기」 단추 스크립트 1줄을 붙인다 (2026-12-25).
 
 - 단추: /assets/quake3d/sim3d-btn.js (build/quake3d 에서 만듦, 누를 때만 sim3d.js·sim3d-phys.js 를 불러옴)
 - 제목·설명·본문·구조화 자료는 건드리지 않음. </body> 앞에 script 태그 하나만 (다시 돌려도 한 번만).
@@ -27,11 +27,16 @@ PAGES = {
     'science/geostationary-orbit-calculator.html': ('geo', {'M', 'T', 'R'}),
     'home/spiral-staircase-calculator.html': ('spiral', {'fh', 'sd', 'cd', 'ang', 'tt'}),
     'math/cylinder-calculator.html': ('cylinder', {'r', 'h'}),
+    'math/cone-calculator.html': ('cone', {'r', 'r2', 'h'}),
+    'math/sphere-calculator.html': ('sphere', {'r'}),
+    'math/pyramid-calculator.html': ('pyramid', {'a', 'b', 'h'}),
+    'math/torus-calculator.html': ('torus', {'R', 'r'}),
 }
 # 한국어·영어 밖의 언어까지 붙이는 것: 폴더 → <html lang> 앞부분
 MORE = {'cylinder': {'jp': 'ja', 'zh': 'zh-hans', 'tw': 'zh-hant', 'ru': 'ru', 'hi': 'hi', 'nl': 'nl', 'ar': 'ar'}}
+MORE['cone'] = MORE['sphere'] = MORE['cylinder']
 LANGS = ['en', 'ko']
-EXPECT = 34
+EXPECT = 56
 
 
 def main():

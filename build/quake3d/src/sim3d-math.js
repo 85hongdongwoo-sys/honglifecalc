@@ -107,6 +107,18 @@ export function cylinder({ r, h }) {
   if (!fin(r, h) || r <= 0 || h <= 0) return null;
   return { V: Math.PI * r * r * h, side: 2 * Math.PI * r * h, total: 2 * Math.PI * r * (r + h), w: 2 * Math.PI * r };
 }
+export function cone({ r, r2, h }) {
+  if (!fin(r, r2, h) || r < 0 || r2 < 0 || r + r2 <= 0 || h <= 0) return null;
+  const L = Math.hypot(h, r - r2), side = Math.PI * (r + r2) * L;
+  return { V: (Math.PI * h * (r * r + r * r2 + r2 * r2)) / 3, L, side, total: side + Math.PI * (r * r + r2 * r2) };
+}
+export function sphere({ r }) { return fin(r) && r > 0 ? { V: (4 / 3) * Math.PI * r ** 3, total: 4 * Math.PI * r * r, disc: Math.PI * r * r } : null; }
+export function pyramid({ a, b, h }) {
+  if (!fin(a, b, h) || a <= 0 || b <= 0 || h <= 0) return null;
+  const sa = Math.hypot(h, b / 2), sb = Math.hypot(h, a / 2);
+  return { V: (a * b * h) / 3, total: a * b + a * sa + b * sb, base: a * b, sa, sb };
+}
+export function torus({ R, r }) { return fin(R, r) && R > 0 && r > 0 ? { V: 2 * Math.PI ** 2 * R * r * r, total: 4 * Math.PI ** 2 * R * r, len: 2 * Math.PI * R, cut: Math.PI * r * r } : null; }
 // 나선 계단: 단 높이는 241.3 mm(IRC) 이하가 되게 나눔, 보행선은 기둥에서 304.8 mm
 export function spiral({ fh, sd, cd, ang, tt }) {
   if (!fin(fh, sd, cd, ang, tt) || fh <= 0 || sd <= 0 || ang <= 0 || ang > 45 || cd < 0 || tt < 0 || cd >= sd) return null;

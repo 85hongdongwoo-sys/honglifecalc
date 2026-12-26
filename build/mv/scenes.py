@@ -16,10 +16,10 @@ import re
 import numpy as np
 from manim import *
 
-# 바탕색은 영상마다 다르게 (파란 바탕만 쓰지 않기, 2026-12-26) — render.py 가 MV_NAME 을 넘김
+# 바탕은 모두 검정, 글자는 흰색 (사용자 결정, 2026-12-27). 특별한 것만 BGS 에 이름: 색으로 적는다 — render.py 가 MV_NAME 을 넘김
 import os
-BGS = {'compound': '#3a2036', 'loan': '#26262a', 'quadratic': '#103438', 'pythagoras': '#431f2a', 'unitcircle': '#1b1b1e', 'normal': '#3f2230', 'derivative': '#133a36', 'matrix': '#33203f', 'monty': '#2b3620'}
-BG, TXT = BGS.get(os.environ.get('MV_NAME'), '#26262a'), '#f4f2f0'
+BGS = {}
+BG, TXT = BGS.get(os.environ.get('MV_NAME'), '#000000'), '#ffffff'
 ICE, BLUE_, VIO, PINK_ = '#c3cbff', '#8fb4ff', '#b9a5f5', '#f4bcd3'
 GRID, AXIS = '#66606a', '#aaa3a8'
 config.background_color = BG

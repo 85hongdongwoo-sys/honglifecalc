@@ -7,17 +7,17 @@ import * as M from './sim3d-math.js';
 import { collSetup, HIT, AFTER } from './sim3d-sim.js';
 import { KO, EN, pick } from './sim3d-text.js';
 
-const VIO = 0x7c81d8, BLU = 0x7ba0e4, ROSE = 0xc7769c, INK = 0x4a4f9e, PALE = 0xdfe1f7, LINE = 0xb9bdec;
+const VIO = 0x7c81d8, BLU = 0x7ba0e4, ROSE = 0xc7769c, INK = 0xf4f4f8, PALE = 0x3b3a42, LINE = 0xa3a1ad; // 검은 바탕 기준 (2026-12-27): 선은 흰색, 받침은 어두운 보라
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 물체 색도 화면마다 다르게 — 남보라(색상 0.66)에서 옮기는 정도 (2026-12-26). 싣기는 색 설명표가 있어 그대로
-const HUES = { projectile: 0.28, incline: 0.27, collision: 0.86, pendulum: 0.3, spring: 0.32, buoyancy: 0.31, stair: 0.85, roof: 0.33, cylinder: 0.82, spiral: 0.08 };
+const HUES = { projectile: 0.28, incline: 0.27, collision: 0.86, pendulum: 0.3, spring: 0.32, buoyancy: 0.31, stair: 0.85, roof: 0.33, cylinder: 0.82, spiral: 0.08, cone: 0.9, sphere: 0, pyramid: 0.93, torus: 0.86 };
 let hue = 0;
 const std = (color, o) => new THREE.MeshStandardMaterial({ color: new THREE.Color(color).offsetHSL(hue, 0, 0), roughness: 0.65, ...o });
 
 function stage(box, o, t, dark, kind) {
-  box.innerHTML = '<div class="s3-cv' + (dark ? ' s3-dark' : '') + '" data-k="' + kind + '"><div class="s3-tags" aria-hidden="true"></div><div class="s3-hud"></div><div class="s3-ctl"><button type="button" data-a>' + esc(still() ? t.play : t.again) + '</button><button type="button" data-x>' + esc(o.close) + '</button></div><span class="s3-hint">' + esc(matchMedia('(pointer: coarse)').matches ? t.drag : t.dragPc) + '</span></div><div class="s3-bar"></div>';
+  box.innerHTML = '<div class="s3-cv s3-dark" data-k="' + kind + '"><div class="s3-tags" aria-hidden="true"></div><div class="s3-hud"></div><div class="s3-ctl"><button type="button" data-a>' + esc(still() ? t.play : t.again) + '</button><button type="button" data-x>' + esc(o.close) + '</button></div><span class="s3-hint">' + esc(matchMedia('(pointer: coarse)').matches ? t.drag : t.dragPc) + '</span></div><div class="s3-bar"></div>';
   const cv = box.querySelector('.s3-cv'), bar = box.querySelector('.s3-bar'), hud = box.querySelector('.s3-hud'), tl = box.querySelector('.s3-tags');
   box.querySelector('[data-x]').addEventListener('click', o.onClose);
   const r = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -35,7 +35,7 @@ function stage(box, o, t, dark, kind) {
     add(m, cast) { g.add(m); if (!dark && cast !== 0) { m.castShadow = m.receiveShadow = true; } return m; },
     box(w, h, d, mat, x = 0, y = 0, z = 0) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); return S.add(m); },
     line(pts, color = INK, op = 0.8) { const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color, transparent: true, opacity: op })); g.add(l); return l; },
-    ground(w, d, y = 0, x = 0, z = 0) { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.ShadowMaterial({ color: 0x3b3f8a, opacity: 0.2 })); m.rotation.x = -Math.PI / 2; m.position.set(x, y - 0.004, z); m.receiveShadow = true; g.add(m); return m; },
+    ground(w, d, y = 0, x = 0, z = 0) { const n = Math.max(w, d), m = new THREE.GridHelper(n, Math.round(n), 0x3a3942, 0x26252c); m.position.set(x, y - 0.004, z); g.add(m); return m; },
     tag(text, at, cls) { const e = document.createElement('span'); e.className = 's3-tag' + (cls ? ' ' + cls : ''); e.textContent = text; tl.appendChild(e); const q = { e, at: at.clone(), set(x) { if (e.textContent !== x) e.textContent = x; }, on: true }; tags.push(q); return q; },
     // 치수선: 두 점 사이 선 + 양 끝 눈금 + 가운데 글자
     dim(a, b, text, tick, cls) { const n = tick.clone(); S.line([a, b]); for (const p of [a, b]) S.line([p.clone().add(n), p.clone().sub(n)]); return S.tag(text, a.clone().add(b).multiplyScalar(0.5), cls); },
@@ -138,11 +138,11 @@ D.projectile = {
   rows: (t, f, v, r) => [[t.range, f(r.range, 2) + ' m'], [t.flight, f(r.tf, 2) + t.s]].concat(r.vy >= 0 ? [[t.hmax, f(r.hmax, 2) + ' m']] : [], [[t.impact, f(r.impact, 2) + ' m/s']]),
   build(S, t, f, v, r, P) {
     const Sc = Math.max(Math.abs(r.range), r.hmax, 1e-6) / 10, X = r.range / Sc, H = v.h0 / Sc, top = Math.max(H, r.vy >= 0 ? r.hmax / Sc : H), R = 0.16, dir = X < 0 ? -1 : 1, x0 = Math.min(0, X), x1 = Math.max(0, X);
-    S.ground(40, 16, 0, X / 2, 0); const gr = new THREE.GridHelper(20, 20, 0xc9ccf0, 0xe0e2f7); gr.position.set(X / 2, 0.002, 0); S.g.add(gr);
+    const gr = new THREE.GridHelper(20, 20, 0x55535f, 0x302f37); gr.position.set(X / 2, 0.002, 0); S.g.add(gr);
     if (H > 0.02) S.box(1, H, 1.2, std(PALE), -0.5 * dir + 0.16 * dir, H / 2, 0);
     const br = S.add(new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.17, 0.75, 24), std(INK))), a = (v.th * Math.PI) / 180; br.position.set(-Math.cos(a) * 0.3, H + R - Math.sin(a) * 0.3 + 0.02, 0); br.rotation.z = a - Math.PI / 2; if (br.position.y < 0.2) br.position.y = 0.2;
     const pt = (tm) => { const q = r.at(tm); return V3(q[0] / Sc, Math.max(0, q[1] / Sc) + R, 0); };
-    const N = r.tf > 0 ? 80 : 0; if (N) { const path = new THREE.Line(new THREE.BufferGeometry().setFromPoints([...Array(N + 1)].map((_, i) => pt((r.tf * i) / N))), new THREE.LineDashedMaterial({ color: 0x9196dd, dashSize: 0.16, gapSize: 0.12 })); path.computeLineDistances(); S.g.add(path); }
+    const N = r.tf > 0 ? 80 : 0; if (N) { const path = new THREE.Line(new THREE.BufferGeometry().setFromPoints([...Array(N + 1)].map((_, i) => pt((r.tf * i) / N))), new THREE.LineDashedMaterial({ color: 0xd9d8e6, dashSize: 0.16, gapSize: 0.12 })); path.computeLineDistances(); S.g.add(path); }
     const ball = S.add(new THREE.Mesh(new THREE.SphereGeometry(R, 32, 20), std(ROSE, { roughness: 0.35 })));
     const K = 16, dots = new THREE.InstancedMesh(new THREE.SphereGeometry(0.055, 12, 8), std(BLU), K), m = new THREE.Matrix4(); S.g.add(dots); dots.count = 0; dots.frustumCulled = false;
     for (let i = 0; i < K; i++) { const q = pt((r.tf * i) / K); dots.setMatrixAt(i, m.makeTranslation(q.x, q.y, q.z)); }
@@ -213,7 +213,7 @@ D.pendulum = {
     const lm = D.pendulum.sl.range(base.l)[1], vl = 0.4 + 2.7 * (v.l / lm), sw = M.swing(v.th), a0 = (Math.max(-175, Math.min(175, v.th)) * Math.PI) / 180, top = 3.6, br = 0.2;
     S.ground(14, 10); S.box(3.2, 0.12, 1.7, std(PALE), 0, 0.06, -0.1); const post = std(0x9fa3cf); S.box(0.12, top + 0.1, 0.12, post, 0, (top + 0.1) / 2, -0.7); S.box(0.12, 0.12, 0.85, post, 0, top + 0.1, -0.34);
     const pv = V3(0, top, 0), A = new THREE.Group(); A.position.copy(pv); S.g.add(A); const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, vl, 8), std(INK)); rod.position.y = -vl / 2; rod.castShadow = true; const bob = new THREE.Mesh(new THREE.SphereGeometry(br, 40, 24), std(VIO, { roughness: 0.35 })); bob.position.y = -vl; bob.castShadow = true; A.add(rod, bob);
-    S.line([...Array(41)].map((_, i) => { const q = a0 * (1 - i / 20); return V3(Math.sin(q) * vl, top - Math.cos(q) * vl, 0); }), 0x9196dd, 0.7);
+    S.line([...Array(41)].map((_, i) => { const q = a0 * (1 - i / 20); return V3(Math.sin(q) * vl, top - Math.cos(q) * vl, 0); }), 0xd9d8e6, 0.7);
     S.line([pv, V3(0, top - vl - 0.25, 0)], LINE, 0.9); S.tag(f(v.th, 1) + '°', V3(Math.sin(a0 / 2) * (vl + 0.42), top - Math.cos(a0 / 2) * (vl + 0.42), 0)); const tl = S.tag(f(v.l, 2) + ' m', V3(0, 0, 0));
     const k = M.rate(M.pendulum(base).T, 1.1, 6), sp = t.speed(k), wx = Math.max(1.3, Math.abs(Math.sin(a0)) * vl + 0.4, Math.abs(a0) > Math.PI / 2 ? vl + 0.4 : 0);
     S.frame(V3(-wx, 0, -0.6), V3(wx, Math.abs(a0) > Math.PI / 2 ? top + vl * -Math.cos(a0) + 0.4 : top + 0.35, 0.5), V3(0.3, 0.12, 1), 1.08);
@@ -314,7 +314,7 @@ D.moon = {
     S.line([...Array(97)].map((_, i) => V3(Math.cos((i / 48) * Math.PI) * O, 0, Math.sin((i / 48) * Math.PI) * O)), 0x9aa0ee, 0.6); for (let i = -1; i <= 1; i++) S.line([V3(-6.4, 0, i * 0.7), V3(-5, 0, i * 0.7)], 0xe9d8ff, 0.7);
     S.tag(t.sun, V3(-8, -1.9, 0)); S.tag(t.earth, V3(0, -1.45, 0)); const tm0 = S.tag(t.moon, V3(0, 0, 0)), ins = document.createElement('div'); ins.className = 's3-ins'; ins.innerHTML = '<i></i><span>' + esc(t.fromEarth) + '</span>'; S.cv.querySelector('.s3-tags').appendChild(ins);
     const s2 = S.s2 || (S.s2 = new THREE.Scene()), c2 = new THREE.PerspectiveCamera(30, 1, 0.1, 20), ph = { a: 0 }; // 지구에서 본 달: 같은 햇빛, 지구 자리에서 달 쪽을 봄
-    s2.clear(); const L2 = new THREE.DirectionalLight(0xffffff, 3); L2.position.set(-10, 0, 0); s2.add(L2, new THREE.AmbientLight(0x9aa0ee, 0.16)); const m2 = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), mm); s2.add(m2); s2.background = new THREE.Color(0x0b0e22); S.trash.push(m2.geometry);
+    s2.clear(); const L2 = new THREE.DirectionalLight(0xffffff, 3); L2.position.set(-10, 0, 0); s2.add(L2, new THREE.AmbientLight(0x9aa0ee, 0.16)); const m2 = new THREE.Mesh(new THREE.SphereGeometry(1, 48, 32), mm); s2.add(m2); s2.background = new THREE.Color(0x000000); S.trash.push(m2.geometry);
     S.over = () => { const h = S.cv.clientHeight, w = 104; S.r.setScissorTest(true); S.r.setScissor(11, h - 11 - w, w, w); S.r.setViewport(11, h - 11 - w, w, w); S.r.render(s2, c2); S.r.setScissorTest(false); };
     S.frame(V3(-9.2, -1, -7.4), V3(4.8, 1, 4.2), V3(0.12, 0.8, 1), 1.04);
     return { dur: 7, draw(n) {
@@ -347,7 +347,7 @@ D.cylinder = {
       const q = rl.geometry.attributes.position, c = cap[0].position, u = 0.012; q.setXYZ(0, c.x, c.y + u * (1 - g), c.z + u); q.setXYZ(1, R, c.y + u * (1 - g), c.z + u); q.needsUpdate = true;
       tr.at.set(R * 0.5, c.y + 0.16 * (1 - g), c.z + 0.05); th.at.set(g < 0.5 ? R * 1.05 : W / 2, H / 2, R); tw.at.set(0, H * 0.5, R + 0.05); tw.on = g > 0.6; ta.at.set(0, -sn, R + 0.05); ta.on = g > 0.85;
       const X = R + (W / 2 - R) * g, Y = 2 * R * g; S.frame(V3(-X, -Y, R - 2 * R * (1 - g) - 0.01), V3(X, H + Y, R), V3(0.35 * (1 - g), 0.5 * (1 - g) + 0.04, 1), 1.12 + 0.1 * (1 - g));
-      S.hud(g >= 1 ? t.net : '');
+      S.hud(g >= 1 ? t.unroll : '');
     } };
   },
 };
@@ -372,6 +372,96 @@ D.spiral = {
     return { dur: D0, draw(tm) {
       for (let i = 0; i < n - 1; i++) { const g = ease((tm - (i / n) * 0.8) / 0.4); tr[i].scale.setScalar(Math.max(1e-3, g)); tr[i].position.y = ((i + 1) * Rs - th) * (0.6 + 0.4 * g); }
       const u = Math.max(0, Math.min(n, (tm - T0) / st)), i = Math.floor(u), k = u - i, p = at(i - 0.5 + ease(k), walk); man.position.set(p.x, Math.min(n, i + ease(k * 1.7)) * Rs + Math.sin(Math.PI * k) * Rs * 0.25, p.z); S.hud(tm > T0 ? t.step(Math.min(n, Math.round(u)), n) : '');
+    } };
+  },
+};
+
+// 도형 넷(원뿔·구·피라미드·도넛): 흰 선 + 색 면. 위 칸 숫자 그대로의 비율로 그린다
+const small = (t, f0) => (x) => (x !== 0 && Math.abs(x) < 1 ? (+x.toPrecision(3)).toLocaleString(t.loc, { maximumSignificantDigits: 3 }) : f0(x, 2));
+const grow = (x) => { const e = 10 ** Math.floor(Math.log10(Math.max(x, 1e-9))); return [e * 0.5, Math.max(x * 2, e * 2), e / 10]; };
+const BX = new THREE.Box3(), B2 = new THREE.Box3();
+const fitTo = (S, ms, dir, pad) => { BX.makeEmpty(); for (const m of ms) { if (!m.visible) continue; if (m.userData.live) m.geometry.computeBoundingBox(); m.updateWorldMatrix(true, false); B2.setFromObject(m); BX.union(B2); } S.frame(BX.min, BX.max, dir, pad); };
+const outline = (S, n) => { const l = S.line([...Array(n)].map(() => V3(0, 0, 0)), 0xffffff, 0.95); l.frustumCulled = false; return { l, put(q) { const p = l.geometry.attributes.position; q.forEach((v, i) => p.setXYZ(i, v.x, v.y, v.z)); p.needsUpdate = true; } }; };
+
+D.cone = {
+  ids: ['r', 'r2', 'h'], calc: (v) => M.cone(v), live: 1, sl: { k: 'h', u: '', range: grow },
+  rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.slant, f(r.L, 2)], [t.side, f(r.side, 2)], [t.total, f(r.total, 2)]]; },
+  build(S, t, f0, v, r) {
+    // 넓은 쪽을 아래로. 거의 원기둥이면 아주 조금 뾰족하게 보아 같은 방법으로 편다
+    const f = small(t, f0), up = v.r2 > v.r, A = Math.max(v.r, v.r2), Bq = Math.min(v.r, v.r2), Bt = Math.min(Bq, A * 0.998), K = 3 / Math.max(A, v.h * 0.6), R = A * K, q = Bt * K, H = v.h * K, L = Math.hypot(H, R - q), l1 = (R * L) / (R - q), l2 = (q * L) / (R - q), k0 = R / l1, N = 96;
+    const gm = new THREE.PlaneGeometry(1, 1, N, 1), side = S.add(new THREE.Mesh(gm, std(VIO, { side: THREE.DoubleSide, roughness: 0.5 })), 0); side.frustumCulled = false; side.userData.live = 1;
+    const cm = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), big = S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), cm), 0), top = S.add(new THREE.Mesh(new THREE.CircleGeometry(Math.max(q, 1e-4), 48), cm), 0); top.visible = q > 1e-3;
+    const e1 = outline(S, N + 1), e2 = outline(S, N + 1), sl = outline(S, 2), ax = outline(S, 2), rd = outline(S, 2);
+    const tL = S.tag('L = ' + f(r.L), V3(0, 0, 0)), tR = S.tag((up ? 'r' : 'R') + ' = ' + f(A), V3(0, 0, 0)), tq = S.tag((up ? 'R' : 'r') + ' = ' + f(Bq), V3(0, 0, 0)), tH = S.tag('h = ' + f(v.h), V3(0, 0, 0)), P = V3(0, 0, 0), T0 = 1.6, T1 = 5; let was = -1;
+    return { dur: 5.6, draw(tm) {
+      const g = ease((tm - T0) / (T1 - T0)); if (g === was) return; was = g;
+      const sn = k0 + (1 - k0) * g, cs = Math.sqrt(Math.max(0, 1 - sn * sn)), w = (2 * Math.PI * k0) / sn, p = gm.attributes.position, a = [], b = [];
+      const at = (rho, u) => V3(rho * sn * Math.sin(u), (l1 - rho) * cs, rho * sn * Math.cos(u) - l1 * sn + R); // 아래 앞쪽 점은 늘 (0, 0, R)
+      for (let i = 0; i <= N; i++) { const u = (i / N - 0.5) * w, x = at(l2, u), y = at(l1, u); p.setXYZ(i, x.x, x.y, x.z); p.setXYZ(i + N + 1, y.x, y.y, y.z); a.push(y); b.push(x); }
+      p.needsUpdate = true; gm.computeVertexNormals(); e1.put(a); e2.put(b); e2.l.visible = q > 1e-3;
+      const m = Math.PI * g; big.position.set(0, -Math.sin(m) * R, R - Math.cos(m) * R); big.rotation.x = -Math.PI / 2 - m;
+      const c = at(l2, 0); top.position.set(0, c.y, c.z - q); top.rotation.x = -Math.PI / 2;
+      sl.put([c, at(l1, 0)]); tL.at.copy(c).add(at(l1, 0)).multiplyScalar(0.5); ax.put([V3(0, 0, 0), V3(0, H, 0)]); ax.l.visible = tH.on = g < 0.02; tH.at.set(-R * 0.95, H * 0.62, 0);
+      rd.put([big.position.clone(), big.position.clone().add(V3(R, 0, 0))]); tR.at.copy(big.position).add(V3(R * 0.55, 0, 0)); tR.on = g > 0.85 || g < 0.02; if (g < 0.02) tR.at.set(R * 0.75, -0.05, R * 0.75); tq.on = q > 0.05 && Bq > 0; tq.at.copy(top.position);
+      side.scale.y = 1; S.g.rotation.x = up ? Math.PI * (1 - g) : 0; S.g.updateMatrixWorld(true);
+      for (const x of [tL, tR, tq, tH]) x.at.applyMatrix4(S.g.matrixWorld);
+      fitTo(S, [side, big, top], V3(0.3 * (1 - g), 0.45 + 2.4 * g, 1), 1.1 + 0.12 * (1 - g)); S.hud(g >= 1 ? t.unroll : '');
+    } };
+  },
+};
+
+D.sphere = {
+  ids: ['r'], calc: (v) => M.sphere(v), live: 1, sl: { k: 'r', u: '', range: grow },
+  rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.total, f(r.total, 2)], ['πr²', f(r.disc, 2)]]; },
+  build(S, t, f0, v, r) {
+    const f = small(t, f0), R = 1.5, ball = S.add(new THREE.Mesh(new THREE.SphereGeometry(R, 64, 40), std(VIO, { roughness: 0.4, transparent: true, opacity: 1 })));
+    const ring = (ry, rx) => { const l = S.line([...Array(97)].map((_, i) => V3(Math.cos((i / 48) * Math.PI) * R * 1.003, Math.sin((i / 48) * Math.PI) * R * 1.003, 0)), 0xffffff, 0.5); l.rotation.set(rx, ry, 0); return l; }, rg = [ring(0, Math.PI / 2), ring(0, 0), ring(Math.PI / 3, 0), ring((2 * Math.PI) / 3, 0)];
+    const cut = outline(S, 2); cut.put([V3(0, 0, 0), V3(R, 0, 0)]);
+    const cd = [...Array(4)].map((_, i) => { const m = S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 })), 0); const e = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([...Array(72)].map((_, k) => V3(Math.cos((k / 36) * Math.PI) * R, Math.sin((k / 36) * Math.PI) * R, 0.004))), new THREE.LineBasicMaterial({ color: 0xffffff })); m.add(e); return { m, g: S.tag('πr²', V3(0, 0, 0)), x: (i - 1.5) * R * 2.1 }; });
+    const tr = S.tag('r = ' + f(v.r), V3(0, 0, 0)), T0 = 1.6, y0 = -R * 2.3; let was = -1;
+    return { dur: 5.4, draw(tm) {
+      ball.material.opacity = 1 - 0.3 * ease((tm - 0.3) / 1); rg.forEach((l) => { l.rotation.y += 0; }); tr.at.set(R * 0.5, 0.12, 0); tr.on = true;
+      cd.forEach((c, i) => { const k = ease((tm - T0 - i * 0.55) / 1.1); c.m.visible = k > 0; c.m.position.set(c.x * k, y0 * k, 0); c.g.on = k > 0.95; c.g.at.set(c.x, y0, 0.05); });
+      const z = ease((tm - T0) / 1.2); if (z !== was) { was = z; S.frame(V3(-R - R * 3.2 * z, -R + (y0 - 0.1) * z, -R), V3(R + R * 3.2 * z, R, R), V3(0.12, 0.16, 1), 1.12 - 0.08 * z); }
+      S.hud(tm > T0 + 2.9 ? t.four : '');
+    } };
+  },
+};
+
+D.pyramid = {
+  ids: ['a', 'b', 'h'], calc: (v) => M.pyramid(v), live: 1, sl: { k: 'h', u: '', range: grow },
+  rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.total, f(r.total, 2)], [t.base, f(r.base, 2)]]; },
+  build(S, t, f0, v, r) {
+    const f = small(t, f0), K = 4 / Math.max(v.a, v.b, v.h), a = v.a * K, b = v.b * K, h = v.h * K, m1 = std(VIO, { side: THREE.DoubleSide, roughness: 0.5 }), m2 = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), wl = () => new THREE.LineBasicMaterial({ color: 0xffffff });
+    const base = S.add(new THREE.Mesh(new THREE.PlaneGeometry(a, b), m2), 0); base.rotation.x = -Math.PI / 2; base.add(new THREE.LineSegments(new THREE.EdgesGeometry(base.geometry), wl()));
+    // 옆면 넷: 밑변에 경첩, 0 = 펼침
+    const fc = [[a, b / 2, 0], [b, a / 2, Math.PI / 2], [a, b / 2, Math.PI], [b, a / 2, -Math.PI / 2]].map(([w, d, ry]) => { const s = Math.hypot(h, d), o = new THREE.Group(), n = new THREE.Group(), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-w / 2, 0, 0, w / 2, 0, 0, 0, 0, s]), 3)); g.setIndex([0, 2, 1]); g.computeVertexNormals(); const m = new THREE.Mesh(g, m1); m.add(new THREE.LineLoop(g.clone().setIndex(null), wl())); n.add(m); n.position.z = d; o.rotation.y = ry; o.add(n); S.g.add(o); return { n, m, fold: Math.PI - Math.atan2(h, d) }; });
+    const ax = outline(S, 2); ax.put([V3(0, 0, 0), V3(0, h, 0)]);
+    const ta = S.tag(f(v.a), V3(0, 0, 0)), tb = S.tag(f(v.b), V3(0, 0, 0)), th = S.tag('h = ' + f(v.h), V3(0, 0, 0)), ts = S.tag(f(r.sa), V3(0, 0, 0)), T0 = 1.6, T1 = 4.6; let was = -1;
+    return { dur: 5.2, draw(tm) {
+      const g = ease((tm - T0) / (T1 - T0)); if (g === was) return; was = g; fc.forEach((c) => { c.n.rotation.x = -c.fold * (1 - g); });
+      ta.at.set(0, 0.02, g > 0.5 ? b * 0.38 : b / 2 + 0.25); tb.at.set(g > 0.5 ? a * 0.38 : a / 2 + 0.25, 0.02, 0); ax.l.visible = th.on = g < 0.02; th.at.set(0, h + 0.28, 0); ts.on = g > 0.9; ts.at.set(0, 0.03, b / 2 + r.sa * K * 0.45);
+      fitTo(S, [base, ...fc.map((c) => c.m)], V3(0.55 * (1 - g), 0.6 + 2.2 * g, 1), 1.12 + 0.14 * (1 - g)); S.hud(g >= 1 ? t.unroll : '');
+    } };
+  },
+};
+
+D.torus = {
+  ids: ['R', 'r'], calc: (v) => M.torus(v), live: 1, sl: { k: 'r', u: '', range: grow },
+  rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.total, f(r.total, 2)], [t.cut, f(r.cut, 2)], [t.len, f(r.len, 2)]]; },
+  build(S, t, f0, v, r) {
+    const f = small(t, f0), K = 2 / (v.R + v.r), R = v.R * K, q = v.r * K, N = 120, C = 28, W = 2 * Math.PI * R, gm = new THREE.PlaneGeometry(1, 1, C, N), tube = S.add(new THREE.Mesh(gm, std(VIO, { side: THREE.DoubleSide, roughness: 0.45 }))); tube.frustumCulled = false; tube.userData.live = 1;
+    const cp = [0, 1].map(() => S.add(new THREE.Mesh(new THREE.CircleGeometry(q, 48), std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 })))), ln = outline(S, N + 1); ln.l.material.depthTest = false; ln.l.renderOrder = 5;
+    const tR = S.tag('R = ' + f(v.R), V3(0, 0, 0)), tr = S.tag('r = ' + f(v.r), V3(0, 0, 0)), tw = S.tag('2πR = ' + f(r.len), V3(0, 0, 0)), rl = outline(S, 2), T0 = 1.6, T1 = 5; let was = -1;
+    return { dur: 5.6, draw(tm) {
+      const g = ease((tm - T0) / (T1 - T0)); if (g === was) return; was = g; const k = (1 - g) / R, p = gm.attributes.position, c = [];
+      for (let i = 0; i <= N; i++) {
+        const s = (i / N - 0.5) * W, u = s * k, cx = k > 1e-4 ? Math.sin(u) / k : s, cz = (k > 1e-4 ? (Math.cos(u) - 1) / k : 0) + R, nx = Math.sin(u), nz = Math.cos(u); c.push(V3(cx, 0, cz));
+        for (let j = 0; j <= C; j++) { const o = (j / C) * 2 * Math.PI, d = Math.cos(o) * q; p.setXYZ(i * (C + 1) + j, cx + nx * d, Math.sin(o) * q, cz + nz * d); }
+        if (i === 0 || i === N) { const e = cp[i ? 1 : 0]; e.position.set(cx, 0, cz); e.rotation.y = u + Math.PI / 2; }
+      }
+      p.needsUpdate = true; gm.computeVertexNormals(); ln.put(c); rl.put([V3(0, 0, 0), V3(0, 0, R)]); rl.l.visible = tR.on = g < 0.02; tR.at.set(0, 0.05, R * 0.4); tr.at.copy(c[N]).add(V3(0.1, q + 0.2, 0)); if (g < 0.5) tr.at.set(0, q + 0.2, R); tw.on = g > 0.9; tw.at.set(0, 0, R + q);
+      fitTo(S, [tube], V3(0.15, 0.9 - 0.45 * g, 1), 1.15); S.hud(g >= 1 ? t.straight : '');
     } };
   },
 };
