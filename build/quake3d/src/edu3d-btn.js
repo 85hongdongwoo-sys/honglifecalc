@@ -9,7 +9,7 @@
   var ko = /^ko/i.test(document.documentElement.lang || '');
   var T = ko ? {
     loc: 'ko-KR', btn: { tank: '물통 3D로 보기', solar: '태양계 3D로 보기', box: '상자 전개도 3D로 보기', dice: '주사위 3D로 굴리기' },
-    loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '이 브라우저에서는 3D 화면(WebGL)을 쓸 수 없어요.',
+    loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '지금은 3D 화면을 열 수 없어요. 잠시 뒤 다시 누르거나 쪽을 새로고침해 주세요. 계속 안 되면 크롬 같은 다른 브라우저에서 열어 보세요. 계산은 그대로 쓸 수 있어요.',
     close: '닫기', drag: '끌어서 돌리기 · 두 손가락으로 확대', dragPc: '끌어서 돌리기 · 휠로 확대',
     tankSize: '물통 크기', tanks: [[2, '생수병 2L'], [20, '생수통 20L'], [50, '들통 50L'], [200, '드럼통 200L'], [1000, '물탱크 1톤(1,000L)']], liters: '리터', doe: '되', mal: '말', cups: '컵(200mL)', full: '물통에 찬 정도', over: '넘쳐요',
     tankNote: '1되 ≈ 1.804L, 1말 = 10되 ≈ 18.04L (옛 단위 환산값), 컵은 200mL 기준',
@@ -21,7 +21,7 @@
     diceNote: '막대: 실제로 나온 비율 · 점선: 이론 확률 (6면 주사위, 최대 5개)',
   } : {
     loc: 'en-US', btn: { tank: 'See it in 3D: water tank', solar: 'See the solar system in 3D', box: 'Fold the box in 3D', dice: 'Roll the dice in 3D' },
-    loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'This browser cannot show 3D (WebGL).',
+    loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'The 3D view cannot open right now. Try again in a moment or reload the page. If it still fails, open the page in another browser. The calculator keeps working.',
     close: 'Close', drag: 'Drag to turn · pinch to zoom', dragPc: 'Drag to turn · scroll to zoom',
     tankSize: 'Tank', tanks: [[2, 'Bottle 2 L'], [20, 'Water jug 20 L'], [50, 'Bucket 50 L'], [200, 'Drum 200 L'], [1000, 'Tank 1,000 L']], liters: 'Liters', gal: 'US gallons', cups: 'Cups (200 mL)', full: 'Tank filled', over: 'overflowing',
     tankNote: '1 US gallon = 3.785 L; cups here are 200 mL',
@@ -77,7 +77,7 @@
   var after = $('tg-btn') ? $('tg-btn').parentNode : out;
   after.parentNode.insertBefore(row, after.nextSibling); row.parentNode.insertBefore(note, row.nextSibling);
   var box = null, app = null, loading = null;
-  var glOK = null; function hasGL() { if (glOK != null) return glOK; try { var c = document.createElement('canvas'); var g = window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')); glOK = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return glOK; } catch (e) { return (glOK = false); } }
+  var glOK = null; function hasGL() { if (glOK) return true; try { var c = document.createElement('canvas'); var g = window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')); glOK = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return glOK; } catch (e) { return (glOK = false); } }
   function say(m) { note.textContent = m; note.style.display = 'block'; }
   function load() {
     if (window.HLEDU3D) return Promise.resolve();

@@ -9,8 +9,8 @@
   var ko = /^ko/i.test(document.documentElement.lang || '');
   var B = ko ? { pack: '싣는 모습 3D로 보기', projectile: '날아가는 모습 3D로 보기', incline: '미끄러짐 3D로 보기', collision: '충돌 3D로 보기', pendulum: '진자 3D로 보기', spring: '용수철 3D로 보기', buoyancy: '뜨는지 3D로 보기', stair: '계단 3D로 보기', roof: '지붕 3D로 보기', moon: '달 위치 3D로 보기', geo: '정지궤도 3D로 보기' }
     : { pack: 'See the loading in 3D', projectile: 'See the flight in 3D', incline: 'See it slide in 3D', collision: 'See the collision in 3D', pendulum: 'See the pendulum in 3D', spring: 'See the spring in 3D', buoyancy: 'See it float in 3D', stair: 'See the stairs in 3D', roof: 'See the roof in 3D', moon: 'See the Moon in 3D', geo: 'See the orbit in 3D' };
-  var T = ko ? { loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '이 브라우저에서는 3D 화면(WebGL)을 쓸 수 없어요.', close: '닫기' }
-    : { loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'This browser cannot show 3D (WebGL).', close: 'Close' };
+  var T = ko ? { loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '지금은 3D 화면을 열 수 없어요. 잠시 뒤 다시 누르거나 쪽을 새로고침해 주세요. 계속 안 되면 크롬 같은 다른 브라우저에서 열어 보세요. 계산은 그대로 쓸 수 있어요.', close: '닫기' }
+    : { loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'The 3D view cannot open right now. Try again in a moment or reload the page. If it still fails, open the page in another browser. The calculator keeps working.', close: 'Close' };
   if (!B[kind]) return;
   var small = 'min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-weight:400;line-height:1.2;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;text-transform:none;letter-spacing:0;';
   var css = document.createElement('style');
@@ -40,7 +40,7 @@
   var note = document.createElement('p'); note.className = 's3-note'; note.setAttribute('role', 'status');
   out.parentNode.insertBefore(row, out.nextSibling); row.parentNode.insertBefore(note, row.nextSibling);
   var box = null, app = null, files = {}, glOK = null;
-  function hasGL() { if (glOK != null) return glOK; try { var c = document.createElement('canvas'), g = window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')); glOK = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return glOK; } catch (e) { return (glOK = false); } }
+  function hasGL() { if (glOK) return true; try { var c = document.createElement('canvas'), g = window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')); glOK = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return glOK; } catch (e) { return (glOK = false); } }
   function say(m) { note.textContent = m; note.style.display = 'block'; }
   function load(name, ver, glob) {
     if (window[glob]) return Promise.resolve(window[glob]);
