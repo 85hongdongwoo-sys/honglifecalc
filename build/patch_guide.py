@@ -47,7 +47,7 @@ SRC_NOIDX = '<meta name="robots" content="noindex,follow">'
 opened = []
 # 번역에서 빠진 말 바로잡기 (안내 글을 붙여 검색에 여는 쪽만)
 WORDS = {
-    'jp/money/price-per-square-foot-calculator.html': [('坪（韓国のピョン）', '坪')],
+    'jp/money/price-per-square-foot-calculator.html': [('坪（韓国のピョン）', '坪'), ('坪（ピョン）：韓国の伝統的な単位で', '坪：日本や韓国で使われてきた単位で'), ('坪（ピョン）', '坪')],
     'jp/math/probability-calculator.html': [('P(A and B), independent', 'AかつB（独立）'), ('P(A or B), independent', 'AまたはB（独立）'), ('P(exactly one), independent', 'ちょうど一方（独立）'), ('P(neither), independent', 'どちらでもない（独立）'), ('P(not A)', 'Aでない')],
     'jp/math/pie-chart-calculator.html': [('Rent 1200', '家賃 1200'), ('Food 450', '食費 450'), ('Transport 200', '交通費 200'), ('Utilities 150', '光熱費 150'), ('Savings 300', '貯金 300'), ('Other 200', 'その他 200')],
 }
