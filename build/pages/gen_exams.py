@@ -745,6 +745,19 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
     return R.page(D, head, main, side, info['exam_cat'], footer)
 
 
+def exam_guide(url):
+    fp = os.path.join(BUILD, 'guides', url.strip('/'), 'index.html')
+    if not os.path.isfile(fp):
+        return '', {}
+    g = '<link rel="stylesheet" href="/assets/hl-guide.css?v=2" id="hl-guide-css"><!--hl:guide-->' + open(fp, encoding='utf-8').read().strip()
+    return g, (read_json(os.path.join(BUILD, 'kw', 'titles_guides.json')) or {}).get(url + 'index.html', {})
+
+
+def guide_faq(g):
+    tx = lambda s: ' '.join(re.sub(r'<[^>]+>', ' ', s).split())
+    return [(tx(q), tx(a)) for q, a in re.findall(r'<details class="g-q"><summary>(.*?)</summary><div>(.*?)</div></details>', g, re.S)]
+
+
 def list_page(D, e, info, tpl, footer, side):
     E = D['exam']
     cc = D['cc']
@@ -804,8 +817,10 @@ def list_page(D, e, info, tpl, footer, side):
     desc = X(D, 'list_desc', exam=e.get('_hn', ex), org=org)  # 정식 이름까지 (2026-12-23)
     if e.get('_img'):
         D['img_shown'].append((url, e['_img']))  # 그림 사이트맵용 (2026-12-23)
+    guide, g_t = exam_guide(url)  # 실제 검색어로 쓴 안내 글·제목 (build/guides/<시험 목록 쪽>/index.html, 2026-12-26)
+    title, desc = g_t.get('title') and g_t['title'] + ' | Hong Life' or title, g_t.get('desc') or desc
     main = (crumbs(D, [(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, None)])
-            + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), one_year(X(D, 'list_h1', exam=esc(e.get('_hn', ex)), y0=y0, y1=y1), y0, y1),
+            + '<div class="rd-ph"><img src="%s" alt="" width="58" height="58"><h1>%s</h1>%s</div>' % (R.icon(info['exam_cat'], D), esc(g_t['h1']) if g_t.get('h1') else one_year(X(D, 'list_h1', exam=esc(e.get('_hn', ex)), y0=y0, y1=y1), y0, y1),
                 ('<img class="rd-phimg" src="%s" alt="%s" width="240" height="135">' % (esc(e['_img']), esc(R.img_alt(D, e['_img'])))) if e.get('_img') else '')
             + '<div class="chips2">%s</div>' % ''.join('<span>%s</span>' % esc(c) for c in chips)
             + '<div class="rd-xtools">%s</div>' % save_btn(D, url, ex)
@@ -813,9 +828,10 @@ def list_page(D, e, info, tpl, footer, side):
                 ''.join(tabs), esc(E['year_col']), esc(E['files_col']), ''.join(rows))
             + '<section class="xs"><h2>%s</h2><p class="rd-p">%s %s</p></section>' % (esc(L(D, 't_about_ex', 'Sobre o {ex}', ex=ex)), esc(desc), esc(notes))
             + '<section class="xs faq2"><h2>%s</h2>%s</section>' % (esc(T(D, 'faq_h1')), ''.join('<details%s><summary>%s</summary><p>%s</p></details>' % (' open' if i == 0 else '', esc(q), esc(a)) for i, (q, a) in enumerate(faq)))
+            + guide
             + '<section class="xs"><h2>%s</h2><div class="rd-xsaved" data-empty="%s"><p class="rd-mut">%s</p></div></section>' % (esc(E['saved_h']), esc(E['saved_empty']), esc(E['saved_empty']))
             + R.share_block(D, lead=False))
-    ld = [R.crumb_ld([(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, url)]), ld_faq(faq)]
+    ld = [R.crumb_ld([(T(D, 'home'), D['home']), (D['catmap'][info['exam_cat']]['name'], R.cat_url(D, info['exam_cat'])), (ex, url)]), ld_faq(faq + guide_faq(guide))]
     head = R.new_head(D, tpl, title, desc, url, ld, manifest=R.manifest_path(D, info['exam_cat']))
     return R.page(D, head, main, side, info['exam_cat'], footer)
 
