@@ -2,6 +2,22 @@
  "rounds": {
   "2025|Paper 1": [
    {
+    "n": 1,
+    "answer": "D",
+    "area": "Scatterplots",
+    "why": "A positive relationship means the points tend to rise from left to right. Weak means they are spread widely around that trend. Plot D climbs overall but its points are well scattered.",
+    "wrong": {
+     "A": "The points show no clear direction.",
+     "B": "The points tend to fall, so the relationship is negative.",
+     "C": "The points lie close to a line, so the relationship is strong."
+    },
+    "key": [
+     "Direction",
+     "Strength of association"
+    ],
+    "summary": "Rising but scattered points show a weak positive relationship."
+   },
+   {
     "n": 2,
     "answer": "A",
     "area": "Sequences",
@@ -16,6 +32,39 @@
      "Common difference"
     ],
     "summary": "Constant difference of −3.5."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Time series",
+    "why": "Seasonal data repeats a similar pattern every year. An outlier is a single value far away from the rest. Plot B repeats the same yearly shape and has one tall spike in 2022.",
+    "wrong": {
+     "A": "It has the seasonal pattern but no outlier.",
+     "C": "It has a spike, but the ups and downs differ from year to year, so they are irregular.",
+     "D": "The fluctuations are irregular and there is no clear outlier."
+    },
+    "key": [
+     "Seasonal fluctuations",
+     "Outlier"
+    ],
+    "summary": "A repeating yearly pattern with one spike."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Networks",
+    "why": "You can travel between any two vertices, so the graph is connected. Each edge carries a number, so it is weighted.",
+    "wrong": {
+     "B": "The edges have no arrows, so the graph is not directed.",
+     "C": "Two edges (8 and 9) join the same pair of vertices, so the graph is not simple.",
+     "D": "The double edge at the bottom means the graph is not simple."
+    },
+    "key": [
+     "Connected graph",
+     "Weighted graph",
+     "Simple graph"
+    ],
+    "summary": "All vertices are linked and every edge has a weight."
    },
    {
     "n": 5,
@@ -149,6 +198,38 @@
      "Effective annual rate"
     ],
     "summary": "(1.0091)⁴ − 1 ≈ 3.69%."
+   },
+   {
+    "n": 14,
+    "answer": "D",
+    "area": "Association and causation",
+    "why": "Look for the pair where neither variable could reasonably affect the other. How tall drivers are has nothing to do with how many cars are at a petrol station. If the data showed a strong link, coincidence would be the likely explanation.",
+    "wrong": {
+     "A": "More children create a need for more schools, so a causal link is reasonable.",
+     "B": "Using a phone drains its battery, which is a direct cause.",
+     "C": "More customers buy more bread, which is a direct cause."
+    },
+    "key": [
+     "Causation",
+     "Coincidence"
+    ],
+    "summary": "Driver height and car numbers are not linked by cause."
+   },
+   {
+    "n": 15,
+    "answer": "D",
+    "area": "Project networks",
+    "why": "After packing the bag, the student eats breakfast, listens to music and brushes their teeth. All of these are finished before travelling to school. That is exactly three activities.",
+    "wrong": {
+     "A": "Every activity in the network has to be completed, critical or not.",
+     "B": "Activities on parallel paths overlap, such as charging the phone while getting dressed.",
+     "C": "Four of the eight activities come before listening to music, which is exactly half."
+    },
+    "key": [
+     "Project network",
+     "Predecessors"
+    ],
+    "summary": "Breakfast, music and teeth: three activities."
    }
   ],
   "2024|Paper 1": [
@@ -197,6 +278,22 @@
      "Coefficient of determination"
     ],
     "summary": "R² = 0.36: 36% of the variation is explained by the linear association."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Time series",
+    "why": "Seasonal means the pattern repeats at regular intervals. In plot D the peaks come at quarters 4 and 8 and the low points at quarters 2, 6 and 10. Both the peaks and the lows get higher over time, so the trend is increasing.",
+    "wrong": {
+     "A": "Sales increase, but the peaks and lows do not repeat in a regular four-quarter pattern.",
+     "B": "The pattern is seasonal, but it stays at the same level.",
+     "C": "The pattern repeats, but the peaks get lower over time."
+    },
+    "key": [
+     "Seasonality",
+     "Trend"
+    ],
+    "summary": "Regular peaks that climb over time."
    },
    {
     "n": 5,
@@ -286,6 +383,22 @@
     "summary": "135° E − 30° = 105° E."
    },
    {
+    "n": 11,
+    "answer": "B",
+    "area": "Scatterplots",
+    "why": "The points fall from left to right, so the association is negative. They lie very close to a straight line, and r = −0.989 is close to −1. So the association is negative and linear.",
+    "wrong": {
+     "A": "With r close to −1 the association is strong, not weak.",
+     "C": "The points go down and r is negative, so it is not positive.",
+     "D": "The points follow a straight line closely, so it is linear and strong."
+    },
+    "key": [
+     "Correlation coefficient",
+     "Linear association"
+    ],
+    "summary": "r = −0.989: negative and linear."
+   },
+   {
     "n": 12,
     "answer": "A",
     "area": "Bivariate data",
@@ -328,9 +441,167 @@
      "Effective annual rate"
     ],
     "summary": "Repayment size is not in (1 + i/n)ⁿ − 1."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Residual plots",
+    "why": "A linear model suits the data when the residuals are scattered randomly above and below zero. Plot A shows no pattern. The other plots all show a clear trend or curve.",
+    "wrong": {
+     "B": "The residuals rise steadily, so the line has missed a pattern.",
+     "C": "The residuals fall steadily, so the line has missed a pattern.",
+     "D": "The U-shape shows that the data is curved."
+    },
+    "key": [
+     "Residuals",
+     "Linear model"
+    ],
+    "summary": "Random residuals support a linear model."
    }
   ],
   "2022|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Project networks",
+    "why": "Only watching the news is off the critical path. It can start at 3 minutes and must be finished by 33 minutes. Float = 33 − 3 − 10 = 20 minutes.",
+    "wrong": {
+     "A": "10 is how long the activity takes, not its float.",
+     "C": "23 comes from 33 − 10, which ignores that the activity cannot start before 3 minutes.",
+     "D": "30 is the whole time available, before taking off the 10 minutes needed."
+    },
+    "key": [
+     "Float time",
+     "Critical path"
+    ],
+    "summary": "33 − 3 − 10 = 20 minutes."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Networks",
+    "why": "Vertices are the dots, so just count them. There are three down the left side, one at the top, one at the far right and one at the bottom, for a total of 6. The curved line is an extra edge, not a vertex.",
+    "wrong": {
+     "A": "This counts far too few dots.",
+     "B": "One of the dots has been missed.",
+     "D": "7 is the number of edges, not vertices."
+    },
+    "key": [
+     "Vertices and edges"
+    ],
+    "summary": "There are 6 dots, so 6 vertices."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Time series",
+    "why": "Average the minimum and maximum for each year. The means are 26.95, 23.7, 28.1, 27.2 and 25.4 °C. Only plot A starts near 27, drops to about 23.5, then peaks at about 28.",
+    "wrong": {
+     "B": "This plots the maximum temperatures.",
+     "C": "This plots the minimum temperatures.",
+     "D": "This does not show all five years and its values are too low."
+    },
+    "key": [
+     "Mean",
+     "Reading time series plots"
+    ],
+    "summary": "Means go 27, 23.7, 28.1, 27.2, 25.4."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Recursion",
+    "why": "In week 1 the swimmer does 4 laps, and each week adds 2 more. The points are (1, 4), (2, 6), (3, 8) and so on. Time belongs on the horizontal axis, which matches graph D.",
+    "wrong": {
+     "A": "The axes are swapped: the week number should be on the horizontal axis.",
+     "B": "This starts with 4 laps in week 0, but T₁ = 4 means week 1.",
+     "C": "The axes are swapped and it starts at week 0."
+    },
+    "key": [
+     "Arithmetic sequence",
+     "Explanatory variable"
+    ],
+    "summary": "Start at (1, 4) and go up by 2 each week."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Moving averages",
+    "why": "A 3-point moving average uses the month before, the month itself and the month after. For May that is (65 + 89 + 65)/3 = 219/3 = 73. The same method for October gives (40 + 45 + 77)/3 = 54, which matches the question.",
+    "wrong": {
+     "C": "74 comes from averaging March, April and May, so the average is not centred on May.",
+     "A": "69 comes from averaging May, June and July, so the average is not centred on May.",
+     "D": "89 is the original May value before smoothing."
+    },
+    "key": [
+     "Three-point moving average"
+    ],
+    "summary": "(65 + 89 + 65) ÷ 3 = 73."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Networks",
+    "why": "An Eulerian graph needs every vertex to have an even degree. A loop adds 2, so A and D have degree 3 while B and C have degree 2. Joining A to D raises both to 4, so all degrees are even.",
+    "wrong": {
+     "A": "A loop adds 2 to B, so A and D stay odd.",
+     "B": "Removing a loop takes 2 from A, which stays odd.",
+     "D": "This makes B and C odd as well and splits the graph in two."
+    },
+    "key": [
+     "Eulerian graph",
+     "Degree of a vertex"
+    ],
+    "summary": "Joining the two odd vertices makes all degrees even."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Hungarian algorithm",
+    "why": "Each person must be given a task where the matrix shows 0. Farid has only one zero, at legal, so he takes L. Elandra then takes monitoring, and Grace takes verification.",
+    "wrong": {
+     "A": "Elandra–V is 7 and Farid–M is 3, so these are not zeros.",
+     "B": "Elandra–V is 7, not 0.",
+     "D": "Farid–V is 8 and Grace–L is 1, so these are not zeros."
+    },
+    "key": [
+     "Optimal allocation",
+     "Zeros in the matrix"
+    ],
+    "summary": "F to L, E to M, G to V."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Interpolation",
+    "why": "The year 2018 lies between 2017 and 2019, which both have data, so estimating it is interpolation. Both neighbouring points are at about 2.7 million, so that is the best estimate.",
+    "wrong": {
+     "B": "Extrapolation is for values outside the range of the data.",
+     "C": "3.2 million is well above both neighbouring points.",
+     "D": "2018 is inside the data range, and 3.2 million is too high."
+    },
+    "key": [
+     "Interpolation",
+     "Extrapolation"
+    ],
+    "summary": "Inside the data range, at about 2.7 million."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Spanning trees",
+    "why": "A spanning tree joins every vertex without any loops or cycles. Graph B links P, Q, S and R with exactly three edges and no cycle.",
+    "wrong": {
+     "A": "R is not connected to anything.",
+     "C": "There is a loop at S.",
+     "D": "P, Q and R form a cycle."
+    },
+    "key": [
+     "Spanning tree",
+     "Cycle"
+    ],
+    "summary": "Four vertices, three edges, no cycle."
+   },
    {
     "n": 10,
     "answer": "D",
@@ -361,6 +632,22 @@
     "summary": "26.781 + 64.87 ≈ 92."
    },
    {
+    "n": 12,
+    "answer": "C",
+    "area": "Scatterplots",
+    "why": "Negative means the points fall from left to right. Strong means they stay close to a line. Only plot C does both.",
+    "wrong": {
+     "A": "The points rise in a perfect line, so the association is positive.",
+     "B": "The points are scattered with no direction.",
+     "D": "The points rise, so the association is positive."
+    },
+    "key": [
+     "Direction",
+     "Strength"
+    ],
+    "summary": "Falling points close to a line."
+   },
+   {
     "n": 13,
     "answer": "D",
     "area": "Two-way tables",
@@ -374,6 +661,21 @@
      "Conditional percentages"
     ],
     "summary": "10% + 90% = 100% within Machinery unsatisfactory."
+   },
+   {
+    "n": 14,
+    "answer": "A",
+    "area": "Time zones",
+    "why": "Use the offsets given in the question: New Zealand is UTC +13 in winter and Perth is UTC +8, so Perth is 5 hours behind. Five hours before 6:30 pm is 1:30 pm. (In real life New Zealand uses +13 in summer, but the question must be answered with the values it gives.)",
+    "wrong": {
+     "B": "This uses +12, which the question gives for summer.",
+     "C": "This uses the wrong offset and also adds the time difference.",
+     "D": "This adds 5 hours, but Perth is behind New Zealand."
+    },
+    "key": [
+     "UTC offsets"
+    ],
+    "summary": "6:30 pm − 5 h = 1:30 pm."
    },
    {
     "n": 15,
@@ -407,6 +709,21 @@
     "summary": "(10 + 18 + 32) ÷ 3 = 20."
    },
    {
+    "n": 2,
+    "answer": "B",
+    "area": "Planar graphs",
+    "why": "There are 5 vertices and 7 edges, counting the large arc from A to D. Euler’s formula v − e + f = 2 gives 5 − 7 + f = 2, so f = 4. The outside region is counted as a face.",
+    "wrong": {
+     "A": "This leaves out the outside region.",
+     "D": "7 is the number of edges."
+    },
+    "key": [
+     "Euler’s formula",
+     "Faces"
+    ],
+    "summary": "f = 2 − 5 + 7 = 4."
+   },
+   {
     "n": 3,
     "answer": "D",
     "area": "Two-way tables",
@@ -437,6 +754,22 @@
     "summary": "An extra variable that also influences the response."
    },
    {
+    "n": 5,
+    "answer": "C",
+    "area": "Bipartite graphs",
+    "why": "Start with the forced choices. Linh is linked only to second runner, and first runner is linked only to Balal. That leaves third for Ivan, and Simon runs fourth.",
+    "wrong": {
+     "A": "Linh is only linked to second runner.",
+     "B": "Simon is not linked to second runner.",
+     "D": "Balal is the only person linked to first runner, so must run first."
+    },
+    "key": [
+     "Bipartite graph",
+     "Allocation"
+    ],
+    "summary": "Balal, Linh, Ivan, then Simon."
+   },
+   {
     "n": 6,
     "answer": "A",
     "area": "Linear models",
@@ -450,6 +783,21 @@
      "Extrapolation"
     ],
     "summary": "−7.2(25) + 200 = 20."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Flow networks",
+    "why": "The maximum flow equals the smallest cut that separates the source from the sink. C₁ crosses the two edges leaving the source, with capacity 80 + 70 = 150. A flow of 150 is possible, so C₁ gives the maximum flow.",
+    "wrong": {
+     "B": "C₂ has capacity 45 + 65 + 40 + 55 = 205, which is not the minimum.",
+     "C": "C₃ crosses 90, 65 and 55, which is more than 150.",
+     "D": "C₄ has capacity 90 + 65 + 45 = 200, which is not the minimum."
+    },
+    "key": [
+     "Maximum-flow minimum-cut"
+    ],
+    "summary": "The minimum cut is C₁ = 150."
    },
    {
     "n": 8,
@@ -466,6 +814,22 @@
      "Adjacency table"
     ],
     "summary": "18 ticks ÷ 2 = 9 edges."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Arithmetic sequences",
+    "why": "Work in centimetres: the existing staircase reaches 120 cm. The first new stair takes it to 145 cm, so t₁ = 145. Each further stair adds 25 cm, giving tₙ = 145 + (n − 1) × 25.",
+    "wrong": {
+     "A": "This mixes metres and centimetres and swaps the starting height with the step.",
+     "B": "1.2 is in metres, but the answer must be in centimetres.",
+     "D": "This swaps the starting height and the step."
+    },
+    "key": [
+     "First term",
+     "Common difference"
+    ],
+    "summary": "Start at 145 cm and add 25 cm each time."
    },
    {
     "n": 10,
@@ -513,6 +877,21 @@
     "summary": "A tree has n vertices and n − 1 edges."
    },
    {
+    "n": 13,
+    "answer": "C",
+    "area": "Project networks",
+    "why": "The minimum time is the length of the longest path. Up to the first join, A then C takes 7 days, which is longer than B at 5. After that, E takes 8 days, which is longer than D then F at 7. Adding G gives 7 + 8 + 4 = 19 days.",
+    "wrong": {
+     "A": "16 uses the shorter options B and D–F.",
+     "B": "17 uses B (5 days) instead of A–C (7 days).",
+     "D": "31 adds the time for every activity, but some happen at the same time."
+    },
+    "key": [
+     "Critical path"
+    ],
+    "summary": "A–C–E–G takes 19 days."
+   },
+   {
     "n": 14,
     "answer": "A",
     "area": "Growth and decay",
@@ -545,6 +924,22 @@
   ],
   "2020|Paper 1": [
    {
+    "n": 1,
+    "answer": "C",
+    "area": "Residual plots",
+    "why": "A linear model is justified when the residuals are scattered randomly above and below zero. Plot C shows small residuals on both sides with no clear pattern.",
+    "wrong": {
+     "A": "The U-shape shows that the relationship is curved.",
+     "B": "All the residuals are above zero, so the line is too low.",
+     "D": "The residuals rise steadily, so the slope of the line is wrong."
+    },
+    "key": [
+     "Residuals",
+     "Linear model"
+    ],
+    "summary": "Random scatter about zero supports the model."
+   },
+   {
     "n": 2,
     "answer": "A",
     "area": "Time zones",
@@ -576,6 +971,22 @@
     "summary": "2 − 4 = −2."
    },
    {
+    "n": 4,
+    "answer": "D",
+    "area": "Geometric sequences",
+    "why": "In a geometric sequence each term is the previous one multiplied by the same number. In graph D the values are about 27, 13.5, 7, 3.5 and so on. Each is about half of the one before.",
+    "wrong": {
+     "A": "The values rise quickly, then level off, so the ratio is not constant.",
+     "B": "The values fall and then rise, so the ratio is not constant.",
+     "C": "The values fall by the same amount each time, which is an arithmetic sequence."
+    },
+    "key": [
+     "Common ratio",
+     "Exponential decay"
+    ],
+    "summary": "Halving each time means a common ratio of 0.5."
+   },
+   {
     "n": 5,
     "answer": "B",
     "area": "Least-squares line",
@@ -604,6 +1015,38 @@
     "summary": "9450 × 1.015 − 700 = $8891.75."
    },
    {
+    "n": 7,
+    "answer": "C",
+    "area": "Minimum spanning trees",
+    "why": "Four vertices need three edges. Take the shortest ones first: RS = 3 and PQ = 4. Then join the two pairs with one of the edges of length 5. The total is 3 + 4 + 5 = 12 km.",
+    "wrong": {
+     "A": "22 km adds every edge in the network.",
+     "B": "14 km is 4 + 5 + 5, which skips the shortest edge of 3.",
+     "D": "3 km is only the shortest edge."
+    },
+    "key": [
+     "Minimum spanning tree",
+     "Kruskal’s algorithm"
+    ],
+    "summary": "3 + 4 + 5 = 12 km."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Scatterplots",
+    "why": "The points go down from left to right, so the direction is negative. They stay fairly close to a straight line from about (1, 28) to (10, 4), so the association is strong.",
+    "wrong": {
+     "A": "y falls as x increases, so it is not positive.",
+     "C": "y falls as x increases, so it is not positive.",
+     "D": "The points follow the line closely, so the association is not weak."
+    },
+    "key": [
+     "Direction",
+     "Strength of association"
+    ],
+    "summary": "Downward and close to a line."
+   },
+   {
     "n": 9,
     "answer": "D",
     "area": "Association and causation",
@@ -619,6 +1062,69 @@
     "summary": "They rise together: positive association, not causation."
    },
    {
+    "n": 10,
+    "answer": "D",
+    "area": "Moving averages",
+    "why": "A three-point moving average gives a smoothed value for every year except the first and last. In plot D there is one from 2004 to 2014. The first is (11 + 12 + 9)/3 ≈ 10.7, which matches the graph.",
+    "wrong": {
+     "A": "There are only three smoothed points, all taken from the original data.",
+     "B": "There are only three smoothed points, but there should be one for almost every year.",
+     "C": "The smoothed points are just some of the original values joined up."
+    },
+    "key": [
+     "Three-point moving average"
+    ],
+    "summary": "One smoothed value for each year from 2004 to 2014."
+   },
+   {
+    "n": 11,
+    "answer": "B",
+    "area": "Adjacency matrices",
+    "why": "The graph has four vertices, so the matrix must be 4 × 4, including T. Q, R and S are each joined by one edge, so those entries are 1. T has no edges, so its row and column are all 0.",
+    "wrong": {
+     "A": "T has been left out, even though it is a vertex.",
+     "C": "This shows an edge between S and T, but there is none.",
+     "D": "The 2s would mean two edges between each pair."
+    },
+    "key": [
+     "Adjacency matrix",
+     "Isolated vertex"
+    ],
+    "summary": "A 4 × 4 matrix with zeros for T."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Project networks",
+    "why": "The critical path is A–B–D–F–G, which takes 22 days. The non-critical activities are C and E. C can take from day 6 to day 12 but needs 4 days, and E can take from day 10 to day 17 but needs 5, so each has a float of 2 days.",
+    "wrong": {
+     "B": "4 days is how long activity C takes.",
+     "C": "5 days is how long activity E takes.",
+     "D": "12 is the latest start time for E, not a float."
+    },
+    "key": [
+     "Float time",
+     "Critical path"
+    ],
+    "summary": "17 − 10 − 5 = 2 days."
+   },
+   {
+    "n": 13,
+    "answer": "A",
+    "area": "Planar graphs",
+    "why": "Euler’s formula v − e + f = 2 with v = 5 and f = 4 gives e = 7. Graph A has 5 vertices and 7 edges: four from the centre, two sides and the bottom. Counting faces gives three triangles plus the outside.",
+    "wrong": {
+     "B": "This has 8 edges, so it has 5 faces.",
+     "C": "This has only 4 vertices.",
+     "D": "This has no enclosed regions, so it has just 1 face."
+    },
+    "key": [
+     "Euler’s formula",
+     "Faces"
+    ],
+    "summary": "5 − 7 + 4 = 2."
+   },
+   {
     "n": 14,
     "answer": "C",
     "area": "Two-way tables",
@@ -632,6 +1138,22 @@
      "Row percentages"
     ],
     "summary": "12 ÷ 60 = 20%."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Annuities",
+    "why": "All three annuities start at the same value, about $500. Annuities 1 and 2 then grow faster than Annuity 3. Larger regular deposits would explain that.",
+    "wrong": {
+     "B": "The graph compares the same number of terms, so this does not explain the difference.",
+     "C": "All three start at about $500.",
+     "D": "Higher interest rates would make Annuities 2 and 3 grow faster than Annuity 1, not slower."
+    },
+    "key": [
+     "Annuity",
+     "Regular deposits"
+    ],
+    "summary": "Same start, faster growth: larger deposits."
    }
   ]
  },

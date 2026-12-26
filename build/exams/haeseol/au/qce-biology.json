@@ -17,6 +17,17 @@
     "summary": "In DNA, A pairs with T."
    },
    {
+    "n": 2,
+    "answer": "B",
+    "area": "Energy flow",
+    "why": "Find what is left after the producers lose energy: 87 000 − 50 000 − 22 600 = 14 400. This passes to the primary consumers. As a percentage of sunlight, 14 400 ÷ 7 200 000 × 100 = 0.2%.",
+    "key": [
+     "Energy transfer",
+     "Gross productivity"
+    ],
+    "summary": "14 400 out of 7 200 000 is 0.2%."
+   },
+   {
     "n": 3,
     "answer": "C",
     "area": "Population ecology",
@@ -157,6 +168,38 @@
     "summary": "220 / 550 = 0.40."
    },
    {
+    "n": 12,
+    "answer": "A",
+    "area": "Interpreting data",
+    "why": "The error bars show how much the results varied at each concentration. The longest bar is at 0.05 M, running from about 1.6 to 3.1. So the results varied most at 0.05 M.",
+    "wrong": {
+     "B": "0.15 M has the highest average, but its error bar is shorter.",
+     "C": "The error bar at 0.20 M is very short.",
+     "D": "The error bar at 0.30 M is the shortest or close to it."
+    },
+    "key": [
+     "Standard error",
+     "Error bars"
+    ],
+    "summary": "Longest error bar means greatest variation."
+   },
+   {
+    "n": 13,
+    "answer": "C",
+    "area": "Cladograms",
+    "why": "Trace R and T back to where their branches meet. That point sits above the mark for four limbs, so their shared ancestor already had four limbs.",
+    "wrong": {
+     "A": "A clade must include all descendants of the ancestor, and T has been left out.",
+     "B": "P branched off first, so it is equally distant from R and T.",
+     "D": "The cladogram shows branching order but gives no dates for these two separate splits."
+    },
+    "key": [
+     "Most recent common ancestor",
+     "Clade"
+    ],
+    "summary": "R and T share an ancestor with four limbs."
+   },
+   {
     "n": 14,
     "answer": "C",
     "area": "Classification",
@@ -247,6 +290,22 @@
      "Independent assortment"
     ],
     "summary": "Random line-up of homologous pairs mixes chromosomes."
+   },
+   {
+    "n": 20,
+    "answer": "A",
+    "area": "Human impacts",
+    "why": "Look at the groups that live mainly on land: reptiles and amphibians, land mammals and birds. For each one, habitat destruction is the largest section, at a little under half of the total impact.",
+    "wrong": {
+     "B": "Overexploitation is the largest section only for fish, which are not terrestrial.",
+     "C": "Pollution is one of the smallest sections in every group.",
+     "D": "Other activities make up less than a quarter in every group."
+    },
+    "key": [
+     "Habitat destruction",
+     "Reading stacked graphs"
+    ],
+    "summary": "Habitat destruction is largest for the land-based groups."
    }
   ],
   "2024|Paper 1": [
@@ -344,6 +403,22 @@
     "summary": "New alleles come from mutation."
    },
    {
+    "n": 7,
+    "answer": "B",
+    "area": "Ecosystem classification",
+    "why": "Species X grows best at about 10 °C and about 400 mm of rain a year. On the chart, 10 °C lies in the row between 6 °C and 12 °C. In that row, 400 mm falls in the band from 250 to 500 mm, which is steppe.",
+    "wrong": {
+     "A": "Desert in this row is much drier, well below the range X can tolerate.",
+     "C": "Wet tundra is between 1.5 °C and 3 °C, which is too cold for X to grow well.",
+     "D": "Moist forest in this row needs more than 500 mm, near the upper limit for X."
+    },
+    "key": [
+     "Tolerance range",
+     "Holdridge life zones"
+    ],
+    "summary": "10 °C and 400 mm match steppe."
+   },
+   {
     "n": 8,
     "answer": "D",
     "area": "Classification",
@@ -357,6 +432,21 @@
      "Linnaean hierarchy"
     ],
     "summary": "Same class means same phylum."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Species interactions",
+    "why": "Both populations grow at first while there are enough resources. Then species Y keeps rising while species Z falls to zero. This is competitive exclusion: Y is the better competitor.",
+    "wrong": {
+     "A": "If Y preyed on Z, Y would be expected to fall once Z ran out.",
+     "B": "If Z preyed on Y, Z would not die out while Y was plentiful.",
+     "D": "Species Z is the one that disappears, so it lost the competition."
+    },
+    "key": [
+     "Competitive exclusion"
+    ],
+    "summary": "Y survives and Z dies out, so Y outcompeted Z."
    },
    {
     "n": 10,
@@ -391,6 +481,22 @@
     "summary": "Many genes adding up give continuous variation."
    },
    {
+    "n": 12,
+    "answer": "D",
+    "area": "Nitrogen cycle",
+    "why": "Nitrogen-fixing bacteria and decomposers both produce ammonium, so I is ammonium. Nitrifying bacteria then turn ammonium into nitrites (II), and next into nitrates (III). Plants take up nitrates, and denitrifying bacteria turn them back into nitrogen gas, which also fits III.",
+    "wrong": {
+     "A": "Decomposers release ammonium, not nitrites.",
+     "B": "Nitrogen fixation produces ammonium, not nitrates.",
+     "C": "Nitrifying bacteria change ammonium into nitrites, not nitrites into ammonium."
+    },
+    "key": [
+     "Nitrogen fixation",
+     "Nitrification"
+    ],
+    "summary": "Ammonium → nitrites → nitrates."
+   },
+   {
     "n": 13,
     "answer": "A",
     "area": "Ecosystems",
@@ -421,6 +527,38 @@
     "summary": "r-strategists have many offspring."
    },
    {
+    "n": 15,
+    "answer": "D",
+    "area": "Population growth",
+    "why": "In exponential growth the population grows faster and faster as it gets larger. This gives a J-shaped curve, as in graph D.",
+    "wrong": {
+     "A": "Growth slows down from the start and levels off.",
+     "B": "The population levels off and moves up and down around the carrying capacity.",
+     "C": "This S-shaped curve is logistic growth."
+    },
+    "key": [
+     "Exponential growth",
+     "J-curve"
+    ],
+    "summary": "A J-shaped curve that keeps getting steeper."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Food webs",
+    "why": "Tiger sharks eat turtles, trout and butterfly fish. Without the sharks, turtle numbers are likely to rise. Turtles eat jellyfish, so jellyfish would face more predation.",
+    "wrong": {
+     "A": "Trout are eaten only by tiger sharks, so they would face less predation.",
+     "B": "Starfish are eaten by giant tritons, which are not directly affected by the sharks.",
+     "D": "Nothing in the diagram eats spotted wobbegongs."
+    },
+    "key": [
+     "Keystone species",
+     "Food web"
+    ],
+    "summary": "Fewer sharks, more turtles, more jellyfish eaten."
+   },
+   {
     "n": 17,
     "answer": "D",
     "area": "Biotechnology",
@@ -434,6 +572,22 @@
      "Recombinant DNA"
     ],
     "summary": "Transcription factors control genes; they do not cut or join DNA."
+   },
+   {
+    "n": 18,
+    "answer": "B",
+    "area": "Chromosomal abnormalities",
+    "why": "The first gamete has two X chromosomes and the second has one. Together they give the zygote XXX, with two of every other chromosome. Three copies of one chromosome is a trisomy, and with no Y chromosome the embryo is female.",
+    "wrong": {
+     "A": "There is no Y chromosome, so the embryo is not male.",
+     "C": "There is no Y chromosome, and there is an extra chromosome rather than a missing one.",
+     "D": "Monosomy means only one copy of a chromosome, but here there are three X chromosomes."
+    },
+    "key": [
+     "Trisomy",
+     "Non-disjunction"
+    ],
+    "summary": "XX + X = XXX: female with trisomy."
    },
    {
     "n": 19,
@@ -450,6 +604,22 @@
      "Analogous structures"
     ],
     "summary": "Unrelated species, similar structures: convergent."
+   },
+   {
+    "n": 20,
+    "answer": "C",
+    "area": "Molecular evolution",
+    "why": "The points lie close to a straight line, so the gene works as a molecular clock. Draw a line of best fit and read across from 60 differences. It meets the line at about 72 million years.",
+    "wrong": {
+     "A": "At 48 million years the trend shows only about 40 differences.",
+     "B": "At 60 million years the trend shows only about 50 differences.",
+     "D": "At 120 million years the trend shows more than 100 differences."
+    },
+    "key": [
+     "Molecular clock",
+     "Line of best fit"
+    ],
+    "summary": "60 differences matches about 72 million years."
    }
   ],
   "2022|Paper 1": [
@@ -501,6 +671,21 @@
     "summary": "Six species in similar numbers: community IV."
    },
    {
+    "n": 4,
+    "answer": "C",
+    "area": "Natural selection",
+    "why": "After 20 generations the bars at both ends have disappeared. The bars in the middle are taller. Selection against both extremes in favour of the average is stabilising selection.",
+    "wrong": {
+     "A": "Negative selection describes the removal of harmful alleles, not one of the patterns of phenotypic selection shown by such graphs.",
+     "B": "Disruptive selection would leave two peaks at the extremes.",
+     "D": "Directional selection would move the peak to one side."
+    },
+    "key": [
+     "Stabilising selection"
+    ],
+    "summary": "Extremes lost, middle increased."
+   },
+   {
     "n": 5,
     "answer": "B",
     "area": "Population ecology",
@@ -530,6 +715,37 @@
      "Helicase"
     ],
     "summary": "Helicase unwinds and separates the strands."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Nitrogen cycle",
+    "why": "Plants take up nitrogen from the soil mostly as nitrate ions, NO₃⁻. They use it to build amino acids, which are joined to make proteins. The other forms are usually changed into nitrate by bacteria first.",
+    "wrong": {
+     "A": "Nitrite is an intermediate that bacteria change into nitrate.",
+     "C": "Ammonia is usually changed by nitrifying bacteria before plants take up the nitrogen.",
+     "D": "Plants cannot use nitrogen gas directly; it must be fixed first."
+    },
+    "key": [
+     "Nitrates",
+     "Protein synthesis"
+    ],
+    "summary": "Plants absorb nitrates to make protein."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Species interactions",
+    "why": "The two populations rise and fall in cycles, with Y always peaking a little after X. That is the pattern of a predator following its prey. Species X is the prey and species Y is the predator.",
+    "wrong": {
+     "A": "The predator’s peaks come after the prey’s peaks, so Y is the predator.",
+     "C": "In competition one species would decline as the other grew, without repeating cycles.",
+     "D": "In competition one species would decline as the other grew, without repeating cycles."
+    },
+    "key": [
+     "Predator–prey cycle"
+    ],
+    "summary": "Y lags behind X, so Y preys on X."
    },
    {
     "n": 9,
@@ -642,6 +858,22 @@
     "summary": "Similar concordance points to the environment."
    },
    {
+    "n": 16,
+    "answer": "C",
+    "area": "Cladistics",
+    "why": "Cladistics assumes that a lineage splits into exactly two groups. It also assumes that characteristics change over time, so the new groups differ from their ancestor. Diagram C shows one species splitting into two new, different species.",
+    "wrong": {
+     "A": "Both new species are the same as the ancestor, so no change has occurred.",
+     "B": "Both branches show the same species, so the two groups have not become different.",
+     "D": "The lineage splits into three groups instead of two."
+    },
+    "key": [
+     "Assumptions of cladistics",
+     "Bifurcation"
+    ],
+    "summary": "One lineage splits into two changed lineages."
+   },
+   {
     "n": 17,
     "answer": "D",
     "area": "Sampling",
@@ -672,6 +904,37 @@
      "Niche"
     ],
     "summary": "No two species can hold the same niche for long."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Ecological succession",
+    "why": "Pioneer species are the first to colonise bare ground, where there is no shade. Their seeds need to germinate well in strong light. Species I has the highest germination at high light intensity, at over 90%.",
+    "wrong": {
+     "B": "Species II reaches only about 45% in strong light.",
+     "C": "Species III stays at about 30% whatever the light.",
+     "D": "Species IV germinates best in low light, which suits a later, shaded community."
+    },
+    "key": [
+     "Pioneer species",
+     "Succession"
+    ],
+    "summary": "Pioneers germinate best in full light."
+   },
+   {
+    "n": 20,
+    "answer": "B",
+    "area": "DNA structure",
+    "why": "Adenine pairs with thymine, so 29% thymine in strand I means 29% adenine in strand II. Strand II must then contain 100 − 29 − 25 − 14 = 32% thymine. That thymine pairs with adenine in strand I, so strand I has 32% adenine.",
+    "wrong": {
+     "A": "Cytosine in strand I pairs with guanine in strand II, so it is 14%.",
+     "C": "Strand II contains 29% adenine, not thymine; its thymine is 32%.",
+     "D": "Strand II contains 29% adenine."
+    },
+    "key": [
+     "Complementary base pairing"
+    ],
+    "summary": "Thymine in strand II is 32%, so adenine in strand I is 32%."
    }
   ],
   "2021|Paper 1": [
@@ -722,6 +985,22 @@
     "summary": "Fast-growing, short-lived producers can support more consumers."
    },
    {
+    "n": 4,
+    "answer": "A",
+    "area": "Polygenic inheritance",
+    "why": "Three genes are involved, so an offspring can have from 0 to 6 dominant alleles. That gives 7 different shades. The middle shade, with three dominant alleles, is the most common, so graph A fits.",
+    "wrong": {
+     "B": "This shows only 6 phenotypes, but 0 to 6 dominant alleles gives 7.",
+     "C": "Three phenotypes would come from one gene, not three.",
+     "D": "Two phenotypes would come from one gene with complete dominance."
+    },
+    "key": [
+     "Polygenic inheritance",
+     "Continuous variation"
+    ],
+    "summary": "0 to 6 dominant alleles gives 7 phenotypes."
+   },
+   {
     "n": 5,
     "answer": "C",
     "area": "Population ecology",
@@ -736,6 +1015,22 @@
      "Limiting factors"
     ],
     "summary": "Carrying capacity changes when resources such as space change."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Pedigrees",
+    "why": "The mother is an unaffected carrier and the father is normal, yet their son is affected. For a recessive X-linked disease, a son needs only one copy of the allele, on the X chromosome from his mother. This fits sex-linked inheritance.",
+    "wrong": {
+     "A": "A carrier would show a mixed phenotype if dominance were incomplete.",
+     "B": "If the allele were dominant, the mother would be affected.",
+     "D": "Polygenic traits show a range of phenotypes, not affected or unaffected."
+    },
+    "key": [
+     "Sex-linked inheritance",
+     "Carrier"
+    ],
+    "summary": "Carrier mother, normal father, affected son."
    },
    {
     "n": 7,
@@ -766,6 +1061,22 @@
      "Habitat"
     ],
     "summary": "Habitat = where an organism lives."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Sampling techniques",
+    "why": "The quadrat has 6 × 6 = 36 squares. Count every square that any part of Species A appears in, including plants that cross a line. This gives 19 squares, and 19 ÷ 36 × 100 ≈ 53%.",
+    "wrong": {
+     "A": "22% is about 8 squares, which is far too few for Species A.",
+     "B": "44% is 16 squares, which misses some squares that plants only partly cover.",
+     "D": "58% is 21 squares, which is more than Species A appears in."
+    },
+    "key": [
+     "Quadrat",
+     "Percentage cover"
+    ],
+    "summary": "19 of 36 squares is about 53%."
    },
    {
     "n": 10,
@@ -877,6 +1188,22 @@
     "summary": "A small founding group shows microevolution by drift."
    },
    {
+    "n": 17,
+    "answer": "B",
+    "area": "Cladograms",
+    "why": "The most closely related classes share the most recent branching point. The branches for IV and VI meet further to the right than those of any other pair listed. So IV and VI have the most recent common ancestor.",
+    "wrong": {
+     "A": "I and VII meet only at the very first branching point.",
+     "C": "I and II meet at an earlier branching point than IV and VI.",
+     "D": "III and IV meet one branching point earlier than IV and VI."
+    },
+    "key": [
+     "Cladogram",
+     "Common ancestor"
+    ],
+    "summary": "The latest shared node means the closest relationship."
+   },
+   {
     "n": 18,
     "answer": "B",
     "area": "Natural selection",
@@ -968,6 +1295,38 @@
      "Genome"
     ],
     "summary": "Genome = all of the genetic material."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Ecosystem classification",
+    "why": "Work through the key. The area has only a little moss and is mostly grasses, so it is not moss-and-lichen-dominated. All the nutrient readings are within the nutrient-poor ranges. The pH of 6.1 is below 7, so the soil is acidic.",
+    "wrong": {
+     "A": "Moss covers only a small amount, and grasses dominate.",
+     "B": "Every nutrient reading is within the range for nutrient-poor soil.",
+     "C": "Calcareous grassland needs basic soil, with a pH above 7."
+    },
+    "key": [
+     "Classification key",
+     "Abiotic factors"
+    ],
+    "summary": "Grassy, nutrient-poor and pH 6.1 means acidic grassland."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Evolutionary radiation",
+    "why": "Evolutionary radiation is a rapid increase in diversity. In the Ordovician the number of families climbs from about 150 to more than 450. That is the largest and steepest rise of the four periods listed.",
+    "wrong": {
+     "B": "The Cretaceous rises by only about 200 families, over a much longer time.",
+     "C": "The Devonian stays fairly level and then falls.",
+     "D": "The Permian is nearly flat before a sharp drop at the end."
+    },
+    "key": [
+     "Evolutionary radiation",
+     "Interpreting graphs"
+    ],
+    "summary": "Largest, fastest rise: Ordovician."
    },
    {
     "n": 6,
@@ -1107,6 +1466,38 @@
     "summary": "Lineages split into two."
    },
    {
+    "n": 15,
+    "answer": "B",
+    "area": "Monohybrid crosses",
+    "why": "All of the F₁ are striped, so striped is dominant and every F₁ plant is heterozygous. Crossing two heterozygotes gives a 3 : 1 ratio of dominant to recessive. So the expected frequency of striped is 0.75.",
+    "wrong": {
+     "A": "The recessive green phenotype returns in a quarter of the F₂.",
+     "C": "0.50 would come from crossing a heterozygote with a green plant.",
+     "D": "0.25 is the expected frequency of green."
+    },
+    "key": [
+     "Dominant allele",
+     "3 : 1 ratio"
+    ],
+    "summary": "Heterozygous cross: 3 striped to 1 green."
+   },
+   {
+    "n": 16,
+    "answer": "B",
+    "area": "Competition",
+    "why": "Species II is the better competitor, so it takes over wherever it can live. It cannot live in areas of low rainfall. Species I is left with the lower-rainfall part of its original zone, which is zone B.",
+    "wrong": {
+     "A": "Species I will lose the high-rainfall areas to the stronger competitor.",
+     "C": "Species I has not gained the ability to live outside its original tolerance range.",
+     "D": "Species I can still survive in low rainfall, where Species II cannot."
+    },
+    "key": [
+     "Competitive exclusion",
+     "Realised niche"
+    ],
+    "summary": "Species I keeps only the drier part of its zone."
+   },
+   {
     "n": 17,
     "answer": "C",
     "area": "Chromosomal conditions",
@@ -1121,6 +1512,22 @@
      "Sex chromosomes"
     ],
     "summary": "XXY is Klinefelter syndrome."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Natural selection",
+    "why": "Dark butterflies stand out against light-coloured trees, so predators catch more of them. Both AA and Aa butterflies are dark, so allele A is lost more often. The frequency of A decreases and the frequency of a increases.",
+    "wrong": {
+     "A": "This would happen if dark butterflies were better hidden.",
+     "B": "AA butterflies are dark, so their frequency would fall, not rise.",
+     "D": "AA butterflies are easier to see, so their frequency would not stay the same."
+    },
+    "key": [
+     "Selection pressure",
+     "Allele frequency"
+    ],
+    "summary": "Light trees favour allele a."
    },
    {
     "n": 19,

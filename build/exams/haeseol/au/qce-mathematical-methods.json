@@ -95,6 +95,22 @@
     "summary": "Area = ½(4)(4) sin 120° = 4√3 m²."
    },
    {
+    "n": 7,
+    "answer": "C",
+    "area": "Differentiation",
+    "why": "By the chain rule, the derivative of e^(ax+b) is a·e^(ax+b). The derivative of the exponent 4x + 3 is 4, so the answer is 4e^(4x+3).",
+    "wrong": {
+     "A": "The factor 4 from the exponent is missing.",
+     "B": "Dividing by 4 is what you do when integrating.",
+     "D": "Multiply by the derivative of the exponent, not by the exponent itself."
+    },
+    "key": [
+     "Chain rule",
+     "Exponential functions"
+    ],
+    "summary": "d/dx e^(4x+3) = 4e^(4x+3)."
+   },
+   {
     "n": 8,
     "answer": "C",
     "area": "Area under a curve",
@@ -123,6 +139,22 @@
      "Reverse chain rule"
     ],
     "summary": "Divide by the coefficient of x: (1/7) ln(7x − 4) + c."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Probability",
+    "why": "More than three coffees means four or five. The bars read 25 customers for 4 coffees and 10 for 5 coffees. That is 35 out of 100, or 7/20.",
+    "wrong": {
+     "A": "This is 42 + 25 + 10, which wrongly includes exactly three coffees.",
+     "B": "This is 42/100, the probability of exactly three coffees.",
+     "D": "This counts only the 25 customers who drink four."
+    },
+    "key": [
+     "Relative frequency",
+     "Reading a graph"
+    ],
+    "summary": "(25 + 10)/100 = 7/20."
    }
   ],
   "2025|Paper 2 · Technology-active": [
@@ -142,6 +174,20 @@
     "summary": "10.4 ÷ 4 = 2.6, so 2.6x⁴ + c."
    },
    {
+    "n": 2,
+    "answer": "C",
+    "area": "Area approximation",
+    "why": "Each strip is 2 units wide and its height is read from the graph at the left-hand edge. The heights are 0 at x = 0, 2 at x = 2, 4 at x = 4 and 9 at x = 6. The estimate is 2 × (0 + 2 + 4 + 9) = 30 units².",
+    "wrong": {
+     "A": "15 adds the heights but forgets that each rectangle is 2 units wide."
+    },
+    "key": [
+     "Rectangle rule",
+     "Area under a curve"
+    ],
+    "summary": "2 × (2 + 4 + 9) = 30 units²."
+   },
+   {
     "n": 3,
     "answer": "A",
     "area": "Confidence intervals",
@@ -155,6 +201,20 @@
      "Interpreting confidence intervals"
     ],
     "summary": "95% confident that the population proportion lies between 0.5 and 0.7."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Rates of change",
+    "why": "Acceleration is the derivative of velocity, so a(t) = 2t + e^(−t). Solving 2t + e^(−t) = 2 with technology gives t ≈ 0.768 s, which lies in the interval 0 ≤ t ≤ 5. Check: 1.536 + 0.464 = 2.000.",
+    "wrong": {
+     "B": "This comes from getting the sign wrong and solving 2t − e^(−t) = 2."
+    },
+    "key": [
+     "Acceleration as a derivative",
+     "Solving with technology"
+    ],
+    "summary": "2t + e^(−t) = 2 gives t ≈ 0.768 s."
    },
    {
     "n": 5,
@@ -264,6 +324,36 @@
     "summary": "np = 8 × 0.72 = 5.76."
    },
    {
+    "n": 2,
+    "answer": "A",
+    "area": "Continuous random variables",
+    "why": "The expected value is the integral of x·p(x). Here that is ∫ x³/4 dx from 0 to ∛12, which equals x⁴/16 at the upper limit. Substituting gives 12^(4/3)/16 ≈ 1.72.",
+    "wrong": {
+     "C": "1.00 is the total area under the density function, not the mean."
+    },
+    "key": [
+     "Expected value",
+     "Probability density function"
+    ],
+    "summary": "E(X) = 12^(4/3)/16 ≈ 1.72."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Integration",
+    "why": "Integrating sin(2x) gives −½cos(2x) + c. At x = π/2, cos(π) = −1, so f(π/2) = ½ + c. Setting this equal to 4 gives c = 3.5.",
+    "wrong": {
+     "A": "The factor ½ from reversing the chain rule is missing.",
+     "B": "The sign is wrong and the factor ½ is missing.",
+     "D": "The derivative of ½cos(2x) is −sin(2x), so the sign is wrong."
+    },
+    "key": [
+     "Antiderivatives",
+     "Finding the constant"
+    ],
+    "summary": "f(x) = −½cos(2x) + 3.5."
+   },
+   {
     "n": 4,
     "answer": "B",
     "area": "Bernoulli distribution",
@@ -294,6 +384,38 @@
     "summary": "99.7% lie in 300 ± 3(13) = 261 g to 339 g."
    },
    {
+    "n": 6,
+    "answer": "A",
+    "area": "Differentiation",
+    "why": "Use the product rule with u = 2x and v = cos(3x). Then u′ = 2 and, by the chain rule, v′ = −3sin(3x). Adding gives 2cos(3x) − 6x sin(3x).",
+    "wrong": {
+     "B": "The derivative of cosine is negative sine, so the second term is subtracted.",
+     "C": "This multiplies u′ by v′ instead of using the product rule.",
+     "D": "This multiplies derivatives and also misses the factor 3."
+    },
+    "key": [
+     "Product rule",
+     "Chain rule"
+    ],
+    "summary": "2cos(3x) − 6x sin(3x)."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Sine rule",
+    "why": "The 10 cm side is opposite angle a and the 8 cm side is opposite 40°. The sine rule gives sin a = 10 sin 40° / 8 ≈ 0.8035, so a ≈ 53.5°. The obtuse angle 180° − 53.5° = 126.5° also works because 126.5° + 40° is less than 180°.",
+    "wrong": {
+     "C": "86.5° is the third angle when a = 53.5°, not another value of a.",
+     "A": "13.5° is the third angle when a = 126.5°, not a value of a.",
+     "D": "Both of these are values of the third angle, not of a."
+    },
+    "key": [
+     "Sine rule",
+     "Ambiguous case"
+    ],
+    "summary": "a ≈ 53.5° or 126.5°."
+   },
+   {
     "n": 8,
     "answer": "D",
     "area": "Area under a curve",
@@ -308,6 +430,22 @@
      "x-intercepts"
     ],
     "summary": "Split at x = 3: 7.33 + 12.67 = 20.00."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Second derivative",
+    "why": "f′(x) = 0 means a stationary point, and f″(x) < 0 means the curve is concave down there. Together they describe a local maximum. On the graph the only labelled local maximum is R, near x = 1.25.",
+    "wrong": {
+     "A": "The curve is falling as it passes through P, so f′(x) is not zero.",
+     "B": "Q is a local minimum, where f″(x) is positive.",
+     "D": "S is a local minimum, where f″(x) is positive."
+    },
+    "key": [
+     "Second derivative test",
+     "Local maximum"
+    ],
+    "summary": "Zero gradient and concave down means the maximum, R."
    },
    {
     "n": 10,
@@ -325,6 +463,22 @@
    }
   ],
   "2022|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Curve sketching",
+    "why": "The graph shows f′(x), so stationary points of f(x) are where it crosses the x-axis. Just to the right of a, f′(x) changes from positive to negative, which gives a local maximum. At x = 0 it changes from negative to positive, which gives a local minimum.",
+    "wrong": {
+     "B": "There are only two sign changes, so there cannot be three turning points.",
+     "C": "This misses the crossing near x = a.",
+     "D": "This misses the crossing at x = 0."
+    },
+    "key": [
+     "Graph of the derivative",
+     "First derivative test"
+    ],
+    "summary": "Two sign changes of f′: one maximum, one minimum."
+   },
    {
     "n": 2,
     "answer": "D",
@@ -368,6 +522,38 @@
      "Normal probabilities"
     ],
     "summary": "1 − 0.0062 − 0.1587 = 0.8351."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Normal distribution",
+    "why": "The curve must be centred on the mean, x = 1. With a standard deviation of 0.5, almost all of the area lies within 3 × 0.5 = 1.5 of the mean, between −0.5 and 2.5. Curve D has this centre and this width.",
+    "wrong": {
+     "A": "This curve is centred on −1.",
+     "B": "This curve is centred on 0.5 and is too wide.",
+     "C": "The centre is right, but the curve spreads about 3 either side, so its standard deviation is about 1."
+    },
+    "key": [
+     "Mean",
+     "Standard deviation"
+    ],
+    "summary": "Centre at 1 and spread of about 1.5 each side."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Logarithmic graphs",
+    "why": "The log needs x + 3 > 0, so the vertical asymptote is x = −3. The minus sign in front of ln makes the curve fall from left to right. At x = 0, y = −3 − ln 3 ≈ −4.1, which matches graph B.",
+    "wrong": {
+     "A": "This curve rises, so the reflection from the minus sign is missing.",
+     "C": "The asymptote is at x = 3 and the curve rises.",
+     "D": "The asymptote is at x = 3 instead of x = −3."
+    },
+    "key": [
+     "Transformations",
+     "Asymptotes"
+    ],
+    "summary": "Asymptote x = −3 and a falling curve."
    },
    {
     "n": 7,
@@ -448,6 +634,36 @@
     "summary": "v = −4 sin(20) ≈ −3.6518."
    },
    {
+    "n": 2,
+    "answer": "B",
+    "area": "Differentiation",
+    "why": "By the product rule, f′(x) = (x + 1)eˣ, so f′(−1) = 0. Differentiating again gives f″(x) = (x + 2)eˣ. At x = −1 this is e⁻¹, which is positive.",
+    "wrong": {
+     "A": "f″(−1) = e⁻¹, which is positive, so x = −1 is a minimum, not a maximum.",
+     "C": "f′(−1) is zero because of the factor x + 1.",
+     "D": "f′(−1) is zero because of the factor x + 1."
+    },
+    "key": [
+     "Product rule",
+     "Second derivative"
+    ],
+    "summary": "f′(−1) = 0 and f″(−1) = e⁻¹ > 0."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Points of inflection",
+    "why": "Inflection points occur where f″(x) changes sign. By the chain rule f″(x) = 3x² cos(x³). In the domain, x³ runs from −5.8 to 5.8, so cos(x³) = 0 at x³ = ±π/2 and ±3π/2. At x = 0, f″ is zero but does not change sign, so there are 4 points.",
+    "wrong": {
+     "D": "This also counts x = 0, but 3x² does not change sign there."
+    },
+    "key": [
+     "Chain rule",
+     "Sign change of f″"
+    ],
+    "summary": "f″ changes sign at four values of x."
+   },
+   {
     "n": 4,
     "answer": "C",
     "area": "Sample proportions",
@@ -497,6 +713,47 @@
      "Displacement from velocity"
     ],
     "summary": "2(5 ln 5 − 4) ≈ 8.09 m."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Logarithmic graphs",
+    "why": "A log graph has a vertical asymptote where its argument is zero. Setting x − 3 = 0 gives x = 3. The −4 only moves the graph down and does not affect the vertical asymptote.",
+    "wrong": {
+     "A": "−4 is the vertical shift, not the asymptote.",
+     "B": "The sign is wrong: x − 3 = 0 gives x = 3.",
+     "D": "4 relates to the vertical shift."
+    },
+    "key": [
+     "Vertical asymptote",
+     "Translations"
+    ],
+    "summary": "x − 3 = 0, so x = 3."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Sine rule",
+    "why": "AB is opposite the 37° angle at C, and the side of 12 is opposite the 30° angle at A. The sine rule gives AB/sin 37° = 12/sin 30°. So AB = 24 sin 37° ≈ 14.44.",
+    "wrong": {
+     "C": "9.97 comes from swapping sin 37° and sin 30°."
+    },
+    "key": [
+     "Sine rule",
+     "Opposite sides and angles"
+    ],
+    "summary": "AB = 12 sin 37° ÷ sin 30° ≈ 14.44."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Exponential equations",
+    "why": "Take the natural log of both sides: 2x − 3 = ln 42 ≈ 3.738. Adding 3 and halving gives x ≈ 6.738 ÷ 2 = 3.37.",
+    "key": [
+     "Natural logarithm",
+     "Solving equations"
+    ],
+    "summary": "x = (3 + ln 42)/2 ≈ 3.37."
    }
   ],
   "2020|Paper 2 · Technology-active": [
@@ -543,6 +800,38 @@
     "summary": "0.264 + 1 ≈ 1.26."
    },
    {
+    "n": 4,
+    "answer": "C",
+    "area": "Logarithmic graphs",
+    "why": "The asymptote is x = −q, which lies between −1 and 0. The graph crosses the x-axis where x + q = 1, so at x = 1 − q, which lies between 0 and 1. Graph C has its asymptote just left of the y-axis and crosses the x-axis just right of the origin.",
+    "wrong": {
+     "A": "This passes through the origin with an asymptote at about −1, which needs q = 1.",
+     "B": "The asymptote is to the right of the y-axis, which needs a negative q.",
+     "D": "This crosses the x-axis at a negative value, which needs q > 1."
+    },
+    "key": [
+     "Horizontal translation",
+     "Asymptotes"
+    ],
+    "summary": "Asymptote in (−1, 0) and x-intercept in (0, 1)."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Motion",
+    "why": "Integrating the velocity with s(0) = 0 gives s = 40(½ − e^(−t) + ½e^(−2t)). The velocity is positive for all t > 0, so the displacement keeps increasing. As t grows it levels off at 40 × ½ = 20 m, which is graph C.",
+    "wrong": {
+     "A": "This is the shape of the velocity graph: it rises, then falls back towards zero.",
+     "B": "The velocity is never negative, so the displacement cannot fall.",
+     "D": "The velocity is never negative, so the displacement cannot be negative."
+    },
+    "key": [
+     "Displacement from velocity",
+     "Limiting value"
+    ],
+    "summary": "s rises from 0 towards 20 m."
+   },
+   {
     "n": 6,
     "answer": "A",
     "area": "Integration of rates",
@@ -570,6 +859,19 @@
     "summary": "190 × 0.1² × 0.9¹⁸ ≈ 0.2852."
    },
    {
+    "n": 8,
+    "answer": "A",
+    "area": "Cosine rule",
+    "why": "Side BC = 8.8 is opposite angle A. The cosine rule gives cos A = (9.9² + 11.3² − 8.8²)/(2 × 9.9 × 11.3) ≈ 0.663. So A ≈ 48.5°.",
+    "wrong": {
+     "D": "131.5° is 180° − 48.5°, which comes from a sign error in cos A."
+    },
+    "key": [
+     "Cosine rule"
+    ],
+    "summary": "cos A ≈ 0.663, so A ≈ 48.5°."
+   },
+   {
     "n": 9,
     "answer": "B",
     "area": "Motion and differentiation",
@@ -592,6 +894,626 @@
      "Point of inflection"
     ],
     "summary": "6x + 12 + 2 cos x = 0 gives x ≈ −1.89."
+   }
+  ],
+  "2024|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Integration",
+    "why": "Raise the power by one and divide by the new power. That turns x⁴ into x⁵/5, plus a constant. Differentiating (1/5)x⁵ gives x⁴ back, which confirms it.",
+    "wrong": {
+     "A": "This is the derivative of x⁴ with a constant added.",
+     "B": "This multiplies by 5 instead of dividing by 5.",
+     "C": "The power was lowered by one instead of raised."
+    },
+    "key": [
+     "Power rule for integration"
+    ],
+    "summary": "∫x⁴ dx = (1/5)x⁵ + c."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Differentiation",
+    "why": "This is a function inside an exponential, so use the chain rule. The derivative of e^u is e^u times u′. With u = sin(x), u′ = cos(x), giving cos(x)e^(sin x).",
+    "wrong": {
+     "B": "The exponent must stay as sin(x); it does not get differentiated in place.",
+     "C": "The factor cos(x) from the chain rule is missing.",
+     "D": "The exponent was differentiated instead of multiplying by its derivative."
+    },
+    "key": [
+     "Chain rule",
+     "Exponential functions"
+    ],
+    "summary": "d/dx e^(sin x) = cos(x)e^(sin x)."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "The margin of error is E = z√(p̂(1 − p̂)/n). Going from 95% to 99% confidence raises z from about 1.96 to about 2.58. The sample is unchanged, so E gets larger in the same proportion.",
+    "wrong": {
+     "A": "z goes up, not down; a smaller z would also shrink E.",
+     "C": "A higher confidence level needs a larger z.",
+     "D": "E is proportional to z, so a larger z cannot make E smaller."
+    },
+    "key": [
+     "Margin of error",
+     "Confidence level"
+    ],
+    "summary": "Higher confidence → larger z → larger margin of error."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Logarithms",
+    "why": "The natural log undoes the exponential, so ln(eˣ) = x. Multiplying by the 2 in front gives y = 2x.",
+    "wrong": {
+     "B": "2 is multiplied by x, not raised to the power x.",
+     "C": "Nothing here divides by x.",
+     "D": "Moving the 2 inside as a power gives ln(e²ˣ) = 2x, not x²."
+    },
+    "key": [
+     "Inverse functions",
+     "Natural logarithm"
+    ],
+    "summary": "2 ln(eˣ) = 2x."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Integration",
+    "why": "An antiderivative of 2cos(x) is 2sin(x). Substituting the limits gives 2sin(π/2) − 2sin(π/3) = 2 − 2 × √3/2 = 2 − √3.",
+    "wrong": {
+     "A": "This leaves out the factor of 2.",
+     "B": "This leaves out the factor of 2 and also subtracts the limits in the wrong order.",
+     "D": "The limits were subtracted in the wrong order."
+    },
+    "key": [
+     "Definite integral",
+     "Exact trig values"
+    ],
+    "summary": "2sin(π/2) − 2sin(π/3) = 2 − √3."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Differentiation",
+    "why": "Use the product rule with u = ln(x) and v = cos(x). Then u′ = 1/x and v′ = −sin(x). So y′ = cos(x)/x − ln(x)sin(x).",
+    "wrong": {
+     "A": "Only the first half of the product rule is included.",
+     "B": "This multiplies the two derivatives together, which is not the product rule.",
+     "C": "The derivative of cos(x) is −sin(x), so the second term must be negative."
+    },
+    "key": [
+     "Product rule",
+     "Derivative of ln(x)"
+    ],
+    "summary": "u′v + uv′ = cos(x)/x − ln(x)sin(x)."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Sampling",
+    "why": "The graph shows four families for each of 1, 2, 3, 4 and 5 children. Five families are picked without replacement, so they cannot all have the same number of children. The smallest possible mean is (1+1+1+1+2)/5 = 1.2 and the largest is (5+5+5+5+4)/5 = 4.8. Only 2.0 lies in that range.",
+    "wrong": {
+     "A": "A mean of 5 needs five families with 5 children, but there are only four.",
+     "C": "A mean of 1 needs five families with 1 child, but there are only four.",
+     "D": "No family in the group has 0 children."
+    },
+    "key": [
+     "Sampling without replacement",
+     "Sample mean"
+    ],
+    "summary": "Possible means run from 1.2 to 4.8, so 2.0 fits."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Second derivative",
+    "why": "The curve is concave down on the left and concave up on the right, changing at about x = 1. So f″(x) is negative before x = 1, zero there and positive after it. The graph looks like a cubic, whose second derivative is a straight line. Only the rising line through (1, 0) matches.",
+    "wrong": {
+     "A": "This parabola has the shape of f′(x), not f″(x).",
+     "B": "The second derivative of a cubic is linear, not a parabola.",
+     "D": "This line has the opposite sign: it would mean concave up first, then concave down."
+    },
+    "key": [
+     "Concavity",
+     "Point of inflection"
+    ],
+    "summary": "f″ goes from negative to positive at x = 1."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Rates of change",
+    "why": "Differentiate with the chain rule: dT/dx = 5 × (π/12) cos(πx/12). At x = 4 the angle is π/3 and cos(π/3) = 1/2. The rate is 5π/12 × 1/2 = 5π/24 °C per hour.",
+    "wrong": {
+     "A": "This halves the answer one time too many.",
+     "C": "This uses √3/2, which is sin(π/3), instead of cos(π/3) = 1/2."
+    },
+    "key": [
+     "Chain rule",
+     "Exact trig values"
+    ],
+    "summary": "dT/dx = (5π/12)cos(π/3) = 5π/24."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Logarithms",
+    "why": "Write 600 as 6 × 100. Logs turn a product into a sum, so log₁₀600 = log₁₀6 + log₁₀100 = 0.778 + 2 = 2.778.",
+    "wrong": {
+     "A": "This multiplies the log by 100, but multiplying inside a log means adding.",
+     "B": "log₁₀100 is 2, not 10.",
+     "D": "This doubles 0.778; the 2 should be added."
+    },
+    "key": [
+     "Log laws"
+    ],
+    "summary": "0.778 + 2 = 2.778."
+   }
+  ],
+  "2021|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Logarithms",
+    "why": "Move the 2 inside as a power: 2log₁₀(x) = log₁₀(x²). Subtracting logs divides their arguments, so the result is log₁₀(x²/3x) = log₁₀(x/3).",
+    "wrong": {
+     "B": "Subtracting logs means dividing the arguments, not subtracting them.",
+     "C": "A difference of logs is not the same as one log divided by another.",
+     "D": "The 2 is a power on x and does not combine with the 3 this way."
+    },
+    "key": [
+     "Log laws"
+    ],
+    "summary": "log₁₀(x²/3x) = log₁₀(x/3)."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Probability",
+    "why": "The total frequency is 10 + 20 + 30 + 40 + 100 = 200. Times from 10 up to 20 minutes cover two classes: 30 + 40 = 70. The probability is 70/200 = 0.35.",
+    "wrong": {
+     "A": "0.15 is 30/200, which counts only the 10 to 15 minute class.",
+     "C": "0.70 treats the total as 100 instead of 200."
+    },
+    "key": [
+     "Relative frequency"
+    ],
+    "summary": "70 ÷ 200 = 0.35."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Integration",
+    "why": "To integrate e^(4x), divide by the coefficient 4. So ∫10e^(4x) dx = (10/4)e^(4x) + c = (5/2)e^(4x) + c.",
+    "wrong": {
+     "A": "The power rule for xⁿ does not apply to exponentials.",
+     "B": "This differentiates: it multiplies by 4 instead of dividing.",
+     "D": "The exponent 4x does not change when integrating."
+    },
+    "key": [
+     "Integrating exponentials"
+    ],
+    "summary": "10 ÷ 4 = 5/2."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Concavity",
+    "why": "A graph is concave up where f″(x) > 0. The denominator 1 + x² is always positive, so the sign depends only on 2x. That is positive when x > 0.",
+    "wrong": {
+     "A": "For x < 0 the second derivative is negative, so the graph is concave down.",
+     "B": "For x < 0 the second derivative is negative.",
+     "D": "At x = 0 the second derivative is zero, so that point is not included."
+    },
+    "key": [
+     "Second derivative",
+     "Concave up"
+    ],
+    "summary": "2x/(1 + x²) > 0 when x > 0."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Derivative graphs",
+    "why": "The graph shown is the gradient of f′(x). It is positive for x < −1, negative between −1 and 1, and positive for x > 1. So f′(x) must rise, fall, then rise, with turning points at x = −1 and x = 1.",
+    "wrong": {
+     "A": "This is made of straight lines, whose gradient is constant on each side, not a parabola.",
+     "B": "This is made of straight lines, whose gradient is constant on each side, not a parabola.",
+     "C": "This falls, rises, then falls, which is the opposite of what is needed."
+    },
+    "key": [
+     "Relationship between f′ and f″",
+     "Turning points"
+    ],
+    "summary": "f′ has a maximum at −1 and a minimum at 1."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Binomial distribution",
+    "why": "The values of k go from 0 to 4, so n = 4. The probability of no successes is q⁴ = 1/81, so q = 1/3 and p = 2/3. Check: P(X = 4) = (2/3)⁴ = 16/81.",
+    "wrong": {
+     "B": "This swaps p and q; it would make P(X = 0) equal to 16/81.",
+     "C": "With n = 5 the table would need a row for k = 5.",
+     "D": "With n = 5 the table would need a row for k = 5."
+    },
+    "key": [
+     "Binomial probabilities"
+    ],
+    "summary": "q⁴ = 1/81 gives q = 1/3, with n = 4."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Integration",
+    "why": "An antiderivative of 2x + 3 is x² + 3x. At x = 3 it is 18 and at x = 1 it is 4. The difference is 14.",
+    "wrong": {
+     "A": "2 is just the width of the interval.",
+     "B": "4 is the value at the lower limit only."
+    },
+    "key": [
+     "Definite integral"
+    ],
+    "summary": "18 − 4 = 14."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Continuous random variables",
+    "why": "The mean is ∫x·f(x) dx = ∫3/x dx from 1 to 3/2. This equals 3ln(3/2) − 3ln(1) = 3ln(3/2). Moving the 3 inside as a power gives ln(27/8).",
+    "wrong": {
+     "A": "The factor of 3 is missing.",
+     "C": "The 3 becomes a power on 3/2, not a multiplier inside the log.",
+     "D": "1 is the total probability, not the mean."
+    },
+    "key": [
+     "Expected value",
+     "Log laws"
+    ],
+    "summary": "3ln(3/2) = ln(27/8)."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Binomial distribution",
+    "why": "The apples are replaced, so the chance of green stays at 10/40 = 1/4. Exactly two greens from three draws has probability 3 × (1/4)² × (3/4) = 9/64.",
+    "wrong": {
+     "A": "This is (1/4)² × (3/4) for one order only; it leaves out the three different orders.",
+     "D": "27/64 is the probability of no green apples, and also of exactly one."
+    },
+    "key": [
+     "Binomial probability",
+     "With replacement"
+    ],
+    "summary": "3 × (1/4)² × (3/4) = 9/64."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Normal distribution",
+    "why": "With mean 15 and standard deviation 2, the range 13 to 17 cm is within one standard deviation of the mean, about 68%. The range 11 to 15 cm holds about 47.5%, and 17 to 21 cm about 16%. So the 13 to 17 cm group is largest.",
+    "wrong": {
+     "A": "7 to 11 cm is in the far left tail, about 2%.",
+     "B": "11 to 15 cm is half of the two-standard-deviation range, about 47.5%.",
+     "D": "17 to 21 cm is above one standard deviation, about 16%."
+    },
+    "key": [
+     "68–95–99.7 rule"
+    ],
+    "summary": "13–17 cm is μ ± σ, about 68%."
+   }
+  ],
+  "2021|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Normal distribution",
+    "why": "Standardise the score: z = (113 − 102)/19 ≈ 0.579. The proportion above it is P(Z > 0.579) ≈ 0.2813.",
+    "wrong": {
+     "B": "0.5789 is the z-score, not the proportion.",
+     "C": "0.7187 is the proportion below 113."
+    },
+    "key": [
+     "z-scores"
+    ],
+    "summary": "P(Z > 0.579) ≈ 0.2813."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Rates of change",
+    "why": "The rate of change is dT/dt = 2 × 0.5e^(0.5t) = e^(0.5t). For this to be more than 100, t must be more than 2ln(100) ≈ 9.21. The first whole number after that is 10.",
+    "wrong": {
+     "B": "At t = 9 the rate is e^4.5 ≈ 90, which is still below 100.",
+     "C": "At t = 8 the temperature is above 100 °C, but the rate is only about 55.",
+     "D": "At t = 7 the rate is only about 33 °C per minute."
+    },
+    "key": [
+     "Derivative of an exponential",
+     "Inequalities"
+    ],
+    "summary": "e^(0.5t) > 100 when t > 9.21."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Confidence intervals",
+    "why": "The margin of error is 1.96√(0.4 × 0.6/1200) ≈ 1.96 × 0.01414 ≈ 0.028. The interval is 0.40 ± 0.028, or (0.372, 0.428).",
+    "wrong": {
+     "B": "0.014 is one standard deviation; it still needs multiplying by 1.96.",
+     "C": "A margin of 0.023 matches z ≈ 1.64, which is 90% confidence."
+    },
+    "key": [
+     "Confidence interval for a proportion"
+    ],
+    "summary": "0.40 ± 0.028 = (0.372, 0.428)."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Trapezoidal rule",
+    "why": "The function values at 0, 1, 2 and 3 are 1, 0.5, 0.25 and 0.125. The rule halves the two end values and adds the middle ones: ½(1 + 0.125) + 0.5 + 0.25 = 1.3125. That rounds to 1.31.",
+    "wrong": {
+     "B": "1.26 is the exact value of the integral, not the trapezoidal estimate.",
+     "D": "1.88 adds all four values without halving the ends."
+    },
+    "key": [
+     "Trapezoidal rule"
+    ],
+    "summary": "½(1.125) + 0.75 ≈ 1.31."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Logarithmic equations",
+    "why": "Rewrite the log in index form: x − 1 = 3² = 9. So x = 10.",
+    "wrong": {
+     "A": "This uses 3 × 2 = 6 instead of 3² = 9.",
+     "B": "This subtracts 1 from 9 instead of adding it.",
+     "C": "9 is the value of x − 1, not x."
+    },
+    "key": [
+     "Index form"
+    ],
+    "summary": "x − 1 = 9, so x = 10."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Binomial distribution",
+    "why": "Let X be the number of seeds that germinate, with n = 8 and p = 0.8. At least six means P(6) + P(7) + P(8) ≈ 0.294 + 0.336 + 0.168 ≈ 0.797.",
+    "wrong": {
+     "B": "0.503 is P(X ≥ 7), which leaves out exactly six.",
+     "C": "0.294 is the probability of exactly six."
+    },
+    "key": [
+     "Binomial probability"
+    ],
+    "summary": "P(X ≥ 6) ≈ 0.797."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Integration",
+    "why": "Integrate each term: 6x² gives 2x³, 1/x² gives −1/x and 1/x gives ln(x). So f(x) = 2x³ − 1/x + ln(x) + c. Using f(1) = 5: 2 − 1 + 0 + c = 5, so c = 4.",
+    "wrong": {
+     "A": "1/x² integrates to −1/x, not 3/x³.",
+     "C": "1/x integrates to ln(x), not 2/x².",
+     "D": "Neither fraction has been integrated correctly."
+    },
+    "key": [
+     "Antiderivatives",
+     "Finding the constant"
+    ],
+    "summary": "f(x) = 2x³ − 1/x + ln(x) + 4."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Motion",
+    "why": "Velocity is the derivative of displacement: v(t) = 3sin(t) + 2cos(t). At t = π/2, sin is 1 and cos is 0. So v = 3 m/s.",
+    "wrong": {
+     "A": "The derivative of −3cos(t) is +3sin(t), so the sign is wrong.",
+     "B": "This has the wrong sign and uses the cosine term, which is zero here.",
+     "C": "2 is the displacement at t = π/2, not the velocity."
+    },
+    "key": [
+     "Derivatives of sine and cosine"
+    ],
+    "summary": "v(π/2) = 3 m/s."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Exponential equations",
+    "why": "At the intersection 2eˣ + 5 = 3/eˣ. Letting u = eˣ gives 2u² + 5u − 3 = 0, so u = 1/2 or u = −3. Only u = 1/2 is possible, so x = ln(1/2) ≈ −0.693 and y = 3 ÷ ½ = 6.",
+    "wrong": {
+     "B": "At x = 1.099, f(x) is 11, not 1.",
+     "C": "At x = 0.4065, f(x) is 8, not 2.",
+     "A": "(1.609, 15) lies on f(x) but not on g(x)."
+    },
+    "key": [
+     "Substitution",
+     "Intersection of graphs"
+    ],
+    "summary": "eˣ = ½ gives (−0.693, 6)."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Motion",
+    "why": "Acceleration is the derivative of velocity. The derivative of 2t is 2, and by the chain rule sin(2t) becomes 2cos(2t). So a(t) = 2 + 2cos(2t).",
+    "wrong": {
+     "B": "−½cos(2t) comes from integrating sin(2t).",
+     "C": "t² comes from integrating 2t instead of differentiating it.",
+     "D": "This is the displacement: both terms were integrated."
+    },
+    "key": [
+     "Derivative of velocity",
+     "Chain rule"
+    ],
+    "summary": "a(t) = 2 + 2cos(2t)."
+   }
+  ],
+  "2020|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Area between curves",
+    "why": "The curve eˣ is above x² − 1, so integrate eˣ − x² + 1 from 0 to 1. That gives (e − 1/3 + 1) − (1) = e − 1/3.",
+    "wrong": {
+     "C": "This subtracts 2/3 instead of adding it: the area below the x-axis also counts.",
+     "A": "This is negative, but an area must be positive."
+    },
+    "key": [
+     "Area between curves",
+     "Definite integral"
+    ],
+    "summary": "(e − 1) + 2/3 = e − 1/3."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Integration",
+    "why": "Divide each term by eˣ first: the integrand becomes 1 + e^(−x). Integrating gives x − e^(−x) + c.",
+    "wrong": {
+     "B": "The integral of e^(−x) is −e^(−x), so the sign is wrong.",
+     "C": "The 1 integrates to x, and no x multiplies e^(−x).",
+     "D": "No x should multiply e^(−x), and the sign is wrong."
+    },
+    "key": [
+     "Simplifying before integrating"
+    ],
+    "summary": "∫(1 + e^(−x)) dx = x − e^(−x) + c."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Integration",
+    "why": "For (ax + b)ⁿ, raise the power by one, then divide by the new power and by a. So ∫(4x + 6)³ dx = (4x + 6)⁴/16. Multiplying by the 2 in front gives (4x + 6)⁴/8 + c.",
+    "wrong": {
+     "A": "This multiplies by 16 instead of dividing.",
+     "B": "This multiplies by 8 instead of dividing by 8.",
+     "C": "This forgets to divide by the 4 from inside the bracket."
+    },
+    "key": [
+     "Reverse chain rule"
+    ],
+    "summary": "2 × (4x + 6)⁴/16 = (4x + 6)⁴/8."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Normal distribution",
+    "why": "Standardise 78: z = (78 − 70)/8 = 1. 'Greater than' means the area to the right, so the proportion is the area to the right of z = 1.",
+    "wrong": {
+     "A": "The area to the left gives rates below 78.",
+     "C": "z = −1 matches a rate of 62, not 78.",
+     "D": "This is the share between 62 and 78."
+    },
+    "key": [
+     "z-scores"
+    ],
+    "summary": "z = 1, and 'greater than' means to the right."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Tangents",
+    "why": "The product rule gives f′(t) = eᵗ + teᵗ, so the gradient at t = 1 is 2e. The point is (1, e). The tangent is y − e = 2e(t − 1), or y = 2et − e.",
+    "wrong": {
+     "A": "The gradient here is e, which leaves out one term of the product rule.",
+     "C": "The gradient here is e instead of 2e.",
+     "D": "The gradient is right, but the line does not pass through (1, e)."
+    },
+    "key": [
+     "Product rule",
+     "Equation of a tangent"
+    ],
+    "summary": "y = 2et − e."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Bernoulli distribution",
+    "why": "The variance of a Bernoulli trial is p(1 − p). With p = 0.30, that is 0.30 × 0.70 = 0.21.",
+    "wrong": {
+     "A": "0.70 is the probability of failure.",
+     "B": "0.46 is the standard deviation, √0.21.",
+     "C": "0.30 is the mean."
+    },
+    "key": [
+     "Bernoulli variance"
+    ],
+    "summary": "0.30 × 0.70 = 0.21."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Continuous random variables",
+    "why": "Integrate the density from 1 to 10: ∫1/x² dx = [−1/x]. Substituting gives −1/10 + 1 = 0.9.",
+    "wrong": {
+     "B": "0.100 is the probability of lasting more than 10 years.",
+     "A": "0.010 is the value of the density at x = 10, not a probability.",
+     "D": "0.990 comes from 1 − 1/10², which uses the density instead of its integral."
+    },
+    "key": [
+     "Probability density function",
+     "Definite integral"
+    ],
+    "summary": "1 − 1/10 = 0.9."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Binomial distribution",
+    "why": "At most two correct means 0, 1 or 2 correct. Add the three binomial probabilities with n = 6 and p = 0.25.",
+    "wrong": {
+     "A": "This covers only 0 or 1 correct, so the case of exactly 2 is missing.",
+     "C": "This is the probability of at least 2 correct.",
+     "D": "This is the probability of 3 or more correct."
+    },
+    "key": [
+     "Binomial probability",
+     "“At most”"
+    ],
+    "summary": "P(0) + P(1) + P(2)."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Integration",
+    "why": "The derivative of the denominator x² + 2x is 2x + 2, which is twice the numerator. So the integrand is ½ × (2x + 2)/(x² + 2x). Its integral is ½ln(x² + 2x) + c.",
+    "wrong": {
+     "A": "The log must contain the original denominator, not its derivative.",
+     "B": "The log must contain x² + 2x, not its derivative.",
+     "D": "The numerator is half of the derivative, so multiply by ½, not 2."
+    },
+    "key": [
+     "Integrals of the form f′(x)/f(x)"
+    ],
+    "summary": "½ln(x² + 2x) + c."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "Only material A matters, and 95 samples of A were tested, so n = 95. Of these, 25 broke and 35 showed defects, which is 60. So c = 60/95.",
+    "wrong": {
+     "B": "200 counts both materials; the proportion should be out of 95.",
+     "C": "140/200 does not use material A only.",
+     "D": "Both numbers use the total for the two materials."
+    },
+    "key": [
+     "Sample proportion",
+     "Confidence interval"
+    ],
+    "summary": "c = 60/95 and n = 95."
    }
   ]
  },
