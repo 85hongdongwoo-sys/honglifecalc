@@ -14,10 +14,10 @@
   "src": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken08_09/about.html"
  },
  "license": {
-  "level": "△",
-  "text": "問題ページに個別の利用条件の記載なし（フッターは © Ministry of Health, Labour and Welfare）。サイト全体の利用規約は未確認",
+  "level": "○",
+  "text": "公共データ利用規約（PDL1.0）— 出典：厚生労働省ホームページ（第61回理学療法士国家試験問題及び正答）を加工して作成",
   "src": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/topics/tp260424-08_09.html",
-  "rehost": false
+  "rehost": true
  },
  "format": {
   "options": "12345",
