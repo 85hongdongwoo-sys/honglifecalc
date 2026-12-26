@@ -1,7 +1,20 @@
 <section class="hl-guide" id="guide" style="--g:#5653cc;--g2:#f0effe" aria-labelledby="g-h">
 <p class="g-kick">ギガ・メガの数え方</p>
-<h2 id="g-h">1GBは何MB？KB・MB・GB・TBの換算表と「ギガが減る」「1TBなのに931GB」の理由</h2>
-<div class="g-ans">メーカーや通信会社の数え方では<b>1GB＝1,000MB</b>、Windowsの画面では<b>1GB＝1,024MB</b>。同じ「GB」でも二通りあることが混乱のもとです。スマホの写真1枚は3〜5MBほどなので、1GBならおよそ200〜300枚と考えれば実感がわきます。</div>
+<h2 id="g-h">バイトの単位一覧：KB・MB・GB・TBの順番と覚え方、1GBは何MBか</h2>
+<div class="g-ans">小さい順に<b>バイト→KB→MB→GB→TB→PB</b>で、1つ上がるごとに1,000倍（または1,024倍）です。メーカーや通信会社の数え方では<b>1GB＝1,000MB</b>、Windowsの画面では<b>1GB＝1,024MB</b>。同じ「GB」でも二通りあることが混乱のもとです。</div>
+<h3>バイトの単位の順番：大きい順の単位表</h3>
+<table class="g-cards"><thead><tr><th>単位</th><th>読み方</th><th>1つ下の単位で</th><th>バイトで</th></tr></thead><tbody>
+<tr><td data-l="単位">PB</td><td data-l="読み方">ペタバイト</td><td data-l="1つ下の単位で">1,000TB</td><td data-l="バイトで">1,000兆</td></tr>
+<tr><td data-l="単位">TB</td><td data-l="読み方">テラバイト</td><td data-l="1つ下の単位で">1,000GB</td><td data-l="バイトで">1兆</td></tr>
+<tr><td data-l="単位">GB</td><td data-l="読み方">ギガバイト</td><td data-l="1つ下の単位で">1,000MB</td><td data-l="バイトで">10億</td></tr>
+<tr><td data-l="単位">MB</td><td data-l="読み方">メガバイト</td><td data-l="1つ下の単位で">1,000KB</td><td data-l="バイトで">100万</td></tr>
+<tr><td data-l="単位">KB</td><td data-l="読み方">キロバイト</td><td data-l="1つ下の単位で">1,000バイト</td><td data-l="バイトで">1,000</td></tr>
+<tr><td data-l="単位">バイト（B）</td><td data-l="読み方">バイト</td><td data-l="1つ下の単位で">8ビット</td><td data-l="バイトで">1</td></tr>
+</tbody></table>
+<p>PBの上はEB（エクサ）、ZB（ゼタ）、YB（ヨタ）と続きます。</p>
+<h3>単位の覚え方：「キ・メ・ギ・テ・ペ」</h3>
+<p>頭の1字をつなげて「キ・メ・ギ・テ・ペ」。口に出した順に1,000倍ずつ大きくなります。日本の数え方と重ねるなら、MBが百万、GBが十億、TBが一兆。0が3つずつ増えると覚えれば、順番を忘れても桁数から戻れます。</p>
+
 <h3>買った容量と画面の表示が違う：SSD・USBメモリーの早見表</h3>
 <table><thead><tr><th>箱の表示</th><th class="n">Windowsでの表示</th><th class="n">見かけの差</th></tr></thead><tbody>
 <tr><td>128GB</td><td class="n">119.2GB</td><td class="n">8.8</td></tr>
@@ -35,7 +48,7 @@
 <li>圧縮のzipは、文書には効きますが、jpgやmp4はもともと圧縮済みなのでほとんど縮みません。</li>
 </ul>
 
-<h3>KBからTBまで：桁をそろえて見る一覧</h3>
+<h3>1,000ずつと1,024ずつの単位換算表</h3>
 <table class="g-cards"><thead><tr><th>単位</th><th>1,000ずつ</th><th>1,024ずつの正式名</th><th>どのくらい？</th></tr></thead><tbody>
 <tr><td data-l="単位">KB</td><td data-l="1,000ずつ">1,000バイト</td><td data-l="1,024ずつの正式名">KiB＝1,024</td><td data-l="どのくらい？">短いメール1通</td></tr>
 <tr><td data-l="単位">MB</td><td data-l="1,000ずつ">100万バイト</td><td data-l="1,024ずつの正式名">MiB＝1,048,576</td><td data-l="どのくらい？">日本語で約33万字</td></tr>
@@ -62,11 +75,23 @@
 <tr><td>ブルーレイ（1層）</td><td class="n">25GB</td><td class="n">40枚分</td></tr>
 </tbody></table>
 <p>DVDに4.6GBのファイルを焼こうとして入らないときは、パソコンの表示が1,024ずつなのを思い出してください。4.7GBのディスクは、Windowsの目盛りでは4.38GBしかありません。</p>
-<h3>写真と動画のバックアップは「3・2・1」</h3>
-<p>データは3つ持ち、2種類の媒体に分け、1つは家の外へ。たとえば本体、外付けSSD、クラウドの組み合わせです。200GBの写真を上り20Mbpsの回線で送ると22時間あまり。最初の1回だけは寝ている間に2晩かけるつもりで始め、翌日からは増えた分だけにすれば数分で終わります。</p>
+
 
 <h3>迷いやすい点をQ&amp;Aで</h3>
+<details class="g-q"><summary>バイトとは何の単位ですか？</summary><div>データの量を表す単位です。0か1のどちらかを入れる箱が1ビットで、それを8個まとめたものが1バイト。半角の英数字なら1文字ぶんにあたります。</div></details>
 <details class="g-q"><summary>iPhoneは128GBと256GBのどちらがいい？</summary><div>今使っている容量を設定画面で見て、年に増えた分を使う年数だけ足します。50GB使用中で毎年20GB増えるなら4年後は130GBなので、128GBでは足りません。</div></details>
 <details class="g-q"><summary>基本情報技術者試験ではどちらで計算しますか？</summary><div>問題文に「1Mバイト＝10⁶バイト」や「1Kバイト＝1,024バイト」と条件が書かれているので、それに従います。書かれた条件を見落とすのが失点の典型です。</div></details>
 <details class="g-q"><summary>空き容量は何割残すべき？</summary><div>決まった数字はありませんが、更新プログラムの作業場所が必要なので、1〜2割は空けておくと動作が安定しやすくなります。</div></details>
+
+<h3>単位の順番と換算の質問</h3>
+<details class="g-q"><summary>1GBは何MBで、何KBですか？</summary><div>1GB＝1,000MB＝100万KBです。1,024ずつ数える場合は1,024MB、1,048,576KBになります。買い物や通信量なら前者、Windowsのファイルの大きさを見るなら後者で考えます。</div></details>
+<details class="g-q"><summary>テラバイトの次の単位は？</summary><div>ペタバイト（PB）です。1PBは1TBのSSDが1,000台分。その先はエクサ、ゼタ、ヨタと続き、2022年には、さらに上のロナ（RB）とクエタ（QB）が国際単位系に加わりました。</div></details>
+<details class="g-q"><summary>MBをKBに換算するにはどうしますか？</summary><div>小さい単位へ直すときは1,000をかけます。3.5MBなら3,500KBです。反対に750KBをMBへ直すなら1,000で割って0.75MB。「単位が小さくなれば数は大きくなる」と考えると、向きをまちがえません。</div></details>
+<details class="g-q"><summary>500GBは何TBですか？</summary><div>0.5TBです。250GBの動画フォルダーなら4つで1TBになります。バックアップ用のディスクは、いま使っている量の2倍ほどを選んでおくと、しばらく買い替えずにすみます。</div></details>
+
+<h3>ビット・文字・データ量の質問</h3>
+<details class="g-q"><summary>ビットとバイトはどう違いますか？</summary><div>8ビットで1バイトです。通信の速さは小文字のb（ビット）、ファイルの大きさは大文字のB（バイト）で書かれます。速度測定で80Mbpsと出たら、1秒に受け取れるのは10MBほどです。</div></details>
+<details class="g-q"><summary>1文字は何バイトですか？</summary><div>半角の英数字は1バイト、日本語はUTF-8なら1文字3バイトが基本です。「今日はA」なら3×3＋1で10バイト。古い形式のShift_JISでは漢字が2バイトになるため、同じ文章でも大きさが変わります。</div></details>
+<details class="g-q"><summary>KBとKiBは何が違うのですか？</summary><div>KBは1,000バイト、KiB（キビバイト）は1,024バイトです。64KiBなら65,536バイト。二つを書き分けない画面も多いので、数字が合わないときは1.024で割ってみると原因がわかります。TB同士では差が約10%まで開きます。</div></details>
+<details class="g-q"><summary>100MBのデータはどのくらいの量？</summary><div>4MBの写真なら25枚、5Mbpsの動画なら2分40秒です。月に3GBのプランなら、1日あたり100MBが使える上限の目安になります。文章だけのメールなら、何千通送っても届かない量です。</div></details>
 </section>

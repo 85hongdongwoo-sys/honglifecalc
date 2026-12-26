@@ -233,7 +233,20 @@ def fmt_d(d, lang):
 
 def load(cc, y):
     p = os.path.join(HOL, f'{cc}-{y}.json')
-    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
+    hs = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
+    if hs and cc == 'JP':  # 일본 振替休日: 일요일 공휴일 다음의 첫 평일(공휴일 아닌 날). 자료에 빠진 것(2027-03-22)만 채움 (2026-12-26)
+        have = {h['date'] for h in hs}
+        for h in list(hs):
+            d = dt.date.fromisoformat(h['date'])
+            if d.weekday() != 6:
+                continue
+            n = d + dt.timedelta(1)
+            while n.isoformat() in {x['date'] for x in hs if '振替' not in x['localName']}:
+                n += dt.timedelta(1)
+            if n.isoformat() not in have:
+                hs.append({**h, 'date': n.isoformat(), 'localName': '振替休日', 'name': 'Substitute Holiday', 'global': True}); have.add(n.isoformat())
+        hs.sort(key=lambda h: h['date'])
+    return hs
 
 
 def off_days(y, nat):

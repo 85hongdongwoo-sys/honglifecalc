@@ -221,6 +221,7 @@ var at;w.addEventListener("resize",function(){clearTimeout(at);at=setTimeout(ali
 def main():
     import json
     n = 0
+    AF = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ux', 'hl-appfold.js'), encoding='utf-8').read()  # 앱으로 열면 긴 설명 접기
     for rel in ('assets/app.js', 'ko/assets/app.js'):
         p = os.path.join(root, rel)
         if not os.path.exists(p):
@@ -228,7 +229,7 @@ def main():
         s = open(p, encoding='utf-8').read()
         if 'hl-topbar v1' in s:
             continue
-        open(p, 'a', encoding='utf-8').write('\n' + JS.replace('__CSS__', json.dumps(CSS)))
+        open(p, 'a', encoding='utf-8').write('\n' + JS.replace('__CSS__', json.dumps(CSS)) + '\n' + AF)
         n += 1
     p = os.path.join(root, 'assets', 'hl-unify.css')
     if os.path.exists(p):

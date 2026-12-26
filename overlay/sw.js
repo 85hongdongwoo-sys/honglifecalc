@@ -1,5 +1,5 @@
 /* Hong Life service worker. Bump VERSION to drop old caches. */
-const VERSION = 'hlg-v4';
+const VERSION = 'hlg-v5';
 const PAGES = VERSION + '-pages';
 const STATIC = VERSION + '-static';
 const PRECACHE = ['/offline.html', '/assets/app.js', '/assets/icons/icon-192.png', '/manifest.webmanifest'];

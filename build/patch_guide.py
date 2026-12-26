@@ -11,6 +11,19 @@ GDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'guides')
 CSS = '<link rel="stylesheet" href="/assets/hl-guide.css?v=2" id="hl-guide-css">'
 MARK = '<!--hl:guide-->'
 Q = re.compile(r'<details class="g-q"><summary>(.*?)</summary><div>(.*?)</div></details>', re.S)
+TF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kw', 'titles_guides.json')
+TT = json.load(open(TF, encoding='utf-8')) if os.path.isfile(TF) else {}  # 실제 검색어로 고른 제목·H1·설명 (2026-12-26)
+
+
+def retitle(page, d):
+    e = lambda x: html.escape(x, quote=True)
+    page = re.sub(r'<title>[^<]*</title>', lambda m: '<title>%s | Hong Life</title>' % e(d['title']), page, count=1)
+    page = re.sub(r'<h1([^>]*)>.*?</h1>', lambda m: '<h1%s>%s</h1>' % (m.group(1), e(d['h1'])), page, count=1, flags=re.S)
+    for k, v in (('description', d['desc']), ('og:title', d['title']), ('twitter:title', d['title']), ('og:description', d['desc']), ('twitter:description', d['desc'])):
+        page = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*' % k, lambda m: m.group(1) + e(v), page, count=1)
+    return page
+
+
 LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 
 
@@ -47,6 +60,8 @@ SRC_NOIDX = '<meta name="robots" content="noindex,follow">'
 opened = []
 # 번역에서 빠진 말 바로잡기 (안내 글을 붙여 검색에 여는 쪽만)
 WORDS = {
+    'tw/home/dog-food-amount-calculator.html': [('十二運星', '生命階段'), ('幼犬< 4 months (3.0)', '未滿4個月的幼犬（3.0）'), ('幼犬&lt; 4 months (3.0)', '未滿4個月的幼犬（3.0）')],
+    'jp/home/dog-food-amount-calculator.html': [('十二運星', 'ライフステージ'), ('子犬< 4 months (3.0)', '生後4か月未満の子犬（3.0）'), ('子犬&lt; 4 months (3.0)', '生後4か月未満の子犬（3.0）')],
     'jp/money/price-per-square-foot-calculator.html': [('坪（韓国のピョン）', '坪'), ('坪（ピョン）：韓国の伝統的な単位で', '坪：日本や韓国で使われてきた単位で'), ('坪（ピョン）', '坪')],
     'jp/math/probability-calculator.html': [('P(A and B), independent', 'AかつB（独立）'), ('P(A or B), independent', 'AまたはB（独立）'), ('P(exactly one), independent', 'ちょうど一方（独立）'), ('P(neither), independent', 'どちらでもない（独立）'), ('P(not A)', 'Aでない')],
     'jp/math/pie-chart-calculator.html': [('Rent 1200', '家賃 1200'), ('Food 450', '食費 450'), ('Transport 200', '交通費 200'), ('Utilities 150', '光熱費 150'), ('Savings 300', '貯金 300'), ('Other 200', 'その他 200')],
@@ -80,8 +95,18 @@ for dp, dn, fn in os.walk(GDIR):
         if 'id="hl-guide-css"' not in page:
             page = page.replace('</head>', CSS + '</head>', 1)
         page = add_faq(page, Q.findall(g))
+        if '/' + rel.replace(os.sep, '/') in TT:
+            page = retitle(page, TT['/' + rel.replace(os.sep, '/')])
         open(target, 'w', encoding='utf-8').write(page); n += 1
 print('guides added:', n)
+for rel, L in WORDS.items():  # 안내 글이 없는 쪽의 말 고치기
+    fp = os.path.join(root, rel)
+    if not os.path.isfile(os.path.join(GDIR, rel)) and os.path.isfile(fp):
+        x = open(fp, encoding='utf-8').read(); y = x
+        for a, b in L:
+            y = y.replace(a, b)
+        if y != x:
+            open(fp, 'w', encoding='utf-8').write(y)
 sm = os.path.join(root, 'sitemap.xml')
 if opened and os.path.isfile(sm):
     x = open(sm, encoding='utf-8').read()
