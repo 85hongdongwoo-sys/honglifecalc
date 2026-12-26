@@ -262,7 +262,7 @@
   var yl = $('.rd-ylist');
   if (yl) $$('.xtabs button', yl).forEach(function (b) { b.addEventListener('click', function () { $$('.xtabs button', yl).forEach(function (x) { x.classList.toggle('on', x === b); }); var t = b.getAttribute('data-t'); $$('.gomr', yl).forEach(function (g) { g.hidden = !(t === 'all' || g.getAttribute('data-t') === t); }); }); });
   /* 문항별 해설: 번호를 누르거나 #hs-회차-번호 로 들어오면 그 해설을 펼침 (2026-12-25) */
-  var hsOpen = function (d) { d.open = true; $$('.hs-hit').forEach(function (x) { x.classList.remove('hs-hit'); }); d.classList.add('hs-hit'); setTimeout(function () { d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
+  var hsOpen = function (d) { d = d.closest('.hs-q') || d; d.open = true; $$('.hs-hit').forEach(function (x) { x.classList.remove('hs-hit'); }); d.classList.add('hs-hit'); setTimeout(function () { d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
   var hsHash = function () { var d = /^#hs-\d+-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1)); if (d) hsOpen(d); };
   hsHash(); window.addEventListener('hashchange', hsHash);
   $$('.gmap').forEach(function (m) {

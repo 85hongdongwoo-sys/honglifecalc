@@ -8,15 +8,15 @@ from html import escape as esc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HDIR = os.path.join(os.path.dirname(HERE), 'exams', 'haeseol')
-_c = {}
+_c, _s = {}, {}
 
 T_ = {
     'ja': dict(h='問題ごとの解説', q='問{n}', a='正答 {a}', why='{a}が正解の理由', wrong='ほかの選択肢', summ='ひとことまとめ', cnt='{k} / {n}問', hint='番号を押すと正答と解説',
-               note='上の正答一覧で番号を押すと、その問題の解説が開きます。解説はAIが正答を知らない状態で先に解き、公式の正答と同じ答えになった問題だけを載せています。公式の解説ではありません。まちがいを見つけたら{c}からお知らせください。すぐに直します。', c='お問い合わせ', mark='解説'),
+               note='上の正答一覧で番号を押すと、その問題の解説が開きます。解説はAIが正答を知らない状態で先に解き、公式の正答と同じ答えになった問題だけを載せています。公式の解説ではありません。まちがいを見つけたら{c}からお知らせください。すぐに直します。', c='お問い合わせ', mark='解説', same='ほかの冊子では'),
     'en': dict(h='Answer explanations', q='Question {n}', a='Answer {a}', why='Why {a} is right', wrong='The other choices', summ='In one line', cnt='{k} of {n} questions', hint='Tap a number for the answer and explanation',
-               note='Tap a number in the answer map above to open its explanation. An AI solved each question without seeing the key, and only questions where it reached the official answer are explained here. These are not official explanations. Spotted a mistake? {c} and we will fix it.', c='Tell us', mark='why'),
+               note='Tap a number in the answer map above to open its explanation. An AI solved each question without seeing the key, and only questions where it reached the official answer are explained here. These are not official explanations. Spotted a mistake? {c} and we will fix it.', c='Tell us', mark='why', same='Same question in other booklets —'),
     'pt': dict(h='Resolução comentada', q='Questão {n}', a='Gabarito {a}', why='Por que é {a}', wrong='As outras alternativas', summ='Em uma linha', cnt='{k} de {n} questões', hint='Toque no número para ver gabarito e comentário',
-               note='Toque em um número do mapa de gabarito acima para abrir o comentário da questão. Uma IA resolveu cada questão sem ver o gabarito, e aqui só entram as questões em que ela chegou à resposta oficial. Não são comentários oficiais. Achou um erro? {c} que a gente corrige.', c='Avise', mark='comentário'),
+               note='Toque em um número do mapa de gabarito acima para abrir o comentário da questão. Uma IA resolveu cada questão sem ver o gabarito, e aqui só entram as questões em que ela chegou à resposta oficial. Não são comentários oficiais. Achou um erro? {c} que a gente corrige.', c='Avise', mark='comentário', same='Mesma questão em outros cadernos —'),
 }
 
 
@@ -29,8 +29,19 @@ def load(cc, slug):
     k = (cc, slug)
     if k not in _c:
         p = os.path.join(HDIR, cc, slug + '.json')
-        _c[k] = json.load(open(p, encoding='utf-8'))['rounds'] if os.path.exists(p) else {}
+        d = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+        _c[k] = d.get('rounds', {})
+        _s[k] = d.get('same', {})  # 색·번호만 다른 책자: {'연도|회차': {'of': 바탕 회차, 'map': {번호: 바탕 번호}}} — 해설은 바탕 책자에 한 번만 싣는다
     return _c[k]
+
+
+def key(r):
+    return '%s|%s' % (r.get('year'), r.get('label_local'))
+
+
+def same(D, e, r):
+    load(D['cc'], e['slug'])
+    return _s[(D['cc'], e['slug'])].get(key(r)) or {}
 
 
 def tx(D):
@@ -42,7 +53,7 @@ def items(D, e, r):
 
 
 def nums(D, e, r):
-    return [x['n'] for x in items(D, e, r)]
+    return [x['n'] for x in items(D, e, r)] or (sorted(map(int, same(D, e, r).get('map') or {})) if tx(D) else [])
 
 
 def section(D, e, pg, contact='/contact.html'):
@@ -50,6 +61,11 @@ def section(D, e, pg, contact='/contact.html'):
     if not t:
         return ''
     out = []
+    al = {}  # 바탕 회차·번호 → [(다른 책자 순서, 책자 이름, 그 번호)]
+    for ri, (cad, r) in enumerate(pg['rounds']):
+        sm = same(D, e, r)
+        for q, n in (sm.get('map') or {}).items():
+            al.setdefault((sm['of'], n), []).append((ri, cad, int(q)))
     for ri, (cad, r) in enumerate(pg['rounds']):
         its = items(D, e, r)
         if not its:
@@ -63,7 +79,7 @@ def section(D, e, pg, contact='/contact.html'):
             out.append('<details class="hs-q" id="hs-%d-%d"><summary><b>%s</b><span class="hs-a">%s</span>%s</summary><div class="hs-b"><p><b>%s</b><br>%s</p>%s%s%s</div></details>' % (
                 ri, x['n'], esc(t['q'].format(n=x['n'])), esc(t['a']).format(a=a), ('<span class="hs-ar">%s</span>' % esc(x['area'])) if x.get('area') else '',
                 esc(t['why']).format(a=a), esc(x['why']), ('<p><b>%s</b></p><ul>%s</ul>' % (esc(t['wrong']), w)) if w else '',
-                ('<p><b>%s</b><br>%s</p>' % (esc(t['summ']), esc(x['summary']))) if x.get('summary') else '',
+                (''.join('<i id="hs-%d-%d"></i>' % (a[0], a[2]) for a in al.get((key(r), x['n']), [])) + (('<p class="hs-same">%s</p>' % esc(t['same'] + ' ' + ' · '.join('%s: %d' % (a[1], a[2]) for a in al[(key(r), x['n'])]))) if (key(r), x['n']) in al else '')) + (('<p><b>%s</b><br>%s</p>' % (esc(t['summ']), esc(x['summary']))) if x.get('summary') else ''),
                 ('<div class="hs-k">%s</div>' % ''.join('<span>%s</span>' % esc(k) for k in x['key'][:4])) if x.get('key') else ''))
     if not out:
         return ''
