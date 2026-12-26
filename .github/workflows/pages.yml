@@ -281,6 +281,9 @@ jobs:
       - name: 공식 설명 영상 8개 (매님, build/mv) 68쪽에 붙이기 (2026-12-26)
         continue-on-error: true
         run: python3 build/patch_mv.py _site
+      - name: 공무원 3쪽 — 3.9%는 봉급 인상률 표시, 위쪽 단추 3개 되살리기 (2026-12-26)
+        continue-on-error: true
+        run: python3 build/patch_gw_label.py _site
       - name: 도구 사이트 링크·이름 안내 마지막 확인 (두 사이트는 연결하지 않음, 2026-12-25)
         run: python3 build/patch_no_tools_link.py _site
       - name: 사이트 크기 줄이기 (같은 큰 style·script 덩어리 공용 파일로, 엔진 수학·도우미 줄 공용, 주석·공백, 설명 그림 글꼴 물려받기, 안 쓰는 og 그림) — 보이는 글자·메타·JSON-LD 그대로
