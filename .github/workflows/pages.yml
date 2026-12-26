@@ -120,6 +120,9 @@ jobs:
         run: python3 build/patch_my_socso_eis.py _site
       - name: 티켓팅 대기열 내 차례 시각 자정 넘김(+1일) 표시 고치기 (영어 1페이지)
         run: python3 build/patch_queue_clock.py _site
+      - name: 공무원 3쪽을 도구별 고유 내용으로 나누기 (유사도 100% → 1% 미만, 2026-12-26)
+        continue-on-error: true
+        run: python3 build/patch_gw_split.py _site
       - name: EV charger data (data-ev branch)
         continue-on-error: true
         run: |
