@@ -1,0 +1,777 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "CBSE Senior School Certificate Examination (Class XII)",
+ "group": "outro",
+ "group_local": "Board Examination",
+ "org": "Central Board of Secondary Education (CBSE)",
+ "official_url": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "CBSE 공식 채점기준 — 재게시 조건 확인 못함",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Official marking schemes (value points) published per subject after the exam."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Examination 2026 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Mathematics.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Physics_UPD_U.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Biology.zip",
+     "label_local": "Marking Scheme — Biology (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/English_Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Hindi_Core.zip",
+     "label_local": "Marking Scheme — Hindi Core (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Accountancy.zip",
+     "label_local": "Marking Scheme — Accountancy (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Economics.zip",
+     "label_local": "Marking Scheme — Economics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Business_Studies.zip",
+     "label_local": "Marking Scheme — Business Studies (zip)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Mathematics.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Physics_UPD_U.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Chemistry.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Biology",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Biology.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/English_Core.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Hindi Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Hindi_Core.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Accountancy",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Accountancy.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Economics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Economics.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Business Studies",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/XII/Business_Studies.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Examination 2025 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/English.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Math.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/XII/English.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2025,
+   "label_local": "Supplementary Examination 2025 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/MATHEMATICS.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/PHYSICS.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/CHEMISTRY.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/ENGLISH_CORE.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/MATHEMATICS.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/PHYSICS.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/CHEMISTRY.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/XII/ENGLISH_CORE.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Examination 2024 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Mathematics.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Engish_core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Mathematics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/XII/Engish_core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Supplementary Examination 2024 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Mathematics.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/English%20Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Mathematics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/XII/English%20Core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2023,
+   "label_local": "Examination 2023 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Math_XII.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/English_Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Math_XII.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/XII/English_Core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2023,
+   "label_local": "Supplementary Examination 2023 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/English_Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2023-COMPTT/XII/English_Core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2022,
+   "label_local": "Examination 2022 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Math.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/English_Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Math.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/XII/English_Core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2022,
+   "label_local": "Supplementary Examination 2022 · Class XII",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Maths.zip",
+     "label_local": "Marking Scheme — Mathematics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Physics.zip",
+     "label_local": "Marking Scheme — Physics (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Chemistry.zip",
+     "label_local": "Marking Scheme — Chemistry (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/English_Core.zip",
+     "label_local": "Marking Scheme — English Core (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Maths.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Physics",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Physics.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Chemistry",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/Chemistry.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Core",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/XII/English_Core.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  }
+ ],
+ "todo_local": "채점기준은 2026 시험분(zip, 과목별·세트별) 공식 주소를 marking-scheme 페이지에서 확인(2025분 PDF도 있음, 그 이전 연도는 페이지 뒤쪽 잘림으로 미확인). rubric_local은 CBSE 채점기준 '일반 지침'(2025 XII 가정과 MS에서 확인) 항목 이름을 짧게 정리한 공통값. 과목별 배점·시간·문항 수·시험일 미확인 → null. 시험지는 cbse.gov.in 기출 페이지에 있으나 이번에 확인 못함. 지원자 수 미확인. / [_add2] 2차 추가분. 공식 채점기준 페이지(marking-scheme.html) 뒷부분(오프셋으로 이어 읽기)에서 2022~2025 본시험·추가시험 주소를 확인(zip 본문은 미열람, 일부 파일명 철자 그대로: Engish_core, Math_standered). 2017~2021은 이 페이지에 없음(2021은 시험 취소). 시험지는 별도 기출 페이지 주소가 검색에 안 나와 못 넣음 → 연도별 △.",
+ "slug": "cbse-class-12",
+ "checked": "2026-12-23"
+}

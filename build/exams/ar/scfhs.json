@@ -1,0 +1,41 @@
+{
+ "cc": "ar",
+ "lang": "ar-SA",
+ "exam": "اختبار الهيئة السعودية للتخصصات الصحية (البرومترك)",
+ "slug": "scfhs",
+ "group": "licenca",
+ "group_local": "الرخص المهنية",
+ "org": "الهيئة السعودية للتخصصات الصحية",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "اختبار التصنيف المهني",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "SCFHS 면허(분류) 시험은 Prometric 센터 컴퓨터 시험, 문항 비공개·공식 정답 없음(2026-12-23 검색). key=null, 준비 중. scfhs.org.sa 는 이 환경에서 열리지 않음.",
+ "checked": "2026-12-23"
+}

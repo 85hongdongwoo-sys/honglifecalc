@@ -1,0 +1,503 @@
+{
+ "cc": "tw",
+ "lang": "zh-TW",
+ "exam": "國中教育會考",
+ "slug": "huikao",
+ "group": "vestibular",
+ "group_local": "升學考試",
+ "org": "國立臺灣師範大學心理與教育測驗研究發展中心（國中教育會考推動工作委員會）",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "?",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "성적은 답한 문항 수 → 등급(A++~C) 대조표로 환산. 數學에 非選擇題, 寫作測驗(1~6級) 있음."
+ },
+ "scale_table_src": "https://cap.rcpet.edu.tw/115%E5%B9%B4%E5%9C%8B%E4%B8%AD%E6%95%99%E8%82%B2%E6%9C%83%E8%80%83%E5%90%84%E7%A7%91%E7%AD%89%E7%B4%9A%E5%8A%A0%E6%A8%99%E7%A4%BA%E8%88%87%E7%AD%94%E5%B0%8D%E9%A1%8C%E6%95%B8%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf",
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "113年 國文",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 42
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "D",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "?",
+    "A",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "B",
+    "B",
+    "C",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": "31번은 PDF 텍스트 추출에서 칸 정렬이 깨져(5개 값) 과목 배정 불가 → '?'"
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 英語（閱讀）",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 43
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "B",
+    "B",
+    "D",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "A",
+    "A",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "?",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": "31번은 PDF 텍스트 추출에서 칸 정렬이 깨져(5개 값) 과목 배정 불가 → '?'"
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 英語（聽力）",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 21
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "B",
+    "A",
+    "C",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "C",
+    "B",
+    "A",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": null
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 數學（選擇題）",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 25
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "D",
+    "D",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": null
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 社會",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 54
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "C",
+    "B",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "C",
+    "A",
+    "B",
+    "A",
+    "C",
+    "?",
+    "A",
+    "D",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "A",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "D",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": "31번은 PDF 텍스트 추출에서 칸 정렬이 깨져(5개 값) 과목 배정 불가 → '?'"
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 自然",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 50
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Nature%20.pdf",
+     "label_local": "自然科 試題本"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/113/113P_Description.pdf",
+     "label_local": "試題說明"
+    }
+   ],
+   "key": [
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "D",
+    "B",
+    "D",
+    "D",
+    "B",
+    "D",
+    "B",
+    "B",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "D",
+    "A",
+    "A",
+    "B",
+    "D",
+    "A",
+    "?",
+    "D",
+    "D",
+    "B",
+    "C",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "A",
+    "C",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cap.rcpet.edu.tw/exam/113/113P_Answer.pdf",
+   "key_checked": null,
+   "note_local": "31번은 PDF 텍스트 추출에서 칸 정렬이 깨져(5개 값) 과목 배정 불가 → '?'"
+  },
+  {
+   "year": 2023,
+   "label_local": "112年 選擇題參考答案一覽表",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/112/112P_Answer.pdf",
+     "label_local": "選擇題參考答案一覽表"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  },
+  {
+   "year": 2016,
+   "label_local": "105年",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cap.rcpet.edu.tw/exam/105/105P_Answer.pdf",
+     "label_local": "選擇題參考答案"
+    },
+    {
+     "kind": "lista",
+     "url": "https://cap.rcpet.edu.tw/exam/105/105exam.html",
+     "label_local": "題本及相關檔案"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "cap.rcpet.edu.tw의 HTML 페이지와 115년 등급 대조표 PDF는 robots 차단으로 못 엶. 112P_Answer.pdf는 열렸으나 표의 열 정렬이 깨져 1~21번만 과목별로 읽힘(22번 이후 과목 대응 불가, 英聽 열 길이도 맞지 않음) → 오독 위험이라 key 비움. 공식 PDF를 서버에서 받아 표 파싱 필요. 주소 패턴: exam/<년도>/<년도>P_Answer.pdf (105·112 확인). 저작권(재게시 가능 여부)·응시자 수 미확인. 寫作測驗 채점 기준(1~6級 評分規準) 주소 미수집. / [_add] 113년 key는 행별 값 개수(22번: 聽力 끝, 26번~: 數學 끝, 43번: 國文 끝, 44번~: 英語 끝, 51번~: 自然 끝)로 과목을 배정해 재구성 — 과목별 문항 수(國42·英閱43·聽21·數25·社54·自50)와 정확히 맞음. 31번만 미확정. key_checked=null(공식 PDF 표 도구로 대조 필요). 國文·英語·數學·社會 試題本 주소는 검색에 안 나옴(패턴 113P_<과목>.pdf 추정, 미확인). 106~111·114~115년 정답 PDF 주소는 검색에 안 나오고 cap.rcpet.edu.tw HTML은 robots 차단. / [2026-12-25 B] 113P_Answer.pdf를 WebFetch로 다시 읽었으나 22번 이후 표 열 정렬이 깨져(도구 스스로 '열 위치 추정' 표시) 과목 배정 확인 불가 → key_checked 비움 유지. cap.rcpet.edu.tw 셸 접속은 차단(403).",
+ "checked": "2026-12-25"
+}

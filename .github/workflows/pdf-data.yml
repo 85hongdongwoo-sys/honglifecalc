@@ -1,0 +1,91 @@
+name: 시험지 PDF 재게시 (허용 목록만, data-pdf 브랜치)
+# build/exams/pdf_allow.json 'allow' + ready.json 'rehost' + license.rehost 인 시험의 공개 회차 시험지만 공식 주소에서 받아
+# 남의 저작물 표시 검사 → (허락된 시험만) ghostscript 압축 → data-pdf 브랜치(main 과 따로, 이력 1개)에 둔다.
+# pages.yml 이 배포 때 이 브랜치를 _site/provas-pdf 로 풀고, 사이트 1 GB 한도를 넘으면 뒤 순위부터 뺀다(build/exams/pdf_budget.py).
+# 근거·표: build/exams/REPORT_pdf_hosting.md
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '이 시험만 (예: jp/kihon-joho us/customs-broker-license-exam) — 비우면 허용 목록 전체'
+        required: false
+        default: ''
+      refresh:
+        description: '있는 파일도 다시 받기 (true/false)'
+        required: false
+        default: 'false'
+      deploy:
+        description: '바뀌면 사이트 다시 배포 (true/false)'
+        required: false
+        default: 'true'
+  schedule:
+    - cron: '23 18 * * 0'   # 매주 월요일 03:23 KST
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: pdf-data
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: build
+      - name: 도구 설치 (ghostscript·poppler·qpdf)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ghostscript poppler-utils qpdf >/dev/null
+          gs --version; pdftotext -v 2>&1 | head -1; qpdf --version | head -1
+      - name: 지난번 data-pdf 받기 (있는 파일은 다시 안 받음)
+        run: |
+          mkdir -p out/provas-pdf
+          if git fetch -q --depth 1 origin data-pdf; then git archive FETCH_HEAD | tar -x -C out; fi
+          find out -type f | wc -l
+          python3 build/exams/pdf_hash.py out > /tmp/before.txt; cat /tmp/before.txt
+      - name: 허용 목록 시험지 받기·검사·압축
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+          REFRESH: ${{ github.event.inputs.refresh }}
+        run: |
+          re='^( *[a-z]{2,3}/[a-z0-9][a-z0-9_-]*)* *$'; if ! [[ "$ONLY" =~ $re ]]; then echo "only 입력은 cc/slug 만 (빈칸으로 구분)"; exit 1; fi
+          args="--allow --out out/provas-pdf"
+          if [ -n "$ONLY" ]; then args="$args --only $ONLY"; fi
+          if [ "$REFRESH" = "true" ]; then args="$args --refresh"; fi
+          python3 build/exams/fetch_pdfs.py $args
+      - name: 결과 요약 (보류·오류·크기)
+        run: |
+          python3 - <<'EOF' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json
+          m = json.load(open('out/provas-pdf/_manifest.json', encoding='utf-8'))
+          print('### 시험지 PDF  —  합계 %.1f MB\n' % (m['total_bytes'] / 1048576))
+          print('| 시험 | 해 | 파일 | 상태 | 크기(KB) | 메모 |\n|---|---|---|---|---|---|')
+          for f in m['files']:
+              print('| %s/%s | %s | %s | %s | %s | %s |' % (f['cc'], f['slug'], f.get('year'), f['name'], f['status'], (f.get('bytes') or 0) // 1024,
+                    (f.get('note', '') + (' — ' + ' / '.join(f.get('hits', [])[:2]) if f.get('hits') else '')).replace('|', '/')[:180]))
+          for s in m.get('skipped_exams', []):
+              print('| %s/%s | – | – | 건너뜀 | – | %s |' % (s['cc'], s['slug'], s['why']))
+          EOF
+      - name: data-pdf 브랜치에 저장 (바뀐 경우만, 이력 1개로 덮어씀)
+        id: push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 build/exams/pdf_hash.py out > /tmp/after.txt; cat /tmp/after.txt
+          if cmp -s /tmp/before.txt /tmp/after.txt; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "바뀐 것 없음"; exit 0; fi
+          cd out
+          git init -q -b data-pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "exam PDFs $(date -u +%F)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data-pdf
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          du -sh provas-pdf
+      - name: 사이트 다시 배포
+        if: steps.push.outputs.changed == 'true' && github.event.inputs.deploy != 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main -R "$GITHUB_REPOSITORY" || true

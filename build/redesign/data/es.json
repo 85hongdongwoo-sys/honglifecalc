@@ -1,0 +1,1684 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "country": "España",
+ "flag": "🇪🇸",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "es-ES",
+ "cat_dir": "categoria",
+ "exam_dir": "examenes",
+ "notices_slug": "avisos.html",
+ "faq_slug": "preguntas-frecuentes.html",
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Todo",
+  "all_title": "Todas las categorías",
+  "more": "Más",
+  "close": "Cerrar",
+  "home": "Inicio",
+  "search_ph": "Buscar calculadora",
+  "search_main_ph": "Ej.: sueldo neto, paro",
+  "search_cat_ph": "Buscar: {ex}",
+  "search_btn": "Buscar",
+  "see_subcats": "Subcategorías",
+  "no_result": "No hay resultados en esta categoría.",
+  "main_h1_html": "<em>Calculadoras</em> para España 2026",
+  "main_lead": "Sueldo, impuestos, paro, pensiones e hipoteca: gratis, sin registro y también en el móvil.",
+  "cnt_calcs": "calculadoras",
+  "cnt_exams": "exámenes con plantilla",
+  "cnt_year": "nuevas cifras en cuanto se publiquen",
+  "mo_aria": "Cómo funciona",
+  "mo_steps": [
+   "Paso 1",
+   "Paso 2",
+   "Paso 3"
+  ],
+  "mo_t1": "Introduce tus datos.",
+  "mo_f1a": "Sueldo bruto anual (€)",
+  "mo_f1a_v": 30000,
+  "mo_f1b": "Año",
+  "mo_t2": "Mira el resultado al instante.",
+  "mo_f2": "Cada línea del cálculo a la vista",
+  "mo_t3": "Guárdala, compárala y úsala como app.",
+  "mo_f3a": "⤓ App de la categoría",
+  "mo_f3a_v": "Funciona sin conexión",
+  "mo_f3b": "☆ Guardadas",
+  "mo_f3b_v": "Se quedan en este dispositivo",
+  "sec_new": "Actualizadas hace poco",
+  "sec_new_sd": "Las últimas calculadoras que hemos revisado",
+  "sec_top": "Las más usadas",
+  "sec_top_sd": "Gratis y sin registro.",
+  "sec_topic": "Por tema",
+  "sec_topic_sd": "Elige lo que quieres resolver ahora",
+  "sec_cat": "Por categoría",
+  "sec_cat_sd": "Todas las categorías para España",
+  "sec_about": "Sobre Hong Life Calculators",
+  "about": "Calculadoras con las reglas y cifras oficiales de España (Agencia Tributaria, Seguridad Social, SEPE y BOE). El cálculo se hace en tu dispositivo y no hace falta registrarse.",
+  "sec_share": "Guardar y compartir",
+  "share_lead": "Guárdala para encontrarla luego o envíasela a quien la necesite.",
+  "pick_tag": "Destacado",
+  "pick_btn": "Calcular ahora →",
+  "use_now": "Usar ahora →",
+  "use_now_btn": "Usar ahora",
+  "app_btn": "⤓ Instalar app",
+  "fav_btn": "☆ Guardar",
+  "fav_on": "★ Guardada",
+  "share_btn": "↗ Compartir",
+  "copied": "Enlace copiado",
+  "insta_tip": "Enlace copiado: pégalo en Instagram (historia o biografía).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "Correo",
+   "sms": "SMS",
+   "fav": "☆ Guardadas",
+   "copy": "Copiar enlace"
+  },
+  "chips_card": [
+   "Gratis",
+   "Sin registro"
+  ],
+  "chip_top": "Popular",
+  "uses_default": [
+   "Calcula rápido desde el móvil",
+   "Guárdala y compara más tarde"
+  ],
+  "sub_default": "Introduce tus datos y mira el resultado al instante.",
+  "cat_n": "calculadoras",
+  "cat_year": "nuevas cifras en cuanto se publiquen",
+  "cat_zero": "registro",
+  "cat_steps": [
+   "Introduce tus datos",
+   "Mira el resultado al instante",
+   "Instala la app de la categoría y úsala sin conexión"
+  ],
+  "sub_type": "Tipo",
+  "sub_ex": "Ejemplos",
+  "tab_all": "Todo",
+  "tab_calc": "Calculadoras",
+  "tab_ex": "Ejemplos",
+  "sort_top": "Más usadas",
+  "sort_new": "Más recientes",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Mis calculadoras guardadas",
+  "saved_empty": "Toca ☆ Guardar en una calculadora y aparecerá aquí.",
+  "saved_note": "Solo se guardan en este dispositivo.",
+  "other_cats": "Otras categorías",
+  "about_cat": "Sobre esta categoría",
+  "en_more": "{n} calculadoras más de esta categoría en inglés →",
+  "en_only": "Todavía no hay calculadoras en español en esta categoría. Puedes usar las versiones en inglés:",
+  "crumb_cat": "Categoría",
+  "meta_cat": "Categoría",
+  "meta_where": "Dónde usarla",
+  "meta_where_v": "Web · Android · iPhone · ordenador",
+  "meta_price": "Precio",
+  "meta_price_v": "gratis · sin registro",
+  "chip_updated": "Actualizada en {y}",
+  "chip_offline": "Funciona sin conexión",
+  "how_h": "Cómo se usa · 3 pasos",
+  "step_lbl": "PASO {n}",
+  "step1": "Introduce: {fields}",
+  "step1_default": "Introduce tus datos",
+  "step2": "Mira el resultado al instante, línea a línea",
+  "step3": "Guárdala o compártela",
+  "flow_now": "(aquí)",
+  "flow_h": "Siguientes pasos",
+  "inst_h": "Instalar como app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Ordenador"
+  ],
+  "inst_android": [
+   "Toca ⤓ Instalar app (o, en Chrome, menú ⋮ → Instalar aplicación)",
+   "Confirma «Instalar»",
+   "El icono «{cat}» aparece en la pantalla de inicio"
+  ],
+  "inst_iphone": [
+   "Abre esta página en Safari",
+   "Toca Compartir (□↑)",
+   "Elige «Añadir a pantalla de inicio»"
+  ],
+  "inst_pc": [
+   "En Chrome o Edge, haz clic en el icono de instalar de la barra de direcciones",
+   "O menú → Instalar aplicación",
+   "Ábrela desde el menú Inicio o el Dock"
+  ],
+  "app_note": "La app reúne las calculadoras de «{cat}» y, después de la primera visita, se abre también sin internet.",
+  "similar_h": "Calculadoras parecidas",
+  "vis": [
+   "Ahora",
+   "Hoy",
+   "Ayer"
+  ],
+  "pop_tab": "Populares",
+  "new_tab": "Nuevas",
+  "news_tabs": {
+   "news": "Noticias",
+   "dates": "Fechas",
+   "notices": "Avisos"
+  },
+  "g12_notice": "Avisos",
+  "g12_notice_s": "Novedades",
+  "g12_faq": "Preguntas",
+  "g12_faq_s": "Respuestas",
+  "g12_req": "Pedir calculadora",
+  "g12_req_s": "Sugerencias",
+  "see_all": "Ver todo →",
+  "en_lbl": "en inglés",
+  "page_n": "Página {n}",
+  "notices_h1": "Avisos y novedades",
+  "notices_lead": "Las últimas páginas que hemos revisado, con la fecha de la revisión.",
+  "faq_h1": "Preguntas frecuentes",
+  "faq_lead": "Respuestas breves sobre cómo funcionan las calculadoras.",
+  "faq": [
+   [
+    "¿Las calculadoras son gratis?",
+    "Sí. Todas las calculadoras son gratuitas y se pueden usar sin registrarse."
+   ],
+   [
+    "¿Se envían mis datos a algún sitio?",
+    "No. El cálculo se hace directamente en tu navegador."
+   ],
+   [
+    "¿De dónde salen las reglas y las cifras?",
+    "De las fuentes oficiales que se citan al final de cada página (por ejemplo, la Agencia Tributaria, la Seguridad Social, el SEPE o el BOE)."
+   ],
+   [
+    "¿El resultado sustituye a un asesor?",
+    "No. Son estimaciones orientativas y no constituyen asesoramiento fiscal ni jurídico. Ante cualquier duda, consulta con el organismo competente."
+   ],
+   [
+    "¿Cómo guardo una calculadora?",
+    "Toca ☆ Guardar. La calculadora aparecerá en «Mis calculadoras guardadas» en este dispositivo."
+   ],
+   [
+    "He encontrado un error. ¿Cómo lo comunico?",
+    "Desde la página «Informar de un error», al pie de cada página. Lo corregimos lo antes posible."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Mira esta calculadora:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "trabajo-y-sueldo",
+   "name": "Trabajo y sueldo",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Sueldo neto, de neto a bruto, paga extra, despido y salario mínimo con las cifras de 2026.",
+   "about": "Calculadoras de sueldo neto (IRPF y cotizaciones a la Seguridad Social), de neto a bruto, paga extra de Navidad y de verano, indemnización por despido y salario mínimo interprofesional. Usan las cifras de 2026 y se actualizan para 2027 en cuanto se publican.",
+   "ex": "sueldo neto, despido",
+   "subcats": [
+    [
+     "Sueldo neto",
+     "sueldo|neto|bruto"
+    ],
+    [
+     "Paga extra",
+     "paga-extra|paga extra|pagas"
+    ],
+    [
+     "Despido",
+     "despido|indemnizacion|indemnización"
+    ],
+    [
+     "Salario mínimo",
+     "salario-minimo|smi|cambia-2027"
+    ]
+   ],
+   "examples": [
+    [
+     "Por sueldo bruto",
+     "/sueldo/\\d"
+    ],
+    [
+     "Paga extra por importe",
+     "paga-extra-navidad-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Estatuto de los Trabajadores (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
+      ],
+      [
+       "Ley del IRPF (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "Agencia Tributaria – Sede electrónica",
+       "https://sede.agenciatributaria.gob.es/"
+      ],
+      [
+       "Seguridad Social",
+       "https://www.seg-social.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Ministerio de Trabajo y Economía Social",
+       "https://www.mites.gob.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impuestos",
+   "name": "Impuestos",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "IVA, impuesto del ahorro y premios de la Lotería de Navidad con las reglas de 2026.",
+   "about": "Calculadoras para añadir o quitar el IVA (21 %, 10 % y 4 %), facturas de autónomo con IVA e IRPF, el impuesto del ahorro sobre intereses, dividendos y ganancias, y lo que se queda Hacienda de los premios de lotería.",
+   "ex": "IVA, lotería",
+   "subcats": [
+    [
+     "IVA",
+     "iva"
+    ],
+    [
+     "Impuesto del ahorro",
+     "ahorro"
+    ],
+    [
+     "Lotería",
+     "loteria|lotería|premio|gordo|decimo|décimo"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Ley del IVA (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740"
+      ],
+      [
+       "Ley del IRPF (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "Agencia Tributaria – Sede electrónica",
+       "https://sede.agenciatributaria.gob.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Ministerio de Hacienda",
+       "https://www.hacienda.gob.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "prestaciones-y-pensiones",
+   "name": "Prestaciones y pensiones",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Paro, baja laboral, jubilación, subida de pensiones y prestación por nacimiento.",
+   "about": "Calculadoras y guías sobre la prestación por desempleo, la baja por incapacidad temporal, la pensión de jubilación, la revalorización de las pensiones y la prestación por nacimiento y cuidado de menor, con las cuantías oficiales de 2026.",
+   "ex": "paro, jubilación",
+   "subcats": [
+    [
+     "Paro",
+     "paro|desempleo|sepe|subsidio"
+    ],
+    [
+     "Baja laboral",
+     "baja"
+    ],
+    [
+     "Jubilación y pensiones",
+     "jubilacion|jubilación|pension|pensión"
+    ],
+    [
+     "Nacimiento",
+     "nacimiento"
+    ],
+    [
+     "Ayudas",
+     "benefits|ayudas"
+    ]
+   ],
+   "examples": [
+    [
+     "Paro por sueldo",
+     "cuanto-paro-me-queda-con-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Ley General de la Seguridad Social (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "SEPE – Servicio Público de Empleo",
+       "https://www.sepe.es/"
+      ],
+      [
+       "Seguridad Social",
+       "https://www.seg-social.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Ministerio de Inclusión, Seguridad Social y Migraciones",
+       "https://www.inclusion.gob.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "vivienda-e-hipoteca",
+   "name": "Vivienda e hipoteca",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Cuota de hipoteca, entrada para comprar piso, alquilar o comprar y reparto del alquiler.",
+   "about": "Calculadoras de la cuota mensual de la hipoteca, la entrada necesaria para comprar vivienda, la comparación entre alquilar y comprar, el precio por metro cuadrado y el reparto del alquiler entre compañeros de piso, con ejemplos por importe.",
+   "ex": "hipoteca, alquiler",
+   "subcats": [
+    [
+     "Hipoteca",
+     "hipoteca|entrada"
+    ],
+    [
+     "Alquiler",
+     "alquil"
+    ],
+    [
+     "Precio de la vivienda",
+     "metro-cuadrado"
+    ]
+   ],
+   "examples": [
+    [
+     "Cuota por importe",
+     "hipoteca-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Ley de crédito inmobiliario (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "Banco de España – Portal del Cliente Bancario",
+       "https://clientebancario.bde.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Banco de España",
+       "https://www.bde.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "ahorro",
+   "name": "Ahorro",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Interés compuesto, meta de ahorro, fondo de emergencia, inflación y ahorro para la jubilación.",
+   "about": "Calcula cuánto crece tu dinero con el interés compuesto, cuánto tienes que ahorrar al mes para una meta, de cuánto debería ser tu fondo de emergencia y cuánto capital necesitas para jubilarte.",
+   "ex": "interés compuesto, ahorro",
+   "subcats": [
+    [
+     "Intereses",
+     "interes|interés|regla-del-72|apr"
+    ],
+    [
+     "Metas de ahorro",
+     "meta|tasa-de-ahorro|millonario|emergencia"
+    ],
+    [
+     "Jubilación",
+     "jubilac|jubilarse"
+    ],
+    [
+     "Inflación",
+     "inflacion|inflación"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "money",
+   "slug": "prestamos-y-presupuesto",
+   "name": "Préstamos y presupuesto",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Préstamos, pago de deudas, presupuesto 50/30/20 y patrimonio neto.",
+   "about": "Calculadoras para planificar el pago de deudas y préstamos, repartir el presupuesto mensual con la regla 50/30/20, calcular el patrimonio neto y organizar gastos como una boda.",
+   "ex": "deudas, presupuesto",
+   "subcats": [
+    [
+     "Deudas y crédito",
+     "deuda|credito|crédito|interes-simple"
+    ],
+    [
+     "Presupuesto",
+     "presupuesto|boda"
+    ],
+    [
+     "Patrimonio",
+     "patrimonio"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "biz",
+   "slug": "autonomos",
+   "name": "Autónomos",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Cuota de autónomos por ingresos reales, tarifa plana, regularización y rentabilidad.",
+   "about": "Calculadoras para autónomos en España: cuota de la Seguridad Social según los rendimientos netos (sistema de ingresos reales), tarifa plana, regularización anual y rentabilidad de una inversión (ROI).",
+   "ex": "cuota de autónomos",
+   "subcats": [
+    [
+     "Cuota de autónomos",
+     "autonomo|autónomo|tarifa-plana|regularizacion"
+    ],
+    [
+     "Rentabilidad",
+     "roi"
+    ]
+   ],
+   "examples": [
+    [
+     "Cuota por ingresos",
+     "ganando-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Ley General de la Seguridad Social (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "Seguridad Social – Import@ss",
+       "https://portal.seg-social.gob.es/"
+      ],
+      [
+       "Agencia Tributaria – Sede electrónica",
+       "https://sede.agenciatributaria.gob.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Seguridad Social",
+       "https://www.seg-social.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "coche",
+   "name": "Coche",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Gasto de gasolina por viaje, consumo de combustible e impuesto de matriculación.",
+   "about": "Calculadoras para el coche: gasto de gasolina de un viaje y por persona, consumo en L/100 km e impuesto de matriculación según las emisiones de CO₂.",
+   "ex": "gasolina, matriculación",
+   "subcats": [
+    [
+     "Gasolina y consumo",
+     "gasolina|combustible|consumo-combustible"
+    ],
+    [
+     "Matriculación",
+     "matriculacion|matriculación"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Normativa",
+     [
+      [
+       "Ley de Impuestos Especiales (BOE)",
+       "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28741"
+      ]
+     ]
+    ],
+    [
+     "Trámites",
+     [
+      [
+       "DGT – Dirección General de Tráfico",
+       "https://www.dgt.es/"
+      ]
+     ]
+    ],
+    [
+     "Organismos",
+     [
+      [
+       "Agencia Tributaria – Sede electrónica",
+       "https://sede.agenciatributaria.gob.es/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "utilidades",
+   "name": "Utilidades",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Consumo eléctrico, días entre fechas, edad, cuenta atrás, cocina y mascotas.",
+   "about": "Calculadoras prácticas para el día a día: consumo eléctrico de un aparato, días entre dos fechas, edad exacta, cuenta atrás para Navidad, cronómetro, recetas, edad de perros y gatos y mucho más.",
+   "ex": "consumo eléctrico, fechas",
+   "subcats": [
+    [
+     "Luz y casa",
+     "electric|azulejo|metros-cuadrados"
+    ],
+    [
+     "Fechas y horas",
+     "dias|días|fecha|hora|edad-|cronometro|navidad|juntos"
+    ],
+    [
+     "Cocina",
+     "receta|molde|pavo|arroz|cafe|café|huevo|tazas|pizza"
+    ],
+    [
+     "Compras",
+     "precio-unitario|suscripcion|viaje"
+    ],
+    [
+     "Mascotas",
+     "perro|gato"
+    ],
+    [
+     "Textos",
+     "palabras|lectura|discurso|nombre"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "estudios-y-oposiciones",
+   "name": "Estudios y oposiciones",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Nota de la PAU, nota media de Bachillerato y del expediente, y exámenes de oposiciones.",
+   "about": "Calculadoras de la nota de acceso y de admisión de la PAU, la nota media de Bachillerato y del expediente universitario, la nota desde FP y la nota que necesitas en un examen. Estamos preparando exámenes de oposiciones y de acceso a la universidad para corregir con la plantilla oficial.",
+   "ex": "nota PAU, oposiciones",
+   "subcats": [
+    [
+     "PAU",
+     "pau"
+    ],
+    [
+     "Notas y medias",
+     "nota|media|promedio"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "stock",
+   "slug": "bolsa-e-inversion",
+   "name": "Bolsa e inversión",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Rentabilidad, CAGR, rentabilidad por dividendo y «¿cuánto tendría si hubiera invertido?».",
+   "about": "Calculadoras para inversores: rentabilidad con aportaciones, crecimiento anual compuesto (CAGR), rentabilidad por dividendo y simulación de inversiones pasadas.",
+   "ex": "CAGR, dividendo",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "salud-y-horoscopo",
+   "name": "Salud y horóscopo",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "IMC, calorías, sueño, correr, ciclo menstrual, CI, MBTI y horóscopo coreano.",
+   "about": "Calculadoras de salud, deporte y bienestar, tests de CI y de personalidad y horóscopo chino y coreano. Los resultados son orientativos y no sustituyen el consejo de un profesional sanitario.",
+   "ex": "IMC, calorías",
+   "subcats": [
+    [
+     "Peso y nutrición",
+     "imc|calori|macro|grasa|peso|metabolismo|tdee|proteina|proteína|carbohidrato|agua|cintura|complexion|cuerpo|magra"
+    ],
+    [
+     "Deporte",
+     "1rm|ritmo|carrera|correr|cardiaca|cardíaca|pasos|repeticiones|senderismo|cinta"
+    ],
+    [
+     "Sueño",
+     "sueno|sueño"
+    ],
+    [
+     "Ciclo menstrual",
+     "ovulacion|ovulación|menstrual|lutea|lútea|pastillas|implantacion"
+    ],
+    [
+     "Tabaco y alcohol",
+     "fumar|tabaco|alcohol|cafeina|cafeína"
+    ],
+    [
+     "CI",
+     "coeficiente|ci-|-ci"
+    ],
+    [
+     "Personalidad",
+     "mbti|personalidad|kpop"
+    ],
+    [
+     "Horóscopo",
+     "horoscopo|horóscopo|saju|zodiac"
+    ],
+    [
+     "Medicamentos",
+     "mounjaro|dosis"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "embarazo-y-bebes",
+   "name": "Embarazo y bebés",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Fecha probable de parto, semanas de embarazo, percentiles y calculadoras para el bebé.",
+   "about": "Calculadoras para el embarazo y los primeros años del bebé: fecha probable de parto, aumento de peso, prueba de embarazo, percentiles de la OMS y cantidad de leche. Los resultados son orientativos y no sustituyen el seguimiento médico.",
+   "ex": "fecha de parto, percentil",
+   "subcats": [
+    [
+     "Embarazo",
+     "parto|embarazo|concepcion|concepción|due-date"
+    ],
+    [
+     "Bebé y niños",
+     "bebe|bebé|leche|percentil|corregida|hijo|sanguineo"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "matematicas",
+   "name": "Matemáticas",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Porcentajes, fracciones, regla de tres, geometría, ecuaciones y estadística.",
+   "about": "Calculadoras de matemáticas y estadística con el procedimiento paso a paso.",
+   "ex": "porcentaje, regla de tres",
+   "subcats": [
+    [
+     "Porcentajes",
+     "porcentaj|porcentual"
+    ],
+    [
+     "Geometría",
+     "area|área|volumen|triangul|circulo|círculo|perimetro|pitagoras|trapecio|rectangulo|pendiente|seno"
+    ],
+    [
+     "Ecuaciones y álgebra",
+     "ecuacion|ecuación|sistema|matriz|matrices|determinante|potencia|raiz|root|logaritmo|fraccion|fraction"
+    ],
+    [
+     "Estadística y probabilidad",
+     "promedio|media|desviacion|percentil|probabilidad|regresion|estadistica|puntuacion|dados|moneda|loteria|monty"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "ciencias",
+   "name": "Ciencias",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Física y química: ley de Ohm, densidad, fuerza, gases ideales y temperatura.",
+   "about": "Calculadoras de física y química con las fórmulas a la vista.",
+   "ex": "ley de Ohm, densidad",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "informatica",
+   "name": "Informática",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Conversor de bytes y generador de contraseñas seguras.",
+   "about": "Herramientas de informática: conversor de bytes (KB, MB, GB, TB) y generador de contraseñas seguras.",
+   "ex": "bytes, contraseña",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "conversores",
+   "name": "Conversores",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Longitud, peso, volumen, tallas, pulgadas y formatos de papel.",
+   "about": "Conversores de medidas y unidades para el día a día: de pulgadas a centímetros, de libras a kilos, tallas de ropa y de zapatos y mucho más.",
+   "ex": "pulgadas a cm, tallas",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "juegos",
+   "name": "Juegos",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Pequeños juegos para el navegador.",
+   "about": "Pequeños juegos que funcionan directamente en el navegador, sin instalar nada.",
+   "ex": "juegos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-y-empresas",
+   "name": "IA y empresas",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Costes de herramientas de inteligencia artificial y calculadoras para empresas.",
+   "about": "Calculadoras sobre el coste de la inteligencia artificial y para empresas.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "exclude": [
+  "/es/calculadora-aguinaldo.html",
+  "/es/calculadora-vacaciones.html",
+  "/es/calculadora-finiquito.html",
+  "/es/calculadora-prestamos.html",
+  "/es/calculadora-interes-compuesto.html",
+  "/es/calculadora-horas-trabajadas.html",
+  "/es/calculadora-consumo-electrico-2.html"
+ ],
+ "rules": [
+  [
+   "/es/sueldo/",
+   "gw"
+  ],
+  [
+   "/es/paga-extra/",
+   "gw"
+  ],
+  [
+   "/es/indemnizacion-despido/",
+   "gw"
+  ],
+  [
+   "/es/iva/",
+   "tax"
+  ],
+  [
+   "/es/loteria-navidad/",
+   "tax"
+  ],
+  [
+   "/es/baja-laboral/",
+   "benefits"
+  ],
+  [
+   "/es/paro/",
+   "benefits"
+  ],
+  [
+   "/es/jubilacion/",
+   "benefits"
+  ],
+  [
+   "/es/pensiones/",
+   "benefits"
+  ],
+  [
+   "/es/benefits/",
+   "benefits"
+  ],
+  [
+   "/es/hipoteca/",
+   "estate"
+  ],
+  [
+   "/es/cuota-autonomos/",
+   "biz"
+  ],
+  [
+   "/es/money/",
+   "money"
+  ],
+  [
+   "/es/home/",
+   "tools"
+  ],
+  [
+   "/es/health/",
+   "health"
+  ],
+  [
+   "/es/iq/",
+   "health"
+  ],
+  [
+   "/es/mbti/",
+   "health"
+  ],
+  [
+   "/es/zodiac/",
+   "health"
+  ],
+  [
+   "/es/saju/",
+   "health"
+  ],
+  [
+   "/es/math/",
+   "math"
+  ],
+  [
+   "/es/science/",
+   "sci"
+  ],
+  [
+   "/es/tech/",
+   "tech"
+  ],
+  [
+   "/es/convert/",
+   "conv"
+  ],
+  [
+   "/es/examenes/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/es/que-cambia-2027.html": "gw",
+  "/es/calculadora-salario-minimo.html": "gw",
+  "/es/calculadora-neto-a-bruto.html": "gw",
+  "/es/calculadora-indemnizacion-despido.html": "gw",
+  "/es/calculadora-iva.html": "tax",
+  "/es/calculadora-impuesto-ahorro.html": "tax",
+  "/es/loteria-navidad-premio-impuestos.html": "tax",
+  "/es/calculadora-baja-laboral.html": "benefits",
+  "/es/calculadora-jubilacion.html": "benefits",
+  "/es/calculadora-prestacion-nacimiento.html": "benefits",
+  "/es/calculadora-hipoteca.html": "estate",
+  "/es/calculadora-alquilar-o-comprar.html": "estate",
+  "/es/calculadora-ahorro-jubilacion.html": "save",
+  "/es/calculadora-fondo-de-emergencia.html": "save",
+  "/es/calculadora-meta-de-ahorro.html": "save",
+  "/es/calculadora-inflacion.html": "save",
+  "/es/calculadora-pago-de-deudas.html": "money",
+  "/es/calculadora-presupuesto-50-30-20.html": "money",
+  "/es/calculadora-cuota-autonomos.html": "biz",
+  "/es/calculadora-gasto-gasolina.html": "car",
+  "/es/calculadora-impuesto-matriculacion.html": "car",
+  "/es/calculadora-consumo-electrico.html": "tools",
+  "/es/calculadora-dias-entre-fechas.html": "tools",
+  "/es/calcular-dias-entre-fechas.html": "tools",
+  "/es/calculadora-edad.html": "tools",
+  "/es/cronometro-online.html": "tools",
+  "/es/contador-de-palabras.html": "tools",
+  "/es/cuantos-dias-faltan-navidad.html": "tools",
+  "/es/nombre-en-coreano.html": "tools",
+  "/es/calculadora-presupuesto-viaje.html": "tools",
+  "/es/calculadora-nota-admision-fp.html": "exam",
+  "/es/calculadora-nota-media-bachillerato.html": "exam",
+  "/es/calculadora-nota-media-expediente.html": "exam",
+  "/es/calculadora-nota-necesaria-pau.html": "exam",
+  "/es/calculadora-nota-pau.html": "exam",
+  "/es/calculadora-imc.html": "health",
+  "/es/calculadora-ovulacion.html": "health",
+  "/es/calculadora-esperanza-de-vida.html": "health",
+  "/es/calculadora-dosis-mounjaro.html": "health",
+  "/es/compatibilidad-mbti.html": "health",
+  "/es/horoscopo-coreano-2027.html": "health",
+  "/es/saju-coreano.html": "health",
+  "/es/test-16-personalidades.html": "health",
+  "/es/test-coeficiente-intelectual.html": "health",
+  "/es/test-compatibilidad-kpop.html": "health",
+  "/es/pregnancy-due-date-calculator.html": "baby",
+  "/es/calculadora-porcentaje.html": "math",
+  "/es/fraction-calculator.html": "math",
+  "/es/root-exponent-calculator.html": "math",
+  "/es/calculator.html": "math",
+  "/es/scientific-calculator.html": "math",
+  "/es/money/calculadora-millonario.html": "save",
+  "/es/money/calculadora-tasa-de-ahorro.html": "save",
+  "/es/money/convertir-apr-a-apy.html": "save",
+  "/es/money/dinero-para-jubilarse.html": "save",
+  "/es/money/interes-compuesto-diario.html": "save",
+  "/es/money/regla-del-72.html": "save",
+  "/es/money/alquiler-proporcional-dias.html": "estate",
+  "/es/money/calculadora-entrada-vivienda.html": "estate",
+  "/es/money/dividir-alquiler-companeros.html": "estate",
+  "/es/money/precio-metro-cuadrado.html": "estate",
+  "/es/money/calcular-cagr.html": "stock",
+  "/es/money/rentabilidad-inversion-dietz.html": "stock",
+  "/es/money/rentabilidad-por-dividendo.html": "stock",
+  "/es/money/si-hubiera-invertido.html": "stock",
+  "/es/money/calcular-roi.html": "biz",
+  "/es/money/calcular-sueldo-anual.html": "gw",
+  "/es/money/cuanto-gano-por-segundo.html": "gw",
+  "/es/home/calculadora-nota-final.html": "exam",
+  "/es/home/calcular-nota-examen.html": "exam",
+  "/es/home/promedio-ponderado.html": "exam",
+  "/es/home/calcular-consumo-combustible.html": "car",
+  "/es/home/calcular-gasto-gasolina.html": "car",
+  "/es/home/convertir-horas-a-decimal.html": "gw",
+  "/es/health/aumento-peso-embarazo.html": "baby",
+  "/es/health/calculadora-edad-corregida.html": "baby",
+  "/es/health/calculadora-percentil-bebe.html": "baby",
+  "/es/health/calcular-fecha-concepcion.html": "baby",
+  "/es/health/cuando-hacer-prueba-embarazo.html": "baby",
+  "/es/health/cuanta-leche-toma-bebe.html": "baby",
+  "/es/health/cuanto-medira-mi-hijo.html": "baby",
+  "/es/health/grupo-sanguineo-bebe.html": "baby",
+  "/es/health/calculadora-implantacion.html": "health",
+  "/es/math/calculadora-percentil-ci.html": "health",
+  "/es/convert/mpg-a-l-100km.html": "car"
+ },
+ "example_prefixes": [
+  "/es/sueldo/1",
+  "/es/sueldo/2",
+  "/es/sueldo/3",
+  "/es/sueldo/4",
+  "/es/sueldo/5",
+  "/es/sueldo/6",
+  "/es/sueldo/7",
+  "/es/sueldo/8",
+  "/es/sueldo/9",
+  "/es/hipoteca/hipoteca-",
+  "/es/paga-extra/paga-extra-navidad-",
+  "/es/paro/cuanto-paro-me-queda-con-",
+  "/es/iq/",
+  "/es/zodiac/",
+  "/es/saju/",
+  "/es/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultado orientativo. No sustituye la valoración ni el consejo de un médico u otro profesional sanitario.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits"
+ ],
+ "legal_note": "Cifras estimadas, sin garantía: no es asesoramiento fiscal ni jurídico. Ante cualquier duda, consulta con el organismo competente.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fin de año · Lotería, paga extra y cifras de 2027",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/es/loteria-navidad-premio-impuestos.html",
+    "/es/paga-extra/",
+    "/es/que-cambia-2027.html",
+    "/es/pensiones/subida-pensiones-2027.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "Renta y principio de año",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/es/sueldo/calculadora-sueldo-neto.html",
+    "/es/calculadora-impuesto-ahorro.html",
+    "/es/calculadora-iva.html",
+    "/es/calculadora-cuota-autonomos.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Verano · PAU y vacaciones",
+   "sd": "Lo que más se busca ahora",
+   "items": [
+    "/es/calculadora-nota-pau.html",
+    "/es/calculadora-nota-necesaria-pau.html",
+    "/es/calculadora-presupuesto-viaje.html",
+    "/es/calculadora-gasto-gasolina.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Nota de la PAU 2027: calcula tu nota de acceso y de admisión",
+  "text": "Introduce la nota media de Bachillerato y las notas de cada examen y mira al momento tu nota de acceso (sobre 10) y de admisión (sobre 14) con las ponderaciones.",
+  "href": "/es/calculadora-nota-pau.html",
+  "sec": "Destacado de la semana",
+  "sd": "Lo que te recomendamos primero",
+  "omr_title": "Tus notas"
+ },
+ "topics": [
+  {
+   "name": "Fin de año",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/es/loteria-navidad-premio-impuestos.html",
+    "/es/paga-extra/",
+    "/es/que-cambia-2027.html",
+    "/es/cuantos-dias-faltan-navidad.html"
+   ]
+  },
+  {
+   "name": "Fin del contrato",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/es/calculadora-indemnizacion-despido.html",
+    "/es/paro/",
+    "/es/paro/como-solicitar-el-paro-sepe.html",
+    "/es/calculadora-fondo-de-emergencia.html"
+   ]
+  },
+  {
+   "name": "Comprar vivienda",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/es/hipoteca/",
+    "/es/money/calculadora-entrada-vivienda.html",
+    "/es/calculadora-alquilar-o-comprar.html",
+    "/es/money/precio-metro-cuadrado.html"
+   ]
+  },
+  {
+   "name": "Jubilación",
+   "icon": "ic-save.svg",
+   "items": [
+    "/es/calculadora-jubilacion.html",
+    "/es/jubilacion/edad-de-jubilacion-2027.html",
+    "/es/pensiones/subida-pensiones-2027.html",
+    "/es/calculadora-ahorro-jubilacion.html"
+   ]
+  },
+  {
+   "name": "Familia",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/es/calculadora-prestacion-nacimiento.html",
+    "/es/pregnancy-due-date-calculator.html",
+    "/es/health/calculadora-percentil-bebe.html",
+    "/es/benefits/"
+   ]
+  },
+  {
+   "name": "Autónomos",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/es/calculadora-cuota-autonomos.html",
+    "/es/cuota-autonomos/tarifa-plana-autonomos-2026.html",
+    "/es/iva/factura-autonomo-con-iva-e-irpf.html",
+    "/es/cuota-autonomos/regularizacion-cuota-autonomos.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Entender tu sueldo",
+   "items": [
+    "/es/sueldo/calculadora-sueldo-neto.html",
+    "/es/calculadora-neto-a-bruto.html",
+    "/es/paga-extra/",
+    "/es/calculadora-salario-minimo.html"
+   ]
+  },
+  {
+   "title": "Fin del contrato",
+   "items": [
+    "/es/calculadora-indemnizacion-despido.html",
+    "/es/paro/",
+    "/es/paro/como-solicitar-el-paro-sepe.html",
+    "/es/calculadora-fondo-de-emergencia.html"
+   ]
+  },
+  {
+   "title": "Baja y prestaciones",
+   "items": [
+    "/es/calculadora-baja-laboral.html",
+    "/es/baja-laboral/quien-paga-la-baja-laboral.html",
+    "/es/benefits/"
+   ]
+  },
+  {
+   "title": "Comprar vivienda",
+   "items": [
+    "/es/money/calculadora-entrada-vivienda.html",
+    "/es/hipoteca/",
+    "/es/calculadora-alquilar-o-comprar.html",
+    "/es/money/dividir-alquiler-companeros.html"
+   ]
+  },
+  {
+   "title": "Jubilación",
+   "items": [
+    "/es/calculadora-jubilacion.html",
+    "/es/jubilacion/edad-de-jubilacion-2027.html",
+    "/es/pensiones/subida-pensiones-2027.html",
+    "/es/calculadora-ahorro-jubilacion.html"
+   ]
+  },
+  {
+   "title": "Hacerse autónomo",
+   "items": [
+    "/es/calculadora-cuota-autonomos.html",
+    "/es/cuota-autonomos/tarifa-plana-autonomos-2026.html",
+    "/es/iva/factura-autonomo-con-iva-e-irpf.html",
+    "/es/cuota-autonomos/regularizacion-cuota-autonomos.html"
+   ]
+  },
+  {
+   "title": "Ahorrar",
+   "items": [
+    "/es/calculadora-presupuesto-50-30-20.html",
+    "/es/calculadora-fondo-de-emergencia.html",
+    "/es/calculadora-meta-de-ahorro.html",
+    "/es/money/interes-compuesto-diario.html"
+   ]
+  },
+  {
+   "title": "Acceso a la universidad",
+   "items": [
+    "/es/calculadora-nota-media-bachillerato.html",
+    "/es/calculadora-nota-pau.html",
+    "/es/calculadora-nota-necesaria-pau.html",
+    "/es/calculadora-nota-admision-fp.html"
+   ]
+  },
+  {
+   "title": "Viajar en coche",
+   "items": [
+    "/es/calculadora-gasto-gasolina.html",
+    "/es/home/calcular-consumo-combustible.html",
+    "/es/calculadora-presupuesto-viaje.html"
+   ]
+  },
+  {
+   "title": "Lotería de Navidad",
+   "items": [
+    "/es/loteria-navidad-premio-impuestos.html",
+    "/es/loteria-navidad/decimo-compartido-como-tributa.html",
+    "/es/loteria-navidad/gordo-en-participacion-cuanto-me-queda.html",
+    "/es/loteria-navidad/segundo-premio-loteria-navidad-cuanto-queda.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Normativa",
+   [
+    [
+     "Estatuto de los Trabajadores (BOE)",
+     "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
+    ],
+    [
+     "Ley General de la Seguridad Social (BOE)",
+     "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724"
+    ],
+    [
+     "Ley del IRPF (BOE)",
+     "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+    ]
+   ]
+  ],
+  [
+   "Trámites",
+   [
+    [
+     "Agencia Tributaria – Sede electrónica",
+     "https://sede.agenciatributaria.gob.es/"
+    ],
+    [
+     "Seguridad Social",
+     "https://www.seg-social.es/"
+    ],
+    [
+     "SEPE – Servicio Público de Empleo",
+     "https://www.sepe.es/"
+    ]
+   ]
+  ],
+  [
+   "Organismos",
+   [
+    [
+     "Ministerio de Hacienda",
+     "https://www.hacienda.gob.es/"
+    ],
+    [
+     "Ministerio de Trabajo y Economía Social",
+     "https://www.mites.gob.es/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "telegram",
+  "email",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exam": {
+  "home_h1_html": "Estudios y oposiciones: <b>PAU, MIR y oposiciones</b>",
+  "home_lead": "Estamos preparando exámenes oficiales de oposiciones (Auxiliar Administrativo del Estado, AGE; Instituciones Penitenciarias, IIPP; Guardia Civil; Policía Nacional), del MIR y de la PAU (en Madrid, EvAU hasta 2024) para corregirlos con la plantilla oficial. Mientras tanto, calcula tu nota de la PAU, de Bachillerato o del expediente.",
+  "search_ph": "Buscar examen: PAU, MIR, Guardia Civil…",
+  "rows": [
+   [
+    "Oposiciones",
+    "group:servidor,policia,militar,professor"
+   ],
+   [
+    "Acceso a la universidad",
+    "group:vestibular,outro"
+   ],
+   [
+    "Sanidad y habilitación",
+    "group:licenca"
+   ],
+   [
+    "Accesos directos",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Nota de la PAU",
+    "/es/calculadora-nota-pau.html"
+   ],
+   [
+    "Qué nota necesito en la PAU",
+    "/es/calculadora-nota-necesaria-pau.html"
+   ],
+   [
+    "Nota media de Bachillerato",
+    "/es/calculadora-nota-media-bachillerato.html"
+   ],
+   [
+    "Nota de admisión desde FP",
+    "/es/calculadora-nota-admision-fp.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "servidor": "Oposiciones",
+   "policia": "Oposiciones",
+   "militar": "Oposiciones",
+   "professor": "Oposiciones",
+   "vestibular": "Acceso a la universidad",
+   "outro": "Acceso a la universidad",
+   "licenca": "Sanidad y habilitación"
+  },
+  "tabs": [
+   "Oposiciones",
+   "Acceso a la universidad",
+   "Sanidad y habilitación",
+   "Todos"
+  ],
+  "abbr": {
+   "age-auxiliar-administrativo": "AGE",
+   "ayudantes-instituciones-penitenciarias": "IIPP",
+   "pau-madrid": "EvAU"
+  },
+  "abbr_fmt": "{name} ({ab})",
+  "names": {
+   "age-auxiliar-administrativo": "Auxiliar Administrativo del Estado",
+   "ayudantes-instituciones-penitenciarias": "Ayudantes de Instituciones Penitenciarias",
+   "guardia-civil-cabos-guardias": "Guardia Civil · Cabos y Guardias",
+   "mir": "MIR",
+   "pau-madrid": "PAU · Comunidad de Madrid",
+   "policia-nacional-escala-basica": "Policía Nacional · Escala Básica",
+   "vigilantes-de-seguridad": "Vigilante de Seguridad"
+  },
+  "orgs": {
+   "age-auxiliar-administrativo": "INAP",
+   "ayudantes-instituciones-penitenciarias": "Ministerio del Interior",
+   "guardia-civil-cabos-guardias": "Guardia Civil",
+   "mir": "Ministerio de Sanidad",
+   "pau-madrid": "Universidades públicas de Madrid",
+   "policia-nacional-escala-basica": "Dirección General de la Policía",
+   "vigilantes-de-seguridad": "Ministerio del Interior"
+  },
+  "notes": {},
+  "k_nof": "{n} de {o}",
+  "map_video_q": "{exam} {year} pregunta {q}",
+  "t_and": " y ",
+  "t_title_n": "{ex} {y}: corregir con la plantilla de los modelos {a} y {b}",
+  "t_title_1": "{ex} {y} modelo {a}: plantilla y corrección",
+  "t_title_0": "{ex} {y}{secs}: plantilla y corrección",
+  "t_desc": "{ex} {y} – {what}. Plantilla oficial{cads}: marca tus respuestas en línea y mira al momento cuántas aciertas.",
+  "t_desc_cads": " del modelo {c}",
+  "t_nq": "{n} preguntas",
+  "t_q": "preguntas",
+  "t_cad_h": ": plantilla y corrección",
+  "t_nopt": "{n} opciones ({a}–{b})",
+  "t_secs": "{s}: preguntas {a} a {b}",
+  "t_faq_score_q": "¿Cómo se puntúa el examen de {ex}?",
+  "t_faq_tri_q": "¿Cuántos aciertos necesito en {ex} {y}?",
+  "t_faq_tri_a": "Depende de la forma de puntuar: {tri}",
+  "t_years_q": "¿Qué años de {ex} hay aquí?",
+  "t_years_a": "Los años con plantilla oficial ya cotejada tienen el botón ▶. Los demás aparecen como «{prep}» hasta que revisemos la plantilla oficial.",
+  "t_about_ex": "Sobre {ex}",
+  "t_ncad": "Modelos: {n}",
+  "t_home_title": "Nota de la PAU y oposiciones: calculadoras y exámenes | {site}",
+  "t_cad_faq_q": "¿Cómo corrijo {ex} {y} del {cad}?",
+  "t_cad_faq_a": "Abre en esta página el apartado «{cad}» y toca ▶. La hoja de respuestas ya lleva la plantilla oficial de ese modelo{ann}.",
+  "t_cad_faq_ann": "; las preguntas anuladas ({q}) cuentan como acierto",
+  "t_card_only": "Hoja de respuestas con plantilla",
+  "t_card_only_note": "El cuestionario no está publicado. Marca las respuestas que diste en el examen y la corrección sale al momento.",
+  "ban_new": "Nuevo: {exam} {year} para corregir",
+  "ban_sub": "Modelos: {n} · plantilla oficial · corrección al momento",
+  "solve_h": "Exámenes para corregir",
+  "solve_sd": "Elige por tipo o por examen",
+  "latest_h": "Publicados hace poco",
+  "most_h": "Los más corregidos",
+  "most_empty": "Cuando haya correcciones, aquí aparecerán los exámenes más usados.",
+  "about_h": "Sobre esta sección",
+  "about": "Reunimos las plantillas oficiales que publican los organismos convocantes y las cotejamos antes de publicarlas. Marcas tus respuestas en el navegador, sin registro, y ves al momento cuántas aciertas. La nota oficial y el aprobado solo los decide el tribunal o el organismo convocante. Los exámenes de esta lista aparecen como «en preparación» hasta que hayamos cotejado la plantilla oficial.",
+  "prep": "en preparación",
+  "resolve": "▶ Corregir",
+  "write": "✎ Redactar",
+  "year_col": "Año",
+  "files_col": "Exámenes y corrección",
+  "tab_all": "Todo",
+  "essay_tab": "Redacción",
+  "list_h1": "{exam} <b>plantillas</b> {y0}–{y1}",
+  "list_title": "{exam}: plantillas {y0}–{y1} para corregir tus respuestas",
+  "list_desc": "Plantillas oficiales de {exam} ({org}): marca tus respuestas en la hoja y mira al momento cuántas aciertas.",
+  "chips_org": "{org} · oficial",
+  "chips_q": "{n} preguntas",
+  "chips_opt": "{n} opciones",
+  "chips_days": "{n} partes",
+  "chips_essay": "Redacción",
+  "saved_h": "⭐ Mis exámenes guardados",
+  "saved_empty": "Toca ☆ en un examen para guardarlo aquí. Solo se guarda en este dispositivo.",
+  "save": "☆ Guardar examen",
+  "saved": "★ Guardado",
+  "round_title": "{exam} {year}: plantilla oficial para corregir",
+  "round_desc": "Plantilla oficial de {exam} {year} ({org}). Marca tus respuestas en la hoja y mira al momento cuántas aciertas.",
+  "round_h1": "{exam} {year} <b>plantilla por modelo</b>",
+  "round_lead": "Plantilla oficial de {exam} {year} ({org}). Elige tu modelo; ▶ Corregir abre una ventana con la hoja de respuestas y la corrección sale al momento.",
+  "applied": "Examen del {d}",
+  "pick_part": "Elige tu modelo (figura en tu cuadernillo). ▶ Corregir abre la hoja de respuestas; cuando la completes, verás la corrección.",
+  "file_prova": "Examen",
+  "file_gab": "Plantilla oficial",
+  "file_essay": "Redacción: tema y textos en el cuadernillo",
+  "official": "archivo oficial",
+  "whole": "▶ {part} completo · {n} preguntas{t}",
+  "r_whole": "Examen completo",
+  "map_h": "Respuestas de un vistazo",
+  "map_hint": "Toca un número para ver la respuesta",
+  "map_info": "Toca un número para ver la respuesta oficial y buscar una explicación.",
+  "annulled": "anulada",
+  "open_item": "sin corregir",
+  "gab": "Resp.",
+  "vote_h": "¿Qué tal el examen?",
+  "vote_note": "Tu voto se guarda en este dispositivo.",
+  "votes": [
+   "Muy difícil",
+   "Difícil",
+   "Normal",
+   "Fácil",
+   "Muy fácil"
+  ],
+  "how_h": "Cómo es el examen de {exam} {year}",
+  "how_resolver_h": "Cómo funciona «Corregir»",
+  "how_resolver": "Toca ▶ Corregir junto a tu modelo. Se abre una ventana con la hoja de respuestas y un reloj. Marca las respuestas que diste en el examen y, con «Entregar», verás al momento cuántas has acertado.",
+  "tri_h": "Por qué la nota no es solo el número de aciertos",
+  "tri": "Si un examen resta por cada error o aplica otra fórmula, la nota no coincide con los aciertos. Por eso mostramos el número de aciertos, fallos y respuestas en blanco.",
+  "faq": [
+   [
+    "¿De dónde sale la plantilla?",
+    "De la plantilla oficial que ha publicado {org}. Las preguntas anuladas cuentan como acierto."
+   ],
+   [
+    "¿Puedo corregir solo una parte?",
+    "Sí. Puedes tocar «Entregar» cuando quieras; las preguntas sin marcar cuentan como en blanco."
+   ],
+   [
+    "Mi modelo es otro. ¿Sirve igual?",
+    "Elige tu modelo en la lista: cada modelo tiene su plantilla porque cambia el orden de las preguntas."
+   ],
+   [
+    "¿El resultado me dice si he aprobado?",
+    "No. Ves el número de aciertos. El aprobado y la nota oficial los decide el tribunal o el organismo convocante."
+   ]
+  ],
+  "other_years": "{exam}: otras convocatorias",
+  "see_also": "Ver también",
+  "src": "Fuente: {org} – plantillas oficiales ({lic}).",
+  "lang_choice": "Lengua extranjera",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pausa",
+  "r_resume": "Seguir",
+  "r_side": "⧉ En paralelo",
+  "r_newtab": "Abrir el examen en otra pestaña",
+  "r_close": "✕ Cerrar",
+  "r_finish": "Entregar",
+  "r_card": "Hoja de respuestas",
+  "r_card_hint": "Marca tus respuestas. Si vuelves a tocar, se borra la marca.",
+  "r_done": "¡Todo marcado!",
+  "r_done_s": "Entrega ahora o repasa otra vez.",
+  "r_done_go": "Corregir ahora",
+  "r_done_no": "Repasar",
+  "r_tools": {
+   "view": "Ver",
+   "tx": "T Texto",
+   "pen": "✎ Lápiz",
+   "pen2": "Boli rojo",
+   "ul": "Subrayar",
+   "hl": "Rotulador",
+   "er": "Goma",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Borrar todo"
+  },
+  "r_page": "pág.",
+  "r_iframe_note": "El examen se abre desde la página oficial. Si no se ve aquí, usa «Abrir el examen en otra pestaña» o «En paralelo». El lápiz y el rotulador dibujan en una capa de notas por encima.",
+  "r_nopdf": "El cuestionario de este examen no está publicado. Marca a la derecha las respuestas que diste en el examen: la corrección usa la plantilla oficial.",
+  "r_res_h": "Resultado",
+  "r_ok": "Aciertos",
+  "r_wrong": "Fallos",
+  "r_blank": "En blanco",
+  "r_by_area": "Por parte",
+  "r_wrong_list": "Fallos o en blanco",
+  "r_redo": "Repetir solo los fallos",
+  "r_again": "Empezar de nuevo",
+  "r_video": "▶ Buscar vídeo explicativo",
+  "r_video_q": "{exam} {year} pregunta {q}",
+  "r_sisu": "Calcular la nota",
+  "r_hist_h": "Historial",
+  "r_hist_empty": "Aquí aparecerán tus correcciones.",
+  "r_autosave_h": "Guardado automático",
+  "r_autosave": [
+   "Las marcas y el tiempo que queda se guardan: la próxima vez aparecerá «Seguir».",
+   "El lápiz y el rotulador se guardan por examen.",
+   "Cada corrección queda en el historial, con «Repetir solo los fallos»."
+  ],
+  "r_continue": "Tienes una corrección a medias. ¿Quieres seguir donde la dejaste?",
+  "r_continue_yes": "Seguir",
+  "r_continue_no": "Empezar de nuevo",
+  "r_other_years": "Mismo examen, otras convocatorias",
+  "r_timeup": "Se ha acabado el tiempo. El examen se ha corregido.",
+  "r_annulled_note": "Las preguntas anuladas cuentan como acierto.",
+  "e_title": "{exam} {year} · Redacción",
+  "e_start": "Empezar",
+  "e_theme": "Tema",
+  "e_theme_note": "El tema y los textos están en el cuadernillo oficial. Abre el examen para leer el enunciado.",
+  "e_open_pdf": "Abrir el cuadernillo oficial",
+  "e_open_rubric": "Criterios oficiales de corrección",
+  "e_sheet": "Hoja de redacción",
+  "e_lines": "{n} líneas",
+  "e_modes": [
+   "Líneas",
+   "✎ Lápiz",
+   "⌨ Teclado"
+  ],
+  "e_ph": "Escribe aquí como en la hoja oficial…",
+  "e_count": "{l} líneas · {w} palabras",
+  "e_limit": "{lim}",
+  "e_send": "Entregar y puntuar",
+  "e_self_h": "Autoevaluación con los criterios oficiales",
+  "e_self_note": "Elige para cada criterio el nivel que alcanza tu texto según los criterios oficiales de corrección.",
+  "e_total": "Puntuación estimada",
+  "e_tips_h": "Antes de entregar",
+  "e_video": "▶ Vídeos sobre la redacción",
+  "e_video_q": "{exam} {year} redacción",
+  "e_clear": "Borrar la hoja",
+  "e_saved": "Borrador guardado en este dispositivo",
+  "side_upcoming": "📅 Próximos exámenes",
+  "side_upcoming_sm": "· fechas oficiales",
+  "side_solve": "⭐ Corregir ahora",
+  "side_saved": "⭐ Mis exámenes guardados",
+  "solve_slug": "corregir.html",
+  "essay_slug": "redaccion.html",
+  "upcoming": []
+ },
+ "src_sub": {
+  "/es/": [
+   [
+    "Calculadoras de aguinaldo, finiquito y préstamos",
+    "Calculadoras de jubilación, despido, hipoteca y nota PAU"
+   ],
+   [
+    "Calcula tu aguinaldo, finiquito, vacaciones, préstamos, interés compuesto, porcentajes, edad e IMC. Escribe tus datos y ve el resultado.",
+    "Calcula tu jubilación, la indemnización por despido, la hipoteca, el IVA, la baja laboral, la cuota de autónomos y la nota de la PAU. Escribe tus datos y ve el resultado."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "exam": "Policía Nacional · Escala Básica",
+ "slug": "policia-nacional-escala-basica",
+ "group": "policia",
+ "group_local": "Fuerzas y Cuerpos de Seguridad",
+ "org": "Dirección General de la Policía",
+ "official_url": "https://www.interior.gob.es/opencms/en/servicios-al-ciudadano/empleo-publico/procesos-selectivos/policia-nacional/escala-basica/index.html",
+ "applicants": null,
+ "license": {
+  "level": "○",
+  "text": "Aviso legal Ministerio del Interior: reutilización comercial y no comercial; citar «Origen de los datos: Ministerio del Interior», fecha de actualización, sin desnaturalizar ni sugerir patrocinio",
+  "src": "https://www.interior.gob.es/opencms/es/aviso-legal/",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABC",
+  "wrong_penalty": 0.5,
+  "scoring": "penalty",
+  "notes_local": "Prueba de conocimientos: 100 preguntas, 3 alternativas, 50 min. Nota = [A − E/(n−1)]·10/P (n=3, P=100): cada error resta 1/2 acierto. 0–10, mínimo 3."
+ },
+ "format_src": "https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/empleo-publico/oposiciones/policia-nacional/escala-basica/pruebas-de-seleccion/",
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "공식 정답(plantilla)은 Policía Nacional 'Portal de Aspirantes'(policia.es/portalaspirantes, 전자인증서 필요)에만 게시된다는 정보(민간 블로그 opositatest) — 공개 공식 PDF 못 찾음 → 회차 없음. 2026 공고: BOE-A-2026-15055(2,704 plazas), 시험일 미정. 42기(OEP 2025) 시험 2025-10-25는 민간 출처뿐이라 미기재.",
+ "checked": "2026-12-23"
+}

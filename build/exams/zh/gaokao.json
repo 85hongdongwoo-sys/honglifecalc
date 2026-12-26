@@ -1,0 +1,57 @@
+{
+ "cc": "zh",
+ "lang": "zh-CN",
+ "exam": "普通高等学校招生全国统一考试（高考）",
+ "slug": "gaokao",
+ "group": "vestibular",
+ "group_local": "高考",
+ "org": "教育部教育考试院 / 各省级教育考试院",
+ "official_url": null,
+ "applicants": {
+  "n": 12900000,
+  "year": 2026,
+  "kind": "报名人数",
+  "src": "http://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2026/2026_zt08/mtbd/202606/t20260604_1438763.html"
+ },
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "성(省)마다 시험지(全国卷/自主命题)·과목 구성이 다름. 점수 계산기 용도."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "2026年 高考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "语文 作文",
+     "questions": "作文",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": "不少于800字",
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  }
+ ],
+ "todo_local": "교육부·教育考试院은 정답(标准答案)을 공식 사이트에 공개하지 않음(언론·성 考试院 경유가 대부분) → key=null. 응시자 수 1290만 명은 教育部 공식 페이지 제목(검색 결과)에서 확인했고 본문은 사이트 오류(client_error)로 못 엶 — 검토 필요. 语文 作文 60점·800자는 일반적으로 알려진 규정이나 이번에 공식 문서로 확인 못 함(검토 필요, 미확인 시 null로). 공식 채점 기준(评分标准) 주소 없음.",
+ "checked": "2026-12-23"
+}

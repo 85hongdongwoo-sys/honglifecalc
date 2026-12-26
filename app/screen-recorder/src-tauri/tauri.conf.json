@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Hong Life Screen Recorder",
+  "mainBinaryName": "HongLifeScreenRecorder",
+  "version": "0.1.0",
+  "identifier": "com.honglifecalc.screenrecorder",
+  "build": { "frontendDist": "../web" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "홍라이프 화면 녹화 · Hong Life Screen Recorder", "width": 560, "height": 760, "minWidth": 380, "minHeight": 560, "center": true, "backgroundThrottling": "disabled" }
+    ],
+    "security": { "csp": "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; style-src 'self' 'unsafe-inline'; script-src 'self'" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "dmg", "app"],
+    "publisher": "Hong Life",
+    "copyright": "© 2026 Hong Life",
+    "category": "Video",
+    "shortDescription": "Free screen recorder with system sound and microphone",
+    "longDescription": "홍라이프 화면 녹화: 전체 화면·창 녹화, 시스템 소리·마이크, 일시정지, 시간 제한·워터마크 없음. 영상은 이 컴퓨터의 동영상 폴더에 바로 저장돼요.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "windows": { "nsis": { "languages": ["Korean", "English"], "displayLanguageSelector": true, "installMode": "currentUser" } }
+  }
+}

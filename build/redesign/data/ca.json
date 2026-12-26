@@ -1,0 +1,1870 @@
+{
+ "cc": "ca",
+ "lang": "en-CA",
+ "country": "Canada",
+ "flag": "🇨🇦",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-CA",
+ "_note": "캐나다 영어(/ca/). 만드는 스크립트: data/_make_ca.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "date_fmt": "{mon} {d}",
+ "months": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "save",
+  "estate",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "For information only — not medical advice. Please talk to your family doctor, nurse practitioner, midwife or pharmacist, or call your provincial health line (811 in most provinces).",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "money",
+  "car",
+  "biz"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or financial advice. Rules and rates change, so check Canada.ca, the CRA or your provincial government, or talk to an accountant or a licensed financial advisor.",
+ "rules": [
+  [
+   "/ca/salary/",
+   "gw"
+  ],
+  [
+   "/ca/hourly/",
+   "gw"
+  ],
+  [
+   "/ca/ontario-severance-pay/",
+   "gw"
+  ],
+  [
+   "/ca/sales-tax/",
+   "tax"
+  ],
+  [
+   "/ca/ei/",
+   "benefits"
+  ],
+  [
+   "/ca/canada-child-benefit/",
+   "benefits"
+  ],
+  [
+   "/ca/benefits/",
+   "benefits"
+  ],
+  [
+   "/ca/cpp-oas/",
+   "save"
+  ],
+  [
+   "/ca/rrsp-tax-refund/",
+   "save"
+  ],
+  [
+   "/ca/tfsa/",
+   "save"
+  ],
+  [
+   "/ca/mortgage/",
+   "estate"
+  ],
+  [
+   "/ca/land-transfer-tax/",
+   "estate"
+  ],
+  [
+   "/ca/cra-mileage-rate/",
+   "car"
+  ],
+  [
+   "/ca/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/ca/salary/",
+  "/ca/hourly/",
+  "/ca/mortgage/",
+  "/ca/ei/ei-on-"
+ ],
+ "overrides": {
+  "/ca/ontario-take-home-pay-calculator.html": "gw",
+  "/ca/salary-after-tax-calculator.html": "gw",
+  "/ca/hourly-to-salary-calculator.html": "gw",
+  "/ca/overtime-pay-calculator.html": "gw",
+  "/ca/vacation-pay-calculator.html": "gw",
+  "/ca/ontario-severance-pay-calculator.html": "gw",
+  "/ca/cpp-ei-contribution-calculator.html": "gw",
+  "/ca/2027-tax-brackets.html": "tax",
+  "/ca/marginal-tax-rate-calculator.html": "tax",
+  "/ca/tax-refund-calculator.html": "tax",
+  "/ca/capital-gains-tax-calculator.html": "tax",
+  "/ca/dividend-tax-calculator.html": "tax",
+  "/ca/donation-tax-credit-calculator.html": "tax",
+  "/ca/medical-expense-tax-credit-calculator.html": "tax",
+  "/ca/child-care-expense-deduction-calculator.html": "tax",
+  "/ca/home-accessibility-tax-credit-calculator.html": "tax",
+  "/ca/multigenerational-home-renovation-tax-credit-calculator.html": "tax",
+  "/ca/sales-tax-calculator.html": "tax",
+  "/ca/self-employed-tax-calculator.html": "tax",
+  "/ca/canada-child-benefit-calculator.html": "benefits",
+  "/ca/canada-groceries-essentials-benefit-calculator.html": "benefits",
+  "/ca/rrsp-tax-refund-calculator.html": "save",
+  "/ca/rrsp-vs-tfsa-calculator.html": "save",
+  "/ca/tfsa-contribution-room-calculator.html": "save",
+  "/ca/fhsa-calculator.html": "save",
+  "/ca/resp-calculator.html": "save",
+  "/ca/gic-calculator.html": "save",
+  "/ca/savings-goal-calculator.html": "save",
+  "/ca/emergency-fund-calculator.html": "save",
+  "/ca/net-worth-calculator.html": "save",
+  "/ca/retirement-savings-calculator.html": "save",
+  "/ca/rrif-minimum-withdrawal-calculator.html": "save",
+  "/ca/cpp-oas-calculator.html": "save",
+  "/ca/oas-clawback-calculator.html": "save",
+  "/ca/mortgage-calculator.html": "estate",
+  "/ca/mortgage-affordability-calculator.html": "estate",
+  "/ca/cmhc-insurance-calculator.html": "estate",
+  "/ca/land-transfer-tax-calculator.html": "estate",
+  "/ca/bc-property-transfer-tax-calculator.html": "estate",
+  "/ca/home-buyers-plan-calculator.html": "estate",
+  "/ca/rent-vs-buy-calculator.html": "estate",
+  "/ca/compound-interest-calculator.html": "stock",
+  "/ca/debt-payoff-calculator.html": "money",
+  "/ca/50-30-20-budget-calculator.html": "money",
+  "/ca/inflation-calculator.html": "money",
+  "/ca/car-loan-calculator.html": "car",
+  "/ca/cra-mileage-rate-calculator.html": "car",
+  "/ca/luxury-tax-calculator.html": "car",
+  "/ca/bc-mountain-pass-trip-cameras.html": "car",
+  "/ca/currency-converter.html": "tools",
+  "/ca/public-holidays-2027.html": "tools",
+  "/ca/electricity-cost-calculator.html": "tools",
+  "/ca/aurora-forecast.html": "tools",
+  "/ca/earthquake-map.html": "tools",
+  "/ca/alberta-diploma-exam-calculator.html": "exam",
+  "/ca/ontario-top-6-average-calculator.html": "exam",
+  "/ca/omsas-gpa-calculator.html": "exam",
+  "/ca/r-score-calculator.html": "exam",
+  "/ca/benefits/": "benefits",
+  "/ca/salary/": "gw",
+  "/ca/hourly/": "gw",
+  "/ca/mortgage/": "estate",
+  "/ca/ei/": "benefits"
+ },
+ "exclude": [],
+ "src_sub": {
+  "/ca/canada-child-benefit/ccb-income-cutoff.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/canada-child-benefit/ccb-one-child-under-6-on-60000.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/canada-child-benefit/ccb-shared-custody.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/canada-child-benefit/ccb-two-children-on-100000.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ],
+   [
+    "Here is the exact maths.",
+    "Here is the exact math."
+   ]
+  ],
+  "/ca/land-transfer-tax/first-time-buyer-land-transfer-tax-refund.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/land-transfer-tax/land-transfer-tax-on-600000-ontario.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/land-transfer-tax/land-transfer-tax-on-800000-toronto.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/land-transfer-tax/toronto-luxury-land-transfer-tax-2026.html": [
+   [
+    "Step-by-step maths",
+    "Step-by-step math"
+   ]
+  ],
+  "/ca/mortgage/how-canadian-mortgage-payments-are-calculated.html": [
+   [
+    "GUIDE · THE MATHS",
+    "GUIDE · THE MATH"
+   ]
+  ]
+ },
+ "label_names": {
+  "/ca/ontario-take-home-pay-calculator.html": "Ontario take-home pay 2026",
+  "/ca/salary-after-tax-calculator.html": "Salary after tax by province",
+  "/ca/hourly-to-salary-calculator.html": "Hourly to salary after tax",
+  "/ca/overtime-pay-calculator.html": "Overtime pay by province",
+  "/ca/vacation-pay-calculator.html": "Vacation pay: what am I owed?",
+  "/ca/ontario-severance-pay-calculator.html": "Ontario severance & termination pay",
+  "/ca/cpp-ei-contribution-calculator.html": "CPP & EI deductions",
+  "/ca/2027-tax-brackets.html": "2027 federal tax brackets",
+  "/ca/marginal-tax-rate-calculator.html": "Marginal tax rate by province",
+  "/ca/tax-refund-calculator.html": "Tax refund or balance owing?",
+  "/ca/capital-gains-tax-calculator.html": "Capital gains tax",
+  "/ca/dividend-tax-calculator.html": "Dividend tax (eligible vs non-eligible)",
+  "/ca/donation-tax-credit-calculator.html": "Donation tax credit",
+  "/ca/medical-expense-tax-credit-calculator.html": "Medical expense tax credit",
+  "/ca/child-care-expense-deduction-calculator.html": "Child care expense deduction",
+  "/ca/home-accessibility-tax-credit-calculator.html": "Home Accessibility Tax Credit (HATC)",
+  "/ca/multigenerational-home-renovation-tax-credit-calculator.html": "Multigenerational home renovation credit",
+  "/ca/sales-tax-calculator.html": "GST/HST: add or remove",
+  "/ca/self-employed-tax-calculator.html": "Self-employed tax & CPP",
+  "/ca/canada-child-benefit-calculator.html": "Canada Child Benefit (CCB)",
+  "/ca/canada-groceries-essentials-benefit-calculator.html": "Groceries and Essentials Benefit",
+  "/ca/rrsp-tax-refund-calculator.html": "RRSP tax refund",
+  "/ca/rrsp-vs-tfsa-calculator.html": "RRSP or TFSA?",
+  "/ca/tfsa-contribution-room-calculator.html": "TFSA contribution room",
+  "/ca/fhsa-calculator.html": "FHSA refund & growth",
+  "/ca/resp-calculator.html": "RESP & CESG grant",
+  "/ca/gic-calculator.html": "GIC interest",
+  "/ca/savings-goal-calculator.html": "Savings goal",
+  "/ca/emergency-fund-calculator.html": "Emergency fund",
+  "/ca/net-worth-calculator.html": "Net worth by age",
+  "/ca/retirement-savings-calculator.html": "Retirement savings",
+  "/ca/rrif-minimum-withdrawal-calculator.html": "RRIF minimum withdrawal",
+  "/ca/cpp-oas-calculator.html": "CPP & OAS at 60, 65 or 70",
+  "/ca/oas-clawback-calculator.html": "OAS clawback",
+  "/ca/mortgage-calculator.html": "Mortgage payment",
+  "/ca/mortgage-affordability-calculator.html": "How much mortgage can I get?",
+  "/ca/cmhc-insurance-calculator.html": "CMHC insurance premium",
+  "/ca/land-transfer-tax-calculator.html": "Ontario land transfer tax",
+  "/ca/bc-property-transfer-tax-calculator.html": "B.C. property transfer tax",
+  "/ca/home-buyers-plan-calculator.html": "Home Buyers’ Plan (HBP)",
+  "/ca/rent-vs-buy-calculator.html": "Rent or buy?",
+  "/ca/compound-interest-calculator.html": "Compound interest",
+  "/ca/debt-payoff-calculator.html": "Credit card payoff",
+  "/ca/50-30-20-budget-calculator.html": "50/30/20 budget",
+  "/ca/inflation-calculator.html": "Inflation",
+  "/ca/car-loan-calculator.html": "Car loan payment with tax",
+  "/ca/cra-mileage-rate-calculator.html": "CRA mileage rate (per km)",
+  "/ca/luxury-tax-calculator.html": "Luxury tax on cars",
+  "/ca/bc-mountain-pass-trip-cameras.html": "B.C. mountain passes & highway cameras",
+  "/ca/currency-converter.html": "Canadian dollar exchange rates",
+  "/ca/public-holidays-2027.html": "Stat holidays 2027",
+  "/ca/electricity-cost-calculator.html": "Electricity cost",
+  "/ca/aurora-forecast.html": "Northern Lights tonight",
+  "/ca/earthquake-map.html": "Earthquakes near me",
+  "/ca/alberta-diploma-exam-calculator.html": "Alberta diploma exam: final mark",
+  "/ca/ontario-top-6-average-calculator.html": "Ontario top 6 average",
+  "/ca/omsas-gpa-calculator.html": "OMSAS GPA",
+  "/ca/r-score-calculator.html": "R score (cote R)",
+  "/ca/benefits/": "Government benefits: what can I get?",
+  "/ca/salary/": "Salary after tax by amount",
+  "/ca/hourly/": "Hourly pay after tax",
+  "/ca/mortgage/": "Mortgage payments by amount",
+  "/ca/ei/": "EI: how much will I get?"
+ },
+ "folds_default": [
+  [
+   "Taxes",
+   [
+    [
+     "Canada Revenue Agency (CRA)",
+     "https://www.canada.ca/en/revenue-agency.html"
+    ]
+   ]
+  ],
+  [
+   "Government services",
+   [
+    [
+     "Canada.ca",
+     "https://www.canada.ca/en.html"
+    ]
+   ]
+  ],
+  [
+   "Statistics",
+   [
+    [
+     "Statistics Canada",
+     "https://www.statcan.gc.ca/en/start"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "pay-and-work",
+   "name": "Pay & work",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Take-home pay after tax, CPP and EI, hourly to salary, overtime, vacation pay and Ontario severance — 2026 rules.",
+   "about": "Pay calculators for Canada: work out your take-home pay after federal and provincial income tax, CPP and EI for 2026, turn an hourly wage into a yearly salary, and check overtime and vacation pay under your province’s employment standards, plus termination and severance pay in Ontario.",
+   "ex": "take-home pay, overtime",
+   "subcats": [
+    [
+     "Take-home pay",
+     "take-home|salary-after|salary/|hourly"
+    ],
+    [
+     "CPP & EI deductions",
+     "cpp-ei"
+    ],
+    [
+     "Overtime & vacation pay",
+     "overtime|vacation"
+    ],
+    [
+     "Severance & termination",
+     "severance|termination"
+    ]
+   ],
+   "examples": [
+    [
+     "By salary",
+     "/salary/\\d"
+    ],
+    [
+     "By province",
+     "/salary/province/"
+    ],
+    [
+     "By hourly wage",
+     "/hourly/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Taxes on your pay",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Employment standards",
+     [
+      [
+       "Ontario",
+       "https://www.ontario.ca/"
+      ],
+      [
+       "Alberta",
+       "https://www.alberta.ca/"
+      ],
+      [
+       "British Columbia",
+       "https://www2.gov.bc.ca/"
+      ]
+     ]
+    ],
+    [
+     "Wages data",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "tax-and-cra",
+   "name": "Tax & CRA",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Tax brackets, marginal tax rate, tax refund, capital gains, dividends, credits and GST/HST by province.",
+   "about": "Tax calculators built on CRA rules for the 2026 tax year: the federal and provincial brackets (and the 2027 federal brackets), your combined marginal rate, whether you can expect a refund or a balance owing, tax on capital gains and on eligible and non-eligible dividends, the donation, medical expense, home accessibility and multigenerational renovation credits, the child care expense deduction, self-employed tax and CPP, and GST, HST and PST by province.",
+   "ex": "tax refund, GST/HST",
+   "subcats": [
+    [
+     "Income tax",
+     "tax-brackets|marginal|tax-refund"
+    ],
+    [
+     "Investments",
+     "capital-gains|dividend"
+    ],
+    [
+     "Credits & deductions",
+     "donation|medical|child-care|accessibility|multigenerational"
+    ],
+    [
+     "GST/HST",
+     "sales-tax"
+    ],
+    [
+     "Self-employed",
+     "self-employed"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Income tax",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "GST/HST",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "benefits-and-ei",
+   "name": "Benefits & EI",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Employment Insurance (EI), the Canada Child Benefit, the Groceries and Essentials Benefit and other government benefits.",
+   "about": "Benefit calculators and guides for Canada: how much Employment Insurance you could get each week and for how many weeks, maternity, parental and sickness benefits, the Canada Child Benefit for your family, the Groceries and Essentials Benefit, and a guide to the main federal benefits with links to Canada.ca. Service Canada and the CRA decide what you actually get.",
+   "ex": "EI, CCB",
+   "subcats": [
+    [
+     "Employment Insurance",
+     "ca/ei/"
+    ],
+    [
+     "Families",
+     "child-benefit"
+    ],
+    [
+     "Other benefits",
+     "groceries|benefits/"
+    ]
+   ],
+   "examples": [
+    [
+     "EI by salary",
+     "ei-on-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "EI & benefits",
+     [
+      [
+       "Employment and Social Development Canada",
+       "https://www.canada.ca/en/employment-social-development.html"
+      ]
+     ]
+    ],
+    [
+     "Child benefits",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "Canada.ca",
+       "https://www.canada.ca/en.html"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "rrsp-tfsa-and-retirement",
+   "name": "RRSP, TFSA & retirement",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "RRSP refund, TFSA room, FHSA, RESP grants, GICs, CPP and OAS, RRIF withdrawals and savings goals.",
+   "about": "Savings and retirement calculators for Canada: the tax refund from an RRSP contribution, your TFSA contribution room, whether an RRSP or a TFSA leaves you more, the FHSA for your first home, RESP growth with the Canada Education Savings Grant, GIC interest, CPP and OAS at 60, 65 or 70 and the OAS clawback, RRIF minimum withdrawals, a savings goal, an emergency fund and your net worth by age.",
+   "ex": "RRSP, TFSA",
+   "subcats": [
+    [
+     "RRSP",
+     "rrsp"
+    ],
+    [
+     "TFSA",
+     "tfsa"
+    ],
+    [
+     "FHSA & RESP",
+     "fhsa|resp"
+    ],
+    [
+     "CPP & OAS",
+     "cpp|oas"
+    ],
+    [
+     "RRIF & retirement",
+     "rrif|retire"
+    ],
+    [
+     "Goals & net worth",
+     "goal|emergency|net-worth|gic"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "RRSP, TFSA & FHSA",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "CPP & OAS",
+     [
+      [
+       "Employment and Social Development Canada",
+       "https://www.canada.ca/en/employment-social-development.html"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of Canada",
+       "https://www.bankofcanada.ca/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "home-and-mortgage",
+   "name": "Home & mortgage",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Mortgage payments, how much you can borrow, CMHC insurance, land transfer tax, the Home Buyers’ Plan and rent vs buy.",
+   "about": "Home-buying calculators for Canada: your mortgage payment with semi-annual compounding, how much mortgage you can get under the stress test, the CMHC insurance premium on a small down payment, Ontario and Toronto land transfer tax, B.C. property transfer tax, first-time buyer rebates, the RRSP Home Buyers’ Plan, and whether renting or buying works out better.",
+   "ex": "mortgage, land transfer tax",
+   "subcats": [
+    [
+     "Mortgages",
+     "mortgage|cmhc"
+    ],
+    [
+     "Land transfer tax",
+     "transfer-tax"
+    ],
+    [
+     "First-time buyers",
+     "home-buyers|first-time"
+    ],
+    [
+     "Renting",
+     "rent"
+    ]
+   ],
+   "examples": [
+    [
+     "By home price",
+     "/mortgage/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Buying a home",
+     [
+      [
+       "Financial Consumer Agency of Canada",
+       "https://www.canada.ca/en/financial-consumer-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of Canada",
+       "https://www.bankofcanada.ca/"
+      ]
+     ]
+    ],
+    [
+     "Land transfer tax",
+     [
+      [
+       "Ontario",
+       "https://www.ontario.ca/"
+      ],
+      [
+       "British Columbia",
+       "https://www2.gov.bc.ca/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "debt-and-budget",
+   "name": "Debt & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Paying off a credit card, a 50/30/20 budget and what inflation does to prices.",
+   "about": "Budget and debt calculators: how long a credit card or a loan takes to pay off and how much interest you pay, a simple 50/30/20 split of your take-home pay, and what inflation does to prices and savings over time.",
+   "ex": "credit card, budget",
+   "subcats": [
+    [
+     "Debt",
+     "debt"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Money & debt",
+     [
+      [
+       "Financial Consumer Agency of Canada",
+       "https://www.canada.ca/en/financial-consumer-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Inflation",
+     [
+      [
+       "Bank of Canada",
+       "https://www.bankofcanada.ca/"
+      ]
+     ]
+    ],
+    [
+     "Consumer prices",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-driving",
+   "name": "Cars & driving",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Car loan payments with GST/HST, the CRA mileage rate, the luxury tax on cars and B.C. mountain pass conditions.",
+   "about": "Car calculators for Canada: the monthly payment on a car loan with the sales tax of your province, the CRA per-kilometre allowance and the taxable benefit of a company car, the federal luxury tax on cars over $100,000, and highway cameras and conditions for B.C. mountain passes.",
+   "ex": "car loan, mileage",
+   "subcats": [
+    [
+     "Car loans",
+     "car-loan"
+    ],
+    [
+     "Mileage & company cars",
+     "mileage"
+    ],
+    [
+     "Luxury tax",
+     "luxury"
+    ],
+    [
+     "Driving conditions",
+     "mountain-pass"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Mileage & car benefits",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Vehicles & roads",
+     [
+      [
+       "Transport Canada",
+       "https://tc.canada.ca/en"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "self-employed-and-business",
+   "name": "Self-employed & business",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Business math in our full library. Self-employed tax and CPP is under Tax & CRA.",
+   "about": "Calculators for small businesses are in our full library. For income tax and both halves of CPP on self-employed income, see Tax & CRA.",
+   "ex": "business",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Business taxes",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "Canada.ca",
+       "https://www.canada.ca/en.html"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Canadian dollar exchange rates, stat holidays 2027, electricity costs, the Northern Lights and earthquakes near you.",
+   "about": "Handy tools for everyday life in Canada: convert Canadian dollars to US dollars, euros and more, plan your long weekends with the 2027 statutory holidays, see what an appliance costs to run, check the chance of seeing the Northern Lights tonight and see recent earthquakes on a live map.",
+   "ex": "exchange rate, holidays",
+   "subcats": [
+    [
+     "Currency",
+     "currency"
+    ],
+    [
+     "Dates & holidays",
+     "holiday"
+    ],
+    [
+     "Energy",
+     "electricity"
+    ],
+    [
+     "Sky & earth",
+     "aurora|earthquake"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Government services",
+     [
+      [
+       "Canada.ca",
+       "https://www.canada.ca/en.html"
+      ]
+     ]
+    ],
+    [
+     "Exchange rates",
+     [
+      [
+       "Bank of Canada",
+       "https://www.bankofcanada.ca/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "diploma-exams-and-admissions",
+   "name": "Diploma exams & admissions",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Alberta diploma exam released items with the official answer keys, and admission averages: Ontario top 6, OMSAS GPA and the Quebec R score.",
+   "about": "Alberta diploma exam (Math 30-1, Math 30-2) released items with the official answer keys from Alberta Education, plus admission tools: your final mark with the diploma exam, the Ontario top 6 average, the OMSAS GPA for Ontario medical schools and the Quebec CEGEP R score (cote R). Each set of items is checked against the official key before it opens here, and only questions with one exact answer are marked automatically.",
+   "ex": "Math 30-1, OSSLT, top 6",
+   "subcats": [],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Diploma exams",
+     [
+      [
+       "Alberta",
+       "https://www.alberta.ca/"
+      ]
+     ]
+    ],
+    [
+     "Ontario schools",
+     [
+      [
+       "Ontario",
+       "https://www.ontario.ca/"
+      ]
+     ]
+    ],
+    [
+     "Education statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "investing",
+   "name": "Investing",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Compound interest on a lump sum with monthly contributions.",
+   "about": "Investing calculators: see how a starting amount and regular contributions grow with compound interest. Past returns don’t guarantee future returns, and investments can go down as well as up.",
+   "ex": "compound interest",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Interest rates",
+     [
+      [
+       "Bank of Canada",
+       "https://www.bankofcanada.ca/"
+      ]
+     ]
+    ],
+    [
+     "Tax on investments",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Investing basics",
+     [
+      [
+       "Financial Consumer Agency of Canada",
+       "https://www.canada.ca/en/financial-consumer-agency.html"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, calories, fitness and medicine dose guides.",
+   "about": "Health, fitness and wellness calculators. Results are for information only and don’t replace advice from your family doctor or pharmacist.",
+   "ex": "BMI, calories",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Health",
+     [
+      [
+       "Health Canada",
+       "https://www.canada.ca/en/health-canada.html"
+      ]
+     ]
+    ],
+    [
+     "Government",
+     [
+      [
+       "Canada.ca",
+       "https://www.canada.ca/en.html"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-kids",
+   "name": "Pregnancy & kids",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Due dates, ovulation and growing up.",
+   "about": "Calculators for pregnancy and raising children. For family benefits such as the Canada Child Benefit, see Benefits & EI.",
+   "ex": "due date, ovulation",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Pregnancy & children",
+     [
+      [
+       "Health Canada",
+       "https://www.canada.ca/en/health-canada.html"
+      ]
+     ]
+    ],
+    [
+     "Family benefits",
+     [
+      [
+       "Canada Revenue Agency (CRA)",
+       "https://www.canada.ca/en/revenue-agency.html"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "Statistics Canada",
+       "https://www.statcan.gc.ca/en/start"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "math-and-statistics",
+   "name": "Math & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentages, fractions, geometry, statistics and more.",
+   "about": "Math and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulas.",
+   "about": "Physics and chemistry calculators with the formulas shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Data sizes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature and more.",
+   "about": "Everyday unit converters for metric and imperial measures — kilometres and miles, kilograms and pounds, Celsius and Fahrenheit.",
+   "ex": "km to miles, lb to kg",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Sports stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "odds, scores",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI tool costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business math.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "RRSP season & new tax year",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ca/rrsp-tax-refund-calculator.html",
+    "/ca/tfsa-contribution-room-calculator.html",
+    "/ca/ontario-take-home-pay-calculator.html",
+    "/ca/2027-tax-brackets.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Tax filing season",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ca/tax-refund-calculator.html",
+    "/ca/marginal-tax-rate-calculator.html",
+    "/ca/medical-expense-tax-credit-calculator.html",
+    "/ca/canada-child-benefit-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Summer: vacations & road trips",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ca/vacation-pay-calculator.html",
+    "/ca/currency-converter.html",
+    "/ca/public-holidays-2027.html",
+    "/ca/car-loan-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Fall money check",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ca/mortgage-calculator.html",
+    "/ca/fhsa-calculator.html",
+    "/ca/debt-payoff-calculator.html",
+    "/ca/savings-goal-calculator.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Pay & tax",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/ca/ontario-take-home-pay-calculator.html",
+    "/ca/salary-after-tax-calculator.html",
+    "/ca/marginal-tax-rate-calculator.html",
+    "/ca/hourly-to-salary-calculator.html"
+   ]
+  },
+  {
+   "name": "Buying a home",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/ca/mortgage-affordability-calculator.html",
+    "/ca/mortgage-calculator.html",
+    "/ca/land-transfer-tax-calculator.html",
+    "/ca/fhsa-calculator.html"
+   ]
+  },
+  {
+   "name": "RRSP & TFSA",
+   "icon": "ic-save.svg",
+   "items": [
+    "/ca/rrsp-tax-refund-calculator.html",
+    "/ca/tfsa-contribution-room-calculator.html",
+    "/ca/rrsp-vs-tfsa-calculator.html",
+    "/ca/gic-calculator.html"
+   ]
+  },
+  {
+   "name": "Family",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/ca/canada-child-benefit-calculator.html",
+    "/ca/resp-calculator.html",
+    "/ca/child-care-expense-deduction-calculator.html",
+    "/ca/canada-groceries-essentials-benefit-calculator.html"
+   ]
+  },
+  {
+   "name": "Retirement",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/ca/cpp-oas-calculator.html",
+    "/ca/oas-clawback-calculator.html",
+    "/ca/rrif-minimum-withdrawal-calculator.html",
+    "/ca/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "name": "Everyday",
+   "icon": "ic-tools.svg",
+   "items": [
+    "/ca/currency-converter.html",
+    "/ca/public-holidays-2027.html",
+    "/ca/aurora-forecast.html",
+    "/ca/electricity-cost-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your pay",
+   "items": [
+    "/ca/ontario-take-home-pay-calculator.html",
+    "/ca/cpp-ei-contribution-calculator.html",
+    "/ca/hourly-to-salary-calculator.html",
+    "/ca/50-30-20-budget-calculator.html"
+   ]
+  },
+  {
+   "title": "Tax on your income",
+   "items": [
+    "/ca/marginal-tax-rate-calculator.html",
+    "/ca/rrsp-tax-refund-calculator.html",
+    "/ca/tax-refund-calculator.html",
+    "/ca/2027-tax-brackets.html"
+   ]
+  },
+  {
+   "title": "Leaving or losing a job",
+   "items": [
+    "/ca/ontario-severance-pay-calculator.html",
+    "/ca/vacation-pay-calculator.html",
+    "/ca/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying your first home",
+   "items": [
+    "/ca/fhsa-calculator.html",
+    "/ca/home-buyers-plan-calculator.html",
+    "/ca/mortgage-affordability-calculator.html",
+    "/ca/cmhc-insurance-calculator.html",
+    "/ca/land-transfer-tax-calculator.html",
+    "/ca/mortgage-calculator.html"
+   ]
+  },
+  {
+   "title": "Saving & investing",
+   "items": [
+    "/ca/tfsa-contribution-room-calculator.html",
+    "/ca/rrsp-vs-tfsa-calculator.html",
+    "/ca/gic-calculator.html",
+    "/ca/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "title": "Investment income",
+   "items": [
+    "/ca/capital-gains-tax-calculator.html",
+    "/ca/dividend-tax-calculator.html",
+    "/ca/marginal-tax-rate-calculator.html"
+   ]
+  },
+  {
+   "title": "Family",
+   "items": [
+    "/ca/canada-child-benefit-calculator.html",
+    "/ca/child-care-expense-deduction-calculator.html",
+    "/ca/resp-calculator.html"
+   ]
+  },
+  {
+   "title": "Retirement",
+   "items": [
+    "/ca/cpp-oas-calculator.html",
+    "/ca/oas-clawback-calculator.html",
+    "/ca/rrif-minimum-withdrawal-calculator.html",
+    "/ca/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "title": "Tax credits",
+   "items": [
+    "/ca/medical-expense-tax-credit-calculator.html",
+    "/ca/donation-tax-credit-calculator.html",
+    "/ca/home-accessibility-tax-credit-calculator.html",
+    "/ca/multigenerational-home-renovation-tax-credit-calculator.html"
+   ]
+  },
+  {
+   "title": "Running a car",
+   "items": [
+    "/ca/car-loan-calculator.html",
+    "/ca/cra-mileage-rate-calculator.html",
+    "/ca/luxury-tax-calculator.html"
+   ]
+  },
+  {
+   "title": "University admission",
+   "items": [
+    "/ca/ontario-top-6-average-calculator.html",
+    "/ca/alberta-diploma-exam-calculator.html",
+    "/ca/omsas-gpa-calculator.html",
+    "/ca/r-score-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: RRSP, TFSA, EI",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "<em>Calculators</em> for Canada 2026",
+  "main_lead": "Take-home pay by province, RRSP and TFSA, EI, the CCB, mortgages and land transfer tax — free, no sign-up, works on your phone.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "released exams",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Annual salary ($)",
+  "mo_f1a_v": 60000,
+  "mo_f1b": "Province: Ontario",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the math shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for Canada",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official Canadian rules and rates — CRA tax brackets and credits, CPP and EI contribution rates, Service Canada benefit amounts and provincial rules, with the source named on each page. The math runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "copy": "Copy link",
+   "fav": "☆ Save",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "sms": "Text",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick math on your phone",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Exam dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The math runs in your own browser."
+   ],
+   [
+    "Where do the rules and rates come from?",
+    "From the official sources listed on each page — for example the CRA for income tax brackets, credits, RRSP and TFSA limits and GST/HST, Service Canada for EI and CPP/OAS, provincial governments for employment standards and land transfer tax, and the Bank of Canada and Statistics Canada for interest rates and inflation."
+   ],
+   [
+    "Do the calculators cover every province and territory?",
+    "Where the rules differ, yes — income tax, sales tax, overtime and vacation pay depend on your province or territory, and each page says which ones it covers. Some tools, like land transfer tax or severance pay, are for one province."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or financial advice. Always check with the CRA, Service Canada, your employer or a licensed advisor."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Take a look at this calculator:",
+  "cat_n_forms": [
+   "calculator",
+   "calculators"
+  ],
+  "cnt_calcs_forms": [
+   "calculator",
+   "calculators"
+  ]
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "Alberta diploma exams: <b>Math 30-1 & Math 30-2 answer keys</b>",
+  "home_lead": "Alberta diploma exam (Alberta Education Diploma Examinations) released items for Math 30-1 and Math 30-2 with the official answer keys — fill in the multiple-choice and numerical-response answers and get them marked instantly — plus admission tools: your final mark with the diploma exam, the Ontario top 6 average, the OMSAS GPA and the Quebec R score. The OSSLT (EQAO literacy test), ELA 30-2 and MCCQE1 (MCCQE Part I) are in preparation and open here once they’ve been checked against the official source.",
+  "search_ph": "Search: Math 30-1, OSSLT, MCCQE1…",
+  "rows": [
+   [
+    "By year",
+    "years"
+   ],
+   [
+    "Diploma exams & OSSLT",
+    "group:vestibular,outro"
+   ],
+   [
+    "Medical licensing",
+    "group:licenca"
+   ],
+   [
+    "Admission tools",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Alberta diploma exam: final mark",
+    "/ca/alberta-diploma-exam-calculator.html"
+   ],
+   [
+    "Ontario top 6 average",
+    "/ca/ontario-top-6-average-calculator.html"
+   ],
+   [
+    "OMSAS GPA",
+    "/ca/omsas-gpa-calculator.html"
+   ],
+   [
+    "R score (cote R)",
+    "/ca/r-score-calculator.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "Diploma exams & OSSLT",
+   "outro": "Diploma exams & OSSLT",
+   "licenca": "Medical licensing",
+   "servidor": "Other exams",
+   "policia": "Other exams",
+   "militar": "Other exams",
+   "professor": "Other exams"
+  },
+  "tabs": [
+   "Diploma exams & OSSLT",
+   "Medical licensing",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} answer key",
+  "ban_sub": "Released sets: {n} · official answer key · instant marking",
+  "solve_h": "Exams on this site",
+  "solve_sd": "Pick by type or search by name",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We link to the diploma exam items released by Alberta Education, with their official answer keys, and check every answer against the official key before a set opens here. Multiple-choice and numerical-response questions with one exact answer are marked automatically; written-response questions and numerical responses with more than one correct answer are not marked. No sign-up.",
+  "prep": "in preparation",
+  "resolve": "Check answers",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Released items & answer keys",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>released items & answer keys</b> {y0}–{y1}",
+  "list_title": "{exam} released items & answer keys {y0}–{y1}",
+  "list_desc": "Official {exam} released items with the {org} answer key. Fill in your answers on an online answer sheet and see what you got right instantly.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "January–August",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: answer key and released items",
+  "round_desc": "Official {exam} {year} released items with the {org} answer key.",
+  "round_h1": "{exam} {year} <b>answer key & practice</b>",
+  "round_lead": "{exam} {year}: official released items and answer key ({org}). ▶ opens an answer sheet next to the official booklet and marks it the moment you finish.",
+  "applied": "written {d}",
+  "pick_part": "Find your exam below. ▶ opens the answer sheet; once you’ve filled it in, it’s marked right away.",
+  "file_prova": "Released items & key",
+  "file_gab": "Answer key",
+  "file_essay": "Written response — see the booklet",
+  "official": "official file",
+  "whole": "▶ All released items · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "withdrawn",
+  "open_item": "not marked",
+  "gab": "answer",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Check answers” works",
+  "how_resolver": "Tap ▶ next to a set of items. A new window opens with the official booklet and the answer sheet. Fill in your answers; when you finish, they’re checked against the official answer key.",
+  "tri_h": "Why your score isn't just the number right",
+  "tri": "When an exam uses scaled scores, each question's difficulty counts. That's why we show the number right by category.",
+  "faq": [
+   [
+    "Where do the answers come from?",
+    "From the official answer keys published by {org} with the released items. Only questions with one exact answer are marked automatically."
+   ],
+   [
+    "Is this the whole exam?",
+    "No. Released items are the part of a real diploma exam that {org} makes public, so your result covers those questions only — it isn’t a diploma exam mark."
+   ],
+   [
+    "Is the booklet on this site?",
+    "No. The booklet is copyright, so we link to the official file. Keep it open next to you and fill in your answers on the answer sheet."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official released diploma exam items and answer keys. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "Answer sheet",
+  "r_card_hint": "Fill in the answers you chose. For numerical response, type the number. Tap again to clear.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Mark it now or go back and check.",
+  "r_done_go": "Mark it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The exam opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your result",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By question",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} explained",
+  "r_sisu": "More tools",
+  "r_whole": "Whole exam",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your marked attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers and the time left are saved — come back and you’ll see Resume.",
+   "Pen marks and highlights are kept for each exam.",
+   "Every marked attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have a exam in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other years",
+  "r_timeup": "Time’s up. Your exam has been marked.",
+  "r_annulled_note": "Questions shown as “not marked” don’t count toward your result.",
+  "e_title": "{exam} {year} · Written answers",
+  "e_start": "Start",
+  "e_theme": "Question",
+  "e_theme_note": "The question and any resource material are in the official exam exam. Open the exam to read them.",
+  "e_open_pdf": "Open the official exam",
+  "e_open_rubric": "Official scoring guide",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Hand it in and mark it",
+  "e_self_h": "Mark it yourself with the official scoring guide",
+  "e_self_note": "Give yourself marks for each part by comparing your answer with the official scoring guide.",
+  "e_total": "Estimated marks",
+  "e_tips_h": "Before you hand it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} answers explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Try one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} answer key & practice{secs}",
+  "t_title_1": "{ex} {y} answer key & practice ({a})",
+  "t_title_n": "{ex} {y} answer keys & practice ({a}, {b})",
+  "t_desc": "{ex} {y} — {what}. Official released items and answer key ({org}): fill in your answers on an online answer sheet and see what you got right instantly.",
+  "t_desc_cads": "",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — answer key & answer sheet",
+  "t_file_label_only": true,
+  "t_card_only": "Answer sheet",
+  "t_card_only_note": "The booklet isn’t posted here — keep it open next to you and fill in your answers.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} marked?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Exams with released items and an answer key we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked them.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "Answer sheets: {n}",
+  "t_home_title": "Alberta diploma exam answer keys: Math 30-1, Math 30-2 | {site}",
+  "result_link": "/ca/alberta-diploma-exam-calculator.html",
+  "map_video_q": "{exam} {year} question {q} explained",
+  "r_score": "Marks",
+  "r_attempt_note": "Only the first {n} questions you answered are marked.",
+  "r_nopdf": "The booklet isn’t posted here. Keep it open next to you and fill in your answers on the answer sheet.",
+  "t_cad_faq_q": "How do I check my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶. The answer sheet is already loaded with the official answer key for {cad}{ann}.",
+  "t_cad_faq_ann": " — withdrawn questions ({q}) count as correct for everyone",
+  "tabs_all": "All exams",
+  "k_nof": "{n} of {o}",
+  "part_from_label": true,
+  "part_first": true,
+  "names": {
+   "alberta-diploma-math-30-1": "Math 30-1 Alberta diploma exam",
+   "alberta-diploma-math-30-2": "Math 30-2 Alberta diploma exam",
+   "alberta-diploma-english-30-2": "ELA 30-2 Alberta diploma exam",
+   "mccqe-part-1": "MCCQE1 (MCCQE Part I)",
+   "osslt": "OSSLT (EQAO literacy test)"
+  },
+  "orgs": {
+   "alberta-diploma-math-30-1": "Alberta Education",
+   "alberta-diploma-math-30-2": "Alberta Education",
+   "alberta-diploma-english-30-2": "Alberta Education",
+   "mccqe-part-1": "Medical Council of Canada (MCC)",
+   "osslt": "EQAO"
+  },
+  "full": {
+   "alberta-diploma-math-30-1": "Mathematics 30–1 Diploma Examination",
+   "alberta-diploma-math-30-2": "Mathematics 30–2 Diploma Examination",
+   "alberta-diploma-english-30-2": "English Language Arts 30–2 Diploma Examination",
+   "mccqe-part-1": "Medical Council of Canada Qualifying Examination Part I",
+   "osslt": "Ontario Secondary School Literacy Test"
+  },
+  "abbr_fmt": "{name}",
+  "t_title_s": [
+   "{ex} {y} answer key & practice",
+   "{ex} {y} answer key"
+  ]
+ },
+ "lang_fix": {
+  "/ca/ontario-top-6-average-calculator.html": "en-CA"
+ }
+}

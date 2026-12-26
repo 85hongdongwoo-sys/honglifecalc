@@ -1,0 +1,52 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "Civil Services (Preliminary) Examination",
+ "group": "servidor",
+ "group_local": "Civil Services",
+ "org": "Union Public Service Commission (UPSC)",
+ "official_url": "https://upsc.gov.in/examinations/answer-key/answer-key/archives",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "UPSC 공식 시험지·정답 — 재게시 조건 확인 못함",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "abcd",
+  "wrong_penalty": 0.3333,
+  "scoring": "penalty",
+  "notes_local": "General Studies Paper-I: 100 items, 2 hours, 200 marks, equal marks; one-third of the marks of a question deducted for each wrong answer; more than one answer = wrong; blank = no penalty (from GS Paper-I 2023 Series A booklet instructions)."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2023,
+   "label_local": "CS (P) 2023 · General Studies Paper-I · Series A",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 100
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-6-1.pdf",
+     "label_local": "GS Paper-I Series A"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "upsc.gov.in 페이지(정답 보관함·시험별 페이지·공고문)가 모두 WebFetch에서 'client_error'로 열리지 않음 → 공식 정답 못 읽어 key=null. uploads/ 경로 PDF만 열림(2023 GS-I A형 시험지). official_url은 검색 결과에 나온 정답 보관함 주소(열기 실패). CSAT(Paper II, 33% 자격) 및 2016-2026 회차·정답은 다음 작업에서 브라우저나 다른 경로로 확인 필요. 2026부터 UPSC가 예비정답을 시험 직후 공개한다는 페이지(…/Provisional Answer Key)도 검색엔 있으나 열기 실패.",
+ "slug": "upsc-cse-prelims",
+ "checked": "2026-12-23"
+}

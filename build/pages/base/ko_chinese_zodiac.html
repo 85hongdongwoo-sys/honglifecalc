@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2FHDE6TGQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N2FHDE6TGQ');</script>
+<!--hl:early--><script>!function(){if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("hl-embed");try{(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}catch(e){}}}()</script><!--/hl:early--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3029906673973335" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--hl:pre--><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><!--/hl:pre--><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="only light">
+<title>띠 계산기 — 출생연도로 보는 나의 띠·오행·간지·나이 | Hong Life</title>
+<meta name="description" content="태어난 해를 입력하면 12간지 띠, 오행(목화토금수), 60갑자 간지, 만 나이, 잘 맞는 띠·상극 띠를 바로 보여 주는 무료 띠 계산기. 1924년부터 연도별 띠 표도 함께 제공합니다.">
+<link rel="canonical" href="https://honglifecalc.com/ko/chinese-zodiac-calculator.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko"><meta property="og:title" content="띠 계산기 — 출생연도로 보는 나의 띠·오행·간지"><meta property="og:description" content="태어난 해만 넣으면 띠·오행·간지·나이·궁합을 바로 계산"><meta property="og:url" content="https://honglifecalc.com/ko/chinese-zodiac-calculator.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/g.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 띠는 어떻게 정하나요?","acceptedAnswer":{"@type":"Answer","text":"태어난 해를 12로 나눈 나머지로 띠가 정해집니다. 다만 띠는 양력 1월 1일이 아니라 음력설(입춘 전후)을 기준으로 바뀌므로, 1~2월 초에 태어났다면 전해의 띠일 수 있습니다."}},{"@type":"Question","name":"오행(목화토금수)은 무엇을 뜻하나요?","acceptedAnswer":{"@type":"Answer","text":"같은 띠라도 60갑자에 따라 오행이 달라집니다. 태어난 해의 천간으로 목·화·토·금·수가 정해지며, 같은 쥐띠라도 '갑자년 목쥐', '병자년 화쥐'처럼 구분됩니다."}},{"@type":"Question","name":"띠 궁합은 믿을 만한가요?","acceptedAnswer":{"@type":"Answer","text":"띠 궁합은 전통 민속에 기반한 재미 요소입니다. 삼합·육합으로 잘 맞는 띠, 충(沖)으로 상극인 띠를 보여 주지만, 실제 관계는 사람마다 다릅니다."}}]}</script>
+<style>
+.z-tool{background:var(--paper,#fff);border:1px solid var(--line,#E3E7EE);border-radius:16px;padding:20px;margin:0 0 18px}
+.z-row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.z-field{flex:1;min-width:160px}
+.z-field label{display:block;font-size:13px;font-weight:700;color:var(--muted,#5B6B82);margin:0 0 6px}
+.z-field input,.z-field select{width:100%;box-sizing:border-box;font:inherit;font-size:17px;font-weight:600;padding:12px 13px;border-radius:12px;border:1.5px solid var(--line,#E3E7EE);background:#fff;color:var(--ink,#12305C)}
+.z-field input:focus,.z-field select:focus{outline:3px solid #6D28D9;outline-offset:1px;border-color:#6D28D9}
+.z-btn{font:inherit;font-weight:800;font-size:16px;padding:13px 24px;border-radius:12px;border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,#1E3A8A,#4338CA 60%,#6D28D9);min-height:50px}
+.z-res{margin:16px 0 0;display:none}
+.z-res.on{display:block}
+.z-card{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:18px;border-radius:14px;background:linear-gradient(135deg,#EEF2FF,#F5F3FF);border:1px solid #E0E3F5}
+.z-emoji{font-size:54px;line-height:1;flex:none}
+.z-main b{display:block;font-size:24px;font-weight:800;color:#312E81;line-height:1.25}
+.z-main span{display:block;font-size:15px;color:#4C5680;margin-top:4px}
+.z-facts{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.z-facts li{background:var(--tint,#F7F8FB);border:1px solid var(--line,#E3E7EE);border-radius:10px;padding:10px 12px}
+.z-facts li em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--muted,#5B6B82)}
+.z-facts li b{display:block;font-size:17px;font-weight:800;color:var(--ink,#12305C);margin-top:2px}
+.z-match{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.z-match .mg,.z-match .mb{flex:1;min-width:150px;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600}
+.z-match .mg{background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46}
+.z-match .mb{background:#FEF2F2;border:1px solid #FECACA;color:#991B1B}
+.z-note{font-size:13px;color:var(--muted,#5B6B82);margin:10px 2px 0;line-height:1.55}
+.tw{overflow-x:auto;max-width:100%}
+table.ztbl{width:100%;border-collapse:collapse;font-size:14px}
+table.ztbl th,table.ztbl td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line,#E3E7EE);white-space:nowrap}
+table.ztbl th{color:var(--muted,#5B6B82);font-weight:700}
+@media(max-width:560px){.z-emoji{font-size:44px}.z-main b{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="in"><a class="logo" href="/ko/">Hong Life 계산기</a><nav class="langs"><a href="/ko/chinese-zodiac-calculator.html" hreflang="ko" aria-current="true">한국어</a><a href="/en/chinese-zodiac-calculator.html" hreflang="en">English</a></nav></div></div>
+<div class="wrap">
+<header class="top"><h1>띠 <b>계산기</b></h1><p class="sub">태어난 해를 넣으면 12간지 띠, 오행, 60갑자 간지, 만 나이, 잘 맞는 띠와 상극 띠를 바로 알려드려요.</p></header>
+<nav class="tabs"><div class="row"><a href="/ko/chinese-zodiac-calculator.html" aria-current="page">띠</a><a href="/ko/age-calculator.html">나이</a><a href="/ko/korean-saju-calculator.html">사주</a><a href="/ko/mbti-test.html">MBTI</a><a href="/ko/iq-test.html">IQ 테스트</a></div></nav>
+
+<section class="z-tool">
+  <div class="z-row">
+    <div class="z-field"><label for="zy">태어난 해 (양력 연도)</label><input id="zy" type="number" inputmode="numeric" min="1900" max="2100" placeholder="예: 1993"></div>
+    <div class="z-field" style="flex:0 0 auto;min-width:0"><button class="z-btn" id="zgo" type="button">띠 보기</button></div>
+  </div>
+  <div class="z-res" id="zres" aria-live="polite">
+    <div class="z-card"><div class="z-emoji" id="zemo">🐓</div><div class="z-main"><b id="ztitle">—</b><span id="zsub">—</span></div></div>
+    <ul class="z-facts">
+      <li><em>12간지 띠</em><b id="zani">—</b></li>
+      <li><em>오행</em><b id="zel">—</b></li>
+      <li><em>60갑자 간지</em><b id="zgj">—</b></li>
+      <li><em>만 나이(올해)</em><b id="zage">—</b></li>
+    </ul>
+    <div class="z-match"><div class="mg"><em>잘 맞는 띠(삼합·육합): </em><span id="zgood">—</span></div><div class="mb"><em>상극인 띠(충): </em><span id="zbad">—</span></div></div>
+    <p class="z-note">띠는 양력 1월 1일이 아니라 <b>음력설</b>을 기준으로 바뀝니다. 1~2월 초에 태어났다면 전해의 띠일 수 있어요(입춘·설 날짜 확인 필요).</p>
+  </div>
+</section>
+
+<section class="card help">
+<h2>띠 계산, 이렇게 합니다</h2>
+<p>12간지 띠는 태어난 해를 12로 나눈 나머지로 정해집니다. 쥐·소·호랑이·토끼·용·뱀·말·양·원숭이·닭·개·돼지가 12년마다 순서대로 돌아와요. 여기에 <b>오행(목·화·토·금·수)</b>이 더해져 60년을 주기로 하는 <b>60갑자</b>가 됩니다. 그래서 같은 쥐띠여도 1984년생은 ‘갑자년’, 1996년생은 ‘병자년’으로 간지와 오행이 다릅니다.</p>
+<p>이 계산기는 입력한 연도로 띠·오행·간지와 함께, 전통 민속에서 말하는 <b>삼합·육합(잘 맞는 띠)</b>과 <b>충(상극인 띠)</b>을 보여 줍니다. 궁합은 재미 요소이니 참고만 하세요.</p>
+
+<h2>연도별 띠 표 (최근 60년)</h2>
+<div class="tw"><table class="ztbl" id="zyeartbl"><thead><tr><th>띠</th><th>이모지</th><th>최근 해당 연도</th></tr></thead><tbody></tbody></table></div>
+
+<h3>자주 묻는 질문</h3>
+<dl>
+<div><dt>내 띠는 어떻게 정하나요?</dt><dd>태어난 해를 12로 나눈 나머지로 정합니다. 단, 띠는 음력설(입춘 전후)을 기준으로 바뀌므로 1~2월 초 출생은 전해 띠일 수 있습니다.</dd></div>
+<div><dt>오행(목화토금수)은 무엇인가요?</dt><dd>같은 띠라도 60갑자에 따라 오행이 다릅니다. 태어난 해의 천간으로 목·화·토·금·수가 정해져, ‘목쥐·화쥐’처럼 구분됩니다.</dd></div>
+<div><dt>띠 궁합은 믿을 만한가요?</dt><dd>전통 민속에 기반한 재미 요소입니다. 삼합·육합으로 잘 맞는 띠, 충으로 상극인 띠를 보여 주지만 실제 관계는 사람마다 다릅니다.</dd></div>
+</dl>
+</section>
+
+<footer><nav><a href="/ko/">전체 계산기</a> · <a href="/about.html">소개</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="mailto:85hongdongwoo@gmail.com">문의</a></nav><div>결과는 전통 민속과 간지 계산에 기반한 참고용입니다.</div></footer>
+</div>
+
+<script>
+(function(){
+  var ANI=[["쥐","🐀"],["소","🐂"],["호랑이","🐅"],["토끼","🐇"],["용","🐉"],["뱀","🐍"],["말","🐎"],["양","🐐"],["원숭이","🐒"],["닭","🐓"],["개","🐕"],["돼지","🐖"]];
+  var STEM=["경","신","임","계","갑","을","병","정","무","기"]; // year%10 -> 천간 (…2000=경진)
+  var BR=["자","축","인","묘","진","사","오","미","신","유","술","해"]; // (year-1900)%12 -> 지지, 1900=庚子
+  var ELEM={"갑":"목","을":"목","병":"화","정":"화","무":"토","기":"토","경":"금","신":"금","임":"수","계":"수"};
+  // 삼합/육합(잘 맞는 띠) & 충(상극): index by animal idx (0=쥐)
+  var GOOD=[[4,8,1],[5,9,0],[6,10,11],[7,11,10],[0,8,9],[1,9,8],[2,10,7],[3,11,6],[0,4,5],[1,5,4],[2,6,3],[3,7,2]];
+  var BAD =[6,7,8,9,10,11,0,1,2,3,4,5];
+  function calc(y){
+    var ai=((y-4)%12+12)%12;           // 0=쥐
+    var stem=STEM[((y%10)+10)%10];
+    var branch=BR[((y-1900)%12+12)%12];
+    var gj=stem+branch;
+    var el=ELEM[stem];
+    var now=new Date().getFullYear();
+    return {ai:ai, ani:ANI[ai][0], emo:ANI[ai][1], stem:stem, branch:branch, gj:gj, el:el, age:now-y, now:now};
+  }
+  function run(){
+    var y=parseInt(document.getElementById('zy').value,10);
+    if(!y||y<1900||y>2100){return;}
+    var r=calc(y);
+    document.getElementById('zemo').textContent=r.emo;
+    document.getElementById('ztitle').textContent=y+'년생 · '+r.el+r.ani+'띠';
+    document.getElementById('zsub').textContent=r.gj+'년 ('+r.stem+'·'+r.branch+') · 60갑자';
+    document.getElementById('zani').textContent=r.ani+'띠 '+r.emo;
+    document.getElementById('zel').textContent=r.el+' ('+r.stem+')';
+    document.getElementById('zgj').textContent=r.gj+'년';
+    document.getElementById('zage').textContent='만 '+r.age+'세';
+    document.getElementById('zgood').textContent=GOOD[r.ai].map(function(i){return ANI[i][0]+ANI[i][1];}).join(', ');
+    document.getElementById('zbad').textContent=ANI[BAD[r.ai]][0]+ANI[BAD[r.ai]][1];
+    document.getElementById('zres').classList.add('on');
+  }
+  document.getElementById('zgo').addEventListener('click',run);
+  document.getElementById('zy').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+  // 연도별 표
+  var now=new Date().getFullYear(), tb=document.querySelector('#zyeartbl tbody');
+  for(var i=0;i<12;i++){
+    var yrs=[]; for(var y=now;y>now-144 && yrs.length<3;y--){ if((((y-4)%12)+12)%12===i) yrs.push(y); }
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td>'+ANI[i][0]+'띠</td><td>'+ANI[i][1]+'</td><td>'+yrs.join(', ')+'…</td>';
+    tb.appendChild(tr);
+  }
+})();
+</script>
+<script src="/g.js"></script>
+</body>
+</html>

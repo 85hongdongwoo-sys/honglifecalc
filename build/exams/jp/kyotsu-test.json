@@ -1,0 +1,2090 @@
+{
+ "cc": "jp",
+ "lang": "ja",
+ "exam": "大学入学共通テスト",
+ "slug": "kyotsu-test",
+ "group": "vestibular",
+ "group_local": "大学入試",
+ "org": "独立行政法人大学入試センター",
+ "official_url": "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honsiken_seikai.html",
+ "applicants": {
+  "n": 496237,
+  "year": 2026,
+  "kind": "志願者数（令和8年度）",
+  "src": "https://www.dnc.ac.jp/kyotsu/suii/suii.html"
+ },
+ "license": {
+  "level": "△",
+  "text": "問題の転載は大学入試センターの許諾が必要 — 正解と公式リンクのみ",
+  "src": "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/index.html",
+  "rehost": false
+ },
+ "format": {
+  "options": "0123456789",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "マーク式。解答番号ごとに配点が異なり、複数の解答番号をまとめて正解のときのみ得点する問題（＊）や、順不同の問題（－で結んだもの）がある。数学は数字・符号をマークする。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006035.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006035.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 地理総合，地理探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006031.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006031.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 歴史総合，日本史探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006032.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006032.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 歴史総合，世界史探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006033.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006033.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 公共，倫理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006030.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006030.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 公共，政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006034.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006034.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 地理総合／歴史総合／公共",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006029.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006029.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 数学Ⅰ，数学A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006054.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006054.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 数学Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006053.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006053.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 数学Ⅱ，数学B，数学C",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006056.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006056.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 物理基礎／化学基礎／生物基礎／地学基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006051.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006051.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 物理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006049.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006049.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 化学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006050.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006050.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 生物",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006047.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006047.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 地学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006048.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006048.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 英語（リーディング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006039.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006039.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 英語（リスニング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006037.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006037.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 本試験 · 情報Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
+     "label_local": "正解（大学入試センター）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005949.pdf",
+     "label_local": "国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005149.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005149.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 地理総合，地理探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005974.pdf",
+     "label_local": "地理総合，地理探究 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005132.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005132.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 歴史総合，日本史探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00017607.pdf",
+     "label_local": "歴史総合，日本史探究 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005136.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005136.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 歴史総合，世界史探究",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005700.pdf",
+     "label_local": "歴史総合，世界史探究 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005134.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005134.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 公共，倫理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005695.pdf",
+     "label_local": "公共，倫理 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005131.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005131.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 公共，政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005948.pdf",
+     "label_local": "公共，政治・経済 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005130.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005130.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 地理総合／歴史総合／公共",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005975.pdf",
+     "label_local": "地理総合 問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005690.pdf",
+     "label_local": "歴史総合 問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005943.pdf",
+     "label_local": "公共 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005133.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005133.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧世界史A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005692.pdf",
+     "label_local": "旧世界史A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005146.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005146.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧世界史B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005701.pdf",
+     "label_local": "旧世界史B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005147.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005147.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧日本史A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005970.pdf",
+     "label_local": "旧日本史A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005145.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005145.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧日本史B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005973.pdf",
+     "label_local": "旧日本史B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005144.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005144.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧地理A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005977.pdf",
+     "label_local": "旧地理A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005143.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005143.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧地理B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005976.pdf",
+     "label_local": "旧地理B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005138.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005138.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧現代社会",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005683.pdf",
+     "label_local": "旧現代社会 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005140.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005140.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧倫理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005968.pdf",
+     "label_local": "旧倫理 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005142.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005142.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005950.pdf",
+     "label_local": "旧政治・経済 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005141.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005141.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧倫理，旧政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005684.pdf",
+     "label_local": "旧倫理，旧政治・経済 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005139.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005139.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 数学Ⅰ，数学A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005956.pdf",
+     "label_local": "数学Ⅰ，数学A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005167.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005167.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 数学Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005954.pdf",
+     "label_local": "数学Ⅰ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005169.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005169.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧数学Ⅰ・旧数学A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005953.pdf",
+     "label_local": "旧数学Ⅰ・旧数学A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005168.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005168.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧数学Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005963.pdf",
+     "label_local": "旧数学Ⅰ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005170.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005170.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 数学Ⅱ，数学B，数学C",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005945.pdf",
+     "label_local": "数学Ⅱ，数学B，数学C 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005177.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005177.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧数学Ⅱ・旧数学B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005947.pdf",
+     "label_local": "旧数学Ⅱ・旧数学B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005175.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005175.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧数学Ⅱ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005952.pdf",
+     "label_local": "旧数学Ⅱ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005174.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005174.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧簿記・会計",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005959.pdf",
+     "label_local": "旧簿記・会計 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005176.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005176.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧情報関係基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005961.pdf",
+     "label_local": "旧情報関係基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005178.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005178.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 物理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005964.pdf",
+     "label_local": "物理 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005162.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005162.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 化学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005967.pdf",
+     "label_local": "化学 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005160.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005160.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 生物",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005966.pdf",
+     "label_local": "生物 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005159.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005159.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 地学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005972.pdf",
+     "label_local": "地学 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005161.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005161.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 物理基礎／化学基礎／生物基礎／地学基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005946.pdf",
+     "label_local": "物理基礎 問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005962.pdf",
+     "label_local": "化学基礎 問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005960.pdf",
+     "label_local": "生物基礎 問題"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005971.pdf",
+     "label_local": "地学基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005164.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005164.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 英語（リーディング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005957.pdf",
+     "label_local": "英語（リーディング） 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005150.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005150.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 英語（リスニング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005955.pdf",
+     "label_local": "英語（リスニング） 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005155.pdf",
+     "label_local": "正解"
+    },
+    {
+     "kind": "audio",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005158.mp3",
+     "label_local": "音声問題"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005155.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · ドイツ語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005694.pdf",
+     "label_local": "ドイツ語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005153.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005153.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · フランス語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005944.pdf",
+     "label_local": "フランス語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005151.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005151.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 中国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005951.pdf",
+     "label_local": "中国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005152.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005152.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 韓国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005958.pdf",
+     "label_local": "韓国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005154.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005154.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 情報Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf",
+     "label_local": "情報Ⅰ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 本試験 · 旧情報",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005969.pdf",
+     "label_local": "旧情報 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005171.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005171.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004691.pdf",
+     "label_local": "国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004279.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004279.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 世界史A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004705.pdf",
+     "label_local": "世界史A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004269.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004269.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 世界史B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004711.pdf",
+     "label_local": "世界史B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004268.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004268.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 日本史A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004706.pdf",
+     "label_local": "日本史A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004271.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004271.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 日本史B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004712.pdf",
+     "label_local": "日本史B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004272.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004272.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 地理A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004714.pdf",
+     "label_local": "地理A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004273.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004273.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 地理B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004713.pdf",
+     "label_local": "地理B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004270.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004270.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 現代社会",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004688.pdf",
+     "label_local": "現代社会 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004275.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004275.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 倫理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00005495.pdf",
+     "label_local": "倫理 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004278.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004278.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004698.pdf",
+     "label_local": "政治・経済 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004276.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004276.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 倫理，政治・経済",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00005496.pdf",
+     "label_local": "倫理，政治・経済 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004277.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004277.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 数学Ⅰ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004687.pdf",
+     "label_local": "数学Ⅰ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004294.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004294.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 数学Ⅰ・数学A",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004685.pdf",
+     "label_local": "数学Ⅰ・数学A 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004293.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004293.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 数学Ⅱ",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004686.pdf",
+     "label_local": "数学Ⅱ 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004296.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004296.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 数学Ⅱ・数学B",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004690.pdf",
+     "label_local": "数学Ⅱ・数学B 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004295.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004295.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 簿記・会計",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004684.pdf",
+     "label_local": "簿記・会計 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004297.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004297.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 情報関係基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004695.pdf",
+     "label_local": "情報関係基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004298.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004298.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 物理基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004696.pdf",
+     "label_local": "物理基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004291.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004291.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 化学基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004694.pdf",
+     "label_local": "化学基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004292.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004292.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 生物基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004703.pdf",
+     "label_local": "生物基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004290.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004290.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 地学基礎",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004702.pdf",
+     "label_local": "地学基礎 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004289.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004289.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 物理",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004704.pdf",
+     "label_local": "物理 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004302.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004302.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 化学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004707.pdf",
+     "label_local": "化学 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004301.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004301.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 生物",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004708.pdf",
+     "label_local": "生物 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004299.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004299.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 地学",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004709.pdf",
+     "label_local": "地学 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004300.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004300.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 英語（リーディング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004692.pdf",
+     "label_local": "英語（リーディング） 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004282.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004282.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 英語（リスニング）",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004701.pdf",
+     "label_local": "英語（リスニング） 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004285.pdf",
+     "label_local": "正解"
+    },
+    {
+     "kind": "audio",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004288.mp3",
+     "label_local": "音声問題"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004285.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · ドイツ語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004699.pdf",
+     "label_local": "ドイツ語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004281.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004281.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · フランス語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004697.pdf",
+     "label_local": "フランス語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004280.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004280.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 中国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004693.pdf",
+     "label_local": "中国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004284.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004284.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 本試験 · 韓国語",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=666&f=abm00004689.pdf",
+     "label_local": "韓国語 問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004283.pdf",
+     "label_local": "正解"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.dnc.ac.jp/albums/abm.php?d=661&f=abm00004283.pdf",
+   "key_checked": null,
+   "note_local": "정답 문서 주소 확보, 정답 미전사(解答番号별 배점·＊묶음·순서무관 표기가 있어 글자 추출로는 묶음 경계가 흐트러짐 → 문서 도구로 표 판독 필요)."
+  }
+ ],
+ "todo_local": "정답 PDF 18개 주소는 공식 페이지에서 확인. 그러나 WebFetch 판독 시 표가 뒤섞여(예: 英語リーディング 22–25·33–34·40–41 순서무관 칸, 배점 일부 판독 불가) 정답을 채우지 못함 → PDF 도구로 직접 읽어 '解答番号·正解·配点' 단위로 넣어야 함(key는 문항 대신 解答番号 기준, 배점표 필요). 시험일 미확인(令和8年1月 실시). 독·불·중·한 외국어 정답 주소도 공식 페이지에 있음. 서술형 없음. 이전 연도 미작성. / [_add2] 대학입시센터 과거문제 쪽은 최근 3년분(令和6~8年度)만 게시. 令和5年度 이전 공통테스트·센터시험(2017~2020)은 공식 누리집에서 내려감 — 공식 다른 게시처 못 찾음. 追・再試験 쪽 주소도 있음(r7_tuisaishiken_mondai.html 등).",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,41 @@
+{
+ "cc": "nz",
+ "lang": "en-NZ",
+ "exam": "NCEA — university rank score",
+ "slug": "ncea-rank-score",
+ "group": "vestibular",
+ "group_local": "NCEA / University Entrance",
+ "org": "University of Auckland (rank score) · NZQA (NCEA)",
+ "official_url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/rank-scores.html",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "rule facts; link only",
+  "src": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/rank-scores.html",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Level 3 이상 best 80 credits, 최대 5개 approved subjects, 과목당 최대 24 credits. Excellence 4 · Merit 3 · Achieved 2 (credit당). 최대 320. 대학마다 계산법이 다를 수 있음(Auckland 기준)."
+ },
+ "scale_table_src": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/rank-scores.html",
+ "rank_rule": {
+  "credits_counted": 80,
+  "min_level": 3,
+  "max_subjects": 5,
+  "max_credits_per_subject": 24,
+  "points": {
+   "Excellence": 4,
+   "Merit": 3,
+   "Achieved": 2
+  },
+  "max_score": 320,
+  "src": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/rank-scores.html",
+  "checked": "2026-12-23"
+ },
+ "rounds": [],
+ "todo_local": "Otago·Massey·AUT 등 다른 대학 방식 미조회(검색 결과만 있음). NCEA Level 3 서술형 과목 기출(NZQA exam papers·assessment schedules) round 미착수(예산).",
+ "checked": "2026-12-23"
+}

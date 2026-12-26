@@ -1,0 +1,1749 @@
+{
+ "cc": "my",
+ "lang": "ms-MY",
+ "country": "Malaysia",
+ "flag": "🇲🇾",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "ms-MY",
+ "_note": "Bahasa Melayu (/my/). 만드는 스크립트: data/_make_my.py",
+ "cat_dir": "kategori",
+ "exam_dir": "peperiksaan",
+ "notices_slug": "makluman-terkini.html",
+ "faq_slug": "soalan-lazim.html",
+ "thousands_sep": ",",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "car": "/en/",
+  "games": "/en/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "telegram",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "exclude": [
+  "/my/50-30-20-budget-calculator.html",
+  "/my/compound-interest-calculator.html",
+  "/my/debt-payoff-calculator.html",
+  "/my/emergency-fund-calculator.html",
+  "/my/epf-contribution-calculator.html",
+  "/my/fuel-cost-calculator.html",
+  "/my/income-tax-calculator.html",
+  "/my/inflation-calculator.html",
+  "/my/loan-amortization-calculator.html",
+  "/my/minimum-wage-calculator.html",
+  "/my/overtime-calculator.html",
+  "/my/rent-vs-buy-calculator.html",
+  "/my/retirement-savings-calculator.html",
+  "/my/road-tax-calculator.html",
+  "/my/savings-goal-calculator.html",
+  "/my/sst-calculator.html",
+  "/my/termination-benefits-calculator.html",
+  "/my/kalkulator-jam-kerja.html",
+  "/my/kalkulator-kos-elektrik.html",
+  "/my/kalkulator-faedah-kompaun-2.html",
+  "/my/kalkulator-pinjaman-2.html",
+  "/my/benefits/"
+ ],
+ "lang_fix": {
+  "/my/penukar-mata-wang.html": "ms"
+ },
+ "page_sub": {
+  "/my/penukar-mata-wang.html": [
+   [
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">You may also like</h2>",
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">Anda mungkin juga suka</h2>"
+   ],
+   [
+    "<footer><a href=\"/my/\">All calculators</a> · <a href=\"/privacy.html\">Privacy</a>",
+    "<footer><a href=\"/my/\">Semua kalkulator Malaysia</a> · <a href=\"/privacy.html\">Privasi</a>"
+   ],
+   [
+    "\">Contact</a><br>Estimates for information only – not financial advice.",
+    "\">Hubungi</a><br>Anggaran untuk maklumat sahaja – bukan nasihat cukai, undang-undang atau kewangan."
+   ],
+   [
+    "Last reviewed: November 2026 · <a href=\"/about.html\">About</a> · <a href=\"/editorial-policy.html\">Editorial policy</a> · <a href=\"/report-error.html\">Report an error</a> · <a href=\"/terms.html\">Terms</a> · <a href=\"/contact.html\">Contact</a>",
+    "Kali terakhir disemak: November 2026 · <a href=\"/about.html\">Tentang kami</a> · <a href=\"/editorial-policy.html\">Dasar editorial</a> · <a href=\"/report-error.html\">Laporkan kesilapan</a> · <a href=\"/terms.html\">Terma penggunaan</a> · <a href=\"/contact.html\">Hubungi kami</a>"
+   ]
+  ]
+ },
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Keputusan ini untuk makluman sahaja dan bukan nasihat perubatan. Sila rujuk doktor atau pegawai kesihatan.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Keputusan ini anggaran untuk perancangan sahaja, bukan nasihat cukai, undang-undang atau pelaburan. Peraturan dan kadar boleh berubah — sentiasa semak sumber rasmi atau rujuk perunding cukai.",
+ "rules": [
+  [
+   "/my/bantuan/",
+   "benefits"
+  ],
+  [
+   "/my/money/",
+   "money"
+  ],
+  [
+   "/my/home/",
+   "tools"
+  ],
+  [
+   "/my/health/",
+   "health"
+  ],
+  [
+   "/my/iq/",
+   "games"
+  ],
+  [
+   "/my/mbti/",
+   "games"
+  ],
+  [
+   "/my/zodiac/",
+   "games"
+  ],
+  [
+   "/my/saju/",
+   "games"
+  ],
+  [
+   "/my/math/",
+   "math"
+  ],
+  [
+   "/my/science/",
+   "sci"
+  ],
+  [
+   "/my/tech/",
+   "tech"
+  ],
+  [
+   "/my/convert/",
+   "conv"
+  ],
+  [
+   "/my/peperiksaan/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/my/iq/",
+  "/my/mbti/",
+  "/my/zodiac/",
+  "/my/saju/"
+ ],
+ "overrides": {
+  "/my/kalkulator-gaji-minimum.html": "gw",
+  "/my/kalkulator-kerja-lebih-masa.html": "gw",
+  "/my/kalkulator-faedah-penamatan.html": "gw",
+  "/my/money/kalkulator-gaji-sesaat.html": "gw",
+  "/my/money/kalkulator-pendapatan-tahunan.html": "gw",
+  "/my/home/tukar-jam-perpuluhan.html": "gw",
+  "/my/kalkulator-cukai-pendapatan.html": "tax",
+  "/my/kalkulator-sst.html": "tax",
+  "/my/kalkulator-caruman-kwsp.html": "benefits",
+  "/my/kalkulator-sewa-atau-beli.html": "estate",
+  "/my/money/kalkulator-deposit-rumah.html": "estate",
+  "/my/money/harga-per-kaki-persegi.html": "estate",
+  "/my/money/kalkulator-bahagi-sewa.html": "estate",
+  "/my/money/kalkulator-sewa-prorata.html": "estate",
+  "/my/home/kalkulator-kaki-persegi.html": "estate",
+  "/my/home/kira-jubin-lantai.html": "estate",
+  "/my/kalkulator-faedah-kompaun.html": "save",
+  "/my/kalkulator-dana-kecemasan.html": "save",
+  "/my/kalkulator-sasaran-simpanan.html": "save",
+  "/my/kalkulator-simpanan-persaraan.html": "save",
+  "/my/kalkulator-inflasi.html": "save",
+  "/my/money/kalkulator-dana-persaraan.html": "save",
+  "/my/money/kalkulator-faedah-kompaun-harian.html": "save",
+  "/my/money/kalkulator-jutawan.html": "save",
+  "/my/money/kalkulator-kadar-simpanan.html": "save",
+  "/my/money/kalkulator-peraturan-72.html": "save",
+  "/my/money/tukar-apr-ke-apy.html": "save",
+  "/my/kalkulator-pinjaman.html": "money",
+  "/my/kalkulator-bayar-hutang.html": "money",
+  "/my/kalkulator-bajet-50-30-20.html": "money",
+  "/my/money/kalkulator-bajet-bulanan.html": "money",
+  "/my/money/kalkulator-bajet-kahwin.html": "money",
+  "/my/money/kalkulator-konsolidasi-hutang.html": "money",
+  "/my/money/kalkulator-penggunaan-kredit.html": "money",
+  "/my/money/kalkulator-pinjaman-faedah-mudah.html": "money",
+  "/my/money/kalkulator-nilai-bersih.html": "money",
+  "/my/kalkulator-cukai-jalan.html": "car",
+  "/my/kalkulator-kos-bahan-api.html": "car",
+  "/my/home/kalkulator-kos-minyak.html": "car",
+  "/my/home/kira-penggunaan-minyak.html": "car",
+  "/my/convert/tukar-mpg-ke-l-100km.html": "car",
+  "/my/berapa-hari-lagi-krismas.html": "tools",
+  "/my/kira-perkataan.html": "tools",
+  "/my/kalkulator-bajet-percutian.html": "tools",
+  "/my/kira-hari-antara-tarikh.html": "tools",
+  "/my/kira-umur.html": "tools",
+  "/my/jam-randik-online.html": "tools",
+  "/my/nama-korea-saya.html": "tools",
+  "/my/home/kalkulator-gred.html": "exam",
+  "/my/home/kalkulator-gred-akhir.html": "exam",
+  "/my/home/kalkulator-markah-ujian.html": "exam",
+  "/my/money/kalkulator-cagr.html": "stock",
+  "/my/money/kalkulator-hasil-dividen.html": "stock",
+  "/my/money/kalkulator-jika-saya-melabur.html": "stock",
+  "/my/money/kalkulator-kadar-pulangan.html": "stock",
+  "/my/money/kalkulator-roi.html": "stock",
+  "/my/kalkulator-bmi.html": "health",
+  "/my/kalkulator-jangka-hayat.html": "health",
+  "/my/kalkulator-ovulasi.html": "health",
+  "/my/kira-tarikh-bersalin.html": "baby",
+  "/my/health/bila-buat-ujian-kehamilan.html": "baby",
+  "/my/health/carta-pertumbuhan-bayi.html": "baby",
+  "/my/health/kalkulator-implantasi.html": "baby",
+  "/my/health/kalkulator-jenis-darah-anak.html": "baby",
+  "/my/health/kalkulator-tarikh-persenyawaan.html": "baby",
+  "/my/health/kenaikan-berat-semasa-hamil.html": "baby",
+  "/my/health/ramalan-tinggi-anak.html": "baby",
+  "/my/health/susu-bayi-sehari.html": "baby",
+  "/my/health/umur-bayi-pramatang.html": "baby",
+  "/my/kalkulator-pecahan.html": "math",
+  "/my/kalkulator-peratus.html": "math",
+  "/my/kalkulator-punca-kuasa-dua.html": "math",
+  "/my/kalkulator-saintifik.html": "math",
+  "/my/kalkulator-online.html": "math",
+  "/my/ujian-iq-percuma.html": "games",
+  "/my/ujian-personaliti-mbti.html": "games",
+  "/my/keserasian-mbti.html": "games",
+  "/my/ujian-keserasian-kpop.html": "games",
+  "/my/kalkulator-saju-korea.html": "games",
+  "/my/ramalan-2027-tahun-kambing.html": "games",
+  "/my/math/kalkulator-persentil-iq.html": "games",
+  "/my/bantuan/": "benefits"
+ },
+ "cards": {
+  "/my/home/kalkulator-gred-akhir.html": {
+   "name": "Kalkulator Gred Akhir"
+  },
+  "/my/home/kalkulator-gred.html": {
+   "name": "Kalkulator Gred"
+  },
+  "/my/home/kalkulator-markah-ujian.html": {
+   "name": "Kalkulator Markah Ujian"
+  },
+  "/my/kalkulator-online.html": {
+   "name": "Kalkulator Online"
+  }
+ },
+ "label_names": {
+  "/my/home/kalkulator-gred-akhir.html": "Kalkulator Gred Akhir",
+  "/my/home/kalkulator-gred.html": "Kalkulator Gred",
+  "/my/home/kalkulator-markah-ujian.html": "Kalkulator Markah Ujian",
+  "/my/kalkulator-caruman-kwsp.html": "Kalkulator Caruman KWSP",
+  "/my/kalkulator-faedah-penamatan.html": "Kalkulator Faedah Penamatan",
+  "/my/kalkulator-gaji-minimum.html": "Kalkulator Gaji Minimum",
+  "/my/kalkulator-kerja-lebih-masa.html": "Kalkulator Kerja Lebih Masa",
+  "/my/kalkulator-sst.html": "Kalkulator SST",
+  "/my/math/kalkulator-nilai-mutlak.html": "Kalkulator Nilai Mutlak",
+  "/my/money/kalkulator-kadar-pulangan.html": "Kalkulator Kadar Pulangan",
+  "/my/health/carta-pertumbuhan-bayi.html": "Carta Pertumbuhan Bayi WHO"
+ },
+ "folds_default": [
+  [
+   "Sumber rasmi",
+   [
+    [
+     "LHDN – Lembaga Hasil Dalam Negeri",
+     "https://www.hasil.gov.my/"
+    ],
+    [
+     "Undang-Undang Malaysia (AGC)",
+     "https://lom.agc.gov.my/"
+    ]
+   ]
+  ],
+  [
+   "Kewangan",
+   [
+    [
+     "Bank Negara Malaysia",
+     "https://www.bnm.gov.my/"
+    ],
+    [
+     "AKPK",
+     "https://www.akpk.org.my/"
+    ]
+   ]
+  ],
+  [
+   "Keselamatan sosial",
+   [
+    [
+     "KWSP",
+     "https://www.kwsp.gov.my/"
+    ],
+    [
+     "PERKESO",
+     "https://www.perkeso.gov.my/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "gaji-dan-pekerjaan",
+   "name": "Gaji & pekerjaan",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Gaji minimum, kerja lebih masa, faedah penamatan dan pendapatan tahunan mengikut peraturan 2026.",
+   "about": "Kalkulator untuk pekerja di Malaysia: gaji minimum bulanan, harian dan sejam, bayaran kerja lebih masa pada kadar 1.5, 2 dan 3 kali ganda mengikut Akta Kerja 1955, faedah penamatan 10, 15 atau 20 hari setahun, serta pendapatan tahunan dan gaji sesaat.",
+   "ex": "gaji minimum, OT",
+   "subcats": [
+    [
+     "Gaji minimum",
+     "gaji-minimum"
+    ],
+    [
+     "Kerja lebih masa",
+     "lebih-masa|jam-perpuluhan"
+    ],
+    [
+     "Faedah penamatan",
+     "penamatan"
+    ],
+    [
+     "Pendapatan",
+     "pendapatan|gaji-sesaat"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Undang-undang kerja",
+     [
+      [
+       "Kementerian Sumber Manusia",
+       "https://www.mohr.gov.my/"
+      ],
+      [
+       "Jabatan Tenaga Kerja Semenanjung",
+       "https://jtksm.mohr.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Akta",
+     [
+      [
+       "Undang-Undang Malaysia (AGC)",
+       "https://lom.agc.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Keselamatan sosial",
+     [
+      [
+       "PERKESO",
+       "https://www.perkeso.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "cukai-pendapatan-dan-sst",
+   "name": "Cukai & SST",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Cukai pendapatan dan gaji bersih (PCB, KWSP, PERKESO), serta cukai jualan dan perkhidmatan (SST).",
+   "about": "Kalkulator cukai mengikut kadar 2026: cukai pendapatan individu pemastautin dengan pelepasan utama dan rebat, gaji bersih selepas PCB, KWSP dan PERKESO, serta SST — cukai jualan 5% atau 10% dan cukai perkhidmatan 6% atau 8%, sama ada ditambah pada harga atau dikeluarkan daripada harga yang sudah termasuk cukai.",
+   "ex": "cukai pendapatan, SST",
+   "subcats": [
+    [
+     "Cukai pendapatan",
+     "cukai-pendapatan"
+    ],
+    [
+     "SST",
+     "sst"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Cukai pendapatan",
+     [
+      [
+       "LHDN – Lembaga Hasil Dalam Negeri",
+       "https://www.hasil.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "SST",
+     [
+      [
+       "Jabatan Kastam Diraja Malaysia (SST)",
+       "https://mysst.customs.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Akta",
+     [
+      [
+       "Undang-Undang Malaysia (AGC)",
+       "https://lom.agc.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "kwsp-dan-bantuan",
+   "name": "KWSP & bantuan",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Caruman KWSP pekerja dan majikan, serta panduan bantuan kerajaan 2026.",
+   "about": "Kalkulator dan panduan keselamatan sosial: caruman KWSP bulanan pekerja (11%) dan majikan (12% atau 13%), serta senarai bantuan kerajaan utama — siapa layak dan di mana memohon. Sentiasa semak syarat terkini di laman rasmi.",
+   "ex": "KWSP, bantuan",
+   "subcats": [
+    [
+     "KWSP",
+     "kwsp"
+    ],
+    [
+     "Bantuan kerajaan",
+     "bantuan"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Simpanan persaraan",
+     [
+      [
+       "KWSP",
+       "https://www.kwsp.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Keselamatan sosial",
+     [
+      [
+       "PERKESO",
+       "https://www.perkeso.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Bantuan",
+     [
+      [
+       "Portal MyGOV Malaysia",
+       "https://www.malaysia.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "rumah-dan-sewa",
+   "name": "Rumah & sewa",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Sewa atau beli rumah, deposit rumah, harga per kaki persegi, bahagi sewa dan sewa prorata.",
+   "about": "Kalkulator untuk membeli dan menyewa rumah: perbandingan sewa atau beli dengan ansuran, duti setem dan OPR, deposit rumah dan nisbah LTV, harga per kaki persegi dan meter persegi, bahagi sewa ikut saiz bilik atau gaji, sewa prorata ikut hari, serta keluasan lantai dan jubin.",
+   "ex": "sewa, deposit rumah",
+   "subcats": [
+    [
+     "Beli rumah",
+     "sewa-atau-beli|deposit"
+    ],
+    [
+     "Sewa",
+     "sewa"
+    ],
+    [
+     "Keluasan & harga",
+     "kaki-persegi|jubin"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Perumahan",
+     [
+      [
+       "Kementerian Perumahan dan Kerajaan Tempatan",
+       "https://www.kpkt.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Pinjaman",
+     [
+      [
+       "Bank Negara Malaysia",
+       "https://www.bnm.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Akta",
+     [
+      [
+       "Undang-Undang Malaysia (AGC)",
+       "https://lom.agc.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "simpanan-dan-persaraan",
+   "name": "Simpanan & persaraan",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Faedah kompaun, dana kecemasan, sasaran simpanan, inflasi dan simpanan persaraan.",
+   "about": "Kalkulator untuk menyimpan: faedah kompaun bulanan dan harian, peraturan 72, sasaran simpanan, dana kecemasan, kadar simpanan, inflasi dan kuasa beli, serta berapa banyak yang diperlukan untuk bersara.",
+   "ex": "faedah kompaun, persaraan",
+   "subcats": [
+    [
+     "Faedah & kompaun",
+     "faedah|peraturan-72|apr"
+    ],
+    [
+     "Sasaran & kecemasan",
+     "sasaran|kecemasan|jutawan|kadar-simpanan"
+    ],
+    [
+     "Persaraan",
+     "persaraan"
+    ],
+    [
+     "Inflasi",
+     "inflasi"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Simpanan",
+     [
+      [
+       "PIDM – Perbadanan Insurans Deposit",
+       "https://www.pidm.gov.my/"
+      ],
+      [
+       "Bank Negara Malaysia",
+       "https://www.bnm.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Persaraan",
+     [
+      [
+       "KWSP",
+       "https://www.kwsp.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Kewangan",
+     [
+      [
+       "AKPK",
+       "https://www.akpk.org.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "pinjaman-dan-bajet",
+   "name": "Pinjaman & bajet",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Ansuran pinjaman, faedah rata, bayar hutang, konsolidasi hutang, bajet 50/30/20 dan bajet kahwin.",
+   "about": "Kalkulator untuk mengurus hutang dan perbelanjaan: ansuran pinjaman bulanan dan jadual bayaran balik, pinjaman faedah rata, berapa lama hutang selesai, jimat daripada konsolidasi hutang, penggunaan kad kredit, bajet 50/30/20 dan bajet bulanan, bajet kahwin serta nilai bersih.",
+   "ex": "pinjaman, hutang, bajet",
+   "subcats": [
+    [
+     "Pinjaman",
+     "pinjaman"
+    ],
+    [
+     "Hutang & kredit",
+     "hutang|kredit"
+    ],
+    [
+     "Bajet",
+     "bajet"
+    ],
+    [
+     "Nilai bersih",
+     "nilai-bersih"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pinjaman",
+     [
+      [
+       "Bank Negara Malaysia",
+       "https://www.bnm.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Urus hutang",
+     [
+      [
+       "AKPK",
+       "https://www.akpk.org.my/"
+      ]
+     ]
+    ],
+    [
+     "Pengguna",
+     [
+      [
+       "KPDN – Kementerian Perdagangan Dalam Negeri",
+       "https://www.kpdn.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "kereta-dan-minyak",
+   "name": "Kereta & minyak",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Cukai jalan kereta ikut cc, kos minyak perjalanan dan penggunaan minyak km/L.",
+   "about": "Kalkulator untuk pemilik kenderaan: cukai jalan JPJ bagi kereta persendirian ikut kapasiti enjin di Semenanjung dan Sabah atau Sarawak, kos minyak sekali jalan dan kos seorang, penggunaan minyak dalam km/L dan L/100 km, serta tukar MPG.",
+   "ex": "cukai jalan, minyak",
+   "subcats": [
+    [
+     "Cukai jalan",
+     "cukai-jalan"
+    ],
+    [
+     "Kos minyak",
+     "bahan-api|kos-minyak"
+    ],
+    [
+     "Penggunaan minyak",
+     "penggunaan-minyak|mpg"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kenderaan",
+     [
+      [
+       "JPJ – Jabatan Pengangkutan Jalan",
+       "https://www.jpj.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Harga minyak",
+     [
+      [
+       "KPDN – Kementerian Perdagangan Dalam Negeri",
+       "https://www.kpdn.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Akta",
+     [
+      [
+       "Undang-Undang Malaysia (AGC)",
+       "https://lom.agc.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "alat-harian",
+   "name": "Alat harian",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Beza tarikh, umur, kira perkataan, bajet percutian, dapur, harga seunit dan haiwan peliharaan.",
+   "about": "Alat praktikal untuk kegunaan harian: beza hari antara tarikh dan umur tepat, kira detik ke Krismas, jam randik, kira perkataan, bajet percutian, resepi dan sukatan dapur, harga seunit, serta umur kucing dan anjing.",
+   "ex": "tarikh, umur, resepi",
+   "subcats": [
+    [
+     "Tarikh & masa",
+     "tarikh|umur|krismas|randik|masa|hari-bersama"
+    ],
+    [
+     "Belanja",
+     "harga-seunit|langganan|pizza|percutian"
+    ],
+    [
+     "Dapur",
+     "resepi|loyang|kopi|telur|beras|cawan|ayam-belanda"
+    ],
+    [
+     "Haiwan peliharaan",
+     "anjing|kucing"
+    ],
+    [
+     "Teks & bacaan",
+     "perkataan|ucapan|menaip|membaca|nama-korea"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pengguna",
+     [
+      [
+       "KPDN – Kementerian Perdagangan Dalam Negeri",
+       "https://www.kpdn.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Kerajaan",
+     [
+      [
+       "Portal MyGOV Malaysia",
+       "https://www.malaysia.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Undang-undang",
+     [
+      [
+       "Undang-Undang Malaysia (AGC)",
+       "https://lom.agc.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "peperiksaan-dan-gred",
+   "name": "Peperiksaan & gred",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Kalkulator gred, markah peperiksaan akhir dan markah ujian. Semakan SPM sedang disediakan.",
+   "about": "Kalkulator untuk pelajar: purata berwajaran dan gred huruf, markah yang diperlukan dalam peperiksaan akhir untuk mencapai gred sasaran, serta peratus markah ujian daripada bilangan jawapan salah. Semakan peperiksaan awam seperti SPM sedang kami sediakan.",
+   "ex": "gred, markah, SPM",
+   "subcats": [
+    [
+     "Gred",
+     "gred"
+    ],
+    [
+     "Markah ujian",
+     "markah"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Peperiksaan awam",
+     [
+      [
+       "Lembaga Peperiksaan, KPM",
+       "https://lp.moe.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Pendidikan",
+     [
+      [
+       "Kementerian Pendidikan Malaysia",
+       "https://www.moe.gov.my/"
+      ]
+     ]
+    ],
+    [
+     "Kerajaan",
+     [
+      [
+       "Portal MyGOV Malaysia",
+       "https://www.malaysia.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "saham-dan-pelaburan",
+   "name": "Saham & pelaburan",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "CAGR, hasil dividen, pulangan pelaburan (ROI) dan “jika saya melabur dulu”.",
+   "about": "Kalkulator pelaburan: kadar pertumbuhan tahunan kompaun (CAGR), hasil dividen dan nisbah pembayaran, kadar pulangan dengan simpanan dan pengeluaran, ROI tahunan, serta nilai hari ini jika anda melabur dahulu. Nilai pelaburan boleh naik dan turun; prestasi lalu tidak menjamin hasil masa depan.",
+   "ex": "dividen, CAGR, ROI",
+   "subcats": [
+    [
+     "Dividen",
+     "dividen"
+    ],
+    [
+     "Pulangan",
+     "cagr|roi|pulangan|melabur"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pasaran modal",
+     [
+      [
+       "Suruhanjaya Sekuriti Malaysia",
+       "https://www.sc.com.my/"
+      ],
+      [
+       "Bursa Malaysia",
+       "https://www.bursamalaysia.com/"
+      ]
+     ]
+    ],
+    [
+     "Cukai",
+     [
+      [
+       "LHDN – Lembaga Hasil Dalam Negeri",
+       "https://www.hasil.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "kesihatan",
+   "name": "Kesihatan",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kalori, lemak badan, senaman, tidur dan kitaran haid.",
+   "about": "Kalkulator kesihatan dan kecergasan: BMI (termasuk had WHO Asia-Pasifik) dan berat ideal, keperluan kalori dan protein, lemak badan, pace larian, kadar jantung, tidur, kitaran haid dan ovulasi, serta berhenti merokok. Keputusan hanya anggaran dan tidak menggantikan nasihat doktor.",
+   "ex": "BMI, kalori",
+   "subcats": [
+    [
+     "Berat & pemakanan",
+     "bmi|berat|kalori|bmr|tdee|makro|protein|lemak|jisim|karbohidrat|minum-air|pinggang|rangka|bentuk"
+    ],
+    [
+     "Senaman",
+     "1rm|rep|pace|larian|langkah|treadmill|jantung|mendaki|tindak-balas"
+    ],
+    [
+     "Tidur",
+     "tidur"
+    ],
+    [
+     "Haid & ovulasi",
+     "haid|ovulasi|luteal|pil-perancang"
+    ],
+    [
+     "Rokok & alkohol",
+     "rokok|merokok|alkohol|kafein"
+    ],
+    [
+     "Lain-lain",
+     "jangka-hayat|tekanan-darah|sunscreen"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kesihatan",
+     [
+      [
+       "Kementerian Kesihatan Malaysia",
+       "https://www.moh.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "kehamilan-dan-anak",
+   "name": "Kehamilan & anak",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Tarikh bersalin, bila buat ujian kehamilan, kenaikan berat semasa hamil dan tumbesaran anak.",
+   "about": "Kalkulator kehamilan dan anak: tarikh jangkaan bersalin (EDD) dan usia kandungan, tarikh persenyawaan dan implantasi, bila boleh buat ujian kehamilan, kenaikan berat badan semasa hamil, susu bayi sehari, carta pertumbuhan bayi, umur bayi pramatang, ramalan tinggi dan jenis darah anak. Keputusan hanya anggaran dan tidak menggantikan pemeriksaan doktor.",
+   "ex": "tarikh bersalin, bayi",
+   "subcats": [
+    [
+     "Kehamilan",
+     "bersalin|hamil|kehamilan|persenyawaan|implantasi"
+    ],
+    [
+     "Bayi & anak",
+     "bayi|anak|pramatang"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kesihatan",
+     [
+      [
+       "Kementerian Kesihatan Malaysia",
+       "https://www.moh.gov.my/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematik",
+   "name": "Matematik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Peratus, pecahan, geometri, persamaan, statistik dan kalkulator saintifik.",
+   "about": "Kalkulator matematik dan statistik dengan langkah pengiraan: peratus dan perbezaan peratus, pecahan, luas dan isi padu bentuk, persamaan dan matriks, kebarangkalian, purata, sisihan piawai, serta kalkulator saintifik.",
+   "ex": "peratus, pecahan",
+   "subcats": [
+    [
+     "Peratus",
+     "peratus"
+    ],
+    [
+     "Geometri",
+     "luas|isi-padu|isipadu|perimeter|segi|bulatan|pithagoras|trapezium|sfera|kon|silinder|kecerunan|sudut|trigonometri|sinus|darjah"
+    ],
+    [
+     "Algebra",
+     "persamaan|matriks|penentu|songsang|logaritma|eksponen|punca|faktorial|pecahan|modulo|nilai-mutlak|bentuk-piawai|fstb|perdana"
+    ],
+    [
+     "Statistik & kebarangkalian",
+     "purata|sisihan|statistik|persentil|kebarangkalian|dadu|syiling|rawak|regresi|skor-z|monty|loteri"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "sains",
+   "name": "Sains",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Hukum Ohm, gas unggul, daya, tenaga, ketumpatan, kemolaran dan suhu.",
+   "about": "Kalkulator fizik dan kimia dengan formula yang ditunjukkan.",
+   "ex": "hukum Ohm, ketumpatan",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "teknologi",
+   "name": "Teknologi",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Tukar unit bait dan penjana kata laluan rawak.",
+   "about": "Alat teknologi: tukar KB, MB, GB dan TB (juga KiB dan MiB) serta penjana kata laluan yang kuat.",
+   "ex": "bait, kata laluan",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "penukar-unit",
+   "name": "Penukar unit",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Panjang, berat, luas tanah, juta-bilion-trilion, saiz baju, kasut dan skrin.",
+   "about": "Penukar unit untuk kegunaan harian: panjang, berat, isi padu, ekar ke hektar, juta ke bilion dan trilion, inci ke cm, saiz baju, kasut, cincin, tilam, kertas dan skrin TV.",
+   "ex": "inci ke cm, ekar",
+   "subcats": [
+    [
+     "Unit",
+     "unit|gelen|paun|kaki|inci|sudut|kuasa-kuda|cawan|mg-ke|celsius|gula|kolesterol"
+    ],
+    [
+     "Saiz",
+     "saiz"
+    ],
+    [
+     "Skrin & gambar",
+     "skrin|tv|resolusi|piksel|nisbah-aspek"
+    ],
+    [
+     "Nombor",
+     "juta|bilion"
+    ],
+    [
+     "Masa & tarikh",
+     "masa|zon|hari|lompat"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "ujian-dan-hiburan",
+   "name": "Ujian & hiburan",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Ujian IQ, ujian MBTI, keserasian MBTI dan K-pop, saju Korea dan ramalan 2027.",
+   "about": "Ujian dan hiburan yang terus berjalan dalam pelayar: ujian IQ 120 soalan, ujian personaliti MBTI 16 jenis, carta keserasian MBTI, keserasian K-pop, saju Korea dan ramalan tahun kambing 2027. Keputusannya untuk hiburan.",
+   "ex": "ujian IQ, MBTI",
+   "subcats": [
+    [
+     "IQ",
+     "iq"
+    ],
+    [
+     "MBTI",
+     "mbti"
+    ],
+    [
+     "Saju & ramalan",
+     "saju|ramalan"
+    ],
+    [
+     "K-pop",
+     "kpop"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-dan-perniagaan",
+   "name": "AI & perniagaan",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Kos alat kecerdasan buatan dan pengiraan untuk perniagaan.",
+   "about": "Kalkulator tentang kos kecerdasan buatan (AI) dan pengiraan untuk perniagaan.",
+   "ex": "kos AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Hujung tahun · cuti sekolah dan pelepasan cukai",
+   "sd": "Paling banyak disemak sekarang",
+   "items": [
+    "/my/kalkulator-cukai-pendapatan.html",
+    "/my/kalkulator-bajet-percutian.html",
+    "/my/berapa-hari-lagi-krismas.html",
+    "/my/kalkulator-kos-bahan-api.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Musim e-Filing LHDN · Ramadan dan Hari Raya",
+   "sd": "Paling banyak disemak sekarang",
+   "items": [
+    "/my/kalkulator-cukai-pendapatan.html",
+    "/my/kalkulator-caruman-kwsp.html",
+    "/my/kalkulator-kos-bahan-api.html",
+    "/my/kalkulator-bajet-percutian.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Pertengahan tahun · simpanan, rumah dan peperiksaan",
+   "sd": "Paling banyak disemak sekarang",
+   "items": [
+    "/my/kalkulator-sasaran-simpanan.html",
+    "/my/kalkulator-sewa-atau-beli.html",
+    "/my/home/kalkulator-gred-akhir.html",
+    "/my/kalkulator-cukai-jalan.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Cukai pendapatan & gaji bersih 2026",
+  "text": "Masukkan gaji kasar bulanan anda dan lihat cukai setahun, PCB, caruman KWSP dan PERKESO, serta gaji bersih — sebelum tahun taksiran ditutup.",
+  "href": "/my/kalkulator-cukai-pendapatan.html",
+  "sec": "Pilihan minggu ini",
+  "sd": "Yang kami syorkan dahulu",
+  "omr_title": "Gaji bersih anda"
+ },
+ "topics": [
+  {
+   "name": "Gaji & cukai",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/my/kalkulator-cukai-pendapatan.html",
+    "/my/kalkulator-gaji-minimum.html",
+    "/my/kalkulator-kerja-lebih-masa.html",
+    "/my/kalkulator-caruman-kwsp.html"
+   ]
+  },
+  {
+   "name": "KWSP & persaraan",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/my/kalkulator-caruman-kwsp.html",
+    "/my/kalkulator-simpanan-persaraan.html",
+    "/my/money/kalkulator-dana-persaraan.html",
+    "/my/bantuan/"
+   ]
+  },
+  {
+   "name": "Beli rumah",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/my/kalkulator-sewa-atau-beli.html",
+    "/my/money/kalkulator-deposit-rumah.html",
+    "/my/money/harga-per-kaki-persegi.html",
+    "/my/kalkulator-pinjaman.html"
+   ]
+  },
+  {
+   "name": "Kereta",
+   "icon": "ic-car.svg",
+   "items": [
+    "/my/kalkulator-cukai-jalan.html",
+    "/my/kalkulator-kos-bahan-api.html",
+    "/my/home/kira-penggunaan-minyak.html",
+    "/my/home/kalkulator-kos-minyak.html"
+   ]
+  },
+  {
+   "name": "Hutang & bajet",
+   "icon": "ic-money.svg",
+   "items": [
+    "/my/kalkulator-bayar-hutang.html",
+    "/my/kalkulator-bajet-50-30-20.html",
+    "/my/money/kalkulator-konsolidasi-hutang.html",
+    "/my/money/kalkulator-bajet-kahwin.html"
+   ]
+  },
+  {
+   "name": "Sekolah & peperiksaan",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/my/home/kalkulator-gred.html",
+    "/my/home/kalkulator-gred-akhir.html",
+    "/my/home/kalkulator-markah-ujian.html",
+    "/my/math/purata-berwajaran.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Faham gaji anda",
+   "items": [
+    "/my/kalkulator-cukai-pendapatan.html",
+    "/my/kalkulator-caruman-kwsp.html",
+    "/my/kalkulator-kerja-lebih-masa.html",
+    "/my/kalkulator-gaji-minimum.html"
+   ]
+  },
+  {
+   "title": "Berhenti atau diberhentikan",
+   "items": [
+    "/my/kalkulator-faedah-penamatan.html",
+    "/my/kalkulator-dana-kecemasan.html",
+    "/my/kalkulator-bajet-50-30-20.html",
+    "/my/bantuan/"
+   ]
+  },
+  {
+   "title": "Cukai & SST",
+   "items": [
+    "/my/kalkulator-sst.html",
+    "/my/kalkulator-cukai-pendapatan.html"
+   ]
+  },
+  {
+   "title": "Membeli rumah",
+   "items": [
+    "/my/money/kalkulator-deposit-rumah.html",
+    "/my/kalkulator-sewa-atau-beli.html",
+    "/my/kalkulator-pinjaman.html",
+    "/my/money/harga-per-kaki-persegi.html"
+   ]
+  },
+  {
+   "title": "Menyewa rumah",
+   "items": [
+    "/my/money/kalkulator-bahagi-sewa.html",
+    "/my/money/kalkulator-sewa-prorata.html",
+    "/my/home/kalkulator-kaki-persegi.html"
+   ]
+  },
+  {
+   "title": "Memiliki kereta",
+   "items": [
+    "/my/kalkulator-cukai-jalan.html",
+    "/my/kalkulator-kos-bahan-api.html",
+    "/my/home/kira-penggunaan-minyak.html",
+    "/my/convert/tukar-mpg-ke-l-100km.html"
+   ]
+  },
+  {
+   "title": "Menyimpan",
+   "items": [
+    "/my/kalkulator-bajet-50-30-20.html",
+    "/my/kalkulator-dana-kecemasan.html",
+    "/my/kalkulator-sasaran-simpanan.html",
+    "/my/kalkulator-faedah-kompaun.html"
+   ]
+  },
+  {
+   "title": "Persaraan",
+   "items": [
+    "/my/kalkulator-simpanan-persaraan.html",
+    "/my/money/kalkulator-dana-persaraan.html",
+    "/my/kalkulator-caruman-kwsp.html",
+    "/my/kalkulator-inflasi.html"
+   ]
+  },
+  {
+   "title": "Pelaburan",
+   "items": [
+    "/my/money/kalkulator-hasil-dividen.html",
+    "/my/money/kalkulator-cagr.html",
+    "/my/money/kalkulator-kadar-pulangan.html",
+    "/my/money/kalkulator-jika-saya-melabur.html"
+   ]
+  },
+  {
+   "title": "Selesaikan hutang",
+   "items": [
+    "/my/kalkulator-pinjaman.html",
+    "/my/kalkulator-bayar-hutang.html",
+    "/my/money/kalkulator-konsolidasi-hutang.html",
+    "/my/money/kalkulator-penggunaan-kredit.html"
+   ]
+  },
+  {
+   "title": "Markah & gred",
+   "items": [
+    "/my/home/kalkulator-markah-ujian.html",
+    "/my/home/kalkulator-gred.html",
+    "/my/home/kalkulator-gred-akhir.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Semua",
+  "all_title": "Semua kategori",
+  "more": "Lagi",
+  "close": "Tutup",
+  "home": "Laman utama",
+  "search_ph": "Cari kalkulator",
+  "search_main_ph": "Cth: cukai, KWSP",
+  "search_cat_ph": "Cari: {ex}",
+  "search_btn": "Cari",
+  "see_subcats": "Subkategori",
+  "no_result": "Tiada hasil dalam kategori ini.",
+  "main_h1_html": "<em>Kalkulator</em> untuk Malaysia",
+  "main_lead": "Cukai pendapatan, KWSP, cukai jalan, SST dan pinjaman rumah — percuma, tanpa perlu mendaftar, boleh guna di telefon.",
+  "cnt_calcs": "kalkulator",
+  "cnt_exams": "peperiksaan dengan skema jawapan",
+  "cnt_year": "kadar baharu sebaik diumumkan",
+  "mo_aria": "Cara ia berfungsi",
+  "mo_steps": [
+   "Langkah 1",
+   "Langkah 2",
+   "Langkah 3"
+  ],
+  "mo_t1": "Masukkan maklumat anda.",
+  "mo_f1a": "Gaji bulanan (RM)",
+  "mo_f1a_v": 5000,
+  "mo_f1b": "Tahun taksiran",
+  "mo_t2": "Lihat keputusan serta-merta.",
+  "mo_f2": "Setiap baris pengiraan ditunjukkan",
+  "mo_t3": "Simpan, bandingkan dan pasang sebagai aplikasi.",
+  "mo_f3a": "⤓ Aplikasi kategori",
+  "mo_f3a_v": "Boleh guna di luar talian",
+  "mo_f3b": "☆ Disimpan",
+  "mo_f3b_v": "Kekal dalam peranti ini",
+  "sec_new": "Baru dikemas kini",
+  "sec_new_sd": "Kalkulator yang terakhir kami semak",
+  "sec_top": "Paling banyak digunakan",
+  "sec_top_sd": "Percuma dan tanpa perlu mendaftar.",
+  "sec_topic": "Ikut topik",
+  "sec_topic_sd": "Pilih apa yang anda mahu kira sekarang",
+  "sec_cat": "Ikut kategori",
+  "sec_cat_sd": "Semua kategori untuk Malaysia",
+  "sec_about": "Tentang Hong Life Calculators",
+  "about": "Kalkulator yang dibina berdasarkan peraturan dan kadar rasmi Malaysia — akta dan peraturan kerajaan, LHDN, KWSP, PERKESO dan JPJ. Pengiraan berjalan dalam peranti anda dan tidak perlu mendaftar.",
+  "sec_share": "Simpan & kongsi",
+  "share_lead": "Simpan supaya mudah dijumpai semula, atau hantar kepada orang yang memerlukannya.",
+  "pick_tag": "Pilihan",
+  "pick_btn": "Kira sekarang →",
+  "use_now": "Buka →",
+  "use_now_btn": "Guna sekarang",
+  "app_btn": "⤓ Pasang aplikasi",
+  "fav_btn": "☆ Simpan",
+  "fav_on": "★ Disimpan",
+  "share_btn": "↗ Kongsi",
+  "copied": "Pautan disalin",
+  "insta_tip": "Pautan disalin — tampal di Instagram (story atau bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-mel",
+   "sms": "SMS",
+   "fav": "☆ Simpan",
+   "copy": "Salin pautan"
+  },
+  "chips_card": [
+   "Percuma",
+   "Tanpa daftar"
+  ],
+  "chip_top": "Popular",
+  "uses_default": [
+   "Kira pantas dari telefon",
+   "Simpan dan bandingkan kemudian"
+  ],
+  "sub_default": "Masukkan maklumat anda dan lihat keputusan serta-merta.",
+  "cat_n": "kalkulator",
+  "cat_year": "kadar baharu sebaik diumumkan",
+  "cat_zero": "pendaftaran",
+  "cat_steps": [
+   "Masukkan maklumat anda",
+   "Lihat keputusan serta-merta",
+   "Pasang aplikasi kategori dan guna di luar talian"
+  ],
+  "sub_type": "Jenis",
+  "sub_ex": "Contoh",
+  "tab_all": "Semua",
+  "tab_calc": "Kalkulator",
+  "tab_ex": "Jadual & panduan",
+  "sort_top": "Paling popular",
+  "sort_new": "Terkini",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Kalkulator disimpan",
+  "saved_empty": "Ketik ☆ Simpan pada mana-mana kalkulator dan ia akan muncul di sini.",
+  "saved_note": "Hanya disimpan dalam peranti ini.",
+  "other_cats": "Kategori lain",
+  "about_cat": "Tentang kategori ini",
+  "en_more": "{n} kalkulator lagi untuk topik ini dalam bahasa Inggeris →",
+  "en_only": "Belum ada kalkulator dalam bahasa Melayu bagi kategori ini. Anda boleh guna versi bahasa Inggeris:",
+  "crumb_cat": "Kategori",
+  "meta_cat": "Kategori",
+  "meta_where": "Boleh guna di",
+  "meta_where_v": "web · Android · iPhone · komputer",
+  "meta_price": "Harga",
+  "meta_price_v": "percuma · tanpa daftar",
+  "chip_updated": "Dikemas kini {y}",
+  "chip_offline": "Boleh guna di luar talian",
+  "how_h": "Cara guna · 3 langkah",
+  "step_lbl": "LANGKAH {n}",
+  "step1": "Isi: {fields}",
+  "step1_default": "Masukkan maklumat anda",
+  "step2": "Lihat keputusan serta-merta, baris demi baris",
+  "step3": "Simpan atau kongsi",
+  "flow_now": "(di sini)",
+  "flow_h": "Langkah seterusnya",
+  "inst_h": "Pasang sebagai aplikasi",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Komputer"
+  ],
+  "inst_android": [
+   "Ketik ⤓ Pasang aplikasi (atau dalam Chrome: menu ⋮ → Pasang apl)",
+   "Sahkan “Pasang”",
+   "Ikon “{cat}” muncul di skrin utama"
+  ],
+  "inst_iphone": [
+   "Buka halaman ini dalam Safari",
+   "Ketik Kongsi (□↑)",
+   "Pilih “Tambah ke Skrin Utama”"
+  ],
+  "inst_pc": [
+   "Dalam Chrome atau Edge, klik ikon pasang di bar alamat",
+   "Atau menu → Pasang apl",
+   "Buka dari menu Mula atau Dock"
+  ],
+  "app_note": "Aplikasi ini menghimpunkan kalkulator “{cat}” dan masih boleh dibuka tanpa internet selepas lawatan pertama.",
+  "similar_h": "Kalkulator serupa",
+  "vis": [
+   "Sekarang",
+   "Hari ini",
+   "Semalam"
+  ],
+  "pop_tab": "Popular",
+  "new_tab": "Terkini",
+  "news_tabs": {
+   "news": "Berita",
+   "dates": "Tarikh peperiksaan",
+   "notices": "Makluman"
+  },
+  "g12_notice": "Makluman terkini",
+  "g12_notice_s": "yang baharu",
+  "g12_faq": "Soalan lazim",
+  "g12_faq_s": "jawapan ringkas",
+  "g12_req": "Minta kalkulator",
+  "g12_req_s": "hantar cadangan",
+  "see_all": "Lihat semua →",
+  "en_lbl": "bahasa Inggeris",
+  "page_n": "Halaman {n}",
+  "notices_h1": "Makluman terkini",
+  "notices_lead": "Halaman yang terakhir kami semak, berserta tarikh semakannya.",
+  "faq_h1": "Soalan lazim",
+  "faq_lead": "Jawapan ringkas tentang cara kalkulator ini berfungsi.",
+  "faq": [
+   [
+    "Adakah kalkulator ini percuma?",
+    "Ya. Semua kalkulator percuma dan boleh digunakan tanpa perlu mendaftar."
+   ],
+   [
+    "Adakah angka yang saya masukkan dihantar ke mana-mana?",
+    "Tidak. Pengiraan berjalan terus dalam pelayar anda."
+   ],
+   [
+    "Dari mana datangnya peraturan dan kadar?",
+    "Daripada sumber rasmi yang dinyatakan pada setiap halaman — contohnya LHDN, KWSP, PERKESO, JPJ, Jabatan Kastam Diraja Malaysia dan undang-undang Malaysia."
+   ],
+   [
+    "Bolehkah keputusannya digunakan sebagai angka rasmi?",
+    "Tidak. Keputusannya anggaran untuk perancangan, bukan nasihat cukai, undang-undang atau pelaburan. Sentiasa semak dengan agensi berkaitan, jabatan sumber manusia atau perunding cukai."
+   ],
+   [
+    "Bagaimana cara menyimpan kalkulator?",
+    "Ketik ☆ Simpan. Kalkulator itu akan muncul dalam “Kalkulator disimpan” pada peranti ini."
+   ],
+   [
+    "Saya jumpa kesilapan. Bagaimana hendak melaporkannya?",
+    "Melalui pautan “Laporkan kesilapan” di bahagian bawah setiap halaman. Kami akan membetulkannya secepat mungkin."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Cuba kalkulator ini:"
+ },
+ "exam": {
+  "home_h1_html": "Peperiksaan <b>& kalkulator gred</b>",
+  "home_lead": "Semakan jawapan peperiksaan awam seperti SPM sedang kami sediakan. Sementara itu, kira gred, markah peperiksaan akhir dan markah ujian anda di sini.",
+  "search_ph": "Cari peperiksaan: SPM…",
+  "rows": [
+   [
+    "Peperiksaan awam",
+    "group:outro,vestibular,servidor,policia,militar,professor,licenca"
+   ],
+   [
+    "Pintasan",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Kalkulator gred",
+    "/my/home/kalkulator-gred.html"
+   ],
+   [
+    "Markah peperiksaan akhir",
+    "/my/home/kalkulator-gred-akhir.html"
+   ],
+   [
+    "Markah ujian",
+    "/my/home/kalkulator-markah-ujian.html"
+   ],
+   [
+    "Purata berwajaran",
+    "/my/math/purata-berwajaran.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "outro": "Peperiksaan awam",
+   "vestibular": "Peperiksaan awam",
+   "servidor": "Peperiksaan awam",
+   "policia": "Peperiksaan awam",
+   "militar": "Peperiksaan awam",
+   "professor": "Peperiksaan awam",
+   "licenca": "Peperiksaan awam"
+  },
+  "tabs": [
+   "Peperiksaan awam",
+   "Semua"
+  ],
+  "tabs_all": "Semua",
+  "names": {
+   "spm": "SPM (Sijil Pelajaran Malaysia)"
+  },
+  "orgs": {
+   "spm": "Lembaga Peperiksaan, KPM"
+  },
+  "notes": {},
+  "k_nof": "{n} daripada {o}",
+  "map_video_q": "jawapan {exam} {year} soalan {q}",
+  "t_and": " dan ",
+  "t_title_n": "Skema jawapan {ex} {y} set {a} dan {b}: semak jawapan anda",
+  "t_title_1": "Skema jawapan {ex} {y} set {a}: semak jawapan anda",
+  "t_title_0": "Skema jawapan {ex} {y}{secs}: semak jawapan anda",
+  "t_desc": "{ex} {y} – {what}. Skema jawapan rasmi{cads}: tandakan jawapan anda pada kertas jawapan dalam talian dan lihat terus berapa yang betul.",
+  "t_desc_cads": " bagi set {c}",
+  "t_nq": "{n} soalan",
+  "t_q": "soalan",
+  "t_cad_h": ": skema jawapan dan semakan",
+  "t_nopt": "{n} pilihan ({a}–{b})",
+  "t_secs": "{s}: soalan {a} hingga {b}",
+  "t_faq_score_q": "Bagaimana {ex} dimarkahkan?",
+  "t_faq_tri_q": "Berapa jawapan betul yang diperlukan dalam {ex} {y}?",
+  "t_faq_tri_a": "Bergantung pada cara pemarkahan: {tri}",
+  "t_years_q": "Tahun {ex} yang mana tersedia di sini?",
+  "t_years_a": "Tahun yang skema jawapan rasminya sudah kami semak mempunyai butang ▶. Tahun lain dipaparkan sebagai “{prep}” sehingga skema rasminya selesai kami semak.",
+  "t_about_ex": "Tentang {ex}",
+  "t_ncad": "{n} set soalan",
+  "t_home_title": "{cat}: kalkulator gred dan semakan peperiksaan | {site}",
+  "t_cad_faq_q": "Bagaimana menyemak jawapan {ex} {y} {cad}?",
+  "t_cad_faq_a": "Buka bahagian “{cad}” dalam halaman ini dan ketik ▶. Kertas jawapan sudah mengandungi skema rasmi bagi set itu{ann}.",
+  "t_cad_faq_ann": "; soalan yang dibatalkan ({q}) dikira betul untuk semua calon",
+  "t_card_only": "Kertas jawapan dengan skema",
+  "t_card_only_note": "Kertas soalan tidak diterbitkan. Tandakan jawapan yang anda pilih semasa peperiksaan, dan keputusannya keluar serta-merta.",
+  "ban_new": "Baharu: skema jawapan {exam} {year}",
+  "ban_sub": "{n} set soalan · skema rasmi · keputusan serta-merta",
+  "solve_h": "Peperiksaan untuk disemak",
+  "solve_sd": "Pilih ikut jenis atau nama peperiksaan",
+  "latest_h": "Baru ditambah",
+  "most_h": "Paling kerap disemak",
+  "most_empty": "Peperiksaan yang paling kerap disemak akan muncul di sini.",
+  "about_h": "Tentang bahagian ini",
+  "about": "Kami hanya menerbitkan skema jawapan yang dikeluarkan secara rasmi oleh penganjur peperiksaan, selepas kami semak dahulu. Anda menandakan jawapan dalam pelayar, tanpa mendaftar, dan terus melihat berapa yang betul. Markah dan gred rasmi hanya ditentukan oleh penganjur peperiksaan. Peperiksaan dalam senarai ini dipaparkan sebagai “sedang disediakan” sehingga semakan kami selesai.",
+  "prep": "sedang disediakan",
+  "resolve": "▶ Semak",
+  "write": "✎ Tulis",
+  "year_col": "Tahun",
+  "files_col": "Soalan & skema jawapan",
+  "tab_all": "Semua",
+  "essay_tab": "Karangan",
+  "list_h1": "{exam} <b>skema jawapan</b> {y0}–{y1}",
+  "list_title": "Skema jawapan {exam} {y0}–{y1}: semak jawapan anda dalam talian",
+  "list_desc": "Skema jawapan rasmi {exam} ({org}): tandakan jawapan anda pada kertas jawapan dalam talian dan lihat terus berapa yang betul.",
+  "chips_org": "{org} · rasmi",
+  "chips_q": "{n} soalan",
+  "chips_opt": "{n} pilihan",
+  "chips_days": "{n} bahagian",
+  "chips_essay": "Karangan",
+  "saved_h": "⭐ Peperiksaan disimpan",
+  "saved_empty": "Ketik ☆ pada sesuatu peperiksaan untuk menyimpannya di sini. Hanya disimpan dalam peranti ini.",
+  "save": "☆ Simpan peperiksaan",
+  "saved": "★ Disimpan",
+  "round_title": "Skema jawapan rasmi {exam} {year}: semak jawapan anda",
+  "round_desc": "Skema jawapan rasmi {exam} {year} ({org}). Tandakan jawapan anda pada kertas jawapan dan lihat terus berapa yang betul.",
+  "round_h1": "{exam} {year} <b>skema jawapan ikut set</b>",
+  "round_lead": "Skema jawapan rasmi {exam} {year} ({org}). Pilih set soalan anda; ▶ Semak membuka kertas jawapan dan keputusannya keluar serta-merta.",
+  "applied": "Peperiksaan pada {d}",
+  "pick_part": "Pilih set soalan anda (tertera pada kertas soalan). ▶ Semak membuka kertas jawapan; selepas selesai ditanda, keputusannya terus dipaparkan.",
+  "file_prova": "Kertas soalan",
+  "file_gab": "Skema jawapan rasmi",
+  "file_essay": "Karangan: tajuk dan teks ada dalam kertas soalan",
+  "official": "fail rasmi",
+  "whole": "▶ {part} penuh · {n} soalan{t}",
+  "r_whole": "Peperiksaan penuh",
+  "map_h": "Jawapan sepintas lalu",
+  "map_hint": "Ketik nombor untuk melihat jawapannya",
+  "map_info": "Ketik nombor untuk melihat jawapan rasmi dan mencari penerangannya.",
+  "annulled": "dibatalkan",
+  "open_item": "tidak dikira",
+  "gab": "Jawapan",
+  "vote_h": "Bagaimana peperiksaan itu?",
+  "vote_note": "Pilihan anda disimpan dalam peranti ini.",
+  "votes": [
+   "Sangat sukar",
+   "Sukar",
+   "Sederhana",
+   "Mudah",
+   "Sangat mudah"
+  ],
+  "how_h": "Bagaimana peperiksaan {exam} {year}",
+  "how_resolver_h": "Cara “Semak” berfungsi",
+  "how_resolver": "Ketik ▶ Semak di sebelah set soalan anda. Tetingkap baharu dibuka dengan kertas jawapan dan jam. Tandakan jawapan yang anda pilih semasa peperiksaan, kemudian ketik “Selesai” untuk terus melihat berapa yang betul.",
+  "tri_h": "Mengapa markah tidak sama dengan bilangan jawapan betul",
+  "tri": "Jika peperiksaan menggunakan markah berbeza bagi setiap soalan atau formula lain, markahnya tidak sama dengan bilangan jawapan betul. Oleh itu kami memaparkan bilangan betul, salah dan kosong.",
+  "faq": [
+   [
+    "Dari mana datangnya skema jawapan?",
+    "Daripada skema jawapan rasmi yang dikeluarkan oleh {org}. Soalan yang dibatalkan dikira betul."
+   ],
+   [
+    "Bolehkah saya menyemak sebahagian sahaja?",
+    "Boleh. Anda boleh menekan “Selesai” pada bila-bila masa; soalan yang belum ditanda dikira kosong."
+   ],
+   [
+    "Set soalan saya berbeza. Masih boleh?",
+    "Pilih set soalan anda dalam senarai: setiap set mempunyai skema sendiri kerana susunan soalannya berbeza."
+   ],
+   [
+    "Adakah keputusan ini menunjukkan saya lulus?",
+    "Tidak. Anda hanya melihat bilangan jawapan betul. Gred dan keputusan rasmi ditentukan oleh penganjur peperiksaan."
+   ]
+  ],
+  "other_years": "{exam}: tahun lain",
+  "see_also": "Lihat juga",
+  "src": "Sumber: {org} – skema jawapan rasmi ({lic}).",
+  "lang_choice": "Bahasa asing",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Jeda",
+  "r_resume": "Sambung",
+  "r_side": "⧉ Bersebelahan",
+  "r_newtab": "Buka soalan dalam tab baharu",
+  "r_close": "✕ Tutup",
+  "r_finish": "Selesai",
+  "r_card": "Kertas jawapan",
+  "r_card_hint": "Tandakan jawapan anda. Ketik sekali lagi untuk memadam tanda.",
+  "r_done": "Semua sudah ditanda!",
+  "r_done_s": "Selesaikan sekarang atau semak sekali lagi.",
+  "r_done_go": "Semak sekarang",
+  "r_done_no": "Semak semula",
+  "r_tools": {
+   "view": "Lihat",
+   "tx": "T Teks",
+   "pen": "✎ Pensel",
+   "pen2": "Pen merah",
+   "ul": "Garis bawah",
+   "hl": "Penyerlah",
+   "er": "Pemadam",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Padam semua"
+  },
+  "r_page": "hlm.",
+  "r_iframe_note": "Soalan dibuka dari laman rasmi. Jika tidak dipaparkan di sini, guna “Buka soalan dalam tab baharu” atau “Bersebelahan”. Pensel dan penyerlah melukis pada lapisan nota di atasnya.",
+  "r_nopdf": "Kertas soalan peperiksaan ini tidak diterbitkan. Tandakan di sebelah kanan jawapan yang anda pilih semasa peperiksaan: semakannya menggunakan skema jawapan rasmi.",
+  "r_res_h": "Keputusan",
+  "r_ok": "Betul",
+  "r_wrong": "Salah",
+  "r_blank": "Kosong",
+  "r_by_area": "Ikut bahagian",
+  "r_wrong_list": "Salah atau kosong",
+  "r_redo": "Ulang yang salah sahaja",
+  "r_again": "Mula dari awal",
+  "r_video": "▶ Cari video penerangan",
+  "r_video_q": "jawapan {exam} {year} soalan {q}",
+  "r_sisu": "Kira gred",
+  "r_hist_h": "Sejarah",
+  "r_hist_empty": "Keputusan semakan anda akan muncul di sini.",
+  "r_autosave_h": "Disimpan secara automatik",
+  "r_autosave": [
+   "Tanda jawapan dan baki masa disimpan: lain kali akan muncul “Sambung”.",
+   "Coretan pensel dan penyerlah disimpan bagi setiap peperiksaan.",
+   "Setiap semakan masuk ke dalam sejarah, lengkap dengan “Ulang yang salah sahaja”."
+  ],
+  "r_continue": "Ada semakan yang belum selesai. Mahu sambung dari kali terakhir?",
+  "r_continue_yes": "Sambung",
+  "r_continue_no": "Mula dari awal",
+  "r_other_years": "Peperiksaan yang sama, tahun lain",
+  "r_timeup": "Masa tamat. Peperiksaan sudah disemak.",
+  "r_annulled_note": "Soalan yang dibatalkan dikira betul.",
+  "e_title": "{exam} {year} · Karangan",
+  "e_start": "Mula",
+  "e_theme": "Tajuk",
+  "e_theme_note": "Tajuk dan teks ada dalam kertas soalan rasmi. Buka kertas itu untuk membaca arahannya.",
+  "e_open_pdf": "Buka kertas soalan rasmi",
+  "e_open_rubric": "Kriteria pemarkahan rasmi",
+  "e_sheet": "Kertas karangan",
+  "e_lines": "{n} baris",
+  "e_modes": [
+   "Baris",
+   "✎ Pensel",
+   "⌨ Papan kekunci"
+  ],
+  "e_ph": "Tulis di sini seperti pada kertas rasmi…",
+  "e_count": "{l} baris · {w} patah perkataan",
+  "e_limit": "{lim}",
+  "e_send": "Selesai dan beri markah",
+  "e_self_h": "Nilai sendiri dengan kriteria rasmi",
+  "e_self_note": "Bagi setiap kriteria, pilih tahap yang dicapai oleh karangan anda mengikut kriteria pemarkahan rasmi.",
+  "e_total": "Anggaran markah",
+  "e_tips_h": "Sebelum selesai",
+  "e_video": "▶ Video tentang karangan",
+  "e_video_q": "{exam} {year} karangan",
+  "e_clear": "Padam kertas",
+  "e_saved": "Draf disimpan dalam peranti ini",
+  "side_upcoming": "📅 Peperiksaan akan datang",
+  "side_upcoming_sm": "· tarikh rasmi",
+  "side_solve": "⭐ Semak sekarang",
+  "side_saved": "⭐ Peperiksaan disimpan",
+  "solve_slug": "semak-jawapan.html",
+  "essay_slug": "karangan.html",
+  "upcoming": []
+ }
+}

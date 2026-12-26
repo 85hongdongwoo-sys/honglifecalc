@@ -1,0 +1,938 @@
+{
+ "cc": "br",
+ "lang": "pt-BR",
+ "exam": "Encceja",
+ "slug": "encceja",
+ "group": "outro",
+ "group_local": "Certificação",
+ "org": "Inep",
+ "official_url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/provas-e-gabaritos",
+ "applicants": null,
+ "license": {
+  "level": "○",
+  "text": "CC BY-ND 3.0 (portal gov.br/inep: \"Todo o conteúdo deste site está publicado sob a licença Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada\")",
+  "src": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja/provas-e-gabaritos",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Ensino Médio: 4 áreas com 30 questões cada (alternativas A–D). A aprovação por área usa a nota oficial na escala do Encceja; aqui você vê o número de acertos."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Encceja Nacional 2026 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": "2026-08-23",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2026_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "C",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2026_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Encceja Nacional 2025 · Ensino Médio · Prova I - Manhã · Ciências da Natureza e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências da Natureza e suas Tecnologias",
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_natureza.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "A",
+    "C",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "D",
+    "D",
+    "D",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_natureza.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Encceja Nacional 2025 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "C",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "C",
+    "A",
+    "D",
+    "D",
+    "C",
+    "D",
+    "C",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "C",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Encceja Nacional 2025 · Ensino Médio · Prova IV - Tarde · Ciências Humanas e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências Humanas e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_humanas.pdf"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "D",
+    "D",
+    "C",
+    "C",
+    "A",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2025_GB_EM_ciencias_humanas.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Encceja Nacional 2024 · Ensino Médio · Prova I - Manhã · Ciências da Natureza e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências da Natureza e suas Tecnologias",
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_ciencias_natureza.pdf"
+    }
+   ],
+   "key": [
+    "D",
+    "D",
+    "B",
+    "D",
+    "A",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_ciencias_natureza.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Encceja Nacional 2024 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "D",
+    "B",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "D",
+    "A",
+    "D",
+    "D",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "C",
+    "A",
+    "D",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Encceja Nacional 2024 · Ensino Médio · Prova III - Tarde · Linguagens, Códigos e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Linguagens, Códigos e suas Tecnologias",
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_linguagens.pdf"
+    }
+   ],
+   "key": [
+    "A",
+    "D",
+    "A",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "A",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "D",
+    "D",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2024_GB_EM_linguagens.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Encceja Nacional 2023 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2023_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "D",
+    "A",
+    "D",
+    "A",
+    "D",
+    "D",
+    "C",
+    "C",
+    "A",
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "D",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "A",
+    "B",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2023_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-25",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "review_note_local": "공식 파일 표지에 \"Amarela\" 표기 — 색깔별 시험지가 따로 있을 수 있음, 검토 필요",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Encceja Nacional 2022 · Ensino Médio · Prova I - Manhã · Ciências da Natureza e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências da Natureza e suas Tecnologias",
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_natureza.pdf"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "D",
+    "A",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "D",
+    "A",
+    "A",
+    "D",
+    "C",
+    "C",
+    "B",
+    "C",
+    "D",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_natureza.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Encceja Nacional 2022 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "A",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "A",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Encceja Nacional 2022 · Ensino Médio · Prova IV - Tarde · Ciências Humanas e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências Humanas e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_humanas.pdf"
+    }
+   ],
+   "key": [
+    "B",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "A",
+    "D",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2022_GB_EM_ciencias_humanas.pdf",
+   "key_checked": "2026-12-23",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Encceja Nacional 2020 · Ensino Médio · Prova I - Manhã · Ciências da Natureza e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências da Natureza e suas Tecnologias",
+     "from": 1,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_PV_EM_ciencias_natureza.pdf",
+     "label_local": "Caderno Ciências da Natureza e suas Tecnologias"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_natureza.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "A",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "D",
+    "C",
+    "D",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_natureza.pdf",
+   "key_checked": "2026-12-25",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Encceja Nacional 2020 · Ensino Médio · Prova II - Manhã · Matemática e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Matemática e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_PV_EM_matematica.pdf.pdf",
+     "label_local": "Caderno Matemática e suas Tecnologias"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_matematica.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "A",
+    "D",
+    "D",
+    "A",
+    "D",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_matematica.pdf",
+   "key_checked": "2026-12-25",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Encceja Nacional 2020 · Ensino Médio · Prova IV - Tarde · Ciências Humanas e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências Humanas e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_PV_EM_ciencias_humanas.pdf",
+     "label_local": "Caderno Ciências Humanas e suas Tecnologias"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_humanas.pdf"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "A",
+    "B",
+    "D",
+    "D",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/encceja/provas_e_gabaritos/2020_GB_EM_ciencias_humanas.pdf",
+   "key_checked": "2026-12-25",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "review_note_local": "2020 연도 목록 페이지에 시험지·정답 둘 다 있음(시험지 주소는 목록 페이지에서 확인). 실제 시행 날짜는 공식 문서에서 확인 못 함.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "Encceja Nacional 2019 · Ensino Médio · Prova IV - Tarde · Ciências Humanas e suas Tecnologias",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Ciências Humanas e suas Tecnologias",
+     "from": 31,
+     "to": 60
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://download.inep.gov.br/educacao_basica/encceja/gabaritos/brasil/2019/medio/EM_PROVA_IV_CHT_TARDE.pdf"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "B",
+    "A",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "A",
+    "D",
+    "D",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "A",
+    "C",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://download.inep.gov.br/educacao_basica/encceja/gabaritos/brasil/2019/medio/EM_PROVA_IV_CHT_TARDE.pdf",
+   "key_checked": "2026-12-25",
+   "read_note_local": "공식 PDF를 번호별 목록과 이어 쓴 글자열 두 형태로 읽어 대조, 일치. 30칸.",
+   "merged_from": [
+    "_add2"
+   ]
+  }
+ ],
+ "todo_local": "이번 작업 예산(브라질 WebFetch ~40회)을 ENEM 2024~2026 전 caderno에 써서 미작성. Inep 공식 provas-e-gabaritos에 정답 공개됨(뉴스: agenciagov 2025-08 'divulgados os gabaritos do Encceja 2025'). Inep 자료라 CC BY-ND 3.0 재게시 가능할 것으로 보이나 확인 전이라 rehost=false. [2026-12-25] 남은 5개(2023 EM 수학, 2020 EM 자연·수학·인문, 2019 EM 인문) Inep 공식 GB PDF와 대조 — 전부 일치.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add2",
+   "note": "2차 작업. 공식 연도 탭: 2026·2025·2024·2023·2022·2020·2019·2018·2017(2021 탭 없음 = 그해 미시행으로 보임). 2022년 이후 목록 페이지에는 정답·작문 주제만 있고 시험지는 없음(2020은 시험지 있음). 못 읽은 것: 2026 자연·언어·인문, 2025 언어, 2024 인문, 2023 자연·언어·인문, 2022 언어, 2020 언어, 2019 자연·수학·언어, 2017·2018 전부, 초등(EF) 전부 — 정답 PDF 주소가 검색에 안 떠 도구가 열지 못함. 2026 시행일 2026-08-23(정부 통신사 기사)."
+  }
+ ]
+}

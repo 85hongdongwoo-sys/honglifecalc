@@ -1,0 +1,313 @@
+{
+ "cc": "de",
+ "exam": "Heilpraktikerüberprüfung (beschränkt auf das Gebiet der Psychotherapie) – schriftliche Kenntnisüberprüfung",
+ "slug": "heilpraktiker-psychotherapie",
+ "lang": "de-DE",
+ "group": "licenca",
+ "group_local": "Heilkunde-Erlaubnis",
+ "org": "Gesundheitsämter der Länder (Lösungsschlüssel veröffentlicht u. a. vom Landratsamt München und vom Land Niedersachsen)",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Amtliche Lösungsschlüssel öffentlich; Fragebögen nicht frei veröffentlicht (LRA München: 'Auslagen Prüfungsfragen' 60 Euro)",
+  "src": "https://www.landkreis-muenchen.de/buergerservice/dienstleistung/heilpraktikerueberpruefung-schritt-ii/",
+  "rehost": false
+ },
+ "scale_table_src": null,
+ "checked": "2026-12-23",
+ "official_url": "https://stadt.muenchen.de/infos/heilpraktikerwesen.html",
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "n_items": 28,
+  "pass_rule": {
+   "min_correct": 21,
+   "percent": 75,
+   "verified": false
+  },
+  "notes_local": "28 Multiple-Choice-Fragen, Einfach- und Mehrfachauswahl. Termine im März und Oktober. key_items: je Frage ein Eintrag. 'AE' = beide Buchstaben ankreuzen (Mehrfachauswahl); 'A|C' = A oder C wird gewertet (laut Lösungsschlüssel 'oder'); '*' = jede Antwort A–E wird gewertet ('1 aus 5'); '2of:ADE' = zwei beliebige der drei ('2 aus 3'); 'B+1of:ACDE' = B plus eine weitere aus A,C,D,E."
+ },
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Oktober 2026 · Gruppe A",
+   "date": "2026-10-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Schriftliche Kenntnisüberprüfung",
+     "from": 1,
+     "to": 28
+    }
+   ],
+   "files": [
+    {
+     "kind": "loesung",
+     "url": "https://stadt.muenchen.de/dam/jcr:b6640a58-d427-4fd8-b15f-92ce2f7d2372/loesung_psych_a.pdf",
+     "label_local": "Lösungsschlüssel Oktober 2026 · Gruppe A"
+    }
+   ],
+   "key": [
+    "A",
+    "BD",
+    "E",
+    "B",
+    "A",
+    "C",
+    "C",
+    "AE",
+    "CE",
+    "DE",
+    "A",
+    "BE",
+    "D",
+    "E",
+    "C",
+    "C",
+    "BE",
+    "D",
+    "CD",
+    "CE",
+    "E",
+    "E",
+    "B",
+    "BD",
+    "B",
+    "A",
+    "C",
+    "B"
+   ],
+   "annulled": [],
+   "key_src": "https://stadt.muenchen.de/dam/jcr:b6640a58-d427-4fd8-b15f-92ce2f7d2372/loesung_psych_a.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2026,
+   "label_local": "Oktober 2026 · Gruppe B",
+   "date": "2026-10-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Schriftliche Kenntnisüberprüfung",
+     "from": 1,
+     "to": 28
+    }
+   ],
+   "files": [
+    {
+     "kind": "loesung",
+     "url": "https://stadt.muenchen.de/dam/jcr:ae74b3cf-08f7-46aa-9012-1cae74e2eea7/loesung_psych_b.pdf",
+     "label_local": "Lösungsschlüssel Oktober 2026 · Gruppe B"
+    }
+   ],
+   "key": [
+    "CE",
+    "C",
+    "CE",
+    "DE",
+    "CD",
+    "A",
+    "B",
+    "E",
+    "BD",
+    "C",
+    "D",
+    "BE",
+    "C",
+    "A",
+    "BE",
+    "E",
+    "E",
+    "B",
+    "C",
+    "C",
+    "B",
+    "A",
+    "A",
+    "AE",
+    "B",
+    "D",
+    "E",
+    "BD"
+   ],
+   "annulled": [],
+   "key_src": "https://stadt.muenchen.de/dam/jcr:ae74b3cf-08f7-46aa-9012-1cae74e2eea7/loesung_psych_b.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2026,
+   "label_local": "März 2026 · Gruppe B",
+   "date": "2026-03-18",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Schriftliche Kenntnisüberprüfung",
+     "from": 1,
+     "to": 28
+    }
+   ],
+   "files": [
+    {
+     "kind": "loesung",
+     "url": "https://soziales.niedersachsen.de/download/226887/HP_Psych_2026-03-18_Gruppe_B_Loesungsschluessel.pdf.pdf",
+     "label_local": "Lösungsschlüssel März 2026 · Gruppe B"
+    }
+   ],
+   "key": [
+    "A",
+    "E",
+    "CD",
+    "BE",
+    "D",
+    "D",
+    "D",
+    "B",
+    "B",
+    "D",
+    "BE",
+    "AE",
+    "D",
+    "B",
+    "CE",
+    "DE",
+    "C",
+    "E",
+    "A",
+    "AC",
+    "D",
+    "BC",
+    "BD",
+    "D",
+    "D",
+    "AC",
+    "BD",
+    "A"
+   ],
+   "annulled": [],
+   "key_src": "https://soziales.niedersachsen.de/download/226887/HP_Psych_2026-03-18_Gruppe_B_Loesungsschluessel.pdf.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2025,
+   "label_local": "Oktober 2025 · Gruppe A",
+   "date": "2025-10-08",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Schriftliche Kenntnisüberprüfung",
+     "from": 1,
+     "to": 28
+    }
+   ],
+   "files": [
+    {
+     "kind": "loesung",
+     "url": "https://www.landkreis-muenchen.de/fileadmin/user_upload/Loesungsschluessel_Heilpraktikerpruefung_2025/HP_Psych_2025-10-08_Gruppe_A_Loesungsschluessel_final.pdf",
+     "label_local": "Lösungsschlüssel Oktober 2025 · Gruppe A"
+    }
+   ],
+   "key": [
+    "D",
+    "D|E",
+    "2of:BCD",
+    "C",
+    "B",
+    "A",
+    "D",
+    "AE",
+    "C",
+    "E",
+    "B",
+    "BE",
+    "E",
+    "AC",
+    "B",
+    "C",
+    "B+1of:ACDE",
+    "B",
+    "D",
+    "A",
+    "A",
+    "BC",
+    "AE",
+    "C",
+    "CE",
+    "BE",
+    "C",
+    "D"
+   ],
+   "annulled": [],
+   "key_src": "https://www.landkreis-muenchen.de/fileadmin/user_upload/Loesungsschluessel_Heilpraktikerpruefung_2025/HP_Psych_2025-10-08_Gruppe_A_Loesungsschluessel_final.pdf",
+   "key_checked": "2026-12-23",
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "Oktober 2024 · Gruppe A",
+   "date": "2024-10-09",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple Choice",
+     "from": 1,
+     "to": 28
+    }
+   ],
+   "files": [
+    {
+     "kind": "loesung",
+     "url": "https://berlin.de/ba-lichtenberg/auf-einen-blick/buergerservice/gesundheit/hp-psych_2024-10-09_gruppe-a_loesungsschluessel.pdf",
+     "label_local": "Lösungsschlüssel Gruppe A (Berlin-Lichtenberg)"
+    }
+   ],
+   "key": [
+    "D",
+    "E",
+    "A",
+    "B",
+    "A",
+    "B",
+    "BC",
+    "D",
+    "D",
+    "B",
+    "CD",
+    "E",
+    "B",
+    "BD",
+    "D",
+    "C",
+    "AD",
+    "E",
+    "C",
+    "AC",
+    "E",
+    "E",
+    "AE",
+    "A",
+    "B",
+    "BC",
+    "D",
+    "AD"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://berlin.de/ba-lichtenberg/auf-einen-blick/buergerservice/gesundheit/hp-psych_2024-10-09_gruppe-a_loesungsschluessel.pdf",
+   "key_checked": "2026-12-23",
+   "verify_local": "2회 판독 일치",
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "합격선 75%(21/28)는 연방 지침 기준, 오늘 원문 미확인(verified=false). 2026-03 그룹 A, 2025-10 그룹 B 정답 PDF는 검색으로 못 찾음. stadt.muenchen.de loesung_psych_a/b 파일은 주소가 회차마다 덮어써질 수 있음(오늘은 2026-10-14). 서술·구술(mündlich) 부분은 채점 기준 공개 없음 → essay_parts 없음. 정답은 WebFetch 요약 기반이니 원본 대조 권장.",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "표기: \"AC\"=복수 정답 모두 표시, \"A/C\"=둘 중 하나 정답(oder), \"*\"=모든 답 인정(1 aus 5). key_rules 참고. \"B+\"=B 필수 + 1개 추가(key_rules)."
+  }
+ ]
+}

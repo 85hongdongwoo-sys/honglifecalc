@@ -1,0 +1,1549 @@
+{
+ "rounds": {
+  "2025|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Forces",
+    "why": "The normal force is the push a surface gives back to an object touching it. 'Normal' means perpendicular, so it always acts at right angles to the surface, even when that surface is tilted.",
+    "wrong": {
+     "A": "On a slope the normal force balances only part of the weight, and it is not vertical.",
+     "C": "A contact force parallel to the surface is friction, not the normal force.",
+     "D": "Resisting sliding along a surface is what friction does."
+    },
+    "key": [
+     "Normal force",
+     "Contact forces"
+    ],
+    "summary": "Normal force is always perpendicular to the surface."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Gravitation",
+    "why": "Newton’s law says that the force is proportional to the product of the two masses. It is also inversely proportional to the square of the distance between their centres. Written as a formula, F = GMm/r².",
+    "wrong": {
+     "A": "This gives the weight of an object in a known field, not the general law.",
+     "B": "This is the constant from Kepler’s third law (T²/r³), not a force.",
+     "D": "This is the net force needed for circular motion."
+    },
+    "key": [
+     "Universal gravitation",
+     "Inverse square law"
+    ],
+    "summary": "F = GMm/r²."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Magnetism",
+    "why": "The crosses show a field going into the page. With the right-hand rule, positive charge moving right in a field into the page feels a force up the page. The proton is positive, so it curves upwards.",
+    "wrong": {
+     "B": "The force is always at right angles to the field, so it cannot point into the page.",
+     "C": "Down the page is the direction for a negative charge, such as an electron.",
+     "D": "The force is always at right angles to the field, so it cannot point out of the page."
+    },
+    "key": [
+     "Right-hand rule",
+     "Force on a moving charge"
+    ],
+    "summary": "Right × into the page gives up the page."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Electromagnetic waves",
+    "why": "An electromagnetic wave is a pair of oscillating fields, one electric and one magnetic. These fields are always at right angles to each other and to the direction of travel, whatever the frequency or medium.",
+    "wrong": {
+     "A": "Electromagnetic waves travel through a vacuum, so no medium is needed.",
+     "B": "3 × 10⁸ m s⁻¹ is the speed in a vacuum; light is slower in glass or water.",
+     "C": "They are transverse, so they travel at right angles to the charge's oscillation, not along it."
+    },
+    "key": [
+     "Transverse waves",
+     "Perpendicular E and B fields"
+    ],
+    "summary": "E and B fields are always mutually perpendicular."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Gravity and orbits",
+    "why": "Kepler's third law says T² ∝ r³, so T ∝ r^(3/2). Making the radius 4 times larger gives a period 4^(3/2) = √64 = 8 times longer.",
+    "wrong": {
+     "A": "This treats period as directly proportional to radius.",
+     "C": "This squares the factor of 4 instead of raising it to the power 3/2.",
+     "D": "64 is the factor for T², so the square root still has to be taken."
+    },
+    "key": [
+     "Kepler's third law"
+    ],
+    "summary": "T ∝ r^(3/2), so 4 times the radius gives 8 times the period."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Special relativity",
+    "why": "An inertial frame is one that is not accelerating. A plane flying at constant velocity keeps the same speed and direction, so its acceleration is zero and its frame is inertial.",
+    "wrong": {
+     "A": "A falling ball accelerates downwards due to gravity.",
+     "B": "A boat that is slowing down is accelerating (its velocity is changing).",
+     "D": "Going around a circle changes direction constantly, so the car accelerates even at a steady speed."
+    },
+    "key": [
+     "Inertial frame of reference"
+    ],
+    "summary": "Constant velocity means an inertial frame."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Atomic models",
+    "why": "Rutherford pictured electrons orbiting a tiny dense nucleus but put no limits on the orbits. Bohr's new idea was that electrons can only be in certain allowed orbits, each with a fixed energy.",
+    "wrong": {
+     "A": "Both models have a dense nucleus, so this does not separate them.",
+     "B": "Neutrons were discovered later and were not part of Bohr's change to the model.",
+     "D": "An electron cloud belongs to the later quantum mechanical model."
+    },
+    "key": [
+     "Bohr model",
+     "Quantised orbits"
+    ],
+    "summary": "Bohr added fixed, allowed electron orbits."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Electric fields",
+    "why": "Field lines show the direction of the force on a positive charge. An electron is negative, so its force points the opposite way. In a uniform field the force is constant, so the electron accelerates instead of drifting at a steady speed.",
+    "wrong": {
+     "A": "It does move towards the positive plate, but a constant force makes it speed up.",
+     "B": "The field here is electric, so magnetic field lines are irrelevant.",
+     "D": "Attraction to one plate and repulsion from the other act in the same direction, so they add and don't cancel."
+    },
+    "key": [
+     "Uniform electric field",
+     "Force on a negative charge"
+    ],
+    "summary": "Electrons accelerate against the electric field direction."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Standard Model",
+    "why": "W bosons, along with Z bosons, carry the weak force. This force can change one type of quark into another, which is what happens in beta decay.",
+    "wrong": {
+     "A": "Gravity is not explained by the Standard Model's gauge bosons.",
+     "B": "Gluons carry the strong force.",
+     "C": "Photons carry the electromagnetic force."
+    },
+    "key": [
+     "Gauge bosons",
+     "Weak force"
+    ],
+    "summary": "The W boson carries the weak force."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Circular motion",
+    "why": "The string tension supplies the centripetal force, so F = mv²/r. Rearranging gives v = √(Fr/m) = √(4.8 × 0.60 ÷ 0.50) = √5.76 = 2.4 m s⁻¹.",
+    "wrong": {
+     "A": "This does not satisfy mv²/r = 4.8 N; a speed of 2.0 m s⁻¹ would need only about 3.3 N.",
+     "C": "A speed of 4.0 m s⁻¹ would need a tension of about 13 N.",
+     "D": "5.8 is v² before the square root is taken."
+    },
+    "key": [
+     "Centripetal force",
+     "v = √(Fr/m)"
+    ],
+    "summary": "v = √(4.8 × 0.60 / 0.50) = 2.4 m s⁻¹."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Electromagnetic induction",
+    "why": "Faraday's law gives the EMF size as N ΔΦ/Δt. Time is on the bottom of that fraction, so a longer push means a smaller EMF. That is an inverse relationship.",
+    "wrong": {
+     "A": "A larger area gives a larger flux change, which increases the EMF.",
+     "B": "A stronger magnet also gives a larger flux change and a larger EMF.",
+     "C": "EMF is directly proportional to the number of coils."
+    },
+    "key": [
+     "Faraday's law"
+    ],
+    "summary": "EMF ∝ 1/Δt."
+   },
+   {
+    "n": 12,
+    "answer": "B",
+    "area": "Magnetism",
+    "why": "The angle in F = BIL sin θ is the angle between the wire and the field. Here the field goes into the page and the wire turns within the page, so that angle is always 90°. The force stays at 1.5 × 10⁻³ × 2.4 × 0.2 = 7.2 × 10⁻⁴ N.",
+    "wrong": {
+     "A": "The force would be zero only if the wire were parallel to the field.",
+     "C": "This treats the marked θ as the angle between the wire and the field.",
+     "D": "The angle with the field never changes, so the force does not decrease."
+    },
+    "key": [
+     "Force on a current-carrying wire"
+    ],
+    "summary": "The wire is always at 90° to the field."
+   },
+   {
+    "n": 13,
+    "answer": "D",
+    "area": "Projectile motion",
+    "why": "The horizontal part of the launch velocity is next to the angle, so use cosine. vₓ = 31 cos 28° = 27.4, or about 27 m s⁻¹.",
+    "wrong": {
+     "A": "This is 31 sin 28°, the vertical component.",
+     "B": "This doesn't match either component of the launch velocity.",
+     "C": "This is lower than 31 cos 28°, which gives 27 m s⁻¹."
+    },
+    "key": [
+     "Vector components"
+    ],
+    "summary": "vₓ = 31 cos 28° ≈ 27 m s⁻¹."
+   },
+   {
+    "n": 14,
+    "answer": "A",
+    "area": "Projectile motion",
+    "why": "Only the vertical velocity affects the height: u_y = 31 sin 28° = 14.6 m s⁻¹. At the top the vertical velocity is zero, so h = u_y²/(2g) = 14.6² ÷ (2 × 9.8) ≈ 11 m.",
+    "wrong": {
+     "B": "This leaves the 2 out of 2g.",
+     "C": "This comes from using the horizontal component instead of the vertical one.",
+     "D": "This uses the full 31 m s⁻¹ as if the launch were straight up."
+    },
+    "key": [
+     "Maximum height",
+     "u_y²/(2g)"
+    ],
+    "summary": "h = (31 sin 28°)² / 19.6 ≈ 11 m."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Photoelectric effect",
+    "why": "The photoelectric equation is E_k = hf − W. Plotted against frequency, this is a straight line with gradient h. So every metal has the same theoretical gradient, Planck's constant, 6.6 × 10⁻³⁴ J s.",
+    "wrong": {
+     "B": "A value in joules fits a work function or energy, not a gradient.",
+     "C": "J Hz⁻¹ is a valid unit, but this value ignores the powers of ten on the axes.",
+     "D": "A value in hertz would be a frequency, such as a threshold frequency."
+    },
+    "key": [
+     "Photoelectric equation",
+     "Planck's constant"
+    ],
+    "summary": "The gradient of E_k against f is h."
+   },
+   {
+    "n": 16,
+    "answer": "B",
+    "area": "Photoelectric effect",
+    "why": "The work function is Planck’s constant times the threshold frequency, W = hf₀. On the graph R starts at about 2 × 10¹⁴ Hz and X at about 3.5 × 10¹⁴ Hz. R has the lower threshold frequency, so its work function is smaller.",
+    "wrong": {
+     "A": "It would be zero only if the line passed through the origin.",
+     "C": "The lines cross the frequency axis at different points, so the values differ.",
+     "D": "R has the lower threshold frequency, so its work function is smaller."
+    },
+    "key": [
+     "Work function",
+     "Threshold frequency"
+    ],
+    "summary": "Lower threshold frequency means a smaller work function."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Standard Model",
+    "why": "Mesons and baryons are both hadrons, which means they are built from quarks. A meson is a quark with an antiquark, and a baryon is three quarks, so both are composite and contain at least one quark.",
+    "wrong": {
+     "A": "They have internal parts, so they are not elementary.",
+     "B": "This describes mesons, but an ordinary baryon has three quarks and no antiquark.",
+     "C": "Only baryons have three; mesons have two."
+    },
+    "key": [
+     "Hadrons",
+     "Quarks"
+    ],
+    "summary": "Both are composite particles containing quarks."
+   },
+   {
+    "n": 18,
+    "answer": "A",
+    "area": "Special relativity",
+    "why": "Relativistic momentum is p = γmv. At low speeds it is almost proportional to v. Close to the speed of light γ grows without limit, so the curve becomes steeper and steeper, as in line I.",
+    "wrong": {
+     "B": "This levels off, but momentum has no upper limit.",
+     "C": "Momentum is not constant: it is zero when the object is at rest.",
+     "D": "A straight line is the classical p = mv, which fails at high speeds."
+    },
+    "key": [
+     "Relativistic momentum",
+     "Lorentz factor"
+    ],
+    "summary": "Momentum rises steeply near the speed of light."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Electromagnetic induction",
+    "why": "As the magnet gets closer, more field passes through the coil, so the flux increases. By Lenz’s law the left end of the coil becomes a south pole to repel the approaching south pole. With the winding shown, the right-hand grip rule sends the current down the front of each turn, out of the coil at P and through the resistor to Q.",
+    "wrong": {
+     "B": "The magnet is approaching, so the flux increases.",
+     "C": "This current would make the left end a north pole, which would attract the magnet and break Lenz’s law.",
+     "D": "The flux increases, and the current is in the wrong direction."
+    },
+    "key": [
+     "Lenz’s law",
+     "Magnetic flux"
+    ],
+    "summary": "Flux increases and current flows from P to Q."
+   },
+   {
+    "n": 20,
+    "answer": "C",
+    "area": "Quantum theory",
+    "why": "Classical wave theory predicted ever-increasing emission at short wavelengths, with no peak. Planck could only explain the observed peak by assuming energy is given out in discrete packets of E = hf. The curve is therefore evidence that light is quantised.",
+    "wrong": {
+     "A": "A pure wave model fails to predict the peak.",
+     "B": "The curve shows a spread of many frequencies, not one constant frequency.",
+     "D": "Peak wavelength gets shorter as temperature rises, so the relationship is inverse."
+    },
+    "key": [
+     "Black-body radiation",
+     "Quantisation"
+    ],
+    "summary": "The black-body peak is evidence for quantised light."
+   }
+  ],
+  "2024|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Standard Model",
+    "why": "Baryons are the group of hadrons made from three quarks. Protons (uud) and neutrons (udd) are the best-known examples.",
+    "wrong": {
+     "A": "A positron annihilates with an electron, which is a lepton.",
+     "C": "Baryons are composite because they are made of quarks.",
+     "D": "A charge of 2/3 e belongs to a single up-type quark; baryons have whole-number charges."
+    },
+    "key": [
+     "Baryons",
+     "Quarks"
+    ],
+    "summary": "A baryon is made of three quarks."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Special relativity",
+    "why": "One of Einstein's two postulates is that the speed of light in a vacuum is the same for every inertial observer. It does not matter how fast the source or the observer is moving.",
+    "wrong": {
+     "A": "Photon energy is E = hf, so it falls when frequency decreases.",
+     "B": "This is about the Doppler effect, not a postulate.",
+     "D": "Frequency stays the same when light changes medium; speed and wavelength change."
+    },
+    "key": [
+     "Postulates of special relativity"
+    ],
+    "summary": "The speed of light is the same in every inertial frame."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Gravity",
+    "why": "Use F = GMm/r² = 6.67 × 10⁻¹¹ × 65.0 × 75.0 ÷ 1.50². This gives 1.45 × 10⁻⁷ N, a tiny force because G is so small.",
+    "wrong": {
+     "A": "This is many powers of ten too small for these masses and this distance.",
+     "B": "This leaves out dividing by r².",
+     "C": "This divides by r instead of r²."
+    },
+    "key": [
+     "Newton's law of universal gravitation"
+    ],
+    "summary": "F = GMm/r² = 1.45 × 10⁻⁷ N."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Wave–particle duality",
+    "why": "The double-slit pattern needs a wave explanation, while the photoelectric effect needs a particle explanation. Together they show that the particle model covers only some of light's behaviour, and so does the wave model.",
+    "wrong": {
+     "A": "Waves alone cannot explain why there is a threshold frequency.",
+     "B": "Diffraction is wave behaviour, not particle behaviour.",
+     "D": "Neither experiment tests what can travel through a vacuum."
+    },
+    "key": [
+     "Wave–particle duality"
+    ],
+    "summary": "Neither the wave nor the particle model explains light completely."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Electrostatics",
+    "why": "Coulomb's law is F = kq₁q₂/r². The square of the distance is on the bottom, so the force follows an inverse-square relationship. Doubling the distance, for example, cuts the force to a quarter.",
+    "wrong": {
+     "B": "Moving the charges further apart weakens the force.",
+     "C": "The relationship is inverse, not direct.",
+     "D": "r² appears in Coulomb's law, so they are related."
+    },
+    "key": [
+     "Coulomb's law",
+     "Inverse-square law"
+    ],
+    "summary": "F ∝ 1/r²."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Gravitation",
+    "why": "Field strength is force divided by mass, g = F/m, which is the gradient of the graph. The mass axis is in grams, so 2000 g is 2 kg. Using the last point, g = 100 ÷ 2 = 50 m s⁻².",
+    "wrong": {
+     "A": "0.02 is mass in kilograms divided by force, which is upside down.",
+     "B": "0.05 uses grams instead of kilograms.",
+     "C": "20 is mass in grams divided by force, which is upside down."
+    },
+    "key": [
+     "Gravitational field strength",
+     "Unit conversion"
+    ],
+    "summary": "100 N ÷ 2 kg = 50 m s⁻²."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Inclined planes",
+    "why": "With no friction, the net force is the part of the weight that acts down the slope. F = F_g sin θ = 50.0 × sin 40.0° = 32.1 N.",
+    "wrong": {
+     "B": "This is higher than the 32.1 N given by 50.0 sin 40.0°.",
+     "C": "This is 50.0 cos 40.0°, which is the size of the normal force.",
+     "D": "This is 50.0 tan 40.0°, but the parallel component uses sine."
+    },
+    "key": [
+     "Weight components",
+     "Net force"
+    ],
+    "summary": "Net force = 50.0 sin 40.0° = 32.1 N."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Forces",
+    "why": "Only the horizontal part of the 120 N force matters: 120 cos 60° = 60 N to the right. The other force is 30 N to the left. The net horizontal force is 60 − 30 = 30 N.",
+    "wrong": {
+     "B": "90 N adds the two horizontal forces, but they act in opposite directions.",
+     "A": "This does not come from 120 cos 60°; it is close to 120 sin 60° ≈ 104 N, the vertical part."
+    },
+    "key": [
+     "Vector components",
+     "Net force"
+    ],
+    "summary": "120 cos 60° − 30 = 30 N."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Special relativity",
+    "why": "For someone beside the track, light travels at the same speed in both directions. While it travels, the back of the train moves towards the light and the front moves away. The light has less distance to cover to the back, so it gets there first.",
+    "wrong": {
+     "B": "The front is moving away from the light, so it is reached last.",
+     "C": "t₀ is when the light is switched on, before it has travelled anywhere.",
+     "D": "Only the passenger on the train sees both ends reached at the same time."
+    },
+    "key": [
+     "Relativity of simultaneity"
+    ],
+    "summary": "For the outside observer, the light reaches the back first."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Magnetic force",
+    "why": "The force on a wire is F = BIL sin θ, so 0.0306 must equal BIL. B = 0.0306 ÷ (2.4 × 0.85) = 0.015 T = 1.5 × 10⁻² T, giving an order of magnitude of 10⁻² T.",
+    "wrong": {
+     "A": "This would occur if the 85 cm length was left in centimetres.",
+     "C": "A field of hundreds of teslas would give a far larger force.",
+     "D": "This is a million times too large for the force found."
+    },
+    "key": [
+     "F = BIL sin θ",
+     "Unit conversion"
+    ],
+    "summary": "B = 0.0306 / (2.4 × 0.85) ≈ 10⁻² T."
+   },
+   {
+    "n": 11,
+    "answer": "C",
+    "area": "Gravity and orbits",
+    "why": "From Kepler's third law, M = 4π²r³/(GT²). The period is 1.5 years = 4.73 × 10⁷ s. Substituting r = 6.4 × 10¹⁴ m gives M ≈ 6.9 × 10⁴⁰ kg.",
+    "key": [
+     "Kepler's third law",
+     "SI units"
+    ],
+    "summary": "M = 4π²r³/(GT²) ≈ 6.9 × 10⁴⁰ kg."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "Projectile motion",
+    "why": "Read across from a displacement of 1.0 m to the line of best fit, then down to the horizontal axis. This gives cos θ ≈ 0.12. So θ = cos⁻¹(0.12) ≈ 83°.",
+    "wrong": {
+     "A": "0.12 is the value of cos θ, not the angle.",
+     "B": "1.0 is the displacement in metres, not the angle.",
+     "C": "6.9° is sin⁻¹(0.12), which uses the wrong inverse function."
+    },
+    "key": [
+     "Line of best fit",
+     "Inverse cosine"
+    ],
+    "summary": "cos θ ≈ 0.12, so θ ≈ 83°."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Photoelectric effect",
+    "why": "The photon energy is hf = 6.63 × 10⁻³⁴ × 9.4 × 10¹⁵ = 6.23 × 10⁻¹⁸ J. Take away the maximum kinetic energy: W = 6.23 × 10⁻¹⁸ − 5.6 × 10⁻¹⁸ = 6.3 × 10⁻¹⁹ J. Dividing by 1.6 × 10⁻¹⁹ gives about 3.9 eV.",
+    "wrong": {
+     "A": "This is far less than the 3.9 eV left after subtracting the kinetic energy.",
+     "C": "This does not match hf − E_k, which is 3.9 eV.",
+     "D": "6.3 is the work function in units of 10⁻¹⁹ J, not yet converted to eV."
+    },
+    "key": [
+     "W = hf − E_k",
+     "Electronvolts"
+    ],
+    "summary": "W = hf − E_k ≈ 3.9 eV."
+   },
+   {
+    "n": 14,
+    "answer": "B",
+    "area": "Magnetic fields",
+    "why": "Magnetic flux density, B, tells you how closely packed the field lines are. It is the flux passing through each unit of area at right angles to the field: B = Φ/A.",
+    "wrong": {
+     "A": "A rate of change of flux relates to induced EMF.",
+     "C": "Flux density is measured per area, not as a volume.",
+     "D": "A mass–charge ratio describes a particle, not a magnetic field."
+    },
+    "key": [
+     "Magnetic flux density",
+     "B = Φ/A"
+    ],
+    "summary": "Flux density is flux per unit area."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Circular motion",
+    "why": "An object going in a circle keeps turning towards the middle. The net force that causes this turning must point to the centre, which is what 'centripetal' (centre-seeking) means.",
+    "wrong": {
+     "B": "An outward force would not bend the path into a circle.",
+     "C": "A force opposite to the motion would slow the object, not turn it.",
+     "D": "The velocity is tangential, but the force is at right angles to it."
+    },
+    "key": [
+     "Centripetal force"
+    ],
+    "summary": "Centripetal force points to the centre."
+   },
+   {
+    "n": 16,
+    "answer": "D",
+    "area": "Particle physics",
+    "why": "Mesons are made of a quark and an antiquark. Quarks feel the strong, weak and electromagnetic forces, so mesons can take part in all three. Row D is the only one that is fully correct.",
+    "wrong": {
+     "A": "Photons carry the electromagnetic force and do not feel the strong force.",
+     "B": "Leptons do not feel the strong force.",
+     "C": "Quarks also feel the weak force, so a tick is missing."
+    },
+    "key": [
+     "Fundamental forces",
+     "Mesons"
+    ],
+    "summary": "Mesons contain quarks, so all three forces apply."
+   },
+   {
+    "n": 17,
+    "answer": "B",
+    "area": "Special relativity",
+    "why": "The traveller's clock runs slow as seen from Earth. The time on board is t₀ = t√(1 − v²/c²) = 15 × √(1 − 0.7²) = 15 × 0.714 ≈ 11 years.",
+    "wrong": {
+     "A": "This multiplies by (1 − 0.7²) without taking the square root.",
+     "C": "This divides by 0.714, but the traveller should age less, not more.",
+     "D": "A longer time than 15 years on board reverses the effect."
+    },
+    "key": [
+     "Time dilation",
+     "Proper time"
+    ],
+    "summary": "t₀ = 15√(1 − 0.49) ≈ 11 years."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Electromagnetic waves",
+    "why": "In an electromagnetic wave the two fields oscillate in step. They reach their peaks together and pass through zero together, while staying at right angles to each other.",
+    "wrong": {
+     "A": "The fields are perpendicular, not parallel.",
+     "B": "Both fields share the same wavelength.",
+     "D": "They cross zero along the same line, but their peaks point in different directions and do not meet."
+    },
+    "key": [
+     "Fields in phase"
+    ],
+    "summary": "The E and B fields oscillate in step."
+   },
+   {
+    "n": 19,
+    "answer": "B",
+    "area": "Electric potential",
+    "why": "Potential difference is energy per unit charge. V = W/q = 1.5 × 10⁻⁸ ÷ (7 × 10⁻⁶) = 2.1 × 10⁻³ V, so the order of magnitude is 10⁻³ V.",
+    "wrong": {
+     "A": "This is ten times too large for 1.5 × 10⁻⁸ ÷ 7 × 10⁻⁶.",
+     "C": "This happens if the micro (10⁻⁶) prefix is left out.",
+     "D": "This comes from multiplying energy by charge instead of dividing."
+    },
+    "key": [
+     "V = W/q",
+     "Micro prefix"
+    ],
+    "summary": "V = W/q ≈ 2 × 10⁻³ V."
+   },
+   {
+    "n": 20,
+    "answer": "A",
+    "area": "Quantum theory",
+    "why": "A black body is an ideal object that absorbs all radiation that hits it, whatever the frequency. When it is heated, it also gives out radiation across the whole spectrum.",
+    "wrong": {
+     "B": "A black-body curve has just one peak at any temperature.",
+     "C": "Emitting electrons under light is the photoelectric effect.",
+     "D": "The peak moves to shorter wavelengths as the temperature rises."
+    },
+    "key": [
+     "Black body"
+    ],
+    "summary": "A black body absorbs and emits all frequencies."
+   }
+  ],
+  "2022|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Electromagnetism",
+    "why": "Despite its name, EMF is not a force. It is a potential difference, measured in volts, that tends to drive a current. A battery and a generator are both sources of EMF.",
+    "wrong": {
+     "A": "Moving a conductor in a magnetic field is only one way to produce an EMF, not its general meaning.",
+     "C": "Repulsion between like charges is the electrostatic force.",
+     "D": "The fundamental forces are gravitational, electromagnetic, strong and weak."
+    },
+    "key": [
+     "Electromotive force"
+    ],
+    "summary": "EMF is a potential difference that tends to drive a current."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Quantum theory",
+    "why": "A photon is a single packet, or quantum, of electromagnetic energy. This applies across the whole spectrum, from radio waves to gamma rays, with energy E = hf.",
+    "wrong": {
+     "A": "Photons are discrete packets, not a continuous wave.",
+     "B": "Photons travel through a vacuum.",
+     "D": "Photons carry the electromagnetic force between any charges; gluons are linked with the strong force."
+    },
+    "key": [
+     "Photon",
+     "E = hf"
+    ],
+    "summary": "A photon is a quantum of electromagnetic energy."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Forces",
+    "why": "Constant speed means the net force is zero. Moving up the slope, friction and part of the weight both act down the slope. The pull must balance both of them, so F_T has to be longer than F_f, as in diagram A.",
+    "wrong": {
+     "B": "F_T equals F_f here, so nothing balances the part of the weight that acts down the slope.",
+     "C": "Friction must act down the slope, against the motion.",
+     "D": "F_T is shorter than F_f, so the object would slow down."
+    },
+    "key": [
+     "Free body diagram",
+     "Balanced forces"
+    ],
+    "summary": "Pull = friction + weight component down the slope."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Gravity and orbits",
+    "why": "Rearrange Kepler's third law: r = ∛(GMT²/4π²). With Earth's mass 5.97 × 10²⁴ kg and T = 5.6 × 10³ s, r ≈ 6.8 × 10⁶ m. This makes sense because it is just above Earth's radius of 6.4 × 10⁶ m.",
+    "wrong": {
+     "A": "This radius would put the orbit inside Earth.",
+     "C": "This would be more than 40 times the distance to the Moon, with a much longer period.",
+     "D": "This is larger than Earth's distance from the Sun."
+    },
+    "key": [
+     "Kepler's third law"
+    ],
+    "summary": "r = ∛(GMT²/4π²) ≈ 6.8 × 10⁶ m."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Standard Model",
+    "why": "The tau is a heavier relative of the electron and the muon. All three are leptons, which are elementary particles that do not feel the strong force.",
+    "wrong": {
+     "A": "Bosons such as the photon carry forces.",
+     "C": "Mesons are made of a quark and an antiquark.",
+     "D": "Baryons are made of three quarks."
+    },
+    "key": [
+     "Leptons"
+    ],
+    "summary": "The tau is a lepton, like the electron."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Wave model of light",
+    "why": "Light spreading from the two slits overlaps. Where crests meet crests there is a bright band, and where crests meet troughs there is a dark one. Interference like this is a wave property.",
+    "wrong": {
+     "B": "Slit width affects how the pattern looks but does not explain why there is interference.",
+     "C": "Separate packets on their own would suggest two bright bands, not many fringes.",
+     "D": "The distance to the screen changes the spacing of the fringes, not their cause."
+    },
+    "key": [
+     "Interference",
+     "Double slit"
+    ],
+    "summary": "Interference fringes show the wave nature of light."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Magnetic fields",
+    "why": "The field in a solenoid is B = μ₀nI, where n is the number of turns per metre. Adding more turns to the same length increases n, so the field gets stronger.",
+    "wrong": {
+     "A": "Thinner wire has more resistance, which tends to reduce the current.",
+     "B": "Making it longer with the same turns spreads them out and weakens the field.",
+     "D": "AC makes the field keep changing direction; it does not make it stronger."
+    },
+    "key": [
+     "Solenoid",
+     "B = μ₀nI"
+    ],
+    "summary": "More turns per metre gives a stronger field."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Quantum theory",
+    "why": "Combine E = hf and c = fλ to get λ = hc/E. λ = (6.63 × 10⁻³⁴ × 3 × 10⁸) ÷ (2.4 × 10⁻²³) = 8.3 × 10⁻³ m.",
+    "wrong": {
+     "A": "This is E × c, which leaves out Planck's constant.",
+     "B": "This is h/E, which leaves out the speed of light.",
+     "D": "This is the reciprocal of the wavelength, E/(hc)."
+    },
+    "key": [
+     "λ = hc/E"
+    ],
+    "summary": "λ = hc/E = 8.3 × 10⁻³ m."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Projectile motion",
+    "why": "For level ground the range is v² sin(2θ)/g. At 45°, sin(2θ) = 1, its largest value. Option B gives 11² ÷ 9.8 ≈ 12.3 m, compared with about 9.4 m for A, 6.6 m for C and 8.3 m for D.",
+    "wrong": {
+     "A": "It has the highest speed, but the 20° angle makes the range shorter.",
+     "C": "Both the angle and the speed are lower than for the best option.",
+     "D": "The angle is the best one, but the speed is lower than in B."
+    },
+    "key": [
+     "Range of a projectile",
+     "Launch angle"
+    ],
+    "summary": "11 m/s at 45° travels furthest."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Electric fields",
+    "why": "Electric field strength tells you how strong the field is at one location. It is the force each coulomb of charge would feel there: E = F/q.",
+    "wrong": {
+     "B": "Energy change between two points relates to potential difference.",
+     "C": "Charge passing a point in a given time is electric current.",
+     "D": "The property that makes an object feel an electromagnetic force is its charge."
+    },
+    "key": [
+     "Electric field strength",
+     "E = F/q"
+    ],
+    "summary": "Field strength is the field's intensity at a point."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Photoelectric effect",
+    "why": "Maximum kinetic energy is E_k = hc/λ − W. A shorter wavelength means each photon carries more energy, so more is left over after the electron escapes.",
+    "wrong": {
+     "A": "A positively charged metal holds its electrons more tightly.",
+     "B": "A larger work function uses up more of the photon's energy.",
+     "C": "Brighter light ejects more electrons, but each photon has the same energy."
+    },
+    "key": [
+     "Photoelectric effect",
+     "Photon energy"
+    ],
+    "summary": "Shorter wavelength gives more energetic photoelectrons."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Circular motion",
+    "why": "In one rotation the object travels one circumference, so v = 2πr/T. r = vT/(2π) = 8.0 × 0.3 ÷ 2π = 0.38 m, or 3.8 × 10⁻¹ m.",
+    "key": [
+     "v = 2πr/T"
+    ],
+    "summary": "r = vT/2π = 0.38 m."
+   },
+   {
+    "n": 13,
+    "answer": "C",
+    "area": "Electromagnetic induction",
+    "why": "In a quarter turn, flux goes from its maximum BA to zero. BA = 2 × 10⁻³ × 0.02 = 4 × 10⁻⁵ Wb. From EMF = NΔΦ/Δt, Δt = 3000 × 4 × 10⁻⁵ ÷ 6 = 0.02 s. A full turn takes 0.08 s, so the coil spins at 1 ÷ 0.08 = 12.5, about 13 times per second.",
+    "wrong": {
+     "A": "This is far too slow; the average EMF would be only about 0.5 V.",
+     "B": "At 3 turns per second the average EMF would be only about 1.4 V.",
+     "D": "50 per second is 1 ÷ 0.02, which mistakes a quarter turn for a full turn."
+    },
+    "key": [
+     "Faraday's law",
+     "Quarter-turn flux change"
+    ],
+    "summary": "A quarter turn takes 0.02 s, so about 13 revolutions per second."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Particle physics",
+    "why": "A neutron is udd and a proton is uud, so one down quark must become an up quark. The charge of that quark goes from −⅓ to +⅔, so a W⁻ boson carries away the −1. The W⁻ then produces an electron and an electron antineutrino.",
+    "wrong": {
+     "A": "No quark changes type, and the boson should be W⁻.",
+     "B": "The quark change is right, but a W⁺ would break conservation of charge.",
+     "D": "The boson is right, but no quark changes type, so no proton forms."
+    },
+    "key": [
+     "Beta decay",
+     "Feynman diagrams"
+    ],
+    "summary": "d → u + W⁻, then W⁻ → e⁻ + antineutrino."
+   },
+   {
+    "n": 15,
+    "answer": "D",
+    "area": "Special relativity",
+    "why": "There is no absolute state of rest in the universe. A velocity only means something when you say who is measuring it, so it is always relative to an observer.",
+    "wrong": {
+     "A": "No frame is truly fixed; every inertial frame is as good as another.",
+     "B": "The speed of light is the same for everyone, so it isn't a reference frame for velocity.",
+     "C": "Being 'at rest' itself depends on the observer."
+    },
+    "key": [
+     "Relative motion",
+     "Frame of reference"
+    ],
+    "summary": "Velocity is always relative to an observer."
+   },
+   {
+    "n": 16,
+    "answer": "D",
+    "area": "Vectors",
+    "why": "Add the components. Horizontal: 35 cos 40° + 48 cos 60° ≈ 50.8. Vertical: 35 sin 40° − 48 sin 60° ≈ −19.1. The size is √(50.8² + 19.1²) ≈ 54.3, at tan⁻¹(19.1/50.8) ≈ 20.6° below the horizontal.",
+    "wrong": {
+     "A": "This adds the vertical parts (22.5 + 41.6 ≈ 64.1) as if they acted in the same direction, but X points up and Y points down.",
+     "B": "The resultant must point below the horizontal, because Y has the larger vertical part.",
+     "C": "The resultant must point below the horizontal, because Y has the larger vertical part."
+    },
+    "key": [
+     "Vector addition",
+     "Components"
+    ],
+    "summary": "54.3 at 20.6° below the horizontal."
+   },
+   {
+    "n": 17,
+    "answer": "A",
+    "area": "Gravity",
+    "why": "Measure from Earth's centre: r = 6.4 × 10⁶ + 0.4 × 10⁶ = 6.8 × 10⁶ m. Then g = GM/r² = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴) ÷ (6.8 × 10⁶)² = 8.6 m s⁻².",
+    "wrong": {
+     "B": "This is about the surface value, which ignores the 400 km altitude.",
+     "C": "This uses 400 km as the distance instead of the distance from Earth's centre.",
+     "D": "This forgets to square r."
+    },
+    "key": [
+     "g = GM/r²",
+     "Distance from the centre"
+    ],
+    "summary": "g = GM/r² = 8.6 m s⁻² at 400 km up."
+   },
+   {
+    "n": 18,
+    "answer": "B",
+    "area": "Transformers",
+    "why": "The secondary coil has more turns than the primary, so this is a step-up transformer. The voltage increases. With no losses the power VI stays the same, so the current must decrease.",
+    "wrong": {
+     "A": "In a lossless transformer the power is the same in both coils.",
+     "C": "More turns on the secondary means a higher voltage.",
+     "D": "The secondary has more turns of wire, so there is no reason for its resistance to be lower."
+    },
+    "key": [
+     "Step-up transformer",
+     "Conservation of energy"
+    ],
+    "summary": "More turns: higher voltage, lower current."
+   },
+   {
+    "n": 19,
+    "answer": "D",
+    "area": "Magnetic force",
+    "why": "For a wire at right angles to a field, F = BIL. On a graph of F against I, the gradient is BL. The length of wire in the field stays the same, so the gradient is proportional to B.",
+    "wrong": {
+     "A": "Potential difference is not part of F = BIL.",
+     "B": "EMF does not appear in the relationship between force and current.",
+     "C": "Resistance affects how much current flows, not the force for a given current."
+    },
+    "key": [
+     "F = BIL",
+     "Interpreting gradients"
+    ],
+    "summary": "The gradient of F against I is BL, so it is proportional to B."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Standard Model",
+    "why": "The weak force (W and Z bosons) is weaker than the electromagnetic force (photon), which is weaker than the strong force (gluon). So Z boson < photon < gluon runs from weakest to strongest.",
+    "wrong": {
+     "A": "W and Z bosons carry the same force, so one shouldn't be ranked below the other.",
+     "B": "Gluons carry the strongest force, so they belong last.",
+     "C": "The photon's electromagnetic force is stronger than the W boson's weak force."
+    },
+    "key": [
+     "Gauge bosons",
+     "Strength of forces"
+    ],
+    "summary": "Weak < electromagnetic < strong."
+   }
+  ],
+  "2021|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Standard Model",
+    "why": "The strong force acts on particles that contain quarks. Leptons, such as electrons and neutrinos, are elementary and are not made of quarks, so they don't feel it.",
+    "wrong": {
+     "A": "Leptons do feel the weak force, for example in beta decay.",
+     "C": "Gravity affects anything with mass or energy.",
+     "D": "Charged leptons like the electron feel the electromagnetic force."
+    },
+    "key": [
+     "Leptons",
+     "Strong force"
+    ],
+    "summary": "Leptons do not feel the strong force."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Projectile motion",
+    "why": "The horizontal component is found with cosine: vₓ = 38 cos 42° = 28 m s⁻¹.",
+    "wrong": {
+     "A": "This is 38 sin 42°, the vertical component.",
+     "C": "This is 38 tan 42°, but the horizontal component uses cosine.",
+     "D": "A component can't be larger than the launch velocity itself."
+    },
+    "key": [
+     "Vector components"
+    ],
+    "summary": "vₓ = 38 cos 42° ≈ 28 m s⁻¹."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Special relativity",
+    "why": "Mass–energy equivalence says that mass is a form of energy. The energy equals the mass times the speed of light squared, E = mc².",
+    "wrong": {
+     "B": "This is gravitational potential energy.",
+     "C": "There is no factor of ½ in the mass–energy formula.",
+     "D": "This is classical kinetic energy."
+    },
+    "key": [
+     "Mass–energy equivalence"
+    ],
+    "summary": "E = mc²."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Electrostatics",
+    "why": "Coulomb's law is F = kq₁q₂/d². Doubling q₂ doubles the force. Halving d makes d² a quarter as big, so the force becomes 4 times larger. Together that is 2 × 4 = 8F.",
+    "wrong": {
+     "A": "This would mean the two changes cancel, but both increase the force.",
+     "B": "This counts only the doubled charge.",
+     "C": "This counts only the halved distance."
+    },
+    "key": [
+     "Coulomb's law"
+    ],
+    "summary": "Twice the charge and half the distance gives 8F."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Standard Model",
+    "why": "Mesons are hadrons made of two parts: one quark bound to one antiquark. Pions and kaons are examples.",
+    "wrong": {
+     "B": "Leptons are a separate family of elementary particles.",
+     "C": "The particles exchanged between quarks are gluons.",
+     "D": "Three quarks make a baryon."
+    },
+    "key": [
+     "Mesons",
+     "Quarks and antiquarks"
+    ],
+    "summary": "A meson is a quark plus an antiquark."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Electromagnetic waves",
+    "why": "The question asks for the definition of the radiation itself. It is radiant energy carried by electric and magnetic fields that oscillate together. It travels at the speed of light in a vacuum.",
+    "wrong": {
+     "A": "This describes gamma rays from nuclear decay, which are only one part of the spectrum.",
+     "B": "This describes ionising radiation; most electromagnetic radiation does not ionise.",
+     "C": "This describes how a single electromagnetic wave is produced, rather than defining the radiation as energy."
+    },
+    "key": [
+     "Electromagnetic radiation"
+    ],
+    "summary": "Energy carried by linked electric and magnetic fields at speed c."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Forces",
+    "why": "In maths and physics, 'normal' means at right angles. The normal force is the surface's push on an object, and it acts perpendicular to that surface.",
+    "wrong": {
+     "A": "A force parallel to the surface is friction.",
+     "C": "It is directly opposite to gravity only on a level surface.",
+     "D": "A surface pushes away from itself, not downwards with gravity."
+    },
+    "key": [
+     "Normal force"
+    ],
+    "summary": "Normal means perpendicular to the surface."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Vectors",
+    "why": "Split B into components: 30 cos 30° ≈ 26.0 m across and 30 sin 30° = 15 m up. Adding A gives 26.0 m across and 35 m up. The size is √(26.0² + 35²) ≈ 43.6 m, at tan⁻¹(35/26.0) ≈ 53.4° above the horizontal.",
+    "wrong": {
+     "A": "36.6° is the angle from the vertical, not from the horizontal."
+    },
+    "key": [
+     "Vector addition",
+     "Components"
+    ],
+    "summary": "43.6 m at 53.4° above the horizontal."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Atomic models",
+    "why": "Bohr kept the small positive nucleus but said electrons travel only in certain orbits, each with a fixed energy. This explained why atoms give out light at specific wavelengths.",
+    "wrong": {
+     "A": "This is closer to Dalton's early idea of the atom.",
+     "B": "This is Rutherford's model, which has no fixed energies.",
+     "C": "This is Thomson's 'plum pudding' model."
+    },
+    "key": [
+     "Bohr model"
+    ],
+    "summary": "Bohr: electrons in fixed-energy orbits."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Special relativity",
+    "why": "Proper length is the length measured by someone who is not moving relative to the object. Any observer who sees the object moving measures a shorter length along the direction of motion.",
+    "wrong": {
+     "B": "When the object is moving, the measured length is contracted.",
+     "C": "Special relativity's proper length is not defined using an accelerating object.",
+     "D": "Constant motion relative to the observer still causes length contraction."
+    },
+    "key": [
+     "Proper length"
+    ],
+    "summary": "Proper length is measured where the object is at rest."
+   },
+   {
+    "n": 11,
+    "answer": "C",
+    "area": "Circular motion",
+    "why": "In uniform circular motion the speed stays the same but the direction keeps changing. The force always points to the centre, at right angles to the velocity, so it turns the object without speeding it up.",
+    "wrong": {
+     "A": "A force parallel to the velocity would change the speed.",
+     "B": "Velocity is not constant because the direction changes.",
+     "D": "The direction changes, so the velocity cannot be constant."
+    },
+    "key": [
+     "Uniform circular motion",
+     "Centripetal force"
+    ],
+    "summary": "Constant speed, with the force perpendicular to velocity."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Projectile motion",
+    "why": "The vertical launch velocity is 15 sin 30° = 7.5 m s⁻¹. At the highest point this has dropped to zero, so h = 7.5² ÷ (2 × 9.8) = 2.87 m.",
+    "wrong": {
+     "B": "This does not match u_y²/(2g), which gives 2.87 m.",
+     "C": "This uses the horizontal component, 15 cos 30°.",
+     "D": "This uses the full 15 m s⁻¹ as if it were vertical."
+    },
+    "key": [
+     "Maximum height"
+    ],
+    "summary": "h = (15 sin 30°)² / 19.6 = 2.87 m."
+   },
+   {
+    "n": 13,
+    "answer": "C",
+    "area": "Gravity and orbits",
+    "why": "T = 2π√(r³/GM). With r = 4.00 × 10⁸ m and Earth's mass 5.97 × 10²⁴ kg, T ≈ 2.52 × 10⁶ s. Dividing by 3600 gives about 700 hours, which matches 6.99 × 10² hours once rounding of the constants is allowed for. That is roughly 29 days, which is close to the Moon's orbit.",
+    "key": [
+     "Kepler's third law",
+     "Unit conversion"
+    ],
+    "summary": "T = 2π√(r³/GM) ≈ 700 hours, so 6.99 × 10² h."
+   },
+   {
+    "n": 14,
+    "answer": "D",
+    "area": "Magnetic force",
+    "why": "A charge moving across a magnetic field feels a force F = qvB sin θ. This force is at right angles to both the field and the velocity.",
+    "wrong": {
+     "A": "A magnetic field does not change the amount of charge.",
+     "B": "Charge is conserved, so it cannot increase.",
+     "C": "The force is never along the field lines."
+    },
+    "key": [
+     "Force on a moving charge"
+    ],
+    "summary": "The magnetic force is perpendicular to the field."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Particle physics",
+    "why": "Follow the particles in and out. Diagram A has two electrons coming in and two electrons going out. They exchange a virtual photon, which is how they repel each other.",
+    "wrong": {
+     "B": "One of the particles is a positron, e⁺.",
+     "C": "This shows an electron and a positron annihilating and forming a new pair.",
+     "D": "This shows a neutron decaying into a proton."
+    },
+    "key": [
+     "Feynman diagrams",
+     "Virtual photon"
+    ],
+    "summary": "Two electrons in, a photon exchanged, two electrons out."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Forces",
+    "why": "Weight is the gravitational force on a mass: F = mg = 5 × 9.8 = 49 N.",
+    "wrong": {
+     "A": "This is mg with the decimal point in the wrong place.",
+     "B": "This is 5 ÷ 9.8, which divides instead of multiplying.",
+     "D": "This would need g to be more than 10 N kg⁻¹."
+    },
+    "key": [
+     "Weight",
+     "F = mg"
+    ],
+    "summary": "Weight = 5 × 9.8 = 49 N."
+   },
+   {
+    "n": 17,
+    "answer": "C",
+    "area": "Electric potential",
+    "why": "Potential energy depends on position. Electrical potential energy is the ability of charges to do work because of where they are in a circuit or electric field.",
+    "wrong": {
+     "A": "This is electric field strength.",
+     "B": "This is electromotive force.",
+     "D": "This is the electronvolt, a unit of energy."
+    },
+    "key": [
+     "Electrical potential energy"
+    ],
+    "summary": "It is a charge's capacity to do work due to position."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Gravity",
+    "why": "A field is a region where something feels a force. A gravitational field is the space around a mass in which another mass is attracted towards it.",
+    "wrong": {
+     "A": "Force per unit mass is gravitational field strength, a measure of the field.",
+     "B": "Stored energy due to position is gravitational potential energy.",
+     "D": "A field is a whole region, not a single position, and this does not mention attraction between masses."
+    },
+    "key": [
+     "Gravitational field"
+    ],
+    "summary": "A field is a region where another mass is attracted."
+   },
+   {
+    "n": 19,
+    "answer": "B",
+    "area": "Special relativity",
+    "why": "The outside observer sees the contracted length, L = 125 m. The length on board is L₀ = L ÷ √(1 − v²/c²). With v = 0.3c, L₀ = 125 ÷ √0.91 = 131 m.",
+    "wrong": {
+     "A": "This multiplies by √0.91, but 125 m is already the contracted length.",
+     "C": "This divides by 0.91 without taking the square root.",
+     "D": "This divides by 0.7, using (1 − v/c) instead of √(1 − v²/c²)."
+    },
+    "key": [
+     "Length contraction",
+     "Proper length"
+    ],
+    "summary": "L₀ = 125 / √(1 − 0.3²) = 131 m."
+   },
+   {
+    "n": 20,
+    "answer": "C",
+    "area": "Photoelectric effect",
+    "why": "The photon's energy is hf = 6.63 × 10⁻³⁴ × 1.3 × 10¹⁵ = 8.6 × 10⁻¹⁹ J. The work function is 8.6 × 10⁻¹⁹ − 2.5 × 10⁻¹⁹ = 6.1 × 10⁻¹⁹ J. Threshold frequency is W/h = 9.2 × 10¹⁴ Hz.",
+    "wrong": {
+     "A": "6.1 × 10⁻¹⁹ is the work function in joules, not a frequency.",
+     "B": "This is E_k/h, which uses the kinetic energy instead of the work function.",
+     "D": "This adds the kinetic energy instead of subtracting it."
+    },
+    "key": [
+     "Threshold frequency",
+     "W = hf₀"
+    ],
+    "summary": "f₀ = (hf − E_k)/h = 9.2 × 10¹⁴ Hz."
+   }
+  ],
+  "2020|Paper 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Forces",
+    "why": "Three forces act on an object at rest on a slope. Weight acts straight down, the normal force acts at right angles to the slope, and friction acts up the slope. Diagram B shows exactly these three.",
+    "wrong": {
+     "A": "Weight must point straight down, not into the slope, and there is no separate force down the slope.",
+     "C": "Weight must point straight down, not at right angles to the slope.",
+     "D": "The arrow down the slope is only a component of the weight, so it should not be drawn as an extra force."
+    },
+    "key": [
+     "Free body diagram",
+     "Inclined plane"
+    ],
+    "summary": "Weight, normal force and friction up the slope."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Motion",
+    "why": "Speed is a scalar that compares how far you travel with how long it takes. Average speed is total distance divided by time, which is the rate of change of distance.",
+    "wrong": {
+     "A": "The rate of change of velocity is acceleration.",
+     "C": "The rate of change of acceleration is a different quantity, not speed.",
+     "D": "The rate of change of displacement is velocity, a vector."
+    },
+    "key": [
+     "Speed and velocity",
+     "Scalars"
+    ],
+    "summary": "Speed is the rate of change of distance."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Vectors",
+    "why": "East and south are at right angles, so use Pythagoras. The resultant is √(12² + 9²) = √225 = 15 km.",
+    "wrong": {
+     "B": "This does not satisfy Pythagoras for sides of 12 and 9.",
+     "C": "This adds the lengths as if both were in the same direction.",
+     "D": "This multiplies the two lengths."
+    },
+    "key": [
+     "Vector addition",
+     "Pythagoras"
+    ],
+    "summary": "√(12² + 9²) = 15 km."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Electromagnetic induction",
+    "why": "Find the change in flux, using the area of the loop: πr² = π × 0.04² ≈ 5.03 × 10⁻³ m². The field changes by 1.50 mT, so ΔΦ ≈ 7.54 × 10⁻⁶ Wb. Dividing by 0.600 s gives about 1.26 × 10⁻⁵ V.",
+    "wrong": {
+     "C": "This comes from using 4 cm as 4 m, which makes the area 10⁴ times too big."
+    },
+    "key": [
+     "Faraday’s law",
+     "Magnetic flux"
+    ],
+    "summary": "EMF = ΔB × A ÷ t ≈ 1.26 × 10⁻⁵ V."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Electromagnetic induction",
+    "why": "Lenz's law tells you the direction of an induced current. The current always sets up a magnetic effect that opposes the change in flux that caused it, which is consistent with conservation of energy.",
+    "wrong": {
+     "A": "This is conservation of charge.",
+     "B": "This is about flux and current changing, and does not give the direction of an induced current.",
+     "D": "This is Snell's law of refraction."
+    },
+    "key": [
+     "Lenz's law"
+    ],
+    "summary": "Induced current opposes the change that made it."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Special relativity",
+    "why": "Relativistic momentum is p = γm₀v. It applies when the object is moving relative to the observer, so it is measured in the frame where the object has velocity v.",
+    "wrong": {
+     "A": "Newtonian momentum leaves out the factor γ.",
+     "B": "Momentum depends on the frame because velocity does.",
+     "D": "In the frame where the object is at rest, its momentum is zero."
+    },
+    "key": [
+     "Relativistic momentum"
+    ],
+    "summary": "It is measured in the frame where the object is moving."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Quantum theory",
+    "why": "Electromagnetic radiation comes in tiny packets of energy. One packet, or quantum, is called a photon, whatever the type of radiation.",
+    "wrong": {
+     "B": "X-rays are only one part of the electromagnetic spectrum.",
+     "C": "A positron is the electron's antiparticle.",
+     "D": "An electron is a matter particle, not a packet of radiation."
+    },
+    "key": [
+     "Photon"
+    ],
+    "summary": "A quantum of EM radiation is a photon."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Projectile motion",
+    "why": "The vertical motion starts from rest, so 46 = ½ × 9.8 × t² and t ≈ 3.06 s. The horizontal speed stays at 25 m/s. The distance is 25 × 3.06 ≈ 77 m.",
+    "key": [
+     "Projectile motion",
+     "Independent components"
+    ],
+    "summary": "25 m/s × 3.06 s ≈ 77 m."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Standard Model",
+    "why": "The six quark flavours are up, down, charm, strange, top and bottom. They come in three pairs, one for each generation.",
+    "wrong": {
+     "A": "'In' and 'out' are not quarks.",
+     "B": "'Right', 'left', 'in' and 'out' are not quarks.",
+     "D": "'Right' and 'left' are not quarks; up and down are missing."
+    },
+    "key": [
+     "Quark flavours"
+    ],
+    "summary": "Up, down, charm, strange, top, bottom."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Standard Model",
+    "why": "Quarks feel all of the fundamental forces, including the strong force that holds them together. Leptons do not feel the strong force at all.",
+    "wrong": {
+     "A": "Both quarks and leptons feel the weak force.",
+     "C": "The normal force is an everyday contact force, not a fundamental one.",
+     "D": "Charged leptons such as electrons also feel the electromagnetic force."
+    },
+    "key": [
+     "Strong force",
+     "Quarks and leptons"
+    ],
+    "summary": "Only quarks feel the strong force."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Projectile motion",
+    "why": "On level ground the range is u² sin(2θ)/g. For A it is 100 × sin 90° ÷ 9.8 ≈ 10.2 m. For B it is 169 × sin 60° ÷ 9.8 ≈ 14.9 m, so A travels a shorter distance.",
+    "wrong": {
+     "A": "A has the larger vertical velocity (7.07 against 6.50 m/s), so it stays in the air longer.",
+     "B": "A has the larger vertical velocity, so it goes higher.",
+     "C": "A’s horizontal velocity is 7.07 m/s, but B’s is about 11.3 m/s."
+    },
+    "key": [
+     "Range",
+     "Velocity components"
+    ],
+    "summary": "A lands at about 10.2 m and B at about 14.9 m."
+   },
+   {
+    "n": 12,
+    "answer": "B",
+    "area": "Gravity and orbits",
+    "why": "Kepler's first law says that planets move in ellipses, not perfect circles. The Sun sits at one focus of each ellipse.",
+    "wrong": {
+     "A": "This is one of Einstein's postulates of special relativity.",
+     "C": "This is Einstein's other postulate.",
+     "D": "This is Newton's law of universal gravitation."
+    },
+    "key": [
+     "Kepler's first law"
+    ],
+    "summary": "Planets orbit in ellipses with the Sun at one focus."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Atomic models",
+    "why": "Rutherford's gold foil results showed that most of an atom is empty space, with its mass in a tiny dense nucleus. He pictured the electrons orbiting that nucleus.",
+    "wrong": {
+     "A": "This is the older idea of an indivisible atom.",
+     "C": "This is Thomson's 'plum pudding' model.",
+     "D": "Orbits of fixed energy were added later by Bohr."
+    },
+    "key": [
+     "Rutherford model"
+    ],
+    "summary": "Rutherford: a dense nucleus orbited by electrons."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Standard Model",
+    "why": "Gauge bosons are the particles that carry forces: gluons (strong), photons (electromagnetic), and W and Z bosons (weak). This is the only list with nothing else in it.",
+    "wrong": {
+     "A": "Mesons and hadrons are made of quarks and are not gauge bosons.",
+     "B": "None of these are gauge bosons.",
+     "D": "Leptons are matter particles, so this list is mixed."
+    },
+    "key": [
+     "Gauge bosons"
+    ],
+    "summary": "Gluon, photon, W and Z are the gauge bosons."
+   },
+   {
+    "n": 15,
+    "answer": "B",
+    "area": "Orbital motion",
+    "why": "Use T = 2π√(r³/GM) with the mass of the Earth, about 5.97 × 10²⁴ kg. This gives T ≈ 1.64 × 10⁶ s. Dividing by 3600 gives about 4.54 × 10² hours.",
+    "wrong": {
+     "C": "1.64 × 10⁶ is the period in seconds, not in hours."
+    },
+    "key": [
+     "Kepler’s third law",
+     "Unit conversion"
+    ],
+    "summary": "1.64 × 10⁶ s ≈ 454 hours."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Special relativity",
+    "why": "Whether two events happen at the same time depends on who is watching. Events that are simultaneous in one frame may not be in another, so you must always name the frame.",
+    "wrong": {
+     "A": "This suggests everyone would agree on the timing, which is not true in relativity.",
+     "B": "Seeing events together also depends on how far the light travelled, not only on when they happened.",
+     "D": "Observers in different frames can disagree about simultaneity."
+    },
+    "key": [
+     "Relativity of simultaneity"
+    ],
+    "summary": "Simultaneity only applies within a particular frame."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Magnetic fields",
+    "why": "A magnetic field is the region where magnetic forces act. It is produced by magnets, currents and moving charges, and it affects other magnets, currents and moving charges.",
+    "wrong": {
+     "A": "Measuring total flux does not define the field.",
+     "B": "A region of attraction between bodies describes a gravitational field.",
+     "C": "A region around a charge that acts on other charges is an electric field."
+    },
+    "key": [
+     "Magnetic field"
+    ],
+    "summary": "A region where magnetic forces act on magnets, currents or moving charges."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Projectile motion",
+    "why": "The vertical component uses sine, because the angle is measured from the horizontal. So 68 × sin 51° ≈ 53 m/s.",
+    "wrong": {
+     "A": "43 m/s is 68 cos 51°, the horizontal component.",
+     "B": "51 is the angle, not the velocity.",
+     "D": "68 m/s is the full launch speed."
+    },
+    "key": [
+     "Vector components"
+    ],
+    "summary": "68 sin 51° ≈ 53 m/s."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Electromagnetic induction",
+    "why": "Faraday's law gives EMF = NΔΦ/Δt. Rearranging, Δt = NΔΦ/EMF = 24 × 0.3 ÷ 36 = 0.2 s.",
+    "wrong": {
+     "B": "This does not satisfy the equation; 0.5 s would give an EMF of only 14.4 V.",
+     "C": "This would give an EMF of about 3.3 V, not 36 V.",
+     "D": "This is the reciprocal, EMF ÷ (NΔΦ)."
+    },
+    "key": [
+     "Faraday's law"
+    ],
+    "summary": "Δt = 24 × 0.3 / 36 = 0.2 s."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Photoelectric effect",
+    "why": "The photon energy equals the work function plus the kinetic energy. The work function is 4.73 eV ≈ 7.58 × 10⁻¹⁹ J, and ½mv² ≈ 1.64 × 10⁻¹⁸ J. The total is about 2.40 × 10⁻¹⁸ J, and dividing by h gives about 3.62 × 10¹⁵ Hz.",
+    "wrong": {
+     "A": "This uses only the work function, which gives the threshold frequency.",
+     "C": "This uses only the kinetic energy and leaves out the work function.",
+     "B": "This subtracts the work function from the kinetic energy instead of adding it."
+    },
+    "key": [
+     "Photon energy",
+     "Work function"
+    ],
+    "summary": "f = (W + ½mv²)/h ≈ 3.62 × 10¹⁵ Hz."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

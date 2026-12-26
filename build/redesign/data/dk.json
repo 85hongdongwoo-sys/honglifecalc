@@ -1,0 +1,1677 @@
+{
+ "_note": "lavet af _make_dk.py — ret i scriptet, ikke i denne fil",
+ "cc": "dk",
+ "lang": "da-DK",
+ "country": "Danmark",
+ "flag": "🇩🇰",
+ "site_name": "Hong Life",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "da-DK",
+ "cat_dir": "kategori",
+ "exam_dir": "eksamen",
+ "notices_slug": "opdateringer.html",
+ "faq_slug": "spoergsmaal.html",
+ "date_sep": ".",
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Alle",
+  "all_title": "Alle kategorier",
+  "more": "Mere",
+  "close": "Luk",
+  "home": "Forside",
+  "search_ph": "Søg efter værktøj",
+  "search_main_ph": "f.eks. løn efter skat, moms",
+  "search_cat_ph": "Søg: {ex}",
+  "search_btn": "Søg",
+  "see_subcats": "Underkategorier",
+  "no_result": "Ingen resultater i denne kategori.",
+  "main_h1_html": "<em>Beregnere</em> til Danmark",
+  "main_lead": "Løn efter skat, feriepenge, moms, dagpenge, lån og opsparing – gratis, uden login og også på mobilen.",
+  "cnt_calcs": "værktøjer",
+  "cnt_exams": "eksamener",
+  "cnt_year": "når de nye satser kommer",
+  "mo_aria": "Sådan virker det",
+  "mo_steps": [
+   "Trin 1",
+   "Trin 2",
+   "Trin 3"
+  ],
+  "mo_t1": "Indtast dine tal.",
+  "mo_f1a": "Bruttoårsløn (kr.)",
+  "mo_f1a_v": 500000,
+  "mo_f1b": "År",
+  "mo_t2": "Se resultatet med det samme.",
+  "mo_f2": "Hver linje i udregningen vises",
+  "mo_t3": "Gem, sammenlign og brug som app.",
+  "mo_f3a": "⤓ Kategori-app",
+  "mo_f3a_v": "Virker også uden net",
+  "mo_f3b": "☆ Mine gemte",
+  "mo_f3b_v": "Gemmes på denne enhed",
+  "sec_new": "Senest opdateret",
+  "sec_new_sd": "De værktøjer, vi senest har gennemgået",
+  "sec_top": "Mest brugt",
+  "sec_top_sd": "Gratis og uden login.",
+  "sec_topic": "Efter emne",
+  "sec_topic_sd": "Vælg det, du er i gang med lige nu",
+  "sec_cat": "Efter kategori",
+  "sec_cat_sd": "Alle kategorier til Danmark",
+  "sec_about": "Om Hong Life",
+  "about": "Værktøjer bygget efter danske regler og satser (bl.a. ferieloven, momsloven, personskatteloven og reglerne for dagpenge og barsel). Udregningen sker på din egen enhed, og du skal ikke logge ind.",
+  "sec_share": "Gem og del",
+  "share_lead": "Gem siden, så du nemt finder den igen, eller send den til en anden med det samme.",
+  "pick_tag": "Nyt",
+  "pick_btn": "Se nu →",
+  "use_now": "Brug nu →",
+  "use_now_btn": "Brug nu",
+  "app_btn": "⤓ Hent app",
+  "fav_btn": "☆ Gem",
+  "fav_on": "★ Gemt",
+  "share_btn": "↗ Del",
+  "copied": "Linket er kopieret",
+  "insta_tip": "Linket er kopieret – sæt det ind i en story eller i din profil på Instagram.",
+  "share_names": {
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "whatsapp": "WhatsApp",
+   "linkedin": "LinkedIn",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-mail",
+   "sms": "Sms",
+   "fav": "☆ Mine gemte",
+   "copy": "Kopiér link"
+  },
+  "chips_card": [
+   "Gratis",
+   "Uden login"
+  ],
+  "chip_top": "Populær",
+  "uses_default": [
+   "Regn hurtigt efter på mobilen",
+   "Gem og sammenlign senere"
+  ],
+  "sub_default": "Indtast dine tal, og se resultatet med det samme.",
+  "cat_n": "værktøjer",
+  "cat_year": "når de nye satser kommer",
+  "cat_zero": "login",
+  "cat_steps": [
+   "Indtast dine tal",
+   "Se resultatet med det samme",
+   "Installér kategori-appen, og brug den uden net"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Eksempler",
+  "tab_all": "Alle",
+  "tab_calc": "Værktøjer",
+  "tab_ex": "Eksempler",
+  "sort_top": "Mest populære",
+  "sort_new": "Nyeste",
+  "sort_az": "A–Å",
+  "saved_h": "⭐ Mine gemte værktøjer",
+  "saved_empty": "Tryk på ☆ Gem i et værktøj, så dukker det op her.",
+  "saved_note": "Gemmes kun på denne enhed.",
+  "other_cats": "Andre kategorier",
+  "about_cat": "Om denne kategori",
+  "en_more": "Flere{n} værktøjer i denne kategori på engelsk →",
+  "en_only": "Der er endnu ingen danske værktøjer i denne kategori. Du finder de engelske udgaver her:",
+  "crumb_cat": "Kategori",
+  "meta_cat": "Kategori",
+  "meta_where": "Virker på",
+  "meta_where_v": "Web · Android · iPhone · pc",
+  "meta_price": "Pris",
+  "meta_price_v": "gratis · uden login",
+  "chip_updated": "Opdateret {y}",
+  "chip_offline": "Virker også uden net",
+  "how_h": "Sådan bruger du det · 3 trin",
+  "step_lbl": "TRIN {n}",
+  "step1": "Indtast: {fields}",
+  "step1_default": "Indtast dine tal",
+  "step2": "Se resultatet linje for linje med det samme",
+  "step3": "Gem eller del",
+  "flow_now": "(du er her)",
+  "flow_h": "Næste trin",
+  "inst_h": "Installér som app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Pc"
+  ],
+  "inst_android": [
+   "Tryk på ⤓ Hent app (eller i Chrome: menuen ⋮ → Installér app)",
+   "Bekræft med »Installér«",
+   "Ikonet »{cat}« dukker op på startskærmen"
+  ],
+  "inst_iphone": [
+   "Åbn siden i Safari",
+   "Tryk på Del (□↑)",
+   "Vælg »Føj til hjemmeskærm«"
+  ],
+  "inst_pc": [
+   "Klik på installeringsikonet i adresselinjen i Chrome eller Edge",
+   "Eller: menuen → Installér app",
+   "Åbn den fra startmenuen eller Dock"
+  ],
+  "app_note": "Appen samler værktøjerne i kategorien »{cat}« og kan også åbnes uden net efter første besøg.",
+  "similar_h": "Lignende værktøjer",
+  "vis": [
+   "Nu",
+   "I dag",
+   "I går"
+  ],
+  "pop_tab": "Populære",
+  "new_tab": "Nye",
+  "news_tabs": {
+   "news": "Nyheder",
+   "dates": "Datoer",
+   "notices": "Opdateringer"
+  },
+  "g12_notice": "Opdateringer",
+  "g12_notice_s": "Nyt",
+  "g12_faq": "Spørgsmål",
+  "g12_faq_s": "Svar",
+  "g12_req": "Ønsk et værktøj",
+  "g12_req_s": "Forslag",
+  "see_all": "Se alle →",
+  "en_lbl": "Engelsk",
+  "page_n": "Side {n}",
+  "notices_h1": "Opdateringer og nyheder",
+  "notices_lead": "De sider, vi senest har gennemgået, med dato for opdateringen.",
+  "faq_h1": "Ofte stillede spørgsmål",
+  "faq_lead": "Korte svar om, hvordan værktøjerne virker.",
+  "faq": [
+   [
+    "Er værktøjerne gratis?",
+    "Ja. Alle værktøjerne er gratis og kan bruges uden login."
+   ],
+   [
+    "Bliver de tal, jeg indtaster, sendt nogen steder hen?",
+    "Nej. Udregningen sker direkte i din browser."
+   ],
+   [
+    "Hvor kommer reglerne og satserne fra?",
+    "Fra de offentlige kilder, der står nederst på hver side – for eksempel Skattestyrelsen, borger.dk og Retsinformation."
+   ],
+   [
+    "Kan jeg bruge resultatet som rådgivning?",
+    "Nej. Tallene er vejledende skøn og er ikke skattemæssig, juridisk eller økonomisk rådgivning. Er du i tvivl, så spørg Skattestyrelsen, din a-kasse, din kommune eller en rådgiver."
+   ],
+   [
+    "Hvordan gemmer jeg et værktøj?",
+    "Tryk på ☆ Gem. Så finder du værktøjet under »Mine gemte værktøjer« på denne enhed."
+   ],
+   [
+    "Jeg har fundet en fejl. Hvordan siger jeg det?",
+    "Brug linket »Meld en fejl« nederst på siden. Vi retter det så hurtigt, vi kan."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Se dette værktøj:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbejde-og-loen",
+   "name": "Arbejde og løn",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Løn efter skat, feriepenge, timeseddel, årsløn og løn pr. sekund.",
+   "about": "Værktøjer til løn efter skat (AM-bidrag, kommuneskat, bundskat, mellemskat og topskat), feriepenge og ferietillæg, timeseddel, timer til decimaltal og årsløn ud fra timeløn eller månedsløn. Satserne følger 2026 og opdateres, når satserne for 2027 kommer.",
+   "ex": "feriepenge",
+   "subcats": [
+    [
+     "Løn",
+     "loen|aarsloen"
+    ],
+    [
+     "Feriepenge",
+     "feriepenge"
+    ],
+    [
+     "Timer",
+     "timer|arbejdstimer"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "Skattestyrelsen (skat.dk)",
+       "https://skat.dk/"
+      ],
+      [
+       "borger.dk",
+       "https://www.borger.dk/"
+      ]
+     ]
+    ],
+    [
+     "Arbejdsgiver",
+     [
+      [
+       "Virk",
+       "https://virk.dk/"
+      ]
+     ]
+    ],
+    [
+     "Love og regler",
+     [
+      [
+       "Retsinformation",
+       "https://www.retsinformation.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "skat-og-afgifter",
+   "name": "Skat og afgifter",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Moms på 25 % og tinglysningsafgift ved køb af bolig.",
+   "about": "Regn priser med og uden moms (25 %) ud, og se tinglysningsafgiften for skøde og pantebrev, når du køber bolig – med de satser, der gælder i 2026.",
+   "ex": "moms",
+   "subcats": [
+    [
+     "Moms",
+     "moms"
+    ],
+    [
+     "Tinglysning",
+     "tinglysning"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "Skattestyrelsen (skat.dk)",
+       "https://skat.dk/"
+      ],
+      [
+       "Virk",
+       "https://virk.dk/"
+      ]
+     ]
+    ],
+    [
+     "Tinglysning",
+     [
+      [
+       "Tinglysning.dk",
+       "https://www.tinglysning.dk/"
+      ]
+     ]
+    ],
+    [
+     "Love og regler",
+     [
+      [
+       "Retsinformation",
+       "https://www.retsinformation.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "ydelser-og-pension",
+   "name": "Ydelser og pension",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Dagpenge, barselsdagpenge, offentlige ydelser og hvor meget du skal bruge til pension.",
+   "about": "Offentlige ydelser i Danmark samlet ét sted: dagpenge efter AM-bidrag, barselsdagpenge med den ugentlige grænse og hvor stor en formue du skal bruge, når du går på pension.",
+   "ex": "dagpenge",
+   "subcats": [
+    [
+     "Ydelser",
+     "ydelser|dagpenge|barsel"
+    ],
+    [
+     "Pension",
+     "pension"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "borger.dk",
+       "https://www.borger.dk/"
+      ],
+      [
+       "Udbetaling Danmark",
+       "https://www.borger.dk/udbetaling-danmark"
+      ]
+     ]
+    ],
+    [
+     "Arbejdsmarked",
+     [
+      [
+       "Styrelsen for Arbejdsmarked og Rekruttering",
+       "https://star.dk/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Danmarks Statistik",
+       "https://www.dst.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "bolig-og-leje",
+   "name": "Bolig og leje",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Leje eller købe, udbetaling, kvadratmeterpris, husleje for bofæller og areal.",
+   "about": "Værktøjer til dig, der skal købe eller leje bolig: leje eller købe, udbetaling og lånebeløb, kvadratmeterpris, fordeling af husleje mellem bofæller, husleje for en delvis måned ved ind- og udflytning og areal i kvadratmeter.",
+   "ex": "husleje",
+   "subcats": [
+    [
+     "Køb af bolig",
+     "koebe|udbetaling|kvadratmeterpris"
+    ],
+    [
+     "Leje",
+     "husleje|leje"
+    ],
+    [
+     "Areal",
+     "kvadratmeter|flise"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Bolig",
+     [
+      [
+       "Tinglysning.dk",
+       "https://www.tinglysning.dk/"
+      ],
+      [
+       "borger.dk",
+       "https://www.borger.dk/"
+      ]
+     ]
+    ],
+    [
+     "Tilsyn",
+     [
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.dk/"
+      ]
+     ]
+    ],
+    [
+     "Statistik og renter",
+     [
+      [
+       "Danmarks Nationalbank",
+       "https://www.nationalbanken.dk/"
+      ],
+      [
+       "Danmarks Statistik",
+       "https://www.dst.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "opsparing-og-renter",
+   "name": "Opsparing og renter",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Renters rente, sparemål, nødopsparing, inflation og effektiv rente.",
+   "about": "Se, hvad renters rente giver over tid, hvor lang tid det tager at nå et sparemål, hvor stor en nødopsparing du bør have, hvordan inflationen ændrer købekraften, og hvordan nominel rente bliver til effektiv rente.",
+   "ex": "renters rente",
+   "subcats": [
+    [
+     "Renter",
+     "rente|72-reglen"
+    ],
+    [
+     "Sparemål",
+     "sparemaal|noedopsparing|millionaer|opsparingsrate"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Statistik og renter",
+     [
+      [
+       "Danmarks Nationalbank",
+       "https://www.nationalbanken.dk/"
+      ],
+      [
+       "Danmarks Statistik",
+       "https://www.dst.dk/"
+      ]
+     ]
+    ],
+    [
+     "Tilsyn",
+     [
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.dk/"
+      ]
+     ]
+    ],
+    [
+     "Forbruger",
+     [
+      [
+       "Forbrugerrådet Tænk",
+       "https://taenk.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "laan-og-budget",
+   "name": "Lån og budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Låneberegner, afbetaling, samlelån, månedsbudget og nettoformue.",
+   "about": "Ydelse og afdragsplan for lån, hvor mange måneder det tager at betale gæld af, samlelån, simpel rente, kreditudnyttelse, månedsbudget efter 50/30/20-reglen, bryllupsbudget og nettoformue.",
+   "ex": "lån, budget",
+   "subcats": [
+    [
+     "Lån",
+     "laan|rente"
+    ],
+    [
+     "Gæld",
+     "afbetaling|kredit"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Formue",
+     "formue"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tilsyn",
+     [
+      [
+       "Finanstilsynet",
+       "https://www.finanstilsynet.dk/"
+      ],
+      [
+       "Danmarks Nationalbank",
+       "https://www.nationalbanken.dk/"
+      ]
+     ]
+    ],
+    [
+     "Forbruger",
+     [
+      [
+       "Forbrugerrådet Tænk",
+       "https://taenk.dk/"
+      ]
+     ]
+    ],
+    [
+     "Love og regler",
+     [
+      [
+       "Retsinformation",
+       "https://www.retsinformation.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "bil-og-braendstof",
+   "name": "Bil og brændstof",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Brændstofudgift til turen og brændstofforbrug (km/l og l/100 km).",
+   "about": "Regn ud, hvad turen koster i brændstof, hvad det bliver pr. person, og hvor mange kilometer bilen kører på literen.",
+   "ex": "brændstof",
+   "subcats": [
+    [
+     "Brændstof",
+     "braendstof|km-pr-liter"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Myndigheder",
+     [
+      [
+       "Færdselsstyrelsen",
+       "https://fstyr.dk/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Danmarks Statistik",
+       "https://www.dst.dk/"
+      ]
+     ]
+    ],
+    [
+     "Forbruger",
+     [
+      [
+       "Forbrugerrådet Tænk",
+       "https://taenk.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "hverdagsvaerktoejer",
+   "name": "Hverdagsværktøjer",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Alder, dage mellem datoer, strømpris, rejsebudget, køkken, kæledyr og meget mere.",
+   "about": "Værktøjer til hverdagen: alder og dage mellem to datoer, nedtælling til jul, elforbrug og hvornår strømmen er billigst, rejsebudget, enhedspris, opskrifter og køkkenmål, hunde- og katteår, ordtæller, stopur og meget mere.",
+   "ex": "alder, strøm",
+   "subcats": [
+    [
+     "Dato og tid",
+     "alder|dage|tid|stopur|sammen"
+    ],
+    [
+     "Strøm og hjem",
+     "stroem|elforbrug|flise"
+    ],
+    [
+     "Køkken",
+     "cups|kalkun|kaffe|bageform|opskrift|ris|pizza|aeg"
+    ],
+    [
+     "Indkøb og rejser",
+     "enhedspris|abonnement|rejse"
+    ],
+    [
+     "Kæledyr",
+     "hund|kat"
+    ],
+    [
+     "Tekst og læsning",
+     "ord|laese|anslag|taletid|navn"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Strøm",
+     [
+      [
+       "Energi Data Service",
+       "https://www.energidataservice.dk/"
+      ]
+     ]
+    ],
+    [
+     "Offentlige tjenester",
+     [
+      [
+       "borger.dk",
+       "https://www.borger.dk/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Danmarks Statistik",
+       "https://www.dst.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "skole-og-eksamen",
+   "name": "Skole og eksamen",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Karaktergennemsnit, hvad du skal have til eksamen og procent på prøven – retning af advokateksamen er under udarbejdelse.",
+   "about": "Regn dit vægtede karaktergennemsnit ud, se hvilken karakter du skal have til eksamen, og find procent og karakter på en prøve. Retning af den skriftlige advokateksamen er under udarbejdelse og åbner først, når facit og regler er kontrolleret mod de officielle kilder.",
+   "ex": "karakter",
+   "subcats": [
+    [
+     "Karakterer",
+     "karakter"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Uddannelse",
+     [
+      [
+       "UddannelsesGuiden (ug.dk)",
+       "https://www.ug.dk/"
+      ],
+      [
+       "Optagelse.dk",
+       "https://optagelse.dk/"
+      ]
+     ]
+    ],
+    [
+     "Advokatuddannelsen",
+     [
+      [
+       "Advokatsamfundet",
+       "https://www.advokatsamfundet.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "aktier-og-investering",
+   "name": "Aktier og investering",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Afkast, CAGR, ROI, udbytte og »hvad hvis jeg havde investeret«.",
+   "about": "Værktøjer til aktier og investering: afkast med indskud og hævninger, CAGR, ROI, udbytteprocent og hvad en investering ville være værd i dag.",
+   "ex": "udbytte",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "sundhed-og-tests",
+   "name": "Sundhed og tests",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kalorier, søvn, løb, cyklus, IQ, MBTI og horoskop.",
+   "about": "Værktøjer til sundhed, træning og velvære, IQ- og personlighedstests og koreansk horoskop. Resultaterne er til information og erstatter ikke råd fra en læge.",
+   "ex": "BMI, kalorier",
+   "subcats": [
+    [
+     "Vægt og kost",
+     "bmi|hvilestofskifte|kalorie|makro|fedt|vaegt|protein|kulhydrat|vand|talje|kropsbygning|kropstype"
+    ],
+    [
+     "Træning",
+     "pace|1rm|loeb|puls|skridt|gentagelser|vandretid|reaktionstid"
+    ],
+    [
+     "Søvn",
+     "soevn"
+    ],
+    [
+     "Kvindesundhed",
+     "menstruation|aegloesning|lutealfase|p-pille"
+    ],
+    [
+     "Rygning og alkohol",
+     "ryge|alkohol|promille|koffein"
+    ],
+    [
+     "IQ og personlighed",
+     "iq|mbti|personlighed|kpop"
+    ],
+    [
+     "Horoskop og saju",
+     "horoskop|saju"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Sundhed",
+     [
+      [
+       "sundhed.dk",
+       "https://www.sundhed.dk/"
+      ],
+      [
+       "Sundhedsstyrelsen",
+       "https://www.sst.dk/"
+      ]
+     ]
+    ],
+    [
+     "Folkesundhed",
+     [
+      [
+       "Statens Serum Institut",
+       "https://www.ssi.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "graviditet-og-baby",
+   "name": "Graviditet og baby",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Termin, graviditetsuge, vækstkurve og hvor meget mælk babyen skal have.",
+   "about": "Værktøjer til graviditeten og babyens første år. Resultaterne er til information og erstatter ikke undersøgelser hos jordemoder eller læge.",
+   "ex": "termin",
+   "subcats": [
+    [
+     "Graviditet",
+     "termin|graviditet|indnistning|undfangelse"
+    ],
+    [
+     "Baby og barn",
+     "baby|barn|praematur"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Sundhed",
+     [
+      [
+       "sundhed.dk",
+       "https://www.sundhed.dk/"
+      ],
+      [
+       "Sundhedsstyrelsen",
+       "https://www.sst.dk/"
+      ]
+     ]
+    ],
+    [
+     "Barsel",
+     [
+      [
+       "borger.dk",
+       "https://www.borger.dk/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematik",
+   "name": "Matematik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Procent, brøker, areal og rumfang, ligninger og statistik.",
+   "about": "Værktøjer til matematik og statistik – med udregningen trin for trin.",
+   "ex": "procent, brøk",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "fysik-og-kemi",
+   "name": "Fysik og kemi",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Ohms lov, densitet, kraft og molaritet.",
+   "about": "Værktøjer til fysik og kemi, med formlerne forklaret.",
+   "ex": "Ohms lov",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "teknologi",
+   "name": "Teknologi",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Omregning af bytes og stærke adgangskoder.",
+   "about": "IT-værktøjer: byte-omregner og generator til tilfældige adgangskoder.",
+   "ex": "bytes",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "omregning",
+   "name": "Omregning",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Længde, vægt, temperatur, størrelser og mål.",
+   "about": "Omregning af mål og enheder i hverdagen – fra tommer til centimeter og skostørrelser.",
+   "ex": "tommer til cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spil",
+   "name": "Spil",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Små spil i browseren.",
+   "about": "Små spil, der kører direkte i browseren uden installation.",
+   "ex": "spil",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-og-virksomhed",
+   "name": "AI og virksomhed",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Hvad AI-værktøjer koster, og beregninger til virksomheder.",
+   "about": "Udgifter til kunstig intelligens og værktøjer til virksomheder.",
+   "ex": "AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/"
+ },
+ "exclude": [
+  "/dk/50-30-20-budget-calculator.html",
+  "/dk/compound-interest-calculator.html",
+  "/dk/debt-payoff-calculator.html",
+  "/dk/emergency-fund-calculator.html",
+  "/dk/fuel-cost-calculator.html",
+  "/dk/holiday-pay-calculator.html",
+  "/dk/inflation-calculator.html",
+  "/dk/loan-amortization-calculator.html",
+  "/dk/parental-benefit-calculator.html",
+  "/dk/property-registration-fee-calculator.html",
+  "/dk/rent-vs-buy-calculator.html",
+  "/dk/retirement-savings-calculator.html",
+  "/dk/salary-after-tax-calculator.html",
+  "/dk/savings-goal-calculator.html",
+  "/dk/unemployment-benefit-calculator.html",
+  "/dk/vat-calculator.html",
+  "/dk/benefits/",
+  "/dk/laaneberegner-2.html",
+  "/dk/renters-rente-beregner-2.html"
+ ],
+ "lang_fix": {
+  "/dk/hvornaar-er-stroemmen-billigst.html": "da"
+ },
+ "page_sub": {
+  "/dk/hvornaar-er-stroemmen-billigst.html": [
+   [
+    "<nav class=\"hl-next\" aria-label=\"Next, work out\"><span>Next, work out</span>",
+    "<nav class=\"hl-next\" aria-label=\"Beregn også\"><span>Beregn også</span>"
+   ],
+   [
+    "🇩🇰 All calculators →",
+    "🇩🇰 Alle beregnere →"
+   ],
+   [
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">You may also like</h2>",
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">Måske også interessant</h2>"
+   ],
+   [
+    "<footer><a href=\"/dk/\">All calculators</a> · <a href=\"/privacy.html\">Privacy</a>",
+    "<footer><a href=\"/dk/\">Alle danske beregnere</a> · <a href=\"/privacy.html\">Privatliv</a>"
+   ],
+   [
+    "\">Contact</a><br>Estimates for information only – not financial advice.",
+    "\">Kontakt</a><br>Kun vejledende beregninger – ikke skatte-, juridisk eller økonomisk rådgivning."
+   ],
+   [
+    "Last reviewed: November 2026 · <a href=\"/about.html\">About</a> · <a href=\"/editorial-policy.html\">Editorial policy</a> · <a href=\"/report-error.html\">Report an error</a> · <a href=\"/terms.html\">Terms</a> · <a href=\"/contact.html\">Contact</a>",
+    "Senest gennemgået: november 2026 · <a href=\"/about.html\">Om siden</a> · <a href=\"/editorial-policy.html\">Redaktionel politik</a> · <a href=\"/report-error.html\">Meld en fejl</a> · <a href=\"/terms.html\">Vilkår</a> · <a href=\"/contact.html\">Kontakt</a>"
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "/dk/money/",
+   "money"
+  ],
+  [
+   "/dk/home/",
+   "tools"
+  ],
+  [
+   "/dk/health/",
+   "health"
+  ],
+  [
+   "/dk/iq/",
+   "health"
+  ],
+  [
+   "/dk/mbti/",
+   "health"
+  ],
+  [
+   "/dk/zodiac/",
+   "health"
+  ],
+  [
+   "/dk/saju/",
+   "health"
+  ],
+  [
+   "/dk/math/",
+   "math"
+  ],
+  [
+   "/dk/science/",
+   "sci"
+  ],
+  [
+   "/dk/tech/",
+   "tech"
+  ],
+  [
+   "/dk/convert/",
+   "conv"
+  ],
+  [
+   "/dk/ydelser/",
+   "benefits"
+  ],
+  [
+   "/dk/eksamen/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/dk/loen-efter-skat-beregner.html": "gw",
+  "/dk/feriepenge-beregner.html": "gw",
+  "/dk/beregn-arbejdstimer.html": "gw",
+  "/dk/momsberegner.html": "tax",
+  "/dk/tinglysningsafgift-beregner.html": "tax",
+  "/dk/dagpenge-beregner.html": "benefits",
+  "/dk/barselsdagpenge-beregner.html": "benefits",
+  "/dk/pensionsberegner.html": "benefits",
+  "/dk/ydelser/": "benefits",
+  "/dk/leje-eller-koebe-beregner.html": "estate",
+  "/dk/renters-rente-beregner.html": "save",
+  "/dk/sparemaal-beregner.html": "save",
+  "/dk/noedopsparing-beregner.html": "save",
+  "/dk/inflationsberegner.html": "save",
+  "/dk/laaneberegner.html": "money",
+  "/dk/afbetalingsberegner.html": "money",
+  "/dk/50-30-20-budget-beregner.html": "money",
+  "/dk/braendstof-beregner.html": "car",
+  "/dk/beregn-alder.html": "tools",
+  "/dk/dage-mellem-to-datoer.html": "tools",
+  "/dk/hvor-mange-dage-til-jul.html": "tools",
+  "/dk/beregn-elforbrug.html": "tools",
+  "/dk/hvornaar-er-stroemmen-billigst.html": "tools",
+  "/dk/rejsebudget-beregner.html": "tools",
+  "/dk/ordtaeller.html": "tools",
+  "/dk/stopur-online.html": "tools",
+  "/dk/koreansk-navn-generator.html": "tools",
+  "/dk/bmi-beregner.html": "health",
+  "/dk/aegloesningsberegner.html": "health",
+  "/dk/beregn-forventet-levetid.html": "health",
+  "/dk/iq-test-gratis.html": "health",
+  "/dk/personlighedstest-16-typer.html": "health",
+  "/dk/mbti-kompatibilitet.html": "health",
+  "/dk/kpop-kompatibilitet-test.html": "health",
+  "/dk/koreansk-saju-beregner.html": "health",
+  "/dk/koreansk-horoskop-2027.html": "health",
+  "/dk/terminsberegner.html": "baby",
+  "/dk/procentregner.html": "math",
+  "/dk/broekregner.html": "math",
+  "/dk/kvadratrod-beregner.html": "math",
+  "/dk/lommeregner-online.html": "math",
+  "/dk/videnskabelig-lommeregner.html": "math",
+  "/dk/money/aarsloen-beregner.html": "gw",
+  "/dk/money/loen-pr-sekund.html": "gw",
+  "/dk/money/pensionsberegner.html": "benefits",
+  "/dk/money/udbetaling-bolig-beregner.html": "estate",
+  "/dk/money/fordeling-af-husleje.html": "estate",
+  "/dk/money/husleje-delvis-maaned.html": "estate",
+  "/dk/money/kvadratmeterpris-beregner.html": "estate",
+  "/dk/money/72-reglen.html": "save",
+  "/dk/money/effektiv-rente-beregner.html": "save",
+  "/dk/money/daglig-renters-rente.html": "save",
+  "/dk/money/millionaer-beregner.html": "save",
+  "/dk/money/opsparingsrate-beregner.html": "save",
+  "/dk/money/afkast-beregner.html": "stock",
+  "/dk/money/cagr-beregner.html": "stock",
+  "/dk/money/roi-beregner.html": "stock",
+  "/dk/money/udbytteprocent-beregner.html": "stock",
+  "/dk/money/hvad-hvis-jeg-havde-investeret.html": "stock",
+  "/dk/home/timer-til-decimaltal.html": "gw",
+  "/dk/home/beregn-kvadratmeter.html": "estate",
+  "/dk/home/fliseberegner.html": "estate",
+  "/dk/home/braendstofberegner.html": "car",
+  "/dk/home/beregn-km-pr-liter.html": "car",
+  "/dk/home/karakterberegner.html": "exam",
+  "/dk/home/karakterberegner-eksamen.html": "exam",
+  "/dk/home/karakterberegner-procent.html": "exam",
+  "/dk/health/blodtype-barn.html": "baby",
+  "/dk/health/hvor-hoj-bliver-mit-barn.html": "baby",
+  "/dk/health/hvor-meget-maelk-baby.html": "baby",
+  "/dk/health/indnistning-beregner.html": "baby",
+  "/dk/health/korrigeret-alder-praematur.html": "baby",
+  "/dk/health/beregn-undfangelse.html": "baby",
+  "/dk/health/hvornaar-graviditetstest.html": "baby",
+  "/dk/health/vaekstkurve-baby.html": "baby",
+  "/dk/health/vaegtoegning-graviditet.html": "baby",
+  "/dk/math/iq-percentil-beregner.html": "health"
+ },
+ "label_names": {
+  "/dk/loen-efter-skat-beregner.html": "Løn efter skat 2026",
+  "/dk/momsberegner.html": "Momsberegner",
+  "/dk/tinglysningsafgift-beregner.html": "Tinglysningsafgift 2026",
+  "/dk/barselsdagpenge-beregner.html": "Barselsdagpenge 2026",
+  "/dk/ydelser/": "Offentlige ydelser i Danmark 2026",
+  "/dk/leje-eller-koebe-beregner.html": "Leje eller købe bolig",
+  "/dk/hvornaar-er-stroemmen-billigst.html": "Hvornår er strømmen billigst?",
+  "/dk/money/effektiv-rente-beregner.html": "Effektiv rente beregner",
+  "/dk/math/cosinusrelationen-beregner.html": "Cosinus- og sinusrelationen",
+  "/dk/math/numerisk-vaerdi.html": "Numerisk værdi beregner",
+  "/dk/money/hvad-hvis-jeg-havde-investeret.html": "Hvad hvis jeg havde investeret?",
+  "/dk/health/gentagelser-fra-1rm.html": "Hvor mange gentagelser kan jeg tage?",
+  "/dk/money/pensionsberegner.html": "Hvor meget skal du bruge til pension?"
+ },
+ "example_prefixes": [
+  "/dk/iq/",
+  "/dk/zodiac/",
+  "/dk/saju/",
+  "/dk/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultatet er til information og erstatter ikke undersøgelse eller råd fra en læge, jordemoder eller anden sundhedsperson.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Tallene er vejledende skøn uden garanti og er ikke skattemæssig, juridisk eller investeringsrådgivning. Tjek med Skattestyrelsen, din a-kasse, din kommune eller din bank, før du beslutter dig.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Jul og nytår · nye satser",
+   "sd": "Det, mange leder efter lige nu",
+   "items": [
+    "/dk/hvor-mange-dage-til-jul.html",
+    "/dk/loen-efter-skat-beregner.html",
+    "/dk/home/kalkun-pr-person.html",
+    "/dk/hvornaar-er-stroemmen-billigst.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Forår · eksamen og karakterer",
+   "sd": "Det, mange leder efter lige nu",
+   "items": [
+    "/dk/home/karakterberegner-eksamen.html",
+    "/dk/home/karakterberegner.html",
+    "/dk/home/karakterberegner-procent.html",
+    "/dk/feriepenge-beregner.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Sommer · feriepenge og ferie",
+   "sd": "Det, mange leder efter lige nu",
+   "items": [
+    "/dk/feriepenge-beregner.html",
+    "/dk/rejsebudget-beregner.html",
+    "/dk/braendstof-beregner.html",
+    "/dk/loen-efter-skat-beregner.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Efterår · bolig, lån og strøm",
+   "sd": "Det, mange leder efter lige nu",
+   "items": [
+    "/dk/hvornaar-er-stroemmen-billigst.html",
+    "/dk/leje-eller-koebe-beregner.html",
+    "/dk/laaneberegner.html",
+    "/dk/renters-rente-beregner.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Løn",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/dk/loen-efter-skat-beregner.html",
+    "/dk/feriepenge-beregner.html",
+    "/dk/beregn-arbejdstimer.html",
+    "/dk/money/aarsloen-beregner.html"
+   ]
+  },
+  {
+   "name": "Ydelser",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/dk/dagpenge-beregner.html",
+    "/dk/barselsdagpenge-beregner.html",
+    "/dk/ydelser/",
+    "/dk/pensionsberegner.html"
+   ]
+  },
+  {
+   "name": "Køb af bolig",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/dk/leje-eller-koebe-beregner.html",
+    "/dk/tinglysningsafgift-beregner.html",
+    "/dk/money/udbetaling-bolig-beregner.html",
+    "/dk/laaneberegner.html"
+   ]
+  },
+  {
+   "name": "Opsparing",
+   "icon": "ic-save.svg",
+   "items": [
+    "/dk/renters-rente-beregner.html",
+    "/dk/sparemaal-beregner.html",
+    "/dk/noedopsparing-beregner.html",
+    "/dk/inflationsberegner.html"
+   ]
+  },
+  {
+   "name": "Familie",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/dk/terminsberegner.html",
+    "/dk/aegloesningsberegner.html",
+    "/dk/barselsdagpenge-beregner.html",
+    "/dk/health/vaekstkurve-baby.html"
+   ]
+  },
+  {
+   "name": "På tur",
+   "icon": "ic-car.svg",
+   "items": [
+    "/dk/braendstof-beregner.html",
+    "/dk/home/beregn-km-pr-liter.html",
+    "/dk/rejsebudget-beregner.html",
+    "/dk/health/vandretid-beregner.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Forstå din løn",
+   "items": [
+    "/dk/loen-efter-skat-beregner.html",
+    "/dk/feriepenge-beregner.html",
+    "/dk/beregn-arbejdstimer.html",
+    "/dk/money/aarsloen-beregner.html"
+   ]
+  },
+  {
+   "title": "Uden arbejde",
+   "items": [
+    "/dk/dagpenge-beregner.html",
+    "/dk/noedopsparing-beregner.html",
+    "/dk/50-30-20-budget-beregner.html",
+    "/dk/afbetalingsberegner.html"
+   ]
+  },
+  {
+   "title": "Køb af bolig",
+   "items": [
+    "/dk/money/udbetaling-bolig-beregner.html",
+    "/dk/tinglysningsafgift-beregner.html",
+    "/dk/laaneberegner.html",
+    "/dk/leje-eller-koebe-beregner.html"
+   ]
+  },
+  {
+   "title": "Spar op",
+   "items": [
+    "/dk/noedopsparing-beregner.html",
+    "/dk/sparemaal-beregner.html",
+    "/dk/renters-rente-beregner.html",
+    "/dk/inflationsberegner.html"
+   ]
+  },
+  {
+   "title": "Baby på vej",
+   "items": [
+    "/dk/aegloesningsberegner.html",
+    "/dk/terminsberegner.html",
+    "/dk/barselsdagpenge-beregner.html",
+    "/dk/health/vaekstkurve-baby.html"
+   ]
+  },
+  {
+   "title": "Karakterer",
+   "items": [
+    "/dk/home/karakterberegner-procent.html",
+    "/dk/home/karakterberegner-eksamen.html",
+    "/dk/home/karakterberegner.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Offentlige tjenester",
+   [
+    [
+     "Skattestyrelsen (skat.dk)",
+     "https://skat.dk/"
+    ],
+    [
+     "borger.dk",
+     "https://www.borger.dk/"
+    ]
+   ]
+  ],
+  [
+   "Love og regler",
+   [
+    [
+     "Retsinformation",
+     "https://www.retsinformation.dk/"
+    ]
+   ]
+  ],
+  [
+   "Statistik og renter",
+   [
+    [
+     "Danmarks Statistik",
+     "https://www.dst.dk/"
+    ],
+    [
+     "Danmarks Nationalbank",
+     "https://www.nationalbanken.dk/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "facebook",
+  "messenger",
+  "whatsapp",
+  "linkedin",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/dk/health/hvor-hoj-bliver-mit-barn.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/health/hvornaar-graviditetstest.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/health/gentagelser-fra-1rm.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/hvor-mange-dage-til-jul.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/koreansk-navn-generator.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/loen-efter-skat-beregner.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  },
+  "/dk/pensionsberegner.html": {
+   "uses": [
+    "Regn hurtigt efter på mobilen",
+    "Gem og sammenlign senere"
+   ]
+  }
+ },
+ "exam": {
+  "home_h1_html": "Skole og eksamen: <b>karakterer og eksamener</b>",
+  "home_lead": "Regn karaktergennemsnit, hvad du skal have til eksamen og procent på prøven ud. Retning af den skriftlige advokateksamen er under udarbejdelse – vi åbner den først, når facit er kontrolleret mod de officielle kilder.",
+  "search_ph": "Søg: karakter, eksamen",
+  "rows": [
+   [
+    "Advokat­uddannelsen",
+    "group:licenca"
+   ],
+   [
+    "Genveje",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Karakterberegner",
+    "/dk/home/karakterberegner.html"
+   ],
+   [
+    "Karakter til eksamen",
+    "/dk/home/karakterberegner-eksamen.html"
+   ],
+   [
+    "Procent på prøven",
+    "/dk/home/karakterberegner-procent.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "licenca": "Advokatuddannelsen",
+   "vestibular": "Videregående uddannelse",
+   "outro": "Gymnasiet",
+   "servidor": "Offentlig sektor"
+  },
+  "tabs": [
+   "Advokatuddannelsen",
+   "Alle"
+  ],
+  "tabs_all": "Alle",
+  "names": {
+   "advokateksamen": "Advokateksamen – skriftlig prøve"
+  },
+  "orgs": {
+   "advokateksamen": "Advokatsamfundet"
+  },
+  "notes": {
+   "advokateksamen": "Den skriftlige prøve består af en multiple choice-opgave og skriftlige caseopgaver med rettevejledning. Retningen åbner, når facit er kontrolleret mod Advokatsamfundets offentliggjorte opgaver."
+  },
+  "map_video_q": "{exam} {year} opgave {q} løsning",
+  "t_and": " og ",
+  "t_title_n": "{ex} {y} facit: {a} og {b}",
+  "t_title_1": "{ex} {y} {a}: facit",
+  "t_title_0": "{ex} {y} facit og retning",
+  "t_desc": "{ex} {y} – {what}. Officielt facit fra {org}{cads}: sæt kryds ved dine svar, og se resultatet med det samme.",
+  "t_desc_cads": " ({c})",
+  "t_nq": "{n} spørgsmål",
+  "t_q": "spørgsmål",
+  "t_cad_h": ": facit og retning",
+  "t_nopt": "{n} svarmuligheder ({a}–{b})",
+  "t_secs": "{s}: spørgsmål {a}–{b}",
+  "t_faq_score_q": "Hvordan bliver {ex} bedømt?",
+  "t_faq_tri_q": "Hvor mange rigtige skal jeg have til {ex} {y}?",
+  "t_faq_tri_a": "Der er ikke et fast tal: {tri}",
+  "t_years_q": "Hvilke år af {ex} findes her?",
+  "t_years_a": "År, hvor facit er kontrolleret mod den officielle kilde, har en ▶-knap. De andre står som »{prep}«, indtil kontrollen er færdig.",
+  "t_about_ex": "Om {ex}",
+  "t_ncad": "{n} dele",
+  "t_home_title": "{cat}: karaktergennemsnit, eksamenskarakter og eksamener | {site}",
+  "t_cad_faq_q": "Hvordan retter jeg {ex} {y} {cad}?",
+  "t_cad_faq_a": "Åbn delen »{cad}« på denne side, og tryk på ▶. Svararket er klar med det officielle facit{ann}.",
+  "t_cad_faq_ann": "; spørgsmål, der er annulleret ({q}), tæller ikke med",
+  "t_card_only": "Svarark og facit",
+  "t_card_only_note": "Sæt kryds ved dine svar på svararket; resultatet regnes ud med det officielle facit med det samme.",
+  "t_file_label_only": true,
+  "t_hm": "{h} t. {m} min.",
+  "t_m": "{m} min.",
+  "ban_new": "Nyt: {exam} {year} med facit",
+  "ban_sub": "{n} dele · officielt facit · resultat med det samme",
+  "solve_h": "Eksamener og prøver",
+  "solve_sd": "Vælg efter type",
+  "latest_h": "Senest tilføjet",
+  "most_h": "Mest rettet",
+  "most_empty": "Når flere retter eksamener her, kan du se de mest brugte her.",
+  "about_h": "Om denne del",
+  "about": "Her samler vi værktøjer til karakterer og eksamen. En eksamen åbner først her, når facit eller reglerne er kontrolleret mod den officielle kilde – indtil da står den som »under udarbejdelse«. Den officielle bedømmelse foretages kun af den, der afholder eksamen.",
+  "prep": "under udarbejdelse",
+  "resolve": "▶ Ret dine svar",
+  "write": "✎ Skriv",
+  "year_col": "År",
+  "files_col": "Eksamener og retning",
+  "tab_all": "Alle",
+  "essay_tab": "Skriftlig opgave",
+  "list_h1": "{exam} <b>med facit</b> {y0}–{y1}",
+  "list_title": "{exam}: tidligere eksamener med facit {y0}–{y1}",
+  "list_desc": "{exam} ({org}): officielle opgaver og facit – sæt kryds ved dine svar, og se resultatet med det samme.",
+  "chips_org": "{org} · officiel",
+  "chips_q": "{n} spørgsmål",
+  "chips_opt": "{n} svarmuligheder",
+  "chips_days": "{n} dele",
+  "chips_essay": "Skriftlig opgave",
+  "saved_h": "⭐ Mine gemte eksamener",
+  "saved_empty": "Tryk på ☆ ved en eksamen for at samle den her. Gemmes kun på denne enhed.",
+  "save": "☆ Gem eksamen",
+  "saved": "★ Gemt",
+  "round_title": "{exam} {year}: officielt facit",
+  "round_desc": "{exam} {year} med officielt facit ({org}). Sæt kryds ved dine svar, og se resultatet med det samme.",
+  "round_h1": "{exam} {year} <b>facit</b>",
+  "round_lead": "{exam} {year} med officielt facit ({org}). Vælg din del; ▶ Ret dine svar åbner svararket i et nyt vindue, og resultatet regnes ud med det samme.",
+  "applied": "Eksamensdato: {d}",
+  "pick_part": "Vælg din del. Sæt kryds ved svarene i samme rækkefølge som i opgavesættet.",
+  "file_prova": "Officiel fil",
+  "file_gab": "Officielt facit",
+  "file_essay": "Skriftlig opgave – opgaven står i opgavesættet",
+  "official": "åbnes på den officielle hjemmeside",
+  "whole": "▶ Hele eksamen · {n} spørgsmål{t}",
+  "map_h": "Facit",
+  "map_hint": "Tryk på et nummer for at se svaret",
+  "map_info": "Tryk på et nummer for at se det officielle svar og søge efter en video med løsningen.",
+  "annulled": "rigtigt for alle",
+  "open_item": "annulleret",
+  "gab": "Svar",
+  "vote_h": "Hvordan var eksamen?",
+  "vote_note": "Din stemme bliver på denne enhed.",
+  "votes": [
+   "Meget svær",
+   "Svær",
+   "Middel",
+   "Let",
+   "Meget let"
+  ],
+  "how_h": "Hvordan er {exam} {year}?",
+  "how_resolver_h": "Sådan virker »Ret dine svar«",
+  "how_resolver": "Tryk på ▶ ved din del. Svararket og et ur åbner, og opgavesættet vises ved siden af fra den officielle hjemmeside. Sæt kryds ved svarene, og tryk på »Færdig«, så ser du antal rigtige, forkerte og ubesvarede.",
+  "tri_h": "Hvorfor er karakteren ikke bare antallet af rigtige?",
+  "tri": "Den officielle bedømmelse foretages af den, der afholder eksamen. Derfor viser vi antal rigtige, forkerte og ubesvarede.",
+  "faq": [
+   [
+    "Hvor kommer facit fra?",
+    "Fra det officielle facit fra {org}. Spørgsmål, der er annulleret, tæller ikke med."
+   ],
+   [
+    "Kan jeg kun rette én del?",
+    "Ja. Hver del har sin egen ▶-knap, og uret tilpasses antallet af spørgsmål."
+   ],
+   [
+    "Får jeg den officielle karakter?",
+    "Nej. Vi viser antal rigtige, forkerte og ubesvarede. Den officielle bedømmelse gives kun af {org}."
+   ]
+  ],
+  "other_years": "{exam} – andre år",
+  "see_also": "Se også",
+  "src": "Kilde: {org} – officielle opgaver og facit. Filerne åbnes fra den officielle hjemmeside.",
+  "lang_choice": "Sprog",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Fortsæt",
+  "r_side": "⧉ Side om side",
+  "r_newtab": "Åbn opgavesættet i en ny fane",
+  "r_close": "✕ Luk",
+  "r_finish": "Færdig",
+  "r_card": "Svarark",
+  "r_card_hint": "Sæt kryds ved dit svar. Tryk på samme mulighed igen for at fjerne krydset.",
+  "r_done": "Alt er besvaret!",
+  "r_done_s": "Ret nu, eller gå svarene igennem en gang til.",
+  "r_done_go": "Se resultatet",
+  "r_done_no": "Gå igennem",
+  "r_tools": {
+   "view": "Vis",
+   "tx": "T Tekst",
+   "pen": "✎ Pen",
+   "pen2": "Rød pen",
+   "ul": "Understreg",
+   "hl": "Overstregningspen",
+   "er": "Viskelæder",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Ryd"
+  },
+  "r_page": "s.",
+  "r_iframe_note": "Opgavesættet åbnes fra den officielle hjemmeside. Vises det ikke her, så brug »Åbn opgavesættet i en ny fane« eller »Side om side«. Pennen og overstregningspennen tegner på et separat notatlag ovenpå.",
+  "r_nopdf": "Opgavesættet kan ikke åbnes her. Sæt kryds ved de svar, du gav til eksamen, på svararket til højre; resultatet regnes ud med det officielle facit.",
+  "r_res_h": "Resultat",
+  "r_ok": "Rigtige",
+  "r_wrong": "Forkerte",
+  "r_blank": "Ubesvarede",
+  "r_score": "Point",
+  "r_dec": ",",
+  "r_by_area": "Rigtige pr. del",
+  "r_wrong_list": "Forkert eller ubesvaret",
+  "r_redo": "Tag kun de forkerte igen",
+  "r_again": "Start forfra",
+  "r_video": "▶ Søg efter video med løsningen",
+  "r_video_q": "{exam} {year} opgave {q} løsning",
+  "r_sisu": "Flere værktøjer",
+  "r_hist_h": "Historik",
+  "r_hist_empty": "De dele, du har rettet, vises her.",
+  "r_autosave_h": "Gemmes automatisk",
+  "r_autosave": [
+   "Krydsene og den resterende tid gemmes – næste gang ser du »Fortsæt«.",
+   "Tegninger med pen og overstregningspen gemmes for hver eksamen.",
+   "Hver retning havner i historikken med »Tag kun de forkerte igen«."
+  ],
+  "r_continue": "Du har en del, der ikke er færdig. Vil du fortsætte, hvor du slap?",
+  "r_continue_yes": "Fortsæt",
+  "r_continue_no": "Start forfra",
+  "r_other_years": "Samme eksamen, andre år",
+  "r_timeup": "Tiden er gået. Delen er rettet.",
+  "r_annulled_note": "Spørgsmål, der er annulleret, tæller ikke med.",
+  "r_whole": "Hele eksamen",
+  "e_title": "{exam} {year} · Skriftlig opgave",
+  "e_start": "Start",
+  "e_theme": "Opgave",
+  "e_theme_note": "Opgaven og teksterne står i det officielle opgavesæt. Åbn opgavesættet for at læse opgaven.",
+  "e_open_pdf": "Åbn det officielle opgavesæt",
+  "e_open_rubric": "Officiel rettevejledning",
+  "e_sheet": "Skriveark",
+  "e_lines": "{n} linjer",
+  "e_modes": [
+   "Linjer",
+   "✎ Pen",
+   "⌨ Tastatur"
+  ],
+  "e_ph": "Skriv her, som på det officielle ark …",
+  "e_count": "{l} linjer · {w} ord",
+  "e_limit": "{lim}",
+  "e_send": "Aflevér og vurdér",
+  "e_self_h": "Vurdér dig selv efter den officielle rettevejledning",
+  "e_self_note": "Vælg det niveau, din besvarelse når for hvert punkt.",
+  "e_total": "Anslået pointtal",
+  "e_tips_h": "Før du afleverer",
+  "e_video": "▶ Videoer om den skriftlige opgave",
+  "e_video_q": "{exam} {year} skriftlig opgave",
+  "e_clear": "Ryd arket",
+  "e_saved": "Kladden er gemt på denne enhed",
+  "side_upcoming": "📅 Kommende eksamener",
+  "side_upcoming_sm": "· officielle datoer",
+  "side_solve": "⭐ Ret dine svar nu",
+  "side_saved": "⭐ Mine gemte eksamener",
+  "solve_slug": "svarark.html",
+  "essay_slug": "skriftlig-opgave.html",
+  "upcoming": []
+ }
+}

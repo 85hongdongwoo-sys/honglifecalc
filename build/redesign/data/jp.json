@@ -1,0 +1,2046 @@
+{
+ "cc": "jp",
+ "lang": "ja",
+ "country": "日本",
+ "flag": "🇯🇵",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "ja-JP",
+ "thousands_sep": ",",
+ "date_order": "md",
+ "label_inline_fix": true,
+ "cat_dir": "category",
+ "exam_dir": "kakomon",
+ "notices_slug": "oshirase.html",
+ "faq_slug": "faq.html",
+ "s": {
+  "all": "すべて",
+  "all_title": "すべてのカテゴリ",
+  "more": "もっと見る",
+  "close": "閉じる",
+  "home": "ホーム",
+  "search_ph": "ツールを検索",
+  "search_main_ph": "例：手取り、年末調整、宅建",
+  "search_cat_ph": "検索：{ex}",
+  "search_btn": "検索",
+  "see_subcats": "分類を見る",
+  "no_result": "このカテゴリには見つかりませんでした。",
+  "main_h1_html": "日本の計算ツール <em>2026</em>",
+  "main_lead": "手取り・税金・年金・住宅ローンから国家試験の過去問まで。無料・登録不要でスマホからすぐ使えます。",
+  "cnt_calcs": "ツール",
+  "cnt_exams": "正答つきの過去問",
+  "cnt_year": "新しい数字が出たら更新",
+  "mo_aria": "使い方",
+  "mo_steps": [
+   "ステップ1",
+   "ステップ2",
+   "ステップ3"
+  ],
+  "mo_t1": "数字を入れる。",
+  "mo_f1a": "月給（円）",
+  "mo_f1a_v": 300000,
+  "mo_f1b": "年",
+  "mo_t2": "すぐに結果が出る。",
+  "mo_f2": "内訳も1行ずつ表示",
+  "mo_t3": "保存・比較・アプリに追加。",
+  "mo_f3a": "⤓ カテゴリのアプリ",
+  "mo_f3a_v": "オフラインでも使える",
+  "mo_f3b": "☆ お気に入り",
+  "mo_f3b_v": "この端末に保存",
+  "sec_new": "最近更新したツール",
+  "sec_new_sd": "最後に見直したツール",
+  "sec_top": "よく使われているツール",
+  "sec_top_sd": "無料・登録不要。",
+  "sec_topic": "目的から探す",
+  "sec_topic_sd": "知りたいことから選べます",
+  "sec_cat": "カテゴリから探す",
+  "sec_cat_sd": "日本向けのすべてのカテゴリ",
+  "sec_about": "Hong Life Calculators について",
+  "about": "日本の公式の制度や料率（国税庁・日本年金機構・厚生労働省など）をもとに作った計算ツールです。計算はお使いの端末の中で行い、会員登録も不要です。",
+  "sec_share": "保存・シェア",
+  "share_lead": "あとでまた使うなら、お気に入りに保存するか、誰かに送っておきましょう。",
+  "pick_tag": "新着",
+  "pick_btn": "今すぐ解く →",
+  "use_now": "使ってみる →",
+  "use_now_btn": "使ってみる",
+  "app_btn": "⤓ アプリに追加",
+  "fav_btn": "☆ 保存",
+  "fav_on": "★ 保存済み",
+  "share_btn": "↗ シェア",
+  "copied": "リンクをコピーしました",
+  "insta_tip": "リンクをコピーしました。Instagramのストーリーズやプロフィールに貼り付けてください。",
+  "share_names": {
+   "line": "LINE",
+   "x": "X",
+   "facebook": "Facebook",
+   "hatena": "はてブ",
+   "instagram": "Instagram",
+   "whatsapp": "WhatsApp",
+   "telegram": "Telegram",
+   "fav": "☆ お気に入り",
+   "copy": "リンクをコピー"
+  },
+  "chips_card": [
+   "無料",
+   "登録不要"
+  ],
+  "chip_top": "人気",
+  "uses_default": [
+   "スマホですぐ計算",
+   "保存してあとで比較"
+  ],
+  "sub_default": "数字を入れるとすぐに結果が出ます。",
+  "cat_n": "ツール",
+  "cat_year": "新しい数字が出たら更新",
+  "cat_zero": "登録",
+  "cat_steps": [
+   "数字を入れる",
+   "すぐに結果を確認",
+   "カテゴリのアプリを入れてオフラインでも使う"
+  ],
+  "sub_type": "種類",
+  "sub_ex": "早見表",
+  "tab_all": "すべて",
+  "tab_calc": "計算ツール",
+  "tab_ex": "早見表",
+  "sort_top": "人気順",
+  "sort_new": "新しい順",
+  "sort_az": "名前順",
+  "saved_h": "⭐ 保存したツール",
+  "saved_empty": "各ツールの ☆ 保存 を押すと、ここに表示されます。",
+  "saved_note": "この端末にだけ保存されます。",
+  "other_cats": "ほかのカテゴリ",
+  "about_cat": "このカテゴリについて",
+  "en_more": "このカテゴリの英語版ツールはこちら →",
+  "en_only": "このカテゴリには日本語のツールがまだありません。英語版をご覧ください：",
+  "crumb_cat": "カテゴリ",
+  "meta_cat": "カテゴリ",
+  "meta_where": "使える場所",
+  "meta_where_v": "Web・Android・iPhone・パソコン",
+  "meta_price": "料金",
+  "meta_price_v": "無料・登録不要",
+  "chip_updated": "{y}年更新",
+  "chip_offline": "オフライン対応",
+  "how_h": "使い方・3ステップ",
+  "step_lbl": "ステップ{n}",
+  "step1": "入力：{fields}",
+  "step1_default": "数字を入力する",
+  "step2": "結果と内訳がすぐに表示される",
+  "step3": "お気に入りに保存、またはシェア",
+  "flow_now": "（いまここ）",
+  "flow_h": "次にやること",
+  "inst_h": "アプリとして追加",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "パソコン"
+  ],
+  "inst_android": [
+   "「⤓ アプリに追加」を押す（またはChromeのメニュー ⋮ →「アプリをインストール」）",
+   "「インストール」を押して確定",
+   "ホーム画面に「{cat}」のアイコンが出ます"
+  ],
+  "inst_iphone": [
+   "このページをSafariで開く",
+   "共有ボタン（□↑）を押す",
+   "「ホーム画面に追加」を選ぶ"
+  ],
+  "inst_pc": [
+   "ChromeかEdgeで、アドレスバーのインストールアイコンを押す",
+   "またはメニュー →「アプリをインストール」",
+   "スタートメニューやDockから開けます"
+  ],
+  "app_note": "アプリには「{cat}」のツールがまとまっていて、一度開けばオフラインでも使えます。",
+  "similar_h": "似ているツール",
+  "vis": [
+   "いま",
+   "今日",
+   "昨日"
+  ],
+  "pop_tab": "人気",
+  "new_tab": "新着",
+  "news_tabs": {
+   "news": "ニュース",
+   "dates": "日付",
+   "notices": "お知らせ"
+  },
+  "g12_notice": "お知らせ",
+  "g12_notice_s": "更新情報",
+  "g12_faq": "よくある質問",
+  "g12_faq_s": "Q&A",
+  "g12_req": "ツールの要望",
+  "g12_req_s": "リクエスト",
+  "see_all": "すべて見る →",
+  "en_lbl": "英語版",
+  "page_n": "{n}ページ",
+  "notices_h1": "お知らせ・更新情報",
+  "notices_lead": "最近見直したページと、その更新日です。",
+  "faq_h1": "よくある質問",
+  "faq_lead": "ツールの使い方についての短い答えです。",
+  "faq": [
+   [
+    "無料で使えますか？",
+    "はい。すべて無料で、会員登録も不要です。"
+   ],
+   [
+    "入力した数字はどこかに送られますか？",
+    "いいえ。計算はお使いのブラウザの中で行います。"
+   ],
+   [
+    "料率や制度はどこから取っていますか？",
+    "各ページの下に書いてある公式の情報（国税庁、日本年金機構、厚生労働省など）です。"
+   ],
+   [
+    "結果は正式な金額として使えますか？",
+    "いいえ。結果は目安で、税理士・社会保険労務士などの専門家の助言にはあたりません。必ず担当の窓口でご確認ください。"
+   ],
+   [
+    "ツールを保存するには？",
+    "☆ 保存 を押すと、この端末の「保存したツール」に表示されます。"
+   ],
+   [
+    "間違いを見つけたときは？",
+    "ページ下の「誤りを報告」からお知らせください。できるだけ早く直します。"
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "このツールが便利です："
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "kyuryo-tedori",
+   "name": "給料・手取り",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "月給・年収・ボーナス・退職金の手取り、時給、最低賃金、残業代を2026年の料率で計算。",
+   "about": "月給・年収・ボーナス・退職金の手取り、時給の早見表、都道府県別の最低賃金、残業代を計算できます。社会保険料と所得税・住民税は2026年（令和8年度）の料率で、新しい数字が公表されたら更新します。",
+   "ex": "手取り、年収、ボーナス",
+   "subcats": [
+    [
+     "月給",
+     "gekkyu|月給"
+    ],
+    [
+     "年収",
+     "nenshu|年収"
+    ],
+    [
+     "時給",
+     "jikyu|時給"
+    ],
+    [
+     "ボーナス",
+     "bonus|ボーナス"
+    ],
+    [
+     "退職金",
+     "taishoku|退職"
+    ],
+    [
+     "最低賃金",
+     "saiteichingin|最低賃金"
+    ],
+    [
+     "残業・有給",
+     "zangyo|yukyu|hours|残業|有給"
+    ]
+   ],
+   "examples": [
+    [
+     "月給別",
+     "gekkyu/\\d"
+    ],
+    [
+     "年収別",
+     "nenshu/\\d"
+    ],
+    [
+     "時給別",
+     "jikyu/\\d"
+    ],
+    [
+     "都道府県別",
+     "saiteichingin/[a-z]"
+    ],
+    [
+     "勤続年数別",
+     "kinzoku"
+    ]
+   ],
+   "folds": [
+    [
+     "制度",
+     [
+      [
+       "厚生労働省 最低賃金制度",
+       "https://www.mhlw.go.jp/"
+      ],
+      [
+       "e-Gov法令検索（労働基準法）",
+       "https://laws.e-gov.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "保険料・税",
+     [
+      [
+       "協会けんぽ 保険料額表",
+       "https://www.kyoukaikenpo.or.jp/"
+      ],
+      [
+       "国税庁 源泉徴収",
+       "https://www.nta.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "厚生労働省",
+       "https://www.mhlw.go.jp/"
+      ],
+      [
+       "日本年金機構",
+       "https://www.nenkin.go.jp/"
+      ],
+      [
+       "国税庁",
+       "https://www.nta.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "zeikin",
+   "name": "税金",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "所得税・住民税、ふるさと納税の上限、年末調整、相続税・贈与税、医療費控除を令和8年分のルールで。",
+   "about": "所得税・住民税、ふるさと納税の控除上限額、年末調整の還付、相続税・贈与税、医療費控除などを、令和8年分の税制で計算できます。",
+   "ex": "ふるさと納税、年末調整、相続税",
+   "subcats": [
+    [
+     "ふるさと納税",
+     "furusato|ふるさと"
+    ],
+    [
+     "年末調整",
+     "nenmatsu|年末調整"
+    ],
+    [
+     "相続税",
+     "souzoku|相続"
+    ],
+    [
+     "贈与税",
+     "zoyo|贈与"
+    ],
+    [
+     "所得税・住民税",
+     "shotokuzei|juminzei|所得税|住民税"
+    ],
+    [
+     "控除",
+     "kojo|控除"
+    ]
+   ],
+   "examples": [
+    [
+     "年収別",
+     "furusato/\\d|kanpu-\\d"
+    ],
+    [
+     "遺産額別",
+     "isan-"
+    ]
+   ],
+   "folds": [
+    [
+     "税の情報",
+     [
+      [
+       "国税庁 タックスアンサー",
+       "https://www.nta.go.jp/taxes/shiraberu/taxanswer/index2.htm"
+      ],
+      [
+       "e-Gov法令検索（所得税法）",
+       "https://laws.e-gov.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "手続き",
+     [
+      [
+       "e-Tax",
+       "https://www.e-tax.nta.go.jp/"
+      ],
+      [
+       "マイナポータル",
+       "https://myna.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "国税庁",
+       "https://www.nta.go.jp/"
+      ],
+      [
+       "総務省（住民税・ふるさと納税）",
+       "https://www.soumu.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "nenkin-kyufukin",
+   "name": "年金・給付金",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "年金の受給額、繰下げ受給、失業保険、傷病手当金など国の制度を2026年度の金額で。",
+   "about": "老齢年金の受給額や繰下げ受給の損益分岐、失業保険（基本手当）の日額と日数、傷病手当金など、国の給付を2026年度の金額で計算できます。",
+   "ex": "年金、失業保険",
+   "subcats": [
+    [
+     "年金",
+     "nenkin|年金"
+    ],
+    [
+     "失業保険",
+     "shitsugyo|失業"
+    ],
+    [
+     "傷病手当金",
+     "shobyo|傷病"
+    ],
+    [
+     "給付金",
+     "benefits|給付"
+    ]
+   ],
+   "examples": [
+    [
+     "年収別",
+     "nenkin/nenshu"
+    ],
+    [
+     "加入年数別",
+     "kanyu"
+    ],
+    [
+     "月給別",
+     "shitsugyo-hoken/gekkyu"
+    ]
+   ],
+   "folds": [
+    [
+     "手続き",
+     [
+      [
+       "ねんきんネット",
+       "https://www.nenkin.go.jp/n_net/"
+      ],
+      [
+       "ハローワークインターネットサービス",
+       "https://www.hellowork.mhlw.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "日本年金機構",
+       "https://www.nenkin.go.jp/"
+      ],
+      [
+       "厚生労働省",
+       "https://www.mhlw.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "sumai-jutaku-loan",
+   "name": "住まい・住宅ローン",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "住宅ローンの返済額と借入額、繰上げ返済、家賃の目安、賃貸の初期費用、坪と㎡の換算。",
+   "about": "住宅ローンの毎月の返済額や借入可能額、繰上げ返済・借り換えの効果、手取りから見た家賃の目安、賃貸の初期費用を計算できます。借入額別・年収別の早見表もあります。",
+   "ex": "住宅ローン、家賃、初期費用",
+   "subcats": [
+    [
+     "住宅ローン",
+     "jutaku-loan|mortgage|karikae|kuriage|住宅ローン"
+    ],
+    [
+     "家賃",
+     "yachin|rent|家賃"
+    ],
+    [
+     "初期費用・購入",
+     "chintai|down-payment|頭金|初期費用"
+    ],
+    [
+     "面積",
+     "tsubo|square|坪"
+    ]
+   ],
+   "examples": [
+    [
+     "借入額別",
+     "jutaku-loan/\\d"
+    ],
+    [
+     "年収別",
+     "nenshu-\\d"
+    ],
+    [
+     "手取り別",
+     "tedori-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "住宅ローン",
+     [
+      [
+       "住宅金融支援機構（フラット35）",
+       "https://www.flat35.com/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "国土交通省",
+       "https://www.mlit.go.jp/"
+      ],
+      [
+       "国税庁（住宅ローン控除）",
+       "https://www.nta.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "chokin-ideco",
+   "name": "貯金・iDeCo",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "iDeCoの節税額と掛金上限、積立、定期預金の利息、複利、目標貯金を計算。",
+   "about": "iDeCoで所得税・住民税がいくら減るか、積立や複利でいくらになるか、定期預金の利息、目標額までの貯金計画を計算できます。",
+   "ex": "iDeCo、積立、複利",
+   "subcats": [
+    [
+     "iDeCo",
+     "ideco"
+    ],
+    [
+     "積立・複利",
+     "tsumitate|fukuri|compound|積立|複利"
+    ],
+    [
+     "預金",
+     "yokin|預金"
+    ],
+    [
+     "目標・備え",
+     "mokuhyo|boei|savings-rate|millionaire|目標|防衛"
+    ]
+   ],
+   "examples": [
+    [
+     "年収別",
+     "ideco/nenshu"
+    ]
+   ],
+   "folds": [
+    [
+     "制度",
+     [
+      [
+       "iDeCo公式サイト",
+       "https://www.ideco-koushiki.jp/"
+      ],
+      [
+       "金融庁 NISA特設ウェブサイト",
+       "https://www.fsa.go.jp/policy/nisa2/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "金融庁",
+       "https://www.fsa.go.jp/"
+      ],
+      [
+       "国民年金基金連合会",
+       "https://www.npfa.or.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "kakei-loan-rogo",
+   "name": "家計・ローン・老後",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "ローンの返済、リボ払い、家計のバランス、老後資金、インフレの影響を計算。",
+   "about": "ローンやリボ払いの返済総額、家計の黄金比（50/30/20）、老後に必要なお金、インフレで目減りする金額などを計算できます。",
+   "ex": "リボ払い、老後資金、家計",
+   "subcats": [
+    [
+     "ローン・借金",
+     "loan|ribo|debt|credit|ローン|リボ"
+    ],
+    [
+     "家計",
+     "kakeibo|budget|net-worth|wedding|家計"
+    ],
+    [
+     "老後",
+     "rogo|retirement|老後"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "biz",
+   "slug": "fukugyo-kakutei-shinkoku",
+   "name": "副業・確定申告",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "副業の税金、確定申告が必要かどうか、個人事業主の税金、報酬の源泉徴収、ROI。",
+   "about": "副業の所得にかかる税金と確定申告の要否、個人事業主の所得税・住民税・事業税、報酬・料金の源泉徴収、投資の利益率を計算できます。",
+   "ex": "副業、確定申告、個人事業主",
+   "subcats": [
+    [
+     "副業",
+     "fukugyo|副業"
+    ],
+    [
+     "確定申告",
+     "kakutei|e-tax|確定申告"
+    ],
+    [
+     "個人事業主・フリーランス",
+     "kojin-jigyo|hoshu|個人事業|報酬"
+    ]
+   ],
+   "examples": [
+    [
+     "金額別",
+     "fukugyo-\\d|iryohi-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "手続き",
+     [
+      [
+       "国税庁 確定申告書等作成コーナー",
+       "https://www.keisan.nta.go.jp/"
+      ],
+      [
+       "e-Tax",
+       "https://www.e-tax.nta.go.jp/"
+      ]
+     ]
+    ],
+    [
+     "関係機関",
+     [
+      [
+       "国税庁",
+       "https://www.nta.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "kuruma",
+   "name": "車",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "自動車税・重量税、ガソリン代、燃費、自動車ローンを計算。",
+   "about": "自動車税（種別割）・自動車重量税、13年超の重課、ガソリン代と燃費、自動車ローンの返済額を計算できます。",
+   "ex": "自動車税、ガソリン代",
+   "subcats": [
+    [
+     "自動車税",
+     "jidoshazei|自動車税|軽自動車"
+    ],
+    [
+     "ガソリン・燃費",
+     "gasoline|fuel|mpg|ガソリン|燃費"
+    ],
+    [
+     "ローン",
+     "car-loan|ローン"
+    ]
+   ],
+   "examples": [
+    [
+     "車種別",
+     "n-box|yaris"
+    ]
+   ],
+   "folds": [
+    [
+     "関係機関",
+     [
+      [
+       "国土交通省",
+       "https://www.mlit.go.jp/"
+      ],
+      [
+       "総務省（自動車税）",
+       "https://www.soumu.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "kurashi",
+   "name": "暮らしの便利ツール",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "和暦・西暦、日数、割引・割り勘、消費税、電気代、証明写真、料理など毎日の計算。",
+   "about": "和暦と西暦の変換、日付から日付までの日数、割引・割り勘・消費税、家電の電気代、証明写真の作成、料理の分量など、暮らしの中のちょっとした計算をまとめました。",
+   "ex": "和暦、割り勘、消費税",
+   "subcats": [
+    [
+     "日付・時間",
+     "date|nissu|wareki|stopwatch|time|christmas|age|日数|和暦|カレンダー"
+    ],
+    [
+     "買い物・お金",
+     "waribiki|warikan|shohizei|unit-price|subscription|travel|割引|割り勘|消費税"
+    ],
+    [
+     "料理",
+     "recipe|rice|egg|coffee|cake|turkey|pizza|cooking"
+    ],
+    [
+     "家と電気",
+     "denki|electricity|tile|square|sotoboshi|電気"
+    ],
+    [
+     "ペット",
+     "dog|cat-age|犬|猫"
+    ],
+    [
+     "文字・写真",
+     "word|reading|speaking|shomei|文字|写真"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "shiken-juken",
+   "name": "試験・受験",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "国家試験の過去問を公式の正答で自動採点。共通テストの得点率、評定平均、偏差値も。",
+   "about": "医師国家試験・基本情報技術者試験・宅建などの過去問を、公式の正答でその場で採点できます。共通テストの得点率や傾斜配点、評定平均、偏差値の計算ツールもあります。",
+   "ex": "医師国家試験、宅建、共通テスト",
+   "subcats": [
+    [
+     "共通テスト",
+     "kyotsu|共通テスト"
+    ],
+    [
+     "成績・偏差値",
+     "hyotei|hensachi|grade|評定|偏差値|成績"
+    ],
+    [
+     "国家試験",
+     "kokushi|kakomon|国家試験"
+    ]
+   ],
+   "examples": [],
+   "exam": true
+  },
+  {
+   "id": "stock",
+   "slug": "kabu-nisa",
+   "name": "株・NISA",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "新NISAの積立、株の税金、配当利回り、CAGR、投資の利回りを計算。",
+   "about": "新NISAの積立シミュレーション、株の売却益や配当にかかる税金、配当利回り、年平均成長率（CAGR）、運用利回りを計算できます。",
+   "ex": "新NISA、配当利回り",
+   "subcats": [
+    [
+     "NISA",
+     "nisa"
+    ],
+    [
+     "税金",
+     "tax|税"
+    ],
+    [
+     "利回り・成長率",
+     "yield|cagr|return|invested|利回り"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "kenko-uranai",
+   "name": "健康・占い",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI、カロリー、睡眠、ランニング、IQ・性格診断、四柱推命や干支の占い。",
+   "about": "BMIや基礎代謝・消費カロリー、睡眠、ランニングのペース、IQテスト・性格診断、四柱推命や干支の占いなど。結果は目安で、医師や専門家の判断に代わるものではありません。",
+   "ex": "BMI、カロリー、睡眠",
+   "subcats": [
+    [
+     "体重・カロリー",
+     "bmi|calorie|tdee|bmr|weight|macro|protein|carbs|fat|lean|体重|カロリー"
+    ],
+    [
+     "運動",
+     "pace|running|heart-rate|rep|steps|hiking|treadmill|race"
+    ],
+    [
+     "睡眠",
+     "sleep|睡眠"
+    ],
+    [
+     "女性の健康",
+     "period|luteal|birth-control|生理"
+    ],
+    [
+     "性格・IQ",
+     "iq|personality|mbti|性格"
+    ],
+    [
+     "占い",
+     "saju|horoscope|zodiac|kpop|四柱推命|運勢|占い"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "ninshin-kosodate",
+   "name": "妊娠・子育て",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "出産予定日、排卵日、育休の給付金、児童手当、赤ちゃんの成長を計算。",
+   "about": "出産予定日や排卵日、育児休業給付金・出産手当金、児童手当、赤ちゃんの成長曲線などを計算できます。結果は目安で、医師の診察に代わるものではありません。",
+   "ex": "出産予定日、育休、児童手当",
+   "subcats": [
+    [
+     "妊娠・妊活",
+     "pregnancy|conception|implantation|ovulation|妊娠|出産|排卵"
+    ],
+    [
+     "育休・手当",
+     "ikukyu|teate|育休|手当"
+    ],
+    [
+     "赤ちゃん・子ども",
+     "baby|adjusted|milk|child|blood-type|赤ちゃん|子供"
+    ]
+   ],
+   "examples": [
+    [
+     "月給別",
+     "ikukyu/gekkyu"
+    ]
+   ],
+   "folds": [
+    [
+     "関係機関",
+     [
+      [
+       "こども家庭庁",
+       "https://www.cfa.go.jp/"
+      ],
+      [
+       "厚生労働省",
+       "https://www.mhlw.go.jp/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "sugaku",
+   "name": "数学・統計",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "パーセント、分数、関数電卓、図形、確率・統計など。",
+   "about": "パーセントや分数の計算、関数電卓、面積・体積、方程式、確率・統計を途中の式つきで計算できます。",
+   "ex": "パーセント、分数、面積",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "kagaku",
+   "name": "科学・工学",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "オームの法則、密度、力、気体の状態方程式など。",
+   "about": "物理・化学の公式を使った計算ツールです。式も一緒に表示します。",
+   "ex": "オームの法則、密度",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it",
+   "name": "IT・開発",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "バイト単位の換算、パスワード生成など。",
+   "about": "ITの仕事で使うツール：バイト単位の換算と安全なパスワードの生成。",
+   "ex": "バイト、パスワード",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "tani-kansan",
+   "name": "単位換算",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "長さ・重さ・面積・温度・用紙サイズなどの単位を換算。",
+   "about": "身近な単位をすばやく換算できます。",
+   "ex": "インチ、ポンド、用紙サイズ",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "game",
+   "name": "ゲーム",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "ブラウザですぐ遊べるゲーム。",
+   "about": "インストール不要、ブラウザですぐ遊べるゲームです。",
+   "ex": "ゲーム",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-business",
+   "name": "AI・ビジネス",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AIツールのコストや会社の計算。",
+   "about": "AIの利用料や会社で使う計算ツールです。",
+   "ex": "AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "rules": [
+  [
+   "/jp/gekkyu/",
+   "gw"
+  ],
+  [
+   "/jp/jikyu/",
+   "gw"
+  ],
+  [
+   "/jp/nenshu/",
+   "gw"
+  ],
+  [
+   "/jp/saiteichingin/",
+   "gw"
+  ],
+  [
+   "/jp/bonus-tedori/",
+   "gw"
+  ],
+  [
+   "/jp/taishokukin/",
+   "gw"
+  ],
+  [
+   "/jp/furusato/",
+   "tax"
+  ],
+  [
+   "/jp/nenmatsu/",
+   "tax"
+  ],
+  [
+   "/jp/souzokuzei/",
+   "tax"
+  ],
+  [
+   "/jp/kakutei-shinkoku/",
+   "biz"
+  ],
+  [
+   "/jp/jidoshazei/",
+   "car"
+  ],
+  [
+   "/jp/nenkin/",
+   "benefits"
+  ],
+  [
+   "/jp/shitsugyo-hoken/",
+   "benefits"
+  ],
+  [
+   "/jp/benefits/",
+   "benefits"
+  ],
+  [
+   "/jp/jutaku-loan/",
+   "estate"
+  ],
+  [
+   "/jp/yachin/",
+   "estate"
+  ],
+  [
+   "/jp/ideco/",
+   "save"
+  ],
+  [
+   "/jp/ikukyu/",
+   "baby"
+  ],
+  [
+   "/jp/money/",
+   "money"
+  ],
+  [
+   "/jp/home/",
+   "tools"
+  ],
+  [
+   "/jp/health/",
+   "health"
+  ],
+  [
+   "/jp/iq/",
+   "health"
+  ],
+  [
+   "/jp/mbti/",
+   "health"
+  ],
+  [
+   "/jp/zodiac/",
+   "health"
+  ],
+  [
+   "/jp/saju/",
+   "health"
+  ],
+  [
+   "/jp/math/",
+   "math"
+  ],
+  [
+   "/jp/science/",
+   "sci"
+  ],
+  [
+   "/jp/tech/",
+   "tech"
+  ],
+  [
+   "/jp/convert/",
+   "conv"
+  ],
+  [
+   "/jp/kakomon/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/jp/2027-kawaru-okane.html": "gw",
+  "/jp/2027-korean-horoscope.html": "health",
+  "/jp/age-calculator.html": "tools",
+  "/jp/bmi-calculator.html": "health",
+  "/jp/car-loan.html": "car",
+  "/jp/chintai-kounyu-hikaku.html": "estate",
+  "/jp/christmas-countdown.html": "tools",
+  "/jp/compound-interest-calculator.html": "save",
+  "/jp/date-calculator.html": "tools",
+  "/jp/denkidai-keisan.html": "tools",
+  "/jp/electricity-cost-calculator.html": "tools",
+  "/jp/fudosan-joto-zei.html": "tax",
+  "/jp/fukuri-keisan.html": "save",
+  "/jp/gasoline-dai.html": "car",
+  "/jp/hensachi-keisan.html": "exam",
+  "/jp/hiwari-kyuyo.html": "gw",
+  "/jp/hoshu-gensen.html": "biz",
+  "/jp/hours-calculator.html": "gw",
+  "/jp/inflation-keisan.html": "money",
+  "/jp/inshizei.html": "tax",
+  "/jp/iq-test.html": "health",
+  "/jp/jido-teate.html": "baby",
+  "/jp/kakeibo-50-30-20.html": "money",
+  "/jp/karikae-shimulation.html": "estate",
+  "/jp/keisha-haiten.html": "exam",
+  "/jp/kojin-jigyo-zeikin.html": "biz",
+  "/jp/korean-name-generator.html": "games",
+  "/jp/korean-saju-calculator.html": "health",
+  "/jp/kpop-mbti-zodiac-compatibility.html": "health",
+  "/jp/kuriage-hensai.html": "estate",
+  "/jp/kyotsu-eigo-kansan.html": "exam",
+  "/jp/life-expectancy-calculator.html": "health",
+  "/jp/loan-calculator.html": "money",
+  "/jp/mbti-compatibility.html": "health",
+  "/jp/mokuhyo-chokin.html": "save",
+  "/jp/mortgage.html": "estate",
+  "/jp/nenkin-kurisage.html": "benefits",
+  "/jp/nenshu-kabe.html": "gw",
+  "/jp/nissu-keisan.html": "tools",
+  "/jp/ovulation-calculator.html": "baby",
+  "/jp/personality-test.html": "health",
+  "/jp/pregnancy-due-date-calculator.html": "baby",
+  "/jp/ribo-barai.html": "money",
+  "/jp/rogo-shikin.html": "money",
+  "/jp/seikatsu-boei-shikin.html": "save",
+  "/jp/shobyo-teate.html": "benefits",
+  "/jp/shohizei-keisan.html": "tools",
+  "/jp/shotokuzei-juminzei.html": "tax",
+  "/jp/stock-tax.html": "stock",
+  "/jp/stopwatch.html": "tools",
+  "/jp/teiki-yokin.html": "save",
+  "/jp/travel-budget-calculator.html": "tools",
+  "/jp/tsubo-heibei.html": "estate",
+  "/jp/tsumitate-yokin.html": "save",
+  "/jp/waribiki-keisan.html": "tools",
+  "/jp/warikan.html": "tools",
+  "/jp/word-counter.html": "tools",
+  "/jp/yukyu-nissu.html": "gw",
+  "/jp/zangyodai-keisan.html": "gw",
+  "/jp/zepbound-mounjaro-yoryo.html": "health",
+  "/jp/fukugyo-zei.html": "biz",
+  "/jp/money/cagr-calculator.html": "stock",
+  "/jp/money/dividend-yield-payout-calculator.html": "stock",
+  "/jp/money/rate-of-return-calculator.html": "stock",
+  "/jp/money/what-if-i-had-invested-calculator.html": "stock",
+  "/jp/money/roi-calculator.html": "biz",
+  "/jp/money/down-payment-calculator.html": "estate",
+  "/jp/money/prorated-rent-calculator.html": "estate",
+  "/jp/money/rent-split-calculator.html": "estate",
+  "/jp/money/price-per-square-foot-calculator.html": "estate",
+  "/jp/money/savings-rate-calculator.html": "save",
+  "/jp/money/daily-compound-interest-calculator.html": "save",
+  "/jp/money/apr-to-apy-converter.html": "save",
+  "/jp/money/rule-of-72-calculator.html": "save",
+  "/jp/money/millionaire-calculator.html": "save",
+  "/jp/money/salary-per-second-calculator.html": "gw",
+  "/jp/money/annual-income-calculator.html": "gw",
+  "/jp/home/fuel-consumption-calculator.html": "car",
+  "/jp/home/mpg-calculator.html": "car",
+  "/jp/home/final-grade-calculator.html": "exam",
+  "/jp/home/grade-calculator.html": "exam",
+  "/jp/home/test-grade-calculator.html": "exam",
+  "/jp/health/adjusted-age-calculator.html": "baby",
+  "/jp/health/baby-percentile-calculator.html": "baby",
+  "/jp/health/babys-milk-intake-calculator.html": "baby",
+  "/jp/health/blood-type-calculator.html": "baby",
+  "/jp/health/child-adult-height-predictor.html": "baby",
+  "/jp/health/conception-calculator.html": "baby",
+  "/jp/health/implantation-calculator.html": "baby",
+  "/jp/health/pregnancy-test-calculator.html": "baby",
+  "/jp/health/pregnancy-weight-gain-calculator.html": "baby",
+  "/jp/math/iq-percentile-calculator.html": "health"
+ },
+ "example_prefixes": [
+  "/jp/bonus-tedori/bonus-100man-tedori.html",
+  "/jp/bonus-tedori/bonus-30man-tedori.html",
+  "/jp/furusato/1000man.html",
+  "/jp/furusato/1100man.html",
+  "/jp/furusato/1200man.html",
+  "/jp/furusato/1300man.html",
+  "/jp/furusato/1400man.html",
+  "/jp/furusato/1500man.html",
+  "/jp/furusato/300man.html",
+  "/jp/furusato/350man.html",
+  "/jp/furusato/400man.html",
+  "/jp/furusato/450man.html",
+  "/jp/furusato/500man.html",
+  "/jp/furusato/550man.html",
+  "/jp/furusato/600man.html",
+  "/jp/furusato/650man.html",
+  "/jp/furusato/700man.html",
+  "/jp/furusato/750man.html",
+  "/jp/furusato/800man.html",
+  "/jp/furusato/850man.html",
+  "/jp/furusato/900man.html",
+  "/jp/furusato/950man.html",
+  "/jp/gekkyu/15man.html",
+  "/jp/gekkyu/16man.html",
+  "/jp/gekkyu/17man.html",
+  "/jp/gekkyu/18man.html",
+  "/jp/gekkyu/19man.html",
+  "/jp/gekkyu/20man.html",
+  "/jp/gekkyu/21man.html",
+  "/jp/gekkyu/22man.html",
+  "/jp/gekkyu/23man.html",
+  "/jp/gekkyu/24man.html",
+  "/jp/gekkyu/25man.html",
+  "/jp/gekkyu/26man.html",
+  "/jp/gekkyu/27man.html",
+  "/jp/gekkyu/28man.html",
+  "/jp/gekkyu/30man.html",
+  "/jp/gekkyu/32man.html",
+  "/jp/gekkyu/35man.html",
+  "/jp/gekkyu/38man.html",
+  "/jp/gekkyu/40man.html",
+  "/jp/gekkyu/45man.html",
+  "/jp/gekkyu/50man.html",
+  "/jp/gekkyu/55man.html",
+  "/jp/gekkyu/60man.html",
+  "/jp/ideco/nenshu-1000man.html",
+  "/jp/ideco/nenshu-300man.html",
+  "/jp/ideco/nenshu-350man.html",
+  "/jp/ideco/nenshu-400man.html",
+  "/jp/ideco/nenshu-450man.html",
+  "/jp/ideco/nenshu-500man.html",
+  "/jp/ideco/nenshu-600man.html",
+  "/jp/ideco/nenshu-700man.html",
+  "/jp/ideco/nenshu-800man.html",
+  "/jp/ideco/nenshu-900man.html",
+  "/jp/ikukyu/gekkyu-18man.html",
+  "/jp/ikukyu/gekkyu-20man.html",
+  "/jp/ikukyu/gekkyu-25man.html",
+  "/jp/ikukyu/gekkyu-30man.html",
+  "/jp/ikukyu/gekkyu-35man.html",
+  "/jp/ikukyu/gekkyu-40man.html",
+  "/jp/ikukyu/gekkyu-45man.html",
+  "/jp/ikukyu/gekkyu-50man.html",
+  "/jp/ikukyu/gekkyu-55man.html",
+  "/jp/ikukyu/gekkyu-60man.html",
+  "/jp/jidoshazei/n-box-keijidoshazei.html",
+  "/jp/jidoshazei/yaris.html",
+  "/jp/jikyu/1000yen.html",
+  "/jp/jikyu/1050yen.html",
+  "/jp/jikyu/1100yen.html",
+  "/jp/jikyu/1150yen.html",
+  "/jp/jikyu/1177yen.html",
+  "/jp/jikyu/1200yen.html",
+  "/jp/jikyu/1250yen.html",
+  "/jp/jikyu/1280yen.html",
+  "/jp/jikyu/1300yen.html",
+  "/jp/jikyu/1350yen.html",
+  "/jp/jikyu/1400yen.html",
+  "/jp/jikyu/1450yen.html",
+  "/jp/jikyu/1500yen.html",
+  "/jp/jikyu/1600yen.html",
+  "/jp/jikyu/1700yen.html",
+  "/jp/jikyu/1800yen.html",
+  "/jp/jikyu/1900yen.html",
+  "/jp/jikyu/2000yen.html",
+  "/jp/jikyu/2500yen.html",
+  "/jp/jikyu/3000yen.html",
+  "/jp/jutaku-loan/1500man.html",
+  "/jp/jutaku-loan/2000man.html",
+  "/jp/jutaku-loan/2500man.html",
+  "/jp/jutaku-loan/3000man.html",
+  "/jp/jutaku-loan/3500man.html",
+  "/jp/jutaku-loan/4000man.html",
+  "/jp/jutaku-loan/4500man.html",
+  "/jp/jutaku-loan/5000man.html",
+  "/jp/jutaku-loan/5500man.html",
+  "/jp/jutaku-loan/6000man.html",
+  "/jp/jutaku-loan/6500man.html",
+  "/jp/jutaku-loan/7000man.html",
+  "/jp/jutaku-loan/7500man.html",
+  "/jp/jutaku-loan/8000man.html",
+  "/jp/jutaku-loan/nenshu-1000man.html",
+  "/jp/jutaku-loan/nenshu-300man.html",
+  "/jp/jutaku-loan/nenshu-350man.html",
+  "/jp/jutaku-loan/nenshu-400man.html",
+  "/jp/jutaku-loan/nenshu-450man.html",
+  "/jp/jutaku-loan/nenshu-500man.html",
+  "/jp/jutaku-loan/nenshu-600man.html",
+  "/jp/jutaku-loan/nenshu-700man.html",
+  "/jp/jutaku-loan/nenshu-800man.html",
+  "/jp/jutaku-loan/nenshu-900man.html",
+  "/jp/kakutei-shinkoku/fukugyo-100man.html",
+  "/jp/kakutei-shinkoku/fukugyo-10man.html",
+  "/jp/kakutei-shinkoku/fukugyo-20man.html",
+  "/jp/kakutei-shinkoku/fukugyo-30man.html",
+  "/jp/kakutei-shinkoku/fukugyo-50man.html",
+  "/jp/kakutei-shinkoku/iryohi-15man.html",
+  "/jp/kakutei-shinkoku/iryohi-20man.html",
+  "/jp/kakutei-shinkoku/iryohi-30man.html",
+  "/jp/kakutei-shinkoku/iryohi-50man.html",
+  "/jp/nenkin/kanyu-10nen.html",
+  "/jp/nenkin/kanyu-20nen.html",
+  "/jp/nenkin/kanyu-30nen.html",
+  "/jp/nenkin/nenshu-1000man.html",
+  "/jp/nenkin/nenshu-300man.html",
+  "/jp/nenkin/nenshu-350man.html",
+  "/jp/nenkin/nenshu-400man.html",
+  "/jp/nenkin/nenshu-450man.html",
+  "/jp/nenkin/nenshu-500man.html",
+  "/jp/nenkin/nenshu-600man.html",
+  "/jp/nenkin/nenshu-700man.html",
+  "/jp/nenkin/nenshu-800man.html",
+  "/jp/nenmatsu/kanpu-1000man.html",
+  "/jp/nenmatsu/kanpu-300man.html",
+  "/jp/nenmatsu/kanpu-350man.html",
+  "/jp/nenmatsu/kanpu-400man.html",
+  "/jp/nenmatsu/kanpu-450man.html",
+  "/jp/nenmatsu/kanpu-500man.html",
+  "/jp/nenmatsu/kanpu-550man.html",
+  "/jp/nenmatsu/kanpu-600man.html",
+  "/jp/nenmatsu/kanpu-650man.html",
+  "/jp/nenmatsu/kanpu-700man.html",
+  "/jp/nenmatsu/kanpu-750man.html",
+  "/jp/nenmatsu/kanpu-800man.html",
+  "/jp/nenmatsu/kanpu-850man.html",
+  "/jp/nenmatsu/kanpu-900man.html",
+  "/jp/nenmatsu/kanpu-950man.html",
+  "/jp/nenshu/1000man.html",
+  "/jp/nenshu/1100man.html",
+  "/jp/nenshu/1200man.html",
+  "/jp/nenshu/1300man.html",
+  "/jp/nenshu/1400man.html",
+  "/jp/nenshu/1500man.html",
+  "/jp/nenshu/200man.html",
+  "/jp/nenshu/250man.html",
+  "/jp/nenshu/300man.html",
+  "/jp/nenshu/350man.html",
+  "/jp/nenshu/400man.html",
+  "/jp/nenshu/450man.html",
+  "/jp/nenshu/500man.html",
+  "/jp/nenshu/550man.html",
+  "/jp/nenshu/600man.html",
+  "/jp/nenshu/650man.html",
+  "/jp/nenshu/700man.html",
+  "/jp/nenshu/750man.html",
+  "/jp/nenshu/800man.html",
+  "/jp/nenshu/850man.html",
+  "/jp/nenshu/900man.html",
+  "/jp/nenshu/950man.html",
+  "/jp/saiteichingin/aichi.html",
+  "/jp/saiteichingin/akita.html",
+  "/jp/saiteichingin/aomori.html",
+  "/jp/saiteichingin/chiba.html",
+  "/jp/saiteichingin/ehime.html",
+  "/jp/saiteichingin/fukui.html",
+  "/jp/saiteichingin/fukuoka.html",
+  "/jp/saiteichingin/fukushima.html",
+  "/jp/saiteichingin/gifu.html",
+  "/jp/saiteichingin/gunma.html",
+  "/jp/saiteichingin/hiroshima.html",
+  "/jp/saiteichingin/hokkaido.html",
+  "/jp/saiteichingin/hyogo.html",
+  "/jp/saiteichingin/ibaraki.html",
+  "/jp/saiteichingin/ishikawa.html",
+  "/jp/saiteichingin/iwate.html",
+  "/jp/saiteichingin/kagawa.html",
+  "/jp/saiteichingin/kagoshima.html",
+  "/jp/saiteichingin/kanagawa.html",
+  "/jp/saiteichingin/kochi.html",
+  "/jp/saiteichingin/kumamoto.html",
+  "/jp/saiteichingin/kyoto.html",
+  "/jp/saiteichingin/mie.html",
+  "/jp/saiteichingin/miyagi.html",
+  "/jp/saiteichingin/miyazaki.html",
+  "/jp/saiteichingin/nagano.html",
+  "/jp/saiteichingin/nagasaki.html",
+  "/jp/saiteichingin/nara.html",
+  "/jp/saiteichingin/niigata.html",
+  "/jp/saiteichingin/oita.html",
+  "/jp/saiteichingin/okayama.html",
+  "/jp/saiteichingin/okinawa.html",
+  "/jp/saiteichingin/osaka.html",
+  "/jp/saiteichingin/saga.html",
+  "/jp/saiteichingin/saitama.html",
+  "/jp/saiteichingin/shiga.html",
+  "/jp/saiteichingin/shimane.html",
+  "/jp/saiteichingin/shizuoka.html",
+  "/jp/saiteichingin/tochigi.html",
+  "/jp/saiteichingin/tokushima.html",
+  "/jp/saiteichingin/tokyo.html",
+  "/jp/saiteichingin/tottori.html",
+  "/jp/saiteichingin/toyama.html",
+  "/jp/saiteichingin/wakayama.html",
+  "/jp/saiteichingin/yamagata.html",
+  "/jp/saiteichingin/yamaguchi.html",
+  "/jp/saiteichingin/yamanashi.html",
+  "/jp/shitsugyo-hoken/gekkyu-15man.html",
+  "/jp/shitsugyo-hoken/gekkyu-18man.html",
+  "/jp/shitsugyo-hoken/gekkyu-20man.html",
+  "/jp/shitsugyo-hoken/gekkyu-22man.html",
+  "/jp/shitsugyo-hoken/gekkyu-25man.html",
+  "/jp/shitsugyo-hoken/gekkyu-28man.html",
+  "/jp/shitsugyo-hoken/gekkyu-30man.html",
+  "/jp/shitsugyo-hoken/gekkyu-35man.html",
+  "/jp/shitsugyo-hoken/gekkyu-40man.html",
+  "/jp/shitsugyo-hoken/gekkyu-50man.html",
+  "/jp/souzokuzei/isan-1oku.html",
+  "/jp/souzokuzei/isan-1oku5000man.html",
+  "/jp/souzokuzei/isan-2oku.html",
+  "/jp/souzokuzei/isan-3oku.html",
+  "/jp/souzokuzei/isan-4000man.html",
+  "/jp/souzokuzei/isan-5000man.html",
+  "/jp/souzokuzei/isan-5oku.html",
+  "/jp/souzokuzei/isan-6000man.html",
+  "/jp/souzokuzei/isan-7000man.html",
+  "/jp/souzokuzei/isan-8000man.html",
+  "/jp/souzokuzei/zoyo-500man.html",
+  "/jp/taishokukin/kinzoku10nen-500man.html",
+  "/jp/taishokukin/kinzoku20nen-1000man.html",
+  "/jp/taishokukin/kinzoku22nen-1200man.html",
+  "/jp/taishokukin/kinzoku25nen-1500man.html",
+  "/jp/taishokukin/kinzoku30nen-2000man.html",
+  "/jp/taishokukin/kinzoku35nen-2500man.html",
+  "/jp/taishokukin/kinzoku38nen-2000man.html",
+  "/jp/taishokukin/kinzoku3nen-100man.html",
+  "/jp/taishokukin/kinzoku40nen-3000man.html",
+  "/jp/yachin/nenshu-1000man.html",
+  "/jp/yachin/nenshu-250man.html",
+  "/jp/yachin/nenshu-300man.html",
+  "/jp/yachin/nenshu-350man.html",
+  "/jp/yachin/nenshu-400man.html",
+  "/jp/yachin/nenshu-450man.html",
+  "/jp/yachin/nenshu-500man.html",
+  "/jp/yachin/nenshu-550man.html",
+  "/jp/yachin/nenshu-600man.html",
+  "/jp/yachin/nenshu-700man.html",
+  "/jp/yachin/nenshu-800man.html",
+  "/jp/yachin/nenshu-900man.html",
+  "/jp/yachin/tedori-15man.html",
+  "/jp/yachin/tedori-18man.html",
+  "/jp/yachin/tedori-20man.html",
+  "/jp/yachin/tedori-22man.html",
+  "/jp/yachin/tedori-25man.html",
+  "/jp/yachin/tedori-30man.html",
+  "/jp/iq/",
+  "/jp/mbti/",
+  "/jp/zodiac/",
+  "/jp/saju/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "結果は目安です。医師や医療の専門家の判断に代わるものではありません。",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "biz"
+ ],
+ "legal_note": "金額は目安で、税理士・社会保険労務士などの専門家の助言にはあたりません。担当の窓口でご確認ください。",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1
+   ],
+   "title": "年末年始・年末調整とボーナス",
+   "sd": "いまよく調べられているもの",
+   "items": [
+    "/jp/bonus-tedori.html",
+    "/jp/nenmatsu/",
+    "/jp/furusato/",
+    "/jp/kyotsu-test-tokuten.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "確定申告と新生活",
+   "sd": "いまよく調べられているもの",
+   "items": [
+    "/jp/kakutei-shinkoku/",
+    "/jp/iryohi-kojo.html",
+    "/jp/chintai-shoki-hiyo.html",
+    "/jp/yachin-keisan.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "夏のボーナスと給料",
+   "sd": "いまよく調べられているもの",
+   "items": [
+    "/jp/bonus-tedori.html",
+    "/jp/gekkyu-tedori.html",
+    "/jp/ikukyu-kyufukin.html",
+    "/jp/nisa-simulator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "最低賃金の改定とふるさと納税",
+   "sd": "いまよく調べられているもの",
+   "items": [
+    "/jp/saiteichingin/",
+    "/jp/furusato/",
+    "/jp/nenkin-keisan.html",
+    "/jp/ideco-setsuzei.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "医師国家試験（第120回）をマークシートで自動採点",
+  "text": "公式の正答400問つき。問題を開いてマークするだけで、科目ごとの正答数がその場でわかります。",
+  "href": "/jp/kakomon/ishi-kokushi/",
+  "sec": "今週のおすすめ",
+  "sd": "いちばん先に紹介したい新機能",
+  "omr_title": "マークシート"
+ },
+ "topics": [
+  {
+   "name": "手取りを知る",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/jp/gekkyu-tedori.html",
+    "/jp/nenshu/",
+    "/jp/bonus-tedori.html",
+    "/jp/taishokukin-tedori.html"
+   ]
+  },
+  {
+   "name": "税金を減らす",
+   "icon": "ic-tax.svg",
+   "items": [
+    "/jp/furusato/",
+    "/jp/ideco-setsuzei.html",
+    "/jp/iryohi-kojo.html",
+    "/jp/nenmatsu/"
+   ]
+  },
+  {
+   "name": "住まい",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/jp/jutaku-loan/",
+    "/jp/yachin-keisan.html",
+    "/jp/chintai-shoki-hiyo.html"
+   ]
+  },
+  {
+   "name": "老後と年金",
+   "icon": "ic-save.svg",
+   "items": [
+    "/jp/nenkin-keisan.html",
+    "/jp/ideco-setsuzei.html",
+    "/jp/nisa-simulator.html",
+    "/jp/rogo-shikin.html"
+   ]
+  },
+  {
+   "name": "子育て",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/jp/ikukyu-kyufukin.html",
+    "/jp/pregnancy-due-date-calculator.html",
+    "/jp/jido-teate.html"
+   ]
+  },
+  {
+   "name": "試験・受験",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/jp/kakomon/ishi-kokushi/",
+    "/jp/kyotsu-test-tokuten.html",
+    "/jp/hyotei-heikin.html",
+    "/jp/hensachi-keisan.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "給料から手取りまで",
+   "items": [
+    "/jp/gekkyu-tedori.html",
+    "/jp/nenshu/",
+    "/jp/bonus-tedori.html",
+    "/jp/furusato/"
+   ]
+  },
+  {
+   "title": "会社を辞めるとき",
+   "items": [
+    "/jp/taishokukin-tedori.html",
+    "/jp/shitsugyo-hoken.html",
+    "/jp/nenkin-keisan.html",
+    "/jp/ideco/uketori.html"
+   ]
+  },
+  {
+   "title": "家を借りる・買う",
+   "items": [
+    "/jp/yachin-keisan.html",
+    "/jp/chintai-shoki-hiyo.html",
+    "/jp/jutaku-loan/"
+   ]
+  },
+  {
+   "title": "税金の手続き",
+   "items": [
+    "/jp/nenmatsu/",
+    "/jp/kakutei-shinkoku/",
+    "/jp/iryohi-kojo.html",
+    "/jp/fukugyo-zei.html"
+   ]
+  },
+  {
+   "title": "子どもが生まれたら",
+   "items": [
+    "/jp/ikukyu-kyufukin.html",
+    "/jp/ikukyu/shussan-teate.html",
+    "/jp/jido-teate.html"
+   ]
+  },
+  {
+   "title": "老後に備える",
+   "items": [
+    "/jp/ideco-setsuzei.html",
+    "/jp/nisa-simulator.html",
+    "/jp/nenkin-keisan.html",
+    "/jp/rogo-shikin.html"
+   ]
+  },
+  {
+   "title": "大学受験",
+   "items": [
+    "/jp/kyotsu-test-tokuten.html",
+    "/jp/keisha-haiten.html",
+    "/jp/kyotsu-eigo-kansan.html",
+    "/jp/hyotei-heikin.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "法令・制度",
+   [
+    [
+     "e-Gov法令検索",
+     "https://laws.e-gov.go.jp/"
+    ],
+    [
+     "国税庁 タックスアンサー",
+     "https://www.nta.go.jp/taxes/shiraberu/taxanswer/index2.htm"
+    ]
+   ]
+  ],
+  [
+   "手続き",
+   [
+    [
+     "マイナポータル",
+     "https://myna.go.jp/"
+    ],
+    [
+     "ねんきんネット",
+     "https://www.nenkin.go.jp/n_net/"
+    ]
+   ]
+  ],
+  [
+   "関係機関",
+   [
+    [
+     "厚生労働省",
+     "https://www.mhlw.go.jp/"
+    ],
+    [
+     "国税庁",
+     "https://www.nta.go.jp/"
+    ],
+    [
+     "日本年金機構",
+     "https://www.nenkin.go.jp/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "line",
+  "x",
+  "facebook",
+  "hatena",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exam": {
+  "home_h1_html": "試験・受験 <b>医師国試・看護師国試・宅建・基本情報（FE）</b>",
+  "home_lead": "医師国家試験（医師国試）・看護師国家試験（看護師国試）・宅建試験（宅地建物取引士資格試験）・基本情報技術者試験（FE）の過去問を公式の正答で採点。問題を開いてマークシートに答えると、その場で正答数がわかります。大学入学共通テスト（共テ）の得点率や評定平均の計算ツールもあります。",
+  "search_ph": "試験を検索：医師国家試験、宅建…",
+  "rows": [
+   [
+    "年度別",
+    "years"
+   ],
+   [
+    "国家資格",
+    "group:licenca"
+   ],
+   [
+    "大学入試",
+    "group:vestibular,outro"
+   ],
+   [
+    "計算ツール",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "共通テスト得点率",
+    "/jp/kyotsu-test-tokuten.html"
+   ],
+   [
+    "傾斜配点",
+    "/jp/keisha-haiten.html"
+   ],
+   [
+    "評定平均",
+    "/jp/hyotei-heikin.html"
+   ],
+   [
+    "偏差値",
+    "/jp/hensachi-keisan.html"
+   ]
+  ],
+  "groups": {
+   "licenca": "国家資格",
+   "vestibular": "大学入試",
+   "outro": "大学入試",
+   "servidor": "公務員",
+   "policia": "公務員",
+   "militar": "公務員",
+   "professor": "公務員"
+  },
+  "tabs": [
+   "国家資格",
+   "大学入試",
+   "すべて"
+  ],
+  "tabs_all": "すべて",
+  "ban_new": "新着：{exam} {year}年を自動採点",
+  "ban_sub": "公式の正答つき・{n}種類",
+  "solve_h": "解ける過去問",
+  "solve_sd": "試験の種類や年度で選べます",
+  "latest_h": "最近公開した過去問",
+  "most_h": "よく解かれている過去問",
+  "most_empty": "採点の記録が集まると、よく解かれている過去問がここに表示されます。",
+  "about_h": "このコーナーについて",
+  "about": "試験の実施機関が公表した過去問と正答をまとめています。ブラウザ上で、会員登録なしで解いて、科目ごとの正答数を確認できます。合否の判定は配点や合格基準によって変わるため、ここでは正答数を表示します。",
+  "prep": "準備中",
+  "resolve": "解く",
+  "write": "✎ 記述",
+  "year_col": "年度",
+  "files_col": "問題と採点",
+  "tab_all": "すべて",
+  "essay_tab": "記述",
+  "list_h1": "{exam} <b>過去問</b> {y0}–{y1}",
+  "list_title": "{exam} 過去問 {y0}–{y1}｜正答つき・自動採点",
+  "list_desc": "{exam}の過去問を{org}公表の正答で採点。マークシートに答えるだけで、その場で正答数がわかります。",
+  "chips_org": "{org}・公式",
+  "chips_q": "{n}問",
+  "chips_opt": "{n}択",
+  "chips_days": "{n}区分",
+  "chips_essay": "記述",
+  "saved_h": "⭐ 保存した過去問",
+  "saved_empty": "過去問の ☆ を押すとここに保存されます。この端末にだけ保存されます。",
+  "save": "☆ 過去問を保存",
+  "saved": "★ 保存済み",
+  "round_title": "{exam} {year}：過去問と公式の正答",
+  "round_desc": "{exam} {year}の過去問を{org}公表の正答で採点。マークシートに答えると、その場で正答数がわかります。",
+  "round_h1": "{exam} {year} <b>正答と自動採点</b>",
+  "round_lead": "{exam} {year}の過去問を{org}公表の正答で採点します。科目を選んで「▶」を押すと、問題とマークシートが新しい画面で開き、答え終わるとすぐに採点されます。",
+  "applied": "{d}実施",
+  "pick_part": "区分を選んでください。科目の横の ▶ を押すと問題とマークシートが一緒に開き、すべて答えるとすぐに採点されます。",
+  "file_prova": "問題",
+  "file_gab": "正答",
+  "file_essay": "記述問題（問題冊子に掲載）",
+  "official": "公式ファイル",
+  "whole": "▶ {part} 全体を通しで解く・{n}問{t}",
+  "map_h": "正答一覧",
+  "map_hint": "番号を押すと正答が出ます",
+  "map_info": "番号を押すと公式の正答が表示され、解説動画も探せます。",
+  "map_video_q": "{exam} {year} 問{q} 解説",
+  "annulled": "全員正解",
+  "open_item": "採点除外",
+  "gab": "正答",
+  "vote_h": "難しさはどうでしたか？",
+  "vote_note": "投票はこの端末にだけ保存されます。",
+  "votes": [
+   "とても難しい",
+   "難しい",
+   "ふつう",
+   "やさしい",
+   "とてもやさしい"
+  ],
+  "how_h": "{exam} {year}の概要",
+  "how_resolver_h": "「解く」の使い方",
+  "how_resolver": "科目の横の ▶ を押すと新しい画面が開き、左に問題、右にマークシートが表示されます。書き込み・下線・マーカーも使えます。すべて答えるか「提出」を押すと採点されます。",
+  "tri_h": "点数が正答数だけで決まらない理由",
+  "tri": "配点や合格基準は試験ごとに決まっているため、ここでは正答数と科目ごとの結果を表示します。",
+  "faq": [
+   [
+    "正答はどこから取っていますか？",
+    "{org}が公表した正答です。全員正解とされた問題は正解として数えます。"
+   ],
+   [
+    "1科目だけ解けますか？",
+    "はい。科目ごとに ▶ ボタンがあります。"
+   ],
+   [
+    "複数の選択肢を選ぶ問題は？",
+    "正答が2つ以上ある問題は、すべて選んだときだけ正解になります（公式の採点方法どおり）。「いずれか」とされた問題は、公表された組み合わせのどれでも正解です。"
+   ],
+   [
+    "問題はダウンロードできますか？",
+    "はい。問題ファイルは{org}の公式サイトから開きます。"
+   ]
+  ],
+  "other_years": "{exam} ほかの年度",
+  "see_also": "あわせて使いたい",
+  "src": "出典：{org}（問題・正答）。{lic}",
+  "lang_choice": "選択科目",
+  "lang_opts": {},
+  "r_title": "{exam} {year}・{part}",
+  "r_pause": "一時停止",
+  "r_resume": "再開",
+  "r_side": "⧉ 横に並べる",
+  "r_newtab": "問題を新しいタブで開く",
+  "r_close": "✕ 閉じる",
+  "r_finish": "提出",
+  "r_card": "マークシート",
+  "r_card_hint": "問題を見ながらマークしてください。もう一度押すと消えます。数字を入れる問題は半角数字で入力します。",
+  "r_done": "すべて答えました！",
+  "r_done_s": "このまま提出するか、見直しができます。",
+  "r_done_go": "採点する",
+  "r_done_no": "見直す",
+  "r_tools": {
+   "view": "表示",
+   "tx": "T 文字",
+   "pen": "✎ ペン",
+   "pen2": "赤ペン",
+   "ul": "下線",
+   "hl": "マーカー",
+   "er": "消しゴム",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "全部消す"
+  },
+  "r_page": "ページ",
+  "r_iframe_note": "問題は公式サイトから開きます。ここに表示されないときは「問題を新しいタブで開く」か「横に並べる」を使ってください。ペンなどの書き込みは、上に重ねたメモ用の層に描かれます。",
+  "r_res_h": "結果",
+  "r_ok": "正解",
+  "r_wrong": "不正解",
+  "r_blank": "未回答",
+  "r_by_area": "科目別",
+  "r_wrong_list": "間違えた問題",
+  "r_redo": "間違えた問題だけ解き直す",
+  "r_again": "最初からやり直す",
+  "r_video": "▶ 解説動画を探す",
+  "r_video_q": "{exam} {year} 問{q} 解説",
+  "r_sisu": "得点を計算する",
+  "r_hist_h": "記録",
+  "r_hist_empty": "採点した記録がここに表示されます。",
+  "r_autosave_h": "自動保存",
+  "r_autosave": [
+   "マークと残り時間は自動で保存されます。もう一度開くと「続きから」が表示されます。",
+   "書き込みやマーカーも問題ごとに残ります。",
+   "採点の結果は「記録」に残り、間違えた問題だけ解き直せます。"
+  ],
+  "r_continue": "途中の過去問があります。続きから解きますか？",
+  "r_continue_yes": "続きから",
+  "r_continue_no": "最初から",
+  "r_other_years": "同じ試験のほかの年度",
+  "r_timeup": "時間になりました。採点しました。",
+  "r_annulled_note": "全員正解とされた問題は正解として数えています。",
+  "e_title": "{exam} {year}・記述",
+  "e_start": "開始",
+  "e_theme": "テーマ",
+  "e_theme_note": "テーマと資料は公式の問題冊子に載っています。問題を開いて確認してください。",
+  "e_open_pdf": "公式の問題冊子を開く",
+  "e_open_rubric": "公式の採点基準",
+  "e_sheet": "解答用紙",
+  "e_lines": "{n}行",
+  "e_modes": [
+   "行",
+   "✎ ペン",
+   "⌨ キーボード"
+  ],
+  "e_ph": "解答用紙と同じように書いてください…",
+  "e_count": "{l}行・{w}語",
+  "e_limit": "{lim}",
+  "e_send": "提出して自己採点",
+  "e_self_h": "公式の基準で自己採点",
+  "e_self_note": "公式の採点基準と自分の答えを比べて、項目ごとに点数を選んでください。",
+  "e_total": "自己採点の合計",
+  "e_tips_h": "提出の前に",
+  "e_video": "▶ 記述の解説動画",
+  "e_video_q": "{exam} {year} 記述 解説",
+  "e_clear": "解答用紙を消す",
+  "e_saved": "下書きはこの端末に保存されました",
+  "side_upcoming": "📅 これからの試験",
+  "side_upcoming_sm": "・公式の日程",
+  "side_solve": "⭐ いま解ける過去問",
+  "side_saved": "⭐ 保存した過去問",
+  "upcoming": [],
+  "result_link": "",
+  "solve_slug": "kaitou.html",
+  "essay_slug": "kijutsu.html",
+  "t_and": "・",
+  "t_title_n": "{ex} {y}：{a}・{b}の正答と自動採点",
+  "t_title_1": "{ex} {y}：{a}の正答と自動採点",
+  "t_title_0": "{ex} {y}{secs}：正答と自動採点",
+  "t_desc": "{ex} {y}（{what}）。{org}公表の正答{cads}で、マークシートに答えるとその場で正答数がわかります。",
+  "t_desc_cads": "（{c}）",
+  "t_nq": "{n}問",
+  "t_q": "問",
+  "t_cad_h": "：正答と採点",
+  "t_nopt": "{n}択（{a}〜{b}）",
+  "t_faq_tri_q": "{ex} {y}は何問正解すれば合格ですか？",
+  "t_faq_tri_a": "決まった数はありません。{tri}",
+  "t_faq_score_q": "{ex}の配点と合格基準は？",
+  "t_secs": "{s}：問{a}〜問{b}",
+  "t_years_q": "{ex}はどの年度が解けますか？",
+  "t_years_a": "公式の正答と照合した年度には ▶ ボタンがあります。そのほかの年度は、照合が終わるまで「{prep}」と表示します。",
+  "t_about_ex": "{ex}について",
+  "t_ncad": "{n}区分",
+  "t_home_title": "医師国試・看護師国試・宅建・基本情報（FE）の過去問を自動採点 | {site}",
+  "t_card_only": "マークシートだけで採点",
+  "t_card_only_note": "この年度の問題は公式サイトでご確認ください。",
+  "t_no_cad_faq": true,
+  "cad_lower": false,
+  "cad_rx": "\\s*(宅地建物取引士資格試験|医師国家試験|看護師国家試験|薬剤師国家試験)$",
+  "part_slug_rx": [
+   [
+    "(令和|平成)(\\d+|元)年度\\s*",
+    ""
+   ],
+   [
+    "公開問題",
+    "koukai"
+   ],
+   [
+    "秋期",
+    "aki"
+   ],
+   [
+    "春期",
+    "haru"
+   ],
+   [
+    "午前",
+    "gozen"
+   ],
+   [
+    "午後",
+    "gogo"
+   ],
+   [
+    "本試験",
+    "honshiken"
+   ]
+  ],
+  "names": {
+   "kihon-joho": "基本情報技術者試験",
+   "takken": "宅建試験"
+  },
+  "abbr": {
+   "ishi-kokushi": "医師国試",
+   "kangoshi-kokushi": "看護師国試",
+   "yakuzaishi-kokushi": "薬剤師国試",
+   "kihon-joho": "FE",
+   "kyotsu-test": "共テ"
+  },
+  "abbr_fmt": "{name}（{ab}）",
+  "full": {
+   "takken": "宅地建物取引士資格試験"
+  },
+  "full_fmt": "（{full}）"
+ }
+}

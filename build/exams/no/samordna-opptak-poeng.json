@@ -1,0 +1,27 @@
+{
+ "cc": "no",
+ "lang": "nb-NO",
+ "exam": "Poengberegning – Samordna opptak (skolepoeng og konkurransepoeng)",
+ "slug": "samordna-opptak-poeng",
+ "group": "vestibular",
+ "group_local": "Opptak til høyere utdanning",
+ "org": "Samordna opptak / HK-dir (utdanning.no)",
+ "official_url": "https://utdanning.no/tema/soknad_og_opptak/slik_beregner_du_poeng",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "ikke relevant (kun poengkalkulator)",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Skolepoeng brukes i kvoten for førstegangsvitnemål (50 % av plassene, søkere til og med 21 år i opptaksåret); konkurransepoeng (med tilleggspoeng og alderspoeng) brukes i ordinær kvote (50 %)."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "점수 도구 전용(key=null). utdanning.no 페이지는 오늘 열었으나 계산식 숫자(karaktersnitt×10, realfagspoeng 상한, alderspoeng 등)가 본문에 없음 → samordnaopptak.no 공식 계산 규정 페이지에서 숫자 확보 필요. OsloMet 석사 입학 규정(karakterpoeng 최대 5, A=5…E=1 등)은 별도 도구 후보. Udir 졸업시험(eksamen) 채점은 범위 밖으로 둠.",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Hong Life Screen Recorder default permissions",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

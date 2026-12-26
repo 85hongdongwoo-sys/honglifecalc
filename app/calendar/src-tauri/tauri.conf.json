@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Hong Life Calendar",
+  "mainBinaryName": "HongLifeCalendar",
+  "version": "0.1.1",
+  "identifier": "com.honglifecalc.calendar",
+  "build": { "frontendDist": "../web" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "홍라이프 달력 · Hong Life Calendar", "width": 1180, "height": 820, "minWidth": 360, "minHeight": 560, "center": true }
+    ],
+    "security": { "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "dmg", "app"],
+    "publisher": "Hong Life",
+    "copyright": "© 2026 Hong Life",
+    "category": "Productivity",
+    "shortDescription": "Calendar with notes and public holidays",
+    "longDescription": "홍라이프 달력: 일정, 날짜별 노트, D-day, 알림, 나라별 공휴일(한국·미국). 모든 자료는 이 기기에만 저장돼요.",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "windows": { "nsis": { "languages": ["Korean", "English"], "displayLanguageSelector": true, "installMode": "currentUser" } }
+  }
+}

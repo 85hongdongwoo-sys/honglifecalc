@@ -1,0 +1,27 @@
+{
+ "cc": "in",
+ "lang": "hi-IN",
+ "exam": "सम्मिलित राज्य/प्रवर अधीनस्थ सेवा (प्रारम्भिक) परीक्षा",
+ "group": "servidor",
+ "group_local": "State Civil Services",
+ "org": "Uttar Pradesh Public Service Commission (UPPSC)",
+ "official_url": "https://uppsc.up.nic.in/",
+ "applicants": null,
+ "license": {
+  "level": "○?",
+  "text": "작업 지시서상 '출처 표시 시 무료 재사용 허용'으로 보이나 UPPSC 저작권 정책(CopyrightPolicy.aspx) 본문을 오늘 확인 못함 — 모호하므로 rehost=false 유지",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "abcd",
+  "wrong_penalty": null,
+  "scoring": "penalty",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "KeyAnswerSheet.aspx는 'File Not Found'. 검색 결과의 Upload_QuestionPaper/*.pdf가 어느 시험·연도인지 확인 못함. 정답·형식·감점(1/3 여부) 모두 미확인 → rounds 비움.",
+ "slug": "uppsc-pcs-prelims",
+ "checked": "2026-12-23"
+}

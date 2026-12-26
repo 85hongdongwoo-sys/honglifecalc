@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.75" y1="0.07" x2="0.25" y2="0.93"><stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#dbeafe"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="9" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="14" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="18" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="237" cy="34" rx="200" ry="165" fill="#c7d2fe" opacity="0.50"/>
+<ellipse cx="526" cy="499" rx="140" ry="105" fill="#c7d2fe" opacity="0.70"/>
+<ellipse cx="381" cy="16" rx="186" ry="131" fill="#e0e7ff" opacity="0.55"/>
+<path d="M75.2 190.8Q77.8 197.4 84.4 200.0Q77.8 202.6 75.2 209.3Q72.6 202.6 65.9 200.0Q72.6 197.4 75.2 190.8z" fill="#ffffff"/>
+<path d="M465.8 57.7Q469.4 67.0 478.7 70.6Q469.4 74.2 465.8 83.5Q462.2 74.2 452.9 70.6Q462.2 67.0 465.8 57.7z" fill="#a5b4fc"/>
+<circle cx="754" cy="251" r="5.7" fill="#a5b4fc" opacity=".85"/>
+<path d="M605.8 179.8Q608.3 186.0 614.5 188.5Q608.3 190.9 605.8 197.1Q603.4 190.9 597.2 188.5Q603.4 186.0 605.8 179.8z" fill="#f7d77e"/>
+<path d="M293.2 271.5Q296.8 280.8 306.1 284.4Q296.8 288.0 293.2 297.3Q289.6 288.0 280.3 284.4Q289.6 280.8 293.2 271.5z" fill="#a5b4fc"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="320" cy="392" rx="140" ry="25.2" fill="#312e81" opacity="0.16"/>
+<g transform="translate(320 392) rotate(0) scale(1.0)"><rect x="-8" y="-150" width="16" height="150" fill="#3730a3"/><rect x="-55" y="-10" width="110" height="18" rx="9" fill="#312e81"/><path d="M-118 -129L118 -171" stroke="#4f46e5" stroke-width="12" stroke-linecap="round"/><path d="M-118 -129L-160 -59M-118 -129L-76 -59" stroke="#a5b4fc" stroke-width="3"/><path d="M-168 -59h100a50 24 0 0 1 -100 0z" fill="#8b5cf6"/><path d="M118 -171L76 -101M118 -171L160 -101" stroke="#a5b4fc" stroke-width="3"/><path d="M68 -101h100a50 24 0 0 1 -100 0z" fill="#8b5cf6"/><circle cy="-150" r="13" fill="#f2c14e"/></g>
+<g transform="translate(560 300) rotate(8) scale(1)"><path d="M-55.0 -60.0a10 10 0 0 1 10 -10h70l30 30v110a10 10 0 0 1 -10 10h-90a10 10 0 0 1 -10 -10z" fill="#fbfaff"/><path d="M25.0 -70.0v24a6 6 0 0 0 6 6h24z" fill="#c7d2fe"/><rect x="-35.0" y="-24" width="81" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="-6" width="81" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="11" width="68" height="9" rx="4.5" fill="#a5b4fc"/><rect x="-35.0" y="28" width="81" height="9" rx="4.5" fill="#a5b4fc"/></g>
+<ellipse cx="560" cy="392" rx="50" ry="9.0" fill="#312e81" opacity="0.16"/>
+<g transform="translate(640 210) rotate(0) scale(1.0)"><path d="M32 32l41 41" stroke="#312e81" stroke-width="14" stroke-linecap="round"/><circle r="46" fill="#4f46e5"/><circle r="34" fill="#dbeafe"/><path d="M-18 -9a21 21 0 0 1 16 -14" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+</g></g></svg>

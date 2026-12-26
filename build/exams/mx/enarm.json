@@ -1,0 +1,27 @@
+{
+ "cc": "mx",
+ "lang": "es-MX",
+ "exam": "ENARM (Examen Nacional para Aspirantes a Residencias Médicas)",
+ "slug": "enarm",
+ "group": "licenca",
+ "group_local": "Residencias médicas",
+ "org": "CIFRHS",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "CIFRHS는 시험 문항·정답을 공개하지 않음(결과·점수 분포만 공개). 공식 주소 후보(검색 결과로만 확인): https://cifrhs.salud.gob.mx/site1/enarm/2025/ , 점수 분포 PDF https://cifrhs.salud.gob.mx/site1/enarm/2025/docs/2025-ENARM-puntajes.pdf . 응시자 수는 보건부 보도(gob.mx '408. Realizan Enarm 44 mil 859 aspirantes')에 나오나 연도 미확인이라 비움.",
+ "checked": "2026-12-23"
+}

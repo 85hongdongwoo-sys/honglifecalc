@@ -1,0 +1,1001 @@
+{
+ "cc": "uk",
+ "lang": "en-GB",
+ "exam": "A-level Physics (AQA 7408)",
+ "slug": "a-level-physics-aqa-7408",
+ "group": "vestibular",
+ "group_local": "A-level",
+ "org": "AQA",
+ "official_url": "https://www.aqa.org.uk/",
+ "abbr": null,
+ "full_local": "GCE Advanced Level Physics (AQA specification 7408)",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Copyright © AQA and its licensors. All rights reserved — link to the official PDFs and mark only",
+  "src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-QP-JUN23.PDF",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Papers 1 and 2: 2 hours, 85 marks each. Section A written answers (marked with the official mark scheme in the writing window); Section B 25 multiple-choice questions, four responses A–D, 1 mark each — marked exactly against the official mark scheme key."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2023,
+   "label_local": "Paper 2 · Section B (multiple choice)",
+   "date": "2023-06-09",
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 8,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-QP-JUN23.PDF",
+     "label_local": "Paper 2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-MS-JUN23.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "D",
+    "C",
+    "A",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "D",
+    "D",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-MS-JUN23.PDF",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-07",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74082-MS-JUN23.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "Paper 1 · Section B (multiple choice)",
+   "date": "2023-05-24",
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-QP-JUN23.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-MS-JUN23.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C",
+    "D",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-MS-JUN23.PDF",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74081-MS-JUN23.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Paper 2 · Section B (multiple choice)",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-QP-JUN22.PDF",
+     "label_local": "Paper 2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-MS-JUN22.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "A",
+    "D",
+    "D",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "A",
+    "A",
+    "C",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "D",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-MS-JUN22.PDF",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74082-MS-JUN22.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "Paper 1 · Section B (multiple choice)",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-QP-JUN22.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-MS-JUN22.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "B",
+    "A",
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "D",
+    "D",
+    "A",
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "C",
+    "A",
+    "D",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-MS-JUN22.PDF",
+   "key_checked": "2026-12-23",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74081-MS-JUN22.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "Paper 1 · Section B (multiple choice) · November 2021",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-MS-NOV21.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "D",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "D",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-MS-NOV21.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74081-MS-NOV21.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "Paper 2 · Section B (multiple choice) · November 2021",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-MS-NOV21.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "D",
+    "C",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-MS-NOV21.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74082-MS-NOV21.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Paper 1 · Section B (multiple choice) · November 2020",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 6,
+     "to": 30
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74081-QP-NOV20.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74081-W-MS-NOV20.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "A",
+    "D",
+    "A",
+    "A",
+    "C",
+    "D",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "D",
+    "A",
+    "C",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74081-W-MS-NOV20.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-05",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74081-W-MS-NOV20.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "Paper 2 · Section B (multiple choice) · November 2020",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74082-W-MS-NOV20.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "D",
+    "A",
+    "B",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74082-W-MS-NOV20.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-74082-W-MS-NOV20.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "Paper 1 · Section B (multiple choice) · June 2019",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 8,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-QP-JUN19.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-W-MS-JUN19.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "A",
+    "D",
+    "C",
+    "C",
+    "C",
+    "A",
+    "B",
+    "D",
+    "D",
+    "B",
+    "C",
+    "C",
+    "D",
+    "B",
+    "D",
+    "D",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C",
+    "D",
+    "C",
+    "A",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-W-MS-JUN19.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-07",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74081-W-MS-JUN19.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "2회 판독 일치"
+  },
+  {
+   "year": 2019,
+   "label_local": "Paper 2 · Section B (multiple choice) · June 2019",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-QP-JUN19.PDF",
+     "label_local": "Paper 2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-W-MS-JUN19.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "B",
+    "D",
+    "D",
+    "D",
+    "D",
+    "A",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-W-MS-JUN19.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2019/june/AQA-74082-W-MS-JUN19.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "2회 판독 일치"
+  },
+  {
+   "year": 2018,
+   "label_local": "Paper 1 · Section B (multiple choice) · June 2018",
+   "date": "2018-06-04",
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 7,
+     "to": 31
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-QP-JUN18.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-W-MS-JUN18.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "D",
+    "D",
+    "D",
+    "D",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "A",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-W-MS-JUN18.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-06",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74081-W-MS-JUN18.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "줄머리 'A' 제외 후 글자 수 일치 · 공식 시험관 보고서(WRE-JUN18)의 문항별 key 25개와 일치"
+  },
+  {
+   "year": 2018,
+   "label_local": "Paper 2 · Section B (multiple choice) · June 2018",
+   "date": null,
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 8,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-QP-JUN18.PDF",
+     "label_local": "Paper 2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-W-MS-JUN18.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "C",
+    "D",
+    "D",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-W-MS-JUN18.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-07",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2018/june/AQA-74082-W-MS-JUN18.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "공식 시험관 보고서(WRE-JUN18)의 문항별 key 25개와 일치"
+  },
+  {
+   "year": 2017,
+   "label_local": "Paper 1 · Section B (multiple choice) · June 2017",
+   "date": "2017-06-15",
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 8,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74081-QP-JUN17.PDF",
+     "label_local": "Paper 1"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74081-W-MS-JUN17.PDF",
+     "label_local": "Mark scheme (Paper 1)"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "C",
+    "D",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "D",
+    "D",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74081-W-MS-JUN17.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-07",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74081-W-MS-JUN17.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "원문 줄 2회 판독 일치 · 줄머리 'A' 제외 후 글자 수 일치 · 문제지 8·10·11·12·14·20·21·22번으로 줄 밀림 없음 확인"
+  },
+  {
+   "year": 2017,
+   "label_local": "Paper 2 · Section B (multiple choice) · June 2017",
+   "date": "2017-06-21",
+   "duration_min": 120,
+   "sections": [
+    {
+     "name_local": "Section B (multiple choice, 1 mark each)",
+     "from": 8,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74082-QP-JUN17.PDF",
+     "label_local": "Paper 2"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74082-W-MS-JUN17.PDF",
+     "label_local": "Mark scheme (Paper 2)"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "C",
+    "D",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "B",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74082-W-MS-JUN17.PDF",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "name_local": "Section A (written answers)",
+     "questions": "01-07",
+     "marks": 60,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2017/june/AQA-74082-W-MS-JUN17.PDF",
+     "rubric_local": [
+      "Marks for each part as set out in the AQA mark scheme",
+      "Extended-response question: levels of response"
+     ]
+    }
+   ],
+   "read_note": "2회 판독 일치 · 줄머리 'A' 제외 후 글자 수 일치 · 문제지 8–11·13·14·18–24번으로 줄 밀림 없음 확인"
+  }
+ ],
+ "todo_local": "2022·2023년 6월 Paper 1·2 객관식(Section B) 정답을 AQA 공식 mark scheme 에서 두 번 읽어 대조(2026-12-23). 시험 시간 2시간·만점 85·보기 A–D 는 공식 문제지 표지에서 확인. 2022년 시험 날짜는 문제지에 없어 null. Section A 60점은 만점 85 − 객관식 25문항×1점. 2024년 이후 mark scheme 공식 주소는 검색으로 못 찾음, 2017–2019년도 못 찾음. 재게시 불가(All rights reserved) → 공식 주소 연결만. | 2026-12-25: 2021년 11월·2020년 11월 시리즈(표지는 'June 2021'·'June 2020' 문제지를 가을 시리즈에 사용) Paper 1·2 객관식 정답을 AQA filestore 공식 mark scheme 에서 두 번 읽어 대조해 추가. 2021·2020 Paper 2, 2021 Paper 1 문제지(QP) 공식 주소는 검색으로 확인 못 해 mark scheme 만 연결. 2024·2025년 6월 mark scheme 공식 주소는 aqa.org.uk 에서 검색으로 못 찾음(2025 문제지는 aqa.org.uk/files 해시 주소로 있음). 2018·2019년 6월 W-MS 는 표 배열이 깨져 읽혀 보류.",
+ "checked": "2026-12-25"
+}

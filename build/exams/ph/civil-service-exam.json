@@ -1,0 +1,32 @@
+{
+ "cc": "ph",
+ "lang": "en-PH",
+ "exam": "Career Service Examination – Pen and Paper Test (CSE-PPT)",
+ "group": "servidor",
+ "group_local": "Civil Service",
+ "org": "Civil Service Commission (CSC)",
+ "official_url": "https://csc.gov.ph/csc-welcomes-new-eligibles-as-46k-pass-the-civil-service-exams",
+ "applicants": {
+  "n": 318977,
+  "year": 2025,
+  "kind": "examinees, 2 March 2025 CSE-PPT (Professional 287,250 + Subprofessional 31,727)",
+  "src": "https://csc.gov.ph/csc-welcomes-new-eligibles-as-46k-pass-the-civil-service-exams"
+ },
+ "license": {
+  "level": "×",
+  "text": "CSC는 시험지·정답을 공개하지 않음",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": null,
+  "scoring": "percent",
+  "notes_local": "2 March 2025: Professional 42,472 passers (14.79%), Subprofessional 3,998 (12.60%)."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "점수 규칙 전용 파일(key=null). 합격선(보통 알려진 80.00)·문항 수는 오늘 공식 문서로 확인 못함 — CSC 시험 공고(Exam Announcement)에서 확인해 넣어야 함. applicants n은 두 수준 합(직접 더한 값).",
+ "slug": "civil-service-exam",
+ "checked": "2026-12-23"
+}

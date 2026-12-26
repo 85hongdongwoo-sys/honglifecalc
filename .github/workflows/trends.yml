@@ -1,0 +1,18 @@
+name: 오늘의 계산 주제 후보 (트렌드·뉴스)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 21 * * *'   # 매일 오전 6시 27분(한국)
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p out && python3 build/today/fetch_trends.py out/trends.json
+      - run: |
+          cd out && git init -q && git checkout -q -b data-trends
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add -A && git commit -qm "trends $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data-trends

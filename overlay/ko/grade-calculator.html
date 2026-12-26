@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2FHDE6TGQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N2FHDE6TGQ');</script>
+<!--hl:early--><script>!function(){if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("hl-embed");try{(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}catch(e){}}}()</script><!--/hl:early--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3029906673973335" crossorigin="anonymous"></script>
+
+<meta charset="utf-8"><!--hl:pre--><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><!--/hl:pre--><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="only light">
+<title>채점 계산기 – 틀린 개수로 점수·등급 계산, 내신 5등급 비율표 (2026)</title>
+<meta name="description" content="문항 수와 틀린 개수만 넣으면 점수, 100점 환산, 수우미양가·A~F가 바로 나와요. 몇 개 틀리면 90점인지 표, 성취도 A~E 기준, 내신 5등급(10·34·66·90%)·9등급 누적 비율까지 정리했어요.">
+<link rel="canonical" href="https://honglifecalc.com/ko/grade-calculator.html">
+<meta property="og:title" content="채점 계산기 · 점수·등급 바로 계산">
+<meta property="og:description" content="문항 수와 틀린 개수만 넣으면 점수·백분율·등급이 바로. 틀린 개수별 점수표까지.">
+<meta property="og:url" content="https://honglifecalc.com/ko/grade-calculator.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0e1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+:root{--bg:#060914;--glass:rgba(255,255,255,.045);--glass2:rgba(255,255,255,.07);--line:rgba(255,255,255,.09);--ink:#F2F5FF;--muted:#8D96B5;--a1:#6EE7F9;--a2:#A78BFA;--hot:#FF5C7A;--ok:#34D399;--warn:#FBBF24;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;color:var(--ink);font:15px/1.65 "Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;
+ background:radial-gradient(900px 520px at 12% -8%,rgba(110,231,249,.13),transparent 60%),radial-gradient(800px 520px at 100% 10%,rgba(167,139,250,.14),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(255,92,122,.06),transparent 60%),var(--bg);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 30%,#000 0,transparent 75%)}
+a{color:var(--a1);text-decoration:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;max-width:980px;margin:0 auto;padding:18px 18px 0}
+.top a.home{color:#fff;font-weight:900;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.top a.home i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--a1),var(--a2));display:inline-block;box-shadow:0 0 18px rgba(110,231,249,.45)}
+.top nav a{color:var(--muted);font-size:13px;margin-left:16px;font-weight:500}.top nav a:hover{color:#fff}
+main{position:relative;max-width:980px;margin:0 auto;padding:26px 18px 40px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--a1);background:rgba(110,231,249,.08);border:1px solid rgba(110,231,249,.2);padding:5px 11px;border-radius:999px}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:14px 0 6px;letter-spacing:-.03em;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:0 0 22px;max-width:62ch}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 30px 60px -30px rgba(0,0,0,.6)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:620px){.grid2{grid-template-columns:1fr}}
+.field{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px}
+.field>label{display:block;font-size:13.5px;color:#C6CDE6;font-weight:700;margin-bottom:12px;letter-spacing:-.01em}
+.stepper{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.stepper button{width:54px;height:54px;flex:none;border-radius:16px;border:1px solid var(--line);background:var(--glass2);color:#fff;font-size:28px;font-weight:700;line-height:1;cursor:pointer;transition:.12s;display:flex;align-items:center;justify-content:center}
+.stepper button:hover{border-color:rgba(255,255,255,.26);background:rgba(255,255,255,.1)}
+.stepper button:active{transform:scale(.94)}
+.stepper input{width:100%;min-width:0;text-align:center;background:transparent;border:0;color:#fff;font:800 clamp(34px,9vw,52px)/1 var(--mono);letter-spacing:-.03em;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.quick{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;justify-content:center}
+.chip{font:600 12.5px "Noto Sans KR",sans-serif;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#C6CDE6;cursor:pointer;transition:.12s}
+.chip:hover{border-color:rgba(255,255,255,.26);color:#fff}
+.chip.on{border-color:transparent;background:linear-gradient(135deg,var(--a1),var(--a2));color:#071018;font-weight:700}
+.result{text-align:center;position:relative;overflow:hidden;padding:30px 16px 26px}
+.result::after{content:"";position:absolute;left:50%;top:44%;width:72%;height:64%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(167,139,250,.14),transparent);pointer-events:none}
+.pct{position:relative;z-index:1;font:800 clamp(60px,18vw,132px)/1 var(--mono);letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pct .u{font-size:.34em;color:var(--muted);-webkit-text-fill-color:var(--muted);margin-left:.08em}
+.statline{position:relative;z-index:1;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.stat{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px;padding:10px 16px;min-width:96px}
+.stat b{display:block;font:800 22px var(--mono);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.gradeBadge{position:relative;z-index:1;display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 20px;border-radius:999px;font-weight:900;font-size:20px;letter-spacing:-.01em;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+.gradeBadge .g{font:900 26px var(--mono)}
+.opts{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:4px}
+.optgrp{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.optgrp>span{font-size:12.5px;color:var(--muted);margin-right:2px}
+.btn{font:700 14px "Noto Sans KR",sans-serif;padding:11px 18px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);color:var(--ink);cursor:pointer;transition:.15s}
+.btn:hover{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.1)}
+.btn.pri{border:0;color:#061018;background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 8px 24px -8px rgba(110,231,249,.6);font-weight:800}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn.wide{width:100%;margin-top:14px}
+.setrow{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.setrow label{font-size:13px;color:#C6CDE6;display:flex;align-items:center;gap:8px}
+.setrow input[type=number]{width:80px;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:10px;color:#fff;font:700 15px var(--mono);padding:8px 10px;text-align:center}
+h2{font-size:18px;margin:4px 0 14px;font-weight:800;letter-spacing:-.02em}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:9px 10px;text-align:center;border-bottom:1px solid var(--line);font-size:14px}
+.tbl th{color:var(--muted);font-weight:600;font-size:12.5px}
+.tbl td.w{font:700 15px var(--mono)}
+.tbl td.s{font:800 16px var(--mono);color:#fff}
+.tbl tr.hot td{background:rgba(167,139,250,.1)}
+.tblwrap{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:14px}
+.tblwrap::-webkit-scrollbar{width:8px}.tblwrap::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:8px}
+.gpill{display:inline-block;min-width:30px;padding:2px 8px;border-radius:7px;font:800 13px var(--mono)}
+article h3{font-size:15.5px;margin:20px 0 4px;color:#fff}article p,article li{color:#C6CDE6}
+article ul{padding-left:18px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#0e1426;border:1px solid var(--line);color:#fff;padding:11px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{position:relative;max-width:980px;margin:0 auto;padding:18px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+footer a{color:var(--muted)}footer a:hover{color:#fff}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"채점 계산기","alternateName":"점수·등급 계산기","url":"https://honglifecalc.com/ko/grade-calculator.html","description":"문항 수와 틀린 개수로 점수(백분율), 100점 환산, 등급을 바로 계산하고 틀린 개수별 점수표를 보여 주는 무료 채점 계산기.","inLanguage":"ko","applicationCategory":"EducationalApplication","operatingSystem":"All","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"Hong Life (홍라이프)","url":"https://honglifecalc.com/ko/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "20문항에서 3개 틀리면 몇 점이에요?", "acceptedAnswer": {"@type": "Answer", "text": "17 ÷ 20 × 100 = 85점이에요. 한 문제가 5점이라 틀린 개수 × 5를 100에서 빼도 같아요."}}, {"@type": "Question", "name": "25문항에서 몇 개 틀리면 90점이 안 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "한 문제가 4점이라 2개 틀리면 92점, 3개 틀리면 88점이에요. 90점 이상을 지키려면 2개까지 틀릴 수 있어요."}}, {"@type": "Question", "name": "30문항 7개 틀리면 몇 점이에요?", "acceptedAnswer": {"@type": "Answer", "text": "23 ÷ 30 × 100 = 76.67점이에요. 소수 첫째 자리에서 반올림하면 77점이에요."}}, {"@type": "Question", "name": "배점이 다른 시험은 어떻게 채점하나요?", "acceptedAnswer": {"@type": "Answer", "text": "전체 문항 수 칸에 시험 총점을, 맞은 개수로 모드에서 받은 점수를 넣으세요. 총점 60점에 51점이면 85점(100점 환산)이에요."}}, {"@type": "Question", "name": "계산기의 등급이 내신 등급이랑 같나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 계산기 등급은 점수 구간으로 나눈 것이고, 내신 1~5등급은 석차(등수)로 정해요. 같은 점수라도 과목과 학교마다 등급이 달라질 수 있어요."}}, {"@type": "Question", "name": "내신 5등급제 1등급은 몇 퍼센트예요?", "acceptedAnswer": {"@type": "Answer", "text": "상위 10%예요. 누적 비율은 1등급 10%, 2등급 34%, 3등급 66%, 4등급 90%, 5등급 100%예요. 2025년 고1부터 적용돼요."}}, {"@type": "Question", "name": "100명이 듣는 과목에서 1등급은 몇 명이에요?", "acceptedAnswer": {"@type": "Answer", "text": "5등급제에서는 100 × 10% = 10명, 9등급제(지금 고3)에서는 100 × 4% = 4명이에요."}}, {"@type": "Question", "name": "성취도 A는 몇 점부터예요?", "acceptedAnswer": {"@type": "Answer", "text": "시행지침 기준 성취율 90% 이상이 A, 80% 이상 B, 70% 이상 C, 60% 이상 D예요. 학교가 과목별 분할점수를 따로 정할 수 있으니 평가계획을 확인하세요."}}, {"@type": "Question", "name": "수능 영어 1등급은 몇 점부터예요?", "acceptedAnswer": {"@type": "Answer", "text": "원점수 90점 이상이면 1등급이에요. 10점 간격으로 80점 이상 2등급, 70점 이상 3등급이에요. 한국사는 50점 만점에 40점 이상이 1등급이에요."}}, {"@type": "Question", "name": "40문항에서 5개 틀리면 몇 점이에요?", "acceptedAnswer": {"@type": "Answer", "text": "35 ÷ 40 × 100 = 87.5점이에요. 소수 첫째 자리에서 반올림하면 88점이고, 수우미양가로는 우, A~F로는 B+예요."}}, {"@type": "Question", "name": "맞은 개수로도 넣을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 틀린 개수 칸 아래 ‘맞은 개수로’ 버튼을 누르면 입력값이 맞은 개수로 바뀌어요. 50문항에 44개를 맞혔다면 88점이에요."}}, {"@type": "Question", "name": "입력한 점수가 어딘가에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "기기(브라우저) 안에만 마지막 설정이 남고 서버로는 보내지 않아요."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홍라이프 계산기","item":"https://honglifecalc.com/ko/"},{"@type":"ListItem","position":2,"name":"채점 계산기","item":"https://honglifecalc.com/ko/grade-calculator.html"}]}</script>
+<!--hl:head-->
+<link rel="manifest" href="/ko/manifest.webmanifest">
+<script src="/ko/assets/app.js" defer></script>
+<!--/hl:head--><!--hl:brand--><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"><style>a.logo img.hl-mark{width:28px;height:28px;flex:none;display:inline-block;vertical-align:middle;border-radius:6.5px}</style><!--/hl:brand--><!--hl:alt--><link rel="alternate" hreflang="ko" href="https://honglifecalc.com/ko/grade-calculator.html"><link rel="alternate" hreflang="x-default" href="https://honglifecalc.com/ko/grade-calculator.html"><!--/hl:alt-->
+<style id="hl-deep-css">.hl-by{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#6e6e73;margin:6px 2px 12px}.hl-by b{color:#1d1d1f;font-weight:600}.hl-toc{padding:14px 18px}.hl-toc summary{font-weight:600;cursor:pointer;font-size:15px}.hl-toc ol{margin:10px 0 2px;padding-left:20px;columns:2;column-gap:28px}.hl-toc li{margin:3px 0;break-inside:avoid;font-size:14px}.hl-toc a{text-decoration:none}@media (max-width:560px){.hl-toc ol{columns:1}}</style><style id="gc-hig-fix">:root:has(#hl-hig) main .card{color:#1D1D1F}:root:has(#hl-hig) .tbl td.s,:root:has(#hl-hig) .stepper button{color:#1D1D1F}:root:has(#hl-hig) .field>label,:root:has(#hl-hig) .setrow label,:root:has(#hl-hig) .stat span,:root:has(#hl-hig) .chip:not(.on),:root:has(#hl-hig) .optgrp>span{color:#3A3A3C}:root:has(#hl-hig) .stat{background:#F2F2F7}:root:has(#hl-hig) .stat b{color:#1D1D1F}</style></head>
+<body>
+<header class="top"><a class="home" href="./"><i></i>홍라이프 계산기</a><nav><a href="#grader">채점</a><a href="#table">점수표</a><a href="#faq">도움말</a></nav></header>
+<main>
+<span class="eyebrow">● 채점기 · 빠른 점수</span>
+<h1>쉽고 빠른 <em>채점 계산기</em></h1>
+<p class="sub">전체 문항 수와 틀린 개수만 넣으면 점수·백분율·등급이 바로 나와요. 시험지 채점, 상대평가 등급 확인에 딱.</p>
+
+<!--hl:deep--><details class="card hl-toc" open><summary>이 페이지 내용</summary><ol><li><a href="#how">점수 계산법</a></li><li><a href="#cut">몇 개 틀리면 90점?</a></li><li><a href="#ex">계산 예시</a></li><li><a href="#weight">배점이 다른 시험</a></li><li><a href="#achieve">성취도 A~E</a></li><li><a href="#rank">내신 5등급·9등급 비율</a></li><li><a href="#suneung">수능 영어·한국사 등급</a></li><li><a href="#round">반올림</a></li><li><a href="#faq">자주 묻는 질문</a></li></ol></details><section class="card" id="grader">
+  <div class="grid2">
+    <div class="field">
+      <label>전체 문항 수</label>
+      <div class="stepper">
+        <button type="button" data-step="total" data-d="-1" aria-label="문항 수 줄이기">−</button>
+        <input id="total" type="number" inputmode="numeric" min="1" max="1000" value="20">
+        <button type="button" data-step="total" data-d="1" aria-label="문항 수 늘리기">+</button>
+      </div>
+      <div class="quick" id="qTotal">
+        <button class="chip" data-total="10">10문항</button>
+        <button class="chip" data-total="20">20문항</button>
+        <button class="chip" data-total="25">25문항</button>
+        <button class="chip" data-total="50">50문항</button>
+        <button class="chip" data-total="100">100문항</button>
+      </div>
+    </div>
+    <div class="field">
+      <label id="wrongLabel">틀린 개수</label>
+      <div class="stepper">
+        <button type="button" data-step="wrong" data-d="-1" aria-label="틀린 개수 줄이기">−</button>
+        <input id="wrong" type="number" inputmode="numeric" min="0" value="3">
+        <button type="button" data-step="wrong" data-d="1" aria-label="틀린 개수 늘리기">+</button>
+      </div>
+      <div class="quick">
+        <button class="chip on" data-mode="wrong">틀린 개수로</button>
+        <button class="chip" data-mode="correct">맞은 개수로</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="result">
+    <div class="pct"><span id="pct">85</span><span class="u">점</span></div>
+    <div class="statline">
+      <div class="stat"><b id="correct">17</b><span>맞은 개수</span></div>
+      <div class="stat"><b id="wrongShow">3</b><span>틀린 개수</span></div>
+      <div class="stat"><b id="scoreConv">85</b><span id="convLabel">환산 점수</span></div>
+    </div>
+    <div class="gradeBadge" id="gradeBadge" hidden><span>등급</span><span class="g" id="grade">수</span></div>
+  </div>
+
+  <div class="setrow">
+    <label>만점 점수 <input id="maxpts" type="number" min="1" value="100"></label>
+    <label>소수점 <input id="dec" type="number" min="0" max="2" value="0" style="width:60px"></label>
+    <div class="optgrp" style="margin-left:auto">
+      <span>등급</span>
+      <button class="chip on" data-scale="suu">수우미양가</button>
+      <button class="chip" data-scale="af">A~F</button>
+      <button class="chip" data-scale="none">없음</button>
+    </div>
+  </div>
+  <button class="btn pri wide" id="copy">결과 복사하기</button>
+</section>
+
+<section class="card" id="table">
+  <h2>틀린 개수별 점수표</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>틀린 개수</th><th>맞은 개수</th><th>점수</th><th>등급</th></tr></thead>
+      <tbody id="tblBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<article class="card help"><style>nav.tabs{flex-wrap:wrap;overflow:visible;white-space:normal}.help .tbl th,.help .tbl td{text-align:left;font-family:inherit;vertical-align:top}.help h3{margin-top:20px}.help ul{padding-left:20px}.help li{margin:4px 0}@media(max-width:640px){.help .tbl thead{display:none}.help .tbl,.help .tbl tbody,.help .tbl tr{display:block;width:100%}.help .tbl tr{border-bottom:1px solid var(--line,#E3E7EE);padding:6px 0}.help .tbl td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 2px;text-align:right}.help .tbl td::before{content:attr(data-l);font-weight:700;color:var(--muted,#5B6B82);text-align:left;flex:0 0 44%}}</style><p class="hl-ans" style="background:#F3F8FF;border:1px solid #D6E6FD;border-radius:12px;padding:12px 14px;margin:0 0 14px;line-height:1.6;color:#1D1D1F">점수는 맞은 개수 ÷ 문항 수 × 100이라 20문항에서 3개 틀리면 <b>85점</b>이에요. 90점 이상을 지키려면 전체 문항의 10%까지만 틀릴 수 있어요. 내신 등급은 점수가 아니라 석차로 정해지고, 2025년 고1부터 5등급제(1등급 상위 <b>10%</b>)예요.</p>
+<div class="hl-by"><span>작성 <b>홍라이프 계산기</b></span><span>확인 <b>2026년 12월 17일</b></span><span>출처 <b>교육부·교육청·한국교육과정평가원</b></span></div>
+<h2 id="how">점수는 이렇게 나와요</h2>
+<p>20문항짜리 단원평가에서 3개를 틀렸다고 해 볼게요. 맞은 건 17개고, 17 ÷ 20 = 0.85라서 100점 만점으로는 <b>85점</b>이에요. 식으로 쓰면 <b>맞은 개수 ÷ 전체 문항 수 × 100</b>, 이게 전부예요. 위 계산기도 이 식 하나로 점수를 내고, ‘만점 점수’ 칸을 50으로 바꾸면 같은 비율을 50점 만점으로 바꿔서(42.5점) 함께 보여 줘요.</p>
+<p>문항마다 배점이 같다면 한 문제가 몇 점인지 먼저 알아 두면 채점이 빨라져요. 100을 문항 수로 나누면 돼요. 25문항이면 한 문제 4점이라 틀린 개수에 4를 곱해서 100에서 빼면 끝이죠. 30문항처럼 딱 나누어떨어지지 않으면 한 문제가 3.33점이 되는데, 이럴 땐 머릿속으로 빼기보다 계산기를 쓰는 편이 실수가 적어요.</p>
+<h2 id="cut">몇 개 틀리면 90점·80점일까</h2>
+<p>시험 직후 가장 많이 찾는 게 “몇 개까지 틀려도 90점이 넘나”예요. 아래 표는 문항 수별로 그 점수 이상을 받으면서 틀릴 수 있는 최대 개수예요. 경계에 딱 걸리는 점수(예: 20문항 2개 틀림 = 정확히 90점)는 그 점수 이상으로 쳤어요.</p>
+<div class="tw" style="overflow-x:auto"><table class="tbl"><thead><tr><th>문항 수</th><th>한 문제 점수</th><th>90점 이상</th><th>80점 이상</th><th>70점 이상</th><th>60점 이상</th></tr></thead><tbody><tr><td data-l="문항 수">10문항</td><td data-l="한 문제 점수">10점</td><td data-l="90점 이상">1개</td><td data-l="80점 이상">2개</td><td data-l="70점 이상">3개</td><td data-l="60점 이상">4개</td></tr><tr><td data-l="문항 수">15문항</td><td data-l="한 문제 점수">6.67점</td><td data-l="90점 이상">1개</td><td data-l="80점 이상">3개</td><td data-l="70점 이상">4개</td><td data-l="60점 이상">6개</td></tr><tr><td data-l="문항 수">20문항</td><td data-l="한 문제 점수">5점</td><td data-l="90점 이상">2개</td><td data-l="80점 이상">4개</td><td data-l="70점 이상">6개</td><td data-l="60점 이상">8개</td></tr><tr><td data-l="문항 수">25문항</td><td data-l="한 문제 점수">4점</td><td data-l="90점 이상">2개</td><td data-l="80점 이상">5개</td><td data-l="70점 이상">7개</td><td data-l="60점 이상">10개</td></tr><tr><td data-l="문항 수">30문항</td><td data-l="한 문제 점수">3.33점</td><td data-l="90점 이상">3개</td><td data-l="80점 이상">6개</td><td data-l="70점 이상">9개</td><td data-l="60점 이상">12개</td></tr><tr><td data-l="문항 수">40문항</td><td data-l="한 문제 점수">2.5점</td><td data-l="90점 이상">4개</td><td data-l="80점 이상">8개</td><td data-l="70점 이상">12개</td><td data-l="60점 이상">16개</td></tr><tr><td data-l="문항 수">50문항</td><td data-l="한 문제 점수">2점</td><td data-l="90점 이상">5개</td><td data-l="80점 이상">10개</td><td data-l="70점 이상">15개</td><td data-l="60점 이상">20개</td></tr><tr><td data-l="문항 수">100문항</td><td data-l="한 문제 점수">1점</td><td data-l="90점 이상">10개</td><td data-l="80점 이상">20개</td><td data-l="70점 이상">30개</td><td data-l="60점 이상">40개</td></tr></tbody></table></div>
+<p>15문항이면 1개만 틀려도 93점대지만 2개를 틀리면 86.67점으로 90점 아래로 내려가요. 문항 수가 적을수록 한 문제의 무게가 커서, 쪽지시험 하나로 등급이 출렁이는 이유가 바로 이거예요.</p>
+<p>반대로 문항이 많으면 한 문제의 무게가 가벼워져요. 50문항이면 5개, 100문항이면 10개까지 틀려도 90점을 지켜요. 표를 보면 90점 이상을 지키는 데 허용되는 실수는 늘 전체 문항의 10%라는 걸 알 수 있어요. 80점은 20%, 70점은 30%예요. 문항 수에 상관없이 이 비율만 기억해 두면 시험지를 받자마자 ‘몇 개까지 괜찮다’를 바로 셀 수 있어요. 25문항처럼 10%가 2.5개로 떨어지면 소수점을 버려서 2개까지예요.</p>
+<h2 id="ex">계산 예시 네 가지</h2>
+<p>계산기에 그대로 넣어 보면 같은 숫자가 나와요(소수점 0자리 기준).</p>
+<div class="tw" style="overflow-x:auto"><table class="tbl"><thead><tr><th>상황</th><th>맞은 개수</th><th>점수</th><th>수우미양가</th><th>A~F</th></tr></thead><tbody><tr><td data-l="상황">20문항 · 3개 틀림</td><td data-l="맞은 개수">17개</td><td data-l="점수">85점</td><td data-l="수우미양가">우</td><td data-l="A~F">B+</td></tr><tr><td data-l="상황">25문항 · 4개 틀림</td><td data-l="맞은 개수">21개</td><td data-l="점수">84점</td><td data-l="수우미양가">우</td><td data-l="A~F">B</td></tr><tr><td data-l="상황">30문항 · 7개 틀림</td><td data-l="맞은 개수">23개</td><td data-l="점수">77점 (76.67)</td><td data-l="수우미양가">미</td><td data-l="A~F">C+</td></tr><tr><td data-l="상황">50문항 · 6개 틀림 · 50점 만점</td><td data-l="맞은 개수">44개</td><td data-l="점수">88점 → 44점</td><td data-l="수우미양가">우</td><td data-l="A~F">B+</td></tr></tbody></table></div>
+<p>첫 번째는 흔한 20문항 단원평가예요. 85점이라 수우미양가로는 ‘우’, A~F로는 B+가 나와요. 두 번째 25문항 4개 틀림은 84점인데, 1점 차이로 A~F 기준에서는 B+가 아니라 B로 떨어져요. A~F는 5점 간격이라 경계 근처에서 이런 일이 자주 생겨요.</p>
+<p>세 번째 30문항 7개 틀림은 정확히는 76.666…점이에요. 소수점을 0으로 두면 77점, 2로 두면 76.67점으로 보여요. 등급은 화면에 보이는 반올림 숫자가 아니라 원래 비율로 정하기 때문에 ‘미’, C+예요. 네 번째는 50점 만점 수행평가처럼 문항 수와 만점이 다른 경우예요. 50문항 중 44개를 맞히면 비율은 88%, 50점 만점으로 바꾸면 <b>44점</b>이에요.</p>
+<h2 id="weight">배점이 다른 시험은 이렇게 넣으세요</h2>
+<p>객관식은 2점, 서술형은 5점처럼 배점이 섞여 있으면 ‘개수’로는 점수가 맞지 않아요. 이때는 개수 대신 점수를 넣으면 돼요. 방법은 이래요.</p>
+<ol>
+<li>‘전체 문항 수’ 칸에 시험 총점을 넣어요(예: 60).</li>
+<li>‘맞은 개수로’ 버튼을 누르고, 받은 점수를 넣어요(예: 51).</li>
+<li>큰 숫자가 100점 만점 기준 점수예요. 51 ÷ 60 × 100 = 85점이에요.</li>
+</ol>
+<p>서술형 부분점수도 같은 방식으로 처리해요. 객관식 20문항(문항당 2점)에서 17개를 맞혀 34점, 서술형 4문항(문항당 5점)에서 5·5·3·0점을 받았다면 받은 점수는 34 + 13 = 47점, 총점은 40 + 20 = 60점이에요. 계산기에 60과 47을 넣으면 78.33점, 소수점 0자리로 78점이 나와요. 객관식만 따로 보고 싶으면 문항 수 20, 맞은 개수 17로 다시 넣으면 85점이에요. 어디서 점수를 잃었는지 나눠 보면 다음 시험 공부 방향이 훨씬 분명해져요.</p>
+<p>예전 도움말에는 ‘만점 점수’ 칸에 총점을 넣으라고 적혀 있었는데, 그러면 전체 문항 수보다 큰 점수가 잘려서 틀린 결과가 나와요. 위 순서가 맞는 방법이에요. 총점은 1,000까지 넣을 수 있어요.</p>
+<h2 id="achieve">성취도 A~E, 수우미양가는 무엇이 다를까</h2>
+<p>계산기의 ‘수우미양가’ 구간은 90·80·70·60점이에요. 이 구간은 지금 고등학교 성적표의 <b>성취도</b>(점수 구간으로 매기는 절대평가 등급)와 경계가 같아요. 부산광역시교육청의 2026학년도 학업성적관리 시행지침을 보면 성취율 90% 이상이 A, 80% 이상 90% 미만이 B, 70% 이상이 C, 60% 이상이 D예요. 그러니 계산기에서 ‘수’가 나오면 대체로 A 구간이라고 보면 돼요.</p>
+<p>다만 두 가지는 달라요. 선택과목은 60% 미만이 모두 E지만, 공통과목은 40% 이상 60% 미만이 E이고 40%에 못 미치면 ‘최소 성취수준 보장지도’를 받은 뒤 E를 받아요. 또 학교는 과목마다 분할점수(성취도를 가르는 점수)를 따로 정할 수 있어서, 반드시 90점이 A의 경계라고 할 수는 없어요. 과학탐구실험, 체육·예술 과목은 A·B·C 세 단계, 교양 과목은 이수만 표시(P)해요. 내 과목의 기준은 학기 초에 학교가 공지하는 평가계획에서 확인하는 게 정확해요.</p>
+<p>A~F 버튼은 대학 학점처럼 5점 간격으로 나눈 구간이에요. 대학마다 상대평가 비율이나 학점 경계가 달라서 이 버튼은 감 잡는 용도로만 쓰는 게 좋아요.</p>
+<h2 id="rank">상대평가 등급(석차등급)은 점수로 안 나와요</h2>
+<p>내신 ‘1등급, 2등급’은 점수 구간이 아니라 <b>등수</b>로 정해져요. 같은 과목을 듣는 학생 중 몇 번째인지(석차)를 보고, 위에서부터 정해진 비율만큼 끊는 방식이에요. 그래서 92점이 1등급일 수도, 3등급일 수도 있어요. 이 계산기의 점수만으로는 등급을 알 수 없고, 석차와 수강자 수가 있어야 해요.</p>
+<h3>지금 고1·고2: 5등급제</h3>
+<p>교육부가 2023년 12월 확정한 2028 대입 개편에 따라 2025년 고교학점제로 입학한 학생부터 내신이 5등급 상대평가로 바뀌었어요. 성적표에는 성취도(A~E)와 5등급이 함께 적혀요. 비율은 1등급 10%, 2등급 24%, 3등급 32%, 4등급 24%, 5등급 10%이고, 누적으로는 10·34·66·90·100%예요. 9등급제에서 1등급이 4%였던 것과 비교하면 1등급 폭이 두 배 넘게 넓어졌어요.</p>
+<p>등급별 인원은 ‘수강자 수 × 누적 비율’을 반올림해서 구해요. 시행지침에 실린 178명 예시가 18·43·56·43·18명이에요. 같은 방식으로 몇 가지 인원을 계산하면 이래요.</p>
+<div class="tw" style="overflow-x:auto"><table class="tbl"><thead><tr><th>수강자 수</th><th>1등급</th><th>2등급</th><th>3등급</th><th>4등급</th><th>5등급</th></tr></thead><tbody><tr><td data-l="수강자 수">30명</td><td data-l="1등급">3명</td><td data-l="2등급">7명</td><td data-l="3등급">10명</td><td data-l="4등급">7명</td><td data-l="5등급">3명</td></tr><tr><td data-l="수강자 수">100명</td><td data-l="1등급">10명</td><td data-l="2등급">24명</td><td data-l="3등급">32명</td><td data-l="4등급">24명</td><td data-l="5등급">10명</td></tr><tr><td data-l="수강자 수">150명</td><td data-l="1등급">15명</td><td data-l="2등급">36명</td><td data-l="3등급">48명</td><td data-l="4등급">36명</td><td data-l="5등급">15명</td></tr><tr><td data-l="수강자 수">178명</td><td data-l="1등급">18명</td><td data-l="2등급">43명</td><td data-l="3등급">56명</td><td data-l="4등급">43명</td><td data-l="5등급">18명</td></tr><tr><td data-l="수강자 수">250명</td><td data-l="1등급">25명</td><td data-l="2등급">60명</td><td data-l="3등급">80명</td><td data-l="4등급">60명</td><td data-l="5등급">25명</td></tr></tbody></table></div>
+<p>예를 들어 150명이 듣는 과목에서 내 석차가 15등이면 1등급(누적 15명 안), 16등이면 2등급이에요. 사회·과학 융합선택 과목은 석차등급 없이 성취도만 적히니 이런 계산 자체가 없어요.</p>
+<h3>지금 고3: 9등급제</h3>
+<p>2026학년도 고3은 2015 개정 교육과정이라 9등급을 그대로 써요. 누적 비율은 4·11·23·40·60·77·89·96·100%예요. 같은 방식으로 계산한 인원은 아래와 같아요.</p>
+<div class="tw" style="overflow-x:auto"><table class="tbl"><thead><tr><th>수강자 수</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead><tbody><tr><td data-l="수강자 수">30명</td><td data-l="1">1명</td><td data-l="2">2명</td><td data-l="3">4명</td><td data-l="4">5명</td><td data-l="5">6명</td><td data-l="6">5명</td><td data-l="7">4명</td><td data-l="8">2명</td><td data-l="9">1명</td></tr><tr><td data-l="수강자 수">100명</td><td data-l="1">4명</td><td data-l="2">7명</td><td data-l="3">12명</td><td data-l="4">17명</td><td data-l="5">20명</td><td data-l="6">17명</td><td data-l="7">12명</td><td data-l="8">7명</td><td data-l="9">4명</td></tr><tr><td data-l="수강자 수">150명</td><td data-l="1">6명</td><td data-l="2">11명</td><td data-l="3">18명</td><td data-l="4">25명</td><td data-l="5">30명</td><td data-l="6">26명</td><td data-l="7">18명</td><td data-l="8">10명</td><td data-l="9">6명</td></tr></tbody></table></div>
+<p>수강자가 적으면 숫자가 이상하게 나오기도 해요. 13명이 듣는 과목이면 반올림 때문에 1등급 1명, 2등급 0명이 돼요. 소인수 과목이 등급에 불리하다는 말이 나오는 이유예요.</p>
+<h3>동점이면 어떻게 하나요</h3>
+<p>등급 경계에 동점자가 몰리면 ‘중간석차’를 써요. 동점자들의 석차를 평균 낸 값으로 백분율을 다시 구해 등급을 매기는 거예요. 경계가 아닌 등급 안쪽에서 생긴 동점에는 쓰지 않아요. 5등급제가 된 뒤 상위권 동점이 늘었다는 이야기가 많은데, 그래서 시험에서 한 문제 실수가 예전보다 더 아프게 느껴질 수 있어요.</p>
+<h2 id="suneung">수능 영어·한국사는 점수만으로 등급이 나와요</h2>
+<p>수능에서 영어와 한국사는 절대평가라서 이 계산기처럼 점수 구간으로 등급이 정해져요. 영어는 원점수 100점 만점에 90점 이상 1등급, 80점 이상 2등급… 하는 식으로 10점 간격이에요. 한국사는 50점 만점에 40점 이상 1등급, 그 아래로 5점 간격이에요. 한국교육과정평가원의 2027학년도 시행세부계획도 영어·한국사·제2외국어/한문은 원점수 기준 고정 분할 방식으로 등급만 적는다고 밝혔어요.</p>
+<div class="tw" style="overflow-x:auto"><table class="tbl"><thead><tr><th>등급</th><th>영어 원점수</th><th>한국사 원점수</th></tr></thead><tbody><tr><td data-l="등급">1</td><td data-l="영어 원점수">90~100</td><td data-l="한국사 원점수">40~50</td></tr><tr><td data-l="등급">2</td><td data-l="영어 원점수">80~89</td><td data-l="한국사 원점수">35~39</td></tr><tr><td data-l="등급">3</td><td data-l="영어 원점수">70~79</td><td data-l="한국사 원점수">30~34</td></tr><tr><td data-l="등급">4</td><td data-l="영어 원점수">60~69</td><td data-l="한국사 원점수">25~29</td></tr><tr><td data-l="등급">5</td><td data-l="영어 원점수">50~59</td><td data-l="한국사 원점수">20~24</td></tr><tr><td data-l="등급">6</td><td data-l="영어 원점수">40~49</td><td data-l="한국사 원점수">15~19</td></tr><tr><td data-l="등급">7</td><td data-l="영어 원점수">30~39</td><td data-l="한국사 원점수">10~14</td></tr><tr><td data-l="등급">8</td><td data-l="영어 원점수">20~29</td><td data-l="한국사 원점수">5~9</td></tr><tr><td data-l="등급">9</td><td data-l="영어 원점수">0~19</td><td data-l="한국사 원점수">0~4</td></tr></tbody></table></div>
+<p>영어 가채점을 할 때는 문항 배점이 2점·3점으로 섞여 있으니, 위 ‘배점이 다른 시험’ 방법대로 총점 100과 받은 점수를 넣으면 돼요. 국어·수학·탐구는 상대평가라서 원점수만으로는 등급을 알 수 없고, 성적표에 표준점수·백분위·등급이 함께 나와요. 2027학년도 수능 성적은 2026년 12월 11일에 통지됐어요.</p>
+<h2 id="round">반올림, 어디서 할까</h2>
+<p>학교 성적표의 원점수는 수행평가와 지필평가 환산 점수를 더한 뒤 소수 첫째 자리에서 반올림한 정수예요. 그래서 89.5점은 90점으로 적히고, 89.4점은 89점이에요. 계산기의 ‘소수점’ 칸을 0으로 두면 이 방식처럼 보이고, 1이나 2로 두면 반올림 전 숫자를 확인할 수 있어요. 등급 경계 근처라면 소수점을 2로 놓고 보는 걸 추천해요.</p>
+<p>출처(2026년 12월 17일 확인): <a href="https://www.pen.go.kr/upload/dep07/na/bbs_2629/ntt_1164293/doc_dc66vf893=7fvf3=45vbd=92v0e=15bbvdd97vf056_v9335.pdf" rel="nofollow" target="_blank">부산광역시교육청, 2026학년도 고등학교 학업성적관리 시행지침</a> · <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156607888" rel="nofollow" target="_blank">교육부, 2028 대학입시제도 개편 확정안(정책브리핑)</a> · <a href="https://www.moe.go.kr/boardCnts/view.do?boardID=294&boardSeq=78242&lev=0&m=02" rel="nofollow" target="_blank">교육부, 2022학년도 대학수학능력시험 기본계획</a> · <a href="https://www.goe.go.kr/resource/goe/na/bbs_2675/2026/07/bac64b95-ce7b-467c-9295-8c7913876356.pdf" rel="nofollow" target="_blank">한국교육과정평가원, 2027학년도 수능 시행세부계획</a></p>
+<h2 id="faq" style="margin-top:22px">자주 묻는 질문</h2><h3>20문항에서 3개 틀리면 몇 점이에요?</h3><p>17 ÷ 20 × 100 = 85점이에요. 한 문제가 5점이라 틀린 개수 × 5를 100에서 빼도 같아요.</p><h3>25문항에서 몇 개 틀리면 90점이 안 되나요?</h3><p>한 문제가 4점이라 2개 틀리면 92점, 3개 틀리면 88점이에요. 90점 이상을 지키려면 2개까지 틀릴 수 있어요.</p><h3>30문항 7개 틀리면 몇 점이에요?</h3><p>23 ÷ 30 × 100 = 76.67점이에요. 소수 첫째 자리에서 반올림하면 77점이에요.</p><h3>배점이 다른 시험은 어떻게 채점하나요?</h3><p>전체 문항 수 칸에 시험 총점을, 맞은 개수로 모드에서 받은 점수를 넣으세요. 총점 60점에 51점이면 85점(100점 환산)이에요.</p><h3>계산기의 등급이 내신 등급이랑 같나요?</h3><p>아니요. 계산기 등급은 점수 구간으로 나눈 것이고, 내신 1~5등급은 석차(등수)로 정해요. 같은 점수라도 과목과 학교마다 등급이 달라질 수 있어요.</p><h3>내신 5등급제 1등급은 몇 퍼센트예요?</h3><p>상위 10%예요. 누적 비율은 1등급 10%, 2등급 34%, 3등급 66%, 4등급 90%, 5등급 100%예요. 2025년 고1부터 적용돼요.</p><h3>100명이 듣는 과목에서 1등급은 몇 명이에요?</h3><p>5등급제에서는 100 × 10% = 10명, 9등급제(지금 고3)에서는 100 × 4% = 4명이에요.</p><h3>성취도 A는 몇 점부터예요?</h3><p>시행지침 기준 성취율 90% 이상이 A, 80% 이상 B, 70% 이상 C, 60% 이상 D예요. 학교가 과목별 분할점수를 따로 정할 수 있으니 평가계획을 확인하세요.</p><h3>수능 영어 1등급은 몇 점부터예요?</h3><p>원점수 90점 이상이면 1등급이에요. 10점 간격으로 80점 이상 2등급, 70점 이상 3등급이에요. 한국사는 50점 만점에 40점 이상이 1등급이에요.</p><h3>40문항에서 5개 틀리면 몇 점이에요?</h3><p>35 ÷ 40 × 100 = 87.5점이에요. 소수 첫째 자리에서 반올림하면 88점이고, 수우미양가로는 우, A~F로는 B+예요.</p><h3>맞은 개수로도 넣을 수 있나요?</h3><p>네. 틀린 개수 칸 아래 ‘맞은 개수로’ 버튼을 누르면 입력값이 맞은 개수로 바뀌어요. 50문항에 44개를 맞혔다면 88점이에요.</p><h3>입력한 점수가 어딘가에 저장되나요?</h3><p>기기(브라우저) 안에만 마지막 설정이 남고 서버로는 보내지 않아요.</p></article>
+</main>
+<footer>© 홍라이프 계산기 · 채점 계산기 — 점수는 참고용이며, 공식 성적은 학교·기관 기준을 따르세요.</footer>
+<div class="toast" id="toast">복사됐어요</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var total=$('total'),wrong=$('wrong'),maxpts=$('maxpts'),dec=$('dec');
+  var mode='wrong',scale='suu';
+  var SUU=[[90,'수','#6EE7F9'],[80,'우','#A78BFA'],[70,'미','#34D399'],[60,'양','#FBBF24'],[0,'가','#FF5C7A']];
+  var AF=[[95,'A+','#6EE7F9'],[90,'A','#7DD3FC'],[85,'B+','#A78BFA'],[80,'B','#C4B5FD'],[75,'C+','#34D399'],[70,'C','#6EE7A0'],[65,'D+','#FBBF24'],[60,'D','#FCD34D'],[0,'F','#FF5C7A']];
+
+  function LS(k,v){try{if(v===undefined)return localStorage.getItem('hl_grade_'+k);localStorage.setItem('hl_grade_'+k,v)}catch(e){return null}}
+  function rnd(x){var d=Math.max(0,Math.min(2,parseInt(dec.value)||0));return Number(x.toFixed(d)).toString()}
+  function gradeFor(pct){if(scale==='none')return null;var t=scale==='af'?AF:SUU;for(var i=0;i<t.length;i++){if(pct>=t[i][0])return{g:t[i][1],c:t[i][2]}}return null}
+
+  function calc(){
+    var t=Math.max(1,parseInt(total.value)||0);
+    var raw=parseInt(wrong.value); if(isNaN(raw))raw=0; raw=Math.max(0,Math.min(t,raw));
+    var wrongN = mode==='wrong'? raw : t-raw;
+    var correctN = t-wrongN;
+    var pct = correctN/t*100;
+    var mp = Math.max(1,parseFloat(maxpts.value)||100);
+    var conv = correctN/t*mp;
+    $('pct').textContent = rnd(pct);
+    $('correct').textContent = correctN;
+    $('wrongShow').textContent = wrongN;
+    $('scoreConv').textContent = rnd(conv);
+    $('convLabel').textContent = (mp===100?'100점 환산':mp+'점 만점');
+    var gb=$('gradeBadge'),gEl=$('grade'),g=gradeFor(pct);
+    if(g){gb.hidden=false;gEl.textContent=g.g;gEl.style.color=g.c;gb.style.borderColor=g.c+'66'}else{gb.hidden=true}
+    buildTable(t,mp,wrongN);
+    LS('total',t);LS('wrong',wrong.value);LS('mode',mode);LS('scale',scale);LS('max',mp);LS('dec',dec.value);
+  }
+
+  function buildTable(t,mp,hotWrong){
+    var tb=$('tblBody'),rows='';
+    for(var w=0;w<=t;w++){
+      var c=t-w,pct=c/t*100,g=gradeFor(pct);
+      var gp = g?'<span class="gpill" style="color:'+g.c+';background:'+g.c+'1f">'+g.g+'</span>':'—';
+      rows+='<tr'+(w===hotWrong?' class="hot"':'')+'><td class="w">'+w+'</td><td>'+c+'</td><td class="s">'+rnd(pct)+(mp!==100?' <span style="color:var(--muted);font-size:12px">('+rnd(c/t*mp)+')</span>':'')+'</td><td>'+gp+'</td></tr>';
+    }
+    tb.innerHTML=rows;
+    var hot=tb.querySelector('tr.hot'); if(hot)hot.scrollIntoView({block:'nearest'});
+  }
+
+  // steppers
+  document.querySelectorAll('[data-step]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=$(b.dataset.step),d=parseInt(b.dataset.d);
+      var v=(parseInt(el.value)||0)+d; if(v<0)v=0; el.value=v; calc();
+    });
+  });
+  [total,wrong,maxpts,dec].forEach(function(el){el.addEventListener('input',calc)});
+
+  // quick totals
+  $('qTotal').addEventListener('click',function(e){var b=e.target.closest('[data-total]');if(!b)return;total.value=b.dataset.total;calc()});
+  // mode chips
+  document.querySelectorAll('[data-mode]').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    mode=b.dataset.mode; $('wrongLabel').textContent = mode==='wrong'?'틀린 개수':'맞은 개수'; calc();
+  })});
+  // scale chips
+  document.querySelectorAll('[data-scale]').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('[data-scale]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    scale=b.dataset.scale; calc();
+  })});
+
+  // copy
+  $('copy').addEventListener('click',function(){
+    var g=$('gradeBadge').hidden?'':' · 등급 '+$('grade').textContent;
+    var txt='점수 '+$('pct').textContent+'점 ('+$('correct').textContent+'/'+ (parseInt(total.value)||0) +' 정답'+g+') — 홍라이프 채점 계산기';
+    function done(){var t=$('toast');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1400)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done)}else{try{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done()}catch(e){}}
+    try{gtag('event','grade_copy')}catch(e){}
+  });
+
+  // restore
+  (function(){
+    var t=LS('total'); if(t)total.value=t;
+    var w=LS('wrong'); if(w!==null)wrong.value=w;
+    var m=LS('mode'); if(m){mode=m;document.querySelectorAll('[data-mode]').forEach(function(x){x.classList.toggle('on',x.dataset.mode===m)});$('wrongLabel').textContent=mode==='wrong'?'틀린 개수':'맞은 개수'}
+    var s=LS('scale'); if(s){scale=s;document.querySelectorAll('[data-scale]').forEach(function(x){x.classList.toggle('on',x.dataset.scale===s)})}
+    var mx=LS('max'); if(mx)maxpts.value=mx;
+    var d=LS('dec'); if(d!==null)dec.value=d;
+  })();
+  calc();
+})();
+</script>
+<script src="/ko/assets/share.js" defer></script>
+</body>
+</html>

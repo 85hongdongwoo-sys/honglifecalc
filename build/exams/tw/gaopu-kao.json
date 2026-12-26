@@ -1,0 +1,463 @@
+{
+ "cc": "tw",
+ "lang": "zh-TW",
+ "exam": "公務人員高等考試三級考試暨普通考試",
+ "slug": "gaopu-kao",
+ "group": "servidor",
+ "group_local": "公務人員考試",
+ "org": "考選部",
+ "official_url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2026&e=115080",
+ "applicants": null,
+ "license": {
+  "level": "◎",
+  "text": "著作權法第9條（考試試題不得為著作權之標的）；考畢試題開放資料：政府資料開放授權條款-第1版",
+  "src": "https://data.gov.tw/dataset/170565",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "類科마다 과목 구성이 다름. 115년: 共 1 考試 156 類科 847 科目(공식 페이지). 공통 과목 國文（作文與測驗）·法學知識與英文 우선 구현 권장. 測驗題 문항 수·배점은 PDF 미열람으로 미확인."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "115年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2026&e=115080",
+     "label_local": "考畢試題查詢（含測驗題答案）"
+    },
+    {
+     "kind": "prova",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=301&s=0101&q=1",
+     "label_local": "高考三級 一般行政 國文（作文與測驗）試題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115080&c=301&s=0101&q=1",
+     "label_local": "同 測驗題答案"
+    },
+    {
+     "kind": "prova",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=115080&c=301&s=0401&q=1",
+     "label_local": "法學知識與英文 試題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=S&code=115080&c=301&s=0401&q=1",
+     "label_local": "法學知識與英文 答案"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=A&code=115080",
+     "label_local": "測驗式試題標準答案清冊（全類科）"
+    },
+    {
+     "kind": "gabarito_fix",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=M&code=115080&c=301&s=0303&q=1",
+     "label_local": "行政學 更正答案"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "115080",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "114年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2025&e=114080",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "114080",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "113年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2024&e=113080",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "113080",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "112年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2023&e=112090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "112090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "111年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2022&e=111090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "111090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "110年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2021&e=110090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "110090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "109年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2020&e=109090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "109090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "label_local": "108年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2019&e=108090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "108090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "label_local": "107年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2018&e=107090",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "107090",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  },
+  {
+   "year": 2016,
+   "label_local": "105年 高考三級暨普考",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "lista",
+     "url": "https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?y=2016&e=105080",
+     "label_local": "考畢試題查詢（含測驗題答案）（未開啟確認）"
+    },
+    {
+     "kind": "gabarito_fix",
+     "url": "https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=A&code=105080",
+     "label_local": "測驗式試題標準答案更正清冊"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "exam_code": "105080",
+   "essay_parts": [
+    {
+     "name_local": "國文（作文與測驗）— 作文",
+     "questions": "作文",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    },
+    {
+     "name_local": "專業科目 申論題",
+     "questions": "各科 申論題",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": null,
+     "rubric_local": null
+    }
+   ]
+  }
+ ],
+ "todo_local": "考選部 파일 핸들러(wHandExamQandA_File.ashx, t=Q 시험지 / t=S 과목 정답 / t=A 정답 清冊 / t=M 更正答案)는 이 세션의 WebFetch에서 모두 '您所輸入的網址並不存在' 오류 페이지로 응답해 정답을 하나도 읽지 못함(115080·114080·112090·111090 등 여러 주소로 시험). data.gov.tw 170565 CSV(https://wwwc.moex.gov.tw/main/Exam/wHandExamQandA_CSV.ashx)도 wwwc 도메인 robots 오류로 못 받음. → 서버(셸)에서 CSV를 받아 t=A(정답 清冊, 시험별 1개 PDF)를 내려받아 파싱하는 방식으로 채워야 함. key는 모두 null. 회차 목록 주소(wFrmExamQandASearch.aspx?y=..&e=..)는 검색 결과로 확인한 공식 주소이며, 직접 열어 본 것은 표시한 것만. 106년(2017) 시험 코드 미확인. 申論題는 考選部가 시험지만 공개, 공식 參考答案·채점 기준은 공개하지 않음(확인된 공식 주소 없음) → essay_parts.mark_scheme_url=null, 자가 점검은 문항만 제시. 응시자 수 미확인. / [2026-12-25 B] 이 작업 환경에서 wwwq.moex.gov.tw는 셸 직접 접속이 프록시 정책으로 차단(403)되고, WebFetch는 검색 결과로 주소가 확인돼도 '網址並不存在' 오류 페이지만 받음 → 정답 대조 불가. 우회(미러·캐시) 안 함. 허용 목록에 wwwq.moex.gov.tw·wwwc.moex.gov.tw 추가 후 t=A 清冊 PDF를 셸로 받아 파싱 필요.",
+ "checked": "2026-12-25"
+}

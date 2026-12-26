@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Hong Life Voice Recorder default permissions",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

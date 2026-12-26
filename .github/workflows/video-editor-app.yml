@@ -1,0 +1,129 @@
+name: 홍라이프 동영상 편집 설치 파일 만들기 (윈도우·맥)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '릴리스 이름 (예: videoedit-v0.1.0)'
+        required: true
+        default: 'videoedit-v0.1.0'
+permissions:
+  contents: write
+concurrency:
+  group: video-editor-app
+  cancel-in-progress: false
+env:
+  FFMPEG_VER: '7.1.1'
+  LAME_VER: '3.100'
+
+jobs:
+  # 맥용 FFmpeg: LGPL 설정으로 소스에서 직접 만들기 (애플 칩 + 인텔, 하나로 묶기). 결과는 캐시해서 다시 쓰기.
+  ffmpeg-mac:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ffmpeg-universal
+          key: ffmpeg-mac-${{ env.FFMPEG_VER }}-lame-${{ env.LAME_VER }}-lgpl-v1
+      - name: Build FFmpeg (LGPL, VideoToolbox, LAME) for arm64 and x86_64
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          set -eux
+          brew install nasm pkg-config || true
+          ROOT=$PWD
+          curl -fL --retry 5 -o lame.tgz "https://downloads.sourceforge.net/project/lame/lame/${LAME_VER}/lame-${LAME_VER}.tar.gz"
+          curl -fL --retry 5 -o ff.txz "https://ffmpeg.org/releases/ffmpeg-${FFMPEG_VER}.tar.xz"
+          for A in arm64 x86_64; do
+            if [ $A = arm64 ]; then HOST=arm-apple-darwin; else HOST=x86_64-apple-darwin; fi
+            P=$ROOT/prefix-$A; mkdir -p $P
+            rm -rf lame-src && mkdir lame-src && tar xzf lame.tgz -C lame-src --strip-components=1
+            (cd lame-src && sed -i '' '/lame_init_old/d' include/libmp3lame.sym && \
+              ./configure --host=$HOST --prefix=$P --disable-shared --enable-static --disable-frontend --disable-gtktest \
+                CC="clang -arch $A" CFLAGS="-arch $A -O2 -mmacosx-version-min=11.0" && make -j3 && make install)
+            rm -rf ff-src && mkdir ff-src && tar xJf ff.txz -C ff-src --strip-components=1
+            (cd ff-src && ./configure --prefix=$P --arch=$A --target-os=darwin --enable-cross-compile \
+                --cc="clang -arch $A" --extra-cflags="-arch $A -mmacosx-version-min=11.0 -I$P/include" \
+                --extra-ldflags="-arch $A -mmacosx-version-min=11.0 -L$P/lib" --extra-libs="-liconv" \
+                --disable-autodetect --enable-videotoolbox --enable-audiotoolbox --enable-zlib --enable-bzlib --enable-iconv \
+                --enable-libmp3lame --enable-static --disable-shared --disable-ffplay --disable-ffprobe --disable-doc \
+                --disable-network --disable-debug && make -j3 && cp ffmpeg $ROOT/ffmpeg-$A)
+          done
+          mkdir -p ffmpeg-universal
+          lipo -create ffmpeg-arm64 ffmpeg-x86_64 -output ffmpeg-universal/ffmpeg
+          file ffmpeg-universal/ffmpeg
+      - name: Check build
+        run: |
+          set -eux
+          chmod +x ffmpeg-universal/ffmpeg
+          otool -L ffmpeg-universal/ffmpeg
+          ffmpeg-universal/ffmpeg -hide_banner -version | head -3
+          ffmpeg-universal/ffmpeg -hide_banner -encoders | grep -E 'h264_videotoolbox|libmp3lame| aac '
+          ! ffmpeg-universal/ffmpeg -hide_banner -version | grep -q -- '--enable-gpl'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffmpeg-mac
+          path: ffmpeg-universal/ffmpeg
+
+  desktop:
+    needs: ffmpeg-mac
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ''
+            rt: ''
+          - os: macos-latest
+            args: '--target universal-apple-darwin'
+            rt: 'aarch64-apple-darwin,x86_64-apple-darwin'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: FFmpeg for Windows (BtbN LGPL build)
+        if: matrix.os == 'windows-latest'
+        shell: bash
+        run: |
+          set -eux
+          curl -fL --retry 5 -o ff.zip https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl.zip
+          7z x -offw ff.zip > /dev/null
+          EXE=$(find ffw -name ffmpeg.exe | head -1)
+          mkdir -p app/video-editor/src-tauri/binaries
+          cp "$EXE" app/video-editor/src-tauri/binaries/ffmpeg-x86_64-pc-windows-msvc.exe
+          app/video-editor/src-tauri/binaries/ffmpeg-x86_64-pc-windows-msvc.exe -hide_banner -encoders | grep -E 'h264_mf|libopenh264|libmp3lame| aac '
+          ls -la app/video-editor/src-tauri/binaries
+      - uses: actions/download-artifact@v4
+        if: matrix.os == 'macos-latest'
+        with:
+          name: ffmpeg-mac
+          path: ffm
+      - name: FFmpeg for Mac (universal)
+        if: matrix.os == 'macos-latest'
+        run: |
+          mkdir -p app/video-editor/src-tauri/binaries
+          cp ffm/ffmpeg app/video-editor/src-tauri/binaries/ffmpeg-universal-apple-darwin
+          chmod +x app/video-editor/src-tauri/binaries/ffmpeg-universal-apple-darwin
+          cp ffm/ffmpeg app/video-editor/src-tauri/binaries/ffmpeg-aarch64-apple-darwin
+          cp ffm/ffmpeg app/video-editor/src-tauri/binaries/ffmpeg-x86_64-apple-darwin
+          chmod +x app/video-editor/src-tauri/binaries/*
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rt }}
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/video-editor/src-tauri -> target
+      - run: npm ci
+        working-directory: app/video-editor
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: app/video-editor
+          tagName: ${{ github.event.inputs.tag }}
+          releaseName: '홍라이프 동영상 편집 ${{ github.event.inputs.tag }}'
+          releaseBody: '홍라이프 동영상 편집 설치 파일 (윈도우 .exe/.msi, 맥 .dmg). 자르기·합치기·용량 줄이기·회전·화면 비율(9:16)·MP3 추출·형식 바꾸기. 영상은 인터넷으로 보내지 않고 이 컴퓨터에서 처리해요. FFmpeg(LGPL 2.1)를 함께 담았어요: 소스 https://ffmpeg.org/download.html'
+          releaseDraft: false
+          prerelease: false
+          args: ${{ matrix.args }}

@@ -1,0 +1,582 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "CBSE Secondary School Examination (Class X)",
+ "group": "outro",
+ "group_local": "Board Examination",
+ "org": "Central Board of Secondary Education (CBSE)",
+ "official_url": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "CBSE 공식 채점기준 — 재게시 조건 확인 못함",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Official marking schemes (value points) published per subject after the exam."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Examination 2026 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/241_MATHEMATICS_BASIC.zip",
+     "label_local": "Marking Scheme — Mathematics Basic (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/086_SCIENCE.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/087_SOCIAL_SCIENCE.zip",
+     "label_local": "Marking Scheme — Social Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip",
+     "label_local": "Marking Scheme — English Language and Literature (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/002_HINDI_COURSE_A.zip",
+     "label_local": "Marking Scheme — Hindi Course A (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/085_HINDI_COURSE-B.zip",
+     "label_local": "Marking Scheme — Hindi Course B (zip)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/041_MATHEMATICS_STANDARD.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Mathematics Basic",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/241_MATHEMATICS_BASIC.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/086_SCIENCE.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Social Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/087_SOCIAL_SCIENCE.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "English Language and Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/184_ENGLISH_LANGUAGE_AND_LITERATURE.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Hindi Course A",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/002_HINDI_COURSE_A.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    },
+    {
+     "name_local": "Hindi Course B",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2026/X/085_HINDI_COURSE-B.zip",
+     "rubric_local": [
+      "Value points (요점별 부분점수)",
+      "Own-words answers accepted",
+      "No double penalty for cumulative error",
+      "Extra question: higher score kept",
+      "Use full marks scale"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "Examination 2025 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip",
+     "label_local": "Marking Scheme — English Language & Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Math.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/Science.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language & Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2025/X/English.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2025,
+   "label_local": "Supplementary Examination 2025 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/MATHEMATICS_STANDARD.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/SCIENCE.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/ENGLISH_LANGUAGE_LITERATURE.zip",
+     "label_local": "Marking Scheme — English Language & Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/MATHEMATICS_STANDARD.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/SCIENCE.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language & Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2025-COMPTT/X/ENGLISH_LANGUAGE_LITERATURE.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Examination 2024 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Mathematics_Standard.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Science.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip",
+     "label_local": "Marking Scheme — English Language & Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Mathematics_Standard.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/Science.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language & Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2024/X/English_Language_Lit.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Supplementary Examination 2024 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/MATHS_STANDARD.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/Science.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/English.zip",
+     "label_local": "Marking Scheme — English Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/MATHS_STANDARD.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/Science.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2024-COMPTT/X/English.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2023,
+   "label_local": "Examination 2023 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Maths_Standard.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Science_English_Medium.zip",
+     "label_local": "Marking Scheme — Science (English medium) (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip",
+     "label_local": "Marking Scheme — English Language & Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Maths_Standard.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science (English medium)",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/Science_English_Medium.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language & Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2023/X/English_Language_Lit.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2022,
+   "label_local": "Examination 2022 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/Mathematic_Standard.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/science.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/English_Language_&_Literature.zip",
+     "label_local": "Marking Scheme — English Language & Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/Mathematic_Standard.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/science.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Language & Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/Marking-Scheme/2022/X/English_Language_&_Literature.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  },
+  {
+   "year": 2022,
+   "label_local": "Supplementary Examination 2022 · Class X",
+   "date": null,
+   "duration_min": null,
+   "sections": null,
+   "key": null,
+   "key_src": "https://www.cbse.gov.in/cbsenew/marking-scheme.html",
+   "key_checked": null,
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/Math_standered.zip",
+     "label_local": "Marking Scheme — Mathematics Standard (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/Science.zip",
+     "label_local": "Marking Scheme — Science (zip)"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/English.zip",
+     "label_local": "Marking Scheme — English Literature (zip)"
+    }
+   ],
+   "essay_parts": [
+    {
+     "name_local": "Mathematics Standard",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/Math_standered.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "Science",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/Science.zip",
+     "rubric_local": null
+    },
+    {
+     "name_local": "English Literature",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.cbse.gov.in/cbsenew/marking-scheme/2022-COMPTT/X/English.zip",
+     "rubric_local": null
+    }
+   ],
+   "files_checked": "2026-12-23"
+  }
+ ],
+ "todo_local": "채점기준은 2026 시험분(zip, 과목별·세트별) 공식 주소를 marking-scheme 페이지에서 확인(2025분 PDF도 있음, 그 이전 연도는 페이지 뒤쪽 잘림으로 미확인). rubric_local은 CBSE 채점기준 '일반 지침'(2025 XII 가정과 MS에서 확인) 항목 이름을 짧게 정리한 공통값. 과목별 배점·시간·문항 수·시험일 미확인 → null. 시험지는 cbse.gov.in 기출 페이지에 있으나 이번에 확인 못함. 지원자 수 미확인. / [_add2] 2차 추가분. 공식 채점기준 페이지(marking-scheme.html) 뒷부분(오프셋으로 이어 읽기)에서 2022~2025 본시험·추가시험 주소를 확인(zip 본문은 미열람, 일부 파일명 철자 그대로: Engish_core, Math_standered). 2017~2021은 이 페이지에 없음(2021은 시험 취소). 시험지는 별도 기출 페이지 주소가 검색에 안 나와 못 넣음 → 연도별 △.",
+ "slug": "cbse-class-10",
+ "checked": "2026-12-23"
+}

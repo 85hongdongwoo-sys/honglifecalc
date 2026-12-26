@@ -1,0 +1,64 @@
+{
+ "cc": "tr",
+ "lang": "tr",
+ "exam": "KPSS Lisans – Genel Yetenek / Genel Kültür",
+ "slug": "kpss-lisans",
+ "group": "servidor",
+ "group_local": "Kamu Personeli Seçme Sınavı",
+ "org": "ÖSYM",
+ "official_url": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/LISANS/GYGK14072024.pdf",
+ "applicants": {
+  "n": 1470487,
+  "year": 2024,
+  "kind": "başvuran (GY-GK oturumu)",
+  "src": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/LISANS/sayisalbilgiler_kid23082024.pdf"
+ },
+ "license": {
+  "level": "△",
+  "text": "Sınav soruları ÖSYM'nin yazılı izni olmadan çoğaltılamaz, dağıtılamaz, yayımlanamaz (ÖSYM telif uyarısı).",
+  "src": "https://osym.gov.tr/2025-yuksekogretim-kurumlari-sinavi-2025yks-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0.25,
+  "scoring": "net",
+  "notes_local": "Net = doğru sayısı − yanlış sayısı / 4. Boş bırakılan soru puanı etkilemez. Puanlar ÖSYM'nin standart puan hesabıyla belirlenir; bu araç yalnızca net hesaplar."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "2024-KPSS Lisans · Genel Yetenek-Genel Kültür oturumu",
+   "date": "2024-07-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Genel Yetenek Testi",
+     "from": 1,
+     "to": 60
+    },
+    {
+     "name_local": "Genel Kültür Testi",
+     "from": 61,
+     "to": 120
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/LISANS/GYGK14072024.pdf",
+     "label_local": "Temel soru kitapçığı (ÖSYM)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "essay_parts": null,
+ "todo_local": "KPSS 정답: 문제 PDF 안의 'DOĞRU CEVAP' 표기가 흩어져 있어 판독 불가(1번=E만 확인). 별도 정답 PDF 주소를 못 찾음. 서술형 없음. ALES·MSÜ·LGS(MEB) 파일은 공식 주소를 못 찾아 만들지 않음.",
+ "checked": "2026-12-23"
+}

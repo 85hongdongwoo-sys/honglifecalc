@@ -1,0 +1,1653 @@
+{
+ "cc": "de",
+ "lang": "de-DE",
+ "country": "Deutschland",
+ "flag": "🇩🇪",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "de-DE",
+ "cat_dir": "kategorie",
+ "exam_dir": "pruefungen",
+ "notices_slug": "hinweise.html",
+ "faq_slug": "fragen.html",
+ "date_sep": ".",
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Alle",
+  "all_title": "Alle Kategorien",
+  "more": "Mehr",
+  "close": "Schließen",
+  "home": "Start",
+  "search_ph": "Rechner suchen",
+  "search_main_ph": "z. B. Brutto-Netto, Abfindung",
+  "search_cat_ph": "Suchen: {ex}",
+  "search_btn": "Suchen",
+  "see_subcats": "Unterkategorien",
+  "no_result": "In dieser Kategorie nichts gefunden.",
+  "main_h1_html": "<em>Rechner</em> für Deutschland 2026",
+  "main_lead": "Gehalt, Steuern, Rente und Prüfungen – kostenlos, ohne Anmeldung, auch auf dem Handy.",
+  "cnt_calcs": "Rechner",
+  "cnt_exams": "Lösungsschlüssel zum Auswerten",
+  "cnt_year": "neue Werte, sobald veröffentlicht",
+  "mo_aria": "So funktioniert es",
+  "mo_steps": [
+   "Schritt 1",
+   "Schritt 2",
+   "Schritt 3"
+  ],
+  "mo_t1": "Zahlen eingeben.",
+  "mo_f1a": "Bruttogehalt (€)",
+  "mo_f1a_v": 4000,
+  "mo_f1b": "Jahr",
+  "mo_t2": "Ergebnis sofort sehen.",
+  "mo_f2": "Jede Rechenzeile sichtbar",
+  "mo_t3": "Speichern, vergleichen, als App nutzen.",
+  "mo_f3a": "⤓ App der Kategorie",
+  "mo_f3a_v": "Funktioniert offline",
+  "mo_f3b": "☆ Merkliste",
+  "mo_f3b_v": "Bleibt auf diesem Gerät",
+  "sec_new": "Zuletzt aktualisiert",
+  "sec_new_sd": "Die Rechner, die wir zuletzt überarbeitet haben",
+  "sec_top": "Am häufigsten genutzt",
+  "sec_top_sd": "Kostenlos und ohne Anmeldung.",
+  "sec_topic": "Nach Thema",
+  "sec_topic_sd": "Wählen Sie, was Sie gerade klären möchten",
+  "sec_cat": "Nach Kategorie",
+  "sec_cat_sd": "Alle Kategorien für Deutschland",
+  "sec_about": "Über Hong Life Calculators",
+  "about": "Rechner nach den amtlichen Regeln und Werten in Deutschland (EStG, Sozialversicherung, Rentenversicherung, Bundesagentur für Arbeit). Die Berechnung läuft auf Ihrem Gerät, eine Anmeldung ist nicht nötig.",
+  "sec_share": "Speichern und teilen",
+  "share_lead": "Zum Wiederfinden merken oder direkt an jemanden schicken.",
+  "pick_tag": "Neu",
+  "pick_btn": "Jetzt auswerten →",
+  "use_now": "Jetzt nutzen →",
+  "use_now_btn": "Jetzt nutzen",
+  "app_btn": "⤓ App laden",
+  "fav_btn": "☆ Merken",
+  "fav_on": "★ Gemerkt",
+  "share_btn": "↗ Teilen",
+  "copied": "Link kopiert",
+  "insta_tip": "Link kopiert – in Instagram einfügen (Story oder Bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-Mail",
+   "sms": "SMS",
+   "fav": "☆ Merkliste",
+   "copy": "Link kopieren"
+  },
+  "chips_card": [
+   "Kostenlos",
+   "Ohne Anmeldung"
+  ],
+  "chip_top": "Beliebt",
+  "uses_default": [
+   "Schnell auf dem Handy rechnen",
+   "Speichern und später vergleichen"
+  ],
+  "sub_default": "Zahlen eingeben und das Ergebnis sofort sehen.",
+  "cat_n": "Rechner",
+  "cat_year": "neue Werte, sobald veröffentlicht",
+  "cat_zero": "Anmeldung",
+  "cat_steps": [
+   "Zahlen eingeben",
+   "Ergebnis sofort sehen",
+   "App der Kategorie installieren und offline nutzen"
+  ],
+  "sub_type": "Art",
+  "sub_ex": "Beispiele",
+  "tab_all": "Alle",
+  "tab_calc": "Rechner",
+  "tab_ex": "Beispiele",
+  "sort_top": "Beliebteste",
+  "sort_new": "Neueste",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Meine gemerkten Rechner",
+  "saved_empty": "Tippen Sie bei einem Rechner auf ☆ Merken – er erscheint dann hier.",
+  "saved_note": "Bleibt nur auf diesem Gerät.",
+  "other_cats": "Weitere Kategorien",
+  "about_cat": "Über diese Kategorie",
+  "en_more": "Weitere {n} Rechner dieser Kategorie auf Englisch →",
+  "en_only": "Für diese Kategorie gibt es noch keine Rechner auf Deutsch. Hier geht es zu den englischen Versionen:",
+  "crumb_cat": "Kategorie",
+  "meta_cat": "Kategorie",
+  "meta_where": "Nutzbar",
+  "meta_where_v": "Web · Android · iPhone · PC",
+  "meta_price": "Preis",
+  "meta_price_v": "kostenlos · ohne Anmeldung",
+  "chip_updated": "Stand {y}",
+  "chip_offline": "Funktioniert offline",
+  "how_h": "So geht's · 3 Schritte",
+  "step_lbl": "SCHRITT {n}",
+  "step1": "Eingeben: {fields}",
+  "step1_default": "Ihre Zahlen eingeben",
+  "step2": "Ergebnis sofort sehen, Zeile für Zeile",
+  "step3": "Merken oder teilen",
+  "flow_now": "(hier)",
+  "flow_h": "Nächste Schritte",
+  "inst_h": "Als App installieren",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Auf ⤓ App laden tippen (oder in Chrome Menü ⋮ → App installieren)",
+   "„Installieren“ bestätigen",
+   "Das Symbol „{cat}“ erscheint auf dem Startbildschirm"
+  ],
+  "inst_iphone": [
+   "Diese Seite in Safari öffnen",
+   "Auf Teilen (□↑) tippen",
+   "„Zum Home-Bildschirm“ wählen"
+  ],
+  "inst_pc": [
+   "In Chrome oder Edge auf das Installieren-Symbol in der Adressleiste klicken",
+   "Oder Menü → App installieren",
+   "Über das Startmenü oder das Dock öffnen"
+  ],
+  "app_note": "Die App bündelt die Rechner aus „{cat}“ und öffnet nach dem ersten Besuch auch ohne Internet.",
+  "similar_h": "Ähnliche Rechner",
+  "vis": [
+   "Jetzt",
+   "Heute",
+   "Gestern"
+  ],
+  "pop_tab": "Beliebt",
+  "new_tab": "Neu",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Termine",
+   "notices": "Hinweise"
+  },
+  "g12_notice": "Hinweise",
+  "g12_notice_s": "Neuigkeiten",
+  "g12_faq": "Fragen",
+  "g12_faq_s": "Antworten",
+  "g12_req": "Rechner wünschen",
+  "g12_req_s": "Vorschlag",
+  "see_all": "Alle ansehen →",
+  "en_lbl": "auf Englisch",
+  "page_n": "Seite {n}",
+  "notices_h1": "Hinweise und Neuigkeiten",
+  "notices_lead": "Die Seiten, die wir zuletzt überarbeitet haben – mit Datum der Überarbeitung.",
+  "faq_h1": "Häufige Fragen",
+  "faq_lead": "Kurze Antworten dazu, wie die Rechner funktionieren.",
+  "faq": [
+   [
+    "Sind die Rechner kostenlos?",
+    "Ja. Alle Rechner sind kostenlos und ohne Anmeldung nutzbar."
+   ],
+   [
+    "Werden meine Eingaben irgendwohin gesendet?",
+    "Nein. Die Berechnung läuft direkt in Ihrem Browser."
+   ],
+   [
+    "Woher stammen Regeln und Werte?",
+    "Aus den amtlichen Quellen, die unten auf jeder Seite genannt sind (zum Beispiel EStG, Deutsche Rentenversicherung und Bundesagentur für Arbeit)."
+   ],
+   [
+    "Ersetzt das Ergebnis eine Beratung?",
+    "Nein. Die Werte sind Schätzungen zur Orientierung und keine Steuer- oder Rechtsberatung. Prüfen Sie im Zweifel bei der zuständigen Stelle nach."
+   ],
+   [
+    "Wie merke ich mir einen Rechner?",
+    "Tippen Sie auf ☆ Merken. Der Rechner erscheint dann unter „Meine gemerkten Rechner“ auf diesem Gerät."
+   ],
+   [
+    "Ich habe einen Fehler gefunden. Wie melde ich ihn?",
+    "Über die Seite „Fehler melden“ im Fußbereich. Wir korrigieren so schnell wie möglich."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Schau dir diesen Rechner an:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbeit-und-gehalt",
+   "name": "Arbeit & Gehalt",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Brutto-Netto, Stundenlohn, Minijob, Überstunden, Weihnachtsgeld und Abfindung mit den Werten für 2026.",
+   "about": "Rechner für Brutto-Netto, Stundenlohn, Minijob, Teilzeit, Überstunden, Urlaubsanspruch, Weihnachtsgeld und Abfindung. Lohnsteuer und Sozialabgaben folgen den Werten für 2026 und werden für 2027 aktualisiert, sobald sie veröffentlicht sind.",
+   "ex": "Brutto-Netto, Minijob",
+   "subcats": [
+    [
+     "Brutto-Netto",
+     "brutto-netto|gehalt|jahresgehalt"
+    ],
+    [
+     "Stundenlohn",
+     "stundenlohn|mindestlohn|hours-to-decimal|pro-sekunde"
+    ],
+    [
+     "Minijob & Teilzeit",
+     "minijob|teilzeit"
+    ],
+    [
+     "Überstunden & Arbeitszeit",
+     "ueberstunden|überstunden|arbeitszeit"
+    ],
+    [
+     "Urlaub",
+     "urlaub"
+    ],
+    [
+     "Weihnachtsgeld",
+     "weihnachtsgeld"
+    ],
+    [
+     "Abfindung & Kündigung",
+     "abfindung|fuenftel|pfaendung|pfändung"
+    ]
+   ],
+   "examples": [
+    [
+     "Nach Bruttogehalt",
+     "/gehalt/\\d|-\\d{3,5}-euro-brutto|bei-\\d{4}-euro"
+    ],
+    [
+     "Nach Stundenlohn",
+     "/stundenlohn/\\d"
+    ],
+    [
+     "Abfindung nach Betrag",
+     "abfindung-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Rechtsgrundlagen",
+     [
+      [
+       "Einkommensteuergesetz (EStG)",
+       "https://www.gesetze-im-internet.de/estg/"
+      ],
+      [
+       "Mindestlohngesetz (MiLoG)",
+       "https://www.gesetze-im-internet.de/milog/"
+      ],
+      [
+       "Bundesurlaubsgesetz (BUrlG)",
+       "https://www.gesetze-im-internet.de/burlg/"
+      ]
+     ]
+    ],
+    [
+     "Service",
+     [
+      [
+       "Minijob-Zentrale",
+       "https://www.minijob-zentrale.de/"
+      ],
+      [
+       "ELSTER – Steuererklärung online",
+       "https://www.elster.de/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "Bundesministerium für Arbeit und Soziales",
+       "https://www.bmas.de/"
+      ],
+      [
+       "Bundesministerium der Finanzen",
+       "https://www.bundesfinanzministerium.de/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "steuern",
+   "name": "Steuern",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Einkommensteuer, Mehrwertsteuer, Abgeltungsteuer, Kirchensteuer und Erbschaftsteuer nach den Regeln für 2026.",
+   "about": "Rechner zur Einkommensteuer mit Splittingtarif, zur Mehrwertsteuer (19 % und 7 %), zur Abgeltungsteuer auf Kapitalerträge, zur Kirchensteuer sowie zur Erbschaft- und Schenkungsteuer – nach den Regeln, die 2026 gelten.",
+   "ex": "Einkommensteuer, MwSt",
+   "subcats": [
+    [
+     "Einkommensteuer",
+     "einkommensteuer|splitting|grenzsteuer|steuererstattung"
+    ],
+    [
+     "Mehrwertsteuer",
+     "mehrwertsteuer|mwst|kleinunternehmer|gastronomie"
+    ],
+    [
+     "Abgeltungsteuer",
+     "abgeltung"
+    ],
+    [
+     "Kirchensteuer",
+     "kirchensteuer"
+    ],
+    [
+     "Erbschaft & Schenkung",
+     "erbschaft|schenkung|geschwister|ehepartner|erbt"
+    ]
+   ],
+   "examples": [
+    [
+     "Nach Einkommen",
+     "einkommensteuer-\\d"
+    ],
+    [
+     "Erbschaft nach Betrag",
+     "million|\\d-kind"
+    ]
+   ],
+   "folds": [
+    [
+     "Rechtsgrundlagen",
+     [
+      [
+       "Einkommensteuergesetz (EStG)",
+       "https://www.gesetze-im-internet.de/estg/"
+      ],
+      [
+       "Umsatzsteuergesetz (UStG)",
+       "https://www.gesetze-im-internet.de/ustg_1980/"
+      ],
+      [
+       "Erbschaftsteuergesetz (ErbStG)",
+       "https://www.gesetze-im-internet.de/erbstg_1974/"
+      ]
+     ]
+    ],
+    [
+     "Service",
+     [
+      [
+       "ELSTER – Steuererklärung online",
+       "https://www.elster.de/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "Bundesministerium der Finanzen",
+       "https://www.bundesfinanzministerium.de/"
+      ],
+      [
+       "Bundeszentralamt für Steuern",
+       "https://www.bzst.de/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "leistungen-und-rente",
+   "name": "Leistungen & Rente",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Arbeitslosengeld, Kindergeld, Unterhaltsvorschuss und Rente brutto-netto mit den Werten für 2026.",
+   "about": "Rechner und Ratgeber zu Arbeitslosengeld, Kindergeld, Unterhaltsvorschuss, Rentenpunkten und zur Rente brutto-netto – mit den amtlichen Werten für 2026.",
+   "ex": "Arbeitslosengeld, Rente",
+   "subcats": [
+    [
+     "Arbeitslosengeld",
+     "arbeitslos|sperrzeit|steuerklassenwechsel"
+    ],
+    [
+     "Rente",
+     "rente|besteuerungsanteil|pflegeversicherung"
+    ],
+    [
+     "Kindergeld & Unterhalt",
+     "kindergeld|unterhalt"
+    ],
+    [
+     "Mindestlohn & Neues",
+     "mindestlohn|aendert|ändert"
+    ]
+   ],
+   "examples": [
+    [
+     "Rente nach Betrag",
+     "rente-\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Rechtsgrundlagen",
+     [
+      [
+       "SGB III – Arbeitsförderung",
+       "https://www.gesetze-im-internet.de/sgb_3/"
+      ],
+      [
+       "SGB VI – Gesetzliche Rentenversicherung",
+       "https://www.gesetze-im-internet.de/sgb_6/"
+      ]
+     ]
+    ],
+    [
+     "Service",
+     [
+      [
+       "Bundesagentur für Arbeit",
+       "https://www.arbeitsagentur.de/"
+      ],
+      [
+       "Familienkasse",
+       "https://www.arbeitsagentur.de/familie-und-kinder"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "Deutsche Rentenversicherung",
+       "https://www.deutsche-rentenversicherung.de/"
+      ],
+      [
+       "Bundesministerium für Arbeit und Soziales",
+       "https://www.bmas.de/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "wohnen-und-immobilien",
+   "name": "Wohnen & Immobilien",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Baufinanzierung, Grunderwerbsteuer, Miete, Eigenkapital und Mieten oder Kaufen.",
+   "about": "Rechner für die Baufinanzierung mit monatlicher Rate, die Grunderwerbsteuer, das nötige Eigenkapital, die Miete und den Vergleich Mieten oder Kaufen – mit Beispielen nach Kaufpreis.",
+   "ex": "Baufinanzierung, Miete",
+   "subcats": [
+    [
+     "Baufinanzierung",
+     "baufinanzierung|eigenkapital"
+    ],
+    [
+     "Kaufnebenkosten",
+     "grunderwerb|spekulation|quadratmeter"
+    ],
+    [
+     "Miete",
+     "miete|wg|wohnflaeche|square-footage"
+    ]
+   ],
+   "examples": [
+    [
+     "Rate nach Kaufpreis",
+     "/baufinanzierung/"
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "sparen-und-vorsorge",
+   "name": "Sparen & Vorsorge",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Festgeld, Zinseszins, Sparziel, Notgroschen, Inflation und Altersvorsorge.",
+   "about": "Rechnen Sie aus, was Festgeld und Zinseszins bringen, wie lange Sie für ein Sparziel brauchen, wie groß der Notgroschen sein sollte und wie viel Sie für die Altersvorsorge zurücklegen müssen.",
+   "ex": "Festgeld, Zinseszins",
+   "subcats": [
+    [
+     "Zinsen",
+     "zins|72er|festgeld|effektivzins"
+    ],
+    [
+     "Sparziele",
+     "sparziel|sparquote|notgroschen|millionaer|millionär"
+    ],
+    [
+     "Altersvorsorge",
+     "altersvorsorge|rentenluecke|rentenlücke"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "money",
+   "slug": "kredit-und-haushalt",
+   "name": "Kredit & Haushalt",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Kredit, Umschuldung, Schuldenabbau, Haushaltsbudget und Vermögen.",
+   "about": "Rechner für Kreditrate und Zinsen, Umschuldung und Schuldenabbau, das Haushaltsbudget und das eigene Nettovermögen.",
+   "ex": "Kredit, Haushaltsbudget",
+   "subcats": [
+    [
+     "Kredit",
+     "kredit|umschuld|zinsen"
+    ],
+    [
+     "Schulden",
+     "schulden"
+    ],
+    [
+     "Haushalt",
+     "haushalt|budget|hochzeit"
+    ],
+    [
+     "Vermögen",
+     "vermoegen|vermögen"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "biz",
+   "slug": "selbststaendig-und-gewerbe",
+   "name": "Selbstständig & Gewerbe",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Gewerbesteuer, Rendite und Zahlen für Selbstständige und Gewerbetreibende.",
+   "about": "Rechner für Selbstständige und Gewerbetreibende in Deutschland: Gewerbesteuer und Rendite (ROI).",
+   "ex": "Gewerbesteuer, ROI",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "car",
+   "slug": "auto-und-pendeln",
+   "name": "Auto & Pendeln",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Kfz-Steuer, Pendlerpauschale, Dienstwagen, Spritkosten und Laden fürs E-Auto.",
+   "about": "Rechner zur Kfz-Steuer, zur Pendlerpauschale, zum geldwerten Vorteil beim Dienstwagen (1 %, 0,5 % und 0,25 %), zu Spritkosten und Verbrauch sowie zu Ladekosten fürs E-Auto.",
+   "ex": "Kfz-Steuer, Pendlerpauschale",
+   "subcats": [
+    [
+     "Kfz-Steuer",
+     "kfz"
+    ],
+    [
+     "Pendlerpauschale",
+     "pendler"
+    ],
+    [
+     "Dienstwagen",
+     "dienstwagen|prozent-regel|0-03"
+    ],
+    [
+     "Sprit & Laden",
+     "sprit|lade|mpg|verbrauch"
+    ]
+   ],
+   "examples": [
+    [
+     "Nach Entfernung",
+     "pendlerpauschale-\\d"
+    ],
+    [
+     "Nach Fahrzeug",
+     "golf|diesel|motorrad|elektroauto|e-auto|hybrid"
+    ]
+   ],
+   "folds": [
+    [
+     "Rechtsgrundlagen",
+     [
+      [
+       "Kraftfahrzeugsteuergesetz (KraftStG)",
+       "https://www.gesetze-im-internet.de/kraftstg/"
+      ],
+      [
+       "Einkommensteuergesetz (EStG)",
+       "https://www.gesetze-im-internet.de/estg/"
+      ]
+     ]
+    ],
+    [
+     "Service",
+     [
+      [
+       "Zoll – Kfz-Steuer",
+       "https://www.zoll.de/DE/Privatpersonen/Kraftfahrzeugsteuer/kraftfahrzeugsteuer_node.html"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "Kraftfahrt-Bundesamt",
+       "https://www.kba.de/"
+      ],
+      [
+       "Bundesministerium der Finanzen",
+       "https://www.bundesfinanzministerium.de/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "alltagshelfer",
+   "name": "Alltagshelfer",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Strom, Rabatt, Tage und Uhrzeiten, Küche, Haustiere und weitere Alltagsrechner.",
+   "about": "Praktische Rechner für jeden Tag: Stromkosten, Rabatt und Grundpreis, Tage zwischen zwei Daten, Zeitrechner, Rezepte umrechnen, Hunde- und Katzenalter und mehr.",
+   "ex": "Strom, Tage, Rabatt",
+   "subcats": [
+    [
+     "Strom & Wohnen",
+     "strom|fliesen|tile"
+    ],
+    [
+     "Datum & Zeit",
+     "tage|zeit|stoppuhr|alter-berechnen|weihnachten|days|hours"
+    ],
+    [
+     "Küche",
+     "backform|cups|eier|kaffee|reis|rezept|truthahn|pizza"
+    ],
+    [
+     "Einkaufen",
+     "rabatt|grundpreis|abo|subscription|reisebudget"
+    ],
+    [
+     "Haustiere",
+     "hund|katze"
+    ],
+    [
+     "Texte",
+     "woerter|wörter|words|reading|speaking|name"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "schule-und-pruefungen",
+   "name": "Schule & Prüfungen",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Amtliche Lösungsschlüssel zum Auswerten sowie Rechner für Abiturnote, Notenpunkte und Notendurchschnitt.",
+   "about": "Amtliche Lösungsschlüssel zum Auswerten im Browser und Rechner für Abiturnote, Notenpunkte und Notendurchschnitt.",
+   "ex": "Abiturnote, Heilpraktiker",
+   "subcats": [
+    [
+     "Abitur",
+     "abitur|notenpunkte"
+    ],
+    [
+     "Noten",
+     "note|noten"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "stock",
+   "slug": "aktien-und-etfs",
+   "name": "Aktien & ETFs",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "ETF-Sparplan, Dividendenrendite, CAGR und Rendite von Geldanlagen.",
+   "about": "Rechner für Aktien und ETFs: Sparplan mit Steuern, Dividendenrendite, Rendite mit Einzahlungen, CAGR und „Was wäre wenn“.",
+   "ex": "ETF-Sparplan, Dividende",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "gesundheit-und-horoskop",
+   "name": "Gesundheit & Horoskop",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, Kalorien, Schlaf, Laufen, Zyklus, IQ, MBTI und chinesisches Horoskop.",
+   "about": "Rechner zu Gesundheit, Sport und Wohlbefinden, IQ- und Persönlichkeitstests sowie chinesisches und koreanisches Horoskop. Die Ergebnisse dienen der Information und ersetzen keinen ärztlichen Rat.",
+   "ex": "BMI, Kalorien, Pace",
+   "subcats": [
+    [
+     "Gewicht & Ernährung",
+     "bmi|kalorie|makro|fett|gewicht|grundumsatz|protein|kohlenhydrat|wasser|idealgewicht|taille|koerper|körper|figur"
+    ],
+    [
+     "Sport",
+     "pace|1rm|lauf|herzfrequenz|puls|schritte|gehzeit|wiederholung|zielzeit"
+    ],
+    [
+     "Schlaf",
+     "schlaf"
+    ],
+    [
+     "Zyklus & Frauengesundheit",
+     "eisprung|perioden|luteal|pillen|einnistung"
+    ],
+    [
+     "Rauchen & Alkohol",
+     "rauch|alkohol|promille|koffein"
+    ],
+    [
+     "IQ",
+     "iq"
+    ],
+    [
+     "Persönlichkeit",
+     "mbti|persoenlich|persönlich|kompatib"
+    ],
+    [
+     "Horoskop",
+     "horoskop|sternzeichen|saju|tagessaeule|kpop"
+    ]
+   ],
+   "examples": [
+    [
+     "IQ nach Wert",
+     "iq-\\d"
+    ],
+    [
+     "Sternzeichen nach Jahr",
+     "sternzeichen-\\d"
+    ],
+    [
+     "Tagessäule",
+     "tagessaeule"
+    ],
+    [
+     "MBTI-Paare",
+     "-kompatibilitaet"
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "schwangerschaft-und-kinder",
+   "name": "Schwangerschaft & Kinder",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Geburtstermin, Elterngeld, Mutterschaftsgeld und Rechner für Babys und Kinder.",
+   "about": "Rechner für Schwangerschaft, Elterngeld und Mutterschaftsgeld und die ersten Jahre mit Kind. Die Ergebnisse dienen der Information und ersetzen keine ärztliche Begleitung.",
+   "ex": "Geburtstermin, Elterngeld",
+   "subcats": [
+    [
+     "Schwangerschaft",
+     "geburtstermin|zeugung|schwanger"
+    ],
+    [
+     "Elterngeld & Mutterschutz",
+     "elterngeld|mutterschaft"
+    ],
+    [
+     "Baby & Kind",
+     "baby|kind|fruehchen|frühchen|perzentil|trinkmenge|blutgruppe"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "mathe-und-statistik",
+   "name": "Mathe & Statistik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Prozente, Brüche, Geometrie, Gleichungen und Statistik.",
+   "about": "Rechner für Mathematik und Statistik – mit dem Rechenweg.",
+   "ex": "Prozent, Dreisatz",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "naturwissenschaft",
+   "name": "Naturwissenschaft",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physik und Chemie: ohmsches Gesetz, Dichte, Kraft und mehr.",
+   "about": "Rechner für Physik und Chemie mit den Formeln zum Nachvollziehen.",
+   "ex": "Ohmsches Gesetz, Dichte",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-und-technik",
+   "name": "IT & Technik",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes umrechnen, Passwörter erzeugen und mehr für die Technik.",
+   "about": "Werkzeuge für IT und Technik: Byte-Umrechner und Passwort-Generator.",
+   "ex": "Byte, Passwort",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "einheiten-umrechnen",
+   "name": "Einheiten umrechnen",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Längen, Gewicht, Temperatur, Größen und Formate umrechnen.",
+   "about": "Umrechner für Maße und Einheiten im Alltag – von Zoll in cm bis zu Schuhgrößen.",
+   "ex": "Zoll in cm, Schuhgröße",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spiele",
+   "name": "Spiele",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Kleine Spiele für den Browser.",
+   "about": "Kleine Spiele, die direkt im Browser laufen – ohne Installation.",
+   "ex": "Spiele",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ki-und-unternehmen",
+   "name": "KI & Unternehmen",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Kosten von KI-Werkzeugen und Rechnungen für Unternehmen.",
+   "about": "Rechner zu Kosten von künstlicher Intelligenz und für Unternehmen.",
+   "ex": "KI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "biz": "/en/biz/"
+ },
+ "rules": [
+  [
+   "/de/gehalt/",
+   "gw"
+  ],
+  [
+   "/de/stundenlohn/",
+   "gw"
+  ],
+  [
+   "/de/weihnachtsgeld/",
+   "gw"
+  ],
+  [
+   "/de/abfindung/",
+   "gw"
+  ],
+  [
+   "/de/minijob/",
+   "gw"
+  ],
+  [
+   "/de/einkommensteuer/",
+   "tax"
+  ],
+  [
+   "/de/erbschaftsteuer/",
+   "tax"
+  ],
+  [
+   "/de/mehrwertsteuer/",
+   "tax"
+  ],
+  [
+   "/de/arbeitslosengeld/",
+   "benefits"
+  ],
+  [
+   "/de/rente-netto/",
+   "benefits"
+  ],
+  [
+   "/de/benefits/",
+   "benefits"
+  ],
+  [
+   "/de/baufinanzierung/",
+   "estate"
+  ],
+  [
+   "/de/elterngeld/",
+   "baby"
+  ],
+  [
+   "/de/dienstwagen/",
+   "car"
+  ],
+  [
+   "/de/kfz-steuer/",
+   "car"
+  ],
+  [
+   "/de/pendlerpauschale/",
+   "car"
+  ],
+  [
+   "/de/money/",
+   "money"
+  ],
+  [
+   "/de/home/",
+   "tools"
+  ],
+  [
+   "/de/health/",
+   "health"
+  ],
+  [
+   "/de/iq/",
+   "health"
+  ],
+  [
+   "/de/mbti/",
+   "health"
+  ],
+  [
+   "/de/zodiac/",
+   "health"
+  ],
+  [
+   "/de/saju/",
+   "health"
+  ],
+  [
+   "/de/math/",
+   "math"
+  ],
+  [
+   "/de/science/",
+   "sci"
+  ],
+  [
+   "/de/tech/",
+   "tech"
+  ],
+  [
+   "/de/convert/",
+   "conv"
+  ],
+  [
+   "/de/pruefungen/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/de/arbeitszeitrechner.html": "gw",
+  "/de/pfaendungsrechner.html": "gw",
+  "/de/grunderwerbsteuer-rechner.html": "estate",
+  "/de/mieten-oder-kaufen-rechner.html": "estate",
+  "/de/altersvorsorge-rechner.html": "save",
+  "/de/notgroschen-rechner.html": "save",
+  "/de/sparziel-rechner.html": "save",
+  "/de/zinseszinsrechner.html": "save",
+  "/de/inflationsrechner.html": "save",
+  "/de/haushaltsbudget-rechner.html": "money",
+  "/de/kreditrechner-2.html": "money",
+  "/de/schuldenabbau-rechner.html": "money",
+  "/de/vermoegen-berechnen.html": "money",
+  "/de/rendite-rechner-cagr.html": "stock",
+  "/de/etf-sparplan-rechner.html": "stock",
+  "/de/was-aendert-sich-2027.html": "benefits",
+  "/de/mindestlohn-2027.html": "gw",
+  "/de/16-persoenlichkeiten-test.html": "health",
+  "/de/bmi-rechner.html": "health",
+  "/de/eisprung-berechnen.html": "health",
+  "/de/iq-test-kostenlos.html": "health",
+  "/de/koreanisches-horoskop-2027.html": "health",
+  "/de/kpop-kompatibilitaetstest.html": "health",
+  "/de/lebenserwartung-berechnen.html": "health",
+  "/de/mbti-kompatibilitaet.html": "health",
+  "/de/mounjaro-dosis-rechner.html": "health",
+  "/de/saju-rechner.html": "health",
+  "/de/geburtstermin-berechnen.html": "baby",
+  "/de/elterngeld-rechner.html": "baby",
+  "/de/mutterschaftsgeld-rechner.html": "baby",
+  "/de/alter-berechnen.html": "tools",
+  "/de/koreanischer-name-generator.html": "tools",
+  "/de/online-stoppuhr.html": "tools",
+  "/de/rabatt-rechner.html": "tools",
+  "/de/reisebudget-berechnen.html": "tools",
+  "/de/stromkosten-berechnen.html": "tools",
+  "/de/tage-bis-weihnachten.html": "tools",
+  "/de/tage-zwischen-zwei-daten.html": "tools",
+  "/de/woerter-zaehlen.html": "tools",
+  "/de/money/72er-regel-rechner.html": "save",
+  "/de/money/nominalzins-effektivzins-umrechnen.html": "save",
+  "/de/money/sparquote-berechnen.html": "save",
+  "/de/money/wann-bin-ich-millionaer.html": "save",
+  "/de/money/zinseszinsrechner-taeglich.html": "save",
+  "/de/money/rentenluecke-berechnen.html": "save",
+  "/de/money/anteilige-miete-berechnen.html": "estate",
+  "/de/money/eigenkapital-hauskauf-berechnen.html": "estate",
+  "/de/money/miete-aufteilen-wg.html": "estate",
+  "/de/money/quadratmeterpreis-berechnen.html": "estate",
+  "/de/money/cagr-berechnen.html": "stock",
+  "/de/money/dividendenrendite-berechnen.html": "stock",
+  "/de/money/rendite-berechnen-einzahlungen.html": "stock",
+  "/de/money/was-waere-wenn-investiert.html": "stock",
+  "/de/money/roi-berechnen.html": "biz",
+  "/de/money/gehalt-pro-sekunde.html": "gw",
+  "/de/money/jahresgehalt-berechnen.html": "gw",
+  "/de/home/benoetigte-note-berechnen.html": "exam",
+  "/de/home/notendurchschnitt-berechnen.html": "exam",
+  "/de/home/notenrechner.html": "exam",
+  "/de/home/spritkosten-berechnen.html": "car",
+  "/de/home/mpg-calculator.html": "car",
+  "/de/home/square-footage-calculator.html": "estate",
+  "/de/home/hours-to-decimal-calculator.html": "gw",
+  "/de/health/blutgruppe-kind-berechnen.html": "baby",
+  "/de/health/endgroesse-kind-berechnen.html": "baby",
+  "/de/health/gewichtszunahme-schwangerschaft.html": "baby",
+  "/de/health/korrigiertes-alter-fruehchen.html": "baby",
+  "/de/health/perzentilen-rechner-baby.html": "baby",
+  "/de/health/trinkmenge-baby-berechnen.html": "baby",
+  "/de/health/wann-schwangerschaftstest-machen.html": "baby",
+  "/de/health/zeugungstermin-berechnen.html": "baby",
+  "/de/math/iq-prozentrang-rechner.html": "health"
+ },
+ "example_prefixes": [
+  "/de/gehalt/",
+  "/de/stundenlohn/",
+  "/de/weihnachtsgeld/",
+  "/de/abfindung/",
+  "/de/minijob/",
+  "/de/einkommensteuer/",
+  "/de/erbschaftsteuer/",
+  "/de/mehrwertsteuer/",
+  "/de/arbeitslosengeld/",
+  "/de/rente-netto/",
+  "/de/baufinanzierung/",
+  "/de/elterngeld/",
+  "/de/dienstwagen/",
+  "/de/kfz-steuer/",
+  "/de/pendlerpauschale/",
+  "/de/iq/",
+  "/de/zodiac/",
+  "/de/saju/",
+  "/de/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Ergebnis zur Information. Ersetzt keine Untersuchung oder Beratung durch eine Ärztin, einen Arzt oder andere Fachleute.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits"
+ ],
+ "legal_note": "Geschätzte Werte ohne Gewähr – keine Steuer- oder Rechtsberatung. Bitte im Zweifel bei der zuständigen Stelle prüfen.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Jahresende · Weihnachtsgeld und neue Werte 2027",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/de/weihnachtsgeld-netto-rechner.html",
+    "/de/mindestlohn-2027.html",
+    "/de/was-aendert-sich-2027.html",
+    "/de/tage-bis-weihnachten.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "title": "Steuererklärung und Jahresbeginn",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/de/einkommensteuer-rechner.html",
+    "/de/einkommensteuer/steuererstattung-berechnen.html",
+    "/de/pendlerpauschale-rechner.html",
+    "/de/kirchensteuer-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "title": "Sommer · Urlaub und Abitur",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/de/urlaubsanspruch-rechner.html",
+    "/de/abiturnote-rechner.html",
+    "/de/reisebudget-berechnen.html",
+    "/de/spritkosten-rechner.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Heilpraktikerprüfung: Antworten mit dem Lösungsschlüssel auswerten",
+  "text": "Kreuzen Sie Ihre Antworten im Antwortbogen an und sehen Sie sofort, wie viele Fragen richtig sind – nach dem amtlichen Lösungsschlüssel, auch bei Mehrfachauswahl.",
+  "href": "/de/pruefungen/heilpraktiker-allgemein/",
+  "sec": "Neu diese Woche",
+  "sd": "Was wir zuerst vorstellen",
+  "omr_title": "Antwortbogen"
+ },
+ "topics": [
+  {
+   "name": "Jahresende",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/de/weihnachtsgeld-netto-rechner.html",
+    "/de/mindestlohn-2027.html",
+    "/de/was-aendert-sich-2027.html",
+    "/de/tage-bis-weihnachten.html"
+   ]
+  },
+  {
+   "name": "Job & Kündigung",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/de/abfindungsrechner.html",
+    "/de/arbeitslosengeld-rechner.html",
+    "/de/urlaubsanspruch-rechner.html",
+    "/de/brutto-netto-rechner.html"
+   ]
+  },
+  {
+   "name": "Eigenheim",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/de/baufinanzierung-rechner.html",
+    "/de/grunderwerbsteuer-rechner.html",
+    "/de/money/eigenkapital-hauskauf-berechnen.html",
+    "/de/mieten-oder-kaufen-rechner.html"
+   ]
+  },
+  {
+   "name": "Geld anlegen",
+   "icon": "ic-save.svg",
+   "items": [
+    "/de/etf-sparplan-rechner.html",
+    "/de/festgeld-rechner.html",
+    "/de/zinseszins-rechner.html",
+    "/de/abgeltungsteuer-rechner.html"
+   ]
+  },
+  {
+   "name": "Familie",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/de/elterngeld-rechner.html",
+    "/de/kindergeld-rechner.html",
+    "/de/mutterschaftsgeld-rechner.html",
+    "/de/geburtstermin-berechnen.html"
+   ]
+  },
+  {
+   "name": "Auto",
+   "icon": "ic-car.svg",
+   "items": [
+    "/de/kfz-steuer-rechner.html",
+    "/de/dienstwagen-rechner.html",
+    "/de/pendlerpauschale-rechner.html",
+    "/de/spritkosten-rechner.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Gehalt verstehen",
+   "items": [
+    "/de/brutto-netto-rechner.html",
+    "/de/gehaltserhoehung-rechner.html",
+    "/de/einkommensteuer-rechner.html",
+    "/de/kirchensteuer-rechner.html"
+   ]
+  },
+  {
+   "title": "Jobende",
+   "items": [
+    "/de/abfindungsrechner.html",
+    "/de/arbeitslosengeld-rechner.html",
+    "/de/urlaubsanspruch-rechner.html",
+    "/de/notgroschen-rechner.html"
+   ]
+  },
+  {
+   "title": "Arbeitszeit und Lohn",
+   "items": [
+    "/de/stundenlohn-rechner.html",
+    "/de/teilzeit-rechner.html",
+    "/de/ueberstunden-rechner.html",
+    "/de/minijob-rechner.html"
+   ]
+  },
+  {
+   "title": "Immobilie kaufen",
+   "items": [
+    "/de/money/eigenkapital-hauskauf-berechnen.html",
+    "/de/grunderwerbsteuer-rechner.html",
+    "/de/baufinanzierung-rechner.html",
+    "/de/mieten-oder-kaufen-rechner.html"
+   ]
+  },
+  {
+   "title": "Vermögen aufbauen",
+   "items": [
+    "/de/notgroschen-rechner.html",
+    "/de/festgeld-rechner.html",
+    "/de/etf-sparplan-rechner.html",
+    "/de/altersvorsorgedepot-rechner.html"
+   ]
+  },
+  {
+   "title": "Im Ruhestand",
+   "items": [
+    "/de/rentenpunkte-rechner.html",
+    "/de/rente-netto-rechner.html",
+    "/de/altersvorsorge-rechner.html"
+   ]
+  },
+  {
+   "title": "Nachwuchs",
+   "items": [
+    "/de/geburtstermin-berechnen.html",
+    "/de/mutterschaftsgeld-rechner.html",
+    "/de/elterngeld-rechner.html",
+    "/de/kindergeld-rechner.html"
+   ]
+  },
+  {
+   "title": "Dienstwagen und Pendeln",
+   "items": [
+    "/de/dienstwagen-rechner.html",
+    "/de/pendlerpauschale-rechner.html",
+    "/de/kfz-steuer-rechner.html",
+    "/de/spritkosten-rechner.html"
+   ]
+  },
+  {
+   "title": "Abitur",
+   "items": [
+    "/de/notenpunkte-umrechnen.html",
+    "/de/abitur-block-1-rechner.html",
+    "/de/abiturnote-rechner.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Rechtsgrundlagen",
+   [
+    [
+     "Einkommensteuergesetz (EStG)",
+     "https://www.gesetze-im-internet.de/estg/"
+    ],
+    [
+     "Sozialgesetzbuch IV (SGB IV)",
+     "https://www.gesetze-im-internet.de/sgb_4/"
+    ]
+   ]
+  ],
+  [
+   "Service",
+   [
+    [
+     "ELSTER – Steuererklärung online",
+     "https://www.elster.de/"
+    ],
+    [
+     "Deutsche Rentenversicherung",
+     "https://www.deutsche-rentenversicherung.de/"
+    ]
+   ]
+  ],
+  [
+   "Behörden",
+   [
+    [
+     "Bundesministerium der Finanzen",
+     "https://www.bundesfinanzministerium.de/"
+    ],
+    [
+     "Bundesministerium für Arbeit und Soziales",
+     "https://www.bmas.de/"
+    ],
+    [
+     "Bundesagentur für Arbeit",
+     "https://www.arbeitsagentur.de/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "email",
+  "telegram",
+  "x",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exam": {
+  "home_h1_html": "Schule & Prüfungen <b>zum Auswerten</b>",
+  "home_lead": "Amtliche Lösungsschlüssel: Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind. Dazu Rechner für Abiturnote und Notenpunkte.",
+  "search_ph": "Prüfung suchen: Heilpraktiker, Abitur…",
+  "rows": [
+   [
+    "Nach Jahr",
+    "years"
+   ],
+   [
+    "Berufszulassung",
+    "group:licenca"
+   ],
+   [
+    "Schule & Abitur",
+    "group:vestibular,outro"
+   ],
+   [
+    "Direkt zu",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Abiturnote berechnen",
+    "/de/abiturnote-rechner.html"
+   ],
+   [
+    "Notenpunkte umrechnen",
+    "/de/notenpunkte-umrechnen.html"
+   ],
+   [
+    "Notendurchschnitt",
+    "/de/notendurchschnitt-rechner.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "licenca": "Berufszulassung",
+   "vestibular": "Schule & Abitur",
+   "outro": "Schule & Abitur",
+   "servidor": "Öffentlicher Dienst",
+   "policia": "Öffentlicher Dienst",
+   "militar": "Öffentlicher Dienst",
+   "professor": "Öffentlicher Dienst"
+  },
+  "tabs": [
+   "Berufszulassung",
+   "Schule & Abitur",
+   "Öffentlicher Dienst",
+   "Alle"
+  ],
+  "names": {
+   "heilpraktiker-allgemein": "Heilpraktikerprüfung",
+   "heilpraktiker-psychotherapie": "Heilpraktikerprüfung Psychotherapie",
+   "abitur": "Abitur"
+  },
+  "orgs": {
+   "heilpraktiker-allgemein": "Gesundheitsamt",
+   "heilpraktiker-psychotherapie": "Gesundheitsamt",
+   "abitur": "Kultusministerien der Länder"
+  },
+  "notes": {
+   "heilpraktiker-allgemein": "Schriftliche Kenntnisüberprüfung mit 60 Multiple-Choice-Fragen (Einfach- und Mehrfachauswahl). Die Termine sind bundesweit im März und im Oktober. Bei Mehrfachauswahl zählt eine Frage nur, wenn genau die richtigen Antworten angekreuzt sind; wo der Lösungsschlüssel mehrere Lösungen zulässt („oder“) oder eine Frage aus der Wertung nimmt, gilt das auch hier.",
+   "heilpraktiker-psychotherapie": "Schriftliche Kenntnisüberprüfung mit 28 Multiple-Choice-Fragen (Einfach- und Mehrfachauswahl). Termine im März und im Oktober.",
+   "abitur": "Abiturprüfungen der Länder mit Erwartungshorizont."
+  },
+  "part_strip_year": true,
+  "cad_rx": "^Gruppe\\s+",
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} Frage {q}",
+  "t_and": " und ",
+  "t_title_n": "{ex} {y}: Lösungsschlüssel Gruppe {a} und {b} auswerten",
+  "t_title_1": "{ex} {y} Gruppe {a}: Lösungsschlüssel und Auswertung",
+  "t_title_0": "{ex} {y}{secs}: Lösungsschlüssel und Auswertung",
+  "t_title_s": [
+   "{ex} {y}: Lösungsschlüssel"
+  ],
+  "t_desc": "{ex} {y} – {what}. Amtlicher Lösungsschlüssel{cads}: Antworten online ankreuzen und sofort sehen, wie viele richtig sind.",
+  "t_desc_cads": " für Gruppe {c}",
+  "t_nq": "{n} Fragen",
+  "t_q": "Fragen",
+  "t_cad_h": ": Lösungsschlüssel und Auswertung",
+  "t_nopt": "{n} Antwortmöglichkeiten ({a}–{b})",
+  "t_secs": "{s}: Fragen {a} bis {b}",
+  "t_faq_score_q": "Wie wird die {ex} bewertet?",
+  "t_faq_tri_q": "Wie viele richtige Antworten brauche ich in der {ex} {y}?",
+  "t_faq_tri_a": "Das hängt von der Wertung ab: {tri}",
+  "t_years_q": "Welche Jahre der {ex} gibt es hier?",
+  "t_years_a": "Jahre mit amtlichem, von uns abgeglichenem Lösungsschlüssel haben die Schaltfläche ▶. Die übrigen stehen als „{prep}“ da, bis wir den Lösungsschlüssel geprüft haben.",
+  "t_about_ex": "Über die {ex}",
+  "t_ncad": "Gruppen: {n}",
+  "t_home_title": "{cat}: amtliche Lösungsschlüssel zum Auswerten | {site}",
+  "t_cad_faq_q": "Wie werte ich die {ex} {y} für {cad} aus?",
+  "t_cad_faq_a": "Öffnen Sie auf dieser Seite den Abschnitt „{cad}“ und tippen Sie auf ▶. Der Antwortbogen enthält bereits den amtlichen Lösungsschlüssel dieser Gruppe{ann}.",
+  "t_cad_faq_ann": "; Fragen, die aus der Wertung genommen wurden ({q}), zählen als richtig",
+  "t_card_only": "Antwortbogen mit Lösungsschlüssel",
+  "t_card_only_note": "Der Fragebogen selbst ist nicht frei veröffentlicht. Kreuzen Sie Ihre Antworten aus der Prüfung an – die Auswertung kommt sofort.",
+  "ban_new": "Neu: {exam} {year} zum Auswerten",
+  "ban_sub": "Gruppen: {n} · amtlicher Lösungsschlüssel · Auswertung sofort",
+  "solve_h": "Prüfungen zum Auswerten",
+  "solve_sd": "Nach Art oder Prüfung wählen",
+  "latest_h": "Zuletzt veröffentlicht",
+  "most_h": "Am häufigsten ausgewertet",
+  "most_empty": "Sobald es Auswertungen gibt, erscheinen hier die meistgenutzten Prüfungen.",
+  "about_h": "Über diesen Bereich",
+  "about": "Wir sammeln die amtlichen Lösungsschlüssel, die die zuständigen Stellen veröffentlichen, und gleichen sie ab. Sie kreuzen Ihre Antworten im Browser an, ohne Anmeldung, und sehen sofort, wie viele richtig sind. Ob Sie bestanden haben, entscheidet allein das Gesundheitsamt bzw. die Prüfungsstelle.",
+  "prep": "in Vorbereitung",
+  "resolve": "▶ Auswerten",
+  "write": "✎ Schreiben",
+  "year_col": "Jahr",
+  "files_col": "Prüfungen und Auswertung",
+  "tab_all": "Alle",
+  "essay_tab": "Aufsatz",
+  "list_h1": "{exam} <b>Lösungsschlüssel</b> {y0}–{y1}",
+  "list_title": "{exam}: Lösungsschlüssel {y0}–{y1} – Antworten auswerten",
+  "list_desc": "Amtliche Lösungsschlüssel der {exam} ({org}): Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "chips_org": "{org} · amtlich",
+  "chips_q": "{n} Fragen",
+  "chips_opt": "{n} Antwortmöglichkeiten",
+  "chips_days": "{n} Termine",
+  "chips_essay": "Aufsatz",
+  "saved_h": "⭐ Meine gemerkten Prüfungen",
+  "saved_empty": "Tippen Sie bei einer Prüfung auf ☆, um sie hier zu sammeln. Bleibt nur auf diesem Gerät.",
+  "save": "☆ Prüfung merken",
+  "saved": "★ Gemerkt",
+  "round_title": "{exam} {year}: amtliche Lösungsschlüssel zum Auswerten",
+  "round_desc": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "round_h1": "{exam} {year} <b>Lösungsschlüssel nach Gruppe</b>",
+  "round_lead": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Wählen Sie Ihre Gruppe; ▶ Auswerten öffnet ein neues Fenster mit dem Antwortbogen, die Auswertung kommt sofort.",
+  "applied": "Prüfung am {d}",
+  "pick_part": "Wählen Sie Ihre Gruppe (A oder B, steht auf Ihrem Fragebogen). ▶ Auswerten öffnet den Antwortbogen; sobald alles angekreuzt ist, kommt die Auswertung.",
+  "file_prova": "Prüfung",
+  "file_gab": "Amtlicher Lösungsschlüssel",
+  "file_essay": "Aufsatz – Thema und Texte im Prüfungsheft",
+  "official": "amtliche Datei",
+  "whole": "▶ {part} komplett · {n} Fragen{t}",
+  "map_h": "Lösungen im Überblick",
+  "map_hint": "Nummer antippen, um die Lösung zu sehen",
+  "map_info": "Tippen Sie auf eine Nummer, um die amtliche Lösung zu sehen und eine Erklärung zu suchen.",
+  "annulled": "alle richtig",
+  "open_item": "offen",
+  "gab": "Lsg.",
+  "vote_h": "Wie war die Prüfung?",
+  "vote_note": "Ihre Stimme bleibt auf diesem Gerät.",
+  "votes": [
+   "Sehr schwer",
+   "Schwer",
+   "Mittel",
+   "Leicht",
+   "Sehr leicht"
+  ],
+  "how_h": "So ist die {exam} {year} aufgebaut",
+  "how_resolver_h": "So funktioniert „Auswerten“",
+  "how_resolver": "Tippen Sie neben Ihrer Gruppe auf ▶ Auswerten. Es öffnet sich ein Fenster mit dem Antwortbogen und einer Uhr. Kreuzen Sie Ihre Antworten aus der Prüfung an – bei Mehrfachauswahl auch zwei Buchstaben. Mit „Abgeben“ sehen Sie sofort, wie viele Fragen richtig sind.",
+  "tri_h": "Warum die Note nicht nur aus richtigen Antworten besteht",
+  "tri": "Wenn eine Prüfung skaliert bewertet wird, zählt auch der Schwierigkeitsgrad jeder Aufgabe. Wir zeigen deshalb die Zahl der richtigen Antworten.",
+  "faq": [
+   [
+    "Woher stammt der Lösungsschlüssel?",
+    "Aus dem amtlichen Lösungsschlüssel, den das {org} veröffentlicht hat. Fragen, die aus der Wertung genommen wurden, zählen als richtig."
+   ],
+   [
+    "Kann ich auch nur einen Teil auswerten?",
+    "Ja. Sie können jederzeit „Abgeben“ wählen; nicht angekreuzte Fragen zählen dann als leer."
+   ],
+   [
+    "Meine Gruppe ist eine andere. Passt das trotzdem?",
+    "Wählen Sie Ihre Gruppe in der Liste: Jede Gruppe hat ihren eigenen Lösungsschlüssel, weil die Reihenfolge der Fragen wechselt."
+   ],
+   [
+    "Sagt mir das Ergebnis, ob ich bestanden habe?",
+    "Nein. Sie sehen die Zahl der richtigen Antworten. Über das Bestehen entscheidet allein das zuständige Gesundheitsamt."
+   ]
+  ],
+  "other_years": "{exam} – weitere Termine",
+  "see_also": "Siehe auch",
+  "src": "Quelle: {org} – amtliche Lösungsschlüssel ({lic}).",
+  "lang_choice": "Fremdsprache",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Weiter",
+  "r_side": "⧉ Nebeneinander",
+  "r_newtab": "Prüfung in neuem Tab öffnen",
+  "r_close": "✕ Schließen",
+  "r_finish": "Abgeben",
+  "r_card": "Antwortbogen",
+  "r_card_hint": "Kreuzen Sie Ihre Antworten an. Erneut tippen löscht das Kreuz. Bei Mehrfachauswahl können Sie zwei Buchstaben wählen.",
+  "r_done": "Alles angekreuzt!",
+  "r_done_s": "Jetzt abgeben oder noch einmal prüfen.",
+  "r_done_go": "Jetzt auswerten",
+  "r_done_no": "Prüfen",
+  "r_tools": {
+   "view": "Ansehen",
+   "tx": "T Text",
+   "pen": "✎ Stift",
+   "pen2": "Roter Stift",
+   "ul": "Unterstreichen",
+   "hl": "Textmarker",
+   "er": "Radierer",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Leeren"
+  },
+  "r_page": "S.",
+  "r_iframe_note": "Die Prüfung öffnet sich von der amtlichen Seite. Wird sie hier nicht angezeigt, nutzen Sie „Prüfung in neuem Tab öffnen“ oder „Nebeneinander“. Stift und Marker zeichnen auf einer Notizebene darüber.",
+  "r_nopdf": "Der Fragebogen dieser Prüfung ist nicht frei veröffentlicht. Kreuzen Sie rechts im Antwortbogen Ihre Antworten aus der Prüfung an – die Auswertung nutzt den amtlichen Lösungsschlüssel.",
+  "r_res_h": "Ergebnis",
+  "r_ok": "Richtig",
+  "r_wrong": "Falsch",
+  "r_blank": "Leer",
+  "r_by_area": "Nach Teil",
+  "r_wrong_list": "Falsch oder leer",
+  "r_redo": "Nur die falschen wiederholen",
+  "r_again": "Neu beginnen",
+  "r_video": "▶ Erklärvideo suchen",
+  "r_video_q": "{exam} {year} Frage {q}",
+  "r_sisu": "Note berechnen",
+  "r_hist_h": "Verlauf",
+  "r_hist_empty": "Ihre Auswertungen erscheinen hier.",
+  "r_autosave_h": "Automatisch gespeichert",
+  "r_autosave": [
+   "Kreuze und Restzeit bleiben gespeichert – beim nächsten Mal erscheint „Weiter“.",
+   "Stift und Marker bleiben je Prüfung erhalten.",
+   "Jede Auswertung landet im Verlauf, mit „Nur die falschen wiederholen“."
+  ],
+  "r_continue": "Sie haben eine angefangene Auswertung. Dort weitermachen?",
+  "r_continue_yes": "Weitermachen",
+  "r_continue_no": "Neu beginnen",
+  "r_other_years": "Gleiche Prüfung, andere Termine",
+  "r_timeup": "Die Zeit ist um. Die Prüfung wurde ausgewertet.",
+  "r_annulled_note": "Fragen, die aus der Wertung genommen wurden, zählen als richtig.",
+  "e_title": "{exam} {year} · Aufsatz",
+  "e_start": "Starten",
+  "e_theme": "Thema",
+  "e_theme_note": "Thema und Materialien stehen im amtlichen Prüfungsheft. Öffnen Sie die Prüfung, um die Aufgabe zu lesen.",
+  "e_open_pdf": "Amtliches Prüfungsheft öffnen",
+  "e_open_rubric": "Amtlicher Erwartungshorizont",
+  "e_sheet": "Aufsatzbogen",
+  "e_lines": "{n} Zeilen",
+  "e_modes": [
+   "Zeilen",
+   "✎ Stift",
+   "⌨ Tastatur"
+  ],
+  "e_ph": "Hier schreiben wie auf dem amtlichen Bogen…",
+  "e_count": "{l} Zeilen · {w} Wörter",
+  "e_limit": "{lim}",
+  "e_send": "Abgeben und bewerten",
+  "e_self_h": "Selbst bewerten nach den amtlichen Kriterien",
+  "e_self_note": "Wählen Sie für jedes Kriterium die Stufe, die Ihr Text im Vergleich mit dem Erwartungshorizont erreicht.",
+  "e_total": "Geschätzte Punktzahl",
+  "e_tips_h": "Vor dem Abgeben",
+  "e_video": "▶ Videos zum Aufsatz",
+  "e_video_q": "{exam} {year} Aufsatz",
+  "e_clear": "Bogen leeren",
+  "e_saved": "Entwurf auf diesem Gerät gespeichert",
+  "side_upcoming": "📅 Nächste Prüfungen",
+  "side_upcoming_sm": "· amtliche Termine",
+  "side_solve": "⭐ Jetzt auswerten",
+  "side_saved": "⭐ Meine gemerkten Prüfungen",
+  "solve_slug": "auswerten.html",
+  "essay_slug": "aufsatz.html",
+  "upcoming": []
+ }
+}

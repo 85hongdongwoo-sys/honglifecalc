@@ -1,0 +1,1504 @@
+{
+ "rounds": {
+  "2025|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Integration by substitution",
+    "why": "If u = x², then du = 2x dx. The integrand contains exactly 2x dx, so it is replaced by du. The exponential becomes eᵘ, leaving ∫eᵘ du.",
+    "wrong": {
+     "B": "The ½ would only be needed if the integrand had x dx rather than 2x dx.",
+     "C": "2x dx turns into du, not u du.",
+     "D": "The 2x has already been used up in du, so 2√u should not remain."
+    },
+    "key": [
+     "Substitution",
+     "du = 2x dx"
+    ],
+    "summary": "2x dx = du, so the integral is ∫eᵘ du."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Vector functions",
+    "why": "Let x = sin t and y = cos t. Then x² + y² = sin²t + cos²t = 1, which is a circle of radius 1 centred at the origin. The path is therefore circular.",
+    "wrong": {
+     "A": "A hyperbola would need a difference of squares, such as x² − y² = 1.",
+     "B": "A parabola has only one squared variable.",
+     "C": "The two components have the same amplitude, so the ellipse is in fact a circle."
+    },
+    "key": [
+     "Parametric to Cartesian form",
+     "Pythagorean identity"
+    ],
+    "summary": "x² + y² = 1 is a circle."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Complex polynomials",
+    "why": "Non-real roots are guaranteed to come in conjugate pairs only when all coefficients are real, so p and q cannot be i. With p = q = 1, P(z) = z³ + z² + z + 1 = (z + 1)(z² + 1). Its roots are −1, i and −i, which include a conjugate pair.",
+    "wrong": {
+     "B": "q = i is not real, so the conjugate root theorem does not apply.",
+     "C": "p = i is not real, so the conjugate root theorem does not apply.",
+     "D": "Neither p nor q is real."
+    },
+    "key": [
+     "Conjugate root theorem"
+    ],
+    "summary": "Real coefficients: (z + 1)(z² + 1) has roots −1, ±i."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "The distribution of sample means is centred on the population mean, so E(X̄) = μ whatever the sample size. Only the spread depends on n: the standard deviation is σ/√n.",
+    "wrong": {
+     "A": "The centre is not divided by n, and x̄ is only one sample's result.",
+     "B": "Dividing by n affects the variance (σ²/n), not the mean.",
+     "C": "x̄ changes from sample to sample; the long-run centre is μ."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "E(X̄) = μ."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Mathematical induction",
+    "why": "The initial statement is the case n = 1. The left side is 1³ = 1. The right side in D is 1² × 2²/4 = 1, so both sides agree.",
+    "wrong": {
+     "A": "At n = 1 the right side is 4, not 1.",
+     "B": "At n = 1 the right side is 8, not 1.",
+     "C": "At n = 1 the right side is 2, not 1."
+    },
+    "key": [
+     "Initial statement",
+     "Sum of cubes"
+    ],
+    "summary": "Only n²(n+1)²/4 equals 1 when n = 1."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Vector calculus",
+    "why": "Position is the integral of velocity, taken one component at a time. ∫2/(1 + t²) dt = 2tan⁻¹(t) and ∫−2t dt = −t². Adding a constant vector gives r = 2tan⁻¹(t) i − t² j + c.",
+    "wrong": {
+     "A": "The j component was differentiated: −2 is the derivative of −2t.",
+     "C": "The factor should be 2, not ½, and the j component was differentiated.",
+     "D": "The factor 2 stays on top, so it should not become ½."
+    },
+    "key": [
+     "Integrating vectors",
+     "Inverse tangent integral"
+    ],
+    "summary": "Integrate each component of v."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Complex numbers",
+    "why": "Arg(z − z₁) = θ is a ray that starts at z₁ (not included) and points in direction θ. The open circle is at (0, 1), so z₁ = i. The ray goes down to the right through (1, 0), a gradient of −1, so θ = −π/4.",
+    "wrong": {
+     "A": "The ray starts at i, not −i.",
+     "B": "The ray starts at i, and it slopes downwards.",
+     "D": "An angle of π/4 would point up to the right."
+    },
+    "key": [
+     "Argument",
+     "Rays in the complex plane"
+    ],
+    "summary": "Start at i, direction −π/4."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Vector motion",
+    "why": "For a collision both components must match at the same time. The j components give t² = 4, so t = 2 because t ≥ 0. The i components then give −2 = 2a, so a = −1.",
+    "wrong": {
+     "A": "2 is the time of the collision, not a.",
+     "B": "The sign is wrong: a must be negative so that 2a = −2.",
+     "D": "−2 is the i component, which still has to be divided by t = 2."
+    },
+    "key": [
+     "Collision condition",
+     "Equating components"
+    ],
+    "summary": "t = 2, then 2a = −2, so a = −1."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "The width of the interval is 2zs/√n, so with z and s fixed it is proportional to 1/√n. Doubling the width means √n must halve, from √16 = 4 to 2. So the second sample has n = 2² = 4.",
+    "wrong": {
+     "A": "2 is the new value of √n, not n.",
+     "C": "Halving n only widens the interval by a factor of √2.",
+     "D": "A sample of 64 would halve the width instead of doubling it."
+    },
+    "key": [
+     "Width of a confidence interval",
+     "Inverse square root"
+    ],
+    "summary": "Double the width means a quarter of the sample: 16 ÷ 4 = 4."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Complex numbers",
+    "why": "This is the triangle inequality. On an Argand diagram z₁, z₂ and z₁ + z₂ form the sides of a triangle, and one side can never be longer than the other two together. So |z₁ + z₂| ≤ |z₁| + |z₂| always.",
+    "wrong": {
+     "A": "Equality needs the two numbers to point the same way (or one to be 0); z₁ = 1, z₂ = −1 gives 0 ≠ 2.",
+     "B": "They can be equal, for example z₁ = z₂ = 1.",
+     "D": "z₁ = 1, z₂ = −1 gives 0 on the left and 2 on the right."
+    },
+    "key": [
+     "Triangle inequality",
+     "Modulus"
+    ],
+    "summary": "Triangle inequality: |z₁ + z₂| ≤ |z₁| + |z₂|."
+   }
+  ],
+  "2025|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Inverse trigonometry",
+    "why": "arctan(2) is the angle whose tangent is 2. In degree mode, tan⁻¹(2) ≈ 63.43°, which rounds to 63°.",
+    "wrong": {
+     "A": "1 comes from radian mode: tan⁻¹(2) ≈ 1.107 radians."
+    },
+    "key": [
+     "Inverse tangent",
+     "Calculator mode"
+    ],
+    "summary": "tan⁻¹(2) ≈ 63.43° ≈ 63°."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Vector cross product",
+    "why": "The unit vectors follow the cycle i → j → k → i. Going forwards round the cycle gives the next vector, so j × k = i. Reversing the order changes the sign.",
+    "wrong": {
+     "A": "Any vector crossed with itself gives the zero vector.",
+     "B": "i and k are perpendicular, so their cross product is not zero; i × k = −j.",
+     "C": "j × i goes backwards round the cycle, so it equals −k."
+    },
+    "key": [
+     "Cross product",
+     "Right-hand rule"
+    ],
+    "summary": "j × k = i."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Complex roots",
+    "why": "The solutions of z³ = 1 are cis(0), cis(2π/3) and cis(−2π/3). They all lie on the unit circle and are equally spaced, 120° apart. Joining them gives a triangle with three equal sides.",
+    "wrong": {
+     "A": "The angles between the roots at the centre are all 120°, so each corner angle is 60°.",
+     "C": "All three sides are equal, so 'equilateral' is the precise description.",
+     "D": "Equal spacing makes the sides equal, not different."
+    },
+    "key": [
+     "Roots of unity"
+    ],
+    "summary": "Cube roots of 1 are 120° apart, so the triangle is equilateral."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Number and proof",
+    "why": "Write 2ⁿ⁺¹ as 2 × 2ⁿ. The expression becomes 18 × 2ⁿ + 2ⁿ = 19 × 2ⁿ. This has 19 as a factor for every positive integer n.",
+    "wrong": {
+     "A": "At n = 1 the value is 38, which is not divisible by 10.",
+     "B": "At n = 1 the value is 38, which is not divisible by 11.",
+     "C": "18 × 2ⁿ is only part of the expression; the extra 2ⁿ makes it 19 × 2ⁿ."
+    },
+    "key": [
+     "Factorising powers",
+     "Divisibility"
+    ],
+    "summary": "9 × 2ⁿ⁺¹ + 2ⁿ = 19 × 2ⁿ."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is σ/√n. Here that is 7.42/√15 = 7.42/3.873 ≈ 1.92 cm.",
+    "wrong": {
+     "A": "0.49 divides by 15 instead of √15."
+    },
+    "key": [
+     "Standard deviation of the sample mean"
+    ],
+    "summary": "7.42/√15 ≈ 1.92."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Implicit differentiation",
+    "why": "Differentiate y² = 4x implicitly: 2y (dy/dx) = 4, so dy/dx = 2/y. At y = 1 the gradient is 2/1 = 2.",
+    "wrong": {
+     "A": "4 forgets the factor 2y that comes from differentiating y².",
+     "C": "0.5 is the reciprocal, dx/dy.",
+     "D": "0.25 is the x-coordinate of the point, not the gradient."
+    },
+    "key": [
+     "Implicit differentiation"
+    ],
+    "summary": "dy/dx = 2/y = 2 at y = 1."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Complex numbers",
+    "why": "De Moivre’s theorem multiplies the argument by the power: 6 × (−π/2) = −3π. The principal argument must lie in (−π, π], so add 2π twice to get π. As a check, z = −i and (−i)⁶ = −1, which has argument π.",
+    "wrong": {
+     "B": "An argument of 0 would mean z⁶ = 1, but z⁶ = −1.",
+     "C": "−π points the same way but lies outside the principal range (−π, π].",
+     "D": "−3π is an argument of z⁶ but not the principal one."
+    },
+    "key": [
+     "De Moivre’s theorem",
+     "Principal argument"
+    ],
+    "summary": "−3π is equivalent to the principal argument π."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Three-dimensional geometry",
+    "why": "The plane containing the x- and y-axes is z = 0. A sphere that just touches this plane has a radius equal to the distance from its centre to the plane. The centre (3, 4, 6) is 6 units above z = 0, so the radius is 6.",
+    "wrong": {
+     "A": "3 is the distance to the plane x = 0.",
+     "B": "4 is the distance to the plane y = 0.",
+     "C": "5 = √(3² + 4²) is the distance from the centre to the z-axis."
+    },
+    "key": [
+     "Sphere tangent to a plane"
+    ],
+    "summary": "Radius = height of the centre above z = 0 = 6."
+   },
+   {
+    "n": 9,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "Half the width of the interval is (150.12 − 149.68)/2 = 0.22. This equals z × s/√n = z × 0.845/√40 ≈ 0.1336z. So z ≈ 0.22/0.1336 ≈ 1.65.",
+    "wrong": {
+     "C": "1.96 is the usual 95% value, but here it would give a margin of about 0.26, not 0.22.",
+     "D": "2.58 is the usual 99% value and would give a wider interval."
+    },
+    "key": [
+     "Margin of error",
+     "z-value"
+    ],
+    "summary": "z = 0.22 ÷ (0.845/√40) ≈ 1.65."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Volumes of revolution",
+    "why": "The volume is V = π∫y² dx from 0 to π/2, with y = sin(x). Since ∫sin²(x) dx over this interval is π/4, V = π × π/4 = π²/4 ≈ 2.47 units³.",
+    "wrong": {
+     "A": "0.79 is π/4: the factor π in the volume formula was left out."
+    },
+    "key": [
+     "Volume of revolution",
+     "Integral of sin²(x)"
+    ],
+    "summary": "V = π²/4 ≈ 2.47 units³."
+   }
+  ],
+  "2024|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Complex polynomials",
+    "why": "The coefficients of the cubic are all real, so non-real roots come in conjugate pairs. The conjugate of −2 + 3i is −2 − 3i, which must also be a root. (The third root is 4, because the roots add to 0.)",
+    "wrong": {
+     "B": "This is the root already given.",
+     "C": "This changes the sign of the real part as well, giving the negative of the root, not the conjugate.",
+     "D": "Only the imaginary part changes sign in a conjugate."
+    },
+    "key": [
+     "Conjugate root theorem"
+    ],
+    "summary": "The conjugate −2 − 3i is also a root."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "A 95% interval leaves 2.5% in each tail of the standard normal curve. So z is the value with 97.5% of the area to its left, which is 1.96 to two decimal places.",
+    "wrong": {
+     "A": "0.95 is the confidence level, not a z-value.",
+     "B": "1.64 leaves 5% in each tail, which is a 90% interval.",
+     "D": "2.58 is the value for 99% confidence."
+    },
+    "key": [
+     "z-value for 95% confidence"
+    ],
+    "summary": "P(Z < z) = 0.975 gives z ≈ 1.96."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Vector product",
+    "why": "With a = (0, 1, 1) and b = (2, 0, 1), work out each component. i: 1×1 − 1×0 = 1. j: 1×2 − 0×1 = 2. k: 0×0 − 1×2 = −2. So a × b = i + 2j − 2k.",
+    "wrong": {
+     "A": "The sign of the j component is wrong.",
+     "B": "The signs of both the j and k components are wrong.",
+     "D": "The sign of the k component is wrong."
+    },
+    "key": [
+     "Cross product"
+    ],
+    "summary": "a × b = i + 2j − 2k."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "Sample means have the same centre as the population, so the mean is 250 g. Their standard deviation is σ/√n = 1.5/√5 ≈ 0.67 g.",
+    "wrong": {
+     "A": "The mean is not divided by 5, and the spread should use √5.",
+     "B": "The spread is right, but the mean stays at 250 g.",
+     "C": "0.3 g divides by 5 instead of √5."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "Mean 250 g, standard deviation 1.5/√5 ≈ 0.67 g."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Planes",
+    "why": "Every point on the z-axis has x = 0 and y = 0. Substituting x = 0 gives −4z − 8 = 0, so z = −2. The point is (0, 0, −2).",
+    "wrong": {
+     "C": "The sign is wrong: −4z = 8 gives z = −2.",
+     "D": "(4, 0, 0) is where the plane meets the x-axis, so 4 is not a z-value."
+    },
+    "key": [
+     "Axis intercepts of a plane"
+    ],
+    "summary": "−4z = 8, so z = −2."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Vectors and forces",
+    "why": "The directions 120° and −160° (the same as 200°) are 80° apart. For the resultant, R² = 1.21² + 1.30² + 2(1.21)(1.30) cos 80° ≈ 3.700. So R ≈ 1.92 N.",
+    "wrong": {
+     "C": "2.51 N adds the magnitudes, which only works when the forces point the same way.",
+     "D": "3.70 is R² before taking the square root."
+    },
+    "key": [
+     "Resultant force",
+     "Polar form"
+    ],
+    "summary": "R = √3.700 ≈ 1.92 N."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Roots of unity",
+    "why": "The eight roots of w⁸ = 1 are spaced 45° apart around the unit circle, starting at 1. Having a and b both positive means the root is strictly inside the first quadrant. Only the root at 45° is there, because 0° and 90° lie on the axes.",
+    "wrong": {
+     "A": "The root at 45° has positive real and imaginary parts.",
+     "C": "This counts a root on an axis, where a or b is 0.",
+     "D": "This counts the roots 1 and i, but each has a zero part."
+    },
+    "key": [
+     "Roots of unity",
+     "Argand plane"
+    ],
+    "summary": "Only cis(45°) has both parts positive."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Confidence intervals",
+    "why": "The sample mean is at the centre of the interval: (3.3 + 4.1)/2 = 3.7. The four values must then add to 4 × 3.7 = 14.8. The missing value is 14.8 − (3.4 + 3.6 + 3.9) = 14.8 − 10.9 = 3.9.",
+    "wrong": {
+     "B": "3.7 is the sample mean, not the missing value."
+    },
+    "key": [
+     "Centre of a confidence interval"
+    ],
+    "summary": "Mean 3.7, total 14.8, so the missing value is 3.9."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Exponential distribution",
+    "why": "For this distribution P(0 ≤ X ≤ k) = 1 − e^(−k/5). Setting this equal to 0.5 gives e^(−k/5) = 0.5. So k = 5 ln 2 ≈ 3.47.",
+    "wrong": {
+     "B": "0.69 is ln 2; it still has to be multiplied by 5."
+    },
+    "key": [
+     "Exponential distribution",
+     "Median"
+    ],
+    "summary": "k = 5 ln 2 ≈ 3.47."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Motion",
+    "why": "Integrating the acceleration gives v = 2ln(t + 1) + c. The object starts at rest, so c = 0. At t = 2, v = 2ln 3 ≈ 2.2 m/s, and the curve rises while getting flatter. Graph C ends just above 2.",
+    "wrong": {
+     "A": "The acceleration is positive, so the velocity cannot become negative.",
+     "B": "The acceleration is positive, so the velocity cannot become negative.",
+     "D": "This graph reaches 4 m/s at t = 2, but 2ln 3 is only about 2.2."
+    },
+    "key": [
+     "Integrating acceleration",
+     "Logarithmic graphs"
+    ],
+    "summary": "v = 2ln(t + 1), so v(2) ≈ 2.2 m/s."
+   }
+  ],
+  "2022|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Complex numbers",
+    "why": "Two complex numbers are equal only when their real parts match and their imaginary parts match. Comparing a + 3i with −3 + bi gives a = −3 and b = 3.",
+    "wrong": {
+     "A": "The imaginary part of z is +3, so b = 3.",
+     "C": "The real and imaginary parts have been swapped.",
+     "D": "The real part of w is −3, so a = −3."
+    },
+    "key": [
+     "Equality of complex numbers"
+    ],
+    "summary": "Match real and imaginary parts: a = −3, b = 3."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Sample means",
+    "why": "The sample mean x̄ is worked out from whichever values land in the sample, so a new sample usually gives a new x̄. The population mean μ is a fixed number.",
+    "wrong": {
+     "A": "A random variable X can have any distribution.",
+     "B": "The sample mean is only approximately normal, and only for large samples, unless X itself is normal.",
+     "D": "μ belongs to the whole population, so sampling does not change it."
+    },
+    "key": [
+     "Statistic and parameter"
+    ],
+    "summary": "x̄ varies between samples; μ does not."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Motion",
+    "why": "Acceleration is the second derivative of displacement. For x = t², the velocity is 2t and the acceleration is 2, which never changes. None of the other functions has a constant second derivative.",
+    "wrong": {
+     "A": "The second derivative is 6t, which changes with time.",
+     "C": "The second derivative is 2/t³, which changes with time.",
+     "D": "The second derivative also depends on t."
+    },
+    "key": [
+     "Second derivative",
+     "Constant acceleration"
+    ],
+    "summary": "x = t² gives a = 2."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Mathematical induction",
+    "why": "In the inductive step the result must be shown for n = k + 1. Replacing every n with k + 1 gives a modulus of r^(k+1) and an argument of (k + 1)θ.",
+    "wrong": {
+     "A": "This is the assumption for n = k, not the result to be proved.",
+     "B": "The two sides do not match: the left has power k and the right has k + 1.",
+     "C": "The argument should be (k + 1)θ = kθ + θ, not kθ + 1."
+    },
+    "key": [
+     "Inductive step",
+     "De Moivre’s theorem"
+    ],
+    "summary": "Replace n with k + 1 everywhere."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "The half-width of a confidence interval is z × σ/√n. The confidence level and σ are the same for all four samples, so a larger n gives a narrower interval. Sample 1 is the narrowest, only about 4 units wide.",
+    "wrong": {
+     "B": "Sample 2 has the widest interval, so it used the smallest sample.",
+     "C": "Its interval is about twice as wide as that of sample 1.",
+     "D": "Its interval is about twice as wide as that of sample 1."
+    },
+    "key": [
+     "Confidence interval width",
+     "Sample size"
+    ],
+    "summary": "Narrowest interval means largest sample."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Vectors in three dimensions",
+    "why": "A sphere with centre (h, k, l) and radius r has equation (x − h)² + (y − k)² + (z − l)² = r². With centre (−2, 3, −4), the brackets are (x + 2), (y − 3) and (z + 4). The right side is 9² = 81.",
+    "wrong": {
+     "A": "The signs are reversed and the radius has not been squared.",
+     "B": "The radius has not been squared.",
+     "C": "The signs are reversed, so the centre would be (2, −3, 4)."
+    },
+    "key": [
+     "Equation of a sphere"
+    ],
+    "summary": "(x + 2)² + (y − 3)² + (z + 4)² = 81."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Forces",
+    "why": "The vertical parts, 4 cos 30° up and 4 cos 30° down, cancel. The horizontal parts add: 2 × 4 sin 30° = 4 N. Then a = F/m = 4/2 = 2 m s⁻².",
+    "wrong": {
+     "B": "This uses cos 30° for the horizontal parts, but the angle is measured from the vertical axis.",
+     "C": "4 N is the net force; it still has to be divided by the mass of 2 kg.",
+     "D": "This uses cos 30° and also forgets to divide by the mass."
+    },
+    "key": [
+     "Resolving forces",
+     "Newton’s second law"
+    ],
+    "summary": "Net force 4 N on 2 kg gives 2 m s⁻²."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Integration by substitution",
+    "why": "With u = tan(x), du = sec²(x) dx. The integral becomes ∫u du = ½u² + c. Substituting back gives ½tan²(x) + c.",
+    "wrong": {
+     "A": "The square is missing: ∫u du is ½u², not ½u.",
+     "C": "This is the integral of sec²(x) alone.",
+     "D": "The factor ½ from integrating u is missing."
+    },
+    "key": [
+     "Substitution",
+     "Derivative of tan(x)"
+    ],
+    "summary": "∫u du = ½tan²(x) + c."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Sample means",
+    "why": "The mean of the sampling distribution equals the population mean, 36. Its standard deviation is σ/√n = 4/√9 = 4/3.",
+    "wrong": {
+     "A": "The mean should be 36, and the spread divides by √9, not 9.",
+     "B": "4 is the population standard deviation, not the mean.",
+     "C": "4/9 divides by n instead of √n."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "Mean 36, standard deviation 4/√9 = 4/3."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Planes",
+    "why": "In ax + by + cz = d, the normal vector is (a, b, c). Here the equation is 1x + 0y − 2z = 5. So a normal is (1, 0, −2).",
+    "wrong": {
+     "A": "The missing y term means the second component is 0, and 5 is not part of the normal.",
+     "B": "The z coefficient is −2, not 2.",
+     "D": "The −2 belongs to z, not y, and the constant is not part of the normal."
+    },
+    "key": [
+     "Normal vector"
+    ],
+    "summary": "Read the coefficients of x, y and z."
+   }
+  ],
+  "2022|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Complex numbers",
+    "why": "If z² = ai, then (−z)² = ai as well, so the two solutions are negatives of each other. The negative of −2 − 2i is 2 + 2i. Check: (2 + 2i)² = 8i and (−2 − 2i)² = 8i.",
+    "wrong": {
+     "A": "This is the negative of a·i, not a solution for z.",
+     "B": "This is the conjugate, but its square is −8i.",
+     "D": "8i is the value of z², not of z."
+    },
+    "key": [
+     "Square roots of a complex number"
+    ],
+    "summary": "The other square root is −z = 2 + 2i."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Matrices and ranking",
+    "why": "Add the entries in each row of M + M² + M³ to get a score for each team. A calculator gives P 59, Q 61, R 38, S 97 and T 37. From highest to lowest the order is S, Q, P, R, T.",
+    "wrong": {
+     "B": "R (38) finishes just ahead of T (37).",
+     "C": "Q (61) finishes ahead of P (59), and R ahead of T.",
+     "D": "Q (61) finishes ahead of P (59) once second- and third-order results count."
+    },
+    "key": [
+     "Dominance matrix",
+     "Matrix powers"
+    ],
+    "summary": "Row sums 97, 61, 59, 38, 37: S, Q, P, R, T."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Differential equations",
+    "why": "Integrating sin(2x)/cos(2x) gives −½ln|cos(2x)| + c. At x = π/5, cos(2π/5) ≈ 0.309, so −½ln(0.309) ≈ 0.59. For y to be 0 there, c must be −0.59.",
+    "wrong": {
+     "A": "The multiplier should be −½, because the chain rule factor 2 is divided out.",
+     "B": "The multiplier should be −½, and the constant has the wrong sign.",
+     "D": "The constant has the wrong sign: this would give y = 1.17 at x = π/5."
+    },
+    "key": [
+     "Integration",
+     "Initial conditions"
+    ],
+    "summary": "c = ½ln(cos 2π/5) ≈ −0.59."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Exponential distribution",
+    "why": "The mean is 1/λ = 15, so λ = 1/15. For an exponential variable P(X > x) = e^(−λx). So P(8 ≤ X ≤ 17) = e^(−8/15) − e^(−17/15) ≈ 0.587 − 0.322 = 0.26.",
+    "key": [
+     "Exponential distribution"
+    ],
+    "summary": "e^(−8/15) − e^(−17/15) ≈ 0.26."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "The interval is x̄ ± z s/√n. The margin is 1.5 × 0.14/√50 ≈ 0.03. So the interval is 1.52 ± 0.03, or ($1.49, $1.55).",
+    "wrong": {
+     "B": "A margin of 0.04 matches z = 1.96, not z = 1.5."
+    },
+    "key": [
+     "Confidence interval for a mean"
+    ],
+    "summary": "1.52 ± 0.03 = ($1.49, $1.55)."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Momentum",
+    "why": "Momentum is mass times velocity. At t = 3, v = 9 + 24 − 9 = 24 m/s. So p = 4 × 24 = 96 kg m s⁻¹.",
+    "wrong": {
+     "A": "24 is the velocity; it still has to be multiplied by the mass."
+    },
+    "key": [
+     "Momentum",
+     "Substitution"
+    ],
+    "summary": "p = 4 × 24 = 96 kg m s⁻¹."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Vector product",
+    "why": "Both vectors lie in the i–j plane, so a × b = (3n + 2)(n − 2) k. Setting this equal to 1 − 2n gives 3n² − 4n − 4 = 1 − 2n. That simplifies to 3n² − 2n − 5 = 0, or (3n − 5)(n + 1) = 0, so n = −1 or 5/3.",
+    "wrong": {
+     "C": "The signs are reversed: these are the solutions of 3n² + 2n − 5 = 0."
+    },
+    "key": [
+     "Cross product",
+     "Quadratic equations"
+    ],
+    "summary": "(3n − 5)(n + 1) = 0."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Implicit differentiation",
+    "why": "Differentiating both sides gives 2y(dy/dx) − 3 = 0, so dy/dx = 3/(2y). At y = 2√2 this is 3/(4√2) ≈ 0.53.",
+    "wrong": {
+     "C": "This leaves out the 2 from differentiating y²."
+    },
+    "key": [
+     "Implicit differentiation",
+     "Gradient of a tangent"
+    ],
+    "summary": "dy/dx = 3/(2y) ≈ 0.53."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Matrix equations",
+    "why": "X is on the left, so multiply on the right by the inverse: X = BA⁻¹. Technology gives the matrix in option A. You can check by multiplying: the first row (0, 1, 1) adds rows 2 and 3 of A to give (1, 2, 2).",
+    "wrong": {
+     "B": "Its first row times A gives (−1, 0, 0), not (1, 2, 2).",
+     "C": "This multiplies A by B instead of using the inverse.",
+     "D": "This multiplies B by A instead of using the inverse."
+    },
+    "key": [
+     "Inverse matrix",
+     "Order of multiplication"
+    ],
+    "summary": "X = BA⁻¹."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is 1.47/√45 ≈ 0.219. The z-score of 4 is (4 − 3.79)/0.219 ≈ 0.96. Then P(Z > 0.96) ≈ 0.17.",
+    "wrong": {
+     "C": "0.83 is the probability of being below 4.",
+     "D": "0.96 is the z-score, not the probability."
+    },
+    "key": [
+     "Distribution of sample means",
+     "z-scores"
+    ],
+    "summary": "z ≈ 0.96, so P(X̄ > 4) ≈ 0.17."
+   }
+  ],
+  "2024|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "The confidence level describes the long-run success rate of the method. If many 90% intervals are built from random samples, about 90% of them will capture μ. Random variation means the share is only approximate.",
+    "wrong": {
+     "B": "Nothing pushes the long-run share above 90%.",
+     "C": "Nothing pushes the long-run share below 90%.",
+     "D": "Sampling is random, so an exact 90% cannot be promised."
+    },
+    "key": [
+     "Meaning of confidence level"
+    ],
+    "summary": "About 90% of 90% intervals contain μ."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Partial fractions",
+    "why": "Multiply both sides by x(x − 2) to get Ax + 3(x − 2) = x − 6. Comparing the coefficients of x gives A + 3 = 1, so A = −2. The constants also match, because 3 × (−2) = −6.",
+    "wrong": {
+     "C": "The sign is wrong: A + 3 = 1 gives a negative value.",
+     "D": "This comes from adding 3 to 1 instead of subtracting."
+    },
+    "key": [
+     "Partial fractions",
+     "Equating coefficients"
+    ],
+    "summary": "A + 3 = 1, so A = −2."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Mathematical induction",
+    "why": "Replace n with k + 1 on both sides. The sum now runs to k + 1, but its term is still 2j − 1. The right side is (k + 1)² = k² + 2k + 1.",
+    "wrong": {
+     "B": "The term must keep the counter j; 2k + 1 does not change as j runs.",
+     "C": "(k + 1)² expands to k² + 2k + 1, so the 2k is missing.",
+     "D": "The term should be 2j − 1 and the expansion is missing 2k."
+    },
+    "key": [
+     "Inductive step",
+     "Sigma notation"
+    ],
+    "summary": "Σ(2j − 1) to k + 1 equals (k + 1)²."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Vector equation of a plane",
+    "why": "A plane through point a with normal n has equation r · n = a · n. Here n = (1, 1, 2) and a = (1, 3, 1). Option B dots both r and the point with the normal.",
+    "wrong": {
+     "A": "This dots r with the point instead of the normal.",
+     "C": "A plane uses the dot product, and r is paired with the wrong vector.",
+     "D": "r × n = a × n describes a line parallel to n, not a plane."
+    },
+    "key": [
+     "Normal vector",
+     "r · n = a · n"
+    ],
+    "summary": "r · (1, 1, 2) = (1, 3, 1) · (1, 1, 2)."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Gaussian elimination",
+    "why": "The second row of the matrix stands for 0x + 2y + 0z = 5. Dividing by 2 gives y = 5/2. No back-substitution is needed because x and z have zero coefficients in that row.",
+    "wrong": {
+     "A": "This is the fraction upside down.",
+     "B": "2/3 is the value of z, from the third row."
+    },
+    "key": [
+     "Augmented matrix",
+     "Row equations"
+    ],
+    "summary": "2y = 5, so y = 5/2."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Dominance matrices",
+    "why": "Each pair meets once, so work out Q's two wins from the other rows. Row P shows that P beat Q, so Q lost that game. R's only win was over S, and S's only win was over P, so Q must have beaten both R and S. Row Q is therefore 0 0 1 1.",
+    "wrong": {
+     "A": "This says Q beat P, but P already beat Q.",
+     "C": "This gives Q only one win, but Q won twice.",
+     "D": "The second entry says Q beat itself, which is impossible."
+    },
+    "key": [
+     "Dominance matrix"
+    ],
+    "summary": "Q lost to P but beat R and S: row 0 0 1 1."
+   },
+   {
+    "n": 7,
+    "answer": "D",
+    "area": "Vectors",
+    "why": "BC is a scalar multiple of AB, so the two vectors are parallel. They also share the point B. That means A, B and C lie on one straight line.",
+    "wrong": {
+     "A": "It is the other way round: BC is twice as long as AB.",
+     "B": "Scalar multiples are parallel, not perpendicular.",
+     "C": "Points on one line lie in infinitely many planes, not just one."
+    },
+    "key": [
+     "Parallel vectors",
+     "Collinear points"
+    ],
+    "summary": "Parallel vectors with a common point mean collinear points."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Complex numbers",
+    "why": "By De Moivre’s theorem, cube the modulus and multiply the argument by 3. That gives z³ = 2³ cis(3 × π/3) = 8 cis(π). Since cis(π) = −1, z³ = −8.",
+    "wrong": {
+     "B": "The modulus must be cubed (2³ = 8), not multiplied by 3.",
+     "C": "The modulus should be 8, and cis(π) is −1.",
+     "D": "cis(π) equals −1, so the result is negative."
+    },
+    "key": [
+     "De Moivre’s theorem",
+     "Polar form"
+    ],
+    "summary": "z³ = 8 cis(π) = −8."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Integration using identities",
+    "why": "The identity cos(2x) = 1 − 2sin²(x) rearranges to 2sin²(x) = 1 − cos(2x). Integrating term by term gives x − sin(2x)/2 + c.",
+    "wrong": {
+     "A": "Integrating cos(2x) divides by 2; it does not multiply by 2.",
+     "B": "The sign is wrong and the factor should be ½, not 2.",
+     "D": "This is the integral of 2cos²(x), which equals 1 + cos(2x)."
+    },
+    "key": [
+     "Double-angle identity",
+     "Integration"
+    ],
+    "summary": "∫(1 − cos 2x) dx = x − sin(2x)/2 + c."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Complex polynomials",
+    "why": "Expand (z − i)(z² + biz + 2) and look at the z² terms: biz² − iz² = (b − 1)i z². This must equal −2i z², so b − 1 = −2 and b = −1. The z terms agree: 2 − bi² = 2 + b = 1.",
+    "wrong": {
+     "A": "With b = 2 the z² coefficient would be i, not −2i.",
+     "B": "With b = 1 the z² terms would cancel.",
+     "D": "This matches b to −2 directly and forgets the −i z² term."
+    },
+    "key": [
+     "Equating coefficients",
+     "Factorising"
+    ],
+    "summary": "b − 1 = −2, so b = −1."
+   }
+  ],
+  "2021|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Statistics",
+    "why": "A parameter describes the whole population. The Greek letter μ stands for the population mean. The letters s and x̄ are worked out from a sample.",
+    "wrong": {
+     "A": "s is the standard deviation of a sample, so it is a statistic.",
+     "C": "x̄ is the mean of a sample, so it is a statistic.",
+     "D": "z is a standard score, not a description of a population."
+    },
+    "key": [
+     "Parameter",
+     "Statistic"
+    ],
+    "summary": "μ is the population mean."
+   },
+   {
+    "n": 2,
+    "answer": "A",
+    "area": "Complex polynomials",
+    "why": "By the remainder theorem, the remainder is P(i). Work term by term: i³ = −i and −i × i² = +i, which cancel. That leaves −i − i = −2i.",
+    "wrong": {
+     "B": "A remainder of 0 would mean z − i is a factor, but P(i) = −2i.",
+     "C": "The sign is wrong."
+    },
+    "key": [
+     "Remainder theorem"
+    ],
+    "summary": "P(i) = −i + i − i − i = −2i."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Vector calculus",
+    "why": "Integrate each component of the velocity. ∫e^(−2t) dt = −½e^(−2t) and, for t > 0, ∫1/t dt = ln(t). So r(t) could be −½e^(−2t) i + ln(t) k.",
+    "wrong": {
+     "A": "−2e^(−2t) comes from differentiating the first component.",
+     "B": "Both components were differentiated instead of integrated.",
+     "D": "−1/t² is the derivative of 1/t, not its integral."
+    },
+    "key": [
+     "Integrating vectors"
+    ],
+    "summary": "−½e^(−2t) i + ln(t) k."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is σ/√n. With σ = 100 and n = 4, it is 100/√4 = 100/2 = 50.",
+    "wrong": {
+     "A": "25 divides by 4 instead of √4.",
+     "D": "100 is the spread for single packets, not for means of four."
+    },
+    "key": [
+     "Standard deviation of the sample mean"
+    ],
+    "summary": "100/√4 = 50."
+   },
+   {
+    "n": 6,
+    "answer": "C",
+    "area": "Complex numbers",
+    "why": "|z| is the distance from 0 and |z − 2| is the distance from 2. Points equally far from both lie on the perpendicular bisector of the segment from 0 to 2. That is the vertical line Re(z) = 1.",
+    "wrong": {
+     "A": "This horizontal line would come from |z| = |z − 2i|.",
+     "B": "This horizontal line would come from |z| = |z + 2i|.",
+     "D": "Re(z) = −1 would come from |z| = |z + 2|."
+    },
+    "key": [
+     "Modulus as distance",
+     "Perpendicular bisector"
+    ],
+    "summary": "Equal distance from 0 and 2 means Re(z) = 1."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "A confidence interval for μ is built around the sample mean, not the claimed mean. The sample mean is 600 g, so the interval must be centred on 600. Only option B is centred there.",
+    "wrong": {
+     "A": "600 is at the right-hand end, not in the centre.",
+     "C": "600 is at the left-hand end, not in the centre.",
+     "D": "This is centred on the claimed mean of 660 g."
+    },
+    "key": [
+     "Sample mean",
+     "Margin of error"
+    ],
+    "summary": "The interval is centred on x̄ = 600."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Mathematical induction",
+    "why": "The assumption is the statement with n replaced by k. The upper limit becomes k and the right side becomes k × 3ᵏ. The counter r inside the sum stays as it is.",
+    "wrong": {
+     "A": "The terms must keep r; replacing it with k makes every term the same.",
+     "B": "The terms should keep r, and the right side should use k.",
+     "D": "r is only the counter, so it cannot appear on the right side."
+    },
+    "key": [
+     "Inductive assumption",
+     "Sigma notation"
+    ],
+    "summary": "Replace n with k, but keep r."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Slope fields",
+    "why": "Starting from (3, −5), follow the slopes to the left. They are steep and negative at first, so the curve rises quickly as you go back towards x = 1. Solving the equation gives y = x² + 2x + 2 − 1.095eˣ, which is about 4.5 at x = −2.9. That matches point P.",
+    "wrong": {
+     "B": "At x = 3.3 the curve is already down near −10, far below Q.",
+     "C": "At x = −4.1 the curve is already above 10, far higher than R.",
+     "D": "At x = 1.3 the curve is at about 2.3, well above S."
+    },
+    "key": [
+     "Slope field",
+     "Solution curve"
+    ],
+    "summary": "The solution curve passes through about (−2.9, 4.5)."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Sampling distributions",
+    "why": "Sample means cluster around the population mean, 3.5. With samples of 40, their distribution is close to a symmetric bell shape and quite narrow. Histogram D is centred on 3.5 and is roughly symmetric with a small spread.",
+    "wrong": {
+     "A": "The spread is as wide as the original data, but means of 40 households vary much less.",
+     "B": "This is centred on 3.4 instead of 3.5.",
+     "C": "This is lopsided and its average is above 3.5."
+    },
+    "key": [
+     "Central limit theorem",
+     "Standard error"
+    ],
+    "summary": "Centred on 3.5, symmetric and narrow."
+   }
+  ],
+  "2021|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "About 90% of 90% confidence intervals contain the true mean. One interval is made each day for 30 days, so the expected number is 0.90 × 30 = 27. The sample size of 20 does not change this.",
+    "wrong": {
+     "A": "3 is the number expected to miss the mean.",
+     "B": "18 is 90% of the 20 pizzas, not of the 30 intervals.",
+     "D": "Some intervals are expected to miss, so not all 30 will contain it."
+    },
+    "key": [
+     "Meaning of confidence level"
+    ],
+    "summary": "0.90 × 30 = 27."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Area between curves",
+    "why": "First find where the curves meet: technology gives x ≈ ±2.617. The cosine curve is on top, so integrate 2cos(x/2) − ⅓sec(x/3) between these values. The result is about 5.71 units².",
+    "key": [
+     "Area between curves",
+     "Solving with technology"
+    ],
+    "summary": "The integral from −2.617 to 2.617 is about 5.71."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Mathematical induction",
+    "why": "Test n = 1 in each statement. In A, x² − y² = (x + y)(x − y), which is divisible by x + y. So its initial statement is true.",
+    "wrong": {
+     "B": "At n = 1 the right side is 4/6, but the left side is 1.",
+     "C": "At n = 1 the value is 8 + 27 = 35, which is not divisible by 3.",
+     "D": "At n = 1 the left side is 1/3 but the right side is 1/2."
+    },
+    "key": [
+     "Initial statement",
+     "Difference of squares"
+    ],
+    "summary": "x² − y² has the factor x + y."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Sample means",
+    "why": "The standard deviation of the sample mean is 6/√35 ≈ 1.014. The limits 38 and 40 are 1 minute either side of 39, so z = ±1/1.014 ≈ ±0.986. Then P(−0.986 < Z < 0.986) ≈ 0.68.",
+    "wrong": {
+     "A": "0.13 uses σ = 6 without dividing by √35.",
+     "B": "0.16 is about the size of one tail only.",
+     "D": "0.84 is about P(Z < 0.986), which includes the lower tail."
+    },
+    "key": [
+     "Distribution of sample means"
+    ],
+    "summary": "z ≈ ±0.986, so the probability is about 0.68."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Vector product",
+    "why": "The cross product of two vectors in a plane is normal to that plane. (1, 3, 0) × (1, 0, 2) = (3×2 − 0×0, 0×1 − 1×2, 1×0 − 3×1) = (6, −2, −3).",
+    "wrong": {
+     "A": "Its dot product with (1, 3, 0) is 12, not 0.",
+     "B": "Its dot product with (1, 3, 0) is 12, not 0.",
+     "C": "Its dot product with (1, 0, 2) is 12, not 0."
+    },
+    "key": [
+     "Cross product",
+     "Normal vector"
+    ],
+    "summary": "The normal is 6i − 2j − 3k."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Spheres",
+    "why": "Complete the square: (x + 1)² − 1 + (y − 1)² − 1 + z² = 7. So (x + 1)² + (y − 1)² + z² = 9. The centre is (−1, 1, 0) and the radius is √9 = 3.",
+    "wrong": {
+     "B": "9 is the square of the radius.",
+     "C": "The signs of the centre are reversed.",
+     "D": "The signs of the centre are reversed and 9 is the radius squared."
+    },
+    "key": [
+     "Completing the square",
+     "Equation of a sphere"
+    ],
+    "summary": "Centre (−1, 1, 0), radius 3."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Vectors in three dimensions",
+    "why": "The altitude angle is measured up from the x–y plane. The horizontal distance is √(3² + 4²) = 5 and the height is 6. So φ = tan⁻¹(6/5) ≈ 0.88 radians.",
+    "wrong": {
+     "C": "0.69 is the angle from the z-axis, tan⁻¹(5/6).",
+     "A": "0.93 is tan⁻¹(4/3), which is the direction within the x–y plane."
+    },
+    "key": [
+     "Altitude angle",
+     "Pythagoras in 3D"
+    ],
+    "summary": "tan⁻¹(6/5) ≈ 0.88."
+   },
+   {
+    "n": 8,
+    "answer": "B",
+    "area": "Complex numbers",
+    "why": "By De Moivre’s theorem, (cis(π/8))⁻² = cis(−π/4). Its imaginary part is sin(−π/4) = −√2/2 ≈ −0.71.",
+    "wrong": {
+     "C": "The power is negative, so the angle and the imaginary part are negative."
+    },
+    "key": [
+     "De Moivre’s theorem",
+     "Imaginary part"
+    ],
+    "summary": "sin(−π/4) ≈ −0.71."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Newton's laws",
+    "why": "Weight acts down and air resistance acts up. The net force is 85 × 9.8 − 62 = 833 − 62 = 771 N downwards. By F = ma, a = 771/85 ≈ 9.07 m s⁻².",
+    "wrong": {
+     "A": "0.73 is 62/85, which ignores the weight."
+    },
+    "key": [
+     "Net force",
+     "F = ma"
+    ],
+    "summary": "a = (833 − 62)/85 ≈ 9.07."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Confidence intervals",
+    "why": "The interval must stay centred on the same sample mean, (209.7 + 221.9)/2 = 215.8. A higher confidence level makes it wider than 12.2. Option B is centred on 215.8 and has a width of 14.6.",
+    "wrong": {
+     "A": "This is wider, but its centre is 214.9, not 215.8.",
+     "C": "This has the right centre but is narrower, so the confidence level would be lower.",
+     "D": "This has the same width and a different centre."
+    },
+    "key": [
+     "Confidence level",
+     "Interval width"
+    ],
+    "summary": "Same centre, wider interval."
+   }
+  ],
+  "2020|Paper 1 · Technology-free": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Partial fractions",
+    "why": "Combine the fractions over (1 + x)(1 − x) = 1 − x². The numerator is −(1 − x) + 2(1 + x) = 3x + 1. Matching this with 3x − A gives A = −1.",
+    "wrong": {
+     "C": "The numerator is 3x + 1, but the question writes it as 3x − A, so A is negative."
+    },
+    "key": [
+     "Partial fractions"
+    ],
+    "summary": "3x + 1 = 3x − A, so A = −1."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Mathematical induction",
+    "why": "Replace n with k + 1 in n(2n − 1)(2n + 1). The factors become k + 1, 2(k + 1) − 1 = 2k + 1 and 2(k + 1) + 1 = 2k + 3.",
+    "wrong": {
+     "A": "2(k + 1) − 1 is 2k + 1, not 2k.",
+     "B": "2(k + 1) − 1 is 2k + 1, not 2k.",
+     "C": "2(k + 1) + 1 is 2k + 3, not 2k + 2."
+    },
+    "key": [
+     "Inductive step"
+    ],
+    "summary": "(k + 1)(2k + 1)(2k + 3)."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Statistics and parameters",
+    "why": "The census covers the whole population, so its mean is μ = 35.6. The survey of 500 people is a sample, so its mean is x̄ = 36.1.",
+    "wrong": {
+     "A": "The sample and population means are swapped.",
+     "B": "35.6 comes from the census, so it is μ, not x̄.",
+     "D": "x̄ is right, but the population mean is written μ; X̄ is the random variable for the sample mean."
+    },
+    "key": [
+     "Sample mean",
+     "Population mean"
+    ],
+    "summary": "Census → μ = 35.6; sample → x̄ = 36.1."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Vectors in three dimensions",
+    "why": "Read the coordinates from the diagram: A is (0, 5, 20) and B is (10, 12, 0). Average each coordinate to get the midpoint: (5, 8.5, 10).",
+    "wrong": {
+     "B": "The y and z values have been swapped.",
+     "C": "The x and z values have been swapped.",
+     "D": "The three values are in the wrong order."
+    },
+    "key": [
+     "Midpoint",
+     "3D coordinates"
+    ],
+    "summary": "Midpoint = (5, 8.5, 10)."
+   },
+   {
+    "n": 5,
+    "answer": "A",
+    "area": "Integration by substitution",
+    "why": "Let u = 3x² + 5, so du = 6x dx and 4x dx = ⅔du. The integral becomes ⅔∫u³ du = ⅔ × u⁴/4 = u⁴/6. So the answer is (1/6)(3x² + 5)⁴ + c.",
+    "wrong": {
+     "B": "This forgets to divide by the new power, 4.",
+     "C": "The power must go up to 4 when integrating.",
+     "D": "This differentiates part of the expression instead of integrating."
+    },
+    "key": [
+     "Substitution"
+    ],
+    "summary": "⅔ × ¼ = 1/6."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Slope fields",
+    "why": "Check the signs. Slopes are positive on both sides of the y-axis when y > 0, and negative on both sides when y < 0. So the sign follows y and does not depend on the sign of x, which needs y over x².",
+    "wrong": {
+     "A": "5y/x would change sign from one side of the y-axis to the other.",
+     "B": "5y²/x would be negative everywhere on the left.",
+     "D": "5y²/x² is never negative, but the slopes below the x-axis are negative."
+    },
+    "key": [
+     "Slope field",
+     "Sign of the gradient"
+    ],
+    "summary": "Sign follows y only: dy/dx = 5y/x²."
+   },
+   {
+    "n": 8,
+    "answer": "D",
+    "area": "Lines in three dimensions",
+    "why": "The direction from A to B is (1, −6, −4), or equally (−1, 6, 4). Option D uses this direction and the point B(3, −2, 1). Putting in A gives −1/−1 = 6/6 = 4/4 = 1, so A is on the line as well.",
+    "wrong": {
+     "A": "The direction used is the position vector of B, not AB.",
+     "B": "The direction is right, but the point has the wrong signs.",
+     "C": "The point and the direction have been swapped: this line passes through (1, −6, −4) with direction (2, 4, 5)."
+    },
+    "key": [
+     "Cartesian equation of a line",
+     "Direction vector"
+    ],
+    "summary": "Direction (−1, 6, 4) through B."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "The width is 2zs/√n. A larger sample size n makes √n bigger, and a lower confidence level makes z smaller. Both changes shorten the interval.",
+    "wrong": {
+     "A": "A smaller sample widens the interval, which works against the lower confidence level.",
+     "B": "Both of these changes widen the interval.",
+     "D": "A higher confidence level raises z, which works against the larger sample."
+    },
+    "key": [
+     "Width of a confidence interval"
+    ],
+    "summary": "Bigger n and smaller z give a shorter interval."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Complex numbers",
+    "why": "Rewrite the equation as arg(z − (1 − i)) = −π/4. This is a ray starting at 1 − i, which is not included. An angle of −π/4 points down and to the right.",
+    "wrong": {
+     "A": "The starting point is right, but the ray points up at π/4.",
+     "C": "The ray should start at 1 − i, and it points the wrong way.",
+     "D": "The direction is right, but the ray starts at −1 + i instead of 1 − i."
+    },
+    "key": [
+     "Argument",
+     "Rays in the complex plane"
+    ],
+    "summary": "Start at 1 − i, direction −π/4."
+   }
+  ],
+  "2020|Paper 2 · Technology-active": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Momentum",
+    "why": "Differentiate the position to get v = 9t² − 10t + 2. The momentum is 7v = 620, so v ≈ 88.57. Solving 9t² − 10t + 2 = 88.57 gives t ≈ 3.71 s, the only positive solution.",
+    "wrong": {
+     "A": "At t = 1.73 the velocity is only about 11.6 m/s.",
+     "B": "At t = 2.60 the velocity is only about 36.8 m/s."
+    },
+    "key": [
+     "Momentum",
+     "Velocity as a derivative"
+    ],
+    "summary": "7(9t² − 10t + 2) = 620 gives t ≈ 3.71 s."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Leslie matrices",
+    "why": "From the start of 2018 to the start of 2025 is 7 years, so calculate L⁷N₀. Technology gives about 3080, 831 and 310 females in the three age groups. The total is about 4221, which is closest to 4000.",
+    "wrong": {
+     "A": "This is close to the total after only 6 years, about 2850.",
+     "D": "This is close to the total after 8 years, about 6240."
+    },
+    "key": [
+     "Leslie matrix",
+     "Matrix powers"
+    ],
+    "summary": "The total of L⁷N₀ is about 4221."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Sample means",
+    "why": "If 25% of sample means are below 500 g, then 500 g is at z ≈ −0.6745. The standard deviation of the mean is 7.37/√20 ≈ 1.648. So μ = 500 + 0.6745 × 1.648 ≈ 501.11 g.",
+    "wrong": {
+     "A": "498.89 is below 500, so more than half of the means would fall below 500 g.",
+     "D": "504.98 uses 7.37 without dividing by √20."
+    },
+    "key": [
+     "Inverse normal",
+     "Distribution of sample means"
+    ],
+    "summary": "500 + 0.6745 × 7.37/√20 ≈ 501.11 g."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Simple harmonic motion",
+    "why": "Differentiating gives v = −1.32 × (π/2) sin(πt/2). The sine is at most 1, so the maximum speed is 1.32 × π/2 ≈ 2.07 m/s.",
+    "wrong": {
+     "B": "4.15 is 1.32π, which misses the division by 2."
+    },
+    "key": [
+     "Simple harmonic motion",
+     "Maximum speed"
+    ],
+    "summary": "1.32 × π/2 ≈ 2.07 m/s."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Implicit differentiation",
+    "why": "Differentiating y² = 4x gives 2y(dy/dx) = 4, so dy/dx = 2/y. Setting 2/y = 1.36 gives y ≈ 1.471. Then x = y²/4 ≈ 0.54.",
+    "wrong": {
+     "D": "1.47 is the y-coordinate, not the x-coordinate."
+    },
+    "key": [
+     "Implicit differentiation"
+    ],
+    "summary": "y ≈ 1.471, so x = y²/4 ≈ 0.54."
+   },
+   {
+    "n": 6,
+    "answer": "B",
+    "area": "Matrix equations",
+    "why": "X is between two matrices, so use an inverse on each side in the right order: X = A⁻¹CB⁻¹, where A is on the left and B is on the right. Technology gives rows (3, −4) and (−1, 2).",
+    "key": [
+     "Inverse matrices",
+     "Order of multiplication"
+    ],
+    "summary": "X = A⁻¹CB⁻¹."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Confidence intervals",
+    "why": "The gap between the means is 159.7 − 157.0 = 2.7 cm, and s/√n = 8.7/√35 ≈ 1.471. So z must be at least 2.7/1.471 ≈ 1.84, which is about 93% confidence. The smallest listed level above this is 95%.",
+    "wrong": {
+     "A": "At 85%, z ≈ 1.44 and the margin of about 2.1 cm is too small.",
+     "B": "At 90%, z ≈ 1.64 and the margin of about 2.4 cm is too small.",
+     "D": "99% also contains the mean, but it is not the smallest level that does."
+    },
+    "key": [
+     "Confidence level",
+     "Margin of error"
+    ],
+    "summary": "z ≥ 1.84 needs about 93%, so choose 95%."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Complex numbers",
+    "why": "In polar form u = √2 cis(π/4), so u⁵ = 4√2 cis(5π/4) = −4 − 4i. The modulus of v is √(144 + 25) = 13. The real part of u⁵ − |v| is −4 − 13 = −17.",
+    "wrong": {
+     "B": "−4 is the real part of u⁵ only; 13 still has to be subtracted.",
+     "D": "9 comes from adding 13 to −4 instead of subtracting it."
+    },
+    "key": [
+     "De Moivre’s theorem",
+     "Modulus"
+    ],
+    "summary": "−4 − 13 = −17."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Vector motion",
+    "why": "All three components must agree at the same time. The i components give 2t² − 6t = 0, so t = 0 or 3. The k components give t² − 5t + 6 = 0, so t = 2 or 3. Only t = 3 fits both, and both j components are then 18.",
+    "wrong": {
+     "A": "At t = 0 the j components are 3 and 0, so they do not match.",
+     "B": "At t = 1 the i components are −3 and 1, so they do not match.",
+     "C": "At t = 2 the k components match, but the i components are −4 and 0."
+    },
+    "key": [
+     "Collision condition",
+     "Equating components"
+    ],
+    "summary": "All components agree only at t = 3."
+   },
+   {
+    "n": 10,
+    "answer": "A",
+    "area": "Confidence intervals",
+    "why": "The approximate 95% interval is x̄ ± 1.96 s/√n. The margin is 1.96 × 1.2/√10 ≈ 0.74. So the interval is 8.1 ± 0.74, or (7.36, 8.84) minutes.",
+    "wrong": {
+     "B": "This is centred on the claimed mean 8.2, not the sample mean 8.1.",
+     "C": "The margin divides by 10 instead of √10.",
+     "D": "This is centred on 8.2 and divides by 10 instead of √10."
+    },
+    "key": [
+     "Confidence interval for a mean"
+    ],
+    "summary": "8.1 ± 0.74 = (7.36, 8.84)."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

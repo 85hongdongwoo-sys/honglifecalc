@@ -1,0 +1,224 @@
+{
+ "cc": "ca",
+ "lang": "en-CA",
+ "exam": "Mathematics 30–2 Diploma Examination",
+ "slug": "alberta-diploma-math-30-2",
+ "group": "outro",
+ "group_local": "Diploma Examination (Alberta)",
+ "org": "Alberta Education",
+ "official_url": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Copyright the Crown in Right of Alberta (Alberta Education) and its licensors. All rights reserved — special permission to reproduce is given only to Alberta educators, for non-profit educational use. Link + scoring only.",
+  "rehost": false,
+  "src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf"
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Released items (part of the real exam): multiple choice A–D and numerical response. Only questions with one exact answer are marked."
+ },
+ "scale_table_src": null,
+ "todo_local": "2026-12-24: 2021년 8월·2019년 4월에 2019년 1월 공개본 추가 — 공식 PDF 정답표를 두 번 따로 읽어 일치. 2017·2018·2022–2026 공개본 주소는 검색으로 못 찾음. 시험 시간은 공개 문항(일부)이라 넣지 않음.",
+ "checked": "2026-12-24",
+ "rounds": [
+  {
+   "year": 2021,
+   "label_local": "August 2021 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice (MC1–MC24)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response (NR1–NR8)",
+     "from": 25,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+     "label_local": "Released items with answer key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "A",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "B",
+    "C",
+    "A",
+    "D",
+    "num:8342",
+    "num:0.55",
+    "num:40",
+    "-",
+    "num:17.5",
+    "num:7.7",
+    "num:0.79",
+    "num:3.41"
+   ],
+   "annulled": [],
+   "options_per_item": {
+    "28": "num"
+   },
+   "key_src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-august-2021.pdf",
+   "key_checked": "2026-12-24",
+   "notes_local": "Answer sheet numbers 25–32 are NR1–NR8 in the booklet. NR answers with more than one correct answer or 'any order' are not marked here (shown as 'not marked'). The 2 written-response questions are not marked here."
+  },
+  {
+   "year": 2019,
+   "label_local": "April 2019 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice (MC1–MC24)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response (NR1–NR8)",
+     "from": 25,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-april2019.pdf",
+     "label_local": "Released items with answer key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "D",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "A",
+    "C",
+    "C",
+    "B",
+    "D",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "num:4286",
+    "num:7528",
+    "num:10",
+    "num:64",
+    "num:299",
+    "num:1334",
+    "num:22.6",
+    "num:12"
+   ],
+   "annulled": [],
+   "options_per_item": {},
+   "key_src": "https://www.alberta.ca/system/files/edc-mathematics-30-2-released-items-april2019.pdf",
+   "key_checked": "2026-12-24",
+   "notes_local": "Answer sheet numbers 25–32 are NR1–NR8 in the booklet. NR answers with more than one correct answer or 'any order' are not marked here (shown as 'not marked'). The 2 written-response questions are not marked here."
+  },
+  {
+   "year": 2019,
+   "label_local": "January 2019 Diploma Examination – Released Items",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Multiple choice (MC1–MC24)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Numerical response (NR1–NR8)",
+     "from": 25,
+     "to": 32
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-mathematics-30-2-released-materials-2019.pdf",
+     "label_local": "Released items with answer key (Alberta Education)"
+    }
+   ],
+   "key": [
+    "D",
+    "A",
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "D",
+    "B",
+    "D",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "A",
+    "num:478",
+    "num:42",
+    "num:135",
+    "num:525",
+    "num:6226",
+    "-",
+    "num:4.57",
+    "num:2.2"
+   ],
+   "annulled": [],
+   "options_per_item": {
+    "30": "num"
+   },
+   "key_src": "https://www.alberta.ca/system/files/custom_downloaded_images/ed-mathematics-30-2-released-materials-2019.pdf",
+   "key_checked": "2026-12-24",
+   "notes_local": "Answer sheet numbers 25–32 are NR1–NR8 in the booklet. NR answers with more than one correct answer or 'any order' are not marked here (shown as 'not marked'). The 2 written-response questions are not marked here."
+  }
+ ]
+}

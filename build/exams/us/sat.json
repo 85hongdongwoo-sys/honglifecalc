@@ -1,0 +1,27 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "SAT",
+ "slug": "sat",
+ "group": "vestibular",
+ "group_local": "College Admissions",
+ "org": "College Board",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© College Board – link and score tool only",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "지시대로 key=null(링크+점수 계산만). 이번 작업에서 공식 페이지(연습시험·환산표)를 열어 확인하지 못해 주소·형식 모두 비움 — 다음 작업에서 공식 연습시험 페이지와 원점수→환산점수 표 주소를 확인해 채울 것.",
+ "checked": "2026-12-23"
+}

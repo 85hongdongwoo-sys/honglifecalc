@@ -1,0 +1,40 @@
+{
+ "cc": "at",
+ "lang": "de-AT",
+ "exam": "Standardisierte Reife- und Diplomprüfung (Zentralmatura) – Mathematik AHS",
+ "slug": "zentralmatura-mathematik-ahs",
+ "group": "matura",
+ "group_local": "Matura",
+ "org": "Bundesministerium für Bildung (BMB) / IQS",
+ "official_url": "https://www.matura.gv.at/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Aufgaben und Korrekturhefte vom Ministerium veröffentlicht; Lizenz nicht geprüft – nur verlinken",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Teil 1 (Grundkompetenzen, geschlossene Formate) + Teil 2. Notenschlüssel: offizieller Beurteilungsschlüssel noch nicht aus amtlicher Quelle bestätigt."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "Haupttermin 2025 · Teil 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [],
+   "key": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "matura.gv.at는 검색 결과에 안 잡혀 열 수 없었음 → 공식 정답(Korrekturheft) 미확인, key=null. 공식 파일명 KL25_PT1_AHS_MAT_00_DE_LO.pdf(정답)/..._AU.pdf(문제)는 mathago.at(민간 미러)에만 보여서 쓰지 않음. 2025/26 신형식(Teil 1 18점 120분, Teil 2 24점 150분, 37–42 Sehr gut … 0–19,5 Nicht genügend)은 Beratungsgruppe '제안서'(bgm.univie.ac.at, 2021)에만 있어 확정값으로 넣지 않음 — BMB 공식 Handreichung으로 확인 필요. 사용자에게 matura.gv.at 다운로드 페이지 주소를 직접 받아야 함. 응시자 수: statistik.at sRDP Haupttermin 2025 PDF 있음(미열람). | 2026-12-24 재확인: matura.gv.at 는 이 작업 환경에서 열리지 않음(프록시 403, WebFetch robots.txt 읽기 실패). 공식 Korrekturheft 와 회차별 대조가 불가해 공개하지 않음(key_checked 없음). 민간 사본(mathago.at 등)은 공식 대조 자료로 쓰지 않음. 사용자가 www.matura.gv.at 접속을 허용하면 Haupttermin·Herbsttermin·Wintertermin 회차별 Korrekturheft 로 정답을 넣고 이용 조건(재게시 가능 여부) 확인 후 ready.json 에 올릴 것. 시험 날짜: 2027 Wintertermin·Haupttermin 은 BGBl. II Nr. 19/2025(RIS) 에서 확인해 at.json upcoming 에 넣음.",
+ "checked": "2026-12-24",
+ "abbr": "SRDP"
+}

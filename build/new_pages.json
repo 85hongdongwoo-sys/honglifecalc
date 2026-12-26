@@ -1,0 +1,415 @@
+[
+{
+"url": "/de/ladesaeulen-karte.html",
+"hub": "/de/index.html",
+"after": "/de/spritkosten-rechner.html",
+"label": "Ladesäulen-Karte & Ladekosten-Rechner"
+},
+{
+"url": "/fr/carte-bornes-recharge.html",
+"hub": "/fr/index.html",
+"after": "/fr/calcul-cout-carburant.html",
+"label": "Carte des bornes de recharge & coût de recharge"
+},
+{
+"url": "/zh/travel-budget-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/loan-calculator.html",
+"label": "旅游预算计算器"
+},
+{
+"url": "/pl/iq/iq-70-co-oznacza.html",
+"hub": "/pl/iq/index.html",
+"after": "/pl/iq/iq-75-co-oznacza.html",
+"label": "IQ 70 – co oznacza?"
+},
+{
+"url": "/en/korea-f-2-7-visa-points-calculator.html",
+"hub": "/en/index.html",
+"after": "/en/korea-severance-pay-calculator.html",
+"label": "Korea F-2-7 Visa Points"
+},
+{
+"url": "/ko/science/moon-distance.html",
+"hub": "/ko/index.html",
+"after": "/ko/science/",
+"label": "달까지 거리 실시간"
+},
+{
+"url": "/uk/ev-charging-carbon-calculator.html",
+"hub": "/uk/index.html",
+"after": "/uk/electricity-cost-calculator.html",
+"label": "Best Time to Charge an EV (live grid carbon)"
+},
+{
+"url": "/de/dynamischer-stromtarif-rechner.html",
+"hub": "/de/index.html",
+"after": "/de/stromkosten-rechner.html",
+"label": "Dynamischer Stromtarif-Rechner (Börsenstrompreis live)"
+},
+{
+"url": "/uk/london-driving-cost-traffic-cameras.html",
+"hub": "/uk/index.html",
+"after": "/uk/fuel-cost-calculator.html",
+"label": "London Driving Cost & Live Traffic Cameras"
+},
+{
+"url": "/sg/jb-trip-cost-causeway-cameras.html",
+"hub": "/sg/index.html",
+"after": "/sg/fuel-cost-calculator.html",
+"label": "Drive to JB: Trip Cost & Live Checkpoint Cameras"
+},
+{
+"url": "/us/bad-weather-drive-time-radar.html",
+"hub": "/us/index.html",
+"after": "/us/fuel-cost-calculator.html",
+"label": "Bad-Weather Drive Time & Live Radar"
+},
+{
+"url": "/ca/bc-mountain-pass-trip-cameras.html",
+"hub": "/ca/index.html",
+"after": "/ca/cra-mileage-rate-calculator.html",
+"label": "BC Mountain Pass Trip Planner & Live Cameras"
+},
+{
+"url": "/fr/carburant-moins-cher-autour-de-moi.html",
+"hub": "/fr/index.html",
+"after": "/fr/calcul-cout-carburant.html",
+"label": "Carburant le moins cher autour de moi (prix en direct)"
+},
+{
+"url": "/dk/hvornaar-er-stroemmen-billigst.html",
+"hub": "/dk/index.html",
+"after": "/dk/beregn-elforbrug.html",
+"label": "Hvornår er strømmen billigst? (elpris time for time)"
+},
+{
+"url": "/jp/sotoboshi-calendar.html",
+"hub": "/jp/index.html",
+"after": "/jp/denkidai-keisan.html",
+"label": "外干しカレンダー（週間天気で乾燥機代の節約）"
+},
+{
+"url": "/uk/washing-drying-forecast.html",
+"hub": "/uk/index.html",
+"after": "/uk/electricity-cost-calculator.html",
+"label": "Washing Line Drying Forecast (will my washing dry?)"
+},
+{
+"url": "/us/wind-chill-frostbite-forecast.html",
+"hub": "/us/index.html",
+"after": "/us/electricity-cost-calculator.html",
+"label": "Wind Chill & Frostbite Time Forecast (NWS live)"
+},
+{
+"url": "/us/white-christmas-chance.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "White Christmas Chance by City (NOAA, 30 years)"
+},
+{
+"url": "/us/santa-speed-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "How Fast Does Santa Fly? Santa Speed Calculator"
+},
+{
+"url": "/us/turkey-cooking-time-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/wind-chill-frostbite-forecast.html",
+"label": "Turkey Thawing & Cooking Time Calculator (USDA)"
+},
+{
+"url": "/arg/calculadora-alquileres.html",
+"hub": "/arg/index.html",
+"after": "/arg/calculadora-indemnizacion-despido.html",
+"label": "Calculadora de alquileres (IPC / ICL, datos BCRA en vivo)"
+},
+{
+"url": "/de/mindestlohn-2027.html",
+"hub": "/de/index.html",
+"after": "/de/stundenlohn-rechner.html",
+"label": "Mindestlohn 2027: 14,60 € (Monatslohn & Minijob 633 €)"
+},
+{
+"url": "/ko/widget/index.html",
+"hub": "/ko/index.html",
+"after": "gw-pay.html",
+"label": "공무원 봉급 위젯·API (내 블로그에 붙이기)"
+},
+{
+"url": "/ko/graphing-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/index.html",
+"label": "그래프 계산기"
+},
+{
+"url": "/us/2027-paycheck-calculator.html",
+"hub": "/us/index.html",
+"after": "/us/paycheck-calculator.html",
+"label": "Paycheck calculator 2027",
+"from": [
+"/us/paycheck-calculator.html",
+"/us/bonus-tax-calculator.html",
+"/us/2027-tax-brackets.html",
+"/us/2027-pay-changes.html",
+"/us/fica-tax-calculator.html",
+"/us/hourly-to-salary-calculator.html"
+],
+"callout": "💵 <b>New for 2027:</b> see your take-home pay with the 2027 brackets, $16,600 standard deduction and $192,300 Social Security cap — 2026 vs 2027 side by side →"
+},
+{
+"url": "/ko/grade-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/index.html",
+"label": "채점 계산기 (점수·등급 바로 계산)"
+},
+{
+"url": "/uk/crime-rate-by-postcode.html",
+"hub": "/uk/index.html",
+"after": "/uk/washing-drying-forecast.html",
+"label": "Crime Rate by Postcode (crime near me map)"
+},
+{
+"url": "/in/rahu-kaal-today.html",
+"hub": "/in/index.html",
+"after": "/in/electricity-cost-calculator.html",
+"label": "Rahu Kaal Today & Choghadiya (live clock, your city)"
+},
+{
+"url": "/zh/retirement-age-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/retirement-savings-calculator.html",
+"label": "退休年龄计算器（延迟退休 2027）",
+"from": [
+"/zh/age-calculator.html",
+"/zh/retirement-savings-calculator.html",
+"/zh/money/retirement-fund-needed-calculator.html"
+],
+"callout": "<b>延迟退休后你几岁退休？</b> 输入出生年月，查新的法定退休年龄、退休时间和最低缴费年限（含 2027 年退休对照表）→"
+},
+{
+"url": "/zh/2027-holiday-planner.html",
+"hub": "/zh/index.html",
+"after": "/zh/date-calculator.html",
+"label": "2027年放假安排 · 拼假计算器",
+"from": [
+"/zh/days-between-dates-calculator.html",
+"/zh/date-calculator.html",
+"/zh/travel-budget-calculator.html"
+],
+"callout": "<b>2027 年放假安排已公布：</b>春节放 9 天，请 5 天年假可连休 15 天。用拼假计算器看看你的最佳请假方案 →"
+},
+{
+"url": "/zh/2027-workday-calculator.html",
+"hub": "/zh/index.html",
+"after": "/zh/days-between-dates-calculator.html",
+"label": "工作日计算器（含 2027 调休）",
+"from": [
+"/zh/days-between-dates-calculator.html",
+"/zh/daily-wage-calculator.html",
+"/zh/date-calculator.html"
+],
+"callout": "<b>算工作日要扣节假日、加调休：</b>2027 年共 248 个工作日。用工作日计算器算两个日期之间的工作日 →"
+},
+{
+"url": "/ko/chinese-zodiac-calculator.html",
+"hub": "/ko/index.html",
+"after": "/ko/saju.html",
+"label": "띠 계산기 (출생연도로 띠·오행·간지)",
+"from": [
+"/ko/age-calculator.html",
+"/ko/saju.html",
+"/ko/fortune-2027.html",
+"/ko/zodiac/1958-chinese-zodiac.html"
+],
+"callout": "<b>띠 계산기</b> — 태어난 해만 넣으면 띠·오행·60갑자·나이·궁합을 바로 확인하세요 →"
+},
+{
+"url": "/en/chinese-zodiac-calculator.html",
+"hub": "/en/index.html",
+"after": "/en/korean-saju-calculator.html",
+"label": "Chinese Zodiac Calculator (sign, element & age)",
+"from": [
+"/en/age-calculator.html",
+"/en/korean-saju-calculator.html",
+"/en/zodiac/1956-chinese-zodiac.html"
+],
+"callout": "<b>Chinese Zodiac Calculator</b> — enter your birth year for your animal, element, stem-branch year, age &amp; compatibility →"
+},
+{
+"url": "/in/land-area-converter.html",
+"hub": "/in/index.html",
+"after": "/in/unit-price-calculator.html",
+"label": "Land Area Converter (bigha, cent, guntha)"
+},
+{
+"url": "/jp/wareki-seireki.html",
+"hub": "/jp/index.html",
+"after": "/jp/age-calculator.html",
+"label": "和暦・西暦 変換と年齢早見表"
+},
+{
+"url": "/ar/hijri-converter.html",
+"hub": "/ar/index.html",
+"after": "/ar/age-calculator.html",
+"label": "تحويل التاريخ هجري ⇄ ميلادي"
+},
+{
+"url": "/vn/doi-ngay-am-duong.html",
+"hub": "/vn/index.html",
+"after": "/vn/tinh-so-ngay-giua-hai-ngay.html",
+"label": "Đổi ngày âm dương – Lịch âm hôm nay"
+},
+{
+"url": "/br/gerador-qr-code-pix.html",
+"hub": "/br/index.html",
+"after": "/br/cronometro-online.html",
+"label": "Gerador de QR Code Pix"
+},
+{
+"url": "/in/upi-qr-code-generator.html",
+"hub": "/in/index.html",
+"after": "/in/gst-calculator.html",
+"label": "UPI QR Code Generator"
+},
+{
+"url": "/id/pas-foto.html",
+"hub": "/id/index.html",
+"after": "/id/kalkulator-biaya-listrik.html",
+"label": "Pas Foto Online (2x3, 3x4, 4x6)"
+},
+{
+"url": "/jp/shomei-shashin.html",
+"hub": "/jp/index.html",
+"after": "/jp/denkidai-keisan.html",
+"label": "証明写真 作成（サイズ・コンビニ印刷）"
+},
+{
+"url": "/mx/inversion/donde-rinde-mas-mi-dinero.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-cetes.html",
+"label": "Dónde rinde más tu dinero",
+"from": [
+"/mx/calculadora-cetes.html",
+"/mx/cetes/cuanto-gana-10000-en-cetes.html",
+"/mx/aguinaldo/index.html",
+"/mx/calculadora-interes-compuesto.html"
+],
+"callout": "<b>¿Cajita o CETES?</b> Compara con tu monto la Cajita Turbo de Nu, Revolut y Klar contra CETES a 28 días, con topes de $25,000 e ISR →"
+},
+{
+"url": "/mx/embarazo/semanas-de-embarazo.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Semanas de embarazo",
+"from": [
+"/mx/calculadora-incapacidad-maternidad-imss.html"
+],
+"callout": "<b>¿Qué día empieza tu incapacidad?</b> Con tu última regla calcula tus semanas, la fecha probable de parto y el inicio de los 42 días del IMSS →"
+},
+{
+"url": "/mx/salud/imc.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-dosis-mounjaro.html",
+"label": "IMC con la norma mexicana",
+"from": [
+"/mx/calculadora-dosis-mounjaro.html",
+"/mx/calculadora-incapacidad-enfermedad-imss.html"
+],
+"callout": "<b>IMC con la norma mexicana:</b> si mides menos de 1.50 m (mujer) o 1.60 m (hombre), el sobrepeso empieza en 23 →"
+},
+{
+"url": "/mx/matematicas/regla-de-tres.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-promedio-bachillerato.html",
+"label": "Regla de tres",
+"from": [
+"/mx/calculadora-aciertos-examen-admision.html",
+"/mx/calculadora-promedio-bachillerato.html"
+],
+"callout": "<b>Regla de tres paso a paso:</b> directa o inversa, con la operación como en el cuaderno (tortillas, gasolina, recetas, albañiles) →"
+},
+{
+"url": "/mx/matematicas/sacar-porcentaje.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-descuentos.html",
+"label": "Sacar porcentaje",
+"from": [
+"/mx/calculadora-descuentos.html",
+"/mx/calculadora-iva.html",
+"/mx/salario-minimo-2027.html",
+"/mx/aguinaldo/index.html"
+],
+"callout": "<b>Sacar porcentaje:</b> cuánto es el X% de algo, cuánto subió en %, propina entre varios y descuento sobre descuento →"
+},
+{
+"url": "/mx/unidades/pies-a-metros.html",
+"hub": "/mx/index.html",
+"after": "/mx/conversor-divisas.html",
+"label": "Pies a metros",
+"from": [
+"/mx/conversor-divisas.html",
+"/mx/calculadora-gasto-gasolina.html",
+"/mx/salud/imc.html"
+],
+"callout": "<b>Medidas de Estados Unidos:</b> pies a metros, estatura en pies y pulgadas, libras a kilos y galones a litros →"
+},
+{
+"url": "/mx/unidades/fahrenheit-a-celsius.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-consumo-electrico.html",
+"label": "Fahrenheit a Celsius",
+"from": [
+"/mx/conversor-divisas.html",
+"/mx/unidades/pies-a-metros.html",
+"/mx/calculadora-consumo-electrico.html"
+],
+"callout": "<b>Fahrenheit a Celsius:</b> el clima de Estados Unidos, la fiebre en el termómetro y la temperatura del horno en °C →"
+},
+{
+"url": "/mx/embarazo/esquema-de-vacunacion.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Esquema de vacunación",
+"from": [
+"/mx/calculadora-incapacidad-maternidad-imss.html",
+"/mx/embarazo/semanas-de-embarazo.html"
+],
+"callout": "<b>Esquema de vacunación del bebé:</b> con su fecha de nacimiento, el día de cada vacuna y la próxima cita →"
+},
+{
+"url": "/mx/matematicas/probabilidad-melate.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-isr.html",
+"label": "Probabilidad del Melate",
+"from": [
+"/mx/calculadora-isr.html",
+"/mx/declaracion-anual-isr.html",
+"/mx/matematicas/sacar-porcentaje.html"
+],
+"callout": "<b>Premios y probabilidad:</b> cuánto ISR se paga si ganas el Melate (1% o 21%) y la probabilidad exacta de cada premio →"
+},
+{
+"url": "/mx/embarazo/peso-y-talla-bebe.html",
+"hub": "/mx/index.html",
+"after": "/mx/calculadora-incapacidad-maternidad-imss.html",
+"label": "Peso y talla del bebé",
+"from": [
+"/mx/embarazo/semanas-de-embarazo.html",
+"/mx/calculadora-incapacidad-maternidad-imss.html",
+"/mx/salud/imc.html"
+],
+"callout": "<b>Peso y talla del bebé:</b> su percentil y puntuación Z con las tablas de la OMS de la Cartilla →"
+},
+{"url": "/pe/", "hub": "/pe/index.html", "after": "", "label": "Perú"},
+{"url": "/pe/sueldo-neto.html", "hub": "/pe/index.html", "after": "", "label": "Sueldo neto 2026"},
+{"url": "/pe/cts.html", "hub": "/pe/index.html", "after": "", "label": "CTS 2026 y mayo 2027"},
+{"url": "/pe/gratificacion.html", "hub": "/pe/index.html", "after": "", "label": "Gratificación de julio y diciembre"},
+{"url": "/pe/liquidacion.html", "hub": "/pe/index.html", "after": "", "label": "Liquidación por renuncia"},
+{"url": "/pe/despido-arbitrario.html", "hub": "/pe/index.html", "after": "", "label": "Indemnización por despido arbitrario"},
+{"url": "/pe/recibo-por-honorarios.html", "hub": "/pe/index.html", "after": "", "label": "Recibo por honorarios 2026"},
+{"url": "/pe/uit.html", "hub": "/pe/index.html", "after": "", "label": "UIT 2026 en soles"},
+{"url": "/pe/afp-u-onp.html", "hub": "/pe/index.html", "after": "", "label": "AFP u ONP"},
+{"url": "/pe/feriados-2027.html", "hub": "/pe/index.html", "after": "", "label": "Feriados 2027"}
+]

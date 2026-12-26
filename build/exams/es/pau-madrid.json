@@ -1,0 +1,70 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "exam": "Prueba de Acceso a la Universidad (PAU) · Comunidad de Madrid",
+ "slug": "pau-madrid",
+ "group": "vestibular",
+ "group_local": "Acceso a la universidad",
+ "org": "Universidades públicas de la Comunidad de Madrid (UCM)",
+ "official_url": "https://www.ucm.es/modelos-de-examen-y-criterios-generales-de-evaluacion-",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "© Universidad Complutense de Madrid (aviso legal no revisado)",
+  "src": "https://www.ucm.es/aviso-legal",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "Exámenes de desarrollo; nota 0–10 por materia."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2027,
+   "label_local": "Modelos de examen PAU 2027 (orientativos)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ucm.es/file/2027-modelo-leng-y-lit-ort-2025",
+     "label_local": "Lengua Castellana y Literatura II · modelo"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ucm.es/file/2027-modelo-historia-de-espana-1",
+     "label_local": "Historia de España · modelo"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Lengua Castellana y Literatura II",
+     "questions": null,
+     "marks": 10,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.ucm.es/file/ok-criterios-generales-de-correccion-ap-c-o-17-11-2025?ver",
+     "rubric_local": []
+    },
+    {
+     "name_local": "Historia de España",
+     "questions": null,
+     "marks": 10,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.ucm.es/file/ok-criterios-generales-de-correccion-ap-c-o-17-11-2025?ver",
+     "rubric_local": []
+    }
+   ]
+  }
+ ],
+ "todo_local": "UCM 페이지: 'Criterios de corrección 2026-2027 PENDIENTES DE PUBLICACIÓN', 일반 채점기준(2025-2026) 주소는 페이지에서 확인했으나 문서 자체는 못 열어 rubric 비움. 모델 파일 이름에 2025가 있어 연도 표기 확인 필요. 실제 2026 시험지·과목별 criterios 미수집. 다른 자치주(Andalucía, Valencia 등) 미작성. 응시자 수 없음.",
+ "checked": "2026-12-23"
+}

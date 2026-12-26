@@ -1,0 +1,1914 @@
+{
+ "_note": "utworzone przez _make_pl.py — poprawiaj skrypt, nie ten plik",
+ "cc": "pl",
+ "lang": "pl-PL",
+ "country": "Polska",
+ "flag": "🇵🇱",
+ "site_name": "Hong Life",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "pl-PL",
+ "cat_dir": "kategoria",
+ "exam_dir": "egzaminy",
+ "notices_slug": "aktualnosci.html",
+ "faq_slug": "pytania.html",
+ "date_sep": ".",
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Wszystkie",
+  "all_title": "Wszystkie kategorie",
+  "more": "Więcej",
+  "close": "Zamknij",
+  "home": "Strona główna",
+  "search_ph": "Szukaj narzędzia",
+  "search_main_ph": "np. brutto netto, VAT",
+  "search_cat_ph": "Szukaj: {ex}",
+  "search_btn": "Szukaj",
+  "see_subcats": "Podkategorie",
+  "no_result": "Brak wyników w tej kategorii.",
+  "main_h1_html": "<em>Kalkulatory</em> dla Polski",
+  "main_lead": "Brutto–netto, B2B, VAT, L4, zasiłki, kredyt hipoteczny i lokaty – za darmo, bez logowania, także na telefonie.",
+  "cnt_calcs": "kalkulatorów",
+  "cnt_calcs_forms": [
+   "kalkulator",
+   "kalkulatory",
+   "kalkulatorów"
+  ],
+  "cnt_exams": "egzaminów",
+  "cnt_exams_forms": [
+   "egzamin",
+   "egzaminy",
+   "egzaminów"
+  ],
+  "cnt_year": "gdy pojawią się nowe stawki",
+  "mo_aria": "Jak to działa",
+  "mo_steps": [
+   "Krok 1",
+   "Krok 2",
+   "Krok 3"
+  ],
+  "mo_t1": "Wpisz swoje dane.",
+  "mo_f1a": "Wynagrodzenie brutto (zł)",
+  "mo_f1a_v": 8000,
+  "mo_f1b": "Rok",
+  "mo_t2": "Wynik od razu.",
+  "mo_f2": "Każdy krok obliczeń widać osobno",
+  "mo_t3": "Zapisz, porównaj, używaj jak aplikacji.",
+  "mo_f3a": "⤓ Aplikacja kategorii",
+  "mo_f3a_v": "Działa też bez internetu",
+  "mo_f3b": "☆ Zapisane",
+  "mo_f3b_v": "Zostają na tym urządzeniu",
+  "sec_new": "Ostatnio zaktualizowane",
+  "sec_new_sd": "Narzędzia, które sprawdziliśmy najpóźniej",
+  "sec_top": "Najczęściej używane",
+  "sec_top_sd": "Za darmo i bez logowania.",
+  "sec_topic": "Według tematu",
+  "sec_topic_sd": "Wybierz to, czym zajmujesz się teraz",
+  "sec_cat": "Według kategorii",
+  "sec_cat_sd": "Wszystkie kategorie dla Polski",
+  "sec_about": "O Hong Life",
+  "about": "Narzędzia liczone według polskich przepisów i stawek (m.in. ustawy o PIT i VAT, Kodeksu pracy oraz zasad ZUS dotyczących składek i zasiłków). Obliczenia działają na Twoim urządzeniu i nie trzeba się logować.",
+  "sec_share": "Zapisz i udostępnij",
+  "share_lead": "Zapisz stronę, żeby łatwo do niej wrócić, albo od razu wyślij ją komuś.",
+  "pick_tag": "Nowość",
+  "pick_btn": "Zobacz →",
+  "use_now": "Przejdź →",
+  "use_now_btn": "Otwórz",
+  "app_btn": "⤓ Pobierz aplikację",
+  "fav_btn": "☆ Zapisz",
+  "fav_on": "★ Zapisano",
+  "share_btn": "↗ Udostępnij",
+  "copied": "Link skopiowany",
+  "insta_tip": "Link skopiowany – wklej go w relacji albo w opisie profilu na Instagramie.",
+  "share_names": {
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "whatsapp": "WhatsApp",
+   "x": "X",
+   "linkedin": "LinkedIn",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-mail",
+   "sms": "SMS",
+   "fav": "☆ Zapisane",
+   "copy": "Kopiuj link"
+  },
+  "chips_card": [
+   "Za darmo",
+   "Bez logowania"
+  ],
+  "chip_top": "Popularne",
+  "uses_default": [
+   "Szybko policzysz na telefonie",
+   "Zapisz i porównaj później"
+  ],
+  "sub_default": "Wpisz dane i od razu zobacz wynik.",
+  "cat_n": "kalkulatorów",
+  "cat_n_forms": [
+   "kalkulator",
+   "kalkulatory",
+   "kalkulatorów"
+  ],
+  "cat_title_n": "narzędzia",
+  "cat_year": "gdy pojawią się nowe stawki",
+  "cat_zero": "logowań",
+  "cat_steps": [
+   "Wpisz swoje dane",
+   "Od razu zobacz wynik",
+   "Zainstaluj aplikację kategorii i korzystaj bez internetu"
+  ],
+  "step_sep": ", ",
+  "sub_type": "Rodzaj",
+  "sub_ex": "Przykłady",
+  "tab_all": "Wszystkie",
+  "tab_calc": "Kalkulatory",
+  "tab_ex": "Przykłady",
+  "sort_top": "Najpopularniejsze",
+  "sort_new": "Najnowsze",
+  "sort_az": "A–Ż",
+  "saved_h": "⭐ Moje zapisane",
+  "saved_empty": "Kliknij ☆ Zapisz przy narzędziu, a pojawi się tutaj.",
+  "saved_note": "Zapisane tylko na tym urządzeniu.",
+  "other_cats": "Inne kategorie",
+  "about_cat": "O tej kategorii",
+  "en_more": "Więcej{n} narzędzi z tej kategorii po angielsku →",
+  "en_only": "W tej kategorii nie ma jeszcze polskich narzędzi. Wersje angielskie znajdziesz tutaj:",
+  "crumb_cat": "Kategoria",
+  "meta_cat": "Kategoria",
+  "meta_where": "Działa na",
+  "meta_where_v": "WWW · Android · iPhone · komputer",
+  "meta_price": "Cena",
+  "meta_price_v": "za darmo · bez logowania",
+  "chip_updated": "Aktualne na {y}",
+  "chip_offline": "Działa też bez internetu",
+  "how_h": "Jak korzystać · 3 kroki",
+  "step_lbl": "KROK {n}",
+  "step1": "Wpisz: {fields}",
+  "step1_default": "Wpisz swoje dane",
+  "step2": "Od razu zobacz wynik, krok po kroku",
+  "step3": "Zapisz albo udostępnij",
+  "flow_now": "(jesteś tutaj)",
+  "flow_h": "Co dalej",
+  "inst_h": "Zainstaluj jako aplikację",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Komputer"
+  ],
+  "inst_android": [
+   "Kliknij ⤓ Pobierz aplikację (albo w Chrome: menu ⋮ → Zainstaluj aplikację)",
+   "Potwierdź przyciskiem „Zainstaluj”",
+   "Ikona „{cat}” pojawi się na ekranie głównym"
+  ],
+  "inst_iphone": [
+   "Otwórz stronę w Safari",
+   "Stuknij Udostępnij (□↑)",
+   "Wybierz „Do ekranu początkowego”"
+  ],
+  "inst_pc": [
+   "Kliknij ikonę instalacji na pasku adresu w Chrome lub Edge",
+   "Albo: menu → Zainstaluj aplikację",
+   "Otwieraj ją z menu Start lub z Docka"
+  ],
+  "app_note": "Aplikacja zbiera narzędzia z kategorii „{cat}” i po pierwszej wizycie działa także bez internetu.",
+  "similar_h": "Podobne narzędzia",
+  "vis": [
+   "Teraz",
+   "Dziś",
+   "Wczoraj"
+  ],
+  "pop_tab": "Popularne",
+  "new_tab": "Nowe",
+  "news_tabs": {
+   "news": "Wiadomości",
+   "dates": "Terminy",
+   "notices": "Aktualności"
+  },
+  "g12_notice": "Aktualności",
+  "g12_notice_s": "Co nowego",
+  "g12_faq": "Pytania",
+  "g12_faq_s": "Odpowiedzi",
+  "g12_req": "Zaproponuj narzędzie",
+  "g12_req_s": "Pomysły",
+  "see_all": "Zobacz wszystkie →",
+  "en_lbl": "Po angielsku",
+  "page_n": "Strona {n}",
+  "notices_h1": "Aktualności i zmiany",
+  "notices_lead": "Strony, które ostatnio sprawdziliśmy, z datą aktualizacji.",
+  "faq_h1": "Najczęstsze pytania",
+  "faq_lead": "Krótkie odpowiedzi o tym, jak działają nasze narzędzia.",
+  "faq": [
+   [
+    "Czy narzędzia są darmowe?",
+    "Tak. Wszystkie narzędzia są bezpłatne i działają bez logowania."
+   ],
+   [
+    "Czy wpisane dane są gdzieś wysyłane?",
+    "Nie. Obliczenia odbywają się bezpośrednio w Twojej przeglądarce."
+   ],
+   [
+    "Skąd pochodzą przepisy i stawki?",
+    "Z oficjalnych źródeł podanych na dole każdej strony – np. Podatki.gov.pl, ZUS, GUS i Narodowego Banku Polskiego."
+   ],
+   [
+    "Czy wynik mogę traktować jak poradę?",
+    "Nie. Wyniki są szacunkowe i nie są poradą podatkową, prawną ani finansową. W razie wątpliwości zapytaj urząd skarbowy, ZUS, pracodawcę albo doradcę."
+   ],
+   [
+    "Jak zapisać narzędzie?",
+    "Kliknij ☆ Zapisz. Narzędzie znajdziesz potem w sekcji „Moje zapisane” na tym urządzeniu."
+   ],
+   [
+    "Znalazłem błąd. Jak go zgłosić?",
+    "Użyj linku „Zgłoś błąd” na dole strony. Poprawimy go tak szybko, jak to możliwe."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Zobacz to narzędzie:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "praca-i-wynagrodzenie",
+   "name": "Praca i wynagrodzenie",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Brutto–netto, nadgodziny, dodatek nocny, odprawa, płaca minimalna i czas pracy.",
+   "about": "Narzędzia do wynagrodzenia na umowie o pracę: ile na rękę z pensji brutto (składki ZUS, składka zdrowotna, zaliczka na PIT), tabele brutto–netto 2026, nadgodziny, dodatek za pracę w nocy, odprawa przy zwolnieniu, płaca minimalna 2027, godziny pracy i roczny dochód. Stawki są na 2026 r. i zmienią się, gdy pojawią się kwoty na 2027 r.",
+   "ex": "brutto netto",
+   "subcats": [
+    [
+     "Brutto–netto",
+     "wynagrodz|brutto|netto|placa-minimalna"
+    ],
+    [
+     "Nadgodziny i noc",
+     "nadgodzin|nocnego"
+    ],
+    [
+     "Odprawa",
+     "odprawy"
+    ],
+    [
+     "Czas pracy",
+     "godzin|godziny"
+    ]
+   ],
+   "examples": [
+    [
+     "Według kwoty brutto",
+     "/wynagrodzenie/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Podatki i składki",
+     [
+      [
+       "Podatki.gov.pl",
+       "https://www.podatki.gov.pl/"
+      ],
+      [
+       "ZUS",
+       "https://www.zus.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "podatki-i-vat",
+   "name": "Podatki i VAT",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "VAT netto–brutto, PCC przy zakupie mieszkania, ulga na dzieci i podatek Belki.",
+   "about": "Policz VAT (23 %, 8 %, 5 %) w obie strony, podatek od czynności cywilnoprawnych (PCC) przy zakupie mieszkania lub domu na rynku wtórnym, ulgę prorodzinną w PIT oraz podatek od zysków z lokat – według stawek obowiązujących w 2026 r.",
+   "ex": "VAT",
+   "subcats": [
+    [
+     "VAT",
+     "vat"
+    ],
+    [
+     "PCC",
+     "pcc"
+    ],
+    [
+     "PIT i ulgi",
+     "ulgi|belki"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Podatki",
+     [
+      [
+       "Podatki.gov.pl",
+       "https://www.podatki.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ],
+      [
+       "Biznes.gov.pl",
+       "https://www.biznes.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "zus-i-swiadczenia",
+   "name": "ZUS i świadczenia",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Chorobowe (L4), zasiłek macierzyński, zasiłek dla bezrobotnych i świadczenia od państwa.",
+   "about": "Ile dostaniesz na zwolnieniu lekarskim (80 %, 70 %, 100 %), zasiłek macierzyński, zasiłek dla bezrobotnych z poradnikiem krok po kroku i przegląd świadczeń od państwa w 2026 r.",
+   "ex": "L4, zasiłek",
+   "subcats": [
+    [
+     "Chorobowe (L4)",
+     "chorobow|l4|zwolnienie"
+    ],
+    [
+     "Zasiłek dla bezrobotnych",
+     "zasilek/|zasilku-dla|bezrobotn"
+    ],
+    [
+     "Rodzicielstwo",
+     "macierzyns"
+    ],
+    [
+     "Świadczenia",
+     "benefits"
+    ]
+   ],
+   "examples": [
+    [
+     "Poradniki o zasiłku",
+     "/zasilek/."
+    ]
+   ],
+   "folds": [
+    [
+     "Ubezpieczenia społeczne",
+     [
+      [
+       "ZUS",
+       "https://www.zus.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "b2b-i-umowy",
+   "name": "B2B i umowy",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "B2B na skali, liniowym i ryczałcie, składka zdrowotna, umowa zlecenie i umowa o dzieło.",
+   "about": "Porównaj, ile zostaje na rękę na B2B (skala podatkowa, podatek liniowy, ryczałt) ze składką zdrowotną i ZUS, oraz policz netto z umowy zlecenia i umowy o dzieło – także dla studenta do 26 lat.",
+   "ex": "B2B, zlecenie",
+   "subcats": [
+    [
+     "B2B i JDG",
+     "b2b|skladka-zdrowotna|ryczalt"
+    ],
+    [
+     "Umowa zlecenie",
+     "zlecenie|stawka-godzinowa"
+    ],
+    [
+     "Umowa o dzieło",
+     "dzielo"
+    ]
+   ],
+   "examples": [
+    [
+     "Według kwoty",
+     "-\\d{4,5}-"
+    ]
+   ],
+   "folds": [
+    [
+     "Firma",
+     [
+      [
+       "Biznes.gov.pl",
+       "https://www.biznes.gov.pl/"
+      ],
+      [
+       "ZUS",
+       "https://www.zus.pl/"
+      ]
+     ]
+    ],
+    [
+     "Podatki",
+     [
+      [
+       "Podatki.gov.pl",
+       "https://www.podatki.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "mieszkanie-i-kredyt",
+   "name": "Mieszkanie i kredyt hipoteczny",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Rata kredytu hipotecznego, raty równe czy malejące, wkład własny, cena za m² i czynsz.",
+   "about": "Narzędzia dla kupujących i wynajmujących: rata kredytu hipotecznego (raty równe i malejące), wpływ zmiany oprocentowania na ratę, wkład własny i LTV, cena za metr kwadratowy, podział czynszu między współlokatorów, czynsz za niepełny miesiąc, metraż mieszkania i liczba płytek.",
+   "ex": "rata, m²",
+   "subcats": [
+    [
+     "Kredyt hipoteczny",
+     "hipotecz|kredyt-\\d|raty|oprocentowania|wkladu"
+    ],
+    [
+     "Wynajem",
+     "czynsz"
+    ],
+    [
+     "Metraż i remont",
+     "m2|powierzchni|plytek"
+    ]
+   ],
+   "examples": [
+    [
+     "Przykładowe raty",
+     "kredyt-hipoteczny/"
+    ]
+   ],
+   "folds": [
+    [
+     "Stopy procentowe",
+     [
+      [
+       "Narodowy Bank Polski",
+       "https://nbp.pl/"
+      ]
+     ]
+    ],
+    [
+     "Nadzór",
+     [
+      [
+       "KNF",
+       "https://www.knf.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "oszczednosci-i-lokaty",
+   "name": "Oszczędności i lokaty",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Lokaty z podatkiem Belki, procent składany, cel oszczędnościowy, poduszka finansowa i inflacja.",
+   "about": "Zobacz, ile zarobisz na lokacie i koncie oszczędnościowym po podatku Belki (19 %), jak działa procent składany, ile odkładać co miesiąc, jak dużą poduszkę finansową mieć, ile pieniędzy potrzeba na emeryturę i jak inflacja zmienia siłę nabywczą.",
+   "ex": "lokata",
+   "subcats": [
+    [
+     "Lokaty",
+     "lokat|konto-oszczednosciowe|belki"
+    ],
+    [
+     "Procent składany",
+     "procent|kapitalizacja|regula-72|apr"
+    ],
+    [
+     "Cel i poduszka",
+     "celu|poduszki|milionera|stopy-oszczednosci|emeryture"
+    ],
+    [
+     "Inflacja",
+     "inflacji"
+    ]
+   ],
+   "examples": [
+    [
+     "Przykładowe lokaty",
+     "lokata/lokata-"
+    ]
+   ],
+   "folds": [
+    [
+     "Stopy i inflacja",
+     [
+      [
+       "Narodowy Bank Polski",
+       "https://nbp.pl/"
+      ],
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Nadzór",
+     [
+      [
+       "KNF",
+       "https://www.knf.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Podatki",
+     [
+      [
+       "Podatki.gov.pl",
+       "https://www.podatki.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "kredyty-i-budzet",
+   "name": "Kredyty i budżet",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Kredyt gotówkowy, rata i harmonogram, konsolidacja, budżet 50/30/20 i majątek netto.",
+   "about": "Rata i harmonogram kredytu gotówkowego, suma odsetek, konsolidacja kredytów, odsetki proste, wykorzystanie limitu na karcie, budżet domowy według reguły 50/30/20, koszt wesela, rabaty i majątek netto.",
+   "ex": "kredyt, budżet",
+   "subcats": [
+    [
+     "Kredyty",
+     "kredyt|odsetek|limitu|konsolidacji"
+    ],
+    [
+     "Budżet",
+     "budzet|wesela|rabat"
+    ],
+    [
+     "Majątek",
+     "majatku"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Nadzór i stopy",
+     [
+      [
+       "KNF",
+       "https://www.knf.gov.pl/"
+      ],
+      [
+       "Narodowy Bank Polski",
+       "https://nbp.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "samochod-i-paliwo",
+   "name": "Samochód i paliwo",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Koszt paliwa na trasę i na osobę oraz spalanie w l/100 km.",
+   "about": "Policz, ile kosztuje paliwo na trasę, ile wypada na osobę i ile litrów na 100 km spala auto.",
+   "ex": "paliwo",
+   "subcats": [
+    [
+     "Paliwo",
+     "paliwa|spalania"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "przydatne-narzedzia",
+   "name": "Przydatne narzędzia",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Dni między datami, dni wolne 2027, kursy walut, prąd, podróże, kuchnia i zwierzaki.",
+   "about": "Narzędzia na co dzień: dni między datami i dni robocze, dni wolne od pracy 2027, ile dni do świąt, wiek, kursy walut PLN, zużycie prądu, zorza polarna nad Polską, budżet podróży, cena jednostkowa, miary kuchenne, wiek psa i kota, licznik znaków, stoper i wiele więcej.",
+   "ex": "dni, waluty",
+   "subcats": [
+    [
+     "Daty i czas",
+     "dni|dat|wieku|czasu|stoper|swiat|razem"
+    ],
+    [
+     "Waluty i prąd",
+     "walut|pradu|zorza"
+    ],
+    [
+     "Kuchnia",
+     "jajko|indyka|kawy|ryzu|cup|porcji|tortownicy|pizza"
+    ],
+    [
+     "Zakupy i podróże",
+     "jednostkowej|subskrypcji|podrozy"
+    ],
+    [
+     "Zwierzęta",
+     "psa|kota"
+    ],
+    [
+     "Tekst i czytanie",
+     "znakow|czytania|pisania|przemowienie|imion"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Kursy walut",
+     [
+      [
+       "Narodowy Bank Polski",
+       "https://nbp.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Statystyka",
+     [
+      [
+       "GUS (stat.gov.pl)",
+       "https://stat.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "szkola-i-egzaminy",
+   "name": "Szkoła i egzaminy",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Punkty do liceum, punkty na studia, średnia ocen, próg matury oraz klucze odpowiedzi do egzaminów.",
+   "about": "Policz punkty rekrutacyjne do liceum i technikum oraz na studia, średnią ocen i to, czy zdasz maturę (próg 30 %). Sprawdź też swoje odpowiedzi z egzaminu na aplikacje prawnicze i egzaminu maklerskiego według oficjalnych kluczy.",
+   "ex": "punkty, średnia",
+   "subcats": [
+    [
+     "Punkty",
+     "punktow"
+    ],
+    [
+     "Oceny",
+     "sredniej|oceny|wyniku"
+    ],
+    [
+     "Matura",
+     "matury"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Egzaminy szkolne",
+     [
+      [
+       "CKE",
+       "https://cke.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Egzaminy zawodowe",
+     [
+      [
+       "KNF",
+       "https://www.knf.gov.pl/"
+      ],
+      [
+       "CEM",
+       "https://www.cem.edu.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "inwestycje",
+   "name": "Inwestycje i giełda",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "CAGR, ROI, stopa zwrotu, dywidenda i „gdybym zainwestował”.",
+   "about": "Narzędzia dla inwestorów: średnioroczna stopa wzrostu (CAGR), ROI, stopa zwrotu z wpłatami i wypłatami, stopa dywidendy i to, ile byłaby dziś warta dawna inwestycja.",
+   "ex": "dywidenda",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Nadzór",
+     [
+      [
+       "KNF",
+       "https://www.knf.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Stopy procentowe",
+     [
+      [
+       "Narodowy Bank Polski",
+       "https://nbp.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "zdrowie-i-testy",
+   "name": "Zdrowie i testy",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kalorie, sen, bieganie, cykl, test IQ, MBTI i koreański horoskop.",
+   "about": "Narzędzia o zdrowiu, treningu i samopoczuciu, testy IQ i osobowości oraz koreański horoskop. Wyniki mają charakter informacyjny i nie zastępują porady lekarza.",
+   "ex": "BMI, kalorie",
+   "subcats": [
+    [
+     "Waga i dieta",
+     "bmi|ppm|kalor|makro|bialka|weglowodan|wagi|wody|tluszcz|whtr|sylwetki|budowa|beztluszcz|schudne"
+    ],
+    [
+     "Trening",
+     "tempa|biegu|1rm|tetna|krokow|powtorzen|przejscia|reakcji|bieznia|bieganie"
+    ],
+    [
+     "Sen",
+     "snu|sennego"
+    ],
+    [
+     "Zdrowie kobiety",
+     "miesiaczki|owulacji|lutealnej|tabletek"
+    ],
+    [
+     "Używki",
+     "palen|alkohol|promili|kofein|trzezwosci"
+    ],
+    [
+     "IQ i osobowość",
+     "iq|mbti|osobowosci|kpop"
+    ],
+    [
+     "Horoskop i saju",
+     "horoskop|saju"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Zdrowie",
+     [
+      [
+       "Pacjent.gov.pl",
+       "https://pacjent.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Serwis rządowy",
+     [
+      [
+       "gov.pl",
+       "https://www.gov.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "ciaza-i-dziecko",
+   "name": "Ciąża i dziecko",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Termin porodu, tydzień ciąży, siatki centylowe i ile mleka dla niemowlaka.",
+   "about": "Narzędzia na czas ciąży i pierwszych lat dziecka. Wyniki mają charakter informacyjny i nie zastępują badań u położnej ani lekarza.",
+   "ex": "termin porodu",
+   "subcats": [
+    [
+     "Ciąża",
+     "porodu|ciaz|poczecia|implantacji"
+    ],
+    [
+     "Niemowlę i dziecko",
+     "mleka|centylowe|wzrost|wczesniaka|krwi"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Zdrowie",
+     [
+      [
+       "Pacjent.gov.pl",
+       "https://pacjent.gov.pl/"
+      ]
+     ]
+    ],
+    [
+     "Świadczenia",
+     [
+      [
+       "ZUS",
+       "https://www.zus.pl/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematyka",
+   "name": "Matematyka",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Procenty, ułamki, pole i objętość, równania i statystyka.",
+   "about": "Narzędzia do matematyki i statystyki – z obliczeniami krok po kroku.",
+   "ex": "procent, ułamek",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "fizyka-i-chemia",
+   "name": "Fizyka i chemia",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Prawo Ohma, gęstość, siła, stężenie molowe i równanie Clapeyrona.",
+   "about": "Narzędzia do fizyki i chemii z objaśnionymi wzorami.",
+   "ex": "prawo Ohma",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "technologia",
+   "name": "Technologia",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Przeliczanie bajtów i silne hasła.",
+   "about": "Narzędzia IT: przelicznik bajtów oraz generator losowych, bezpiecznych haseł.",
+   "ex": "bajty",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "przeliczniki",
+   "name": "Przeliczniki",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Długość, waga, temperatura, rozmiary ubrań i butów.",
+   "about": "Przeliczanie miar i jednostek na co dzień – od cali na centymetry po rozmiary butów.",
+   "ex": "cale na cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "gry",
+   "name": "Gry",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Małe gry w przeglądarce.",
+   "about": "Małe gry, które działają w przeglądarce bez instalacji.",
+   "ex": "gry",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-i-biznes",
+   "name": "AI i biznes",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Ile kosztują narzędzia AI i obliczenia dla firm.",
+   "about": "Koszty sztucznej inteligencji i narzędzia dla firm.",
+   "ex": "AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "biz",
+  "estate",
+  "save",
+  "money",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "car": "/en/"
+ },
+ "exclude": [
+  "/pl/kalkulator-procentu-skladanego-2.html",
+  "/pl/kalkulator-zuzycia-pradu-2.html"
+ ],
+ "rules": [
+  [
+   "/pl/wynagrodzenie/",
+   "gw"
+  ],
+  [
+   "/pl/chorobowe/",
+   "benefits"
+  ],
+  [
+   "/pl/zasilek/",
+   "benefits"
+  ],
+  [
+   "/pl/benefits/",
+   "benefits"
+  ],
+  [
+   "/pl/b2b/",
+   "biz"
+  ],
+  [
+   "/pl/umowa-zlecenie/",
+   "biz"
+  ],
+  [
+   "/pl/kredyt-hipoteczny/",
+   "estate"
+  ],
+  [
+   "/pl/lokata/",
+   "save"
+  ],
+  [
+   "/pl/money/",
+   "money"
+  ],
+  [
+   "/pl/home/",
+   "tools"
+  ],
+  [
+   "/pl/health/",
+   "health"
+  ],
+  [
+   "/pl/iq/",
+   "health"
+  ],
+  [
+   "/pl/mbti/",
+   "health"
+  ],
+  [
+   "/pl/zodiac/",
+   "health"
+  ],
+  [
+   "/pl/saju/",
+   "health"
+  ],
+  [
+   "/pl/math/",
+   "math"
+  ],
+  [
+   "/pl/science/",
+   "sci"
+  ],
+  [
+   "/pl/tech/",
+   "tech"
+  ],
+  [
+   "/pl/convert/",
+   "conv"
+  ],
+  [
+   "/pl/egzaminy/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/pl/wynagrodzenie/": "gw",
+  "/pl/wynagrodzenie/kalkulator-wynagrodzen.html": "gw",
+  "/pl/kalkulator-nadgodzin.html": "gw",
+  "/pl/kalkulator-dodatku-nocnego.html": "gw",
+  "/pl/kalkulator-godzin-pracy.html": "gw",
+  "/pl/kalkulator-odprawy.html": "gw",
+  "/pl/placa-minimalna-2027.html": "gw",
+  "/pl/money/ile-zarabiam-na-sekunde.html": "gw",
+  "/pl/money/kalkulator-rocznego-dochodu.html": "gw",
+  "/pl/home/godziny-na-system-dziesietny.html": "gw",
+  "/pl/kalkulator-vat.html": "tax",
+  "/pl/kalkulator-pcc.html": "tax",
+  "/pl/kalkulator-ulgi-na-dzieci.html": "tax",
+  "/pl/lokata/podatek-belki-jak-liczyc.html": "tax",
+  "/pl/benefits/": "benefits",
+  "/pl/kalkulator-chorobowego.html": "benefits",
+  "/pl/zasilek/": "benefits",
+  "/pl/kalkulator-zasilku-macierzynskiego.html": "benefits",
+  "/pl/kalkulator-b2b.html": "biz",
+  "/pl/umowa-zlecenie-kalkulator.html": "biz",
+  "/pl/kalkulator-kredytu-hipotecznego.html": "estate",
+  "/pl/money/kalkulator-wkladu-wlasnego.html": "estate",
+  "/pl/money/kalkulator-ceny-za-m2.html": "estate",
+  "/pl/money/czynsz-za-niepelny-miesiac.html": "estate",
+  "/pl/money/kalkulator-podzialu-czynszu.html": "estate",
+  "/pl/home/kalkulator-powierzchni-m2.html": "estate",
+  "/pl/home/kalkulator-plytek.html": "estate",
+  "/pl/kalkulator-lokat.html": "save",
+  "/pl/kalkulator-procentu-skladanego.html": "save",
+  "/pl/kalkulator-celu-oszczednosciowego.html": "save",
+  "/pl/kalkulator-poduszki-finansowej.html": "save",
+  "/pl/kalkulator-inflacji.html": "save",
+  "/pl/money/regula-72-kalkulator.html": "save",
+  "/pl/money/przelicznik-apr-apy.html": "save",
+  "/pl/money/procent-skladany-kapitalizacja-dzienna.html": "save",
+  "/pl/money/kalkulator-milionera.html": "save",
+  "/pl/money/kalkulator-stopy-oszczednosci.html": "save",
+  "/pl/money/ile-pieniedzy-na-emeryture.html": "save",
+  "/pl/kalkulator-kredytu-gotowkowego.html": "money",
+  "/pl/kalkulator-kredytu.html": "money",
+  "/pl/kalkulator-budzetu-50-30-20.html": "money",
+  "/pl/kalkulator-rabatow.html": "money",
+  "/pl/money/kalkulator-cagr.html": "stock",
+  "/pl/money/kalkulator-roi.html": "stock",
+  "/pl/money/kalkulator-stopy-dywidendy.html": "stock",
+  "/pl/money/kalkulator-stopy-zwrotu.html": "stock",
+  "/pl/money/gdybym-zainwestowal-kalkulator.html": "stock",
+  "/pl/kalkulator-kosztow-paliwa.html": "car",
+  "/pl/home/kalkulator-kosztow-paliwa.html": "car",
+  "/pl/home/kalkulator-spalania.html": "car",
+  "/pl/convert/mpg-na-l-100km.html": "car",
+  "/pl/kalkulator-dni-miedzy-datami.html": "tools",
+  "/pl/kalkulator-dat.html": "tools",
+  "/pl/kalkulator-wieku.html": "tools",
+  "/pl/dni-wolne-2027.html": "tools",
+  "/pl/ile-dni-do-swiat.html": "tools",
+  "/pl/przelicznik-walut.html": "tools",
+  "/pl/zorza-polarna-prognoza.html": "tools",
+  "/pl/kalkulator-zuzycia-pradu.html": "tools",
+  "/pl/kalkulator-kosztow-podrozy.html": "tools",
+  "/pl/stoper-online.html": "tools",
+  "/pl/licznik-znakow.html": "tools",
+  "/pl/generator-koreanskich-imion.html": "tools",
+  "/pl/calculator.html": "math",
+  "/pl/scientific-calculator.html": "math",
+  "/pl/kalkulator-punktow-do-liceum.html": "exam",
+  "/pl/kalkulator-sredniej-ocen.html": "exam",
+  "/pl/kalkulator-zdania-matury.html": "exam",
+  "/pl/kalkulator-punktow-rekrutacyjnych.html": "exam",
+  "/pl/home/kalkulator-oceny-koncowej.html": "exam",
+  "/pl/home/kalkulator-wyniku-testu.html": "exam",
+  "/pl/home/kalkulator-sredniej-wazonej.html": "exam",
+  "/pl/kalkulator-bmi.html": "health",
+  "/pl/kalkulator-owulacji.html": "health",
+  "/pl/kalkulator-dlugosci-zycia.html": "health",
+  "/pl/test-iq.html": "health",
+  "/pl/test-16-typow-osobowosci.html": "health",
+  "/pl/kompatybilnosc-mbti.html": "health",
+  "/pl/test-dopasowania-kpop.html": "health",
+  "/pl/kalkulator-saju.html": "health",
+  "/pl/horoskop-koreanski-2027.html": "health",
+  "/pl/math/kalkulator-percentyla-iq.html": "health",
+  "/pl/pregnancy-due-date-calculator.html": "baby",
+  "/pl/health/grupa-krwi-dziecka.html": "baby",
+  "/pl/health/ile-mleka-dla-niemowlaka.html": "baby",
+  "/pl/health/kalkulator-daty-poczecia.html": "baby",
+  "/pl/health/kalkulator-implantacji.html": "baby",
+  "/pl/health/kiedy-zrobic-test-ciazowy.html": "baby",
+  "/pl/health/przewidywany-wzrost-dziecka.html": "baby",
+  "/pl/health/przyrost-wagi-w-ciazy.html": "baby",
+  "/pl/health/siatki-centylowe-niemowlat.html": "baby",
+  "/pl/health/wiek-skorygowany-wczesniaka.html": "baby",
+  "/pl/fraction-calculator.html": "math",
+  "/pl/percentage-calculator.html": "math",
+  "/pl/root-exponent-calculator.html": "math"
+ },
+ "label_names": {
+  "/pl/wynagrodzenie/": "Tabele brutto–netto 2026",
+  "/pl/wynagrodzenie/kalkulator-wynagrodzen.html": "Brutto–netto 2026: ile na rękę",
+  "/pl/kalkulator-nadgodzin.html": "Nadgodziny 2026",
+  "/pl/kalkulator-pcc.html": "PCC przy zakupie mieszkania",
+  "/pl/kalkulator-vat.html": "VAT netto–brutto",
+  "/pl/kalkulator-ulgi-na-dzieci.html": "Ulga na dzieci 2026",
+  "/pl/benefits/": "Świadczenia od państwa 2026",
+  "/pl/kalkulator-chorobowego.html": "Chorobowe 2026 (L4)",
+  "/pl/zasilek/": "Zasiłek dla bezrobotnych 2026",
+  "/pl/kalkulator-zasilku-macierzynskiego.html": "Zasiłek macierzyński 2026",
+  "/pl/kalkulator-kredytu-hipotecznego.html": "Rata kredytu hipotecznego",
+  "/pl/kalkulator-b2b.html": "B2B: skala, liniowy, ryczałt",
+  "/pl/umowa-zlecenie-kalkulator.html": "Umowa zlecenie i o dzieło",
+  "/pl/kalkulator-dni-miedzy-datami.html": "Dni między datami",
+  "/pl/kalkulator-punktow-do-liceum.html": "Punkty do liceum",
+  "/pl/kalkulator-sredniej-ocen.html": "Średnia ocen",
+  "/pl/kalkulator-zdania-matury.html": "Czy zdam maturę?",
+  "/pl/kalkulator-punktow-rekrutacyjnych.html": "Punkty na studia",
+  "/pl/zorza-polarna-prognoza.html": "Zorza polarna dziś",
+  "/pl/dni-wolne-2027.html": "Dni wolne 2027",
+  "/pl/przelicznik-walut.html": "Kursy walut PLN",
+  "/pl/fraction-calculator.html": "Ułamki krok po kroku",
+  "/pl/percentage-calculator.html": "Procenty",
+  "/pl/root-exponent-calculator.html": "Pierwiastki i potęgi",
+  "/pl/placa-minimalna-2027.html": "Płaca minimalna 2027",
+  "/pl/calculator.html": "Kalkulator online"
+ },
+ "example_prefixes": [
+  "/pl/wynagrodzenie/",
+  "/pl/kredyt-hipoteczny/",
+  "/pl/lokata/",
+  "/pl/b2b/",
+  "/pl/umowa-zlecenie/",
+  "/pl/chorobowe/",
+  "/pl/zasilek/",
+  "/pl/iq/",
+  "/pl/zodiac/",
+  "/pl/saju/",
+  "/pl/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Wynik ma charakter informacyjny i nie zastępuje badania ani porady lekarza, położnej czy innego specjalisty.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "biz",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Wyniki są szacunkowe, bez gwarancji, i nie są poradą podatkową, prawną ani inwestycyjną. Przed decyzją sprawdź dane w urzędzie skarbowym, ZUS, u pracodawcy albo w banku.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Święta i nowy rok · nowe stawki",
+   "sd": "To, czego wiele osób szuka teraz",
+   "items": [
+    "/pl/wynagrodzenie/kalkulator-wynagrodzen.html",
+    "/pl/ile-dni-do-swiat.html",
+    "/pl/dni-wolne-2027.html",
+    "/pl/placa-minimalna-2027.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Wiosna · PIT, matura i egzamin ósmoklasisty",
+   "sd": "To, czego wiele osób szuka teraz",
+   "items": [
+    "/pl/kalkulator-ulgi-na-dzieci.html",
+    "/pl/kalkulator-zdania-matury.html",
+    "/pl/kalkulator-punktow-do-liceum.html",
+    "/pl/kalkulator-sredniej-ocen.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Lato · rekrutacja i urlop",
+   "sd": "To, czego wiele osób szuka teraz",
+   "items": [
+    "/pl/kalkulator-punktow-rekrutacyjnych.html",
+    "/pl/kalkulator-punktow-do-liceum.html",
+    "/pl/kalkulator-kosztow-podrozy.html",
+    "/pl/przelicznik-walut.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Jesień · kredyt, lokaty i prąd",
+   "sd": "To, czego wiele osób szuka teraz",
+   "items": [
+    "/pl/kalkulator-kredytu-hipotecznego.html",
+    "/pl/kalkulator-lokat.html",
+    "/pl/kalkulator-zuzycia-pradu.html",
+    "/pl/kalkulator-b2b.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Wynagrodzenie",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/pl/wynagrodzenie/kalkulator-wynagrodzen.html",
+    "/pl/kalkulator-nadgodzin.html",
+    "/pl/kalkulator-dodatku-nocnego.html",
+    "/pl/placa-minimalna-2027.html"
+   ]
+  },
+  {
+   "name": "B2B i zlecenie",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/pl/kalkulator-b2b.html",
+    "/pl/umowa-zlecenie-kalkulator.html",
+    "/pl/b2b/ryczalt-czy-liniowy-2026.html",
+    "/pl/b2b/skladka-zdrowotna-2026-jdg.html"
+   ]
+  },
+  {
+   "name": "L4 i zasiłki",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/pl/kalkulator-chorobowego.html",
+    "/pl/kalkulator-zasilku-macierzynskiego.html",
+    "/pl/zasilek/",
+    "/pl/benefits/"
+   ]
+  },
+  {
+   "name": "Własne mieszkanie",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/pl/kalkulator-kredytu-hipotecznego.html",
+    "/pl/kalkulator-pcc.html",
+    "/pl/money/kalkulator-wkladu-wlasnego.html",
+    "/pl/kredyt-hipoteczny/raty-rowne-czy-malejace.html"
+   ]
+  },
+  {
+   "name": "Oszczędzanie",
+   "icon": "ic-save.svg",
+   "items": [
+    "/pl/kalkulator-lokat.html",
+    "/pl/kalkulator-procentu-skladanego.html",
+    "/pl/kalkulator-poduszki-finansowej.html",
+    "/pl/kalkulator-inflacji.html"
+   ]
+  },
+  {
+   "name": "Szkoła",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/pl/kalkulator-punktow-do-liceum.html",
+    "/pl/kalkulator-punktow-rekrutacyjnych.html",
+    "/pl/kalkulator-zdania-matury.html",
+    "/pl/kalkulator-sredniej-ocen.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Twoja pensja",
+   "items": [
+    "/pl/wynagrodzenie/kalkulator-wynagrodzen.html",
+    "/pl/kalkulator-nadgodzin.html",
+    "/pl/kalkulator-dodatku-nocnego.html",
+    "/pl/kalkulator-odprawy.html"
+   ]
+  },
+  {
+   "title": "Umowa czy B2B",
+   "items": [
+    "/pl/wynagrodzenie/kalkulator-wynagrodzen.html",
+    "/pl/umowa-zlecenie-kalkulator.html",
+    "/pl/kalkulator-b2b.html",
+    "/pl/b2b/skladka-zdrowotna-2026-jdg.html"
+   ]
+  },
+  {
+   "title": "Zakup mieszkania",
+   "items": [
+    "/pl/money/kalkulator-wkladu-wlasnego.html",
+    "/pl/kalkulator-kredytu-hipotecznego.html",
+    "/pl/kalkulator-pcc.html",
+    "/pl/money/kalkulator-ceny-za-m2.html"
+   ]
+  },
+  {
+   "title": "Odkładanie pieniędzy",
+   "items": [
+    "/pl/kalkulator-poduszki-finansowej.html",
+    "/pl/kalkulator-celu-oszczednosciowego.html",
+    "/pl/kalkulator-lokat.html",
+    "/pl/kalkulator-inflacji.html"
+   ]
+  },
+  {
+   "title": "Dziecko w drodze",
+   "items": [
+    "/pl/kalkulator-owulacji.html",
+    "/pl/pregnancy-due-date-calculator.html",
+    "/pl/kalkulator-zasilku-macierzynskiego.html",
+    "/pl/kalkulator-ulgi-na-dzieci.html"
+   ]
+  },
+  {
+   "title": "Rekrutacja",
+   "items": [
+    "/pl/kalkulator-sredniej-ocen.html",
+    "/pl/kalkulator-punktow-do-liceum.html",
+    "/pl/kalkulator-zdania-matury.html",
+    "/pl/kalkulator-punktow-rekrutacyjnych.html"
+   ]
+  },
+  {
+   "title": "Bez pracy",
+   "items": [
+    "/pl/zasilek/",
+    "/pl/kalkulator-odprawy.html",
+    "/pl/kalkulator-poduszki-finansowej.html",
+    "/pl/kalkulator-budzetu-50-30-20.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Egzamin na aplikację: sprawdź odpowiedzi z oficjalnym kluczem",
+  "text": "Egzaminy wstępne na aplikację adwokacką, radcowską, notarialną i komorniczą oraz egzamin na maklera papierów wartościowych – z kluczami odpowiedzi opublikowanymi przez Ministerstwo Sprawiedliwości i KNF.",
+  "href": "/pl/egzaminy/egzamin-wstepny-aplikacje/",
+  "sec": "Polecane w tym tygodniu",
+  "sd": "Narzędzie, które warto znać",
+  "omr_title": "Karta odpowiedzi"
+ },
+ "folds_default": [
+  [
+   "Urzędy i podatki",
+   [
+    [
+     "Podatki.gov.pl",
+     "https://www.podatki.gov.pl/"
+    ],
+    [
+     "ZUS",
+     "https://www.zus.pl/"
+    ]
+   ]
+  ],
+  [
+   "Serwis rządowy",
+   [
+    [
+     "gov.pl",
+     "https://www.gov.pl/"
+    ]
+   ]
+  ],
+  [
+   "Statystyka i stopy",
+   [
+    [
+     "GUS (stat.gov.pl)",
+     "https://stat.gov.pl/"
+    ],
+    [
+     "Narodowy Bank Polski",
+     "https://nbp.pl/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "facebook",
+  "messenger",
+  "whatsapp",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/pl/ile-dni-do-swiat.html": {
+   "uses": [
+    "Szybko policzysz na telefonie",
+    "Zapisz i porównaj później"
+   ]
+  },
+  "/pl/generator-koreanskich-imion.html": {
+   "uses": [
+    "Szybko policzysz na telefonie",
+    "Zapisz i porównaj później"
+   ]
+  },
+  "/pl/health/ile-powtorzen-zrobie.html": {
+   "uses": [
+    "Szybko policzysz na telefonie",
+    "Zapisz i porównaj później"
+   ]
+  },
+  "/pl/math/czy-liczba-jest-pierwsza.html": {
+   "uses": [
+    "Szybko policzysz na telefonie",
+    "Zapisz i porównaj później"
+   ]
+  }
+ },
+ "exam": {
+  "home_h1_html": "Szkoła i egzaminy: <b>aplikacje prawnicze, egzamin maklerski, E8 i matura</b>",
+  "home_lead": "Sprawdź odpowiedzi z egzaminu wstępnego na aplikacje (adwokacka, radcowska, notarialna, komornicza) i z egzaminu na maklera według oficjalnych kluczy, a także policz punkty do liceum, punkty na studia i próg matury. Egzamin ósmoklasisty (E8), maturę (CKE) i LEK przygotowujemy – otworzymy je dopiero, gdy klucz i zasady oceniania zostaną sprawdzone w oficjalnych źródłach.",
+  "search_ph": "Szukaj: aplikacja, matura",
+  "rows": [
+   [
+    "Według roku",
+    "years"
+   ],
+   [
+    "Egzaminy zawodowe",
+    "group:licenca"
+   ],
+   [
+    "Egzaminy CKE",
+    "group:vestibular,outro"
+   ],
+   [
+    "Na skróty",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Punkty do liceum",
+    "/pl/kalkulator-punktow-do-liceum.html"
+   ],
+   [
+    "Punkty na studia",
+    "/pl/kalkulator-punktow-rekrutacyjnych.html"
+   ],
+   [
+    "Czy zdam maturę?",
+    "/pl/kalkulator-zdania-matury.html"
+   ],
+   [
+    "Średnia ocen",
+    "/pl/kalkulator-sredniej-ocen.html"
+   ]
+  ],
+  "result_link": "/pl/home/kalkulator-wyniku-testu.html",
+  "groups": {
+   "licenca": "Egzaminy zawodowe",
+   "vestibular": "Egzaminy CKE",
+   "outro": "Egzaminy CKE",
+   "servidor": "Egzaminy zawodowe"
+  },
+  "tabs": [
+   "Egzaminy zawodowe",
+   "Egzaminy CKE",
+   "Wszystkie"
+  ],
+  "tabs_all": "Wszystkie",
+  "names": {
+   "egzamin-wstepny-aplikacje": "Egzamin wstępny na aplikacje prawnicze",
+   "makler-papierow-wartosciowych": "Egzamin maklerski",
+   "matura": "Matura",
+   "lek": "Lekarski Egzamin Końcowy (LEK)"
+  },
+  "abbr": {
+   "egzamin-osmoklasisty": "E8"
+  },
+  "abbr_fmt": "{name} ({ab})",
+  "full": {
+   "egzamin-wstepny-aplikacje": "aplikacja adwokacka, radcowska, notarialna i komornicza",
+   "matura": "egzamin maturalny",
+   "makler-papierow-wartosciowych": "egzamin na maklera papierów wartościowych"
+  },
+  "full_fmt": " – {full}",
+  "orgs": {
+   "egzamin-wstepny-aplikacje": "Ministerstwo Sprawiedliwości",
+   "makler-papierow-wartosciowych": "Komisja Nadzoru Finansowego (KNF)",
+   "egzamin-osmoklasisty": "Centralna Komisja Egzaminacyjna (CKE)",
+   "matura": "Centralna Komisja Egzaminacyjna (CKE)",
+   "lek": "Centrum Egzaminów Medycznych (CEM)"
+  },
+  "notes": {
+   "egzamin-wstepny-aplikacje": "Test ma 150 pytań jednokrotnego wyboru (A, B, C); wynik pozytywny uzyskuje się od 100 prawidłowych odpowiedzi. Klucz pochodzi z wykazu prawidłowych odpowiedzi opublikowanego przez Ministerstwo Sprawiedliwości.",
+   "makler-papierow-wartosciowych": "Test ma 120 pytań z odpowiedziami A–D. Zasady punktacji i próg zaliczenia podaje komunikat KNF – tutaj liczymy poprawne, błędne i puste odpowiedzi.",
+   "egzamin-osmoklasisty": "Część zadań to pary prawda/fałsz i zadania z dwiema lukami, a część to zadania otwarte – otworzymy sprawdzanie, gdy każde zadanie da się ocenić dokładnie tak jak w zasadach oceniania CKE.",
+   "matura": "Zadania zamknięte mają różne formy (prawda/fałsz, wybór z uzasadnieniem), a zadania otwarte ocenia się według zasad CKE – sprawdzanie otworzymy po weryfikacji z oficjalnymi dokumentami.",
+   "lek": "Pytania z LEK publikuje CEM w bazie pytań; sprawdzanie otworzymy po weryfikacji kluczy w oficjalnym źródle."
+  },
+  "map_video_q": "{exam} {year} pytanie {q} rozwiązanie",
+  "t_and": " i ",
+  "t_title_n": "{ex} {y}: klucz odpowiedzi – {a} i {b}",
+  "t_title_1": "{ex} {y} {a}: klucz odpowiedzi",
+  "t_title_0": "{ex} {y}: klucz odpowiedzi i sprawdzanie",
+  "t_title_s": [
+   "{ex} {y}: klucz odpowiedzi",
+   "{ex} {y}: odpowiedzi"
+  ],
+  "t_desc": "{ex} {y} ({what}) – oficjalny klucz odpowiedzi: {org}{cads}. Zaznacz swoje odpowiedzi i od razu zobacz wynik.",
+  "t_desc_cads": " · części: {c}",
+  "t_nq": "{n} pytań",
+  "t_q": "pytań",
+  "t_cad_h": ": klucz i sprawdzanie",
+  "t_nopt": "{n} odpowiedzi do wyboru ({a}–{b})",
+  "t_secs": "{s}: pytania {a}–{b}",
+  "t_faq_score_q": "Jak liczy się wynik – {ex}?",
+  "t_faq_tri_q": "Ile poprawnych odpowiedzi trzeba mieć: {ex} {y}?",
+  "t_faq_tri_a": "Zobacz zasady: {tri}",
+  "t_years_q": "Które lata są tutaj dostępne: {ex}?",
+  "t_years_a": "Lata, w których klucz sprawdziliśmy w oficjalnym źródle, mają przycisk ▶. Pozostałe są oznaczone jako „{prep}”, dopóki weryfikacja się nie zakończy.",
+  "t_about_ex": "O egzaminie: {ex}",
+  "t_ncad": "Liczba części: {n}",
+  "t_home_title": "Aplikacje i egzamin maklerski z kluczem · punkty z E8 i matura | {site}",
+  "t_cad_faq_q": "Jak sprawdzić odpowiedzi: {ex} {y}, {cad}?",
+  "t_cad_faq_a": "Otwórz część „{cad}” na tej stronie i kliknij ▶. Karta odpowiedzi z oficjalnym kluczem jest gotowa{ann}.",
+  "t_cad_faq_ann": "; pytania unieważnione ({q}) nie są liczone",
+  "t_no_cad_faq": true,
+  "t_card_only": "Karta odpowiedzi i klucz",
+  "t_card_only_note": "Zaznacz odpowiedzi na karcie; wynik liczymy od razu według oficjalnego klucza.",
+  "t_file_label_only": true,
+  "part_first": true,
+  "part_sub": [
+   [
+    "^Egzamin 0?(\\d{1,2})\\.01\\.\\d{4}$",
+    "\\1 stycznia"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.02\\.\\d{4}$",
+    "\\1 lutego"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.03\\.\\d{4}$",
+    "\\1 marca"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.04\\.\\d{4}$",
+    "\\1 kwietnia"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.05\\.\\d{4}$",
+    "\\1 maja"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.06\\.\\d{4}$",
+    "\\1 czerwca"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.07\\.\\d{4}$",
+    "\\1 lipca"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.08\\.\\d{4}$",
+    "\\1 sierpnia"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.09\\.\\d{4}$",
+    "\\1 września"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.10\\.\\d{4}$",
+    "\\1 października"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.11\\.\\d{4}$",
+    "\\1 listopada"
+   ],
+   [
+    "^Egzamin 0?(\\d{1,2})\\.12\\.\\d{4}$",
+    "\\1 grudnia"
+   ]
+  ],
+  "cad_rx": "^Aplikacja\\s+|\\s*\\(zestaw pytań\\)|\\s+\\d{4}$|(?<=Zestaw )nr\\s+",
+  "t_hm": "{h} godz. {m} min",
+  "t_m": "{m} min",
+  "k_nof": "{n} z {o}",
+  "r_attempt_note": "Liczymy tylko pierwsze odpowiedzi w liczbie: {n}.",
+  "ban_new": "Nowość: {exam} {year} z kluczem",
+  "ban_sub": "Części: {n} · oficjalny klucz · wynik od razu",
+  "solve_h": "Egzaminy i testy",
+  "solve_sd": "Wybierz rodzaj",
+  "latest_h": "Ostatnio dodane",
+  "most_h": "Najczęściej sprawdzane",
+  "most_empty": "Gdy więcej osób będzie tu sprawdzać odpowiedzi, zobaczysz tu najpopularniejsze egzaminy.",
+  "about_h": "O tej części",
+  "about": "Zbieramy tu narzędzia do ocen i egzaminów. Egzamin pojawia się z przyciskiem ▶ dopiero wtedy, gdy klucz odpowiedzi sprawdzimy w oficjalnym źródle – do tego czasu jest oznaczony jako „w przygotowaniu”. Oficjalny wynik ustala wyłącznie instytucja, która przeprowadza egzamin.",
+  "prep": "w przygotowaniu",
+  "resolve": "▶ Sprawdź odpowiedzi",
+  "write": "✎ Pisz",
+  "year_col": "Rok",
+  "files_col": "Egzaminy i klucze",
+  "tab_all": "Wszystkie",
+  "essay_tab": "Zadania otwarte",
+  "list_h1": "{exam}: <b>klucze odpowiedzi</b> {y0}–{y1}",
+  "list_title": "{exam}: klucze odpowiedzi {y0}–{y1}",
+  "list_desc": "{exam}, {org}: oficjalne testy i klucze odpowiedzi – zaznacz swoje odpowiedzi i od razu zobacz wynik.",
+  "chips_org": "{org} · oficjalnie",
+  "chips_q": "{n} pytań",
+  "chips_opt": "{n} odpowiedzi do wyboru",
+  "chips_days": "Części: {n}",
+  "chips_essay": "Zadania otwarte",
+  "saved_h": "⭐ Moje zapisane egzaminy",
+  "saved_empty": "Kliknij ☆ przy egzaminie, aby zebrać go tutaj. Zapisane tylko na tym urządzeniu.",
+  "save": "☆ Zapisz egzamin",
+  "saved": "★ Zapisano",
+  "round_title": "{exam} {year}: oficjalny klucz odpowiedzi",
+  "round_desc": "{exam} {year} z oficjalnym kluczem odpowiedzi – {org}. Zaznacz swoje odpowiedzi i od razu zobacz wynik.",
+  "round_h1": "{exam} {year}: <b>klucz odpowiedzi</b>",
+  "round_lead": "{exam} {year} z oficjalnym kluczem odpowiedzi – {org}. Wybierz część; ▶ Sprawdź odpowiedzi otwiera kartę odpowiedzi w nowym oknie, a wynik liczy się od razu.",
+  "applied": "Data egzaminu: {d}",
+  "pick_part": "Wybierz swoją część. Zaznaczaj odpowiedzi w tej samej kolejności co w zestawie pytań.",
+  "file_prova": "Oficjalny plik",
+  "file_gab": "Oficjalny klucz",
+  "file_essay": "Zadania otwarte – treść jest w arkuszu",
+  "official": "otwiera się w oficjalnym serwisie",
+  "whole": "▶ Cały egzamin · {n} pytań{t}",
+  "map_h": "Klucz odpowiedzi",
+  "map_hint": "Kliknij numer, aby zobaczyć odpowiedź",
+  "map_info": "Kliknij numer, aby zobaczyć oficjalną odpowiedź i poszukać filmu z rozwiązaniem.",
+  "annulled": "zaliczone wszystkim",
+  "open_item": "unieważnione",
+  "gab": "odp.",
+  "vote_h": "Jak oceniasz ten egzamin?",
+  "vote_note": "Twój głos zostaje na tym urządzeniu.",
+  "votes": [
+   "Bardzo trudny",
+   "Trudny",
+   "Średni",
+   "Łatwy",
+   "Bardzo łatwy"
+  ],
+  "how_h": "{exam} {year} – jak wyglądał test?",
+  "how_resolver_h": "Jak działa „Sprawdź odpowiedzi”",
+  "how_resolver": "Kliknij ▶ przy swojej części. Otworzy się karta odpowiedzi z zegarem, a obok zestaw pytań z oficjalnego serwisu. Zaznacz odpowiedzi i kliknij „Zakończ” – zobaczysz liczbę poprawnych, błędnych i pustych odpowiedzi.",
+  "tri_h": "Dlaczego to nie jest oficjalny wynik?",
+  "tri": "Oficjalny wynik ustala instytucja, która przeprowadza egzamin. Dlatego pokazujemy liczbę poprawnych, błędnych i pustych odpowiedzi.",
+  "faq": [
+   [
+    "Skąd pochodzi klucz odpowiedzi?",
+    "Z oficjalnego klucza opublikowanego przez: {org}. Pytania unieważnione nie są liczone."
+   ],
+   [
+    "Czy mogę sprawdzić tylko jedną część?",
+    "Tak. Każda część ma własny przycisk ▶, a zegar dopasowuje się do liczby pytań."
+   ],
+   [
+    "Czy dostanę oficjalny wynik?",
+    "Nie. Pokazujemy liczbę poprawnych, błędnych i pustych odpowiedzi. Oficjalny wynik podaje wyłącznie: {org}."
+   ]
+  ],
+  "other_years": "{exam} – inne lata",
+  "see_also": "Zobacz też",
+  "src": "Źródło: {org} – oficjalne testy i klucze odpowiedzi. Pliki otwierają się w oficjalnym serwisie.",
+  "lang_choice": "Język",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pauza",
+  "r_resume": "Wznów",
+  "r_side": "⧉ Obok siebie",
+  "r_newtab": "Otwórz zestaw pytań w nowej karcie",
+  "r_close": "✕ Zamknij",
+  "r_finish": "Zakończ",
+  "r_card": "Karta odpowiedzi",
+  "r_card_hint": "Zaznacz odpowiedź. Kliknij tę samą odpowiedź jeszcze raz, aby ją usunąć.",
+  "r_done": "Wszystko zaznaczone!",
+  "r_done_s": "Sprawdź teraz albo przejrzyj odpowiedzi jeszcze raz.",
+  "r_done_go": "Zobacz wynik",
+  "r_done_no": "Przejrzyj",
+  "r_tools": {
+   "view": "Widok",
+   "tx": "T Tekst",
+   "pen": "✎ Pióro",
+   "pen2": "Czerwone pióro",
+   "ul": "Podkreśl",
+   "hl": "Zakreślacz",
+   "er": "Gumka",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Wyczyść"
+  },
+  "r_page": "s.",
+  "r_iframe_note": "Zestaw pytań otwiera się z oficjalnego serwisu. Jeśli nie widać go tutaj, użyj „Otwórz zestaw pytań w nowej karcie” albo „Obok siebie”. Pióro i zakreślacz rysują na osobnej warstwie notatek.",
+  "r_nopdf": "Zestawu pytań nie da się tu otworzyć. Zaznacz na karcie po prawej odpowiedzi udzielone na egzaminie; wynik policzymy według oficjalnego klucza.",
+  "r_res_h": "Wynik",
+  "r_ok": "Poprawne",
+  "r_wrong": "Błędne",
+  "r_blank": "Bez odpowiedzi",
+  "r_score": "Punkty",
+  "r_dec": ",",
+  "r_by_area": "Poprawne w częściach",
+  "r_wrong_list": "Błędne lub bez odpowiedzi",
+  "r_redo": "Powtórz tylko błędne",
+  "r_again": "Zacznij od nowa",
+  "r_video": "▶ Szukaj filmu z rozwiązaniem",
+  "r_video_q": "{exam} {year} pytanie {q} rozwiązanie",
+  "r_sisu": "Więcej narzędzi",
+  "r_hist_h": "Historia",
+  "r_hist_empty": "Tu pojawią się części, które już sprawdziłeś.",
+  "r_autosave_h": "Zapis automatyczny",
+  "r_autosave": [
+   "Zaznaczenia i pozostały czas są zapisywane – następnym razem zobaczysz „Wznów”.",
+   "Rysunki piórem i zakreślaczem zapisują się osobno dla każdego egzaminu.",
+   "Każde sprawdzenie trafia do historii z opcją „Powtórz tylko błędne”."
+  ],
+  "r_continue": "Masz niedokończoną część. Chcesz wrócić tam, gdzie skończyłeś?",
+  "r_continue_yes": "Wznów",
+  "r_continue_no": "Zacznij od nowa",
+  "r_other_years": "Ten sam egzamin, inne lata",
+  "r_timeup": "Czas minął. Część została sprawdzona.",
+  "r_annulled_note": "Pytania unieważnione nie są liczone.",
+  "r_whole": "Cały egzamin",
+  "e_title": "{exam} {year} · Zadania otwarte",
+  "e_start": "Start",
+  "e_theme": "Zadanie",
+  "e_theme_note": "Treść zadania i teksty są w oficjalnym arkuszu. Otwórz arkusz, aby przeczytać polecenie.",
+  "e_open_pdf": "Otwórz oficjalny arkusz",
+  "e_open_rubric": "Oficjalne zasady oceniania",
+  "e_sheet": "Karta do pisania",
+  "e_lines": "Linie: {n}",
+  "e_modes": [
+   "Linie",
+   "✎ Pióro",
+   "⌨ Klawiatura"
+  ],
+  "e_ph": "Pisz tutaj, jak na oficjalnej karcie…",
+  "e_count": "Linie: {l} · słowa: {w}",
+  "e_limit": "{lim}",
+  "e_send": "Zakończ i oceń",
+  "e_self_h": "Oceń się według oficjalnych zasad oceniania",
+  "e_self_note": "Przy każdym kryterium wybierz poziom, który osiąga Twoja praca.",
+  "e_total": "Szacowana liczba punktów",
+  "e_tips_h": "Zanim oddasz",
+  "e_video": "▶ Filmy o zadaniach otwartych",
+  "e_video_q": "{exam} {year} zadania otwarte",
+  "e_clear": "Wyczyść kartę",
+  "e_saved": "Szkic zapisany na tym urządzeniu",
+  "side_upcoming": "📅 Najbliższe egzaminy",
+  "side_upcoming_sm": "· oficjalne terminy",
+  "side_solve": "⭐ Sprawdź odpowiedzi",
+  "side_saved": "⭐ Moje zapisane egzaminy",
+  "solve_slug": "sprawdz-odpowiedzi.html",
+  "essay_slug": "zadania-otwarte.html",
+  "upcoming": []
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "cc": "nl",
+ "lang": "nl-NL",
+ "exam": "Centraal examen vwo · Nederlands",
+ "slug": "centraal-examen-vwo-nederlands",
+ "group": "outro",
+ "group_local": "Centraal examen",
+ "org": "College voor Toetsen en Examens (CvTE) · Cito",
+ "official_url": "https://www.examenblad.nl/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "niet geverifieerd",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Cijfer = 9 × (score / maximumscore) + N (N-term per vak en tijdvak, vastgesteld door het CvTE; bandbreedte N 0,0–2,0 volgens de Regeling omzetting scores in cijfers VO). Speciale grensregels bij N≠1 nog niet geverifieerd."
+ },
+ "scale_table_src": "https://cito.nl/media/lboijxnw/van-toetsscores-naar-cijfers_v2.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "2026 · tijdvak 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "correctievoorschrift",
+     "url": "https://www.examenblad.nl/system/files/exam-document/2026-05/vw-1001-a-26-1-c.pdf",
+     "label_local": "Correctievoorschrift vwo Nederlands 2026-I"
+    }
+   ],
+   "key": null,
+   "key_src": "https://www.examenblad.nl/system/files/exam-document/2026-05/vw-1001-a-26-1-c.pdf",
+   "key_checked": null,
+   "n_term": null,
+   "essay_parts": [
+    {
+     "name_local": "Open vragen (tekstverklaring)",
+     "questions": null,
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.examenblad.nl/system/files/exam-document/2026-05/vw-1001-a-26-1-c.pdf",
+     "rubric_local": []
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "label_local": "2025 · tijdvak 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Tekstverklaring",
+     "from": 1,
+     "to": 37
+    }
+   ],
+   "files": [
+    {
+     "kind": "correctievoorschrift",
+     "url": "https://www.examenblad.nl/2025/vwo/documenten/cse-1/vw-1001-a-25-1-c",
+     "label_local": "Correctievoorschrift vwo Nederlands 2025-I"
+    },
+    {
+     "kind": "aanvulling",
+     "url": "https://www.examenblad.nl/2025/vwo/documenten/cse-1/vw-1001-a-25-1-c-a1",
+     "label_local": "Aanvulling (vragen 13, 23, 25, 28 – geen meerkeuzewijziging)"
+    }
+   ],
+   "key": [
+    "D",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "D",
+    "D",
+    "-",
+    "-",
+    "-",
+    "C",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "A",
+    "-",
+    "-",
+    "-",
+    "B",
+    "-",
+    "-",
+    "-",
+    "D",
+    "E",
+    "-",
+    "-",
+    "A",
+    "-",
+    "-",
+    "-",
+    "D",
+    "-",
+    "-",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.examenblad.nl/2025/vwo/documenten/cse-1/vw-1001-a-25-1-c",
+   "key_checked": null,
+   "max_points_sum_local": "문항 배점 합 69점(내 합산, 문서에 총점 명시 없음)",
+   "essay_parts": [
+    {
+     "name_local": "Open vragen",
+     "questions": "37 vragen waarvan 26 open",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.examenblad.nl/2025/vwo/documenten/cse-1/vw-1001-a-25-1-c",
+     "rubric_local": [
+      "Maximumscore per vraag",
+      "Aftrek incorrect taalgebruik (max. 4)"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ],
+   "options_per_item": {
+    "27": "ABCDE"
+   }
+  },
+  {
+   "year": 2024,
+   "label_local": "2024 · tijdvak 1",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Tekstverklaring",
+     "from": 1,
+     "to": 38
+    }
+   ],
+   "files": [
+    {
+     "kind": "correctievoorschrift",
+     "url": "https://examenblad.nl/2024/vwo/documenten/cse-1/vw-1001-a-24-1-c",
+     "label_local": "Correctievoorschrift vwo Nederlands 2024-I"
+    }
+   ],
+   "key": [
+    "-",
+    "D",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "B",
+    "D",
+    "-",
+    "A",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "D",
+    "-",
+    "-",
+    "B",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "D",
+    "B",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "D",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://examenblad.nl/2024/vwo/documenten/cse-1/vw-1001-a-24-1-c",
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Open vragen",
+     "questions": "38 vragen waarvan 29 open",
+     "marks": null,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://examenblad.nl/2024/vwo/documenten/cse-1/vw-1001-a-24-1-c",
+     "rubric_local": [
+      "Maximumscore per vraag",
+      "Aftrek incorrect taalgebruik"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "2022 · tijdvak 3 (opgaven)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://examenblad.nl/2022/vwo/documenten/cse-3/vw-1001-a-22-3-o",
+     "label_local": "Opgaven tijdvak 3 (검색 결과 주소, 미열람)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "2021 · tijdvak 1 (opgaven)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://examenblad.nl/2021/vwo/documenten/cse-1/vw-1001-a-21-1-o",
+     "label_local": "Opgaven (검색 결과 주소, 미열람)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "correctievoorschrift에서 읽은 객관식 정답(7문항, 공식): 6:A(1p) 7:D(2p) 15:C 16:D 21:D 22:B 29:D(2p) — 나머지는 서술형이라 key=null. 최대점수는 문항 배점 합 75점(내 합산, 문서에 명시 없음 → 미기재). 2026 N-term 못 찾음(examenblad media/1443은 2025값: vwo Nederlands 1,0). 공식 omzetting 규칙 원문(stcrt) 미열람. 다른 과목·havo·vmbo 미작성. 문제지(opgaven) 주소 미수집.",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "key 배열: 객관식은 정답 글자, 서술형은 \"-\". 2025·2024 correctievoorschrift를 각각 1회 판독(2025는 aanvulling까지 확인) → key_checked=null, 리뷰 대조 권장. 2017–2020·2022·2023 tijdvak 1 correctievoorschrift는 검색에 안 나옴."
+  }
+ ]
+}

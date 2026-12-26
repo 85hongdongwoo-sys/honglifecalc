@@ -1,0 +1,29 @@
+{
+ "cc": "ch",
+ "lang": "de-CH",
+ "exam": "Eignungstest für das Medizinstudium (EMS)",
+ "slug": "ems",
+ "group": "vestibular",
+ "group_local": "Eignungstest Medizin",
+ "org": "Zentrum für Testentwicklung und Diagnostik (ZTD), Universität Freiburg / swissuniversities",
+ "official_url": "https://www.unifr.ch/ztd/de/ems/was-ist-der-ems.html",
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": "jedes Jahr neue, nicht veröffentlichte Testversion; der Probelauf (Testversion) ist nur mit Passwort von swissuniversities zugänglich, die veröffentlichten Originalversionen sind Bücher (nicht frei)",
+  "src": "https://www.unifr.ch/ztd/de/ems/downloads.html",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "Nur Testwert-/Rangplatz-Positionsrechner. Zulassung bei Numerus clausus über EMS-Testwert und Rangplatz."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "2026-12-24 확인: ZTD 내려받기 쪽(https://www.unifr.ch/ztd/de/ems/downloads.html)의 독일어 'Probelauf'는 swissuniversities 가 4월에 주는 비밀번호가 있어야 열림. 공개된 원본판(veröffentlichte Originalversionen)은 출판된 책이라 무료 공개 아님, 공식 정답표도 공개 안 됨. 그래서 공개 가능한 공식 문항+공식 정답이 없어 '준비 중'. 날짜: 2027/28 학년도 등록 swissuniversities '12월 초~2월 15일'(취리히대 안내). 2027년 시험일은 취리히대 '7. Juli 2027', 슈비츠 주 'voraussichtlich Freitag, 9. Juli 2027' 로 서로 달라 넣지 않음.",
+ "checked": "2026-12-24",
+ "abbr": "EMS",
+ "full_local": "Eignungstest für das Medizinstudium"
+}

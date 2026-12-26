@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.88" y1="0.18" x2="0.12" y2="0.82"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="18" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="23" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="27" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="-30" cy="43" rx="112" ry="97" fill="#ddd6fe" opacity="0.71"/>
+<ellipse cx="840" cy="414" rx="141" ry="96" fill="#ddd6fe" opacity="0.73"/>
+<circle cx="677" cy="344" r="6.7" fill="#c7d2fe" opacity=".85"/>
+<path d="M341.1 245.9Q343.9 253.1 351.1 255.9Q343.9 258.6 341.1 265.8Q338.4 258.6 331.2 255.9Q338.4 253.1 341.1 245.9z" fill="#a5b4fc"/>
+<path d="M447.9 156.4Q451.4 165.5 460.5 169.0Q451.4 172.5 447.9 181.6Q444.3 172.5 435.3 169.0Q444.3 165.5 447.9 156.4z" fill="#f7d77e"/>
+<path d="M363.4 328.4Q365.5 333.7 370.8 335.8Q365.5 337.8 363.4 343.2Q361.4 337.8 356.0 335.8Q361.4 333.7 363.4 328.4z" fill="#ffffff"/>
+<path d="M174.8 226.9Q178.1 235.3 186.5 238.6Q178.1 241.9 174.8 250.3Q171.5 241.9 163.1 238.6Q171.5 235.3 174.8 226.9z" fill="#f7d77e"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="330" cy="392" rx="140" ry="25.2" fill="#312e81" opacity="0.16"/>
+<g transform="translate(330 270) rotate(-3) scale(1)"><path d="M-120.0 -70.0l80 -14l80 14l80 -14v160l-80 14l-80 -14l-80 14z" fill="#fbfaff"/><path d="M-40 -84.0v160M40 -70.0v160" stroke="#c7d2fe" stroke-width="4"/><path d="M-91 40c30 -10 30 -60 70 -50s40 40 80 10" stroke="#f59a8b" stroke-width="6" fill="none" stroke-dasharray="12 10" stroke-linecap="round"/><circle cx="-91" cy="40" r="9" fill="#4f46e5"/></g>
+<g transform="translate(290 250) rotate(0) scale(1.0)"><path d="M0 0C-12 -24 -28.799999999999997 -40 -28.799999999999997 -51a29 29 0 0 1 58 0c0 12 -17 28 -28.799999999999997 51z" fill="#f59a8b"/><circle cy="-51" r="12" fill="#fbfaff"/></g>
+<g transform="translate(400 230) rotate(0) scale(1.0)"><path d="M0 0C-9 -18 -21.599999999999998 -30 -21.599999999999998 -38a22 22 0 0 1 43 0c0 9 -13 21 -21.599999999999998 38z" fill="#8b5cf6"/><circle cy="-38" r="9" fill="#fbfaff"/></g>
+<g transform="translate(600 392) rotate(0) scale(0.8)"><rect x="-50" y="-150" width="100" height="150" rx="14" fill="#7c3aed"/><rect x="-34" y="-130" width="68" height="52" rx="8" fill="#fbfaff"/><rect x="-24" y="-116" width="40" height="8" rx="4" fill="#a5b4fc"/><rect x="-24" y="-100" width="26" height="8" rx="4" fill="#a5b4fc"/><rect x="-60" y="-14" width="120" height="16" rx="6" fill="#312e81"/><path d="M50 -80h22a12 12 0 0 1 12 12v70a10 10 0 0 1 -20 0v-40" fill="none" stroke="#312e81" stroke-width="9" stroke-linecap="round"/><rect x="54" y="-90" width="22" height="34" rx="6" fill="#3730a3"/><path d="M0 -63c-14 18 -18 26 -18 36a18 18 0 0 0 36 0c0 -10 -4 -18 -18 -36z" fill="#7cc3f0"/></g>
+</g></g></svg>

@@ -1,0 +1,1883 @@
+{
+ "_note": "Portugal (/pt/) — dados do novo design. Gerado por build/redesign/data/_make_pt.py (2026-12-24); corrigir o script, não este ficheiro.",
+ "cc": "pt",
+ "lang": "pt-PT",
+ "country": "Portugal",
+ "flag": "🇵🇹",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "pt-PT",
+ "thousands_sep": " ",
+ "cat_dir": "categoria",
+ "exam_dir": "exames",
+ "notices_slug": "novidades.html",
+ "faq_slug": "perguntas-frequentes.html",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "health": "/en/health/",
+  "baby": "/en/health/"
+ },
+ "rules": [
+  [
+   "/pt/salario/",
+   "gw"
+  ],
+  [
+   "/pt/subsidio-de-natal/",
+   "gw"
+  ],
+  [
+   "/pt/imt/",
+   "tax"
+  ],
+  [
+   "/pt/benefits/",
+   "benefits"
+  ],
+  [
+   "/pt/desemprego/",
+   "benefits"
+  ],
+  [
+   "/pt/credito-habitacao/",
+   "estate"
+  ],
+  [
+   "/pt/imi/",
+   "estate"
+  ],
+  [
+   "/pt/deposito-a-prazo/",
+   "save"
+  ],
+  [
+   "/pt/recibos-verdes/",
+   "biz"
+  ]
+ ],
+ "overrides": {
+  "/pt/salario/": "gw",
+  "/pt/salario/simulador-salario-liquido.html": "gw",
+  "/pt/subsidio-de-natal.html": "gw",
+  "/pt/salario-minimo-2027.html": "gw",
+  "/pt/simulador-irs-2026.html": "tax",
+  "/pt/simulador-irs-jovem.html": "tax",
+  "/pt/simulador-iva.html": "tax",
+  "/pt/simulador-imt.html": "tax",
+  "/pt/benefits/": "benefits",
+  "/pt/desemprego/": "benefits",
+  "/pt/simulador-subsidio-parental.html": "benefits",
+  "/pt/simulador-credito-habitacao.html": "estate",
+  "/pt/simulador-imi.html": "estate",
+  "/pt/simulador-deposito-a-prazo.html": "save",
+  "/pt/calculadora-juros-compostos.html": "save",
+  "/pt/calculadora-objetivo-de-poupanca.html": "save",
+  "/pt/calculadora-fundo-de-emergencia.html": "save",
+  "/pt/calculadora-poupanca-reforma.html": "save",
+  "/pt/calculadora-pagar-dividas.html": "money",
+  "/pt/orcamento-familiar-50-30-20.html": "money",
+  "/pt/calculadora-inflacao.html": "money",
+  "/pt/simulador-recibos-verdes.html": "biz",
+  "/pt/calculadora-dias-entre-datas.html": "tools",
+  "/pt/calculadora-consumo-eletrico.html": "tools",
+  "/pt/calculadora-gasto-combustivel.html": "tools",
+  "/pt/calculadora-media-secundario.html": "exam",
+  "/pt/calculadora-nota-de-candidatura.html": "exam",
+  "/pt/calculadora-nota-exame-necessaria.html": "exam"
+ },
+ "example_prefixes": [
+  "/pt/salario/1",
+  "/pt/salario/2",
+  "/pt/salario/3",
+  "/pt/salario/4",
+  "/pt/salario/5",
+  "/pt/salario/6",
+  "/pt/salario/7",
+  "/pt/salario/8",
+  "/pt/salario/9",
+  "/pt/subsidio-de-natal/subsidio-de-natal-1000",
+  "/pt/subsidio-de-natal/subsidio-de-natal-2000",
+  "/pt/subsidio-de-natal/subsidio-de-natal-salario-minimo",
+  "/pt/desemprego/quanto-recebo",
+  "/pt/imt/imt-casa-",
+  "/pt/imi/imi-vpt-",
+  "/pt/credito-habitacao/prestacao-",
+  "/pt/credito-habitacao/credito-habitacao-200000",
+  "/pt/deposito-a-prazo/juros-deposito",
+  "/pt/deposito-a-prazo/deposito-a-prazo-100000",
+  "/pt/recibos-verdes/recibo-verde-"
+ ],
+ "exclude": [
+  "/pt/iq-test.html",
+  "/pt/calculator.html",
+  "/pt/korean-saju-calculator.html",
+  "/pt/age-calculator.html",
+  "/pt/mbti-compatibility.html",
+  "/pt/personality-test.html",
+  "/pt/loan-calculator.html",
+  "/pt/pregnancy-due-date-calculator.html",
+  "/pt/bmi-calculator.html",
+  "/pt/scientific-calculator.html",
+  "/pt/root-exponent-calculator.html",
+  "/pt/fraction-calculator.html",
+  "/pt/korean-name-generator.html",
+  "/pt/percentage-calculator.html",
+  "/pt/conversor-moedas.html"
+ ],
+ "rel_unclosed": true,
+ "label_names": {
+  "/pt/salario/": "Salário líquido 2026: tabelas",
+  "/pt/salario/simulador-salario-liquido.html": "Simulador de salário líquido 2026",
+  "/pt/subsidio-de-natal.html": "Subsídio de Natal líquido 2026",
+  "/pt/salario-minimo-2027.html": "Salário mínimo 2027",
+  "/pt/simulador-irs-2026.html": "IRS 2026: pagar ou receber",
+  "/pt/simulador-irs-jovem.html": "IRS Jovem 2026",
+  "/pt/simulador-iva.html": "IVA: acrescentar ou retirar",
+  "/pt/simulador-imt.html": "IMT 2026 e Imposto do Selo",
+  "/pt/benefits/": "Apoios do Estado 2026",
+  "/pt/desemprego/": "Subsídio de desemprego 2026",
+  "/pt/simulador-subsidio-parental.html": "Subsídio parental inicial",
+  "/pt/simulador-credito-habitacao.html": "Prestação do crédito habitação",
+  "/pt/simulador-imi.html": "IMI 2026: quanto vou pagar",
+  "/pt/simulador-deposito-a-prazo.html": "Depósito a prazo: juros líquidos",
+  "/pt/calculadora-juros-compostos.html": "Juros compostos",
+  "/pt/calculadora-objetivo-de-poupanca.html": "Objetivo de poupança",
+  "/pt/calculadora-fundo-de-emergencia.html": "Fundo de emergência",
+  "/pt/calculadora-poupanca-reforma.html": "Poupança para a reforma",
+  "/pt/calculadora-pagar-dividas.html": "Pagar dívidas",
+  "/pt/orcamento-familiar-50-30-20.html": "Orçamento 50/30/20",
+  "/pt/calculadora-inflacao.html": "Inflação e poder de compra",
+  "/pt/simulador-recibos-verdes.html": "Recibos verdes 2026",
+  "/pt/calculadora-dias-entre-datas.html": "Dias entre datas",
+  "/pt/calculadora-consumo-eletrico.html": "Consumo elétrico",
+  "/pt/calculadora-gasto-combustivel.html": "Combustível da viagem",
+  "/pt/calculadora-media-secundario.html": "Média do secundário",
+  "/pt/calculadora-nota-de-candidatura.html": "Nota de candidatura",
+  "/pt/calculadora-nota-exame-necessaria.html": "Nota necessária no exame"
+ },
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultado apenas informativo. Não substitui a consulta com um médico ou outro profissional de saúde.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "stock"
+ ],
+ "legal_note": "Valores estimados, sem garantia; não constituem aconselhamento jurídico, fiscal ou financeiro. Confirme no Portal das Finanças, na Segurança Social, com a sua entidade patronal ou com o seu banco antes de decidir.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Fim de ano: subsídio de Natal, salário mínimo e IRS",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/pt/subsidio-de-natal.html",
+    "/pt/salario-minimo-2027.html",
+    "/pt/salario/",
+    "/pt/simulador-irs-2026.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Época do IRS e do IMI",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/pt/simulador-irs-2026.html",
+    "/pt/simulador-irs-jovem.html",
+    "/pt/deposito-a-prazo/englobamento-juros-irs.html",
+    "/pt/simulador-imi.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Exames nacionais e candidatura",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/pt/exames/exames-nacionais/",
+    "/pt/calculadora-media-secundario.html",
+    "/pt/calculadora-nota-de-candidatura.html",
+    "/pt/calculadora-nota-exame-necessaria.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Casa, crédito e poupança",
+   "sd": "O que mais se procura agora",
+   "items": [
+    "/pt/simulador-credito-habitacao.html",
+    "/pt/simulador-imt.html",
+    "/pt/simulador-deposito-a-prazo.html",
+    "/pt/orcamento-familiar-50-30-20.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "Exame nacional de Português (639): corrija com a chave do IAVE",
+  "text": "Grupo II de escolha múltipla nas versões 1 e 2, de 2018 a 2026, e o texto do Grupo III com os critérios de classificação oficiais.",
+  "href": "/pt/exames/exames-nacionais/",
+  "sec": "Destaque da semana",
+  "sd": "Uma ferramenta que vale a pena conhecer",
+  "omr_title": "Folha de respostas"
+ },
+ "topics": [
+  {
+   "name": "Salário",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/pt/salario/",
+    "/pt/salario/simulador-salario-liquido.html",
+    "/pt/subsidio-de-natal.html",
+    "/pt/salario-minimo-2027.html"
+   ]
+  },
+  {
+   "name": "Impostos",
+   "icon": "ic-tax.svg",
+   "items": [
+    "/pt/simulador-irs-2026.html",
+    "/pt/simulador-irs-jovem.html",
+    "/pt/simulador-iva.html",
+    "/pt/simulador-imt.html"
+   ]
+  },
+  {
+   "name": "Casa",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/pt/simulador-credito-habitacao.html",
+    "/pt/simulador-imi.html",
+    "/pt/simulador-imt.html",
+    "/pt/credito-habitacao/taxa-de-esforco-credito-habitacao.html"
+   ]
+  },
+  {
+   "name": "Poupar",
+   "icon": "ic-save.svg",
+   "items": [
+    "/pt/simulador-deposito-a-prazo.html",
+    "/pt/calculadora-juros-compostos.html",
+    "/pt/calculadora-objetivo-de-poupanca.html",
+    "/pt/calculadora-fundo-de-emergencia.html"
+   ]
+  },
+  {
+   "name": "Recibos verdes",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/pt/simulador-recibos-verdes.html",
+    "/pt/recibos-verdes/retencao-na-fonte-recibos-verdes.html",
+    "/pt/recibos-verdes/iva-recibos-verdes-isencao-15000-euros.html",
+    "/pt/recibos-verdes/seguranca-social-recibos-verdes-2026.html"
+   ]
+  },
+  {
+   "name": "Escola",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/pt/exames/exames-nacionais/",
+    "/pt/calculadora-media-secundario.html",
+    "/pt/calculadora-nota-de-candidatura.html",
+    "/pt/calculadora-nota-exame-necessaria.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "O seu salário",
+   "items": [
+    "/pt/salario/simulador-salario-liquido.html",
+    "/pt/subsidio-de-natal.html",
+    "/pt/simulador-irs-2026.html",
+    "/pt/simulador-irs-jovem.html"
+   ]
+  },
+  {
+   "title": "Comprar casa",
+   "items": [
+    "/pt/simulador-credito-habitacao.html",
+    "/pt/credito-habitacao/taxa-de-esforco-credito-habitacao.html",
+    "/pt/simulador-imt.html",
+    "/pt/simulador-imi.html"
+   ]
+  },
+  {
+   "title": "Pôr o dinheiro a render",
+   "items": [
+    "/pt/calculadora-fundo-de-emergencia.html",
+    "/pt/simulador-deposito-a-prazo.html",
+    "/pt/calculadora-juros-compostos.html",
+    "/pt/calculadora-poupanca-reforma.html"
+   ]
+  },
+  {
+   "title": "Dívidas e orçamento",
+   "items": [
+    "/pt/orcamento-familiar-50-30-20.html",
+    "/pt/calculadora-pagar-dividas.html",
+    "/pt/calculadora-inflacao.html",
+    "/pt/calculadora-objetivo-de-poupanca.html"
+   ]
+  },
+  {
+   "title": "Se ficar sem emprego",
+   "items": [
+    "/pt/desemprego/",
+    "/pt/benefits/",
+    "/pt/calculadora-fundo-de-emergencia.html"
+   ]
+  },
+  {
+   "title": "Trabalhar a recibos verdes",
+   "items": [
+    "/pt/simulador-recibos-verdes.html",
+    "/pt/recibos-verdes/retencao-na-fonte-recibos-verdes.html",
+    "/pt/recibos-verdes/seguranca-social-recibos-verdes-2026.html",
+    "/pt/recibos-verdes/iva-recibos-verdes-isencao-15000-euros.html"
+   ]
+  },
+  {
+   "title": "Entrar no ensino superior",
+   "items": [
+    "/pt/calculadora-media-secundario.html",
+    "/pt/calculadora-nota-exame-necessaria.html",
+    "/pt/calculadora-nota-de-candidatura.html",
+    "/pt/exames/exames-nacionais/"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Organismos oficiais",
+   [
+    [
+     "Portal das Finanças",
+     "https://www.portaldasfinancas.gov.pt/"
+    ],
+    [
+     "Segurança Social",
+     "https://www.seg-social.pt/"
+    ],
+    [
+     "gov.pt",
+     "https://www.gov.pt/"
+    ]
+   ]
+  ],
+  [
+   "Dados oficiais",
+   [
+    [
+     "Banco de Portugal",
+     "https://www.bportugal.pt/"
+    ],
+    [
+     "INE",
+     "https://www.ine.pt/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/pt/exames/exames-nacionais/": {
+   "sub": "Grupo II de escolha múltipla (versões 1 e 2) e texto do Grupo III, de 2018 a 2026.",
+   "desc": "Marque as respostas e veja logo quantas acertou com a chave oficial do IAVE.",
+   "uses": [
+    "Quantas acertei no exame de Português?",
+    "Chave oficial do IAVE"
+   ]
+  }
+ },
+ "footer_sub": [
+  [
+   ">Contato<",
+   ">Contacto<"
+  ],
+  [
+   ">Termos de uso<",
+   ">Termos de utilização<"
+  ]
+ ],
+ "s": {
+  "all": "Todas",
+  "all_title": "Todas as categorias",
+  "more": "Mais",
+  "close": "Fechar",
+  "home": "Início",
+  "search_ph": "Pesquisar no site",
+  "search_main_ph": "Ex.: salário líquido, IRS",
+  "search_cat_ph": "Pesquisar: {ex}",
+  "search_btn": "Pesquisar",
+  "see_subcats": "Ver subcategorias",
+  "no_result": "Não encontrámos nada nesta categoria.",
+  "main_h1_html": "Contas de <em>Portugal</em> 2026",
+  "main_lead": "Salário líquido, IRS, subsídio de Natal, crédito habitação e exames nacionais — grátis, sem registo e no telemóvel.",
+  "cnt_calcs": "ferramentas",
+  "cnt_calcs_forms": [
+   "ferramenta",
+   "ferramentas"
+  ],
+  "cnt_exams": "provas com chave oficial",
+  "cnt_year": "valores novos quando forem publicados",
+  "mo_aria": "Como funciona",
+  "mo_steps": [
+   "Passo 1",
+   "Passo 2",
+   "Passo 3"
+  ],
+  "mo_t1": "Introduza os seus valores.",
+  "mo_f1a": "Salário bruto mensal (€)",
+  "mo_f1a_v": 1450,
+  "mo_f1b": "Ano",
+  "mo_t2": "Veja o resultado de imediato.",
+  "mo_f2": "Cada passo da conta à vista",
+  "mo_t3": "Guarde, compare e instale a app.",
+  "mo_f3a": "⤓ App da categoria",
+  "mo_f3a_v": "Funciona sem internet",
+  "mo_f3b": "☆ Favoritos",
+  "mo_f3b_v": "Fica neste dispositivo",
+  "sec_new": "Atualizadas recentemente",
+  "sec_new_sd": "As últimas que revimos",
+  "sec_top": "As mais usadas",
+  "sec_top_sd": "Grátis e sem registo.",
+  "sec_topic": "Por tema",
+  "sec_topic_sd": "Escolha pelo que quer resolver",
+  "sec_cat": "Por categoria",
+  "sec_cat_sd": "Todas as categorias de Portugal",
+  "sec_about": "Sobre a Hong Life Calculators",
+  "about": "Ferramentas feitas com as regras e os valores oficiais de Portugal (Autoridade Tributária, Segurança Social, Banco de Portugal, INE e IAVE). A conta é feita no seu dispositivo e não pedimos registo.",
+  "sec_share": "Guardar e partilhar",
+  "share_lead": "Para voltar a usar, guarde nos favoritos ou envie a alguém.",
+  "pick_tag": "Novo",
+  "pick_btn": "Ver agora →",
+  "use_now": "Usar agora →",
+  "use_now_btn": "Usar agora",
+  "app_btn": "⤓ Instalar app",
+  "fav_btn": "☆ Guardar",
+  "fav_on": "★ Guardada",
+  "share_btn": "↗ Partilhar",
+  "copied": "Ligação copiada",
+  "insta_tip": "Ligação copiada: cole-a no Instagram (stories ou biografia).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "fav": "☆ Favoritos",
+   "copy": "Copiar ligação"
+  },
+  "chips_card": [
+   "Grátis",
+   "Sem registo"
+  ],
+  "chip_top": "A mais usada",
+  "uses_default": [
+   "Conta rápida no telemóvel",
+   "Guarde e compare depois"
+  ],
+  "sub_default": "Introduza os seus valores e veja o resultado de imediato.",
+  "cat_n": "ferramentas",
+  "cat_n_forms": [
+   "ferramenta",
+   "ferramentas"
+  ],
+  "cat_title_n": "simuladores",
+  "cat_year": "valores novos quando forem publicados",
+  "cat_zero": "registo",
+  "cat_steps": [
+   "Introduza os seus valores",
+   "Veja o resultado de imediato",
+   "Instale a app da categoria e use-a sem internet"
+  ],
+  "sub_type": "Tipo",
+  "sub_ex": "Exemplos",
+  "tab_all": "Todas",
+  "tab_calc": "Simuladores",
+  "tab_ex": "Exemplos",
+  "sort_top": "Mais usadas",
+  "sort_new": "Mais recentes",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ As minhas ferramentas guardadas",
+  "saved_empty": "Toque em ☆ Guardar em qualquer ferramenta e ela aparece aqui.",
+  "saved_note": "Fica apenas neste dispositivo.",
+  "other_cats": "Outras categorias",
+  "about_cat": "Sobre esta categoria",
+  "en_more": "Mais {n} ferramentas desta categoria em inglês →",
+  "en_only": "Esta categoria ainda não tem ferramentas em português de Portugal. Veja as versões em inglês:",
+  "crumb_cat": "Categoria",
+  "meta_cat": "Categoria",
+  "meta_where": "Onde usar",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Preço",
+  "meta_price_v": "grátis · sem registo",
+  "chip_updated": "Atualizada em {y}",
+  "chip_offline": "Funciona sem internet",
+  "how_h": "Como usar · 3 passos",
+  "step_lbl": "PASSO {n}",
+  "step1": "Preencha: {fields}",
+  "step1_default": "Introduza os seus valores",
+  "step2": "Veja o resultado de imediato, passo a passo",
+  "step3": "Guarde nos favoritos ou partilhe",
+  "step_sep": ", ",
+  "flow_now": "(aqui)",
+  "flow_h": "Próximos passos",
+  "inst_h": "Instalar como app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Toque em ⤓ Instalar app (ou, no menu ⋮ do Chrome, em Instalar app)",
+   "Confirme «Instalar»",
+   "O ícone «{cat}» aparece no ecrã principal"
+  ],
+  "inst_iphone": [
+   "Abra esta página no Safari",
+   "Toque em Partilhar (□↑)",
+   "Escolha «Adicionar ao ecrã principal»"
+  ],
+  "inst_pc": [
+   "No Chrome ou no Edge, clique no ícone de instalar na barra de endereço",
+   "Ou use o menu → Instalar app",
+   "Abra-a a partir do menu Iniciar ou da Dock"
+  ],
+  "app_note": "A app reúne as ferramentas de «{cat}» e abre mesmo sem internet depois da primeira visita.",
+  "similar_h": "Ferramentas parecidas",
+  "vis": [
+   "Agora",
+   "Hoje",
+   "Ontem"
+  ],
+  "pop_tab": "Mais usadas",
+  "new_tab": "Recentes",
+  "news_tabs": {
+   "news": "Notícias",
+   "dates": "Datas",
+   "notices": "Avisos"
+  },
+  "g12_notice": "Avisos",
+  "g12_notice_s": "novidades",
+  "g12_faq": "Dúvidas",
+  "g12_faq_s": "perguntas",
+  "g12_req": "Pedir ferramenta",
+  "g12_req_s": "sugira uma",
+  "see_all": "Ver tudo →",
+  "en_lbl": "em inglês",
+  "page_n": "Página {n}",
+  "notices_h1": "Avisos e novidades",
+  "notices_lead": "As páginas do site que revimos recentemente, com a data da revisão.",
+  "faq_h1": "Perguntas frequentes",
+  "faq_lead": "Respostas curtas sobre como funcionam as ferramentas.",
+  "faq": [
+   [
+    "As ferramentas são grátis?",
+    "Sim. São todas grátis e não pedem registo."
+   ],
+   [
+    "Os meus valores são enviados para algum lado?",
+    "Não. A conta é feita no seu próprio navegador."
+   ],
+   [
+    "De onde vêm as regras e as tabelas?",
+    "Das fontes oficiais indicadas em cada página (por exemplo, a Autoridade Tributária, a Segurança Social, o Banco de Portugal e o IAVE)."
+   ],
+   [
+    "O resultado vale como documento oficial?",
+    "Não. Os valores são estimativas para planear e não constituem aconselhamento. Confirme sempre junto da entidade responsável."
+   ],
+   [
+    "Como guardo uma ferramenta?",
+    "Toque em ☆ Guardar. Aparece em «As minhas ferramentas guardadas» neste dispositivo."
+   ],
+   [
+    "Encontrei um erro. Como aviso?",
+    "Use a página «Informar um erro» no rodapé do site. Corrigimos o mais depressa possível."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Veja esta ferramenta:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "trabalho-e-salario",
+   "name": "Trabalho e salário",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Salário líquido, subsídio de Natal e salário mínimo, com as tabelas de retenção de IRS e a Segurança Social.",
+   "about": "Ferramentas para quem trabalha por conta de outrem em Portugal: do salário bruto ao líquido (retenção na fonte de IRS e 11 % de Segurança Social), o subsídio de Natal líquido e proporcional, e o salário mínimo nacional. Seguem as tabelas de retenção na fonte publicadas pela Autoridade Tributária e são atualizadas quando saem as novas.",
+   "ex": "salário líquido, subsídio de Natal",
+   "subcats": [
+    [
+     "Salário líquido",
+     "salario/|salario-liquido"
+    ],
+    [
+     "Subsídio de Natal",
+     "subsidio-de-natal"
+    ],
+    [
+     "Salário mínimo",
+     "salario-minimo"
+    ]
+   ],
+   "examples": [
+    [
+     "Por salário bruto",
+     "euros-brutos"
+    ],
+    [
+     "Subsídio de Natal",
+     "subsidio-de-natal-"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Portal das Finanças",
+       "https://www.portaldasfinancas.gov.pt/"
+      ],
+      [
+       "Segurança Social",
+       "https://www.seg-social.pt/"
+      ],
+      [
+       "gov.pt",
+       "https://www.gov.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impostos",
+   "name": "Impostos",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "IRS 2026, IRS Jovem, IVA e IMT na compra de casa.",
+   "about": "Simuladores de impostos em Portugal: o IRS de 2026 (reembolso ou imposto a pagar), a isenção do IRS Jovem, o IVA a acrescentar ou a retirar de um preço e o IMT com o Imposto do Selo na compra de casa, incluindo o IMT Jovem. Usam as taxas e os escalões publicados pela Autoridade Tributária.",
+   "ex": "IRS, IVA, IMT",
+   "subcats": [
+    [
+     "IRS",
+     "irs"
+    ],
+    [
+     "IVA",
+     "iva"
+    ],
+    [
+     "IMT",
+     "imt"
+    ]
+   ],
+   "examples": [
+    [
+     "Por valor da casa",
+     "imt-casa-"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Portal das Finanças",
+       "https://www.portaldasfinancas.gov.pt/"
+      ],
+      [
+       "gov.pt",
+       "https://www.gov.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "apoios-e-subsidios",
+   "name": "Apoios e subsídios",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Subsídio de desemprego, subsídio parental e os apoios do Estado: quanto recebe e onde se pede.",
+   "about": "Guias e simuladores das prestações sociais: quanto recebe de subsídio de desemprego e durante quanto tempo, o subsídio parental inicial e o resumo dos apoios do Estado em Portugal. Os pedidos fazem-se apenas nos canais oficiais e gratuitos (Segurança Social Direta e gov.pt).",
+   "ex": "subsídio de desemprego",
+   "subcats": [
+    [
+     "Desemprego",
+     "desemprego"
+    ],
+    [
+     "Parentalidade",
+     "parental"
+    ],
+    [
+     "Apoios do Estado",
+     "benefits"
+    ]
+   ],
+   "examples": [
+    [
+     "Por salário bruto",
+     "quanto-recebo"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Segurança Social",
+       "https://www.seg-social.pt/"
+      ],
+      [
+       "gov.pt",
+       "https://www.gov.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "casa-e-credito-habitacao",
+   "name": "Casa e crédito habitação",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Prestação do crédito habitação com a Euribor, taxa de esforço e IMI.",
+   "about": "Ferramentas para quem compra ou já tem casa: a prestação do crédito habitação com a Euribor e o spread, o prazo de 30 ou de 40 anos, a taxa de esforço e o IMI anual com o IMI familiar e as prestações. Use-as antes de falar com o banco e confirme sempre a FINE e a TAEG.",
+   "ex": "crédito habitação, IMI",
+   "subcats": [
+    [
+     "Crédito habitação",
+     "credito-habitacao"
+    ],
+    [
+     "IMI",
+     "imi"
+    ]
+   ],
+   "examples": [
+    [
+     "Por valor do crédito",
+     "credito-habitacao/(?:prestacao|credito)"
+    ],
+    [
+     "Por VPT",
+     "imi-vpt"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Banco de Portugal",
+       "https://www.bportugal.pt/"
+      ],
+      [
+       "Portal das Finanças",
+       "https://www.portaldasfinancas.gov.pt/"
+      ]
+     ]
+    ],
+    [
+     "Dados oficiais",
+     [
+      [
+       "INE",
+       "https://www.ine.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "poupanca-e-reforma",
+   "name": "Poupança e reforma",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Depósito a prazo, juros compostos, objetivo de poupança, fundo de emergência e reforma.",
+   "about": "Calcule quanto rendem os seus juros líquidos num depósito a prazo (com a retenção de IRS de 28 % ou o englobamento), quanto crescem as suas poupanças com juros compostos, quanto poupar por mês para um objetivo, de quanto deve ser o fundo de emergência e que capital juntar para a reforma.",
+   "ex": "depósito a prazo, juros",
+   "subcats": [
+    [
+     "Depósito a prazo",
+     "deposito"
+    ],
+    [
+     "Juros compostos",
+     "juros-compostos"
+    ],
+    [
+     "Objetivos e emergência",
+     "objetivo|emergencia"
+    ],
+    [
+     "Reforma",
+     "reforma"
+    ]
+   ],
+   "examples": [
+    [
+     "Por montante",
+     "deposito-a-prazo/(?:juros|deposito)"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Banco de Portugal",
+       "https://www.bportugal.pt/"
+      ]
+     ]
+    ],
+    [
+     "Dados oficiais",
+     [
+      [
+       "INE",
+       "https://www.ine.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "credito-dividas-e-orcamento",
+   "name": "Dívidas e orçamento",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Pagar dívidas do cartão e do crédito pessoal, inflação e orçamento 50/30/20.",
+   "about": "Em quanto tempo paga uma dívida do cartão de crédito ou um crédito pessoal e quanto paga de juros, quanto vale o seu dinheiro com a inflação e como dividir o salário com a regra 50/30/20.",
+   "ex": "dívidas, inflação",
+   "subcats": [
+    [
+     "Dívidas",
+     "dividas"
+    ],
+    [
+     "Inflação",
+     "inflacao"
+    ],
+    [
+     "Orçamento",
+     "orcamento"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Banco de Portugal",
+       "https://www.bportugal.pt/"
+      ]
+     ]
+    ],
+    [
+     "Dados oficiais",
+     [
+      [
+       "INE",
+       "https://www.ine.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "recibos-verdes",
+   "name": "Recibos verdes",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Trabalhadores independentes: retenção na fonte, IVA e Segurança Social a recibos verdes.",
+   "about": "Simuladores para quem passa recibos verdes: quanto recebe líquido de um recibo, a retenção na fonte de IRS, a isenção de IVA até 15 000 € (art. 53.º do CIVA) e as contribuições trimestrais para a Segurança Social dos trabalhadores independentes.",
+   "ex": "recibos verdes",
+   "subcats": [
+    [
+     "Recibos verdes",
+     "recibo"
+    ]
+   ],
+   "examples": [
+    [
+     "Por valor do recibo",
+     "recibo-verde-"
+    ]
+   ],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "Portal das Finanças",
+       "https://www.portaldasfinancas.gov.pt/"
+      ],
+      [
+       "Segurança Social",
+       "https://www.seg-social.pt/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "ferramentas-do-dia-a-dia",
+   "name": "Ferramentas do dia a dia",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Dias entre datas, consumo elétrico de um eletrodoméstico e combustível de uma viagem.",
+   "about": "Ferramentas práticas para o dia a dia: quantos dias (e dias úteis) há entre duas datas, quanto gasta um eletrodoméstico na fatura da luz e quanto custa o combustível de uma viagem por pessoa.",
+   "ex": "dias entre datas",
+   "subcats": [
+    [
+     "Datas",
+     "datas"
+    ],
+    [
+     "Eletricidade",
+     "eletric"
+    ],
+    [
+     "Combustível",
+     "combustivel"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "exames-nacionais-e-acesso",
+   "name": "Exames nacionais e acesso",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "Exames nacionais de Português (639) com a chave oficial do IAVE, média do secundário e nota de candidatura.",
+   "about": "Aqui reunimos os exames finais nacionais do ensino secundário (exames nacionais) com a chave oficial publicada pelo IAVE, para marcar as respostas e ver logo quantas acertou, e as ferramentas da candidatura ao ensino superior: média do secundário, nota de candidatura e nota necessária no exame.",
+   "ex": "exame nacional, média",
+   "subcats": [
+    [
+     "Exames nacionais",
+     "exames-nacionais"
+    ],
+    [
+     "Média e candidatura",
+     "media|candidatura|exame-necessaria"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Organismos oficiais",
+     [
+      [
+       "IAVE",
+       "https://iave.pt/"
+      ],
+      [
+       "DGE",
+       "https://www.dge.mec.pt/"
+      ]
+     ]
+    ]
+   ],
+   "exam": true
+  },
+  {
+   "id": "stock",
+   "slug": "acoes-e-fundos",
+   "name": "Ações e fundos",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Rendibilidade, dividendos e crescimento de investimentos.",
+   "about": "Ferramentas para investir em ações e fundos: rendibilidade, dividendos e crescimento anual.",
+   "ex": "dividendos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "saude-e-bem-estar",
+   "name": "Saúde e bem-estar",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "Saúde e bem-estar: resultados apenas informativos.",
+   "about": "Ferramentas de saúde e bem-estar. Os resultados são informativos e não substituem a consulta com um médico ou outro profissional de saúde.",
+   "ex": "saúde",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "gravidez-e-filhos",
+   "name": "Gravidez e filhos",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Gravidez, bebé e filhos.",
+   "about": "Ferramentas para a gravidez e os primeiros anos do bebé. Os resultados são informativos e não substituem o acompanhamento médico.",
+   "ex": "gravidez",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "matematica-e-estatistica",
+   "name": "Matemática e estatística",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentagens, frações, geometria, estatística e mais.",
+   "about": "Ferramentas de matemática e estatística com a resolução passo a passo.",
+   "ex": "percentagem",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "ciencia-e-engenharia",
+   "name": "Ciência e engenharia",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Física, química e engenharia.",
+   "about": "Ferramentas de física e química com as fórmulas à vista.",
+   "ex": "física",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "tecnologia-e-programacao",
+   "name": "Tecnologia e programação",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, palavras-passe e ferramentas para quem trabalha em tecnologia.",
+   "about": "Ferramentas de tecnologia: conversor de bytes, gerador de palavras-passe e mais.",
+   "ex": "bytes",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unidades-e-medidas",
+   "name": "Unidades e medidas",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Converta medidas de comprimento, peso, temperatura e mais.",
+   "about": "Conversores de unidades e medidas do dia a dia.",
+   "ex": "polegadas em cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "jogos",
+   "name": "Jogos",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Jogos rápidos no navegador.",
+   "about": "Jogos rápidos que funcionam no navegador, sem instalar nada.",
+   "ex": "jogos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-e-empresas",
+   "name": "IA e empresas",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Custos de ferramentas de IA e contas para empresas.",
+   "about": "Ferramentas sobre custos de inteligência artificial e de empresas.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "exam": {
+  "solve_slug": "corrigir.html",
+  "essay_slug": "escrever-texto.html",
+  "names": {
+   "exames-nacionais": "Exame nacional de Português (639)",
+   "prova-nacional-de-acesso": "PNA – Prova Nacional de Acesso (medicina)"
+  },
+  "full": {
+   "exames-nacionais": "Exames Finais Nacionais do Ensino Secundário"
+  },
+  "full_fmt": " – {full}",
+  "full_round": false,
+  "orgs": {
+   "exames-nacionais": "IAVE",
+   "prova-nacional-de-acesso": "ACSS"
+  },
+  "notes": {
+   "exames-nacionais": "A prova é classificada de 0 a 200 pontos. Aqui corrige os itens de escolha múltipla do Grupo II com a chave oficial (versão 1 ou 2); nas provas mais recentes alguns itens são opcionais e contam os 3 com melhor pontuação. O texto do Grupo III autoavalia-se com os critérios de classificação oficiais."
+  },
+  "part_first": true,
+  "cad_nq": true,
+  "title_max": 65,
+  "cad_lower": false,
+  "cad_rx": "^$",
+  "home_h1_html": "Exames nacionais <b>com a chave oficial do IAVE</b>",
+  "home_lead": "Exames finais nacionais do ensino secundário (exames nacionais) com a chave oficial do IAVE: Português (639), com o Grupo II de escolha múltipla e o texto do Grupo III. Também a média do secundário, a nota de candidatura e a nota necessária no exame. A PNA (Prova Nacional de Acesso) está em preparação.",
+  "search_ph": "Pesquisar: exame, média",
+  "rows": [
+   [
+    "Por ano",
+    "years"
+   ],
+   [
+    "Ensino secundário",
+    "group:vestibular"
+   ],
+   [
+    "Medicina",
+    "group:licenca"
+   ],
+   [
+    "Por disciplina",
+    "subjects"
+   ],
+   [
+    "Atalhos",
+    "links"
+   ]
+  ],
+  "subjects": [
+   [
+    "Português (639)",
+    "Grupo II"
+   ]
+  ],
+  "links": [
+   [
+    "Média do secundário",
+    "/pt/calculadora-media-secundario.html"
+   ],
+   [
+    "Nota de candidatura",
+    "/pt/calculadora-nota-de-candidatura.html"
+   ],
+   [
+    "Nota necessária no exame",
+    "/pt/calculadora-nota-exame-necessaria.html"
+   ]
+  ],
+  "result_link": "/pt/calculadora-nota-de-candidatura.html",
+  "groups": {
+   "vestibular": "Ensino secundário",
+   "outro": "Outras provas",
+   "licenca": "Medicina",
+   "servidor": "Outras provas",
+   "policia": "Outras provas",
+   "militar": "Outras provas",
+   "professor": "Outras provas"
+  },
+  "tabs": [
+   "Ensino secundário",
+   "Medicina",
+   "Todas"
+  ],
+  "tabs_all": "Todas",
+  "ban_new": "Novo: {exam} {year} com correção imediata",
+  "ban_sub": "Chave oficial · respostas certas de imediato",
+  "solve_h": "Provas para resolver",
+  "solve_sd": "Escolha pelo tipo de prova",
+  "latest_h": "Últimas provas publicadas",
+  "most_h": "As mais resolvidas",
+  "most_empty": "Quando as pessoas começarem a resolver provas aqui, vai ver as mais escolhidas.",
+  "about_h": "Sobre esta secção",
+  "about": "Aqui reunimos provas oficiais publicadas pela entidade que as aplica, com a chave oficial, para as resolver no navegador e sem registo. Só publicamos os anos cuja chave conferimos com o documento oficial; os outros aparecem «em preparação».",
+  "prep": "em preparação",
+  "resolve": "▶ Resolver",
+  "write": "✎ Escrever o texto",
+  "year_col": "Ano",
+  "files_col": "Provas e correção",
+  "tab_all": "Todas",
+  "essay_tab": "Texto (Grupo III)",
+  "list_h1": "{exam}: <b>provas oficiais</b> {y0}–{y1}",
+  "list_title": "{exam}: provas {y0}–{y1} com chave",
+  "list_desc": "{exam}. Provas oficiais com a chave do {org}: marque as respostas do Grupo II na folha e veja logo quantas acertou.",
+  "chips_org": "{org} · oficial",
+  "chips_q": "{n} itens",
+  "chips_opt": "{n} opções",
+  "chips_days": "{n} provas",
+  "chips_essay": "texto",
+  "saved_h": "⭐ As minhas provas guardadas",
+  "saved_empty": "Toque em ☆ numa prova para a ter aqui. Fica apenas neste dispositivo.",
+  "save": "☆ Guardar prova",
+  "saved": "★ Prova guardada",
+  "round_title": "{exam} {year}: prova oficial e chave",
+  "round_desc": "{exam} {year} oficial com a chave do {org}.",
+  "round_h1": "{exam} {year} <b>chave e prova para praticar</b>",
+  "round_lead": "{exam} {year} (exames nacionais), com a chave oficial do {org}. ▶ Resolver abre uma janela nova com a folha de respostas e corrige assim que terminar.",
+  "applied": "realizado a {d}",
+  "pick_part": "Escolha a parte. Ao lado de cada uma, ▶ abre a folha de respostas; quando a completar, é corrigida de imediato.",
+  "file_prova": "Enunciado",
+  "file_gab": "Critérios de classificação",
+  "file_essay": "Texto: a instrução está no enunciado",
+  "official": "ficheiro oficial",
+  "whole": "▶ Prova completa {part} · {n} itens{t}",
+  "map_h": "Mapa de respostas",
+  "map_hint": "toque num número para ver a chave",
+  "map_info": "Toque num número para ver a chave oficial e procurar um vídeo com a explicação.",
+  "map_video_q": "exame nacional português 639 {year} item {q}",
+  "annulled": "anulado",
+  "open_item": "(não conta)",
+  "gab": "chave",
+  "k_nof": "{n} de {o}",
+  "vote_h": "Achou a prova difícil?",
+  "vote_note": "O seu voto fica neste dispositivo.",
+  "votes": [
+   "Muito difícil",
+   "Difícil",
+   "Normal",
+   "Fácil",
+   "Muito fácil"
+  ],
+  "how_h": "Sobre o {exam} {year}",
+  "how_resolver_h": "Como funciona «Resolver»",
+  "how_resolver": "Toque em ▶ ao lado de uma parte. Abre-se uma janela nova com a folha de respostas e um relógio; o enunciado abre no site oficial ao lado. Pode sublinhar, destacar e escrever por cima. Quando o tempo acaba, a prova é corrigida sozinha.",
+  "tri_h": "Porque a classificação não é só o número de respostas certas",
+  "tri": "A classificação final vai de 0 a 200 pontos e soma todos os grupos: itens de escolha múltipla, respostas escritas e o texto do Grupo III. Aqui mostramos certas, erradas e em branco do Grupo II.",
+  "faq": [
+   [
+    "De onde vêm as chaves?",
+    "Dos critérios de classificação oficiais publicados pelo {org}. Para cada ano, a chave foi conferida com esse documento."
+   ],
+   [
+    "Posso escolher a versão 1 ou a versão 2?",
+    "Sim. Na folha de respostas escolha a versão da sua prova: a chave muda de acordo com a versão."
+   ],
+   [
+    "Dá a classificação oficial do exame?",
+    "Não. Mostramos quantas acertou no Grupo II e uma autoavaliação do Grupo III. A classificação oficial é atribuída apenas pelos professores classificadores."
+   ]
+  ],
+  "other_years": "{exam}: outros anos",
+  "see_also": "Ver também",
+  "src": "Fonte: {org}, enunciados e critérios de classificação oficiais. Os ficheiros abrem a partir do site oficial.",
+  "lang_choice": "Versão da prova",
+  "lang_opts": {
+   "versao1": "Versão 1",
+   "versao2": "Versão 2"
+  },
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pausa",
+  "r_resume": "Continuar",
+  "r_side": "⧉ Lado a lado",
+  "r_newtab": "Abrir o enunciado noutro separador",
+  "r_close": "✕ Fechar",
+  "r_finish": "Terminar",
+  "r_card": "Folha de respostas",
+  "r_card_hint": "Marque as respostas enquanto lê o enunciado. Toque outra vez para apagar. Quando o tempo acaba, a prova é corrigida sozinha.",
+  "r_done": "Respondeu a todos os itens!",
+  "r_done_s": "Corrija agora ou volte a rever.",
+  "r_done_go": "Corrigir agora",
+  "r_done_no": "Rever",
+  "r_tools": {
+   "view": "Ver",
+   "tx": "T Texto",
+   "pen": "✎ Caneta",
+   "pen2": "Caneta vermelha",
+   "ul": "Sublinhar",
+   "hl": "Marcador",
+   "er": "Borracha",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Apagar tudo"
+  },
+  "r_page": "pág.",
+  "r_iframe_note": "O enunciado abre a partir do site oficial. Se não aparecer aqui, use «Abrir o enunciado noutro separador» ou «Lado a lado». A caneta desenha numa camada de treino por cima.",
+  "r_nopdf": "O enunciado deste ano não abre aqui. Marque à direita, na folha de respostas, o que respondeu: a correção usa a chave oficial.",
+  "r_res_h": "O seu resultado",
+  "r_ok": "Certas",
+  "r_wrong": "Erradas",
+  "r_blank": "Em branco",
+  "r_score": "Certas que contam",
+  "r_dec": ",",
+  "r_by_area": "Por grupo",
+  "r_wrong_list": "Errou em",
+  "r_redo": "Repetir só as erradas",
+  "r_again": "Começar de novo",
+  "r_video": "▶ Vídeo com a explicação",
+  "r_video_q": "exame nacional português 639 {year} item {q} correção",
+  "r_sisu": "Mais ferramentas",
+  "r_whole": "Prova completa",
+  "r_hist_h": "Histórico",
+  "r_hist_empty": "Aqui aparecem as suas tentativas corrigidas.",
+  "r_autosave_h": "Guarda sozinho",
+  "r_autosave": [
+   "As suas respostas e o tempo que falta ficam guardados: quando voltar, vai ver «Continuar».",
+   "Os traços da caneta e os destaques ficam guardados para cada prova.",
+   "Cada tentativa corrigida vai para o histórico, com «Repetir só as erradas»."
+  ],
+  "r_continue": "Tem uma prova a meio. Quer continuar onde ficou?",
+  "r_continue_yes": "Continuar",
+  "r_continue_no": "Começar de novo",
+  "r_other_years": "A mesma prova, outros anos",
+  "r_timeup": "O tempo acabou. A sua prova já está corrigida.",
+  "r_annulled_note": "Os itens anulados não contam.",
+  "r_attempt_note": "Só contam os primeiros {n} itens respondidos.",
+  "e_title": "{exam} {year} · Texto do Grupo III",
+  "e_start": "Começar",
+  "e_theme": "Instrução",
+  "e_theme_note": "A instrução e os textos de apoio estão no enunciado oficial. Abra-o para os ler.",
+  "e_open_pdf": "Abrir o enunciado oficial",
+  "e_open_rubric": "Critérios de classificação oficiais",
+  "e_sheet": "Folha de resposta",
+  "e_lines": "{n} linhas",
+  "e_modes": [
+   "Linhas",
+   "✎ Caneta",
+   "⌨ Teclado"
+  ],
+  "e_ph": "Escreva aqui, como na folha oficial…",
+  "e_count": "{l} linhas · {w} palavras",
+  "e_limit": "{lim}",
+  "e_send": "Entregar e corrigir",
+  "e_self_h": "Autoavaliação com os critérios oficiais",
+  "e_self_note": "Escolha um nível em cada parâmetro, comparando o seu texto com os critérios de classificação oficiais.",
+  "e_total": "Pontuação estimada",
+  "e_tips_h": "Antes de entregar",
+  "e_video": "▶ Vídeos sobre este texto",
+  "e_video_q": "exame nacional português 639 {year} grupo III",
+  "e_clear": "Apagar a folha",
+  "e_saved": "Rascunho guardado neste dispositivo",
+  "side_upcoming": "📅 Próximas provas",
+  "side_upcoming_sm": "· datas oficiais",
+  "side_solve": "⭐ Resolva uma agora",
+  "side_saved": "⭐ As minhas provas guardadas",
+  "upcoming": [],
+  "t_and": " e ",
+  "t_title_0": "{ex} {y}: chave oficial e correção",
+  "t_title_1": "{ex} {y}, {a}: chave oficial",
+  "t_title_n": "{ex} {y}: chave de {a} e {b}",
+  "t_title_s": [
+   "{ex} {y}: chave oficial"
+  ],
+  "t_desc": "{ex} {y}: {what}, com a chave oficial do {org}{cads}. Marque as respostas numa folha online e veja logo quantas acertou.",
+  "t_desc_cads": ", {c}",
+  "t_nq": "{n} itens",
+  "t_q": "itens",
+  "t_cad_h": ": chave e correção",
+  "t_file_label_only": true,
+  "t_card_only": "Folha de respostas",
+  "t_card_only_note": "O enunciado deste ano não está ligado aqui: abra-o no site oficial do IAVE e marque as respostas nesta folha.",
+  "t_nopt": "{n} opções ({a}–{b})",
+  "t_faq_tri_q": "Quantas respostas certas preciso no {ex} {y}?",
+  "t_faq_tri_a": "Não há um número fixo: {tri}",
+  "t_faq_score_q": "Como é classificado o {ex}?",
+  "t_secs": "{s}: itens {a}–{b}",
+  "t_years_q": "Que anos do {ex} estão disponíveis?",
+  "t_years_a": "Os anos com chave oficial que conferimos com o documento oficial têm o botão ▶. Os outros aparecem como «{prep}» até os conferirmos.",
+  "t_about_ex": "Sobre o {ex}",
+  "t_ncad": "provas: {n}",
+  "t_home_title": "Exames nacionais (IAVE): Português 639 com chave oficial | {site}",
+  "t_no_cad_faq": true,
+  "t_cad_faq_q": "Como corrijo o {ex} {y}, {cad}?",
+  "t_cad_faq_a": "Nesta página abra «{cad}» e toque em ▶. A folha de respostas já tem a chave oficial{ann}.",
+  "t_cad_faq_ann": "; os itens anulados ({q}) não contam",
+  "t_hm": "{h} h {m} min",
+  "t_m": "{m} min"
+ },
+ "src_sub": {
+  "/pt/": [
+   [
+    "<html lang=\"pt-BR\">",
+    "<html lang=\"pt-PT\">"
+   ],
+   [
+    "<meta property=\"og:locale\" content=\"pt_BR\">",
+    "<meta property=\"og:locale\" content=\"pt_PT\">"
+   ],
+   [
+    "<title>Calculadoras e Testes Online Grátis | QI, Saju Coreano, Gravidez, Empréstimo — Hong Life</title>",
+    "<title>Salário líquido, IRS 2026, IMT e crédito habitação em Portugal | Hong Life</title>"
+   ],
+   [
+    "<meta name=\"description\" content=\"Calculadoras e testes grátis em português: teste de QI, teste de personalidade, compatibilidade MBTI, saju coreano, nome coreano, IMC, idade, data do parto, empréstimo e porcentagem.\">",
+    "<meta name=\"description\" content=\"Simuladores grátis para Portugal: salário líquido, subsídio de Natal, IRS 2026 e IRS Jovem, IVA, IMT, IMI, crédito habitação, depósito a prazo, recibos verdes e exames nacionais com a chave do IAVE.\">"
+   ],
+   [
+    "<meta property=\"og:title\" content=\"Calculadoras e Testes Online Grátis em Português — Hong Life\">",
+    "<meta property=\"og:title\" content=\"Simuladores de Portugal: salário líquido, IRS, IMT e crédito habitação — Hong Life\">"
+   ],
+   [
+    "<meta property=\"og:description\" content=\"Calculadoras e testes grátis em português: teste de QI, teste de personalidade, compatibilidade MBTI, saju coreano, nome coreano, IMC, idade, data do parto, empréstimo e porcentagem.\">",
+    "<meta property=\"og:description\" content=\"Simuladores grátis para Portugal: salário líquido, subsídio de Natal, IRS 2026 e IRS Jovem, IVA, IMT, IMI, crédito habitação, depósito a prazo, recibos verdes e exames nacionais com a chave do IAVE.\">"
+   ],
+   [
+    "\"name\":\"Calculadoras e Testes Online Grátis\",\"item\":\"https://honglifecalc.com/pt/\"",
+    "\"name\":\"Simuladores de Portugal\",\"item\":\"https://honglifecalc.com/pt/\""
+   ],
+   [
+    "<b class=\"hf-n\">Benefícios do governo</b>",
+    "<b class=\"hf-n\">Apoios e subsídios</b>"
+   ],
+   [
+    "<b class=\"hf-n\">Imóveis e financiamento</b>",
+    "<b class=\"hf-n\">Casa e crédito habitação</b>"
+   ],
+   [
+    "<b class=\"hf-n\">Poupança e previdência</b>",
+    "<b class=\"hf-n\">Poupança e depósitos</b>"
+   ],
+   [
+    "<b class=\"hf-n\">Negócios e renda extra</b>",
+    "<b class=\"hf-n\">Recibos verdes</b>"
+   ],
+   [
+    "<b class=\"hf-n\">Provas e vestibular</b>",
+    "<b class=\"hf-n\">Exames nacionais e acesso</b>"
+   ],
+   [
+    "<details class=\"hf-fam\"><summary><img src=\"/assets/art/ic-money.svg\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><b class=\"hf-n\">Empréstimos, investimentos e aposentadoria</b><span>1</span></summary><ul><li><a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a></li></ul></details>",
+    ""
+   ],
+   [
+    "<details class=\"hf-fam\"><summary><img src=\"/assets/art/ic-health.svg\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><b class=\"hf-n\">Saúde e horóscopo</b><span>5</span></summary><ul><li><a href=\"/pt/iq-test.html\">Teste de QI</a></li><li><a href=\"/pt/korean-name-generator.html\">Qual seria o meu nome coreano?</a></li><li><a href=\"/pt/korean-saju-calculator.html\">Calculadora de Saju coreano</a></li><li><a href=\"/pt/mbti-compatibility.html\">Calculadora de compatibilidade MBTI</a></li><li><a href=\"/pt/personality-test.html\">Teste dos 16 tipos de personalidade</a></li></ul></details>",
+    ""
+   ],
+   [
+    "<details class=\"hf-fam\"><summary><img src=\"/assets/art/ic-baby.svg\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><b class=\"hf-n\">Gravidez e filhos</b><span>1</span></summary><ul><li><a href=\"/pt/pregnancy-due-date-calculator.html\">Calculadora de data provável do parto</a></li></ul></details>",
+    ""
+   ],
+   [
+    "<details class=\"hf-fam\"><summary><img src=\"/assets/art/ic-math.svg\" alt=\"\" width=\"24\" height=\"24\" loading=\"lazy\"><b class=\"hf-n\">Matemática e estatística</b><span>2</span></summary><ul><li><a href=\"/pt/fraction-calculator.html\">Calculadora de frações</a></li><li><a href=\"/pt/root-exponent-calculator.html\">Calculadora de raiz quadrada e potência</a></li></ul></details>",
+    ""
+   ]
+  ],
+  "/pt/calculadora-juros-compostos.html": [
+   [
+    "Calculadora de juros compostos – Com aportes mensais",
+    "Calculadora de juros compostos – Com entregas mensais"
+   ],
+   [
+    "Simule quanto seu dinheiro rende com juros compostos e aportes mensais",
+    "Simule quanto rende o seu dinheiro com juros compostos e entregas mensais"
+   ]
+  ],
+  "/pt/calculadora-objetivo-de-poupanca.html": [
+   [
+    "sobre o que você já tem e sobre cada depósito",
+    "sobre o que já tem e sobre cada depósito"
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-1400-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-1500-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-1700-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-1800-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-2000-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-2100-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/desemprego/quanto-recebo-de-subsidio-de-desemprego-com-2200-euros-brutos.html": [
+   [
+    "Confira o exemplo.",
+    "Veja o exemplo."
+   ]
+  ],
+  "/pt/simulador-imi.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-imt.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-irs-2026.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-irs-jovem.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-iva.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-recibos-verdes.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/simulador-subsidio-parental.html": [
+   [
+    "quanto poupa de IRS. Digite o seu salário.",
+    "quanto poupa de IRS. Introduza o seu salário."
+   ]
+  ],
+  "/pt/salario/870-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/900-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/920-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/950-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1000-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1050-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1100-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1150-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1200-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1250-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1300-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1350-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1400-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1450-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1500-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1600-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1700-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1750-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1800-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/1900-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2000-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2100-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2200-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2300-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2400-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2500-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/2750-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/3000-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/3250-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/3500-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/3750-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/4000-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/4250-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/4500-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/4750-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/5000-euros-brutos-liquido.html": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/salario/": [
+   [
+    "<a href=\"/pt/loan-calculator.html\">Simulador de empréstimo</a>",
+    "<a href=\"/pt/simulador-credito-habitacao.html\">Simulador de crédito habitação</a>"
+   ]
+  ],
+  "/pt/simulador-credito-habitacao.html": [
+   [
+    "<a class=\"hl-dlink\" href=\"/pt/loan-calculator.html\" style=\"display:block;margin:12px 0;padding:14px 16px;border-radius:12px;background:#12305C;color:#fff;text-decoration:none;font-weight:700;border-left:5px solid #C9A04A\">💳 Simulador de empréstimo pessoal →</a>",
+    "<a class=\"hl-dlink\" href=\"/pt/calculadora-pagar-dividas.html\" style=\"display:block;margin:12px 0;padding:14px 16px;border-radius:12px;background:#12305C;color:#fff;text-decoration:none;font-weight:700;border-left:5px solid #C9A04A\">💳 Pagar dívidas e crédito pessoal →</a>"
+   ]
+  ],
+  "/pt/calculadora-inflacao.html": [
+   [
+    "e quanto seu dinheiro vai valer de verdade.",
+    "e quanto vai valer realmente o seu dinheiro."
+   ],
+   [
+    "Informe um valor, a inflação anual",
+    "Indique um valor, a inflação anual"
+   ]
+  ],
+  "/pt/calculadora-fundo-de-emergencia.html": [
+   [
+    "Informe seus gastos mensais",
+    "Indique os seus gastos mensais"
+   ]
+  ],
+  "/pt/calculadora-consumo-eletrico.html": [
+   [
+    "Informe a potência",
+    "Indique a potência"
+   ]
+  ],
+  "/pt/calculadora-gasto-combustivel.html": [
+   [
+    "Informe a distância",
+    "Indique a distância"
+   ]
+  ],
+  "/pt/orcamento-familiar-50-30-20.html": [
+   [
+    "Informe sua renda líquida mensal.",
+    "Indique o seu rendimento líquido mensal."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "exam": "Cuerpo General Auxiliar de la Administración del Estado",
+ "slug": "age-auxiliar-administrativo",
+ "group": "servidor",
+ "group_local": "Oposiciones",
+ "org": "INAP · Comisión Permanente de Selección",
+ "official_url": "https://laadministracionaldia.inap.es/noticia.asp?id=1520845",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "Aviso legal de INAP no revisado",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": null,
+  "scoring": "penalty",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "Ingreso libre · ejercicio único",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA RESPUESTAS DEFINITIVA AUX-L-ModeloA.pdf",
+     "label_local": "Plantilla definitiva · Modelo A"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PLANTILLA RESPUESTAS DEFINITIVA AUX-L-ModeloB.pdf",
+     "label_local": "Plantilla definitiva · Modelo B"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "INAP 공지(2026-10-16)에서 확정 정답 A/B PDF 주소 확인, 그러나 sede.inap.gob.es는 허용 목록 밖이라 못 열어 key=null. 문항 수·선택지 수·감점(관례상 1/3 감점이나 미확인 → wrong_penalty=null)·시험일·응시자 수 미확인. INAP aviso legal 미확인 → rehost=false. 행정직(Administrativo C1)·Gestión(A2)도 같은 방식으로 추가 가능.",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,1324 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "Regents Examination in Geometry",
+ "slug": "ny-regents-geometry",
+ "group": "outro",
+ "group_local": "High School Exit Exam (New York State)",
+ "org": "New York State Education Department (NYSED)",
+ "official_url": "https://www.nysedregents.org/geometryre/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "NYSED copyrighted test materials – link to official PDFs and score only",
+  "src": "https://www.nysedregents.org/geometryre/",
+  "rehost": false
+ },
+ "format": {
+  "options": "1234",
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "35 questions. 24 multiple-choice (2 credits each, 48). Q25–31 (2 each). Q32–34 (4 each). Q35 (6). Max raw score 80. Raw score → scale score via the conversion chart for that administration only."
+ },
+ "scale_table_src": "https://www.nysedregents.org/geometryre/826/geom-82026-cc.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "August 2026",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/826/geom-82026-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/826/geom-82026-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/826/geom-82026-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/826/geom-82026-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "3",
+    "2",
+    "4",
+    "3",
+    "1",
+    "3",
+    "3",
+    "1",
+    "2",
+    "1",
+    "3",
+    "4",
+    "2",
+    "2",
+    "1",
+    "2",
+    "3",
+    "2",
+    "1",
+    "4",
+    "4",
+    "1",
+    "3",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/826/geom-82026-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/826/geom-82026-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/826/geom-82026-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2026,
+   "label_local": "June 2026",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/626/geom-62026-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/626/geom-62026-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/626/geom-62026-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/626/geom-62026-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "4",
+    "1",
+    "3",
+    "2",
+    "4",
+    "1",
+    "2",
+    "1",
+    "2",
+    "3",
+    "4",
+    "4",
+    "1",
+    "2",
+    "3",
+    "3",
+    "4",
+    "3",
+    "3",
+    "2",
+    "2",
+    "3",
+    "4",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/626/geom-62026-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/626/geom-62026-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/626/geom-62026-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2025,
+   "label_local": "August 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/825/geom-82025-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/825/geom-82025-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/825/geom-82025-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/825/geom-82025-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "1",
+    "3",
+    "2",
+    "3",
+    "4",
+    "4",
+    "2",
+    "1",
+    "3",
+    "3",
+    "4",
+    "3",
+    "1",
+    "2",
+    "3",
+    "3",
+    "2",
+    "4",
+    "4",
+    "2",
+    "1",
+    "1",
+    "2",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/825/geom-82025-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/825/geom-82025-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/825/geom-82025-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2025,
+   "label_local": "June 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/625/geom-62025-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/625/geom-62025-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/625/geom-62025-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/625/geom-62025-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "3",
+    "3",
+    "1",
+    "2",
+    "2",
+    "4",
+    "3",
+    "2",
+    "3",
+    "3",
+    "1",
+    "4",
+    "1",
+    "4",
+    "2",
+    "4",
+    "4",
+    "1",
+    "3",
+    "1",
+    "2",
+    "2",
+    "4",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/625/geom-62025-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/625/geom-62025-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/625/geom-62025-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2025,
+   "label_local": "January 2025",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/125/geom-12025-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/125/geom-12025-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/125/geom-12025-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/125/geom-12025-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "4",
+    "4",
+    "2",
+    "1",
+    "2",
+    "1",
+    "3",
+    "4",
+    "2",
+    "3",
+    "3",
+    "1",
+    "3",
+    "3",
+    "4",
+    "3",
+    "1",
+    "2",
+    "1",
+    "3",
+    "4",
+    "2",
+    "2",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/125/geom-12025-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/125/geom-12025-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/125/geom-12025-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2024,
+   "label_local": "August 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/824/geom-82024-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/824/geom82024-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/824/geom-82024-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/824/geom-82024-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "3",
+    "1",
+    "2",
+    "4",
+    "3",
+    "3",
+    "1",
+    "2",
+    "2",
+    "4",
+    "1",
+    "2",
+    "1",
+    "3",
+    "4",
+    "2",
+    "2",
+    "1",
+    "2",
+    "4",
+    "1",
+    "4",
+    "3",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/824/geom82024-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/824/geom-82024-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/824/geom-82024-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2024,
+   "label_local": "June 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/624/geom62024-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/624/geom62024-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/624/geom62024-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/624/geom62024-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "4",
+    "2",
+    "3",
+    "3",
+    "1",
+    "3",
+    "3",
+    "2",
+    "1",
+    "1",
+    "2",
+    "4",
+    "4",
+    "3",
+    "2",
+    "4",
+    "3",
+    "1",
+    "3",
+    "2",
+    "4",
+    "4",
+    "1",
+    "1",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/624/geom62024-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/624/geom62024-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/624/geom62024-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2024,
+   "label_local": "January 2024",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/124/geom12024-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/124/geom12024-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/124/geom12024-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/124/geom12024-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "3",
+    "2",
+    "1",
+    "3",
+    "1",
+    "4",
+    "2",
+    "3",
+    "2",
+    "4",
+    "4",
+    "1",
+    "3",
+    "2",
+    "4",
+    "2",
+    "3",
+    "1",
+    "1",
+    "2",
+    "4",
+    "3",
+    "1",
+    "2",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/124/geom12024-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/124/geom12024-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/124/geom12024-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2023,
+   "label_local": "August 2023",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/823/geom82023-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/823/geo82023-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/823/geo82023-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/823/geom82023-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "4",
+    "4",
+    "3",
+    "1",
+    "2",
+    "4",
+    "3",
+    "2",
+    "2",
+    "1",
+    "2",
+    "2",
+    "3",
+    "4",
+    "3",
+    "1",
+    "3",
+    "1",
+    "4",
+    "1",
+    "4",
+    "2",
+    "3",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/823/geo82023-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/823/geo82023-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/823/geom82023-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2023,
+   "label_local": "June 2023",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/623/geom62023-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/623/geom62023-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/623/geom62023-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/623/geom62023-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "2",
+    "3",
+    "2",
+    "1",
+    "2",
+    "3",
+    "3",
+    "1",
+    "4",
+    "3",
+    "3",
+    "1",
+    "2",
+    "2",
+    "1",
+    "4",
+    "2",
+    "4",
+    "2",
+    "3",
+    "4",
+    "4",
+    "3",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/623/geom62023-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/623/geom62023-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/623/geom62023-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2023,
+   "label_local": "January 2023",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/123/geom12023-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/123/geom12023-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/123/geom12023-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/123/geom12023-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "1",
+    "3",
+    "2",
+    "1",
+    "4",
+    "2",
+    "1",
+    "2",
+    "3",
+    "2",
+    "1",
+    "2",
+    "4",
+    "2",
+    "4",
+    "1",
+    "4",
+    "3",
+    "4",
+    "3",
+    "1",
+    "4",
+    "2",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/123/geom12023-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/123/geom12023-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/123/geom12023-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  },
+  {
+   "year": 2022,
+   "label_local": "August 2022",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Part I (multiple choice, 2 credits each)",
+     "from": 1,
+     "to": 24
+    },
+    {
+     "name_local": "Part II (2 credits each)",
+     "from": 25,
+     "to": 31
+    },
+    {
+     "name_local": "Part III (4 credits each)",
+     "from": 32,
+     "to": 34
+    },
+    {
+     "name_local": "Part IV (6 credits)",
+     "from": 35,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nysedregents.org/geometryre/822/geom82022-exam.pdf",
+     "label_local": "Test booklet"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.nysedregents.org/geometryre/822/geom82022-sk.pdf",
+     "label_local": "Scoring key"
+    },
+    {
+     "kind": "rating_guide",
+     "url": "https://www.nysedregents.org/geometryre/822/geom82022-rg.pdf",
+     "label_local": "Rating guide"
+    },
+    {
+     "kind": "conversion_chart",
+     "url": "https://www.nysedregents.org/geometryre/822/geom82022-cc.pdf",
+     "label_local": "Conversion chart"
+    }
+   ],
+   "key": [
+    "2",
+    "2",
+    "3",
+    "2",
+    "4",
+    "1",
+    "4",
+    "2",
+    "1",
+    "4",
+    "1",
+    "3",
+    "1",
+    "4",
+    "3",
+    "2",
+    "3",
+    "4",
+    "1",
+    "2",
+    "1",
+    "1",
+    "2",
+    "4",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.nysedregents.org/geometryre/822/geom82022-sk.pdf",
+   "key_checked": "2026-12-25",
+   "essay_parts": [
+    {
+     "time_min": null,
+     "word_limit": null,
+     "name_local": "Parts II–IV constructed response",
+     "questions": "25-35",
+     "marks": 32,
+     "rubric_local": [
+      "2-credit items: 2/1/0",
+      "4-credit items: 4–0",
+      "Q35: 6–0"
+     ],
+     "mark_scheme_url": "https://www.nysedregents.org/geometryre/822/geom82022-rg.pdf"
+    }
+   ],
+   "scale_table_src": "https://www.nysedregents.org/geometryre/822/geom82022-cc.pdf",
+   "read_note": "2회 판독 일치(번호순 / 정답 숫자별 묶음)"
+  }
+ ],
+ "todo_local": "객관식은 공식 scoring key 를 두 번 읽어 대조(모두 일치). 서술형은 key '-'(채점 제외), 채점은 rating guide 링크. 환산표는 회차별 scale_table_src. 시험 날짜·시간·응시자 수는 이번에 확인하지 않아 null. 이전 회차 주소는 공식 목록 쪽에 있음 — 이번에는 호출 한도로 안 읽음. Part II–IV 이름은 배점 묶음(정답표의 credit)을 대수 I 파일 모양에 맞춰 붙인 것 — 시험지로 확인 권장.",
+ "checked": "2026-12-25"
+}

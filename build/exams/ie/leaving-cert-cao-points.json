@@ -1,0 +1,60 @@
+{
+ "cc": "ie",
+ "lang": "en-IE",
+ "exam": "Leaving Certificate (Leaving Cert, LC) — CAO points",
+ "slug": "leaving-cert-cao-points",
+ "group": "vestibular",
+ "group_local": "Leaving Certificate / CAO",
+ "org": "CAO (Central Applications Office) · SEC",
+ "official_url": "https://www2.cao.ie/downloads/documents/CommonPointsScale2017.pdf",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "points scale facts; link only",
+  "src": "https://www2.cao.ie/downloads/documents/CommonPointsScale2017.pdf",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "scaled_table",
+  "notes_local": "과목별 등급 입력 → CAO 점수 합산. 최고 6과목 합산 규칙은 이 PDF에 없음(다른 CAO 공식 출처로 확인 필요)."
+ },
+ "scale_table_src": "https://www2.cao.ie/downloads/documents/CommonPointsScale2017.pdf",
+ "points_table": {
+  "higher": {
+   "H1": 100,
+   "H2": 88,
+   "H3": 77,
+   "H4": 66,
+   "H5": 56,
+   "H6": 46,
+   "H7": 37,
+   "H8": 0
+  },
+  "ordinary": {
+   "O1": 56,
+   "O2": 46,
+   "O3": 37,
+   "O4": 28,
+   "O5": 20,
+   "O6": 12,
+   "O7": 0,
+   "O8": 0
+  },
+  "maths_bonus": {
+   "points": 25,
+   "rule": "Higher Level Mathematics at H6 or above"
+  },
+  "lcvp_link_modules": {
+   "Distinction": 66,
+   "Merit": 46,
+   "Pass": 28
+  },
+  "src": "https://www2.cao.ie/downloads/documents/CommonPointsScale2017.pdf",
+  "checked": "2026-12-23"
+ },
+ "rounds": [],
+ "todo_local": "'best six subjects' 규칙 공식 출처 미확인. Foundation Maths 점수는 PDF에 'to be confirmed'. 서술형 과목별(English·Maths·Biology) SEC 기출·marking scheme 링크 round 미착수(예산). 응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

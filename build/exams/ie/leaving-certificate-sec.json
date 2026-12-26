@@ -1,0 +1,27 @@
+{
+ "cc": "ie",
+ "lang": "en-IE",
+ "exam": "Leaving Certificate (Leaving Cert, LC) — past papers and marking schemes, Higher & Ordinary Level (HL/OL)",
+ "slug": "leaving-certificate-sec",
+ "group": "outro",
+ "group_local": "Leaving Certificate (State exams)",
+ "org": "State Examinations Commission (SEC)",
+ "official_url": "https://www.examinations.ie/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "SEC exam material archive — link to official papers only (rehosting permission not confirmed)",
+  "src": "https://www.examinations.ie/",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "대부분 서술형(공식 marking scheme 은 부분 점수 기준). 정확히 채점할 수 있는 문항만 풀기 창, 서술형은 글쓰기 창 + 공식 marking scheme 으로."
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "2026-12-23: 이 작업 환경에서 examinations.ie 접속이 막혀(프록시 403) 시험지·marking scheme 을 열어 대조하지 못함 → 회차 0, '준비 중'. 접속되면 과목·연도별(2017–2026) 공식 주소와 marking scheme 을 넣고 key_checked 후 ready.json 에 올릴 것. 재게시 허락 미확인 → link 만.",
+ "checked": "2026-12-23"
+}

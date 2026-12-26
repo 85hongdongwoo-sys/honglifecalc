@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N2FHDE6TGQ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N2FHDE6TGQ');</script>
+<!--hl:early--><script>!function(){if(/[?&]embed=1(&|$)/.test(location.search)){document.documentElement.classList.add("hl-embed");try{(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}catch(e){}}}()</script><!--/hl:early--><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3029906673973335" crossorigin="anonymous"></script>
+<meta charset="utf-8"><!--hl:pre--><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin><!--/hl:pre--><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="only light">
+<title>Chinese Zodiac Calculator — Your Sign, Element & Age by Birth Year | Hong Life</title>
+<meta name="description" content="Enter your birth year to find your Chinese zodiac animal, its element (Wood, Fire, Earth, Metal, Water), the sexagenary (stem-branch) year, your age, and your best-match and clashing signs. Includes a year-by-year zodiac table.">
+<link rel="canonical" href="https://honglifecalc.com/en/chinese-zodiac-calculator.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="en"><meta property="og:title" content="Chinese Zodiac Calculator — sign, element & age by birth year"><meta property="og:description" content="Enter a birth year to get the zodiac animal, element, stem-branch year, age and compatibility."><meta property="og:url" content="https://honglifecalc.com/en/chinese-zodiac-calculator.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/g.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is my Chinese zodiac sign decided?","acceptedAnswer":{"@type":"Answer","text":"Your sign is set by your birth year, taken modulo 12. Note that the Chinese zodiac year changes at Chinese New Year (late January to mid-February), not on January 1, so a birthday in early-year weeks may belong to the previous animal."}},{"@type":"Question","name":"What do the five elements (Wood, Fire, Earth, Metal, Water) mean?","acceptedAnswer":{"@type":"Answer","text":"Within the 60-year sexagenary cycle each animal pairs with one of five elements, set by the heavenly stem of the year, so a Rat can be a Wood Rat, Fire Rat and so on."}},{"@type":"Question","name":"Is zodiac compatibility reliable?","acceptedAnswer":{"@type":"Answer","text":"Compatibility comes from folk tradition and is for fun. It shows best-match signs (trine and six-harmony) and the clashing sign, but real relationships vary from person to person."}}]}</script>
+<style>
+.z-tool{background:var(--paper,#fff);border:1px solid var(--line,#E3E7EE);border-radius:16px;padding:20px;margin:0 0 18px}
+.z-row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.z-field{flex:1;min-width:160px}
+.z-field label{display:block;font-size:13px;font-weight:700;color:var(--muted,#5B6B82);margin:0 0 6px}
+.z-field input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;font-weight:600;padding:12px 13px;border-radius:12px;border:1.5px solid var(--line,#E3E7EE);background:#fff;color:var(--ink,#12305C)}
+.z-field input:focus{outline:3px solid #6D28D9;outline-offset:1px;border-color:#6D28D9}
+.z-btn{font:inherit;font-weight:800;font-size:16px;padding:13px 24px;border-radius:12px;border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,#1E3A8A,#4338CA 60%,#6D28D9);min-height:50px}
+.z-res{margin:16px 0 0;display:none}
+.z-res.on{display:block}
+.z-card{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:18px;border-radius:14px;background:linear-gradient(135deg,#EEF2FF,#F5F3FF);border:1px solid #E0E3F5}
+.z-emoji{font-size:54px;line-height:1;flex:none}
+.z-main b{display:block;font-size:24px;font-weight:800;color:#312E81;line-height:1.25}
+.z-main span{display:block;font-size:15px;color:#4C5680;margin-top:4px}
+.z-facts{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.z-facts li{background:var(--tint,#F7F8FB);border:1px solid var(--line,#E3E7EE);border-radius:10px;padding:10px 12px}
+.z-facts li em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--muted,#5B6B82)}
+.z-facts li b{display:block;font-size:17px;font-weight:800;color:var(--ink,#12305C);margin-top:2px}
+.z-match{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.z-match .mg,.z-match .mb{flex:1;min-width:150px;border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600}
+.z-match .mg{background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46}
+.z-match .mb{background:#FEF2F2;border:1px solid #FECACA;color:#991B1B}
+.z-note{font-size:13px;color:var(--muted,#5B6B82);margin:10px 2px 0;line-height:1.55}
+.tw{overflow-x:auto;max-width:100%}
+table.ztbl{width:100%;border-collapse:collapse;font-size:14px}
+table.ztbl th,table.ztbl td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line,#E3E7EE);white-space:nowrap}
+table.ztbl th{color:var(--muted,#5B6B82);font-weight:700}
+@media(max-width:560px){.z-emoji{font-size:44px}.z-main b{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="in"><a class="logo" href="/en/">Hong Life</a><nav class="langs"><a href="/en/chinese-zodiac-calculator.html" hreflang="en" aria-current="true">English</a><a href="/ko/chinese-zodiac-calculator.html" hreflang="ko">한국어</a></nav></div></div>
+<div class="wrap">
+<header class="top"><h1>Chinese Zodiac <b>Calculator</b></h1><p class="sub">Enter your birth year to get your zodiac animal, its element, the sexagenary (stem-branch) year, your age, and your best-match and clashing signs.</p></header>
+<nav class="tabs"><div class="row"><a href="/en/chinese-zodiac-calculator.html" aria-current="page">Zodiac</a><a href="/en/age-calculator.html">Age</a><a href="/en/korean-saju-calculator.html">Saju</a><a href="/en/iq-test.html">IQ Test</a></div></nav>
+
+<section class="z-tool">
+  <div class="z-row">
+    <div class="z-field"><label for="zy">Birth year (Gregorian)</label><input id="zy" type="number" inputmode="numeric" min="1900" max="2100" placeholder="e.g. 1993"></div>
+    <div class="z-field" style="flex:0 0 auto;min-width:0"><button class="z-btn" id="zgo" type="button">Show my sign</button></div>
+  </div>
+  <div class="z-res" id="zres" aria-live="polite">
+    <div class="z-card"><div class="z-emoji" id="zemo">🐓</div><div class="z-main"><b id="ztitle">—</b><span id="zsub">—</span></div></div>
+    <ul class="z-facts">
+      <li><em>Zodiac animal</em><b id="zani">—</b></li>
+      <li><em>Element</em><b id="zel">—</b></li>
+      <li><em>Stem-branch year</em><b id="zgj">—</b></li>
+      <li><em>Age this year</em><b id="zage">—</b></li>
+    </ul>
+    <div class="z-match"><div class="mg"><em>Best matches (trine &amp; six-harmony): </em><span id="zgood">—</span></div><div class="mb"><em>Clashing sign: </em><span id="zbad">—</span></div></div>
+    <p class="z-note">The zodiac year turns at <b>Chinese New Year</b> (late Jan–mid Feb), not on January 1. If you were born in those early weeks, your sign may be the previous animal.</p>
+  </div>
+</section>
+
+<section class="card help">
+<h2>How the Chinese zodiac is calculated</h2>
+<p>The 12 zodiac animals are set by your birth year modulo 12: Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig, repeating every 12 years. Each animal also pairs with one of the <b>five elements</b> (Wood, Fire, Earth, Metal, Water), forming the <b>60-year sexagenary cycle</b>. So two people both born in a Rat year — say 1984 and 1996 — have different elements and stem-branch names.</p>
+<p>This calculator returns your animal, element and stem-branch year, plus the folk-tradition <b>best matches (trine and six-harmony)</b> and the <b>clashing sign</b>. Compatibility is for fun only.</p>
+
+<h2>Year-by-year zodiac table (recent years)</h2>
+<div class="tw"><table class="ztbl" id="zyeartbl"><thead><tr><th>Animal</th><th>Emoji</th><th>Recent years</th></tr></thead><tbody></tbody></table></div>
+
+<h3>FAQ</h3>
+<dl>
+<div><dt>How is my sign decided?</dt><dd>By your birth year modulo 12. But the zodiac year changes at Chinese New Year, so an early-year birthday may belong to the previous animal.</dd></div>
+<div><dt>What are the five elements?</dt><dd>Within the 60-year cycle each animal pairs with Wood, Fire, Earth, Metal or Water, set by the year's heavenly stem — e.g. "Wood Rat", "Fire Rat".</dd></div>
+<div><dt>Is zodiac compatibility reliable?</dt><dd>It comes from folk tradition and is for fun. It shows best-match and clashing signs, but real relationships vary.</dd></div>
+</dl>
+</section>
+
+<footer><nav><a href="/en/">All calculators</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="mailto:85hongdongwoo@gmail.com">Contact</a></nav><div>Results are based on traditional folklore and sexagenary calculation, for reference.</div></footer>
+</div>
+
+<script>
+(function(){
+  var ANI=[["Rat","🐀"],["Ox","🐂"],["Tiger","🐅"],["Rabbit","🐇"],["Dragon","🐉"],["Snake","🐍"],["Horse","🐎"],["Goat","🐐"],["Monkey","🐒"],["Rooster","🐓"],["Dog","🐕"],["Pig","🐖"]];
+  var STEM=["Gēng","Xīn","Rén","Guǐ","Jiǎ","Yǐ","Bǐng","Dīng","Wù","Jǐ"]; // year%10
+  var BR=["Zǐ","Chǒu","Yín","Mǎo","Chén","Sì","Wǔ","Wèi","Shēn","Yǒu","Xū","Hài"]; // (year-1900)%12
+  var ELEM={"Jiǎ":"Wood","Yǐ":"Wood","Bǐng":"Fire","Dīng":"Fire","Wù":"Earth","Jǐ":"Earth","Gēng":"Metal","Xīn":"Metal","Rén":"Water","Guǐ":"Water"};
+  var GOOD=[[4,8,1],[5,9,0],[6,10,11],[7,11,10],[0,8,9],[1,9,8],[2,10,7],[3,11,6],[0,4,5],[1,5,4],[2,6,3],[3,7,2]];
+  var BAD =[6,7,8,9,10,11,0,1,2,3,4,5];
+  function calc(y){
+    var ai=((y-4)%12+12)%12;
+    var stem=STEM[((y%10)+10)%10];
+    var branch=BR[((y-1900)%12+12)%12];
+    var el=ELEM[stem];
+    var now=new Date().getFullYear();
+    return {ai:ai, ani:ANI[ai][0], emo:ANI[ai][1], stem:stem, branch:branch, gj:stem+"-"+branch, el:el, age:now-y};
+  }
+  function run(){
+    var y=parseInt(document.getElementById('zy').value,10);
+    if(!y||y<1900||y>2100){return;}
+    var r=calc(y);
+    document.getElementById('zemo').textContent=r.emo;
+    document.getElementById('ztitle').textContent=y+' · '+r.el+' '+r.ani;
+    document.getElementById('zsub').textContent=r.gj+' year · 60-year sexagenary cycle';
+    document.getElementById('zani').textContent=r.ani+' '+r.emo;
+    document.getElementById('zel').textContent=r.el+' ('+r.stem+')';
+    document.getElementById('zgj').textContent=r.gj;
+    document.getElementById('zage').textContent=r.age;
+    document.getElementById('zgood').textContent=GOOD[r.ai].map(function(i){return ANI[i][0]+ANI[i][1];}).join(', ');
+    document.getElementById('zbad').textContent=ANI[BAD[r.ai]][0]+ANI[BAD[r.ai]][1];
+    document.getElementById('zres').classList.add('on');
+  }
+  document.getElementById('zgo').addEventListener('click',run);
+  document.getElementById('zy').addEventListener('keydown',function(e){if(e.key==='Enter')run();});
+  var now=new Date().getFullYear(), tb=document.querySelector('#zyeartbl tbody');
+  for(var i=0;i<12;i++){
+    var yrs=[]; for(var y=now;y>now-144 && yrs.length<3;y--){ if((((y-4)%12)+12)%12===i) yrs.push(y); }
+    var tr=document.createElement('tr');
+    tr.innerHTML='<td>'+ANI[i][0]+'</td><td>'+ANI[i][1]+'</td><td>'+yrs.join(', ')+'…</td>';
+    tb.appendChild(tr);
+  }
+})();
+</script>
+<script src="/g.js"></script>
+</body>
+</html>

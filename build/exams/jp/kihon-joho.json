@@ -1,0 +1,1021 @@
+{
+ "cc": "jp",
+ "lang": "ja",
+ "exam": "基本情報技術者試験（FE）",
+ "slug": "kihon-joho",
+ "group": "licenca",
+ "group_local": "国家試験（情報処理）",
+ "org": "独立行政法人情報処理推進機構（IPA）",
+ "official_url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/",
+ "applicants": {
+  "n": null,
+  "year": null,
+  "kind": "応募者数",
+  "src": null
+ },
+ "license": {
+  "level": "○",
+  "text": "IPA：「当機構で公表している過去の試験問題の使用に関し、法令に特別の定めがある場合を除き許諾や使用料は必要ありません」— 出典：独立行政法人情報処理推進機構「基本情報技術者試験 公開問題」",
+  "src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html",
+  "rehost": true
+ },
+ "format": {
+  "options": "アイウエオカキクケコ",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "CBT方式。公開問題は本試験の一部（科目A 20問・科目B 6問）。本試験の採点はIRTによるため、この公開問題の正答数は目安。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "令和8年度 公開問題 · 科目A",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_a_qs.pdf",
+     "label_local": "科目A 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_a_ans.pdf",
+     "label_local": "科目A 解答例"
+    }
+   ],
+   "key": [
+    "イ",
+    "ウ",
+    "イ",
+    "イ",
+    "イ",
+    "イ",
+    "エ",
+    "ア",
+    "ウ",
+    "ウ",
+    "ア",
+    "ウ",
+    "ア",
+    "エ",
+    "ウ",
+    "ア",
+    "イ",
+    "ア",
+    "ア",
+    "イ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_a_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年度 公開問題 · 科目B",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_b_qs.pdf",
+     "label_local": "科目B 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_b_ans.pdf",
+     "label_local": "科目B 解答例"
+    }
+   ],
+   "key": [
+    "エ",
+    "カ",
+    "ア",
+    "エ",
+    "イ",
+    "ケ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/rcu1hd0000012qj6-att/2026r08_fe_kamoku_b_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 公開問題 · 科目A",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_a_qs.pdf",
+     "label_local": "科目A 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_a_ans.pdf",
+     "label_local": "科目A 解答例"
+    }
+   ],
+   "key": [
+    "エ",
+    "イ",
+    "イ",
+    "ウ",
+    "ア",
+    "ウ",
+    "エ",
+    "エ",
+    "ウ",
+    "ア",
+    "ウ",
+    "エ",
+    "エ",
+    "エ",
+    "ウ",
+    "エ",
+    "イ",
+    "エ",
+    "エ",
+    "イ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_a_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2025,
+   "label_local": "令和7年度 公開問題 · 科目B",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_b_qs.pdf",
+     "label_local": "科目B 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_b_ans.pdf",
+     "label_local": "科目B 解答例"
+    }
+   ],
+   "key": [
+    "カ",
+    "ア",
+    "イ",
+    "ク",
+    "オ",
+    "ク"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/tbl5kb0000005r9r-att/2025r07_fe_kamoku_b_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 公開問題 · 科目A",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_a_qs.pdf",
+     "label_local": "科目A 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_a_ans.pdf",
+     "label_local": "科目A 解答例"
+    }
+   ],
+   "key": [
+    "ウ",
+    "エ",
+    "イ",
+    "エ",
+    "ウ",
+    "ア",
+    "ウ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ウ",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "エ",
+    "ア",
+    "エ",
+    "エ",
+    "ア"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_a_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "令和6年度 公開問題 · 科目B",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_b_qs.pdf",
+     "label_local": "科目B 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_b_ans.pdf",
+     "label_local": "科目B 解答例"
+    }
+   ],
+   "key": [
+    "イ",
+    "エ",
+    "エ",
+    "イ",
+    "オ",
+    "ウ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/eid2eo0000007g1d-att/2024r06_fe_kamoku_b_ans.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2023,
+   "label_local": "令和5年度 公開問題 · 科目A",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_qs.pdf",
+     "label_local": "科目A 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_ans.pdf",
+     "label_local": "科目A 解答例"
+    }
+   ],
+   "key": [
+    "ウ",
+    "ウ",
+    "エ",
+    "エ",
+    "イ",
+    "ウ",
+    "イ",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ウ",
+    "エ",
+    "ウ",
+    "エ",
+    "イ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ア"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_ans.pdf",
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_a_ans.pdf"
+  },
+  {
+   "year": 2023,
+   "label_local": "令和5年度 公開問題 · 科目B",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 6
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_qs.pdf",
+     "label_local": "科目B 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_ans.pdf",
+     "label_local": "科目B 解答例"
+    }
+   ],
+   "key": [
+    "ア",
+    "ク",
+    "エ",
+    "エ",
+    "エ",
+    "ア"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_ans.pdf",
+   "key_checked": "2026-12-23",
+   "key_checked_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/t6hhco0000003zx0-att/2023r05_fe_kamoku_b_ans.pdf"
+  },
+  {
+   "year": 2019,
+   "label_local": "令和元年度秋期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": [
+    "エ",
+    "ウ",
+    "ウ",
+    "ア",
+    "ア",
+    "ウ",
+    "エ",
+    "ウ",
+    "エ",
+    "イ",
+    "ウ",
+    "エ",
+    "ア",
+    "イ",
+    "ア",
+    "ウ",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "イ",
+    "イ",
+    "ウ",
+    "エ",
+    "イ",
+    "ウ",
+    "イ",
+    "イ",
+    "ウ",
+    "エ",
+    "イ",
+    "イ",
+    "イ",
+    "イ",
+    "イ",
+    "イ",
+    "エ",
+    "ウ",
+    "ア",
+    "ウ",
+    "イ",
+    "ウ",
+    "イ",
+    "エ",
+    "エ",
+    "イ",
+    "ア",
+    "エ",
+    "イ",
+    "ウ",
+    "イ",
+    "ウ",
+    "ウ",
+    "イ",
+    "イ",
+    "ア",
+    "エ",
+    "ア",
+    "エ",
+    "イ",
+    "イ",
+    "ア",
+    "イ",
+    "ウ",
+    "イ",
+    "ア",
+    "エ",
+    "ア",
+    "エ",
+    "ウ",
+    "ア",
+    "ア",
+    "ウ",
+    "エ",
+    "ウ",
+    "ウ",
+    "ウ",
+    "イ",
+    "ウ",
+    "ア"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_ans.pdf",
+   "key_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000dict-att/2019r01a_fe_am_ans.pdf"
+  },
+  {
+   "year": 2019,
+   "label_local": "平成31年度春期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000ddiw-att/2019h31h_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "解答例 PDF 주소는 IPA 연도 페이지에 있으나 이 세션 WebFetch 허용목록에 안 걸려 못 엶 → key 미입력"
+  },
+  {
+   "year": 2018,
+   "label_local": "平成30年度秋期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": [
+    "エ",
+    "ウ",
+    "ア",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "エ",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "エ",
+    "イ",
+    "ウ",
+    "イ",
+    "ウ",
+    "ア",
+    "エ",
+    "ウ",
+    "エ",
+    "イ",
+    "エ",
+    "イ",
+    "ア",
+    "エ",
+    "イ",
+    "ウ",
+    "ア",
+    "エ",
+    "エ",
+    "ウ",
+    "エ",
+    "ウ",
+    "ア",
+    "ア",
+    "エ",
+    "ウ",
+    "イ",
+    "ア",
+    "エ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ウ",
+    "エ",
+    "イ",
+    "ウ",
+    "イ",
+    "イ",
+    "エ",
+    "エ",
+    "イ",
+    "エ",
+    "ア",
+    "イ",
+    "イ",
+    "エ",
+    "エ",
+    "エ",
+    "エ",
+    "ウ",
+    "イ",
+    "イ",
+    "ア",
+    "イ",
+    "ア",
+    "エ",
+    "エ",
+    "ア",
+    "イ",
+    "エ",
+    "エ",
+    "エ",
+    "ウ",
+    "ウ",
+    "イ",
+    "ア",
+    "エ",
+    "ア"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_ans.pdf",
+   "key_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000f01f-att/2018h30a_fe_am_ans.pdf"
+  },
+  {
+   "year": 2018,
+   "label_local": "平成30年度春期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "note_local": "解答例 PDF 주소는 IPA 연도 페이지에 있으나 이 세션 WebFetch 허용목록에 안 걸려 못 엶 → key 미입력"
+  },
+  {
+   "year": 2017,
+   "label_local": "平成29年度秋期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": [
+    "ア",
+    "ア",
+    "ウ",
+    "イ",
+    "ウ",
+    "イ",
+    "イ",
+    "エ",
+    "エ",
+    "ア",
+    "イ",
+    "ウ",
+    "ア",
+    "ア",
+    "ア",
+    "ア",
+    "ア",
+    "ウ",
+    "エ",
+    "ア",
+    "イ",
+    "ウ",
+    "ウ",
+    "ア",
+    "イ",
+    "エ",
+    "ウ",
+    "イ",
+    "ア",
+    "エ",
+    "ア",
+    "イ",
+    "エ",
+    "エ",
+    "イ",
+    "ア",
+    "イ",
+    "エ",
+    "ア",
+    "ウ",
+    "エ",
+    "ウ",
+    "イ",
+    "エ",
+    "ウ",
+    "ウ",
+    "イ",
+    "イ",
+    "イ",
+    "ウ",
+    "ウ",
+    "エ",
+    "エ",
+    "エ",
+    "イ",
+    "ア",
+    "ア",
+    "エ",
+    "イ",
+    "ア",
+    "ウ",
+    "エ",
+    "エ",
+    "エ",
+    "ア",
+    "ア",
+    "ウ",
+    "エ",
+    "ア",
+    "イ",
+    "イ",
+    "エ",
+    "エ",
+    "イ",
+    "ア",
+    "イ",
+    "エ",
+    "ウ",
+    "イ",
+    "ウ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_ans.pdf",
+   "key_checked": "2026-12-23",
+   "note_local": null,
+   "key_checked_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fqpm-att/2017h29a_fe_am_ans.pdf"
+  },
+  {
+   "year": 2017,
+   "label_local": "平成29年度春期 · 午前",
+   "date": null,
+   "duration_min": 150,
+   "sections": [
+    {
+     "name_local": "テクノロジ系",
+     "from": 1,
+     "to": 50
+    },
+    {
+     "name_local": "マネジメント系",
+     "from": 51,
+     "to": 60
+    },
+    {
+     "name_local": "ストラテジ系",
+     "from": 61,
+     "to": 80
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_am_qs.pdf",
+     "label_local": "午前 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_am_ans.pdf",
+     "label_local": "午前 解答例"
+    },
+    {
+     "kind": "prova",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_pm_qs.pdf",
+     "label_local": "午後 問題冊子"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_pm_ans.pdf",
+     "label_local": "午後 解答例"
+    }
+   ],
+   "key": [
+    "エ",
+    "エ",
+    "イ",
+    "ア",
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "エ",
+    "エ",
+    "エ",
+    "イ",
+    "イ",
+    "ウ",
+    "ア",
+    "ウ",
+    "エ",
+    "ア",
+    "イ",
+    "ア",
+    "ウ",
+    "ア",
+    "ア",
+    "イ",
+    "イ",
+    "エ",
+    "エ",
+    "ア",
+    "ウ",
+    "ウ",
+    "ア",
+    "イ",
+    "ア",
+    "イ",
+    "ウ",
+    "イ",
+    "イ",
+    "ア",
+    "ウ",
+    "ウ",
+    "ウ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ア",
+    "ア",
+    "ウ",
+    "エ",
+    "イ",
+    "イ",
+    "ウ",
+    "ウ",
+    "エ",
+    "ウ",
+    "ア",
+    "ウ",
+    "エ",
+    "ウ",
+    "イ",
+    "ア",
+    "イ",
+    "ウ",
+    "イ",
+    "エ",
+    "イ",
+    "イ",
+    "ア",
+    "ウ",
+    "イ",
+    "ウ",
+    "イ",
+    "ウ",
+    "イ",
+    "エ",
+    "ウ",
+    "イ",
+    "イ",
+    "ウ",
+    "エ",
+    "ウ"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fzx1-att/2017h29h_fe_am_ans.pdf",
+   "key_checked": "2026-12-25",
+   "note_local": "공식 解答例을 두 번(문항별 + 10개씩 줄별) 읽어 80칸 같음."
+  }
+ ],
+ "todo_local": "IPA FAQ의 '留意点'(https://www.ipa.go.jp/shiken/faq.html#seido) 미확인 — 재게시 전 확인. 공개 문제의 실시일·시간 해당 없음(CBT). 응모자 수 미확인. 2023 공개문제 미작성. ITパスポート는 www3.jitec.ipa.go.jp PDF가 '不正リクエスト'로 막혀 파일 만들지 않음. / [_add] ①春期 3회(2017h29h·2018h30h·2019h31h) 午前 解答例 PDF는 주소만 확인, 못 엶. ②午後(選択式)는 미수집. ③key는 WebFetch 1회 판독(80칸·연번 확인) — PDF 도구로 대조 필요.",
+ "checked": "2026-12-23",
+ "format_note_local": "2017~2019 旧制度: 午前 80問 四肢択一(アイウエ, 150分, 60%基準)·午後 記述選択(이번엔 午前만 key). 2020 春期は新型コロナで中止(IPA 2020r02 페이지 명시), 2020 秋期~2022는 CBT로 문제 비공개(IPA 과거문제 페이지에 FE 없음). 2023~는 科目A/B 公開問題(일부 문항)."
+}

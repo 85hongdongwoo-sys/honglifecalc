@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+<defs>
+<linearGradient id="bg" x1="0.93" y1="0.25" x2="0.07" y2="0.75"><stop offset="0" stop-color="#fdf2f8"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+<filter id="g" x="-4%" y="-4%" width="108%" height="108%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.75 0.065" numOctaves="3" seed="34" result="n"/>
+<feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.9 1.25" result="m"/>
+<feFlood flood-color="#1e1b4b" flood-opacity="0.09" result="f"/>
+<feComposite in="f" in2="m" operator="in" result="dk"/>
+<feComposite in="dk" in2="SourceAlpha" operator="in" result="dk2"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.42 0.04" numOctaves="2" seed="39" result="n2"/>
+<feColorMatrix in="n2" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="m2"/>
+<feFlood flood-color="#ffffff" flood-opacity="0.22" result="f2"/>
+<feComposite in="f2" in2="m2" operator="in" result="lt"/>
+<feComposite in="lt" in2="SourceAlpha" operator="in" result="lt2"/>
+<feMerge result="mg"><feMergeNode in="SourceGraphic"/><feMergeNode in="dk2"/><feMergeNode in="lt2"/></feMerge>
+<feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="43" result="w"/>
+<feDisplacementMap in="mg" in2="w" scale="6"/>
+</filter>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<ellipse cx="511" cy="67" rx="214" ry="169" fill="#c7d2fe" opacity="0.74"/>
+<ellipse cx="174" cy="382" rx="219" ry="178" fill="#dbeafe" opacity="0.46"/>
+<ellipse cx="546" cy="408" rx="216" ry="144" fill="#fce7f3" opacity="0.73"/>
+<path d="M599.9 20.0Q603.3 28.6 611.9 32.0Q603.3 35.3 599.9 43.9Q596.6 35.3 588.0 32.0Q596.6 28.6 599.9 20.0z" fill="#a5b4fc"/>
+<path d="M173.9 151.4Q176.8 158.9 184.3 161.8Q176.8 164.7 173.9 172.2Q171.0 164.7 163.5 161.8Q171.0 158.9 173.9 151.4z" fill="#f7d77e"/>
+<circle cx="48" cy="349" r="3.3" fill="#a5b4fc" opacity=".85"/>
+<path d="M317.3 27.2Q320.5 35.5 328.8 38.7Q320.5 41.9 317.3 50.2Q314.1 41.9 305.8 38.7Q314.1 35.5 317.3 27.2z" fill="#a5b4fc"/>
+<g transform="translate(400 250) scale(1.12) translate(-400 -250)">
+<ellipse cx="400" cy="408" rx="330" ry="34" fill="#c7d2fe" opacity=".55"/>
+<g filter="url(#g)">
+<ellipse cx="260" cy="392" rx="100" ry="18.0" fill="#312e81" opacity="0.16"/>
+<g transform="translate(260 340) rotate(0) scale(1.0)"><rect x="-60" y="40" width="26" height="44" rx="8" fill="#e88fb3"/><rect x="36" y="40" width="26" height="44" rx="8" fill="#e88fb3"/><ellipse rx="80.0" ry="59" fill="#a5b4fc"/><rect x="-46" y="40" width="26" height="40" rx="8" fill="#a5b4fc"/><rect x="50" y="40" width="26" height="40" rx="8" fill="#a5b4fc"/><path d="M30 -64l18 -30 16 38z" fill="#e88fb3"/><ellipse cx="86" cy="6" rx="22" ry="26" fill="#e88fb3"/><circle cx="82" cy="0" r="4" fill="#312e81"/><circle cx="92" cy="12" r="4" fill="#312e81"/><path d="M-80 0c-22 -6 -26 -26 -10 -30" fill="none" stroke="#e88fb3" stroke-width="7" stroke-linecap="round"/><rect x="-34" y="-74" width="56" height="10" rx="5" fill="#312e81"/><circle cx="62" cy="-22" r="6" fill="#312e81"/></g>
+<path d="M380 250h40M400 230v40" stroke="#ee7f73" stroke-width="12" stroke-linecap="round"/>
+<g transform="translate(560 392) rotate(0) scale(1.0)"><g transform="translate(-60 0) rotate(0) scale(1.0)"><circle cy="-117" r="26" fill="#4f46e5"/><path d="M-45 0v-38a45 45 0 0 1 90 0v38z" fill="#4f46e5"/></g><g transform="translate(50 0) rotate(0) scale(1.0)"><circle cy="-109" r="24" fill="#8b5cf6"/><path d="M-42 0v-35a42 42 0 0 1 84 0v35z" fill="#8b5cf6"/></g><g transform="translate(-5 0) rotate(0) scale(1.0)"><circle cy="-70" r="15" fill="#4ea8de"/><path d="M-27 0v-22a27 27 0 0 1 54 0v22z" fill="#4ea8de"/></g><g transform="translate(100 0) rotate(0) scale(1.0)"><circle cy="-58" r="13" fill="#f59a8b"/><path d="M-22 0v-19a22 22 0 0 1 45 0v19z" fill="#f59a8b"/></g></g>
+<ellipse cx="560" cy="392" rx="100" ry="18.0" fill="#312e81" opacity="0.16"/>
+</g></g></svg>

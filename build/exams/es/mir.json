@@ -1,0 +1,32 @@
+{
+ "cc": "es",
+ "lang": "es-ES",
+ "exam": "MIR (Formación Sanitaria Especializada · Medicina)",
+ "slug": "mir",
+ "group": "licenca",
+ "group_local": "Formación Sanitaria Especializada",
+ "org": "Ministerio de Sanidad",
+ "official_url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6831",
+ "applicants": {
+  "n": 35503,
+  "year": 2026,
+  "kind": "admitidos (todas las pruebas FSE: MIR, EIR, FIR, PIR, QIR, BIR, RFIR)",
+  "src": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6831"
+ },
+ "license": {
+  "level": "○",
+  "text": "Aviso legal Ministerio de Sanidad: reutilización comercial y no comercial salvo indicación expresa en contrario; citar la fuente y la fecha de última actualización; no desnaturalizar",
+  "src": "https://www.sanidad.gob.es/avisoLegal/home.htm",
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": null,
+  "scoring": "penalty",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "Sanidad 법적고지 확인(2026-12-23): 출처·갱신일 표기 조건으로 상업 재사용 허용 → 문제지 페이지(fse.sanidad.gob.es)에 별도 금지 문구가 없으면 rehost=true로 바꿔도 됨(그 페이지 미확인이라 일단 false). 2026 시험: 보도자료(2026-01-24) '이번 토요일' → 2026-01-24로 보이나 명시 아님. MIR 자리 9,276. 문제지(cuaderno)·확정 정답 공식 주소 못 찾음(언론 redaccionmedica만) → 회차 비움. 문항 수·감점 미확인. EIR(2,279자리)·FIR(362자리)는 별도 파일 미작성.",
+ "checked": "2026-12-23"
+}

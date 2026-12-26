@@ -1,0 +1,1740 @@
+{
+ "_note": "создано _make_ru.py — правьте скрипт, а не этот файл",
+ "cc": "ru",
+ "lang": "ru-RU",
+ "country": "Россия",
+ "flag": "🇷🇺",
+ "site_name": "Hong Life",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "ru-RU",
+ "cat_dir": "razdel",
+ "exam_dir": "ekzameny",
+ "notices_slug": "obnovleniya.html",
+ "faq_slug": "voprosy.html",
+ "date_sep": ".",
+ "date_fmt": "{dd}.{mm}",
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Все",
+  "all_title": "Все разделы",
+  "more": "Ещё",
+  "close": "Закрыть",
+  "home": "Главная",
+  "search_ph": "Поиск калькулятора",
+  "search_main_ph": "например, НДФЛ, отпускные",
+  "search_cat_ph": "Поиск: {ex}",
+  "search_btn": "Найти",
+  "see_subcats": "Подразделы",
+  "no_result": "В этом разделе ничего не нашлось.",
+  "main_h1_html": "<em>Калькуляторы</em> для России",
+  "main_lead": "Зарплата, НДФЛ, вычеты, пособия, ипотека и вклады — бесплатно, без регистрации, на телефоне и компьютере.",
+  "cnt_calcs": "калькуляторов",
+  "cnt_calcs_forms": [
+   "калькулятор",
+   "калькулятора",
+   "калькуляторов"
+  ],
+  "cnt_exams": "экзаменов",
+  "cnt_year": "обновим, когда выйдут новые ставки",
+  "mo_aria": "Как это работает",
+  "mo_steps": [
+   "Шаг 1",
+   "Шаг 2",
+   "Шаг 3"
+  ],
+  "mo_t1": "Введите свои данные.",
+  "mo_f1a": "Оклад в месяц (₽)",
+  "mo_f1a_v": 100000,
+  "mo_f1b": "Год",
+  "mo_t2": "Сразу увидите результат.",
+  "mo_f2": "Каждая строка расчёта на экране",
+  "mo_t3": "Сохраняйте, сравнивайте, ставьте как приложение.",
+  "mo_f3a": "⤓ Приложение раздела",
+  "mo_f3a_v": "Работает и без интернета",
+  "mo_f3b": "☆ Избранное",
+  "mo_f3b_v": "Хранится на этом устройстве",
+  "sec_new": "Недавно обновлены",
+  "sec_new_sd": "Калькуляторы, которые мы проверили последними",
+  "sec_top": "Популярное",
+  "sec_top_sd": "Бесплатно и без регистрации.",
+  "sec_topic": "По темам",
+  "sec_topic_sd": "Выберите, что нужно посчитать сейчас",
+  "sec_cat": "По разделам",
+  "sec_cat_sd": "Все разделы для России",
+  "sec_about": "О Hong Life",
+  "about": "Калькуляторы по российским правилам и ставкам (Налоговый и Трудовой кодексы, законы о пособиях и пенсиях). Расчёт идёт прямо на вашем устройстве, регистрация не нужна.",
+  "sec_share": "Сохранить и поделиться",
+  "share_lead": "Сохраните страницу, чтобы не потерять, или сразу отправьте её другу.",
+  "pick_tag": "Новое",
+  "pick_btn": "Посмотреть →",
+  "use_now": "Открыть →",
+  "use_now_btn": "Посчитать",
+  "app_btn": "⤓ Приложение",
+  "fav_btn": "☆ В избранное",
+  "fav_on": "★ В избранном",
+  "share_btn": "↗ Поделиться",
+  "copied": "Ссылка скопирована",
+  "insta_tip": "Ссылка скопирована — вставьте её в сторис или в профиль.",
+  "share_names": {
+   "vk": "ВКонтакте",
+   "telegram": "Telegram",
+   "whatsapp": "WhatsApp",
+   "ok": "Одноклассники",
+   "facebook": "Facebook",
+   "x": "X",
+   "instagram": "Instagram",
+   "email": "Эл. почта",
+   "sms": "SMS",
+   "fav": "☆ Избранное",
+   "copy": "Копировать ссылку"
+  },
+  "chips_card": [
+   "Бесплатно",
+   "Без регистрации"
+  ],
+  "chip_top": "Популярное",
+  "uses_default": [
+   "Быстрый расчёт на телефоне",
+   "Можно сохранить и сравнить"
+  ],
+  "sub_default": "Введите данные и сразу получите результат.",
+  "cat_n": "калькуляторов",
+  "cat_n_forms": [
+   "калькулятор",
+   "калькулятора",
+   "калькуляторов"
+  ],
+  "cat_title_n": "калькуляторы",
+  "cat_year": "обновим, когда выйдут новые ставки",
+  "cat_zero": "регистраций",
+  "cat_steps": [
+   "Введите данные",
+   "Сразу получите результат",
+   "Установите приложение раздела — оно работает и без интернета"
+  ],
+  "sub_type": "Тип",
+  "sub_ex": "Примеры",
+  "tab_all": "Все",
+  "tab_calc": "Калькуляторы",
+  "tab_ex": "Примеры",
+  "sort_top": "Популярные",
+  "sort_new": "Новые",
+  "sort_az": "А–Я",
+  "saved_h": "⭐ Избранные калькуляторы",
+  "saved_empty": "Нажмите «☆ В избранное» на странице калькулятора — он появится здесь.",
+  "saved_note": "Хранится только на этом устройстве.",
+  "other_cats": "Другие разделы",
+  "about_cat": "Об этом разделе",
+  "en_more": "Ещё{n} калькуляторы этого раздела на английском →",
+  "en_only": "В этом разделе пока нет калькуляторов на русском. Английские версии здесь:",
+  "crumb_cat": "Раздел",
+  "meta_cat": "Раздел",
+  "meta_where": "Где работает",
+  "meta_where_v": "Браузер · Android · iPhone · ПК",
+  "meta_price": "Цена",
+  "meta_price_v": "бесплатно · без регистрации",
+  "chip_updated": "Обновлено в {y}",
+  "chip_offline": "Работает без интернета",
+  "how_h": "Как пользоваться · 3 шага",
+  "step_lbl": "ШАГ {n}",
+  "step1": "Введите: {fields}",
+  "step_sep": "; ",
+  "step1_default": "Введите свои данные",
+  "step2": "Сразу смотрите расчёт по строкам",
+  "step3": "Сохраните или поделитесь",
+  "flow_now": "(вы здесь)",
+  "flow_h": "Что дальше",
+  "inst_h": "Установить как приложение",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "ПК"
+  ],
+  "inst_android": [
+   "Нажмите «⤓ Приложение» (или в Chrome: меню ⋮ → «Установить приложение»)",
+   "Подтвердите кнопкой «Установить»",
+   "Значок «{cat}» появится на главном экране"
+  ],
+  "inst_iphone": [
+   "Откройте страницу в Safari",
+   "Нажмите «Поделиться» (□↑)",
+   "Выберите «На экран „Домой“»"
+  ],
+  "inst_pc": [
+   "Нажмите значок установки в адресной строке Chrome или Edge",
+   "Или: меню → «Установить приложение»",
+   "Запускайте его из меню «Пуск» или из Dock"
+  ],
+  "app_note": "В приложении собраны калькуляторы раздела «{cat}». После первого открытия оно работает и без интернета.",
+  "similar_h": "Похожие калькуляторы",
+  "vis": [
+   "Сейчас",
+   "Сегодня",
+   "Вчера"
+  ],
+  "pop_tab": "Популярные",
+  "new_tab": "Новые",
+  "news_tabs": {
+   "news": "Новости",
+   "dates": "Даты",
+   "notices": "Обновления"
+  },
+  "g12_notice": "Обновления",
+  "g12_notice_s": "Что нового",
+  "g12_faq": "Вопросы",
+  "g12_faq_s": "Ответы",
+  "g12_req": "Предложить калькулятор",
+  "g12_req_s": "Ваша идея",
+  "see_all": "Смотреть все →",
+  "en_lbl": "Англ.",
+  "page_n": "Страница {n}",
+  "notices_h1": "Обновления и новости",
+  "notices_lead": "Страницы, которые мы проверили последними, с датой обновления.",
+  "faq_h1": "Частые вопросы",
+  "faq_lead": "Коротко о том, как устроены калькуляторы.",
+  "faq": [
+   [
+    "Калькуляторы бесплатные?",
+    "Да. Все калькуляторы бесплатные, регистрация не нужна."
+   ],
+   [
+    "Куда-нибудь отправляются числа, которые я ввожу?",
+    "Нет. Расчёт выполняется прямо в вашем браузере."
+   ],
+   [
+    "Откуда берутся ставки и правила?",
+    "Из официальных источников, которые указаны внизу каждой страницы: законы, сайты ФНС, Социального фонда, Банка России и других ведомств."
+   ],
+   [
+    "Можно ли считать результат консультацией?",
+    "Нет. Это ориентировочный расчёт для справки, а не налоговая, юридическая или финансовая консультация. Если сомневаетесь, уточните в ФНС, Социальном фонде, у работодателя или юриста."
+   ],
+   [
+    "Как сохранить калькулятор?",
+    "Нажмите «☆ В избранное». Калькулятор появится в разделе «Избранные калькуляторы» на этом устройстве."
+   ],
+   [
+    "Я нашёл ошибку. Как сообщить?",
+    "Воспользуйтесь ссылкой «Сообщить об ошибке» внизу страницы. Мы исправим как можно скорее."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Посмотри этот калькулятор:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "zarplata-i-rabota",
+   "name": "Зарплата и работа",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Зарплата на руки, отпускные, больничный, сверхурочные, расчёт при увольнении.",
+   "about": "Калькуляторы для работников: зарплата на руки после НДФЛ по прогрессивной шкале, пересчёт «на руки» в оклад, зарплата за неполный месяц, отпускные и больничный по среднему заработку, сверхурочные и ночные, компенсация при увольнении и за задержку зарплаты, суточные в командировке. Ставки — на 2026 год, обновим, когда выйдут новые на 2027 год.",
+   "ex": "отпускные",
+   "subcats": [
+    [
+     "Зарплата",
+     "zarplat|оклад|зарплат|annual-income|salary"
+    ],
+    [
+     "Отпуск и больничный",
+     "otpusk|bolnich|отпуск|больнич"
+    ],
+    [
+     "Увольнение и задержка",
+     "uvolnen|zaderzh|увольн|задерж"
+    ],
+    [
+     "Часы и переработки",
+     "sverhur|hours|час|сверхур"
+    ],
+    [
+     "Командировки",
+     "sutochn|командир"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Законы",
+     [
+      [
+       "Трудовой кодекс РФ",
+       "http://pravo.gov.ru/"
+      ],
+      [
+       "Налоговый кодекс РФ",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Сервисы",
+     [
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ],
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ]
+     ]
+    ],
+    [
+     "Ведомства",
+     [
+      [
+       "Роструд",
+       "https://rostrud.gov.ru/"
+      ],
+      [
+       "Социальный фонд России",
+       "https://sfr.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "nalogi-i-vychety",
+   "name": "Налоги и вычеты",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "НДФЛ, НДС, налоговые вычеты, налог на вклады, пени и семейная выплата.",
+   "about": "Посчитайте НДФЛ с зарплаты по прогрессивной шкале, НДС (начислить или выделить), налоговые вычеты — имущественный, социальный, на детей и по ИИС-3, налог на проценты по вкладам, семейную налоговую выплату и пени по налогам. Ставки и лимиты — на 2026 год.",
+   "ex": "вычет",
+   "subcats": [
+    [
+     "НДФЛ",
+     "ndfl|ндфл"
+    ],
+    [
+     "Вычеты",
+     "vychet|вычет"
+    ],
+    [
+     "НДС",
+     "nds|ндс"
+    ],
+    [
+     "Вклады",
+     "vklad|вклад"
+    ],
+    [
+     "Пени и выплаты",
+     "peni|vyplat|пени|выплат"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Законы",
+     [
+      [
+       "Налоговый кодекс РФ",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Сервисы",
+     [
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ],
+      [
+       "Личный кабинет налогоплательщика",
+       "https://lkfl2.nalog.ru/"
+      ]
+     ]
+    ],
+    [
+     "Ставки",
+     [
+      [
+       "Ключевая ставка Банка России",
+       "https://www.cbr.ru/hd_base/KeyRate/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "posobiya-i-pensiya",
+   "name": "Пособия и пенсия",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Единое пособие, маткапитал, декретные, пособие по уходу, пенсия, стаж и алименты.",
+   "about": "Выплаты от государства в одном месте: единое пособие, материнский капитал, единовременное пособие при рождении, декретные и пособие по уходу за ребёнком до 1,5 лет, пособие по безработице, страховая пенсия и пенсионные баллы, пенсионный возраст по году рождения, страховой стаж и алименты на ребёнка.",
+   "ex": "маткапитал",
+   "subcats": [
+    [
+     "На детей",
+     "posobie|kapital|dekret|uhod|пособи|капитал|декрет"
+    ],
+    [
+     "Пенсия и стаж",
+     "pensi|stazh|пенси|стаж"
+    ],
+    [
+     "Безработица",
+     "bezrabot|безработ"
+    ],
+    [
+     "Алименты",
+     "aliment|алимент"
+    ],
+    [
+     "Все меры",
+     "benefits|господдерж"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Законы",
+     [
+      [
+       "Портал правовой информации",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Ведомства",
+     [
+      [
+       "Социальный фонд России",
+       "https://sfr.gov.ru/"
+      ],
+      [
+       "Минтруд России",
+       "https://mintrud.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Сервисы",
+     [
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "kvartira-i-ipoteka",
+   "name": "Квартира и ипотека",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Ипотека, налог при продаже и сдаче квартиры, налог на имущество, площадь и аренда.",
+   "about": "Калькуляторы для покупки, продажи и аренды жилья: ежемесячный платёж и переплата по ипотеке, первоначальный взнос, налог с продажи квартиры, налог со сдачи в аренду, налог на квартиру по кадастровой стоимости, земельный налог, налог при дарении, цена за квадратный метр, аренда за неполный месяц и площадь помещения.",
+   "ex": "ипотека",
+   "subcats": [
+    [
+     "Ипотека",
+     "ipotek|down-payment|ипотек|взнос"
+    ],
+    [
+     "Налоги на жильё",
+     "nalog|zemel|налог"
+    ],
+    [
+     "Аренда",
+     "rent|сдач|аренд"
+    ],
+    [
+     "Площадь и ремонт",
+     "square|tile|price-per|площад|плитк"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Ведомства",
+     [
+      [
+       "Росреестр",
+       "https://rosreestr.gov.ru/"
+      ],
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Ипотека",
+     [
+      [
+       "ДОМ.РФ",
+       "https://дом.рф/"
+      ],
+      [
+       "Банк России",
+       "https://www.cbr.ru/"
+      ]
+     ]
+    ],
+    [
+     "Законы",
+     [
+      [
+       "Портал правовой информации",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "vklady-i-nakopleniya",
+   "name": "Вклады и накопления",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Вклад с капитализацией, сложные проценты, правило 72, ПДС и цель накоплений.",
+   "about": "Посмотрите, сколько принесёт вклад с капитализацией и пополнением, как работают сложные проценты, когда удвоятся деньги по правилу 72, когда наберётся первый миллион и что даёт программа долгосрочных сбережений.",
+   "ex": "вклад",
+   "subcats": [
+    [
+     "Вклады и проценты",
+     "vklad|compound|apr|rule-of-72|вклад|процент"
+    ],
+    [
+     "Цели и сбережения",
+     "millionaire|savings|programma|миллион|сбереж"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Ведомства",
+     [
+      [
+       "Банк России",
+       "https://www.cbr.ru/"
+      ],
+      [
+       "Агентство по страхованию вкладов",
+       "https://www.asv.org.ru/"
+      ]
+     ]
+    ],
+    [
+     "Налоги",
+     [
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Финансовая грамотность",
+     [
+      [
+       "Финансовая культура",
+       "https://fincult.info/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "kredity-i-dolgi",
+   "name": "Кредиты и долги",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Кредит, ПДН, рефинансирование, пени за ЖКУ, неустойка, проценты по 395 ГК и бюджет.",
+   "about": "Ежемесячный платёж и переплата по кредиту, показатель долговой нагрузки, рефинансирование, загрузка кредитной карты, пени за ЖКУ, неустойка по закону о защите прав потребителей, проценты за пользование чужими деньгами по ст. 395 ГК РФ, госпошлина в суд, бюджет на месяц и чистый капитал.",
+   "ex": "кредит",
+   "subcats": [
+    [
+     "Кредиты",
+     "loan|kredit|debt|credit|pokazatel|кредит"
+    ],
+    [
+     "Пени и неустойка",
+     "peni|neustoj|procenty|пени|неустой"
+    ],
+    [
+     "Суд",
+     "gosposhlin|госпошлин"
+    ],
+    [
+     "Бюджет",
+     "budget|worth|бюджет|капитал"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Ведомства",
+     [
+      [
+       "Банк России",
+       "https://www.cbr.ru/"
+      ],
+      [
+       "Судебный департамент",
+       "http://www.cdep.ru/"
+      ]
+     ]
+    ],
+    [
+     "Защита прав",
+     [
+      [
+       "Роспотребнадзор",
+       "https://www.rospotrebnadzor.ru/"
+      ]
+     ]
+    ],
+    [
+     "Законы",
+     [
+      [
+       "Портал правовой информации",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "ip-i-samozanyatye",
+   "name": "ИП и самозанятые",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Налог самозанятого, УСН 6 % или 15 % и страховые взносы работодателя.",
+   "about": "Калькуляторы для своего дела: налог на профессиональный доход для самозанятых, что выгоднее ИП на УСН — 6 % с доходов или 15 % с разницы, и сколько стоит сотрудник с учётом страховых взносов работодателя.",
+   "ex": "УСН",
+   "subcats": [
+    [
+     "Налоги",
+     "nalog|usn|налог|усн"
+    ],
+    [
+     "Сотрудники",
+     "strahov|взнос"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Сервисы",
+     [
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ],
+      [
+       "Мой налог",
+       "https://npd.nalog.ru/"
+      ]
+     ]
+    ],
+    [
+     "Ведомства",
+     [
+      [
+       "Социальный фонд России",
+       "https://sfr.gov.ru/"
+      ],
+      [
+       "МСП.РФ",
+       "https://мсп.рф/"
+      ]
+     ]
+    ],
+    [
+     "Законы",
+     [
+      [
+       "Портал правовой информации",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "avto-i-toplivo",
+   "name": "Авто и топливо",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Транспортный налог, налог с продажи машины и расход топлива.",
+   "about": "Посчитайте транспортный налог, НДФЛ при продаже автомобиля с вычетом 250 000 ₽, расход топлива на 100 км и стоимость поездки.",
+   "ex": "топливо",
+   "subcats": [
+    [
+     "Налоги",
+     "nalog|налог"
+    ],
+    [
+     "Топливо",
+     "fuel|mpg|топлив"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Ведомства",
+     [
+      [
+       "Госавтоинспекция",
+       "https://xn--90adear.xn--p1ai/"
+      ],
+      [
+       "ФНС России",
+       "https://www.nalog.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Сервисы",
+     [
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ]
+     ]
+    ],
+    [
+     "Законы",
+     [
+      [
+       "Портал правовой информации",
+       "http://pravo.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "na-kazhdyj-den",
+   "name": "На каждый день",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Возраст, даты, время, электричество, поездки, кухня, питомцы и тексты.",
+   "about": "Полезное на каждый день: точный возраст и дни между датами, сколько дней до Рождества, секундомер, расход электроэнергии, бюджет путешествия, цена за единицу товара, подписки, рецепты и кухонные меры, возраст кошки и собаки, счётчик слов и многое другое.",
+   "ex": "возраст",
+   "subcats": [
+    [
+     "Даты и время",
+     "age|date|time|christmas|stopwatch|hours|relationship|возраст|дат|время|дней"
+    ],
+    [
+     "Дом и электричество",
+     "electric|subscription|unit-price|электр|подпис"
+    ],
+    [
+     "Кухня",
+     "cake|coffee|cooking|egg|pizza|recipe|rice|turkey|рецепт|кофе"
+    ],
+    [
+     "Поездки",
+     "travel|путешеств"
+    ],
+    [
+     "Питомцы",
+     "cat-age|dog|кошк|собак"
+    ],
+    [
+     "Тексты и чтение",
+     "word|reading|speaking|слов|чтени|текст"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "ege-oge-i-ocenki",
+   "name": "ЕГЭ, ОГЭ и оценки",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Баллы ЕГЭ для поступления, перевод баллов ОГЭ в оценку, средний балл аттестата.",
+   "about": "Калькуляторы для школьников и абитуриентов: сумма баллов ЕГЭ и минимальные баллы для поступления, перевод баллов ОГЭ в оценку, средний балл аттестата для колледжа и итоговая оценка. Проверка ответов ЕГЭ и ОГЭ по официальным ключам готовится — откроем её, только когда сверим ответы с официальными источниками.",
+   "ex": "ЕГЭ",
+   "subcats": [
+    [
+     "ЕГЭ",
+     "ege|егэ"
+    ],
+    [
+     "ОГЭ",
+     "oge|огэ"
+    ],
+    [
+     "Оценки",
+     "grade|attestat|оценк|балл"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Экзамены",
+     [
+      [
+       "ФИПИ",
+       "https://fipi.ru/"
+      ],
+      [
+       "Рособрнадзор",
+       "https://obrnadzor.gov.ru/"
+      ]
+     ]
+    ],
+    [
+     "Поступление",
+     [
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ],
+      [
+       "Минобрнауки России",
+       "https://minobrnauki.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "investicii",
+   "name": "Инвестиции",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Доходность, CAGR, ROI, дивиденды и «что, если бы я вложил тогда».",
+   "about": "Калькуляторы для инвестора: доходность с пополнениями и снятиями, среднегодовой темп роста (CAGR), ROI, дивидендная доходность и сколько стоили бы вложения сегодня.",
+   "ex": "дивиденды",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "zdorove-i-testy",
+   "name": "Здоровье и тесты",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "ИМТ, калории, сон, бег, цикл, тест IQ, MBTI и гороскоп.",
+   "about": "Калькуляторы для здоровья, спорта и самочувствия, тесты IQ и типа личности, корейский гороскоп. Результаты носят справочный характер и не заменяют консультацию врача.",
+   "ex": "ИМТ",
+   "subcats": [
+    [
+     "Вес и питание",
+     "bmi|bmr|tdee|calorie|macro|fat|weight|protein|carb|water|waist|lean|body|имт|калори|вес"
+    ],
+    [
+     "Спорт",
+     "pace|rep|running|heart|steps|treadmill|race|hiking|reaction|бег|пульс"
+    ],
+    [
+     "Сон",
+     "sleep|сон"
+    ],
+    [
+     "Женское здоровье",
+     "period|ovulation|luteal|birth-control|месячн|овуляц"
+    ],
+    [
+     "Курение и алкоголь",
+     "smok|cigarette|alcohol|bac|caffeine|sobriety|кур|алкогол|кофеин"
+    ],
+    [
+     "IQ и личность",
+     "iq|mbti|personality|kpop|тест"
+    ],
+    [
+     "Гороскоп и саджу",
+     "horoscope|saju|zodiac|гороскоп|саджу"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Здоровье",
+     [
+      [
+       "Минздрав России",
+       "https://minzdrav.gov.ru/"
+      ],
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ]
+     ]
+    ],
+    [
+     "Профилактика",
+     [
+      [
+       "Роспотребнадзор",
+       "https://www.rospotrebnadzor.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "beremennost-i-deti",
+   "name": "Беременность и дети",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Дата родов, срок беременности, рост ребёнка, перцентили и сколько молока нужно малышу.",
+   "about": "Калькуляторы для беременности и первых лет жизни ребёнка. Результаты носят справочный характер и не заменяют наблюдение у врача.",
+   "ex": "дата родов",
+   "subcats": [
+    [
+     "Беременность",
+     "pregnan|conception|implantation|беремен|родов|зачати"
+    ],
+    [
+     "Ребёнок",
+     "baby|child|adjusted|blood-type|ребен|ребён"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Здоровье",
+     [
+      [
+       "Минздрав России",
+       "https://minzdrav.gov.ru/"
+      ],
+      [
+       "Госуслуги",
+       "https://www.gosuslugi.ru/"
+      ]
+     ]
+    ],
+    [
+     "Выплаты",
+     [
+      [
+       "Социальный фонд России",
+       "https://sfr.gov.ru/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematika",
+   "name": "Математика",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Проценты, дроби, площадь и объём, уравнения и статистика.",
+   "about": "Калькуляторы по математике и статистике — с решением по шагам.",
+   "ex": "дроби",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "fizika-i-himiya",
+   "name": "Физика и химия",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Закон Ома, плотность, сила, энергия и молярность.",
+   "about": "Калькуляторы по физике и химии с объяснением формул.",
+   "ex": "закон Ома",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-i-tehnologii",
+   "name": "IT и технологии",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Перевод байтов и надёжные пароли.",
+   "about": "IT-инструменты: конвертер байтов и генератор случайных паролей.",
+   "ex": "пароль",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "konvertery",
+   "name": "Конвертеры",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Длина, вес, температура, размеры одежды и обуви.",
+   "about": "Перевод единиц измерения на каждый день — от дюймов в сантиметры до размеров обуви.",
+   "ex": "дюймы в см",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "igry",
+   "name": "Игры",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Небольшие игры прямо в браузере.",
+   "about": "Небольшие игры, которые работают прямо в браузере, без установки.",
+   "ex": "игры",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ii-i-biznes",
+   "name": "ИИ и бизнес",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Сколько стоят ИИ-сервисы и расчёты для бизнеса.",
+   "about": "Стоимость сервисов искусственного интеллекта и калькуляторы для бизнеса.",
+   "ex": "ИИ",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/"
+ },
+ "exclude": [],
+ "rules": [
+  [
+   "/ru/money/",
+   "money"
+  ],
+  [
+   "/ru/home/",
+   "tools"
+  ],
+  [
+   "/ru/health/",
+   "health"
+  ],
+  [
+   "/ru/iq/",
+   "health"
+  ],
+  [
+   "/ru/mbti/",
+   "health"
+  ],
+  [
+   "/ru/zodiac/",
+   "health"
+  ],
+  [
+   "/ru/saju/",
+   "health"
+  ],
+  [
+   "/ru/math/",
+   "math"
+  ],
+  [
+   "/ru/science/",
+   "sci"
+  ],
+  [
+   "/ru/tech/",
+   "tech"
+  ],
+  [
+   "/ru/convert/",
+   "conv"
+  ],
+  [
+   "/ru/benefits/",
+   "benefits"
+  ],
+  [
+   "/ru/ekzameny/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/ru/zarplata-na-ruki.html": "gw",
+  "/ru/zarplata-gross-iz-net.html": "gw",
+  "/ru/zarplata-za-nepolnyj-mesyac.html": "gw",
+  "/ru/kalkulyator-otpusknyh.html": "gw",
+  "/ru/kalkulyator-bolnichnogo.html": "gw",
+  "/ru/kompensaciya-pri-uvolnenii.html": "gw",
+  "/ru/kompensaciya-za-zaderzhku-zarplaty.html": "gw",
+  "/ru/sverhurochnye.html": "gw",
+  "/ru/sutochnye-v-komandirovke.html": "gw",
+  "/ru/hours-calculator.html": "gw",
+  "/ru/kalkulyator-ndfl.html": "tax",
+  "/ru/kalkulyator-nds.html": "tax",
+  "/ru/socialnyj-vychet.html": "tax",
+  "/ru/imushchestvennyj-vychet.html": "tax",
+  "/ru/vychet-na-detej.html": "tax",
+  "/ru/iis-3-vychet.html": "tax",
+  "/ru/nalog-na-vklady.html": "tax",
+  "/ru/semejnaya-nalogovaya-vyplata.html": "tax",
+  "/ru/peni-po-nalogam.html": "tax",
+  "/ru/benefits/": "benefits",
+  "/ru/posobie-po-bezrabotice.html": "benefits",
+  "/ru/kalkulyator-pensii.html": "benefits",
+  "/ru/pensionnyj-vozrast.html": "benefits",
+  "/ru/strahovoj-stazh.html": "benefits",
+  "/ru/edinoe-posobie.html": "benefits",
+  "/ru/materinskij-kapital.html": "benefits",
+  "/ru/edinovremennoe-posobie-pri-rozhdenii.html": "benefits",
+  "/ru/kalkulyator-dekretnyh.html": "benefits",
+  "/ru/posobie-po-uhodu-za-rebenkom.html": "benefits",
+  "/ru/kalkulyator-alimentov.html": "benefits",
+  "/ru/ipoteka.html": "estate",
+  "/ru/nalog-s-prodazhi-kvartiry.html": "estate",
+  "/ru/nalog-so-sdachi-kvartiry.html": "estate",
+  "/ru/nalog-na-imushchestvo.html": "estate",
+  "/ru/zemelnyj-nalog.html": "estate",
+  "/ru/nalog-pri-darenii.html": "estate",
+  "/ru/kalkulyator-vklada.html": "save",
+  "/ru/compound-interest-calculator.html": "save",
+  "/ru/programma-dolgosrochnyh-sberezhenij.html": "save",
+  "/ru/loan-calculator.html": "money",
+  "/ru/pokazatel-dolgovoj-nagruzki.html": "money",
+  "/ru/peni-zhku.html": "money",
+  "/ru/neustojka-po-zozpp.html": "money",
+  "/ru/procenty-po-395-gk.html": "money",
+  "/ru/gosposhlina-v-sud.html": "money",
+  "/ru/nalog-samozanyatogo.html": "biz",
+  "/ru/usn-ip.html": "biz",
+  "/ru/strahovye-vznosy-rabotodatelya.html": "biz",
+  "/ru/transportnyj-nalog.html": "car",
+  "/ru/nalog-s-prodazhi-avtomobilya.html": "car",
+  "/ru/age-calculator.html": "tools",
+  "/ru/date-calculator.html": "tools",
+  "/ru/christmas-countdown.html": "tools",
+  "/ru/electricity-cost-calculator.html": "tools",
+  "/ru/travel-budget-calculator.html": "tools",
+  "/ru/word-counter.html": "tools",
+  "/ru/stopwatch.html": "tools",
+  "/ru/korean-name-generator.html": "tools",
+  "/ru/kalkulyator-ballov-ege.html": "exam",
+  "/ru/minimalnye-bally-ege.html": "exam",
+  "/ru/perevod-ballov-oge.html": "exam",
+  "/ru/srednij-ball-attestata.html": "exam",
+  "/ru/bmi-calculator.html": "health",
+  "/ru/ovulation-calculator.html": "health",
+  "/ru/life-expectancy-calculator.html": "health",
+  "/ru/iq-test.html": "health",
+  "/ru/personality-test.html": "health",
+  "/ru/mbti-compatibility.html": "health",
+  "/ru/kpop-mbti-zodiac-compatibility.html": "health",
+  "/ru/korean-saju-calculator.html": "health",
+  "/ru/2027-korean-horoscope.html": "health",
+  "/ru/pregnancy-due-date-calculator.html": "baby",
+  "/ru/percentage-calculator.html": "math",
+  "/ru/fraction-calculator.html": "math",
+  "/ru/root-exponent-calculator.html": "math",
+  "/ru/calculator.html": "math",
+  "/ru/scientific-calculator.html": "math",
+  "/ru/money/annual-income-calculator.html": "gw",
+  "/ru/money/salary-per-second-calculator.html": "gw",
+  "/ru/money/retirement-fund-needed-calculator.html": "benefits",
+  "/ru/money/down-payment-calculator.html": "estate",
+  "/ru/money/price-per-square-foot-calculator.html": "estate",
+  "/ru/money/prorated-rent-calculator.html": "estate",
+  "/ru/money/rent-split-calculator.html": "estate",
+  "/ru/money/apr-to-apy-converter.html": "save",
+  "/ru/money/daily-compound-interest-calculator.html": "save",
+  "/ru/money/millionaire-calculator.html": "save",
+  "/ru/money/rule-of-72-calculator.html": "save",
+  "/ru/money/savings-rate-calculator.html": "save",
+  "/ru/money/cagr-calculator.html": "stock",
+  "/ru/money/dividend-yield-payout-calculator.html": "stock",
+  "/ru/money/rate-of-return-calculator.html": "stock",
+  "/ru/money/roi-calculator.html": "stock",
+  "/ru/money/what-if-i-had-invested-calculator.html": "stock",
+  "/ru/home/hours-to-decimal-calculator.html": "gw",
+  "/ru/home/square-footage-calculator.html": "estate",
+  "/ru/home/tile-calculator.html": "estate",
+  "/ru/home/fuel-consumption-calculator.html": "car",
+  "/ru/home/mpg-calculator.html": "car",
+  "/ru/home/final-grade-calculator.html": "exam",
+  "/ru/home/grade-calculator.html": "exam",
+  "/ru/home/test-grade-calculator.html": "exam",
+  "/ru/health/adjusted-age-calculator.html": "baby",
+  "/ru/health/baby-percentile-calculator.html": "baby",
+  "/ru/health/babys-milk-intake-calculator.html": "baby",
+  "/ru/health/blood-type-calculator.html": "baby",
+  "/ru/health/child-adult-height-predictor.html": "baby",
+  "/ru/health/conception-calculator.html": "baby",
+  "/ru/health/implantation-calculator.html": "baby",
+  "/ru/health/pregnancy-test-calculator.html": "baby",
+  "/ru/health/pregnancy-weight-gain-calculator.html": "baby",
+  "/ru/math/iq-percentile-calculator.html": "health"
+ },
+ "label_names": {
+  "/ru/zarplata-na-ruki.html": "Зарплата на руки 2026",
+  "/ru/kalkulyator-ndfl.html": "НДФЛ 2026",
+  "/ru/kalkulyator-nds.html": "НДС 2026",
+  "/ru/benefits/": "Меры господдержки 2026",
+  "/ru/korean-saju-calculator.html": "Корейский саджу",
+  "/ru/kpop-mbti-zodiac-compatibility.html": "K-pop тест совместимости",
+  "/ru/life-expectancy-calculator.html": "Продолжительность жизни"
+ },
+ "example_prefixes": [
+  "/ru/iq/",
+  "/ru/zodiac/",
+  "/ru/saju/",
+  "/ru/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Результат носит справочный характер и не заменяет осмотр и консультацию врача.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "stock"
+ ],
+ "legal_note": "Расчёт ориентировочный, без гарантии точности, и не является налоговой, юридической или инвестиционной консультацией. Перед решением уточните в ФНС, Социальном фонде, банке или у юриста.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Новый год · новые ставки",
+   "sd": "Что чаще всего считают сейчас",
+   "items": [
+    "/ru/christmas-countdown.html",
+    "/ru/zarplata-na-ruki.html",
+    "/ru/kalkulyator-ndfl.html",
+    "/ru/edinoe-posobie.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Весна · вычеты и экзамены",
+   "sd": "Что чаще всего считают сейчас",
+   "items": [
+    "/ru/imushchestvennyj-vychet.html",
+    "/ru/socialnyj-vychet.html",
+    "/ru/kalkulyator-ballov-ege.html",
+    "/ru/perevod-ballov-oge.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Лето · отпуск и поступление",
+   "sd": "Что чаще всего считают сейчас",
+   "items": [
+    "/ru/kalkulyator-otpusknyh.html",
+    "/ru/travel-budget-calculator.html",
+    "/ru/minimalnye-bally-ege.html",
+    "/ru/srednij-ball-attestata.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Осень · налоги на имущество и вклады",
+   "sd": "Что чаще всего считают сейчас",
+   "items": [
+    "/ru/nalog-na-imushchestvo.html",
+    "/ru/transportnyj-nalog.html",
+    "/ru/kalkulyator-vklada.html",
+    "/ru/ipoteka.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Зарплата",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/ru/zarplata-na-ruki.html",
+    "/ru/kalkulyator-otpusknyh.html",
+    "/ru/kalkulyator-bolnichnogo.html",
+    "/ru/sverhurochnye.html"
+   ]
+  },
+  {
+   "name": "Вычеты",
+   "icon": "ic-tax.svg",
+   "items": [
+    "/ru/imushchestvennyj-vychet.html",
+    "/ru/socialnyj-vychet.html",
+    "/ru/vychet-na-detej.html",
+    "/ru/iis-3-vychet.html"
+   ]
+  },
+  {
+   "name": "Семья",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/ru/edinoe-posobie.html",
+    "/ru/materinskij-kapital.html",
+    "/ru/kalkulyator-dekretnyh.html",
+    "/ru/posobie-po-uhodu-za-rebenkom.html"
+   ]
+  },
+  {
+   "name": "Квартира",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/ru/ipoteka.html",
+    "/ru/nalog-s-prodazhi-kvartiry.html",
+    "/ru/nalog-so-sdachi-kvartiry.html",
+    "/ru/nalog-na-imushchestvo.html"
+   ]
+  },
+  {
+   "name": "Пенсия",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/ru/kalkulyator-pensii.html",
+    "/ru/pensionnyj-vozrast.html",
+    "/ru/strahovoj-stazh.html",
+    "/ru/programma-dolgosrochnyh-sberezhenij.html"
+   ]
+  },
+  {
+   "name": "Своё дело",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/ru/nalog-samozanyatogo.html",
+    "/ru/usn-ip.html",
+    "/ru/strahovye-vznosy-rabotodatelya.html",
+    "/ru/kalkulyator-nds.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Разобраться с зарплатой",
+   "items": [
+    "/ru/zarplata-na-ruki.html",
+    "/ru/kalkulyator-ndfl.html",
+    "/ru/kalkulyator-otpusknyh.html",
+    "/ru/kalkulyator-bolnichnogo.html"
+   ]
+  },
+  {
+   "title": "Увольнение",
+   "items": [
+    "/ru/kompensaciya-pri-uvolnenii.html",
+    "/ru/posobie-po-bezrabotice.html",
+    "/ru/strahovoj-stazh.html"
+   ]
+  },
+  {
+   "title": "Покупка квартиры",
+   "items": [
+    "/ru/money/down-payment-calculator.html",
+    "/ru/ipoteka.html",
+    "/ru/imushchestvennyj-vychet.html",
+    "/ru/nalog-na-imushchestvo.html"
+   ]
+  },
+  {
+   "title": "Рождение ребёнка",
+   "items": [
+    "/ru/pregnancy-due-date-calculator.html",
+    "/ru/kalkulyator-dekretnyh.html",
+    "/ru/edinovremennoe-posobie-pri-rozhdenii.html",
+    "/ru/materinskij-kapital.html",
+    "/ru/edinoe-posobie.html"
+   ]
+  },
+  {
+   "title": "Накопления",
+   "items": [
+    "/ru/kalkulyator-vklada.html",
+    "/ru/nalog-na-vklady.html",
+    "/ru/programma-dolgosrochnyh-sberezhenij.html",
+    "/ru/iis-3-vychet.html"
+   ]
+  },
+  {
+   "title": "Поступление",
+   "items": [
+    "/ru/kalkulyator-ballov-ege.html",
+    "/ru/minimalnye-bally-ege.html",
+    "/ru/srednij-ball-attestata.html"
+   ]
+  },
+  {
+   "title": "Своё дело",
+   "items": [
+    "/ru/nalog-samozanyatogo.html",
+    "/ru/usn-ip.html",
+    "/ru/strahovye-vznosy-rabotodatelya.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Законы",
+   [
+    [
+     "Официальный портал правовой информации",
+     "http://pravo.gov.ru/"
+    ]
+   ]
+  ],
+  [
+   "Госуслуги",
+   [
+    [
+     "Госуслуги",
+     "https://www.gosuslugi.ru/"
+    ],
+    [
+     "ФНС России",
+     "https://www.nalog.gov.ru/"
+    ]
+   ]
+  ],
+  [
+   "Ведомства",
+   [
+    [
+     "Социальный фонд России",
+     "https://sfr.gov.ru/"
+    ],
+    [
+     "Банк России",
+     "https://www.cbr.ru/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "vk",
+  "telegram",
+  "whatsapp",
+  "ok",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/ru/korean-saju-calculator.html": {
+   "sub": "Превратите дату, время и место рождения в восемь знаков корейского саджу и узнайте баланс пяти стихий, десять божеств и 10-летние циклы удачи."
+  }
+ },
+ "exam": {
+  "home_h1_html": "ЕГЭ, ОГЭ и оценки: <b>баллы и проверка</b>",
+  "home_lead": "Посчитайте сумму баллов ЕГЭ для поступления, переведите баллы ОГЭ в оценку и узнайте средний балл аттестата. Проверка ответов по официальным ключам готовится — откроем её, только когда сверим ключи с официальными источниками.",
+  "search_ph": "Поиск: ЕГЭ, ОГЭ",
+  "rows": [
+   [
+    "Поступление в вуз",
+    "group:vestibular"
+   ],
+   [
+    "9 класс",
+    "group:outro"
+   ],
+   [
+    "Быстрые ссылки",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Сумма баллов ЕГЭ",
+    "/ru/kalkulyator-ballov-ege.html"
+   ],
+   [
+    "Минимальные баллы ЕГЭ",
+    "/ru/minimalnye-bally-ege.html"
+   ],
+   [
+    "Баллы ОГЭ в оценку",
+    "/ru/perevod-ballov-oge.html"
+   ],
+   [
+    "Средний балл аттестата",
+    "/ru/srednij-ball-attestata.html"
+   ]
+  ],
+  "result_link": "/ru/kalkulyator-ballov-ege.html",
+  "groups": {
+   "vestibular": "ЕГЭ",
+   "outro": "ОГЭ",
+   "servidor": "Госслужба"
+  },
+  "tabs": [
+   "ЕГЭ",
+   "ОГЭ",
+   "Все"
+  ],
+  "tabs_all": "Все",
+  "names": {
+   "ege": "ЕГЭ — единый государственный экзамен",
+   "oge": "ОГЭ — основной государственный экзамен"
+  },
+  "orgs": {
+   "ege": "Рособрнадзор и ФИПИ",
+   "oge": "Рособрнадзор и ФИПИ"
+  },
+  "notes": {
+   "ege": "Первичные баллы переводятся в тестовые по 100-балльной шкале. Проверку ответов откроем, когда сверим ключи с официальными источниками.",
+   "oge": "Первичные баллы переводятся в оценку по пятибалльной шкале — для этого уже есть калькулятор «Баллы ОГЭ в оценку»."
+  },
+  "map_video_q": "{exam} {year} задание {q} разбор",
+  "t_and": " и ",
+  "t_title_n": "{ex} {y}: ответы — {a} и {b}",
+  "t_title_1": "{ex} {y} {a}: ответы",
+  "t_title_0": "{ex} {y}: ответы и проверка",
+  "t_desc": "{ex} {y} — {what}. Официальные ответы {org}{cads}: отметьте свои ответы и сразу увидите результат.",
+  "t_desc_cads": " ({c})",
+  "t_nq": "заданий: {n}",
+  "t_q": "заданий",
+  "t_cad_h": ": ответы и проверка",
+  "t_nopt": "вариантов ответа: {n} ({a}–{b})",
+  "t_secs": "{s}: задания {a}–{b}",
+  "t_faq_score_q": "Как оценивается {ex}?",
+  "t_faq_tri_q": "Сколько верных ответов нужно на {ex} {y}?",
+  "t_faq_tri_a": "Единого числа нет: {tri}",
+  "t_years_q": "Какие годы {ex} здесь есть?",
+  "t_years_a": "У годов, где ответы сверены с официальным источником, есть кнопка ▶. Остальные помечены «{prep}», пока проверка не закончится.",
+  "t_about_ex": "Об экзамене {ex}",
+  "t_ncad": "частей: {n}",
+  "t_home_title": "{cat}: баллы ЕГЭ, перевод баллов ОГЭ и средний балл | {site}",
+  "t_cad_faq_q": "Как проверить {ex} {y}, {cad}?",
+  "t_cad_faq_a": "Откройте на этой странице часть «{cad}» и нажмите ▶. Бланк ответов уже заполнен официальными ключами{ann}.",
+  "t_cad_faq_ann": "; аннулированные задания ({q}) не учитываются",
+  "t_card_only": "Бланк ответов и ключи",
+  "t_card_only_note": "Отметьте свои ответы в бланке — результат сразу посчитается по официальным ключам.",
+  "t_file_label_only": true,
+  "t_hm": "{h} ч {m} мин",
+  "t_m": "{m} мин",
+  "ban_new": "Новое: {exam} {year} с ответами",
+  "ban_sub": "частей: {n} · официальные ответы · результат сразу",
+  "solve_h": "Экзамены и поступление",
+  "solve_sd": "Выберите экзамен",
+  "latest_h": "Недавно добавлены",
+  "most_h": "Чаще всего проверяют",
+  "most_empty": "Когда здесь начнут проверять экзамены, вы увидите самые популярные.",
+  "about_h": "Об этом разделе",
+  "about": "Здесь собраны калькуляторы баллов и оценок. Проверка экзамена появится здесь, только когда ответы будут сверены с официальным источником, — до этого экзамен помечен «в подготовке». Официальные результаты ЕГЭ и ОГЭ сообщают только региональные центры обработки информации и Рособрнадзор.",
+  "prep": "в подготовке",
+  "resolve": "▶ Проверить ответы",
+  "write": "✎ Написать",
+  "year_col": "Год",
+  "files_col": "Задания и проверка",
+  "tab_all": "Все",
+  "essay_tab": "Сочинение",
+  "list_h1": "{exam} <b>с ответами</b> {y0}–{y1}",
+  "list_title": "{exam}: прошлые варианты с ответами {y0}–{y1}",
+  "list_desc": "{exam} ({org}): официальные задания и ответы — отметьте свои ответы и сразу увидите результат.",
+  "chips_org": "{org} · официально",
+  "chips_q": "заданий: {n}",
+  "chips_opt": "вариантов ответа: {n}",
+  "chips_days": "частей: {n}",
+  "chips_essay": "Сочинение",
+  "saved_h": "⭐ Избранные экзамены",
+  "saved_empty": "Нажмите ☆ у экзамена, чтобы сохранить его здесь. Хранится только на этом устройстве.",
+  "save": "☆ Сохранить экзамен",
+  "saved": "★ Сохранено",
+  "round_title": "{exam} {year}: официальные ответы",
+  "round_desc": "{exam} {year} с официальными ответами ({org}). Отметьте свои ответы и сразу увидите результат.",
+  "round_h1": "{exam} {year} <b>ответы</b>",
+  "round_lead": "{exam} {year} с официальными ответами ({org}). Выберите свою часть: кнопка ▶ «Проверить ответы» откроет бланк в новом окне, и результат посчитается сразу.",
+  "applied": "Дата экзамена: {d}",
+  "pick_part": "Выберите свою часть. Отмечайте ответы в том же порядке, что и в задании.",
+  "file_prova": "Официальный файл",
+  "file_gab": "Официальные ответы",
+  "file_essay": "Сочинение — тема в официальном задании",
+  "official": "открывается на официальном сайте",
+  "whole": "▶ Весь экзамен · заданий: {n}{t}",
+  "map_h": "Ответы",
+  "map_hint": "Нажмите на номер, чтобы увидеть ответ",
+  "map_info": "Нажмите на номер задания, чтобы увидеть официальный ответ и найти видеоразбор.",
+  "annulled": "засчитано всем",
+  "open_item": "аннулировано",
+  "gab": "Ответ",
+  "vote_h": "Каким был экзамен?",
+  "vote_note": "Ваш голос остаётся на этом устройстве.",
+  "votes": [
+   "Очень сложно",
+   "Сложно",
+   "Средне",
+   "Легко",
+   "Очень легко"
+  ],
+  "how_h": "Каким был {exam} {year}?",
+  "how_resolver_h": "Как работает «Проверить ответы»",
+  "how_resolver": "Нажмите ▶ у своей части. Откроются бланк ответов и таймер, а рядом — задание с официального сайта. Отметьте ответы и нажмите «Готово» — увидите, сколько верных, неверных и пропущенных.",
+  "tri_h": "Почему баллы — это не просто число верных ответов?",
+  "tri": "Официальные баллы считает организатор экзамена: первичные баллы переводятся в тестовые по шкале. Поэтому мы показываем число верных, неверных и пропущенных ответов.",
+  "faq": [
+   [
+    "Откуда взяты ответы?",
+    "Из официальных ответов {org}. Аннулированные задания не учитываются."
+   ],
+   [
+    "Можно проверить только одну часть?",
+    "Да. У каждой части своя кнопка ▶, а таймер подстраивается под число заданий."
+   ],
+   [
+    "Это мои официальные баллы?",
+    "Нет. Мы показываем число верных, неверных и пропущенных ответов. Официальные баллы сообщает только {org}."
+   ]
+  ],
+  "other_years": "{exam} — другие годы",
+  "see_also": "Смотрите также",
+  "src": "Источник: {org} — официальные задания и ответы. Файлы открываются с официального сайта.",
+  "lang_choice": "Язык",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Пауза",
+  "r_resume": "Продолжить",
+  "r_side": "⧉ Рядом",
+  "r_newtab": "Открыть задание в новой вкладке",
+  "r_close": "✕ Закрыть",
+  "r_finish": "Готово",
+  "r_card": "Бланк ответов",
+  "r_card_hint": "Отметьте свой ответ. Нажмите на тот же вариант ещё раз, чтобы снять отметку.",
+  "r_done": "Все ответы отмечены!",
+  "r_done_s": "Проверьте сейчас или ещё раз просмотрите ответы.",
+  "r_done_go": "Показать результат",
+  "r_done_no": "Просмотреть",
+  "r_tools": {
+   "view": "Просмотр",
+   "tx": "T Текст",
+   "pen": "✎ Ручка",
+   "pen2": "Красная ручка",
+   "ul": "Подчеркнуть",
+   "hl": "Маркер",
+   "er": "Ластик",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Очистить"
+  },
+  "r_page": "с.",
+  "r_iframe_note": "Задание открывается с официального сайта. Если оно не показывается здесь, нажмите «Открыть задание в новой вкладке» или «Рядом». Ручка и маркер рисуют на отдельном слое поверх.",
+  "r_nopdf": "Задание нельзя открыть здесь. Отметьте в бланке справа ответы, которые вы дали на экзамене, — результат посчитается по официальным ключам.",
+  "r_res_h": "Результат",
+  "r_ok": "Верно",
+  "r_wrong": "Неверно",
+  "r_blank": "Без ответа",
+  "r_score": "Баллы",
+  "r_dec": ",",
+  "r_by_area": "Верно по частям",
+  "r_wrong_list": "Неверно или без ответа",
+  "r_redo": "Решить заново только ошибки",
+  "r_again": "Начать заново",
+  "r_video": "▶ Найти видеоразбор",
+  "r_video_q": "{exam} {year} задание {q} разбор",
+  "r_sisu": "Калькулятор баллов",
+  "r_hist_h": "История",
+  "r_hist_empty": "Здесь появятся части, которые вы проверили.",
+  "r_autosave_h": "Сохраняется автоматически",
+  "r_autosave": [
+   "Отметки и оставшееся время сохраняются — в следующий раз появится «Продолжить».",
+   "Рисунки ручкой и маркером сохраняются для каждого экзамена.",
+   "Каждая проверка попадает в историю, с кнопкой «Решить заново только ошибки»."
+  ],
+  "r_continue": "У вас есть незаконченная часть. Продолжить с того места, где вы остановились?",
+  "r_continue_yes": "Продолжить",
+  "r_continue_no": "Начать заново",
+  "r_other_years": "Этот же экзамен, другие годы",
+  "r_timeup": "Время вышло. Часть проверена.",
+  "r_annulled_note": "Аннулированные задания не учитываются.",
+  "r_whole": "Весь экзамен",
+  "e_title": "{exam} {year} · Сочинение",
+  "e_start": "Начать",
+  "e_theme": "Тема",
+  "e_theme_note": "Тема и тексты — в официальном задании. Откройте его, чтобы прочитать задание.",
+  "e_open_pdf": "Открыть официальное задание",
+  "e_open_rubric": "Официальные критерии оценивания",
+  "e_sheet": "Бланк сочинения",
+  "e_lines": "строк: {n}",
+  "e_modes": [
+   "Строки",
+   "✎ Ручка",
+   "⌨ Клавиатура"
+  ],
+  "e_ph": "Пишите здесь, как на официальном бланке…",
+  "e_count": "строк: {l} · слов: {w}",
+  "e_limit": "{lim}",
+  "e_send": "Сдать и оценить",
+  "e_self_h": "Оцените себя по официальным критериям",
+  "e_self_note": "Для каждого критерия выберите уровень, которого достигает ваш текст.",
+  "e_total": "Примерный балл",
+  "e_tips_h": "Перед тем как сдать",
+  "e_video": "▶ Видео о сочинении",
+  "e_video_q": "{exam} {year} сочинение",
+  "e_clear": "Очистить бланк",
+  "e_saved": "Черновик сохранён на этом устройстве",
+  "side_upcoming": "📅 Ближайшие экзамены",
+  "side_upcoming_sm": "· официальные даты",
+  "side_solve": "⭐ Проверить ответы",
+  "side_saved": "⭐ Избранные экзамены",
+  "solve_slug": "blank-otvetov.html",
+  "essay_slug": "sochinenie.html",
+  "upcoming": []
+ }
+}

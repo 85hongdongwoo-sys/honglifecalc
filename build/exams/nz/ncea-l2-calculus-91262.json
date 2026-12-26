@@ -1,0 +1,256 @@
+{
+ "cc": "nz",
+ "lang": "en-NZ",
+ "exam": "NCEA Level 2 Mathematics and Statistics 91262 — Apply calculus methods in solving problems",
+ "slug": "ncea-l2-calculus-91262",
+ "group": "outro",
+ "group_local": "NCEA (secondary qualification)",
+ "org": "NZQA",
+ "official_url": "https://www.nzqa.govt.nz/ncea/assessment/view-detailed.do?standardNumber=91262",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "NZQA – link to official papers",
+  "src": "https://www.nzqa.govt.nz/ncea/assessment/view-detailed.do?standardNumber=91262",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "External, 5 credits. Three questions, each graded N0–E8; total out of 24 converted to Not Achieved / Achieved / Merit / Excellence using that year's cut scores."
+ },
+ "scale_table_src": null,
+ "todo_local": "공식 표준 페이지에 2021–2025만 게시(2017–2020 시험지·채점표 없음, 2016–2018 예시 답안만). 2022–2024 cut score는 안 열어 봄. 같은 방식으로 91261(대수) 등 다른 표준도 추가 가능 — 91261 2023·2025 주소는 검색 결과에 있음.",
+ "checked": "2026-12-23",
+ "rounds": [
+  {
+   "year": 2025,
+   "label_local": "2025 NCEA Level 2 — 91262",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2025/91262-exm-2025.pdf",
+     "label_local": "Examination paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2025/91262-ass-2025.pdf",
+     "label_local": "Assessment schedule"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2025/91262-report-2025.pdf",
+     "label_local": "Assessment report"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Questions ONE–THREE",
+     "questions": "1-3",
+     "marks": 24,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2025/91262-ass-2025.pdf",
+     "rubric_local": [
+      "Per question grade N0–N2 / A3–A4 / M5–M6 / E7–E8",
+      "Total cut scores: N 0–7, A 8–13, M 14–19, E 20–24"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2024,
+   "label_local": "2024 NCEA Level 2 — 91262",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2024/91262-exm-2024.pdf",
+     "label_local": "Examination paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2024/91262-ass-2024.pdf",
+     "label_local": "Assessment schedule"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2024/91262-report-2024.pdf",
+     "label_local": "Assessment report"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Questions ONE–THREE",
+     "questions": "1-3",
+     "marks": 24,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2024/91262-ass-2024.pdf",
+     "rubric_local": [
+      "Per question grade N0–N2 / A3–A4 / M5–M6 / E7–E8"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "2023 NCEA Level 2 — 91262",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2023/91262-exm-2023.pdf",
+     "label_local": "Examination paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2023/91262-ass-2023.pdf",
+     "label_local": "Assessment schedule"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2023/level2/91262-report-2023.pdf",
+     "label_local": "Assessment report"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Questions ONE–THREE",
+     "questions": "1-3",
+     "marks": 24,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2023/91262-ass-2023.pdf",
+     "rubric_local": [
+      "Per question grade N0–N2 / A3–A4 / M5–M6 / E7–E8"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "2022 NCEA Level 2 — 91262",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2022/91262-exm-2022.pdf",
+     "label_local": "Examination paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2022/91262-ass-2022.pdf",
+     "label_local": "Assessment schedule"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Questions ONE–THREE",
+     "questions": "1-3",
+     "marks": 24,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2022/91262-ass-2022.pdf",
+     "rubric_local": [
+      "Per question grade N0–N2 / A3–A4 / M5–M6 / E7–E8"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "2021 NCEA Level 2 — 91262",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2021/91262-exm-2021.pdf",
+     "label_local": "Examination paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2021/91262-ass-2021.pdf",
+     "label_local": "Assessment schedule"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/reports/2021/level2/91262-report-2021.pdf",
+     "label_local": "Assessment report"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Questions ONE–THREE",
+     "questions": "1-3",
+     "marks": 24,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://www.nzqa.govt.nz/nqfdocs/ncea-resource/schedules/2021/91262-ass-2021.pdf",
+     "rubric_local": [
+      "Per question grade N0–N2 / A3–A4 / M5–M6 / E7–E8",
+      "Total cut scores: N 0–6, A 7–13, M 14–19, E 20–24"
+     ]
+    }
+   ],
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "공식 표준 페이지에 2021–2025만 게시(2017–2020 시험지·채점표 없음, 2016–2018 예시 답안만). 2022–2024 cut score는 안 열어 봄. 같은 방식으로 91261(대수) 등 다른 표준도 추가 가능 — 91261 2023·2025 주소는 검색 결과에 있음."
+  }
+ ]
+}

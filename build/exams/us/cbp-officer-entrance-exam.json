@@ -1,0 +1,96 @@
+{
+ "cc": "us",
+ "lang": "en-US",
+ "exam": "CBP Officer Entrance Examination",
+ "slug": "cbp-officer-entrance-exam",
+ "group": "policia",
+ "group_local": "Federal Law Enforcement",
+ "org": "U.S. Customs and Border Protection (CBP)",
+ "official_url": "https://cbp.gov/sites/default/files/2024-08/CBP%20Officer%20Entrance%20Examination%20Preparation%20Guide_08.2024.pdf",
+ "applicants": null,
+ "license": {
+  "level": "◎",
+  "text": "U.S. federal government work – not subject to copyright (17 U.S.C. §105)",
+  "src": "https://www.copyright.gov/title17/92chap1.html#105",
+  "rehost": true
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "Practice questions from the official CBP preparation guide. Real exam: Experience Record (60 min, at home), Writing Skills Test (63 min, at home, computer-adaptive), Logical Reasoning Test (83 min, test center, computer-adaptive). Logical Reasoning uses A–E; Writing Skills uses A–D."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "Practice – Logical Reasoning",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Logical Reasoning (options A–E)",
+     "from": 1,
+     "to": 8
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://cbp.gov/sites/default/files/2024-08/CBP%20Officer%20Entrance%20Examination%20Preparation%20Guide_08.2024.pdf",
+     "label_local": "CBP Officer Entrance Examination Preparation Guide (08/2024)"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "A",
+    "B",
+    "E",
+    "D",
+    "C",
+    "E"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cbp.gov/sites/default/files/2024-08/CBP%20Officer%20Entrance%20Examination%20Preparation%20Guide_08.2024.pdf",
+   "key_checked": "2026-12-23"
+  },
+  {
+   "year": 2024,
+   "label_local": "Practice – Writing Skills",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Writing Skills (options A–D)",
+     "from": 1,
+     "to": 8
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://cbp.gov/sites/default/files/2024-08/CBP%20Officer%20Entrance%20Examination%20Preparation%20Guide_08.2024.pdf",
+     "label_local": "CBP Officer Entrance Examination Preparation Guide (08/2024)"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cbp.gov/sites/default/files/2024-08/CBP%20Officer%20Entrance%20Examination%20Preparation%20Guide_08.2024.pdf",
+   "key_checked": "2026-12-23"
+  }
+ ],
+ "todo_local": "공식 준비 가이드(2024-08) 연습문제 정답: 논리추론 8문항(2–8번은 문서 두 부분에서 일치 확인), 작문 8문항(한 곳에서만 읽음). 산수(Arithmetic Reasoning) 연습문제 정답은 문서에서 문항 번호와 짝을 못 지어 제외. 보기 수가 섹션마다 달라(A–E / A–D) format.options는 A–E로 두고 섹션 이름에 표시 — 생성기에서 섹션별 보기 수 처리 필요. 국경순찰대(BPA) 준비 가이드(cbp.gov/sites/default/files/assets/documents/2022-Sep/bpa-entrance-exam-prep-guide.pdf)는 미처리. 응시자 수 미확인.",
+ "checked": "2026-12-23"
+}

@@ -1,0 +1,1526 @@
+{
+ "rounds": {
+  "2026|Caderno 1": [
+   {
+    "n": 1,
+    "answer": "B",
+    "area": "Clínica médica",
+    "why": "Em idosos, a pneumonia pode se apresentar sem febre, tendo a confusão mental aguda como sinal principal. Aqui há confusão, pressão diastólica de 60 mmHg e idade acima de 65 anos, o que já soma 3 pontos no CRB-65, além da falha do antibiótico inicial. Esse risco pede avaliação e tratamento em serviço de urgência, com exames, antibiótico adequado e provável internação.",
+    "wrong": {
+     "A": "Acrescentar um macrolídeo e manter o paciente fora do hospital subestima a gravidade do quadro.",
+     "C": "A tomografia não é o primeiro passo e não deve atrasar o encaminhamento de um paciente grave.",
+     "D": "Os estertores se explicam melhor pela pneumonia, e o diurético poderia piorar a pressão já baixa."
+    },
+    "key": [
+     "Pneumonia no idoso",
+     "Delirium",
+     "CRB-65"
+    ],
+    "summary": "Idoso com pneumonia, delirium e CRB-65 alto deve ir para a urgência."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Pediatria",
+    "why": "Início súbito, febre alta, aspecto tóxico, sialorreia e posição de tripé formam o quadro clássico de epiglotite aguda. O estridor indica obstrução da via aérea alta, que pode se fechar por completo em pouco tempo. Por isso, evita-se manipular a orofaringe e prioriza-se garantir a via aérea em ambiente controlado.",
+    "wrong": {
+     "A": "A laringite costuma vir após um resfriado, com tosse ladrante e rouquidão, sem toxemia nem sialorreia importantes.",
+     "B": "O corpo estranho causa obstrução súbita, mas não explica a febre de 40 °C e o aspecto tóxico.",
+     "D": "A pneumonia causa taquipneia e estertores, e não estridor inspiratório com sialorreia e posição de tripé."
+    },
+    "key": [
+     "Epiglotite aguda",
+     "Estridor",
+     "Via aérea segura"
+    ],
+    "summary": "Febre alta, sialorreia, tripé e estridor súbito: pense em epiglotite."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Obstetrícia/Trauma",
+    "why": "A partir de cerca de 20 semanas, o útero comprime a veia cava inferior quando a gestante fica deitada de costas, o que reduz o retorno venoso e a pressão. Empurrar o útero manualmente para a esquerda alivia essa compressão e mantém a paciente alinhada na prancha. Assim, melhora-se a circulação sem mobilizar a coluna.",
+    "wrong": {
+     "A": "O Trendelemburg não retira o útero de cima da cava e ainda dificulta a respiração.",
+     "B": "Colocar a paciente em decúbito lateral completo pode prejudicar o alinhamento da coluna, que ainda não foi avaliada.",
+     "D": "Elevar as pernas não resolve a compressão da cava, que é a causa da queda do retorno venoso."
+    },
+    "key": [
+     "Compressão aortocava",
+     "Trauma na gestação",
+     "Deslocamento uterino"
+    ],
+    "summary": "Na gestante imobilizada, desloque o útero para a esquerda com as mãos."
+   },
+   {
+    "n": 4,
+    "answer": "D",
+    "area": "Ginecologia",
+    "why": "Dismenorreia progressiva, sangramento intestinal na menstruação e nódulos dolorosos no fórnice posterior sugerem endometriose profunda com acometimento intestinal. A ultrassonografia endovaginal, de preferência com preparo intestinal e examinador treinado, é o exame inicial de escolha para mapear as lesões. Ela é acessível, não invasiva e ajuda a planejar o tratamento.",
+    "wrong": {
+     "A": "A tomografia tem baixa sensibilidade para lesões de endometriose pélvica.",
+     "B": "A laparoscopia é invasiva e hoje não é necessária como primeiro passo do diagnóstico.",
+     "C": "A histerossonossalpingografia avalia cavidade uterina e tubas, não os focos de endometriose profunda."
+    },
+    "key": [
+     "Endometriose profunda",
+     "Ultrassonografia endovaginal",
+     "Dismenorreia"
+    ],
+    "summary": "Suspeita de endometriose profunda: comece pela ultrassonografia endovaginal."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Infectologia",
+    "why": "O quadro é compatível com dengue grave, pois há febre, dor retro-orbitária, exantema, vômitos, dor abdominal e hipotensão. No sétimo dia de sintomas, a viremia já caiu e os anticorpos IgM costumam estar detectáveis. Por isso, a sorologia IgM por ELISA, colhida a partir do 6º dia, é o exame adequado para confirmar.",
+    "wrong": {
+     "A": "O antígeno NS1 é mais útil nos primeiros dias, em geral até o 5º dia de sintomas.",
+     "B": "A contagem de plaquetas ajuda no acompanhamento, mas não confirma a causa da doença.",
+     "C": "O isolamento viral depende de viremia e deve ser tentado nos primeiros dias da doença."
+    },
+    "key": [
+     "Dengue",
+     "Sorologia IgM",
+     "Tempo de doença"
+    ],
+    "summary": "Dengue: NS1 até o 5º dia; IgM a partir do 6º."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Saúde coletiva",
+    "why": "Em uma onda de calor, a atenção primária deve agir antes que as pessoas adoeçam ou descompensem. Isso inclui orientar hidratação, adaptar a casa para ficar mais fresca e ensinar a reconhecer sinais de alerta. A equipe também deve procurar ativamente idosos, crianças e doentes crônicos do território, que são os mais vulneráveis.",
+    "wrong": {
+     "A": "Mudar o fluxo interno agiliza o atendimento, mas não previne novos casos na população.",
+     "B": "Um hospital de campanha é desproporcional para casos leves que a rotina da unidade ainda consegue atender.",
+     "C": "Casos leves são tratados com hidratação oral, sem necessidade de via parenteral para todos."
+    },
+    "key": [
+     "Onda de calor",
+     "Busca ativa",
+     "Prevenção"
+    ],
+    "summary": "No calor extremo, a equipe orienta, previne e acompanha os vulneráveis."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Cardiologia",
+    "why": "A dor começou há pouco tempo, e a primeira troponina normal não exclui infarto sem supradesnivelamento de ST. Com teste de alta sensibilidade, recomenda-se repetir a dosagem em 1 hora e avaliar a variação entre os valores. A paciente está estável e sem dor, portanto há tempo para seguir esse protocolo antes de definir a estratégia invasiva.",
+    "wrong": {
+     "A": "A trombólise é indicada no infarto com supra de ST e não traz benefício em quadros com infra de ST.",
+     "B": "O cateterismo imediato é para instabilidade, dor refratária ou arritmia grave, o que não ocorre no momento.",
+     "D": "Esperar apenas um novo eletrocardiograma em 2 horas atrasa a definição, que depende da curva de troponina."
+    },
+    "key": [
+     "Síndrome coronariana sem supra",
+     "Troponina ultrassensível",
+     "Protocolo 0/1 hora"
+    ],
+    "summary": "Troponina inicial normal com dor recente: repita em 1 hora."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Cirurgia",
+    "why": "Dor, calor, rubor e tumefação no 7º dia sugerem infecção superficial do sítio cirúrgico, provavelmente com coleção. O tratamento principal é abrir e explorar a ferida no local, drenar o conteúdo e verificar se os planos profundos estão íntegros. Sem febre nem sinais sistêmicos, o antibiótico não substitui a drenagem.",
+    "wrong": {
+     "A": "Antibiótico isolado não resolve uma coleção e é reservado para celulite extensa ou sinais sistêmicos.",
+     "B": "Retirar a tela só se cogita em infecção profunda, o que o exame não mostra.",
+     "D": "O diagnóstico é clínico, e a ultrassonografia só atrasaria a abertura da ferida."
+    },
+    "key": [
+     "Infecção de sítio cirúrgico",
+     "Drenagem",
+     "Hernioplastia com tela"
+    ],
+    "summary": "Ferida operatória infectada e tumefeita: abra, explore e drene."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Obstetrícia",
+    "why": "Dor súbita, útero endurecido, sangramento e hipertensão apontam para descolamento prematuro de placenta. A frequência cardíaca fetal sustentada entre 100 e 110 bpm indica sofrimento de um feto vivo e viável. O diagnóstico é clínico, e a gestação deve ser interrompida pela via mais rápida, em geral cesariana se o parto vaginal não for iminente.",
+    "wrong": {
+     "B": "A ultrassonografia pode ser normal no descolamento e não deve atrasar o parto.",
+     "C": "O perfil biofísico perde tempo quando já há sinais claros de sofrimento fetal.",
+     "D": "Induzir o parto demora horas, e o feto está em risco imediato."
+    },
+    "key": [
+     "Descolamento prematuro de placenta",
+     "Hipertonia uterina",
+     "Sofrimento fetal"
+    ],
+    "summary": "Descolamento de placenta com feto vivo em sofrimento: parto imediato."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Saúde coletiva",
+    "why": "O paciente procurou espontaneamente esta unidade, e esse contato é a melhor chance de retomar o tratamento. No SUS, a falta de documento ou de endereço fixo não pode impedir o atendimento da pessoa em situação de rua. A UBS deve acolher, reiniciar o esquema, oferecer tratamento diretamente observado e articular o Consultório na Rua e a assistência social.",
+    "wrong": {
+     "B": "Mandar de volta à unidade onde ele já teve barreiras e discriminação aumenta o risco de novo abandono.",
+     "C": "O Consultório na Rua é um parceiro importante, mas transferir o paciente agora cria mais uma barreira ao início do tratamento.",
+     "D": "Ele não apresenta sinais de gravidade que exijam internação, e a tuberculose se trata na atenção primária."
+    },
+    "key": [
+     "Tuberculose",
+     "População em situação de rua",
+     "Acesso e vínculo"
+    ],
+    "summary": "Trate a tuberculose onde a pessoa chegou, sem exigir documentos."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Saúde coletiva",
+    "why": "Os dados mostram vários problemas ao mesmo tempo: menos registros, menos consultas, menos grupos e menos visitas. Antes de agir, a equipe precisa descobrir onde o cuidado e a circulação de informações estão falhando. Esse diagnóstico do processo de trabalho permite corrigir as causas, e não apenas os efeitos.",
+    "wrong": {
+     "A": "Novos grupos educativos terão pouco efeito se a baixa adesão e as falhas de acompanhamento não forem entendidas.",
+     "C": "Olhar só o número de visitas analisa uma parte do problema e ignora as demais falhas.",
+     "D": "A hipertensão é acompanhada na atenção primária, e o encaminhamento geral não corrige a desorganização do cuidado."
+    },
+    "key": [
+     "Processo de trabalho",
+     "Qualidade do cuidado",
+     "Hipertensão na APS"
+    ],
+    "summary": "Primeiro identifique onde o cuidado falha; depois, intervenha."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Saúde mental",
+    "why": "A bulimia nervosa combina episódios de compulsão com comportamentos para compensar o que foi ingerido, pelo menos uma vez por semana por três meses. Vômitos não são obrigatórios: jejum prolongado e exercício excessivo também contam como compensação. O IMC de 23 kg/m² e a preocupação intensa com o peso completam o quadro.",
+    "wrong": {
+     "A": "Na anorexia nervosa há peso significativamente baixo, o que não ocorre aqui.",
+     "B": "O quadro preenche os critérios de um transtorno definido, então não cabe a categoria não especificada.",
+     "D": "No transtorno de compulsão alimentar não há comportamentos compensatórios regulares."
+    },
+    "key": [
+     "Bulimia nervosa",
+     "Comportamento compensatório",
+     "Compulsão alimentar"
+    ],
+    "summary": "Compulsão com compensação e peso normal: bulimia nervosa."
+   },
+   {
+    "n": 15,
+    "answer": "C",
+    "area": "Infectologia",
+    "why": "Agricultor de zona rural com insuficiência cardíaca, bloqueio de ramo direito e dilatação ventricular sugere cardiopatia chagásica crônica. Nessa fase, há poucos parasitas no sangue, mas os anticorpos IgG permanecem. Por isso, a confirmação exige dois testes sorológicos com métodos ou antígenos diferentes, ambos reagentes.",
+    "wrong": {
+     "A": "A gota espessa serve para malária e, em Chagas, a pesquisa direta só tem bom rendimento na fase aguda.",
+     "B": "A reação de Montenegro é usada na leishmaniose tegumentar, não na doença de Chagas.",
+     "D": "A PCR tem sensibilidade variável na fase crônica, porque a parasitemia é baixa e intermitente."
+    },
+    "key": [
+     "Doença de Chagas crônica",
+     "Sorologia IgG",
+     "Cardiomiopatia dilatada"
+    ],
+    "summary": "Chagas crônica se confirma com duas sorologias IgG de métodos distintos."
+   },
+   {
+    "n": 16,
+    "answer": "D",
+    "area": "Pediatria",
+    "why": "Febre por cerca de três dias que some exatamente quando surge a erupção é a marca do exantema súbito, ou roséola. A doença é comum em menores de 2 anos, e a criança costuma ficar bem depois que a febre passa. O principal agente é o herpes-vírus humano 6.",
+    "wrong": {
+     "A": "O Epstein-Barr causa mononucleose, com amigdalite, linfonodomegalia maior e fadiga.",
+     "B": "O parvovírus B19 causa eritema infeccioso, com face esbofeteada e rendilhado nos membros.",
+     "C": "O Coxsackie provoca lesões na boca, nas mãos e nos pés, em geral com vesículas."
+    },
+    "key": [
+     "Exantema súbito",
+     "HHV-6",
+     "Doenças exantemáticas"
+    ],
+    "summary": "Febre some e o exantema aparece: roséola, por HHV-6."
+   },
+   {
+    "n": 17,
+    "answer": "A",
+    "area": "Cirurgia",
+    "why": "Dor no hipocôndrio direito, sinal de Murphy, febre, leucocitose e parede vesicular espessada com cálculos confirmam colecistite aguda litiásica. O colédoco de 0,4 cm é normal, sem indício de obstrução da via biliar principal. O tratamento definitivo é a colecistectomia precoce na mesma internação, de preferência por laparoscopia, junto com antibiótico e suporte.",
+    "wrong": {
+     "B": "A descompressão endoscópica é indicada para obstrução do colédoco ou colangite, ausentes aqui.",
+     "C": "A ressonância avaliaria suspeita de cálculo no colédoco, que não está dilatado.",
+     "D": "Tratar só com remédios deixa a vesícula doente no lugar e favorece recorrência e complicações."
+    },
+    "key": [
+     "Colecistite aguda",
+     "Sinal de Murphy",
+     "Colecistectomia precoce"
+    ],
+    "summary": "Colecistite aguda com paciente operável: colecistectomia precoce."
+   },
+   {
+    "n": 18,
+    "answer": "A",
+    "area": "Ginecologia",
+    "why": "A massa anexial com anel tubário e o útero vazio indicam gravidez ectópica íntegra. O beta-HCG caiu de 1.920 para 700 mUI/mL, sinal de que a gestação está regredindo sozinha. Com paciente estável, massa pequena, sem batimento e sem líquido livre, a conduta é expectante, com beta-HCG seriado até negativar.",
+    "wrong": {
+     "B": "A cirurgia é para ruptura, instabilidade ou falha das outras opções.",
+     "C": "O metotrexato é útil quando o beta-HCG se mantém ou sobe, e aqui ele já está em queda.",
+     "D": "A gestação não está na cavidade uterina, então aspirar o útero não trataria o problema."
+    },
+    "key": [
+     "Gravidez ectópica",
+     "Conduta expectante",
+     "Beta-HCG seriado"
+    ],
+    "summary": "Ectópica íntegra com beta-HCG caindo: acompanhe até negativar."
+   },
+   {
+    "n": 19,
+    "answer": "C",
+    "area": "Saúde coletiva",
+    "why": "O Guia alimentar para a população brasileira recomenda basear a alimentação em alimentos in natura ou minimamente processados. Também valoriza cozinhar em casa, a cultura alimentar da região e comer em companhia. Desenvolver habilidades culinárias dá autonomia às famílias e é uma ação viável para toda a comunidade.",
+    "wrong": {
+     "A": "Produtos diet e light costumam ser ultraprocessados, que o guia orienta evitar.",
+     "B": "O guia não trabalha com contagem de calorias ou nutrientes, e sim com alimentos e refeições.",
+     "D": "Alimentos processados, como queijos e pães, podem ser consumidos em pequena quantidade, e não precisam ser excluídos."
+    },
+    "key": [
+     "Guia alimentar",
+     "Alimentos in natura",
+     "Educação alimentar"
+    ],
+    "summary": "Comida de verdade, cultura local e cozinha: a base do Guia alimentar."
+   },
+   {
+    "n": 20,
+    "answer": "A",
+    "area": "Saúde do trabalhador",
+    "why": "A intoxicação por chumbo em quem recicla baterias é um agravo relacionado ao trabalho e de notificação no Sinan. A equipe também deve avisar a Vigilância em Saúde do Trabalhador, que investiga o local e protege outras pessoas expostas. A suspeita já basta para notificar, mesmo após o óbito.",
+    "wrong": {
+     "B": "O registro no Sistema de Informação sobre Mortalidade parte da declaração de óbito, emitida pelo serviço que atestou a morte.",
+     "C": "Falta acionar a Saúde do Trabalhador, e a alimentação do sistema de mortalidade não é papel da unidade básica neste caso.",
+     "D": "A área que investiga a exposição ocupacional é a Saúde do Trabalhador, e não a Vigilância Sanitária como contato principal."
+    },
+    "key": [
+     "Intoxicação por chumbo",
+     "Sinan",
+     "Vigilância em Saúde do Trabalhador"
+    ],
+    "summary": "Intoxicação ocupacional: notifique no Sinan e avise a Saúde do Trabalhador."
+   },
+   {
+    "n": 21,
+    "answer": "D",
+    "area": "Saúde mental",
+    "why": "A alegria exagerada e expansiva corresponde ao humor hipertímico. O pensamento acelerado, que emenda um assunto no outro, é o taquipsiquismo, e a fala rápida e difícil de interromper é a taquilalia. Juntos, esses sinais sugerem um episódio maníaco.",
+    "wrong": {
+     "A": "Humor disfórico é irritado ou amargo, e não há repetição sem sentido de palavras ou sons.",
+     "B": "Humor hipotímico é rebaixado, e apragmatismo é falta de ação, o oposto do que se vê.",
+     "C": "Humor eutímico é o normal, e avolia é ausência de vontade, incompatível com tanta agitação."
+    },
+    "key": [
+     "Hipertimia",
+     "Taquipsiquismo",
+     "Taquilalia"
+    ],
+    "summary": "Alegria exagerada, pensamento e fala acelerados: quadro de mania."
+   },
+   {
+    "n": 22,
+    "answer": "C",
+    "area": "Clínica médica",
+    "why": "A glicemia está muito alta, mas o pH e o bicarbonato estão normais e não há cetonas, o que afasta cetoacidose. A osmolaridade de 292 mOsm/kg é normal e o paciente está lúcido, o que afasta o estado hiperosmolar. Trata-se de hiperglicemia sintomática sem crise metabólica, que pede hidratação, insulina se necessário e ajuste do tratamento.",
+    "wrong": {
+     "A": "A cetoacidose exige acidose e cetose, ausentes neste caso.",
+     "B": "O estado hiperosmolar cursa com osmolaridade acima de cerca de 320 mOsm/kg, geralmente com alteração da consciência.",
+     "D": "Não há acidose, já que pH e bicarbonato estão dentro da referência."
+    },
+    "key": [
+     "Hiperglicemia",
+     "Cetoacidose diabética",
+     "Estado hiperosmolar"
+    ],
+    "summary": "Glicemia alta sem acidose, cetose ou hiperosmolaridade não é crise hiperglicêmica."
+   },
+   {
+    "n": 23,
+    "answer": "A",
+    "area": "Pediatria",
+    "why": "Hemoglobina baixa, hemácias pequenas e anisocitose aumentada em criança de 2 anos indicam, com grande probabilidade, anemia por falta de ferro. O tratamento é ferro oral em dose terapêutica, em torno de 3 a 6 mg/kg/dia de ferro elementar. Também é preciso corrigir a dieta, com mais alimentos ricos em ferro e controle do excesso de leite de vaca.",
+    "wrong": {
+     "B": "A dose profilática serve para prevenir e é insuficiente para quem já tem anemia.",
+     "C": "Além da dose baixa, a falta de ácido fólico causaria hemácias grandes, e não pequenas.",
+     "D": "O ferro endovenoso é para falha ou intolerância ao oral, e a falta de B12 também causa macrocitose."
+    },
+    "key": [
+     "Anemia ferropriva",
+     "Microcitose",
+     "Ferro terapêutico"
+    ],
+    "summary": "Anemia microcítica na criança: ferro em dose de tratamento e dieta ajustada."
+   },
+   {
+    "n": 24,
+    "answer": "B",
+    "area": "Cirurgia",
+    "why": "No 2º dia após cirurgia abdominal, distensão difusa, ausência de flatos e abdome indolor sugerem íleo pós-operatório. A radiografia com gás em delgado e cólon, sem níveis hidroaéreos, reforça a ideia de parada funcional, sem obstrução mecânica. A conduta é de suporte: caminhar cedo, corrigir eletrólitos, reduzir opioides e avançar a dieta conforme a tolerância.",
+    "wrong": {
+     "A": "Não há peritonite, fístula ou obstrução mecânica que justifique reoperar.",
+     "C": "Colonoscopia e neostigmina são para pseudo-obstrução colônica importante, que não é o caso.",
+     "D": "Não há infecção, e a nutrição parenteral só se considera em íleo prolongado."
+    },
+    "key": [
+     "Íleo pós-operatório",
+     "Deambulação precoce",
+     "Suporte clínico"
+    ],
+    "summary": "Íleo no pós-operatório inicial se trata com suporte e mobilização."
+   },
+   {
+    "n": 25,
+    "answer": "A",
+    "area": "Ginecologia",
+    "why": "Dor pélvica, febre, dor à mobilização do colo e dor anexial indicam doença inflamatória pélvica. O esquema ambulatorial do Ministério da Saúde associa ceftriaxona, doxiciclina e metronidazol. Assim, cobrem-se gonococo, clamídia e anaeróbios, estes últimos também ligados à vaginose sugerida pelo corrimento fétido.",
+    "wrong": {
+     "B": "O fluconazol trata candidíase, e esse conjunto não é o esquema recomendado para doença inflamatória pélvica.",
+     "C": "Falta cobertura adequada para anaeróbios, e a gentamicina não compõe o esquema ambulatorial.",
+     "D": "O miconazol é antifúngico, e falta a ceftriaxona contra o gonococo."
+    },
+    "key": [
+     "Doença inflamatória pélvica",
+     "Ceftriaxona e doxiciclina",
+     "Metronidazol"
+    ],
+    "summary": "DIP ambulatorial: ceftriaxona, doxiciclina e metronidazol."
+   },
+   {
+    "n": 27,
+    "answer": "C",
+    "area": "Epidemiologia",
+    "why": "A razão de verossimilhança positiva é a sensibilidade dividida por (1 − especificidade). A sensibilidade é 80/100 = 0,80, e a especificidade é 180/200 = 0,90. Logo, RV+ = 0,80 / 0,10 = 8,0. Valores entre 5 e 10 aumentam de forma moderada a chance de doença após um teste positivo.",
+    "wrong": {
+     "A": "Um valor abaixo de 1 reduziria a chance de doença, e o cálculo dá 8.",
+     "B": "Um valor perto de 1 seria de um teste quase inútil, o que não corresponde aos dados.",
+     "D": "O cálculo não dá 9, e nenhuma razão de verossimilhança confirma o diagnóstico sem levar em conta a probabilidade pré-teste."
+    },
+    "key": [
+     "Razão de verossimilhança",
+     "Sensibilidade",
+     "Especificidade"
+    ],
+    "summary": "RV+ = 0,80 ÷ 0,10 = 8: aumento moderado da probabilidade."
+   },
+   {
+    "n": 28,
+    "answer": "B",
+    "area": "Saúde mental",
+    "why": "Relações intensas e instáveis, medo de abandono, explosões de raiva e autolesão diante da rejeição formam o padrão do transtorno de personalidade borderline. A dificuldade de manter vínculo com os serviços também é frequente. A ausência de psicose e de transtorno de humor reforça essa hipótese.",
+    "wrong": {
+     "A": "Na personalidade paranoide predomina a desconfiança constante, sem busca intensa por aprovação.",
+     "C": "Na dependente há submissão e necessidade de cuidado, mas não raiva explosiva e instabilidade marcantes.",
+     "D": "Na antissocial há desrespeito aos direitos dos outros e falta de remorso, o que não é descrito."
+    },
+    "key": [
+     "Transtorno borderline",
+     "Medo de abandono",
+     "Autolesão"
+    ],
+    "summary": "Instabilidade afetiva, medo de abandono e autolesão: borderline."
+   },
+   {
+    "n": 29,
+    "answer": "C",
+    "area": "Cardiologia",
+    "why": "O traçado mostra intervalos RR irregulares e ausência de ondas P definidas, o que caracteriza fibrilação atrial. Os sintomas começaram há 3 dias, tempo suficiente para formação de trombo no átrio. Com a paciente estável, a prioridade é anticoagular, e a reversão do ritmo só deve ser tentada após esse preparo ou após excluir trombo.",
+    "wrong": {
+     "A": "A cardioversão imediata é para instabilidade; após 48 horas sem anticoagulação, ela aumenta o risco de embolia.",
+     "B": "A amiodarona pode reverter o ritmo e soltar um trombo antes da anticoagulação.",
+     "D": "O marca-passo é para bradicardia grave ou bloqueio, o que o traçado não mostra."
+    },
+    "key": [
+     "Fibrilação atrial",
+     "Regra das 48 horas",
+     "Anticoagulação"
+    ],
+    "summary": "FA estável há mais de 48 horas: anticoagule antes de reverter."
+   },
+   {
+    "n": 30,
+    "answer": "A",
+    "area": "Pediatria",
+    "why": "O sopro inocente tem características próprias: é sistólico, suave, de baixa intensidade, sem irradiação e sem frêmito. Ele também muda com a posição e costuma diminuir quando o paciente fica em pé. Esse conjunto da ausculta é o que sustenta o diagnóstico na adolescente assintomática.",
+    "wrong": {
+     "B": "O foco pulmonar e a ausência de sintomas ajudam, mas não bastam sem a intensidade e a variação com a posição.",
+     "C": "História familiar negativa reduz o risco, mas não define o tipo de sopro.",
+     "D": "Pressão e frequência normais podem ocorrer também em cardiopatias, então não caracterizam sopro inocente."
+    },
+    "key": [
+     "Sopro inocente",
+     "Ausculta cardíaca",
+     "Manobra postural"
+    ],
+    "summary": "Sopro suave, sistólico, sem irradiação e que diminui em pé é inocente."
+   },
+   {
+    "n": 31,
+    "answer": "B",
+    "area": "Cirurgia",
+    "why": "Formigamento nos lábios, gosto metálico e zumbido, seguidos de convulsão, são a sequência típica de intoxicação por anestésico local. Foram usados 20 mL a 2%, ou seja, 400 mg de lidocaína sem vasoconstritor. O limite usual é de cerca de 4,5 mg/kg, dose que um menino de 12 anos provavelmente ultrapassou.",
+    "wrong": {
+     "A": "A anafilaxia causaria urticária, broncoespasmo ou hipotensão, e não gosto metálico e zumbido.",
+     "C": "O tétano provoca rigidez e espasmos dolorosos com consciência preservada, sem esses sintomas iniciais.",
+     "D": "A sepse não explica sintomas neurológicos que surgem logo após a infiltração."
+    },
+    "key": [
+     "Toxicidade por anestésico local",
+     "Lidocaína",
+     "Dose máxima"
+    ],
+    "summary": "Gosto metálico, zumbido e convulsão após lidocaína: intoxicação."
+   },
+   {
+    "n": 32,
+    "answer": "D",
+    "area": "Obstetrícia",
+    "why": "No teste oral com 75 g, basta um valor alterado para diagnosticar diabetes gestacional. O valor de 1 hora foi 182 mg/dL, e o limite é 180 mg/dL. Com o diagnóstico feito, iniciam-se dieta, exercício e monitorização da glicemia capilar, que mostra se será preciso usar insulina.",
+    "wrong": {
+     "A": "Dosar insulina não faz parte do diagnóstico nem do acompanhamento do diabetes gestacional.",
+     "B": "O teste já é diagnóstico, e repetir só atrasa o cuidado.",
+     "C": "A hemoglobina glicada reflete meses e não orienta os ajustes do dia a dia na gestação."
+    },
+    "key": [
+     "Diabetes gestacional",
+     "TOTG 75 g",
+     "Glicemia capilar"
+    ],
+    "summary": "Um valor alterado no TOTG basta: comece a monitorar a glicemia capilar."
+   },
+   {
+    "n": 33,
+    "answer": "B",
+    "area": "Pediatria",
+    "why": "A triagem universal de lipídios costuma ser feita por volta dos 10 anos, mas é antecipada para a partir dos 2 anos quando há fatores de risco. Esta criança tem pai e mãe com hipercolesterolemia e está com sobrepeso, então deve colher o perfil lipídico completo agora. Se o resultado for normal, repete-se na adolescência, junto com orientação de alimentação e atividade física.",
+    "wrong": {
+     "A": "A lipoproteína A não substitui o perfil lipídico na triagem inicial da criança.",
+     "C": "Esperar até os 9 anos ignora a história familiar, que já justifica investigar.",
+     "D": "Deve-se pedir o perfil completo desde o início, e estatina não é primeira medida aos 6 anos sem mudança de estilo de vida e avaliação."
+    },
+    "key": [
+     "Triagem de dislipidemia",
+     "História familiar",
+     "Perfil lipídico"
+    ],
+    "summary": "Criança com pais dislipidêmicos: colha o perfil lipídico já."
+   },
+   {
+    "n": 36,
+    "answer": "D",
+    "area": "Clínica médica",
+    "why": "A paciente tem crise vaso-oclusiva da doença falciforme com dor intensa, nota 9 em 10. Dor forte pede opioide potente por via intravenosa logo no início, e a morfina é a escolha. A dose é ajustada conforme a resposta, com reavaliações frequentes da dor e da respiração.",
+    "wrong": {
+     "A": "Opioide fraco por via oral é para dor moderada e demora mais a agir.",
+     "B": "A dipirona pode ser associada, mas sozinha não controla uma dor dessa intensidade.",
+     "C": "O anti-inflamatório isolado é insuficiente e pode prejudicar os rins do paciente falciforme."
+    },
+    "key": [
+     "Crise vaso-oclusiva",
+     "Anemia falciforme",
+     "Morfina"
+    ],
+    "summary": "Crise falciforme com dor intensa: morfina intravenosa sem demora."
+   },
+   {
+    "n": 38,
+    "answer": "A",
+    "area": "Cirurgia/Trauma",
+    "why": "Macicez à percussão, murmúrio reduzido e velamento na radiografia após tiro no tórax indicam hemotórax. A conduta inicial é drenar o tórax, junto com reposição de volume e sangue. O volume drenado mostra se será preciso operar, em geral com saída de 1.500 mL ou sangramento contínuo.",
+    "wrong": {
+     "B": "A toracotomia de reanimação é para parada cardíaca ou colapso iminente em ferimento penetrante.",
+     "C": "A punção de alívio trata pneumotórax hipertensivo, que teria timpanismo, e não macicez.",
+     "D": "A videotoracoscopia exige paciente estável e serve para casos selecionados, mais tarde."
+    },
+    "key": [
+     "Hemotórax",
+     "Drenagem torácica",
+     "Trauma penetrante"
+    ],
+    "summary": "Tórax maciço e velado após trauma: hemotórax, drene."
+   },
+   {
+    "n": 39,
+    "answer": "B",
+    "area": "Comunicação em saúde",
+    "why": "A paciente recebeu uma notícia difícil e está com medo, então o primeiro passo é acolher e escutar. Depois, explica-se com clareza que um teste reagente precisa de um segundo teste para confirmar e que há tratamento eficaz. Garantir o sigilo cria a confiança necessária para seguir com o pré-natal.",
+    "wrong": {
+     "A": "Chamar um familiar sem o consentimento dela viola o sigilo e aumenta o medo.",
+     "C": "Começar falando do risco para o feto aumenta a angústia antes de acolher.",
+     "D": "Não se inicia o tratamento sem confirmar o diagnóstico e conversar com a paciente."
+    },
+    "key": [
+     "Comunicação de más notícias",
+     "Sigilo",
+     "HIV na gestação"
+    ],
+    "summary": "Primeiro acolha e esclareça; depois, confirme e trate."
+   },
+   {
+    "n": 42,
+    "answer": "B",
+    "area": "Pediatria",
+    "why": "Coriza seguida de sibilos, tiragem e dificuldade para mamar em lactente sugere bronquiolite viral aguda. Prematuridade e displasia broncopulmonar aumentam o risco de evolução grave. O tratamento é de suporte: hidratar, já que ele não consegue mamar, e oferecer oxigênio ou suporte ventilatório conforme a necessidade.",
+    "wrong": {
+     "A": "A causa é viral, então o antibiótico não ajuda sem sinais de infecção bacteriana.",
+     "C": "Broncodilatador e corticoide não são recomendados de rotina na bronquiolite, por falta de benefício.",
+     "D": "Dexametasona não melhora a bronquiolite, e a fisioterapia não é a conduta inicial."
+    },
+    "key": [
+     "Bronquiolite viral aguda",
+     "Displasia broncopulmonar",
+     "Tratamento de suporte"
+    ],
+    "summary": "Bronquiolite grave: hidratação e suporte respiratório."
+   },
+   {
+    "n": 44,
+    "answer": "C",
+    "area": "Obstetrícia",
+    "why": "IgG reagente com IgM não reagente mostra contato antigo com o toxoplasma. A gestante já tem anticorpos protetores, e o risco de transmitir a infecção ao feto é muito baixo. Com esse resultado no primeiro trimestre, não é preciso tratar nem repetir a sorologia de rotina.",
+    "wrong": {
+     "A": "Seria suscetível se IgG e IgM fossem não reagentes.",
+     "B": "A infecção aguda costuma mostrar IgM reagente.",
+     "D": "Na soroconversão recente, a IgG passa de negativa para positiva, em geral com IgM reagente."
+    },
+    "key": [
+     "Toxoplasmose na gestação",
+     "IgG e IgM",
+     "Imunidade"
+    ],
+    "summary": "IgG positiva e IgM negativa: infecção antiga, gestante imune."
+   },
+   {
+    "n": 45,
+    "answer": "D",
+    "area": "Comunicação em saúde",
+    "why": "Pais inseguros precisam primeiro ser ouvidos, sem julgamento. Em seguida, o profissional explica que muitos estudos, com grande número de crianças, não encontraram ligação entre vacinas e autismo. Acolhimento somado a informação clara aumenta a confiança e a adesão à vacina.",
+    "wrong": {
+     "A": "Falar em baixa ocorrência sugere que a vacina poderia causar autismo, o que é falso.",
+     "B": "Dizer que o benefício supera o risco de autismo também admite um risco que não existe.",
+     "C": "Procurar sinais de autismo antes de vacinar reforça a crença errada e atrasa a proteção."
+    },
+    "key": [
+     "Hesitação vacinal",
+     "Tríplice viral",
+     "Comunicação empática"
+    ],
+    "summary": "Acolha os pais e deixe claro: vacina não causa autismo."
+   },
+   {
+    "n": 46,
+    "answer": "B",
+    "area": "Cardiologia",
+    "why": "Homem de 71 anos, tabagista e hipertenso, com dor retroesternal há 1 hora, deve ser avaliado para infarto, mesmo que a dor pareça azia. O eletrocardiograma precisa ser feito em até 10 minutos, com dosagem de troponina. Só depois de afastar a causa cardíaca se pensa em refluxo.",
+    "wrong": {
+     "A": "O ecocardiograma transesofágico é útil na suspeita de dissecção, que o quadro não sugere de início.",
+     "C": "D-dímero e angiotomografia investigam embolia pulmonar, menos provável aqui.",
+     "D": "A endoscopia não é exame de urgência para dor torácica sem antes excluir infarto."
+    },
+    "key": [
+     "Dor torácica",
+     "Eletrocardiograma em 10 minutos",
+     "Troponina"
+    ],
+    "summary": "Dor torácica em paciente de risco: ECG e troponina primeiro."
+   },
+   {
+    "n": 47,
+    "answer": "C",
+    "area": "Saúde mental",
+    "why": "A menina passou a evitar sólidos depois de um engasgo, por medo de passar mal, e teve perda de peso importante. Isso caracteriza o transtorno alimentar restritivo evitativo, em que a restrição não tem relação com a imagem do corpo. As causas orgânicas já foram excluídas.",
+    "wrong": {
+     "A": "No transtorno dismórfico, a preocupação é com um defeito na aparência, o que não é relatado.",
+     "B": "Na anorexia há medo de engordar ou distorção da imagem corporal, ausentes aqui.",
+     "D": "A seletividade comum da infância não leva a perda de peso desse porte nem a prejuízo social."
+    },
+    "key": [
+     "Transtorno alimentar restritivo evitativo",
+     "Medo de engasgar",
+     "Perda de peso"
+    ],
+    "summary": "Restrição por medo de engasgar, sem preocupação com o corpo: TARE."
+   },
+   {
+    "n": 48,
+    "answer": "A",
+    "area": "Trauma",
+    "why": "Há fratura exposta de clavícula com sinais de lesão do plexo braquial, mas os pulsos estão presentes. No local do acidente, depois de limpar a ferida, cobre-se com curativo estéril e imobiliza-se o membro na posição em que está. O tratamento definitivo, com antibiótico, desbridamento e avaliação neurológica, é feito no hospital.",
+    "wrong": {
+     "B": "Reduzir a fratura no local pode levar contaminação para dentro e lesar vasos e nervos próximos.",
+     "C": "A tração pode agravar a lesão do plexo braquial.",
+     "D": "A clavícula não se alinha com tala moldável, e com pulsos presentes não há por que manipular a fratura."
+    },
+    "key": [
+     "Fratura exposta",
+     "Lesão do plexo braquial",
+     "Atendimento pré-hospitalar"
+    ],
+    "summary": "Fratura exposta de clavícula: curativo e imobilização, sem reduzir na rua."
+   },
+   {
+    "n": 49,
+    "answer": "C",
+    "area": "Ginecologia/Ética",
+    "why": "A lei permite a laqueadura a partir dos 21 anos ou com pelo menos dois filhos vivos, e a paciente cumpre os dois critérios. É exigido um prazo mínimo de 60 dias entre o pedido e a cirurgia. Nesse período, ela deve receber aconselhamento e informações sobre outros métodos, para decidir de forma livre e segura.",
+    "wrong": {
+     "A": "Com 23 anos e três filhos, ela atende aos critérios legais.",
+     "B": "Desde a Lei 14.443/2022, não é mais necessária a autorização do cônjuge.",
+     "D": "Encaminhar direto para a cirurgia pula o aconselhamento e o prazo previstos em lei."
+    },
+    "key": [
+     "Planejamento familiar",
+     "Lei 14.443/2022",
+     "Laqueadura tubária"
+    ],
+    "summary": "Pedido de laqueadura: primeiro informe os métodos e respeite os 60 dias."
+   },
+   {
+    "n": 51,
+    "answer": "A",
+    "area": "Emergência/Toxicologia",
+    "why": "Pupilas puntiformes, salivação, broncorreia, broncoespasmo e bradicardia formam a síndrome colinérgica. Ela ocorre porque os organofosforados inibem a acetilcolinesterase e a acetilcolina se acumula. O uso de atropina, que bloqueia os efeitos muscarínicos, confirma o raciocínio.",
+    "wrong": {
+     "B": "O benzodiazepínico rebaixa a consciência, mas não causa salivação, broncorreia ou miose intensa.",
+     "C": "A sulfonilureia causa hipoglicemia, e a glicemia era de 70 mg/dL, sem explicar as secreções.",
+     "D": "O tricíclico tem efeito anticolinérgico, com pupilas dilatadas, boca seca e taquicardia."
+    },
+    "key": [
+     "Síndrome colinérgica",
+     "Organofosforado",
+     "Atropina"
+    ],
+    "summary": "Miose, secreção abundante e bradicardia: organofosforado."
+   },
+   {
+    "n": 52,
+    "answer": "B",
+    "area": "Dermatologia",
+    "why": "Bolhas frágeis que se rompem e deixam crostas amareladas, cor de mel, ao redor da boca e do nariz são típicas de impetigo. É uma infecção superficial da pele por estafilococo ou estreptococo, comum em crianças. A imagem mostra crostas nessa região, e a criança está sem febre.",
+    "wrong": {
+     "A": "A celulite atinge camadas mais profundas, com área vermelha, quente e dolorosa, sem crostas.",
+     "C": "O ectima forma úlceras profundas com crosta grossa e escura, em geral nas pernas.",
+     "D": "O herpes mostra vesículas agrupadas sobre base vermelha, com dor ou ardor."
+    },
+    "key": [
+     "Impetigo",
+     "Crosta melicérica",
+     "Infecção cutânea na infância"
+    ],
+    "summary": "Crostas cor de mel em volta da boca e do nariz: impetigo."
+   },
+   {
+    "n": 53,
+    "answer": "A",
+    "area": "Pediatria",
+    "why": "Polidrâmnio na gestação, salivação excessiva ao nascer e sonda que para em cerca de 10 cm são sinais clássicos de atresia de esôfago. A radiografia mostra o contraste parado em uma bolsa no alto do tórax. O abdome escavado e sem gás sugere que não há fístula entre a traqueia e a parte distal do esôfago.",
+    "wrong": {
+     "B": "Na atresia gástrica, a sonda chegaria ao estômago e haveria ar apenas nele.",
+     "C": "Na atresia duodenal, a sonda passa e a radiografia mostra o sinal da dupla bolha.",
+     "D": "A atresia intestinal causa distensão abdominal e vômitos biliosos, com sonda progredindo normalmente."
+    },
+    "key": [
+     "Atresia de esôfago",
+     "Polidrâmnio",
+     "Sialorreia neonatal"
+    ],
+    "summary": "Recém-nascido que saliva e sonda que não desce: atresia de esôfago."
+   },
+   {
+    "n": 54,
+    "answer": "D",
+    "area": "Obstetrícia",
+    "why": "Colo curto no segundo trimestre (aqui, 20 mm), somado a parto prematuro anterior, indica alto risco de novo parto prematuro. A progesterona natural por via vaginal reduz esse risco. Ela é mantida até cerca de 36 semanas, com acompanhamento da gestante.",
+    "wrong": {
+     "A": "A indometacina inibe contrações por curto prazo e traz riscos ao feto se usada por tempo prolongado.",
+     "B": "A nifedipina é usada no trabalho de parto prematuro em curso, não como prevenção em paciente assintomática.",
+     "C": "O corticoide serve para amadurecer o pulmão quando o parto é iminente, e 22 semanas sem sintomas não é o caso."
+    },
+    "key": [
+     "Colo curto",
+     "Progesterona vaginal",
+     "Prevenção da prematuridade"
+    ],
+    "summary": "Colo curto com prematuro prévio: progesterona até 36 semanas."
+   },
+   {
+    "n": 55,
+    "answer": "C",
+    "area": "Clínica médica",
+    "why": "Queimação noturna e formigamento em bota, em paciente com diabetes de longa data, indicam neuropatia diabética dolorosa. Antidepressivos tricíclicos, como a amitriptilina, estão entre as opções de primeira linha e são oferecidos pelo SUS. O eletrocardiograma normal e a ausência de cardiopatia permitem o uso, com dose baixa e aumento lento por causa da idade.",
+    "wrong": {
+     "A": "A carbamazepina é primeira escolha na neuralgia do trigêmeo, não na neuropatia diabética.",
+     "B": "Anti-inflamatórios agem mal na dor neuropática e podem prejudicar rins e estômago do idoso diabético.",
+     "D": "Opioides ficam para casos que não respondem à primeira linha, pelo risco de efeitos adversos e dependência."
+    },
+    "key": [
+     "Neuropatia diabética dolorosa",
+     "Amitriptilina",
+     "Dor neuropática"
+    ],
+    "summary": "Dor neuropática do diabetes, com ECG normal: amitriptilina."
+   },
+   {
+    "n": 56,
+    "answer": "A",
+    "area": "Epidemiologia",
+    "why": "Os pesquisadores partiram de quem já tem e de quem não tem a doença e olharam para trás, em busca de exposições passadas. Esse é o desenho do estudo caso-controle. O pareamento por idade e sexo serve para tornar os grupos comparáveis, e a medida usual de associação é a razão de chances.",
+    "wrong": {
+     "B": "Na coorte, os grupos são formados pela exposição e acompanhados para ver quem adoece.",
+     "C": "No estudo ecológico, analisam-se populações, e não pessoas individualmente.",
+     "D": "A série temporal acompanha um indicador ao longo do tempo, sem comparar doentes e não doentes."
+    },
+    "key": [
+     "Estudo caso-controle",
+     "Pareamento",
+     "Razão de chances"
+    ],
+    "summary": "Partiu da doença e buscou o passado: caso-controle."
+   },
+   {
+    "n": 57,
+    "answer": "B",
+    "area": "Saúde mental/Saúde indígena",
+    "why": "O cuidado com povos indígenas deve respeitar a forma como a comunidade entende o adoecimento e a morte. A equipe pode compreender essa explicação sem reforçá-la, acolher quem sofre e orientar sobre sinais de risco de suicídio. Assim, une-se o respeito cultural à prevenção de novas mortes.",
+    "wrong": {
+     "A": "Participar ativamente dos rituais pode invadir um espaço da comunidade; a equipe deve estar disponível, sem se impor.",
+     "C": "Falar de suicídio com cuidado não induz novas tentativas, e o silêncio dificulta a prevenção.",
+     "D": "Impor uma explicação biomédica desrespeita a cultura local e afasta a comunidade do cuidado."
+    },
+    "key": [
+     "Competência cultural",
+     "Posvenção do suicídio",
+     "Saúde indígena"
+    ],
+    "summary": "Respeite a crença, acolha o luto e oriente sobre sinais de risco."
+   },
+   {
+    "n": 58,
+    "answer": "B",
+    "area": "Clínica médica",
+    "why": "Etilista com ascite, circulação colateral e baço aumentado provavelmente tem cirrose com hipertensão portal. A febre levanta suspeita de peritonite bacteriana espontânea. A paracentese deve ser feita logo, pois a contagem de 250 neutrófilos/mm³ ou mais no líquido confirma o diagnóstico e indica o antibiótico.",
+    "wrong": {
+     "A": "A hemocultura complementa a investigação, mas não analisa o líquido ascítico.",
+     "C": "O antibiótico deve vir logo após colher o líquido, para não prejudicar o diagnóstico.",
+     "D": "O diurético trata a ascite a médio prazo, não a suspeita de infecção."
+    },
+    "key": [
+     "Peritonite bacteriana espontânea",
+     "Ascite",
+     "Paracentese diagnóstica"
+    ],
+    "summary": "Ascite com febre: puncione antes de tudo."
+   },
+   {
+    "n": 59,
+    "answer": "B",
+    "area": "Pediatria",
+    "why": "Febre prolongada, dor nas pernas, palidez, petéquias e aumento do fígado e do baço sugerem invasão da medula por leucemia. O hemograma mostra queda das três séries e presença de blastos no sangue. A leucemia linfoblástica aguda é o câncer mais comum na infância, e o mielograma confirma o diagnóstico.",
+    "wrong": {
+     "A": "A anemia aplásica também causa pancitopenia, mas sem blastos e sem aumento de fígado e baço.",
+     "C": "Na púrpura trombocitopênica, só as plaquetas caem, e a criança está bem.",
+     "D": "O calazar causa febre, pancitopenia e baço grande, mas não blastos no sangue."
+    },
+    "key": [
+     "Leucemia linfoblástica aguda",
+     "Pancitopenia",
+     "Blastos"
+    ],
+    "summary": "Pancitopenia com blastos e hepatoesplenomegalia: leucemia aguda."
+   },
+   {
+    "n": 61,
+    "answer": "B",
+    "area": "Ginecologia",
+    "why": "O HPV 51 é de alto risco, mas não está entre os tipos 16 e 18, que concentram a maior parte dos cânceres. Pelas diretrizes brasileiras atuais, nesses outros tipos faz-se a citologia reflexa para decidir o próximo passo. Se ela vier alterada, encaminha-se para colposcopia; se vier normal, repete-se o teste de HPV em 1 ano.",
+    "wrong": {
+     "A": "Repetir logo o teste não acrescenta informação, já que o resultado é positivo.",
+     "C": "A colposcopia direta é para HPV 16 ou 18, ou quando a citologia reflexa está alterada.",
+     "D": "A vacina previne novas infecções, mas não trata nem esclarece a infecção atual."
+    },
+    "key": [
+     "Teste DNA-HPV",
+     "Citologia reflexa",
+     "Câncer do colo do útero"
+    ],
+    "summary": "HPV de alto risco que não é 16/18: faça citologia reflexa."
+   },
+   {
+    "n": 62,
+    "answer": "B",
+    "area": "Saúde coletiva",
+    "why": "Os indicadores de qualidade da atenção primária lançados em 2025 incluem um conjunto de boas práticas na gestação e no puerpério. Entre elas está testar para sífilis, HIV e hepatites B e C no primeiro trimestre. O diagnóstico precoce permite tratar a mãe e evitar a transmissão para o bebê.",
+    "wrong": {
+     "A": "A ultrassonografia faz parte do cuidado, mas não é uma das boas práticas medidas por esse indicador.",
+     "C": "A primeira consulta deve ocorrer bem antes, até a 12ª semana.",
+     "D": "O número esperado é maior, de pelo menos sete consultas durante a gestação, e não só de médico."
+    },
+    "key": [
+     "Cofinanciamento da APS",
+     "Pré-natal",
+     "Testes do primeiro trimestre"
+    ],
+    "summary": "No 1º trimestre: testes de sífilis, HIV e hepatites B e C."
+   },
+   {
+    "n": 63,
+    "answer": "B",
+    "area": "Epidemiologia",
+    "why": "Baixar o ponto de corte faz mais pessoas serem classificadas como hipertensas, ou seja, a sensibilidade aumenta. Em troca, a especificidade cai, e mais pessoas sem a doença recebem o diagnóstico. Por isso, crescem juntos a detecção e os falsos positivos.",
+    "wrong": {
+     "A": "Com um corte mais baixo, os falsos positivos aumentam, e não diminuem.",
+     "C": "Esse seria o efeito de subir o ponto de corte, e não de baixar.",
+     "D": "A detecção sobe quando o limite cai, então não pode haver redução."
+    },
+    "key": [
+     "Ponto de corte",
+     "Sensibilidade",
+     "Especificidade"
+    ],
+    "summary": "Corte mais baixo: mais diagnósticos e mais falsos positivos."
+   },
+   {
+    "n": 64,
+    "answer": "A",
+    "area": "Saúde mental",
+    "why": "A rede de atenção psicossocial reúne pontos com funções diferentes. A atenção primária acompanha de perto a família, a UPA atende crises e intoxicações, e os centros de convivência ajudam a romper o isolamento. Esses três, junto com o CAPS, respondem às necessidades descritas.",
+    "wrong": {
+     "B": "O residencial terapêutico é para quem saiu de longas internações sem ter onde morar, e ele vive com a mãe.",
+     "C": "O CRAS pode ajudar na parte social, mas pertence à assistência social, e não à rede de atenção psicossocial.",
+     "D": "Ele tem casa, então o consultório na rua não se aplica, e não há necessidade de atenção domiciliar."
+    },
+    "key": [
+     "Rede de atenção psicossocial",
+     "CAPS",
+     "Centro de convivência"
+    ],
+    "summary": "CAPS, APS, UPA e centro de convivência cuidam em rede."
+   },
+   {
+    "n": 65,
+    "answer": "B",
+    "area": "Dermatologia",
+    "why": "Placa em anel, que coça, com borda elevada e descamativa e centro mais claro é típica de tinha do corpo. É uma micose superficial causada por dermatófitos. Lesão única e pequena se trata com antifúngico tópico, como o clotrimazol, por 2 a 4 semanas.",
+    "wrong": {
+     "A": "A cefalexina trata infecção bacteriana, e a lesão é causada por fungo.",
+     "C": "O corticoide alivia a coceira por um tempo, mas favorece o fungo e mascara a lesão.",
+     "D": "A ivermectina trata parasitas, como o da escabiose, e não dermatófitos."
+    },
+    "key": [
+     "Tinha do corpo",
+     "Antifúngico tópico",
+     "Lesão anular"
+    ],
+    "summary": "Lesão em anel com borda descamativa: antifúngico tópico."
+   },
+   {
+    "n": 66,
+    "answer": "C",
+    "area": "Pediatria",
+    "why": "Foi uma crise febril simples: generalizada, curta, única, em criança de 2 anos com infecção viral. O exame neurológico é normal e não há sinais de meningite. Esse quadro é benigno, por isso basta tratar a febre, orientar a família sobre como agir em novas crises e acompanhar no ambulatório.",
+    "wrong": {
+     "A": "A punção lombar é para suspeita de meningite ou para lactentes pequenos com risco, o que não ocorre.",
+     "B": "A tomografia não é indicada na crise febril simples, com exame neurológico normal.",
+     "D": "O eletroencefalograma não muda a conduta nem prevê novas crises nesse caso."
+    },
+    "key": [
+     "Crise febril simples",
+     "Orientação familiar",
+     "Exame neurológico normal"
+    ],
+    "summary": "Crise febril simples: oriente a família, sem exames nem internação."
+   },
+   {
+    "n": 68,
+    "answer": "A",
+    "area": "Clínica médica",
+    "why": "A paciente tem osteoporose com fratura de fêmur por queda simples, situação de alto risco. No protocolo nacional, os bisfosfonatos orais, como alendronato e risedronato, são a primeira escolha. Ela não tem problemas para engolir nem intolerância digestiva, então pode usá-los, junto com cálcio e vitamina D.",
+    "wrong": {
+     "B": "O estrogênio não é primeira opção tantos anos após a menopausa, por causa do risco cardiovascular e de trombose.",
+     "C": "A teriparatida é reservada para casos graves com falha do tratamento anterior.",
+     "D": "O romosozumabe também fica restrito a casos graves, com falha das opções iniciais."
+    },
+    "key": [
+     "Osteoporose",
+     "Bisfosfonato",
+     "Fratura por fragilidade"
+    ],
+    "summary": "Osteoporose com fratura: bisfosfonato oral é a primeira linha."
+   },
+   {
+    "n": 69,
+    "answer": "B",
+    "area": "Saúde da mulher",
+    "why": "A paciente vive violência, mas não quer romper agora, e o plano deve respeitar seu tempo e sua segurança. A equipe avalia o risco, fortalece a rede de apoio e constrói o cuidado junto com ela. A notificação à vigilância epidemiológica é obrigatória. Além dela, a Lei 13.931/2019 prevê a comunicação do caso à autoridade policial em até 24 horas, o que deve ser explicado à paciente e considerado no plano de segurança.",
+    "wrong": {
+     "A": "O plano não pode se resumir a remédio e denúncia: sem avaliar o risco e fortalecer a rede de apoio, a paciente pode ficar mais exposta.",
+     "C": "Remédio não é o centro do plano, e pedir medida protetiva depende da decisão dela.",
+     "D": "A casa-abrigo exige risco grave e concordância, e a notificação vai para a vigilância, não para a rede psicossocial."
+    },
+    "key": [
+     "Violência contra a mulher",
+     "Notificação compulsória",
+     "Plano terapêutico singular"
+    ],
+    "summary": "Violência: avalie o risco, apoie, respeite a decisão e notifique."
+   },
+   {
+    "n": 70,
+    "answer": "C",
+    "area": "Saúde da família",
+    "why": "A idosa não consegue usar a insulina com segurança e passa o dia sozinha. A equipe deve mobilizar quem pode ajudar: os outros filhos, vizinhos, agente de saúde e recursos da comunidade. Essa rede garante a aplicação correta e reduz o risco de hipoglicemia, mantendo a paciente em casa.",
+    "wrong": {
+     "A": "Ela anda com dificuldade, então ir todos os dias à unidade não é viável.",
+     "B": "A institucionalização é último recurso, e ela tem família e casa.",
+     "D": "Trocar a insulina só pela dificuldade de uso, sem avaliação clínica, pode descontrolar o diabetes."
+    },
+    "key": [
+     "Rede de apoio",
+     "Cuidado do idoso",
+     "Segurança no uso da insulina"
+    ],
+    "summary": "Idosa sozinha com insulina: primeiro, monte a rede de cuidado."
+   },
+   {
+    "n": 71,
+    "answer": "C",
+    "area": "Saúde mental",
+    "why": "O paciente quer diminuir o uso, e não necessariamente parar de uma vez. A redução de danos aceita essa meta e busca diminuir riscos, com vínculo, orientação e cuidado em liberdade. Também permite que ele continue no serviço mesmo se voltar a usar.",
+    "wrong": {
+     "A": "A internação é para situações graves ou quando os recursos fora do hospital falharam.",
+     "B": "A comunidade terapêutica não é a porta de entrada, e o cuidado deve começar na rede de saúde do território.",
+     "D": "Não há remédio específico aprovado como tratamento padrão para a dependência de crack."
+    },
+    "key": [
+     "Redução de danos",
+     "Uso de crack",
+     "Cuidado em liberdade"
+    ],
+    "summary": "Quer reduzir o crack: acolha e trabalhe com redução de danos."
+   },
+   {
+    "n": 72,
+    "answer": "B",
+    "area": "Pediatria/Infectologia",
+    "why": "Cansaço, febre, amigdalite com placas e gânglios aumentados na região cervical posterior sugerem mononucleose infecciosa. A causa mais comum é o vírus Epstein-Barr, frequente em adolescentes. A erupção na pele pode fazer parte da doença, e o tratamento é repouso e sintomáticos.",
+    "wrong": {
+     "A": "A amigdalite bacteriana costuma ser súbita, com gânglios cervicais anteriores e sem uma semana de mal-estar antes.",
+     "C": "Não há coceira ou urticária, e as demais queixas já existiam antes do remédio.",
+     "D": "A rinofaringite causa coriza e tosse, sem exsudato e sem gânglios dessa forma."
+    },
+    "key": [
+     "Mononucleose",
+     "Vírus Epstein-Barr",
+     "Linfonodos cervicais posteriores"
+    ],
+    "summary": "Amigdalite, fadiga e gânglios cervicais posteriores: Epstein-Barr."
+   },
+   {
+    "n": 73,
+    "answer": "B",
+    "area": "Pediatria",
+    "why": "A criança usa corticoide em dose imunossupressora há mais de 14 dias, o que contraindica vacinas de vírus vivos. A tetraviral, prevista para essa idade, contém vírus vivos atenuados e deve ser adiada até cerca de 1 mês após suspender o corticoide. As vacinas inativadas, como hepatite A e DTP, podem e devem ser aplicadas.",
+    "wrong": {
+     "A": "Adiar tudo deixa sem proteção uma criança com maior risco de infecções.",
+     "C": "A hepatite A pode ser feita, mas outras vacinas inativadas também não devem esperar.",
+     "D": "Aplicar todas incluiria a tetraviral, com risco de doença pelo vírus vacinal."
+    },
+    "key": [
+     "Imunossupressão",
+     "Vacinas vivas atenuadas",
+     "Síndrome nefrótica"
+    ],
+    "summary": "Corticoide em dose alta: adie a vacina viva, aplique as inativadas."
+   },
+   {
+    "n": 74,
+    "answer": "A",
+    "area": "Urologia",
+    "why": "Próstata aumentada, elástica e lisa sugere hiperplasia benigna, mas o PSA de 6,5 ng/mL está na faixa duvidosa entre 4 e 10. Nessa faixa, a relação entre PSA livre e total ajuda a separar doença benigna de câncer. Uma fração livre baixa, em geral menor que 15% a 20%, aumenta a suspeita e orienta a biópsia.",
+    "wrong": {
+     "B": "A ultrassonografia mede a próstata, mas não distingue bem hiperplasia de câncer.",
+     "C": "A tomografia não é boa para avaliar lesões dentro da próstata.",
+     "D": "A biópsia é invasiva e deve vir depois, se a suspeita se mantiver, já que o toque é benigno."
+    },
+    "key": [
+     "PSA livre/total",
+     "Hiperplasia prostática",
+     "Zona cinzenta do PSA"
+    ],
+    "summary": "PSA entre 4 e 10 com toque benigno: peça a relação livre/total."
+   },
+   {
+    "n": 75,
+    "answer": "D",
+    "area": "Ginecologia",
+    "why": "A paciente está no 16º dia do ciclo, logo após a ovulação, quando se forma o corpo lúteo. Na imagem, há um cisto de 2,5 cm com parede espessa e um anel de vasos ao redor no Doppler. Esse aspecto, com menos de 3 cm, é típico de corpo lúteo, um achado fisiológico que some sozinho.",
+    "wrong": {
+     "A": "O cisto paraovariano fica fora do ovário e tem parede fina.",
+     "B": "O cisto folicular tem parede fina, conteúdo sem ecos e pouca vascularização ao redor.",
+     "C": "O cisto hemorrágico costuma ser maior, com ecos em rede ou coágulo ocupando o interior."
+    },
+    "key": [
+     "Corpo lúteo",
+     "Doppler em anel",
+     "Fase lútea"
+    ],
+    "summary": "Meio do ciclo, parede espessa e anel vascular: corpo lúteo."
+   },
+   {
+    "n": 76,
+    "answer": "B",
+    "area": "Pediatria/Saúde mental",
+    "why": "O menino tem TDAH com prejuízo importante, e as medidas comportamentais sozinhas não bastaram. O metilfenidato é a primeira escolha de remédio nessa idade. Não há sintomas cardíacos, morte súbita precoce na família nem alteração no exame, por isso basta acompanhar pressão, frequência cardíaca, peso e altura.",
+    "wrong": {
+     "A": "Exames cardíacos de rotina não são necessários sem sinais ou história de risco; o infarto da avó aos 68 anos não é precoce.",
+     "C": "O diagnóstico já está feito, e repetir escalas atrasa o tratamento.",
+     "D": "A atomoxetina é alternativa para quando o estimulante falha ou não pode ser usado."
+    },
+    "key": [
+     "TDAH",
+     "Metilfenidato",
+     "Avaliação cardiovascular clínica"
+    ],
+    "summary": "TDAH com prejuízo e sem risco cardíaco: metilfenidato com monitorização."
+   },
+   {
+    "n": 78,
+    "answer": "A",
+    "area": "Clínica médica",
+    "why": "O idoso começou paroxetina há 1 mês e passou a ter letargia, tontura e confusão leve. Os antidepressivos desse grupo podem causar secreção inadequada de hormônio antidiurético e baixar o sódio, sobretudo em idosos. Por isso, a dosagem de sódio é o exame prioritário.",
+    "wrong": {
+     "B": "O enalapril pode elevar o potássio, mas é usado há 1 ano, e o quadro começou após a paroxetina.",
+     "C": "Lesão do fígado pela paroxetina é rara e não é a causa mais provável desses sintomas.",
+     "D": "A creatinina ajuda na avaliação geral, mas não explica diretamente a confusão recente."
+    },
+    "key": [
+     "Hiponatremia",
+     "ISRS",
+     "SIADH no idoso"
+    ],
+    "summary": "Idoso confuso após iniciar ISRS: dose o sódio."
+   },
+   {
+    "n": 79,
+    "answer": "A",
+    "area": "Infectologia",
+    "why": "O paciente tem tuberculose pulmonar sensível à rifampicina e fará o esquema básico de 6 meses. As consultas devem ser mensais até o fim, para verificar adesão, efeitos adversos, peso e ajuste de dose. A baciloscopia de controle também é mensal nos casos pulmonares.",
+    "wrong": {
+     "B": "Esperar sintomas atrasa a percepção de abandono, falha ou toxicidade dos remédios.",
+     "C": "Ver o paciente só no início e no fim deixa meses sem controle.",
+     "D": "Dois retornos em 6 meses são poucos para garantir adesão e segurança."
+    },
+    "key": [
+     "Tuberculose pulmonar",
+     "Seguimento mensal",
+     "Adesão ao tratamento"
+    ],
+    "summary": "Tuberculose: consulta e controle todo mês até a alta."
+   },
+   {
+    "n": 80,
+    "answer": "C",
+    "area": "Saúde coletiva",
+    "why": "A hepatite A passa por água e alimentos contaminados com fezes, e a comunidade não tem esgoto nem confia na água. Além de vacinar, é preciso agir na fonte da transmissão. Acionar a vigilância permite avaliar a água, melhorar o tratamento e articular outras ações no território.",
+    "wrong": {
+     "A": "Isolar famílias inteiras não é recomendado e não resolve a contaminação da água.",
+     "B": "Mutirões ajudam no ambiente, mas não garantem água segura nem esgoto.",
+     "D": "Não existe antiviral preventivo contra hepatite A."
+    },
+    "key": [
+     "Hepatite A",
+     "Transmissão fecal-oral",
+     "Qualidade da água"
+    ],
+    "summary": "Surto de hepatite A: vacine e aja sobre a água."
+   },
+   {
+    "n": 81,
+    "answer": "D",
+    "area": "Cirurgia",
+    "why": "Febre, dor, fígado aumentado e leucocitose após manipulação da via biliar sugerem abscesso hepático piogênico. A tomografia mostra uma lesão hipodensa grande no lobo direito. Além do antibiótico, coleções grandes precisam ser esvaziadas, e a drenagem percutânea guiada por imagem é a primeira escolha.",
+    "wrong": {
+     "A": "Só trocar ou ampliar antibiótico não resolve uma coleção desse tamanho.",
+     "B": "A origem é provavelmente bacteriana, pela cirurgia biliar e pelo procedimento endoscópico recentes, e não amebiana.",
+     "C": "A cirurgia fica para falha da drenagem, ruptura ou abscessos de difícil acesso."
+    },
+    "key": [
+     "Abscesso hepático piogênico",
+     "Drenagem percutânea",
+     "Complicação de CPRE"
+    ],
+    "summary": "Abscesso hepático grande: antibiótico mais drenagem percutânea."
+   },
+   {
+    "n": 83,
+    "answer": "C",
+    "area": "Atenção primária/Ética",
+    "why": "A paciente pede um tratamento sobre o qual há poucas provas de benefício na fibromialgia. O papel do médico é explicar isso com clareza e respeito, inclusive que o produto não está padronizado no SUS para essa condição. Em seguida, pode propor o que tem melhor evidência, como exercício, apoio psicológico e remédios adequados.",
+    "wrong": {
+     "A": "A Cannabis medicinal não consta da relação nacional de medicamentos para esse uso.",
+     "B": "O Conselho Regional de Medicina não emite autorização para cada prescrição.",
+     "D": "A via judicial não é o caminho regular para prescrever e não substitui a falta de evidência."
+    },
+    "key": [
+     "Medicina baseada em evidências",
+     "Fibromialgia",
+     "Cannabis medicinal"
+    ],
+    "summary": "Sem evidência suficiente para fibromialgia: explique e ofereça alternativas."
+   },
+   {
+    "n": 85,
+    "answer": "C",
+    "area": "Saúde mental",
+    "why": "O caso reúne transtorno mental grave, falta de tratamento e situação de rua, e nenhum serviço resolve isso sozinho. É preciso acionar a rede psicossocial e trabalhar com assistência social, moradia e consultório na rua. O plano compartilhado favorece o vínculo e evita novas internações.",
+    "wrong": {
+     "A": "O antipsicótico de longa ação pode ser útil depois, mas sozinho não responde às necessidades sociais nem ao vínculo.",
+     "B": "Não há risco imediato que justifique internação compulsória, e a curatela é medida excepcional.",
+     "D": "Institucionalizar contraria a reforma psiquiátrica, que defende o cuidado na comunidade."
+    },
+    "key": [
+     "Rede de atenção psicossocial",
+     "Intersetorialidade",
+     "Situação de rua"
+    ],
+    "summary": "Esquizofrenia e rua: cuidado em rede e entre setores."
+   },
+   {
+    "n": 86,
+    "answer": "D",
+    "area": "Infectologia",
+    "why": "Fibrose periportal, baço aumentado, varizes e ascite em morador do interior da Bahia, área endêmica, sugerem esquistossomose hepatoesplênica. O fígado de tamanho preservado, sem nódulos, e a ausência de etilismo falam contra cirrose. A confirmação vem do achado de ovos de Schistosoma mansoni no exame parasitológico de fezes.",
+    "wrong": {
+     "A": "O Doppler avalia a hipertensão portal, mas não mostra a causa.",
+     "B": "A paracentese ajuda a classificar a ascite, sem confirmar a parasitose.",
+     "C": "As hepatites levam a cirrose, padrão diferente da fibrose periportal."
+    },
+    "key": [
+     "Esquistossomose hepatoesplênica",
+     "Fibrose periportal",
+     "Parasitológico de fezes"
+    ],
+    "summary": "Fibrose periportal em área endêmica: procure ovos nas fezes."
+   },
+   {
+    "n": 87,
+    "answer": "A",
+    "area": "Ética médica",
+    "why": "O sigilo do adolescente é a regra e só pode ser quebrado quando há risco de dano a ele ou a outros. A orientação sexual é assunto íntimo, sem risco, e deve ficar em segredo. A autolesão ameaça a saúde da paciente, então os responsáveis precisam saber, de preferência com ela avisada e participando da conversa.",
+    "wrong": {
+     "B": "Esconder a autolesão deixa a adolescente sem a proteção dos responsáveis.",
+     "C": "Contar a orientação sexual viola a intimidade dela e pode aumentar o conflito em casa.",
+     "D": "Essa opção faz o contrário do correto: esconde o risco e revela o que é privado."
+    },
+    "key": [
+     "Sigilo médico",
+     "Autolesão",
+     "Adolescente"
+    ],
+    "summary": "Guarde o que é íntimo; comunique o que põe em risco."
+   },
+   {
+    "n": 88,
+    "answer": "B",
+    "area": "Medicina legal",
+    "why": "Na declaração de óbito, a primeira linha traz a causa que levou diretamente à morte, e a última, a doença que iniciou tudo. O choque hipovolêmico veio da rotura da aorta, ligada à drenagem por derrame tuberculoso, em pessoa com HIV. O HIV é, portanto, a causa básica e deve constar, porque o pedido de sigilo à família não autoriza omitir dados no documento.",
+    "wrong": {
+     "A": "A sequência inverte hemorragia, choque e rotura e deixa de fora a infecção pelo HIV.",
+     "C": "O choque é a causa terminal e deveria estar no início, não no fim.",
+     "D": "A rotura causou o choque, então a ordem está trocada, e a criptococose não foi a causa básica."
+    },
+    "key": [
+     "Declaração de óbito",
+     "Causa básica",
+     "Causa terminal"
+    ],
+    "summary": "Da causa terminal à básica: choque, rotura, tuberculose, HIV."
+   },
+   {
+    "n": 89,
+    "answer": "C",
+    "area": "Ginecologia",
+    "why": "Lesão ulcerada na vulva há 8 meses, em mulher de 72 anos, que não melhora com tratamento, deve ser considerada suspeita de câncer. A única forma de confirmar é examinar o tecido. Por isso, a biópsia deve ser feita sem demora.",
+    "wrong": {
+     "A": "O Gram busca bactérias, e a evolução longa não sugere infecção comum.",
+     "B": "Saber o tipo de HPV não mostra se há câncer na lesão.",
+     "D": "A vulvoscopia ajuda a escolher o local da biópsia, mas não substitui o exame do tecido."
+    },
+    "key": [
+     "Câncer de vulva",
+     "Biópsia",
+     "Lesão ulcerada persistente"
+    ],
+    "summary": "Úlcera vulvar que não cura em idosa: biópsia."
+   },
+   {
+    "n": 90,
+    "answer": "C",
+    "area": "Clínica médica",
+    "why": "Febre, tosse com catarro purulento e estertores localizados permitem o diagnóstico clínico de pneumonia adquirida na comunidade. No CRB-65, o paciente soma apenas 1 ponto, pela idade, e tem boa saturação e respiração normal. Pode ser tratado em casa com antibiótico oral, desde que seja reavaliado em 48 horas, ainda mais por ser tabagista e etilista.",
+    "wrong": {
+     "A": "Não há sinais de gravidade que justifiquem internar.",
+     "B": "A radiografia é útil, mas não deve atrasar o antibiótico quando o quadro clínico é claro.",
+     "D": "Buscar o agente não é necessário em casos leves tratados fora do hospital."
+    },
+    "key": [
+     "Pneumonia comunitária",
+     "CRB-65",
+     "Tratamento ambulatorial"
+    ],
+    "summary": "Pneumonia de baixo risco: antibiótico oral e retorno em 48 horas."
+   },
+   {
+    "n": 91,
+    "answer": "D",
+    "area": "Neurologia/Saúde mental",
+    "why": "Durante todo o episódio, o adolescente ficou de olhos abertos e reagia ao ambiente, sem confusão ou sono depois. Isso afasta uma crise epiléptica generalizada. No autismo, agitação crescente com vocalizações e movimentos repetitivos sugere desregulação comportamental, muitas vezes causada por excesso de estímulos ou frustração.",
+    "wrong": {
+     "A": "Uma crise convulsiva generalizada teria perda de consciência e período de confusão ou sonolência depois.",
+     "B": "A crise de ansiedade traz medo intenso, falta de ar e palpitação, que não foram descritos.",
+     "C": "A crise conversiva imita um déficit ou uma convulsão e não explica tão bem o padrão ligado ao autismo."
+    },
+    "key": [
+     "Transtorno do espectro autista",
+     "Desregulação comportamental",
+     "Diagnóstico diferencial de crise epiléptica"
+    ],
+    "summary": "Autista agitado, reativo e sem pós-ictal: desregulação, não epilepsia."
+   },
+   {
+    "n": 92,
+    "answer": "C",
+    "area": "Pediatria",
+    "why": "Tosse em crises, com cianose, vômitos e petéquias, em bebê de 3 meses sem vacinas além das do nascimento, sugere coqueluche. A confirmação é feita com material da nasofaringe, por PCR ou cultura. A PCR é rápida e muito sensível nas primeiras semanas de tosse.",
+    "wrong": {
+     "A": "O Gram não identifica com segurança a Bordetella pertussis na nasofaringe.",
+     "B": "O hemograma pode mostrar muitos linfócitos, mas não confirma a causa.",
+     "D": "A sorologia é pouco útil em bebês, pois sofre influência dos anticorpos da mãe."
+    },
+    "key": [
+     "Coqueluche",
+     "PCR de nasofaringe",
+     "Lactente não vacinado"
+    ],
+    "summary": "Bebê com tosse em crises e cianose: PCR para coqueluche."
+   },
+   {
+    "n": 94,
+    "answer": "D",
+    "area": "Ginecologia",
+    "why": "A adolescente tem mamas e pelos normais, o que mostra que os ovários produzem hormônios e que há resposta a eles. Mesmo assim, aos 16 anos e 6 anos após o início das mamas, não menstruou. Isso sugere um defeito na formação do útero ou da vagina, como a síndrome de Rokitansky, a ser investigado com ultrassonografia ou ressonância.",
+    "wrong": {
+     "A": "A síndrome de Turner cursa com baixa estatura e pouco desenvolvimento das mamas.",
+     "B": "Na insensibilidade androgênica completa, as mamas se desenvolvem, mas quase não há pelos pubianos, axilares nem acne.",
+     "C": "Na causa hipotalâmica primária, a puberdade não avançaria normalmente."
+    },
+    "key": [
+     "Amenorreia primária",
+     "Anomalia mülleriana",
+     "Caracteres sexuais secundários"
+    ],
+    "summary": "Mamas e pelos normais, sem menstruação: investigue útero e vagina."
+   },
+   {
+    "n": 95,
+    "answer": "C",
+    "area": "Saúde mental",
+    "why": "O paciente bebe de forma prejudicial após um luto traumático, mas não tem abstinência nem plano suicida. A intervenção breve é a ferramenta indicada na atenção primária para motivar a mudança. O trabalho em equipe trata também o luto, o humor deprimido e o isolamento.",
+    "wrong": {
+     "A": "O CAGE serve para triagem, não para diagnóstico, e o tricíclico com álcool é perigoso.",
+     "B": "O dissulfiram exige abstinência total, o que não combina com redução de danos nem é medida inicial.",
+     "D": "Não há sinais de gravidade que exijam internação."
+    },
+    "key": [
+     "Intervenção breve",
+     "Uso prejudicial de álcool",
+     "Luto"
+    ],
+    "summary": "Uso prejudicial de álcool sem gravidade: intervenção breve na UBS."
+   },
+   {
+    "n": 96,
+    "answer": "A",
+    "area": "Endocrinologia",
+    "why": "TSH quase zerado com T4 livre alto confirma hipertireoidismo, e a exoftalmia aponta para doença de Graves. O metimazol reduz a produção de hormônio e é a primeira escolha. O propranolol controla rápido a taquicardia, o tremor e as palpitações.",
+    "wrong": {
+     "B": "A propiltiouracila é segunda opção, e a amiodarona contém muito iodo e pode piorar a tireoide.",
+     "C": "Lítio e propafenona não são tratamento de rotina dessa doença.",
+     "D": "O iodo radioativo pode agravar a exoftalmia e não é o primeiro passo com sintomas intensos; a procainamida não tem indicação."
+    },
+    "key": [
+     "Doença de Graves",
+     "Metimazol",
+     "Betabloqueador"
+    ],
+    "summary": "Graves sintomática: metimazol mais propranolol."
+   },
+   {
+    "n": 97,
+    "answer": "B",
+    "area": "Pediatria",
+    "why": "Massa abdominal firme que cruza a linha média, manchas roxas ao redor dos olhos, febre e perda de peso são típicas de neuroblastoma. As equimoses surgem por metástases nos ossos da órbita. A pressão elevada pode vir das catecolaminas ou da compressão de vasos renais.",
+    "wrong": {
+     "A": "O tumor de Wilms costuma não cruzar a linha média, e a criança em geral está em bom estado.",
+     "C": "O rabdomiossarcoma aparece mais em cabeça, pescoço e trato geniturinário, sem esse conjunto de sinais.",
+     "D": "O linfoma de Burkitt abdominal cresce muito rápido, em dias a semanas, e não costuma causar equimose ao redor dos olhos."
+    },
+    "key": [
+     "Neuroblastoma",
+     "Equimose periorbitária",
+     "Massa abdominal"
+    ],
+    "summary": "Massa que cruza a linha média e olhos roxos: neuroblastoma."
+   },
+   {
+    "n": 98,
+    "answer": "A",
+    "area": "Cirurgia pediátrica",
+    "why": "Abaulamento que vai da virilha ao lábio maior e pode ser reduzido indica hérnia inguinal. Na criança, ela não fecha sozinha e pode encarcerar, inclusive com o ovário dentro do saco. Como está redutível, a cirurgia deve ser eletiva, programada logo após o diagnóstico.",
+    "wrong": {
+     "B": "A urgência é para hérnia encarcerada ou estrangulada, com dor e sem redução.",
+     "C": "Esperar só vale para hérnia umbilical pequena; a inguinal não regride.",
+     "D": "A gonadotrofina já foi usada em criptorquidia e não tem papel na hérnia."
+    },
+    "key": [
+     "Hérnia inguinal",
+     "Cirurgia eletiva",
+     "Risco de encarceramento"
+    ],
+    "summary": "Hérnia inguinal na criança: operar de forma eletiva, sem esperar regressão."
+   },
+   {
+    "n": 99,
+    "answer": "D",
+    "area": "Obstetrícia",
+    "why": "A gestante é Rh negativo e o Coombs indireto positivo indica que ela já tem anticorpos contra hemácias. O bebê pode ter anemia por destruição das hemácias, a doença hemolítica perinatal. Por isso, ela deve ir para o pré-natal de alto risco, com identificação e titulação do anticorpo e Doppler fetal quando indicado.",
+    "wrong": {
+     "A": "O colo está fechado, e não há dado que mostre inviabilidade da gestação.",
+     "B": "A imunoglobulina anti-D previne a sensibilização e não funciona se os anticorpos já existem.",
+     "C": "A tipagem do parceiro pode complementar a avaliação, mas não substitui o encaminhamento."
+    },
+    "key": [
+     "Aloimunização Rh",
+     "Coombs indireto",
+     "Pré-natal de alto risco"
+    ],
+    "summary": "Rh negativo com Coombs positivo: já sensibilizada, vá para o alto risco."
+   },
+   {
+    "n": 100,
+    "answer": "D",
+    "area": "Saúde coletiva",
+    "why": "A idosa tem sinais de exaustão pelo calor com desidratação: febre, pressão baixa, taquicardia e mucosas secas. O cuidado individual é repor líquidos, resfriar o corpo e monitorar. Como há outros moradores na mesma situação, a equipe deve buscar ativamente os idosos vulneráveis e agir com outros setores.",
+    "wrong": {
+     "A": "Antitérmico não funciona na hipertermia por calor, e falta a hidratação.",
+     "B": "Encaminhar logo ao pronto-socorro e só avisar a secretaria não organiza a resposta no território.",
+     "C": "Mandar beber água em casa é pouco para quem está hipotensa e taquicárdica."
+    },
+    "key": [
+     "Exaustão pelo calor",
+     "Reposição hídrica",
+     "Vigilância ativa"
+    ],
+    "summary": "Calor extremo: hidrate, resfrie e monitore; busque os vulneráveis."
+   }
+  ]
+ },
+ "made": "2026-12-25",
+ "same": {
+  "2026|Caderno 2": {
+   "of": "2026|Caderno 1",
+   "map": {
+    "1": 46,
+    "2": 47,
+    "3": 48,
+    "4": 49,
+    "7": 42,
+    "9": 44,
+    "10": 45,
+    "11": 36,
+    "13": 38,
+    "14": 39,
+    "16": 15,
+    "17": 16,
+    "18": 17,
+    "19": 18,
+    "20": 19,
+    "21": 20,
+    "22": 21,
+    "23": 8,
+    "25": 10,
+    "26": 11,
+    "27": 12,
+    "28": 13,
+    "29": 14,
+    "30": 1,
+    "31": 2,
+    "32": 3,
+    "33": 4,
+    "34": 5,
+    "35": 6,
+    "37": 29,
+    "38": 30,
+    "39": 31,
+    "40": 32,
+    "41": 33,
+    "44": 22,
+    "45": 23,
+    "46": 24,
+    "47": 25,
+    "49": 27,
+    "50": 28,
+    "51": 96,
+    "52": 97,
+    "53": 98,
+    "54": 99,
+    "55": 100,
+    "56": 91,
+    "57": 92,
+    "59": 94,
+    "60": 95,
+    "61": 86,
+    "62": 87,
+    "63": 88,
+    "64": 89,
+    "65": 90,
+    "66": 65,
+    "67": 66,
+    "69": 68,
+    "70": 69,
+    "71": 70,
+    "72": 71,
+    "73": 58,
+    "74": 59,
+    "76": 61,
+    "77": 62,
+    "78": 63,
+    "79": 64,
+    "80": 51,
+    "81": 52,
+    "82": 53,
+    "83": 54,
+    "84": 55,
+    "85": 56,
+    "86": 57,
+    "87": 79,
+    "88": 80,
+    "89": 81,
+    "91": 83,
+    "93": 85,
+    "94": 72,
+    "95": 73,
+    "96": 74,
+    "97": 75,
+    "98": 76,
+    "100": 78
+   }
+  }
+ }
+}

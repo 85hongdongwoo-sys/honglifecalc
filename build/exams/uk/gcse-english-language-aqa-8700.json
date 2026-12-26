@@ -1,0 +1,691 @@
+{
+ "cc": "uk",
+ "lang": "en-GB",
+ "exam": "GCSE English Language (AQA 8700)",
+ "slug": "gcse-english-language-aqa-8700",
+ "group": "vestibular",
+ "group_local": "GCSE",
+ "org": "AQA",
+ "official_url": "https://www.aqa.org.uk/subjects/english/gcse/english-language-8700/assessment-resources",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "AQA copyright — link only",
+  "src": "https://www.aqa.org.uk/subjects/english/gcse/english-language-8700/assessment-resources",
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": "전부 서술형. 답안 쓰기 + 공식 mark scheme 레벨 기준으로 자기점검. 등급은 grade boundary 표 연결."
+ },
+ "scale_table_src": "https://www.aqa.org.uk/files/QHo9jKqPL0pZ5xdB09S2Ww/a8c1634eeced8e0ef79b2d179398dfd2414ee291.pdf",
+ "rounds": [
+  {
+   "year": 2024,
+   "label_local": "June 2024 · Paper 1 (8700/1) — examiner report",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "report",
+     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-87001-WRE-JUN24_PDF/6f158d5fbd77cfd2e7937e3d23998d08dc2707d0.pdf",
+     "label_local": "Report on the examination 8700/1 June 2024"
+    },
+    {
+     "kind": "report",
+     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-87002-WRE-JUN24_PDF/9ada4fa6d28d49c69a1f3d67bdfdd7e610e1f2bf.pdf",
+     "label_local": "Report on the examination 8700/2 June 2024 (미개봉)"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": []
+  },
+  {
+   "year": 2024,
+   "label_local": "November 2024 · Paper 2 (8700/2) — examiner report",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "report",
+     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.November.AQA-87002-WRE-NOV24_PDF/a2ec04c3e968d59685ab7a0c0c7334aaeebbf860.pdf",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [],
+   "read_note": "보고서 주소만.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "June 2023 · Paper 1 Explorations in creative reading and writing (8700/1)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "mark_scheme",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "label_local": "Mark scheme 8700/1 June 2023"
+    },
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-QP-JUN23-CR.PDF",
+     "label_local": "Question paper (copyright-cleared)"
+    },
+    {
+     "kind": "report",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-WRE-JUN23.PDF",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Q1",
+     "questions": "1",
+     "marks": 4,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO1: identify information"
+     ]
+    },
+    {
+     "name_local": "Q2",
+     "questions": "2",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO2 language",
+      "Level 4 Perceptive, detailed analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q3",
+     "questions": "3",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO2 structure",
+      "Level 4 Perceptive, detailed analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q4",
+     "questions": "4",
+     "marks": 20,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO4 evaluation",
+      "Level 4 Perceptive, detailed evaluation",
+      "Level 3 Clear, relevant evaluation",
+      "Level 2 Some evaluation",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q5",
+     "questions": "5",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87001-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO5 content & organisation (24)",
+      "AO6 technical accuracy (16)",
+      "Level 4 Compelling, convincing",
+      "Level 3 Consistent, clear",
+      "Level 2 Some success",
+      "Level 1 Simple, limited"
+     ]
+    }
+   ],
+   "label_alt_local": "June 2023 · Paper 1 (8700/1) — question paper and report",
+   "read_note": "기존 2023년 6월 1교시(채점기준만) 회차에 문제지·보고서 주소 추가.",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "June 2023 · Paper 2 Writers' viewpoints and perspectives (8700/2)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-QP-JUN23.PDF",
+     "label_local": "Question paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "label_local": "Mark scheme"
+    },
+    {
+     "kind": "report",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-WRE-JUN23.PDF",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_variants": {
+    "1": "true statements: B, D, F, H (1 mark each, max 4)"
+   },
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Q1",
+     "questions": "1",
+     "marks": 4,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO1: choose four true statements"
+     ]
+    },
+    {
+     "name_local": "Q2",
+     "questions": "2",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO1 summary",
+      "Level 4 Perceptive, detailed summary",
+      "Level 3 Clear, relevant summary",
+      "Level 2 Some attempts",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q3",
+     "questions": "3",
+     "marks": 12,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO2 language",
+      "Level 4 Detailed, perceptive analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q4",
+     "questions": "4",
+     "marks": 16,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO3 comparison",
+      "Level 4 Perceptive, detailed comparison",
+      "Level 3 Clear, relevant comparison",
+      "Level 2 Some attempts at comparison",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q5",
+     "questions": "5",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-87002-MS-JUN23.PDF",
+     "rubric_local": [
+      "AO5 content and organisation (24)",
+      "AO6 technical accuracy (16)",
+      "Level 4 Compelling, convincing",
+      "Level 3 Consistent, clear",
+      "Level 2 Some successful",
+      "Level 1 Simple, limited"
+     ]
+    }
+   ],
+   "read_note": "1번 정답 B·D·F·H — 2회 판독 일치(문장 내용까지 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2023,
+   "label_local": "November 2023 · Paper 1 (8700/1) — examiner report",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "report",
+     "url": "https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.november.AQA-87001-WRE-NOV23_PDF/4e03b62a518295c786b8fdda7698ce2d60239540.pdf",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [],
+   "read_note": "보고서 주소만(문제지·채점기준 주소 못 찾음).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "June 2022 · Paper 1 Explorations in creative reading and writing (8700/1)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-QP-JUN22-CR.PDF",
+     "label_local": "Question paper (copyright-cleared)"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "label_local": "Mark scheme"
+    },
+    {
+     "kind": "report",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-WRE-JUN22.PDF",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Q1",
+     "questions": "1",
+     "marks": 4,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO1: identify information"
+     ]
+    },
+    {
+     "name_local": "Q2",
+     "questions": "2",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO2 language",
+      "Level 4 Detailed/perceptive analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q3",
+     "questions": "3",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO2 structure",
+      "Level 4 Perceptive, detailed analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q4",
+     "questions": "4",
+     "marks": 20,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO4 evaluation",
+      "Level 4 Perceptive, detailed evaluation",
+      "Level 3 Clear, relevant evaluation",
+      "Level 2 Some evaluation",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q5",
+     "questions": "5",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87001-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO5 content and organisation (24)",
+      "AO6 technical accuracy (16)",
+      "Level 4 Compelling, convincing",
+      "Level 3 Consistent, clear",
+      "Level 2 Some successful",
+      "Level 1 Simple, limited"
+     ]
+    }
+   ],
+   "read_note": "채점기준 열어 문항별 배점·평가목표·수준 이름 확인. 문제지·보고서는 검색 결과로 주소 확인(미개봉).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "June 2022 · Paper 2 Writers' viewpoints and perspectives (8700/2)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-QP-JUN22.PDF",
+     "label_local": "Question paper"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "label_local": "Mark scheme"
+    },
+    {
+     "kind": "report",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-WRE-JUN22.PDF",
+     "label_local": "Report on the examination"
+    }
+   ],
+   "key": null,
+   "key_variants": {
+    "1": "true statements: A, C, D, H (1 mark each, max 4)"
+   },
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Q1",
+     "questions": "1",
+     "marks": 4,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO1: choose four true statements"
+     ]
+    },
+    {
+     "name_local": "Q2",
+     "questions": "2",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO1 summary",
+      "Level 4 Perceptive, detailed summary",
+      "Level 3 Clear, relevant summary",
+      "Level 2 Some attempts",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q3",
+     "questions": "3",
+     "marks": 12,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO2 language",
+      "Level 4 Detailed, perceptive analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q4",
+     "questions": "4",
+     "marks": 16,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO3 comparison",
+      "Level 4 Perceptive, detailed comparison",
+      "Level 3 Clear, relevant comparison",
+      "Level 2 Some attempts at comparison",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q5",
+     "questions": "5",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-87002-MS-JUN22.PDF",
+     "rubric_local": [
+      "AO5 content and organisation (24)",
+      "AO6 technical accuracy (16)",
+      "Level 4 Compelling, convincing",
+      "Level 3 Consistent, clear",
+      "Level 2 Some successful",
+      "Level 1 Simple, limited"
+     ]
+    }
+   ],
+   "read_note": "1번 '참인 문장 4개 고르기' 정답 A·C·D·H — 2회 판독 일치(문장 내용까지 확인).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2022,
+   "label_local": "November 2022 · Paper 1 (8700/1)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-QP-MQP18A4-NOV22-CR.PDF",
+     "label_local": "Question paper (modified A4 18pt)"
+    },
+    {
+     "kind": "mark_scheme",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "label_local": "Mark scheme"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "essay_parts": [
+    {
+     "name_local": "Q1",
+     "questions": "1",
+     "marks": 4,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "rubric_local": [
+      "AO1: identify information"
+     ]
+    },
+    {
+     "name_local": "Q2",
+     "questions": "2",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "rubric_local": [
+      "AO2 language",
+      "Level 4 Detailed/perceptive analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q3",
+     "questions": "3",
+     "marks": 8,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "rubric_local": [
+      "AO2 structure",
+      "Level 4 Perceptive, detailed analysis",
+      "Level 3 Clear, relevant explanation",
+      "Level 2 Some understanding",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q4",
+     "questions": "4",
+     "marks": 20,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "rubric_local": [
+      "AO4 evaluation",
+      "Level 4 Perceptive, detailed evaluation",
+      "Level 3 Clear, relevant evaluation",
+      "Level 2 Some evaluation",
+      "Level 1 Simple, limited"
+     ]
+    },
+    {
+     "name_local": "Q5",
+     "questions": "5",
+     "marks": 40,
+     "time_min": null,
+     "word_limit": null,
+     "mark_scheme_url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/november/AQA-87001-MS-NOV22.PDF",
+     "rubric_local": [
+      "AO5 content and organisation (24)",
+      "AO6 technical accuracy (16)",
+      "Level 4 Compelling, convincing",
+      "Level 3 Consistent, clear",
+      "Level 2 Some successful",
+      "Level 1 Simple, limited"
+     ]
+    }
+   ],
+   "read_note": "채점기준 열어 배점 확인(1번 4·2번 8·3번 8·4번 20·5번 40).",
+   "merged_from": [
+    "_add2"
+   ]
+  },
+  {
+   "year": 2021,
+   "label_local": "November 2021 · Paper 1 (8700/1)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-87001-QP-MQP18A4-NOV21.PDF",
+     "label_local": "Question paper (modified A4 18pt)"
+    },
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-87001-QP-MQP36A3-NOV21.PDF",
+     "label_local": "Question paper (modified A3 36pt)"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  },
+  {
+   "year": 2020,
+   "label_local": "November 2020 · Paper 1 (8700/1)",
+   "date": null,
+   "duration_min": null,
+   "sections": [],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2020/november/AQA-87001-QP-NOV20.PDF",
+     "label_local": "Question paper"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null,
+   "merged_from": [
+    "_add"
+   ]
+  }
+ ],
+ "todo_local": "문제지·mark scheme 공식 주소는 AQA past paper finder(https://www.aqa.org.uk/past-papers-and-mark-schemes-finder)에서 회차별로 찾아야 함 — 2024·2025 mark scheme, Paper 2 전 회차 미확보. 시험 시간(1h45 등) 미확인이라 null. GCSE Maths(AQA 8300)·Biology·A level 주요 과목 서술형 round 미착수(예산).",
+ "checked": "2026-12-23",
+ "merge_notes_local": [
+  {
+   "from": "_add",
+   "note": "AQA는 공개 사이트에 최근 회차만 두고 이전 회차는 교사용 보안 사이트(e-AQA)로 옮김 — 2017–2019·2022 공식 문제지·채점기준 공개 주소를 검색으로 못 찾음(사설 사이트 사본만 있음, 사용 안 함). 2024·2025 파일은 aqa.org.uk/files/<해시> 주소라 검색으로 식별 불가 → past paper finder에서 직접 찾아야 함. 2020년 6월 시험 취소(코로나), 2021년 6월 교사 평가로 대체."
+  },
+  {
+   "from": "_add2",
+   "note": "2차: AQA 파일 저장소(filestore.aqa.org.uk) 파일명 규칙(AQA-8700n-QP/MS/WRE-JUNyy)으로 검색해 2022년 6월 1·2교시, 2022년 11월 1교시, 2023년 6월 2교시를 문제지+채점기준으로 채움. 2017–2019는 공식 저장소 주소가 검색에 안 잡히고 사설 사이트 사본만 나옴(사용 안 함). 2024·2025 문제지·채점기준은 해시 주소라 검색으로 식별 불가."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+name: 홍라이프 화면 녹화 설치 파일 만들기 (윈도우·맥)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '릴리스 이름 (예: screenrec-v0.1.0)'
+        required: true
+        default: 'screenrec-v0.1.0'
+permissions:
+  contents: write
+concurrency:
+  group: screen-recorder-app
+  cancel-in-progress: false
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ''
+            rt: ''
+          - os: macos-latest
+            args: '--target universal-apple-darwin'
+            rt: 'aarch64-apple-darwin,x86_64-apple-darwin'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.rt }}
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/screen-recorder/src-tauri -> target
+      - run: npm ci
+        working-directory: app/screen-recorder
+      - uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          projectPath: app/screen-recorder
+          tagName: ${{ github.event.inputs.tag }}
+          releaseName: '홍라이프 화면 녹화 ${{ github.event.inputs.tag }}'
+          releaseBody: '홍라이프 화면 녹화 설치 파일 (윈도우 .exe/.msi, 맥 .dmg). 전체 화면·창 녹화, 시스템 소리·마이크, 일시정지, 시간 제한·워터마크 없음. 영상은 이 컴퓨터의 동영상 폴더(HongLife Screen Recorder)에 바로 저장되고 인터넷으로 보내지 않아요.'
+          releaseDraft: false
+          prerelease: false
+          args: ${{ matrix.args }}

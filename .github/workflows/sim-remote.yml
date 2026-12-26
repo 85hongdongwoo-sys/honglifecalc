@@ -1,0 +1,29 @@
+name: 다른 사이트 유사도 측정
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: '사이트 주소 (예: https://naesigane.co.kr)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q numpy
+      - name: 페이지 내려받기
+        run: python3 build/sim/mirror.py "${{ github.event.inputs.site }}" mirror
+      - name: 유사도 측정
+        env:
+          SIM_BASE: ${{ github.event.inputs.site }}
+        run: python3 build/sim/similarity.py mirror sim-out
+      - name: data-sim-remote 브랜치에 저장
+        run: |
+          H=$(echo "${{ github.event.inputs.site }}" | sed 's#https\?://##; s#/.*##')
+          git fetch -q origin data-sim-remote && git worktree add -q wt origin/data-sim-remote || (mkdir wt && cd wt && git init -q && git checkout -q -b data-sim-remote)
+          mkdir -p wt && cp sim-out/sim.json "wt/$H.json"
+          cd wt && git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add -A && git commit -qm "sim $H $(date -u +%F)" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:data-sim-remote

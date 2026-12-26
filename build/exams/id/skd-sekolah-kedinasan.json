@@ -1,0 +1,62 @@
+{
+ "cc": "id",
+ "lang": "id",
+ "exam": "SKD Seleksi Sekolah Kedinasan",
+ "slug": "skd-sekolah-kedinasan",
+ "group": "vestibular",
+ "group_local": "Sekolah Kedinasan",
+ "org": "Kementerian PANRB",
+ "official_url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb406.pdf",
+ "applicants": {
+  "n": null,
+  "year": 2026,
+  "kind": "pendaftar",
+  "src": null
+ },
+ "license": {
+  "level": "×",
+  "text": "Soal tidak dipublikasikan; hanya kalkulator nilai",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "ABCDE",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "110 butir: TWK 30, TIU 35, TKP 45; waktu 100 menit. TWK/TIU: benar 5, salah/tidak menjawab 0. TKP: 1–5, tidak menjawab 0. Nilai maksimum TWK 150, TIU 175, TKP 225 (total 550). Ambang batas TA 2026: TWK 65, TIU 80, TKP 156. Daerah afirmasi: kumulatif minimal 281 dan TIU minimal 55."
+ },
+ "scale_table_src": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb406.pdf",
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "SKD Sekolah Kedinasan T.A. 2026",
+   "date": null,
+   "duration_min": 100,
+   "sections": [
+    {
+     "name_local": "TWK",
+     "from": 1,
+     "to": 30
+    },
+    {
+     "name_local": "TIU",
+     "from": 31,
+     "to": 65
+    },
+    {
+     "name_local": "TKP",
+     "from": 66,
+     "to": 110
+    }
+   ],
+   "files": [],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "Kepmenpan RB 2026(문서 번호 표기 없음, 2026-07-27) 기준. 지원자 수 미확인. UTBK-SNBT는 snpmb 공식 문서를 못 찾아 파일 안 만듦.",
+ "checked": "2026-12-23"
+}

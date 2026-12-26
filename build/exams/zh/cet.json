@@ -1,0 +1,294 @@
+{
+ "cc": "zh",
+ "lang": "zh-CN",
+ "exam": "全国大学英语四、六级考试（CET）",
+ "slug": "cet",
+ "group": "licenca",
+ "group_local": "语言等级考试",
+ "org": "教育部教育考试院",
+ "official_url": "https://cet.neea.edu.cn/xhtml1/folder/16113/1588-1.htm",
+ "applicants": {
+  "n": null,
+  "year": null,
+  "kind": "报考人数",
+  "src": null
+ },
+ "license": {
+  "level": "△",
+  "rehost": false,
+  "text": "本站只链接官方文件，只做选择题对答案",
+  "src": "https://cet.neea.edu.cn/xhtml1/folder/16113/1588-1.htm"
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "官方只在《考试大纲（2016年修订版）》中公布样卷及参考答案，历次真题答案不公布。写作、翻译不收。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2016,
+   "label_local": "四级 · 官方样卷（2016年大纲）",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "听力理解 Section A",
+     "from": 1,
+     "to": 7
+    },
+    {
+     "name_local": "听力理解 Section B",
+     "from": 8,
+     "to": 15
+    },
+    {
+     "name_local": "听力理解 Section C",
+     "from": 16,
+     "to": 25
+    },
+    {
+     "name_local": "阅读理解 Section A 选词填空",
+     "from": 26,
+     "to": 35
+    },
+    {
+     "name_local": "阅读理解 Section B 长篇阅读",
+     "from": 36,
+     "to": 45
+    },
+    {
+     "name_local": "阅读理解 Section C 仔细阅读",
+     "from": 46,
+     "to": 55
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+     "label_local": "全国大学英语四、六级考试大纲（2016年修订版）（考试大纲内附官方样卷，非历次真题）"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "A",
+    "D",
+    "D",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "D",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "K",
+    "G",
+    "L",
+    "D",
+    "H",
+    "J",
+    "O",
+    "E",
+    "C",
+    "K",
+    "A",
+    "G",
+    "I",
+    "B",
+    "D",
+    "E",
+    "H",
+    "F",
+    "J",
+    "B",
+    "A",
+    "D",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+   "key_checked": "2026-12-26",
+   "options_per_item": {
+    "26": "ABCDEFGHIJKLMNO",
+    "27": "ABCDEFGHIJKLMNO",
+    "28": "ABCDEFGHIJKLMNO",
+    "29": "ABCDEFGHIJKLMNO",
+    "30": "ABCDEFGHIJKLMNO",
+    "31": "ABCDEFGHIJKLMNO",
+    "32": "ABCDEFGHIJKLMNO",
+    "33": "ABCDEFGHIJKLMNO",
+    "34": "ABCDEFGHIJKLMNO",
+    "35": "ABCDEFGHIJKLMNO",
+    "36": "ABCDEFGHIJK",
+    "37": "ABCDEFGHIJK",
+    "38": "ABCDEFGHIJK",
+    "39": "ABCDEFGHIJK",
+    "40": "ABCDEFGHIJK",
+    "41": "ABCDEFGHIJK",
+    "42": "ABCDEFGHIJK",
+    "43": "ABCDEFGHIJK",
+    "44": "ABCDEFGHIJK",
+    "45": "ABCDEFGHIJK"
+   }
+  },
+  {
+   "year": 2016,
+   "label_local": "六级 · 官方样卷（2016年大纲）",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "听力理解 Section A",
+     "from": 1,
+     "to": 8
+    },
+    {
+     "name_local": "听力理解 Section B",
+     "from": 9,
+     "to": 15
+    },
+    {
+     "name_local": "听力理解 Section C",
+     "from": 16,
+     "to": 25
+    },
+    {
+     "name_local": "阅读理解 Section A 选词填空",
+     "from": 26,
+     "to": 35
+    },
+    {
+     "name_local": "阅读理解 Section B 长篇阅读",
+     "from": 36,
+     "to": 45
+    },
+    {
+     "name_local": "阅读理解 Section C 仔细阅读",
+     "from": 46,
+     "to": 55
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+     "label_local": "全国大学英语四、六级考试大纲（2016年修订版）（考试大纲内附官方样卷，非历次真题）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "D",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "L",
+    "M",
+    "K",
+    "E",
+    "A",
+    "F",
+    "B",
+    "H",
+    "O",
+    "H",
+    "B",
+    "G",
+    "C",
+    "A",
+    "I",
+    "D",
+    "L",
+    "F",
+    "O",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf",
+   "key_checked": "2026-12-26",
+   "options_per_item": {
+    "26": "ABCDEFGHIJKLMNO",
+    "27": "ABCDEFGHIJKLMNO",
+    "28": "ABCDEFGHIJKLMNO",
+    "29": "ABCDEFGHIJKLMNO",
+    "30": "ABCDEFGHIJKLMNO",
+    "31": "ABCDEFGHIJKLMNO",
+    "32": "ABCDEFGHIJKLMNO",
+    "33": "ABCDEFGHIJKLMNO",
+    "34": "ABCDEFGHIJKLMNO",
+    "35": "ABCDEFGHIJKLMNO",
+    "36": "ABCDEFGHIJKLMNO",
+    "37": "ABCDEFGHIJKLMNO",
+    "38": "ABCDEFGHIJKLMNO",
+    "39": "ABCDEFGHIJKLMNO",
+    "40": "ABCDEFGHIJKLMNO",
+    "41": "ABCDEFGHIJKLMNO",
+    "42": "ABCDEFGHIJKLMNO",
+    "43": "ABCDEFGHIJKLMNO",
+    "44": "ABCDEFGHIJKLMNO",
+    "45": "ABCDEFGHIJKLMNO"
+   }
+  }
+ ],
+ "todo_local": "样卷만 있음(실제 회차 아님). year=2016 은 대강 개정판 연도. 공식 PDF 둘째 부분(글자 위치 100000 이후)의 【参考答案】를 두 번 읽음. 六级 제시문 단락은 A–O. 저작권 문구는 찾지 못함.",
+ "checked": "2026-12-26",
+ "part_slug": {
+  "四级": "cet-4",
+  "六级": "cet-6"
+ },
+ "undated": true
+}

@@ -1,0 +1,1563 @@
+{
+ "rounds": {
+  "2025|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Electrolysis",
+    "why": "Reduction happens at the cathode. The solution contains Cu²⁺ ions and water, and Cu²⁺ (E° = +0.34 V) is reduced more easily than water. Copper metal therefore coats the platinum: Cu²⁺ + 2e⁻ → Cu.",
+    "wrong": {
+     "B": "Water is harder to reduce than Cu²⁺, so hydrogen is not formed first.",
+     "C": "Oxygen comes from oxidation of water at the anode.",
+     "D": "Sulfate ions stay in solution and are not turned into SO₂."
+    },
+    "key": [
+     "Electrolysis",
+     "Reduction at the cathode"
+    ],
+    "summary": "Cu²⁺ is reduced to copper at the cathode."
+   },
+   {
+    "n": 2,
+    "answer": "C",
+    "area": "Organic chemistry",
+    "why": "In a tertiary haloalkane, the carbon holding the halogen is joined to three other carbons. In 2-bromo-2-methylbutane, carbon 2 is attached to C1, C3 and the methyl group.",
+    "wrong": {
+     "A": "Carbon 2 holds two bromines and is joined to only two carbons.",
+     "B": "Its bromine-bearing carbons are each joined to only two other carbons.",
+     "D": "The bromine is on carbon 2, but the methyl branch is on carbon 3, so it is secondary."
+    },
+    "key": [
+     "Tertiary haloalkane",
+     "IUPAC naming"
+    ],
+    "summary": "Tertiary: the C–Br carbon is bonded to three carbons."
+   },
+   {
+    "n": 3,
+    "answer": "D",
+    "area": "Acids and bases",
+    "why": "An amphiprotic species can both give and accept a proton. HCO₃⁻ can lose H⁺ to form CO₃²⁻ or gain H⁺ to form H₂CO₃.",
+    "wrong": {
+     "A": "NH₄⁺ can donate a proton but has no lone pair to accept one.",
+     "B": "H₃O⁺ acts only as a proton donor in water.",
+     "C": "CO₃²⁻ has no hydrogen to donate, so it only accepts protons."
+    },
+    "key": [
+     "Amphiprotic species",
+     "Brønsted–Lowry theory"
+    ],
+    "summary": "HCO₃⁻ can donate or accept a proton."
+   },
+   {
+    "n": 4,
+    "answer": "C",
+    "area": "Organic reactions",
+    "why": "When an alcohol and a carboxylic acid join to make an ester, a small water molecule is released. Joining two molecules with the loss of a small one is condensation.",
+    "wrong": {
+     "A": "In addition, everything ends up in one product and nothing is lost.",
+     "B": "Hydrolysis is the reverse, where water breaks an ester apart.",
+     "D": "Only one ester link forms here, not a long chain."
+    },
+    "key": [
+     "Esterification",
+     "Condensation"
+    ],
+    "summary": "Esterification is condensation because water is released."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Volumetric analysis",
+    "why": "KOH and HCl react 1:1. n(HCl) = 0.100 × 0.01745 = 1.745 × 10⁻³ mol, so n(KOH) is the same. c = 1.745 × 10⁻³ ÷ 0.02500 = 6.98 × 10⁻² M.",
+    "wrong": {
+     "A": "This does not fit a 1:1 reaction; the KOH must be more dilute than the HCl because less HCl was needed.",
+     "B": "This divides the volumes the wrong way round (25.00 ÷ 17.45).",
+     "D": "This is 0.100 × 0.01745 × 0.02500, which multiplies by the aliquot volume instead of dividing."
+    },
+    "key": [
+     "Titration",
+     "1:1 mole ratio"
+    ],
+    "summary": "c(KOH) = 0.100 × 17.45 / 25.00 = 0.0698 M."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Electrolysis",
+    "why": "The object being plated is the cathode, where metal ions from the solution gain electrons and coat it. The electrolyte must therefore contain ions of the plating metal.",
+    "wrong": {
+     "A": "An external power supply is needed because the reaction is non-spontaneous.",
+     "B": "The object to be plated is the cathode.",
+     "C": "Metal ions are replenished by the anode being oxidised."
+    },
+    "key": [
+     "Electroplating"
+    ],
+    "summary": "The electrolyte supplies ions of the plating metal."
+   },
+   {
+    "n": 7,
+    "answer": "C",
+    "area": "Chemical equilibrium",
+    "why": "Dynamic equilibrium is reached in a closed system. No matter can get in or out, but energy such as heat can still pass between the system and its surroundings.",
+    "wrong": {
+     "A": "Gases are matter, so they stay inside a closed system.",
+     "B": "A closed system does not exchange matter.",
+     "D": "Products are matter and remain in the system."
+    },
+    "key": [
+     "Closed system",
+     "Dynamic equilibrium"
+    ],
+    "summary": "A closed system exchanges energy but not matter."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Acids and bases",
+    "why": "Two things are needed: a weak base and a high concentration. Aqueous ammonia, written here as NH₄OH, ionises only partly, so it is weak. At 2.0 M it is also the more concentrated weak base.",
+    "wrong": {
+     "A": "KOH is concentrated but is a strong base.",
+     "B": "NaOH is a strong base, and this solution is also more dilute.",
+     "D": "Al(OH)₃ is a weak base, but 0.2 M is ten times less concentrated."
+    },
+    "key": [
+     "Strength versus concentration"
+    ],
+    "summary": "2.0 M NH₄OH is both weak and concentrated."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Biochemistry",
+    "why": "Quaternary structure is how two or more separate protein chains (subunits) fit together. Haemoglobin, with its four chains, is a well-known example.",
+    "wrong": {
+     "A": "Primary structure is the order of amino acids in one chain.",
+     "B": "Secondary structure is local folding into α-helices and β-sheets.",
+     "C": "Tertiary structure is the overall 3D shape of a single chain."
+    },
+    "key": [
+     "Protein structure"
+    ],
+    "summary": "Quaternary structure joins several chains."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Redox",
+    "why": "The reducing agent is the one that gets oxidised. Carbon goes from −4 in CH₄ to +2 in CO, losing electrons, so the C in CH₄ is the reducing agent.",
+    "wrong": {
+     "A": "H₂ is a product, not a reactant.",
+     "C": "Hydrogen in CH₄ goes from +1 to 0, so it is reduced.",
+     "D": "Oxygen stays at −2 throughout."
+    },
+    "key": [
+     "Oxidation number",
+     "Reducing agent"
+    ],
+    "summary": "C goes from −4 to +2, so it is the reducing agent."
+   },
+   {
+    "n": 11,
+    "answer": "A",
+    "area": "Green chemistry",
+    "why": "Yeast contains enzymes that act as biological catalysts. They give fermentation a pathway with a lower activation energy, so glucose turns into ethanol faster.",
+    "wrong": {
+     "B": "The reactant is glucose; the enzymes are not used up.",
+     "C": "Catalysts do not raise the equilibrium yield, and the ethanol still needs distilling.",
+     "D": "Fermentation always produces carbon dioxide."
+    },
+    "key": [
+     "Fermentation",
+     "Enzymes as catalysts"
+    ],
+    "summary": "Yeast enzymes speed up fermentation."
+   },
+   {
+    "n": 12,
+    "answer": "B",
+    "area": "Organic reactions",
+    "why": "The orange dichromate ion, Cr₂O₇²⁻, oxidises the alcohol. In doing so it is reduced to Cr³⁺, which is green.",
+    "wrong": {
+     "A": "Neither colour matches acidified dichromate and its Cr³⁺ product.",
+     "C": "Purple to brown is seen when permanganate forms MnO₂.",
+     "D": "Pink to colourless matches dilute permanganate being reduced to Mn²⁺."
+    },
+    "key": [
+     "Oxidation of alcohols",
+     "Dichromate test"
+    ],
+    "summary": "Dichromate goes from orange to green."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Biochemistry",
+    "why": "Sucrose is a disaccharide made from one glucose and one fructose. They join through a glycosidic bond, and a water molecule is released.",
+    "wrong": {
+     "A": "Glucose and galactose make lactose.",
+     "C": "Two glucose molecules make maltose.",
+     "D": "Maltose is already a disaccharide."
+    },
+    "key": [
+     "Disaccharides",
+     "Glycosidic bond"
+    ],
+    "summary": "Glucose + fructose → sucrose + water."
+   },
+   {
+    "n": 14,
+    "answer": "D",
+    "area": "Acids and bases",
+    "why": "pH is a log scale: [H⁺] = 10⁻ᵖᴴ. Going from pH 2 (10⁻² M) to pH 4 (10⁻⁴ M) makes [H⁺] 100 times smaller.",
+    "wrong": {
+     "A": "HCl is a strong acid at any dilution; only its concentration has changed.",
+     "B": "A higher pH means a less acidic solution.",
+     "C": "[H⁺] falls, and each pH unit is a factor of 10."
+    },
+    "key": [
+     "pH scale"
+    ],
+    "summary": "Two pH units means a factor of 100."
+   },
+   {
+    "n": 15,
+    "answer": "C",
+    "area": "Galvanic cells",
+    "why": "Silver is reduced (E° = +0.80 V) and zinc is oxidised (E° = −0.76 V). E°cell = E°(cathode) − E°(anode) = 0.80 − (−0.76) = +1.56 V.",
+    "wrong": {
+     "A": "This adds the two potentials without allowing for the zinc being the anode.",
+     "B": "This does not equal 0.80 + 0.76.",
+     "D": "This doubles the silver potential to balance electrons, but E° values are never multiplied."
+    },
+    "key": [
+     "Standard cell potential"
+    ],
+    "summary": "E° = 0.80 − (−0.76) = +1.56 V."
+   },
+   {
+    "n": 16,
+    "answer": "B",
+    "area": "Galvanic cells",
+    "why": "Oxidation takes place at the anode. Zinc has the lower reduction potential, so it gives up electrons: Zn(s) → Zn²⁺(aq) + 2e⁻.",
+    "wrong": {
+     "A": "This is a reduction, and zinc is not reduced in this cell.",
+     "C": "Silver ions are reduced here; silver metal is not oxidised.",
+     "D": "This is the reduction that happens at the cathode."
+    },
+    "key": [
+     "Anode",
+     "Oxidation"
+    ],
+    "summary": "Zinc is oxidised at the anode."
+   },
+   {
+    "n": 17,
+    "answer": "B",
+    "area": "Equilibrium",
+    "why": "In Kc the products go on top and the reactants go on the bottom. Each concentration is raised to the power of its coefficient in the balanced equation. For N₂ + 3H₂ ⇌ 2NH₃ this gives [NH₃]²/([N₂][H₂]³).",
+    "wrong": {
+     "A": "Coefficients must be used as powers, not as multipliers.",
+     "C": "Coefficients must be used as powers, not as multipliers.",
+     "D": "The powers do not match the coefficients in the equation."
+    },
+    "key": [
+     "Equilibrium constant"
+    ],
+    "summary": "Kc = [NH₃]²/([N₂][H₂]³)."
+   },
+   {
+    "n": 18,
+    "answer": "A",
+    "area": "Equilibrium",
+    "why": "At t₁ only the N₂ line jumps up suddenly, so nitrogen was added. The system then shifts right to use up some of it. That is why N₂ and H₂ fall while NH₃ rises.",
+    "wrong": {
+     "B": "Higher pressure from a smaller volume would make all three lines jump at once.",
+     "C": "A temperature change causes no sudden jump, and heating would reduce NH₃ because the reaction is exothermic.",
+     "D": "NH₃ rises gradually with no jump, so none was added."
+    },
+    "key": [
+     "Le Châtelier’s principle",
+     "Concentration–time graphs"
+    ],
+    "summary": "A sudden jump in N₂ alone means N₂ was added."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Energy profiles",
+    "why": "The reactants sit at 40 kJ mol⁻¹ and the products at 20 kJ mol⁻¹, so energy is released. That makes the forward reaction exothermic, and released energy can be written on the product side of the equation.",
+    "wrong": {
+     "B": "The products have less energy than the reactants, so the reaction is exothermic.",
+     "C": "ΔH = 20 − 40 = −20 kJ mol⁻¹, which is negative.",
+     "D": "The activation energy is 100 − 40 = 60 kJ mol⁻¹, which is larger than the 20 kJ mol⁻¹ change."
+    },
+    "key": [
+     "Exothermic reaction",
+     "Enthalpy change"
+    ],
+    "summary": "Products are lower in energy, so energy is released."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Energy profiles",
+    "why": "The reverse reaction starts from the products at 20 kJ mol⁻¹. It must climb to the peak at 100 kJ mol⁻¹. So its activation energy is 100 − 20 = 80 kJ mol⁻¹.",
+    "wrong": {
+     "A": "20 is the energy level of the products, and also the size of ΔH.",
+     "B": "40 is the energy level of the reactants.",
+     "C": "60 is the activation energy of the forward reaction."
+    },
+    "key": [
+     "Activation energy",
+     "Reverse reaction"
+    ],
+    "summary": "100 − 20 = 80 kJ mol⁻¹."
+   }
+  ],
+  "2024|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Chemical equilibrium",
+    "why": "In a closed system, matter is trapped but energy can move in and out. So the water vapour and solids all stay inside, and only heat is exchanged with the surroundings.",
+    "wrong": {
+     "B": "Water vapour is matter and can't escape a closed system.",
+     "C": "Both of these products are matter, so they stay inside.",
+     "D": "Heat can cross, but the solid cannot."
+    },
+    "key": [
+     "Closed system"
+    ],
+    "summary": "Only heat crosses the boundary of a closed system."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Redox",
+    "why": "Work with the sulfate part. Copper is +2 and each oxygen is −2, so 2 + S + 4(−2) = 0, giving S = +6. The water is neutral and doesn't affect the result.",
+    "wrong": {
+     "A": "This ignores the +2 on copper.",
+     "C": "−2 is the oxidation number of oxygen here.",
+     "D": "Sulfur is bonded to more electronegative oxygen, so it must be positive."
+    },
+    "key": [
+     "Oxidation number"
+    ],
+    "summary": "2 + S − 8 = 0, so S = +6."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Electrolysis",
+    "why": "The reaction in an electrolytic cell is non-spontaneous. It needs a power supply to push electrons in the required direction.",
+    "wrong": {
+     "A": "A voltmeter only measures potential difference.",
+     "B": "Salt bridges are used in galvanic cells with separate half-cells.",
+     "D": "The SHE is a reference used to measure electrode potentials."
+    },
+    "key": [
+     "Electrolytic cell"
+    ],
+    "summary": "Electrolytic cells need a power supply."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Polymers",
+    "why": "Polyesters are held together by ester links, –COO–, which contain a C=O group. They form by condensation of diols and dicarboxylic acids.",
+    "wrong": {
+     "B": "Polyethene has only C–C and C–H bonds.",
+     "C": "Polypropene is also a hydrocarbon with no oxygen.",
+     "D": "PTFE contains only carbon and fluorine."
+    },
+    "key": [
+     "Ester link",
+     "Carbonyl group"
+    ],
+    "summary": "The ester link in polyester contains C=O."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Volumetric analysis",
+    "why": "In a titration, a solution of known concentration reacts with a measured volume of another solution. The volumes and the balanced equation then let you calculate the unknown concentration.",
+    "wrong": {
+     "A": "A pH meter or indicator measures pH; that is not the purpose of the method.",
+     "B": "The titrant volume is a measurement you take along the way, not the goal.",
+     "D": "Standard solutions are made by weighing a solid and using a volumetric flask."
+    },
+    "key": [
+     "Titration"
+    ],
+    "summary": "Titration finds an unknown concentration."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Volumetric analysis",
+    "why": "At the equivalence point, the acid and base have reacted in exactly the mole ratio of the balanced equation. None of the analyte is left over.",
+    "wrong": {
+     "A": "pH = pKa is the half-equivalence point of a weak acid or base titration.",
+     "B": "pH is changing most rapidly near the equivalence point.",
+     "C": "The colour change marks the end point, which should be close but isn't the same thing."
+    },
+    "key": [
+     "Equivalence point",
+     "End point"
+    ],
+    "summary": "Equivalence point: the analyte is exactly neutralised."
+   },
+   {
+    "n": 7,
+    "answer": "A",
+    "area": "Green chemistry",
+    "why": "Making a temporary derivative, such as a protecting group, needs extra reagents and creates extra waste. Avoiding these steps is one of the 12 principles of green chemistry.",
+    "wrong": {
+     "B": "Green chemistry aims to increase energy efficiency.",
+     "C": "Catalysts are encouraged because they save energy and materials.",
+     "D": "Atom economy should be as high as possible."
+    },
+    "key": [
+     "Principles of green chemistry"
+    ],
+    "summary": "Avoiding derivatives cuts reagents and waste."
+   },
+   {
+    "n": 8,
+    "answer": "A",
+    "area": "Organic nomenclature",
+    "why": "The chain has four carbon atoms, counting the one in the –COOH group, so the stem is “butan”. A –COOH group makes it a carboxylic acid, with the ending “-oic acid”. The name is butanoic acid.",
+    "wrong": {
+     "B": "A ketone has a C=O in the middle of the chain with no –OH on that carbon.",
+     "C": "An alcohol has an –OH group but no C=O on the same carbon.",
+     "D": "An aldehyde ends in –CHO, not –COOH."
+    },
+    "key": [
+     "Carboxylic acids",
+     "IUPAC naming"
+    ],
+    "summary": "Four carbons with –COOH is butanoic acid."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Polymers",
+    "why": "Melting separates chains from each other; it doesn't break the bonds inside them. PTFE's straight, regular chains pack closely, and its fluorine atoms have more electrons than hydrogen, so the dispersion forces between chains are strong.",
+    "wrong": {
+     "A": "Low reactivity explains PTFE's non-stick behaviour, not its melting point.",
+     "B": "Covalent bonds are not broken when a polymer melts.",
+     "D": "Forces within a chain don't hold separate chains together."
+    },
+    "key": [
+     "Intermolecular forces",
+     "Polymer properties"
+    ],
+    "summary": "Close-packed chains give strong dispersion forces."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Acids and bases",
+    "why": "Ka shows how far an acid ionises in water. A large Ka means more ions at equilibrium and a stronger acid.",
+    "wrong": {
+     "A": "pH depends on concentration as well as strength.",
+     "C": "Ka does not change when the acid is diluted.",
+     "D": "Conjugate pairs appear in the equation, but Ka does not represent them."
+    },
+    "key": [
+     "Acid dissociation constant"
+    ],
+    "summary": "Ka measures acid strength."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Acids and bases",
+    "why": "A Brønsted–Lowry acid is a proton donor. What remains after it loses H⁺ is called its conjugate base.",
+    "wrong": {
+     "A": "Accepting a proton is what a base does.",
+     "B": "The correct term is 'conjugate base', since the two species are a linked pair.",
+     "C": "Accepting a proton would form a conjugate acid."
+    },
+    "key": [
+     "Brønsted–Lowry theory",
+     "Conjugate pairs"
+    ],
+    "summary": "Acid − H⁺ → conjugate base."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Equilibrium",
+    "why": "Products are on the top line of the Kc expression, so they are H₂O and CO₂. Pure liquids are left out of Kc, so the water must be a gas in this reaction. That leaves CO₂(g) as the correct product.",
+    "wrong": {
+     "B": "C₃H₈ is on the bottom line, so it is a reactant.",
+     "C": "Liquid water would not appear in the expression, so the water here must be a gas.",
+     "D": "O₂ is on the bottom line, so it is a reactant."
+    },
+    "key": [
+     "Equilibrium constant",
+     "Heterogeneous equilibrium"
+    ],
+    "summary": "Products go on top, and only gases or solutes appear."
+   },
+   {
+    "n": 13,
+    "answer": "B",
+    "area": "Organic reactions",
+    "why": "Acidified dichromate is an oxidising agent. Heating ethanol, a primary alcohol, under reflux with it gives ethanoic acid. The alcohol gains oxygen and loses hydrogen, so this is oxidation.",
+    "wrong": {
+     "A": "Addition needs a double or triple carbon–carbon bond, which ethanol does not have.",
+     "C": "No atom or group is simply swapped for another here.",
+     "D": "Esterification needs both an alcohol and a carboxylic acid."
+    },
+    "key": [
+     "Oxidation of alcohols"
+    ],
+    "summary": "Dichromate oxidises ethanol to ethanoic acid."
+   },
+   {
+    "n": 14,
+    "answer": "B",
+    "area": "Organic reactions",
+    "why": "Compound X is ethanoic acid, CH₃COOH. Heating a carboxylic acid with an amine joins them with an amide link and releases water. With methylamine this gives CH₃CONHCH₃, N-methylethanamide.",
+    "wrong": {
+     "A": "This is a nitrile, which does not form from an acid and an amine here.",
+     "C": "This is an amine with no C=O group, so it is not an amide.",
+     "D": "This is an amino acid, which does not form in this reaction."
+    },
+    "key": [
+     "Amide formation",
+     "Condensation reaction"
+    ],
+    "summary": "Acid + amine gives an amide and water."
+   },
+   {
+    "n": 15,
+    "answer": "C",
+    "area": "Redox reactions",
+    "why": "In single displacement, one element takes the place of another in a compound. In C, copper metal replaces silver in silver nitrate, and silver metal is left over.",
+    "wrong": {
+     "A": "Two elements join to form one compound, which is a combination reaction.",
+     "B": "An ionic compound separates into its ions, which is dissociation.",
+     "D": "Two compounds swap ions and form a solid, which is double displacement."
+    },
+    "key": [
+     "Single displacement",
+     "Reactivity"
+    ],
+    "summary": "Cu replaces Ag in AgNO₃."
+   },
+   {
+    "n": 16,
+    "answer": "A",
+    "area": "Analytical techniques",
+    "why": "The molecular ion at m/z 86 fits C₅H₁₀O. The peak at 71 is the loss of CH₃ (15), and 43 matches CH₃CO⁺ or C₃H₇⁺. Splitting on either side of the C=O in pentan-2-one gives exactly these fragments.",
+    "wrong": {
+     "B": "Pentan-3-one splits into C₂H₅CO⁺, giving a strong peak at 57, not 43 and 71.",
+     "C": "Pentan-1-ol has a molar mass of 88, not 86.",
+     "D": "Pentanal would show peaks linked to its CHO group, such as 29 and 44."
+    },
+    "key": [
+     "Mass spectrometry",
+     "Fragmentation"
+    ],
+    "summary": "Peaks at 43 and 71 show a CH₃CO–C₃H₇ structure."
+   },
+   {
+    "n": 17,
+    "answer": "D",
+    "area": "Electrolysis",
+    "why": "At the cathode, Na⁺ and water compete to be reduced. Water is much easier to reduce, so hydrogen forms: 2H₂O + 2e⁻ → H₂ + 2OH⁻.",
+    "wrong": {
+     "A": "Chlorine forms at the anode by oxidation of Cl⁻.",
+     "B": "Sodium metal forms only from molten NaCl, not from a solution.",
+     "C": "Oxygen would be an anode product."
+    },
+    "key": [
+     "Electrolysis of brine"
+    ],
+    "summary": "Water is reduced to H₂ at the cathode."
+   },
+   {
+    "n": 18,
+    "answer": "D",
+    "area": "Galvanic cells",
+    "why": "The biggest voltage comes from pairing the highest and lowest reduction potentials. Half-cell 4 uses Fe³⁺/Fe²⁺ (+0.77 V) and half-cell 3 uses Al³⁺/Al (about −1.7 V). The difference is about 2.4 V.",
+    "wrong": {
+     "A": "Both copper and Fe³⁺ have positive potentials, so the gap is small.",
+     "B": "Copper with Fe²⁺/Fe (−0.44 V) gives less than 1 V.",
+     "C": "Fe²⁺/Fe and Al³⁺/Al are both negative, giving about 1.2 V."
+    },
+    "key": [
+     "Standard electrode potentials"
+    ],
+    "summary": "Fe³⁺/Fe²⁺ with Al³⁺/Al gives the largest gap."
+   },
+   {
+    "n": 19,
+    "answer": "C",
+    "area": "Organic reactions",
+    "why": "Hydrolysis uses water to split the ester link. One side becomes a carboxylic acid and the other becomes an alcohol, reversing esterification.",
+    "wrong": {
+     "A": "Water is used up in hydrolysis, not formed.",
+     "B": "Amines come from hydrolysing amides.",
+     "D": "Aldehydes come from oxidising primary alcohols."
+    },
+    "key": [
+     "Ester hydrolysis"
+    ],
+    "summary": "Ester + water → carboxylic acid + alcohol."
+   },
+   {
+    "n": 20,
+    "answer": "B",
+    "area": "Acids and bases",
+    "why": "A polyprotic acid can give away more than one proton per molecule. H₃PO₄ has three ionisable hydrogens and loses them one step at a time.",
+    "wrong": {
+     "A": "NH₃ is a weak base.",
+     "C": "Ammonium phosphate is a salt, not an acid molecule with several protons to give.",
+     "D": "Only the hydrogen in ethanoic acid's COOH group ionises, so it is monoprotic."
+    },
+    "key": [
+     "Polyprotic acids"
+    ],
+    "summary": "H₃PO₄ can donate three protons."
+   }
+  ],
+  "2022|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Polymers",
+    "why": "Ethene has a C=C double bond. It opens up so that each molecule can link to the next, and no atoms are lost. That makes it addition polymerisation.",
+    "wrong": {
+     "B": "Elimination forms a double bond; here it is used up.",
+     "C": "Substitution swaps one atom or group for another.",
+     "D": "Condensation releases a small molecule such as water."
+    },
+    "key": [
+     "Addition polymerisation"
+    ],
+    "summary": "C=C bonds open and link with nothing lost."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Organic chemistry",
+    "why": "Structural isomers contain the same number of each type of atom but are joined up differently. Butane and methylpropane, both C₄H₁₀, are an example.",
+    "wrong": {
+     "A": "The same molecular formula means the same molar mass.",
+     "B": "Molecular mass is also identical.",
+     "C": "The empirical formula comes from the molecular formula, so it is the same too."
+    },
+    "key": [
+     "Structural isomers"
+    ],
+    "summary": "Same formula, different arrangement of atoms."
+   },
+   {
+    "n": 3,
+    "answer": "B",
+    "area": "Redox",
+    "why": "Iron goes from 0 to +2, so Fe is oxidised. Copper goes from +2 to 0, so the Cu²⁺ ion takes the electrons and is the oxidising agent.",
+    "wrong": {
+     "A": "Cu metal is a product; the oxidising agent is the Cu²⁺ ion.",
+     "C": "Fe²⁺ is formed by the reaction, not oxidised, and Cu is a product.",
+     "D": "Fe metal is oxidised, not Fe²⁺."
+    },
+    "key": [
+     "Oxidising agent",
+     "Oxidation number"
+    ],
+    "summary": "Fe loses electrons to Cu²⁺."
+   },
+   {
+    "n": 4,
+    "answer": "B",
+    "area": "Biochemistry",
+    "why": "A glycosidic bond links two sugars. Glucose and galactose are both monosaccharides, and they join to make lactose with the loss of water.",
+    "wrong": {
+     "A": "Neither lysine (an amino acid) nor aniline (an amine) is a sugar.",
+     "C": "An alcohol and a carboxylic acid make an ester.",
+     "D": "Glycerol and sodium hydroxide are not sugars; they are linked with soap making."
+    },
+    "key": [
+     "Glycosidic bond"
+    ],
+    "summary": "Two monosaccharides join by a glycosidic bond."
+   },
+   {
+    "n": 5,
+    "answer": "D",
+    "area": "Stoichiometry",
+    "why": "5 mol of O₂ is needed per mole of P₄, so O₂ is limiting. n(P₄O₁₀) = 0.200 ÷ 5 = 0.0400 mol, which is 0.0400 × 283.9 = 11.4 g. Yield = 10.0 ÷ 11.4 × 100 = 88.0%.",
+    "wrong": {
+     "A": "This does not compare the 10.0 g made with the 11.4 g possible.",
+     "B": "This is 0.0352 mol of product written as a percentage.",
+     "C": "This treats P₄ as limiting, so the theoretical yield is five times too large."
+    },
+    "key": [
+     "Limiting reagent",
+     "Percentage yield"
+    ],
+    "summary": "O₂ limits: 10.0 / 11.36 = 88.0%."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Chemical equilibrium",
+    "why": "The forward reaction is endothermic (ΔH > 0), so cooling shifts the equilibrium left, towards A. The starting ratio A:B is 2.8:1.2, or 7:3. The new ratio must have more A than this, and only 8:2 does.",
+    "wrong": {
+     "B": "This has less A than before, which would need heating.",
+     "C": "This reverses the starting ratio and favours B.",
+     "D": "This is a big shift to B, the opposite of what cooling does."
+    },
+    "key": [
+     "Le Châtelier's principle"
+    ],
+    "summary": "Cooling an endothermic reaction favours the reactant A."
+   },
+   {
+    "n": 7,
+    "answer": "D",
+    "area": "Organic reactions",
+    "why": "An ester forms when an alcohol reacts with a carboxylic acid. An amide forms when an amine reacts with a carboxylic acid. The compound that both reactions share is the carboxylic acid.",
+    "wrong": {
+     "A": "Ketones do not form esters with alcohols.",
+     "B": "Alkenes undergo addition reactions and do not form esters or amides this way.",
+     "C": "Aldehydes do not form esters or amides directly in these pathways."
+    },
+    "key": [
+     "Esterification",
+     "Amide formation"
+    ],
+    "summary": "Acid + alcohol → ester; acid + amine → amide."
+   },
+   {
+    "n": 9,
+    "answer": "A",
+    "area": "Organic naming",
+    "why": "The longest chain has four carbons, so the parent is butane. The halogens are on carbons 2 and 3. The numbering ties from either end, so the one first in the alphabet, chloro, gets the lower number: 2-chloro-3-fluorobutane.",
+    "wrong": {
+     "B": "Chloro comes before fluoro alphabetically, so it should get the 2.",
+     "C": "This uses ethane as the parent instead of the longest chain.",
+     "D": "The two 'methyl' groups are part of the four-carbon chain."
+    },
+    "key": [
+     "IUPAC naming",
+     "Longest chain"
+    ],
+    "summary": "2-chloro-3-fluorobutane follows the alphabetical tie-break."
+   },
+   {
+    "n": 10,
+    "answer": "B",
+    "area": "Acids and bases",
+    "why": "A weak acid indicator has one colour as HIn and another as In⁻. The midpoint of the change is when there are equal amounts of each. At that point pH = pKa of the indicator.",
+    "wrong": {
+     "A": "The colour depends on the ratio of In⁻ to HIn, not In⁻ to H⁺.",
+     "C": "[H⁺] = [OH⁻] describes a neutral solution.",
+     "D": "Comparing HIn with OH⁻ does not set the colour."
+    },
+    "key": [
+     "Indicators",
+     "pH = pKa"
+    ],
+    "summary": "At the midpoint, [In⁻] = [HIn]."
+   },
+   {
+    "n": 11,
+    "answer": "D",
+    "area": "Galvanic cells",
+    "why": "Copper has the higher reduction potential, so the copper half-cell is where reduction occurs. As Cu²⁺ is used up there, positive ions are needed to keep the charge balanced. K⁺ ions from the KNO₃ salt bridge move in.",
+    "wrong": {
+     "A": "Zinc ions are produced in the oxidation half-cell; the salt bridge supplies K⁺.",
+     "B": "Nitrate ions are negative and move to the oxidation half-cell.",
+     "C": "Copper ions are already in the reduction half-cell and are used up there."
+    },
+    "key": [
+     "Salt bridge",
+     "Charge balance"
+    ],
+    "summary": "Cations (K⁺) move towards the cathode."
+   },
+   {
+    "n": 12,
+    "answer": "D",
+    "area": "Galvanic cells",
+    "why": "Zinc is more reactive than copper, so it is oxidised: Zn → Zn²⁺ + 2e⁻. The electrons flow through the wire to the other electrode, where Cu²⁺ ions accept them.",
+    "wrong": {
+     "A": "Zinc is the anode, but an anode loses electrons.",
+     "B": "Zinc is the anode, and in this cell it is the negative electrode.",
+     "C": "Zinc is negative, but it is oxidised, not reduced."
+    },
+    "key": [
+     "Anode",
+     "Oxidation"
+    ],
+    "summary": "Zinc is oxidised and gives electrons to Cu²⁺."
+   },
+   {
+    "n": 13,
+    "answer": "C",
+    "area": "Acids and bases",
+    "why": "[H⁺] = 10⁻³·² = 6.3 × 10⁻⁴ M. For a weak acid, Ka ≈ [H⁺]² ÷ [HA] = (6.3 × 10⁻⁴)² ÷ 0.12 = 3.3 × 10⁻⁶.",
+    "wrong": {
+     "A": "This is [H⁺] ÷ 0.12, which forgets to square [H⁺].",
+     "B": "This is just [H⁺].",
+     "D": "This is [H⁺]² without dividing by 0.12."
+    },
+    "key": [
+     "Ka of a weak acid"
+    ],
+    "summary": "Ka = (10⁻³·²)² / 0.12 = 3.3 × 10⁻⁶."
+   },
+   {
+    "n": 14,
+    "answer": "C",
+    "area": "Mass spectrometry",
+    "why": "The molecular ion at m/z 72 matches both butanone and butanal, C₄H₈O. The strongest peak, at 43, is CH₃CO⁺, formed when a ketone breaks next to its C=O group. The peak at 57 comes from losing a CH₃ group, which also fits butanone.",
+    "wrong": {
+     "A": "Butanal also has a mass of 72, but its strongest peak is expected at 44, not 43.",
+     "B": "Butanol has a molar mass of 74.",
+     "D": "Butanoic acid has a molar mass of 88."
+    },
+    "key": [
+     "Molecular ion",
+     "Fragmentation"
+    ],
+    "summary": "M = 72 with a base peak at 43 is butanone."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Functional groups",
+    "why": "At the right-hand end, one carbon has both a C=O and an –OH. Together these make a carboxyl group, –COOH. All amino acids contain an amine group and a carboxyl group.",
+    "wrong": {
+     "B": "The –OH is attached to a C=O carbon, so it is part of a carboxyl group.",
+     "C": "There is no –CH₃ group at the end of any chain.",
+     "D": "A ketone has a C=O between two carbon atoms, but here the carbon is bonded to –OH."
+    },
+    "key": [
+     "Amino acids",
+     "Carboxyl group"
+    ],
+    "summary": "C=O and –OH on one carbon is –COOH."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Redox",
+    "why": "The oxidation numbers must add up to the ion's charge. Mn + 4(−2) = −1, so Mn = +7.",
+    "wrong": {
+     "A": "This does not balance the −8 from four oxygens.",
+     "B": "+2 is manganese in Mn²⁺, which permanganate forms when it is reduced in acid.",
+     "D": "This ignores the 1− charge on the ion."
+    },
+    "key": [
+     "Oxidation number"
+    ],
+    "summary": "Mn − 8 = −1, so Mn = +7."
+   },
+   {
+    "n": 17,
+    "answer": "C",
+    "area": "Redox",
+    "why": "A redox reaction needs oxidation numbers to change. Chlorine starts at 0 in Cl₂ and ends at −1 in HCl and +1 in HClO. It is both reduced and oxidised, which is called disproportionation.",
+    "wrong": {
+     "A": "This is decomposition; Ca, C and O keep the same oxidation numbers.",
+     "B": "No element changes oxidation number when CaO reacts with water.",
+     "D": "This is neutralisation, which only transfers a proton."
+    },
+    "key": [
+     "Redox",
+     "Disproportionation"
+    ],
+    "summary": "Chlorine goes from 0 to both −1 and +1."
+   },
+   {
+    "n": 18,
+    "answer": "C",
+    "area": "Equilibrium",
+    "why": "Put the products on top and the reactant on the bottom. Water is the solvent and its concentration is almost constant, so it is left out. This gives K_b = [NH₄⁺][OH⁻]/[NH₃].",
+    "wrong": {
+     "A": "Products and reactants are upside down, and water should be left out.",
+     "B": "Products and reactants are upside down, and water should be left out.",
+     "D": "Water should be left out, and NH₃ is missing from the bottom."
+    },
+    "key": [
+     "Base dissociation constant"
+    ],
+    "summary": "K_b = [NH₄⁺][OH⁻]/[NH₃]."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Galvanic cells",
+    "why": "The metal that is oxidised is the stronger reducing agent. In cells 1 and 2, Q is oxidised, and R (1.18 V) sits further below Q than S does (0.72 V). In cell 3, T is oxidised by Q²⁺, so T is stronger than Q. The order is T > Q > S > R.",
+    "wrong": {
+     "B": "Q is oxidised in the cell with S, so Q must come before S.",
+     "C": "This puts R first, but R⁺ is the most easily reduced, so R is the weakest.",
+     "D": "T must be ahead of Q because T is oxidised in cell 3."
+    },
+    "key": [
+     "Reducing agents",
+     "Electrochemical series"
+    ],
+    "summary": "The more easily a metal is oxidised, the stronger a reducing agent it is."
+   },
+   {
+    "n": 20,
+    "answer": "A",
+    "area": "Polymers",
+    "why": "In structure 1 the methyl groups alternate regularly above and below the chain, which is the syndiotactic form (the paper calls it “syntactic”). In structure 2 they are placed with no regular pattern, which is atactic. An isotactic chain would have them all on the same side.",
+    "wrong": {
+     "B": "In structure 1 the groups are not all on the same side, so it is not isotactic.",
+     "C": "Structure 1 is not isotactic, and structure 2 has no regular pattern.",
+     "D": "The two names have been swapped."
+    },
+    "key": [
+     "Tacticity",
+     "Polypropene"
+    ],
+    "summary": "Alternating is syndiotactic; random is atactic."
+   }
+  ],
+  "2021|Paper 1": [
+   {
+    "n": 1,
+    "answer": "A",
+    "area": "Physical and chemical change",
+    "why": "Melting changes the state from solid to liquid without making a new substance, so it is physical. Cooling the liquid turns it back to a solid, so it is reversible.",
+    "wrong": {
+     "B": "No new substance forms, so it isn't a chemical change.",
+     "C": "It is physical, but freezing reverses it.",
+     "D": "It is neither chemical nor irreversible."
+    },
+    "key": [
+     "Physical change"
+    ],
+    "summary": "Melting is physical and reversible."
+   },
+   {
+    "n": 2,
+    "answer": "B",
+    "area": "Biochemistry",
+    "why": "Hydrogen bonds between the C=O and N–H of peptide groups along one chain fold it into α-helices and β-sheets. These regular shapes are the secondary structure.",
+    "wrong": {
+     "A": "Primary structure is just the sequence held by peptide bonds.",
+     "C": "Tertiary structure depends mainly on interactions between side chains (R groups).",
+     "D": "Quaternary structure is about several chains fitting together."
+    },
+    "key": [
+     "Secondary structure",
+     "Hydrogen bonding"
+    ],
+    "summary": "Peptide-group hydrogen bonds give secondary structure."
+   },
+   {
+    "n": 3,
+    "answer": "C",
+    "area": "Electrolysis",
+    "why": "The positive electrode is the anode, where oxidation happens. Sulfate ions are very hard to oxidise, so water is oxidised instead: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+    "wrong": {
+     "A": "Copper forms at the negative electrode by reduction.",
+     "B": "Hydrogen would be a reduction product, formed at the negative electrode.",
+     "D": "Sulfate is not converted to SO₂ at the anode."
+    },
+    "key": [
+     "Anode reactions",
+     "Oxidation of water"
+    ],
+    "summary": "Water is oxidised to O₂ at the anode."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Organic chemistry",
+    "why": "The hydrophilic end of a soap ion is a charged carboxylate group, –COO⁻. It is attracted to Ca²⁺ in hard water, and together they form an insoluble calcium salt, or scum. This leaves less soap for cleaning.",
+    "wrong": {
+     "B": "The hydrophobic tail is an uncharged hydrocarbon and does not react with Ca²⁺.",
+     "C": "The solid formed is a calcium salt, not a fatty acid.",
+     "D": "This has the wrong end of the soap and the wrong product."
+    },
+    "key": [
+     "Soap structure",
+     "Hard water"
+    ],
+    "summary": "The –COO⁻ end forms insoluble calcium salts."
+   },
+   {
+    "n": 5,
+    "answer": "C",
+    "area": "Acids and bases",
+    "why": "Concentration and strength are separate ideas. 10.0 M is a lot of acid in each litre, so it is concentrated. Ethanoic acid only partly ionises, so it is weak.",
+    "wrong": {
+     "A": "10.0 M is far from dilute.",
+     "B": "It is neither dilute nor strong.",
+     "D": "It is concentrated, but it does not fully ionise."
+    },
+    "key": [
+     "Strength versus concentration"
+    ],
+    "summary": "10.0 M ethanoic acid is concentrated but weak."
+   },
+   {
+    "n": 6,
+    "answer": "A",
+    "area": "Periodic trends",
+    "why": "Halogens are in group 17 and have seven valence electrons. Gaining just one gives them a full outer shell, so they attract electrons strongly.",
+    "wrong": {
+     "B": "Noble gases already have full outer shells.",
+     "C": "Alkali metals lose their single valence electron easily.",
+     "D": "Alkaline earth metals tend to lose two electrons."
+    },
+    "key": [
+     "Electronegativity",
+     "Halogens"
+    ],
+    "summary": "Halogens need one electron for a full shell."
+   },
+   {
+    "n": 7,
+    "answer": "D",
+    "area": "Organic chemistry",
+    "why": "An amide has a carbonyl carbon bonded directly to nitrogen, –CO–N–. CH₃CONHCH₃ (N-methylethanamide) has this group.",
+    "wrong": {
+     "A": "CH₃CH₂CN is a nitrile, with a C≡N bond.",
+     "B": "CH₃CH₂NH₂ is an amine with no C=O.",
+     "C": "This is ammonium ethanoate, an ionic salt."
+    },
+    "key": [
+     "Functional groups",
+     "Amides"
+    ],
+    "summary": "An amide contains –CO–NH–."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Fuel cells",
+    "why": "The diagram shows H⁺ ions in the electrolyte between the electrodes. An electrolyte that contains and carries H⁺ ions is acidic. Hydrogen is oxidised to H⁺ at the anode, and the H⁺ joins with oxygen to make water at the cathode.",
+    "wrong": {
+     "A": "The gas leaving on the hydrogen side is excess fuel, but this does not describe the electrolyte.",
+     "B": "An alkaline cell would have OH⁻ ions in the electrolyte.",
+     "D": "Alkaline conditions mean OH⁻ ions carry the charge, not H⁺."
+    },
+    "key": [
+     "Hydrogen fuel cell",
+     "Electrolyte"
+    ],
+    "summary": "H⁺ in the electrolyte means acidic conditions."
+   },
+   {
+    "n": 9,
+    "answer": "D",
+    "area": "Intermolecular forces",
+    "why": "Alkanes are non-polar, so only dispersion forces act between their molecules. Longer chains have more electrons and more contact area, which makes these forces stronger and raises the boiling point.",
+    "wrong": {
+     "A": "Alkanes have no hydrogen bonds, and boiling does not act within molecules.",
+     "B": "Hydrogen bonding needs H attached to N, O or F.",
+     "C": "Boiling separates molecules from each other, so the forces between them matter."
+    },
+    "key": [
+     "Dispersion forces",
+     "Boiling point"
+    ],
+    "summary": "Longer alkanes have stronger dispersion forces between molecules."
+   },
+   {
+    "n": 10,
+    "answer": "C",
+    "area": "Chemical equilibrium",
+    "why": "Raising the pressure favours the side with fewer gas molecules. For 2SO₂ + O₂ ⇌ 2SO₃ there are 3 moles of gas on the left and 2 on the right, so it shifts right.",
+    "wrong": {
+     "A": "There is 1 mole on the left and 2 on the right, so it shifts left.",
+     "B": "There are 2 moles on the left and 3 on the right, so it shifts left.",
+     "D": "Both sides have 2 moles, so pressure has no effect on its position."
+    },
+    "key": [
+     "Le Châtelier's principle",
+     "Pressure"
+    ],
+    "summary": "Higher pressure favours fewer moles of gas."
+   },
+   {
+    "n": 11,
+    "answer": "B",
+    "area": "Biochemistry",
+    "why": "Enzymes hold the reactants in an active site and provide a different reaction pathway. This pathway has a lower activation energy, so more collisions succeed and the reaction is faster.",
+    "wrong": {
+     "A": "Denaturing stops an enzyme from working.",
+     "C": "This is a limitation of enzymes, not the reason they catalyse.",
+     "D": "Catalysts do not change the equilibrium constant."
+    },
+    "key": [
+     "Enzymes",
+     "Activation energy"
+    ],
+    "summary": "Enzymes work by lowering activation energy."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Green chemistry",
+    "why": "Green chemistry aims to use raw materials that can be replaced and to create as little waste as possible. Unwanted products are waste, so good processes keep them to a minimum.",
+    "wrong": {
+     "B": "The waste to reduce is unwanted product, not 'unwanted reactants'.",
+     "C": "Non-renewable raw materials run out, which goes against the principles.",
+     "D": "Neither part of this matches the green chemistry principles."
+    },
+    "key": [
+     "Principles of green chemistry"
+    ],
+    "summary": "Renewable inputs and less waste."
+   },
+   {
+    "n": 13,
+    "answer": "D",
+    "area": "Infrared spectroscopy",
+    "why": "There is a very broad dip from about 3300 to 2500 cm⁻¹, which is typical of the O–H in a carboxylic acid. There is also a sharp, strong dip near 1700 cm⁻¹ from C=O. Together these show a carboxylic acid.",
+    "wrong": {
+     "A": "An ester has a C=O dip but no broad O–H dip.",
+     "B": "A ketone has a C=O dip but no broad O–H dip.",
+     "C": "An alcohol has an O–H dip centred near 3300 cm⁻¹ and no C=O dip."
+    },
+    "key": [
+     "O–H absorption",
+     "C=O absorption"
+    ],
+    "summary": "Broad O–H plus C=O means a carboxylic acid."
+   },
+   {
+    "n": 14,
+    "answer": "B",
+    "area": "Acids and bases",
+    "why": "A larger Ka means a stronger acid. From largest to smallest: chloroethanoic (1.40 × 10⁻³), hydrofluoric (7.20 × 10⁻⁴), nitrous (4.00 × 10⁻⁴), ethanoic (1.76 × 10⁻⁵).",
+    "wrong": {
+     "A": "Ethanoic acid has the smallest Ka, so it belongs last.",
+     "C": "This order runs from weakest to strongest.",
+     "D": "Ethanoic is the weakest and chloroethanoic the strongest, so the ends are reversed."
+    },
+    "key": [
+     "Ka and acid strength"
+    ],
+    "summary": "Larger Ka means a stronger acid."
+   },
+   {
+    "n": 15,
+    "answer": "D",
+    "area": "Intermolecular forces",
+    "why": "All four molecules have five carbons, so their dispersion forces are similar. Pentan-1-ol has an O–H group and can hydrogen bond, which is the strongest intermolecular force here, so it boils highest.",
+    "wrong": {
+     "A": "Pentane is non-polar and has only dispersion forces.",
+     "B": "Pentanal has dipole–dipole forces but cannot hydrogen bond to itself.",
+     "C": "Pent-1-ene is almost non-polar, so it has mainly dispersion forces."
+    },
+    "key": [
+     "Hydrogen bonding",
+     "Boiling point"
+    ],
+    "summary": "The O–H group gives the alcohol the highest boiling point."
+   },
+   {
+    "n": 16,
+    "answer": "C",
+    "area": "Stoichiometry",
+    "why": "2 mol of ethanoic acid reacts with 1 mol of MgCO₃. 8.0 mol of acid needs only 4.0 mol of carbonate, so the acid is limiting and up to 4.0 mol of product can form. Yield = 3.5 ÷ 4.0 × 100 ≈ 88%.",
+    "wrong": {
+     "A": "This is 3.5 ÷ 8.0, which ignores the 2:1 ratio.",
+     "B": "This is 3.5 ÷ 6.0, which treats MgCO₃ as limiting.",
+     "D": "100% would need 4.0 mol of product."
+    },
+    "key": [
+     "Limiting reagent",
+     "Percentage yield"
+    ],
+    "summary": "3.5 / 4.0 ≈ 88%."
+   },
+   {
+    "n": 17,
+    "answer": "B",
+    "area": "Acids and bases",
+    "why": "At 25 °C, Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴. So [H⁺] = 1.0 × 10⁻¹⁴ ÷ (1.2 × 10⁻³) = 8.3 × 10⁻¹² M.",
+    "wrong": {
+     "A": "This is impossibly large for a concentration.",
+     "C": "This has the right digits but the wrong power of ten.",
+     "D": "This multiplies Kw by [OH⁻] instead of dividing."
+    },
+    "key": [
+     "Kw"
+    ],
+    "summary": "[H⁺] = Kw / [OH⁻] = 8.3 × 10⁻¹² M."
+   },
+   {
+    "n": 18,
+    "answer": "B",
+    "area": "Organic reactions",
+    "why": "Water adds across the C=C bond. By Markovnikov's rule, H goes to the carbon that already has more hydrogens, and OH goes to the more substituted carbon. This gives 2-methylbutan-2-ol, (CH₃)₂C(OH)CH₂CH₃.",
+    "wrong": {
+     "A": "A ketone would need an oxidation step.",
+     "C": "This is the minor product, with OH on the less substituted carbon.",
+     "D": "A diol has two OH groups, but one water molecule adds only one."
+    },
+    "key": [
+     "Hydration of alkenes",
+     "Markovnikov's rule"
+    ],
+    "summary": "OH adds to the more substituted carbon."
+   },
+   {
+    "n": 19,
+    "answer": "A",
+    "area": "Green chemistry",
+    "why": "A catalyst lowers the activation energy. Fermentation can then run quickly at mild temperatures, so less energy has to be supplied.",
+    "wrong": {
+     "B": "A catalyst makes the reaction faster, not slower.",
+     "C": "Less energy is needed, not more.",
+     "D": "Both parts are the opposite of what a catalyst does."
+    },
+    "key": [
+     "Catalysts",
+     "Biofuel"
+    ],
+    "summary": "A catalyst means less energy and a faster rate."
+   },
+   {
+    "n": 20,
+    "answer": "B",
+    "area": "Functional groups",
+    "why": "An ester linkage is a C=O carbon that is also bonded to an oxygen joined to another carbon, –COO–C. Only the loop in B includes the C=O, the single-bonded oxygen and the CH₃ group.",
+    "wrong": {
+     "A": "This loop has only O–CH₃ and leaves out the C=O.",
+     "C": "This C=O is next to an N–H, so it is part of an amide link.",
+     "D": "This is a carboxylic acid group, –COOH."
+    },
+    "key": [
+     "Ester linkage",
+     "Amide linkage"
+    ],
+    "summary": "Ester = C=O plus –O–C."
+   }
+  ],
+  "2020|Paper 1": [
+   {
+    "n": 1,
+    "answer": "D",
+    "area": "Equilibrium",
+    "why": "The bottle is sealed, so the water and its vapour reach a dynamic equilibrium. The level stays constant because water evaporates and condenses at the same rate. Both processes are still happening, so the rate is not zero.",
+    "wrong": {
+     "A": "The water level would rise if condensation were faster.",
+     "B": "The water level would fall if evaporation were faster.",
+     "C": "The particles keep moving, so evaporation and condensation never stop."
+    },
+    "key": [
+     "Dynamic equilibrium"
+    ],
+    "summary": "Equal rates, but not zero."
+   },
+   {
+    "n": 2,
+    "answer": "D",
+    "area": "Redox reactions",
+    "why": "Magnesium goes from Mg to Mg²⁺ by losing two electrons, so it is oxidised. The electrons it gives away reduce the silver ions. That makes magnesium the reducing agent.",
+    "wrong": {
+     "A": "Silver ions are reduced, but that makes them the oxidising agent.",
+     "B": "Silver ions gain electrons, so they are reduced.",
+     "C": "Magnesium loses electrons, so it is oxidised."
+    },
+    "key": [
+     "Oxidation and reduction",
+     "Reducing agent"
+    ],
+    "summary": "Mg loses electrons and reduces Ag⁺."
+   },
+   {
+    "n": 3,
+    "answer": "A",
+    "area": "Polymers",
+    "why": "Many molecules with a C=C double bond join into one long chain. The double bond opens to link the units, and nothing is lost. This is addition polymerisation.",
+    "wrong": {
+     "B": "Hydrolysis uses water to break a molecule apart.",
+     "C": "Esterification joins an alcohol and a carboxylic acid.",
+     "D": "Condensation would release a small molecule such as water."
+    },
+    "key": [
+     "Addition polymerisation"
+    ],
+    "summary": "C=C opens and no small molecule is lost."
+   },
+   {
+    "n": 4,
+    "answer": "A",
+    "area": "Functional groups",
+    "why": "The –OH group on the ring is an alcohol-type (hydroxyl) group. The other side group is C=O joined to –OCH₃, which is an ester.",
+    "wrong": {
+     "B": "A ketone has carbon on both sides of the C=O, but here one side is oxygen.",
+     "C": "An aldehyde has a hydrogen on the C=O carbon.",
+     "D": "A carboxylic acid has –OH on the C=O carbon, not –OCH₃."
+    },
+    "key": [
+     "Ester",
+     "Hydroxyl group"
+    ],
+    "summary": "–OH plus –COOCH₃: alcohol and ester."
+   },
+   {
+    "n": 5,
+    "answer": "B",
+    "area": "Equilibrium",
+    "why": "A small K_c means mostly reactants, so the equilibrium lies to the left. The smallest value belongs to the dissolving of silver iodate, at 3.0 × 10⁻⁸. So its equilibrium lies furthest to the left.",
+    "wrong": {
+     "A": "Its K_c is above 1, so the products are favoured.",
+     "C": "Its K_c of 4.0 × 10⁻⁴ is much larger.",
+     "D": "6.3 × 10⁻⁸ is small but still about twice the value in B."
+    },
+    "key": [
+     "Equilibrium constant"
+    ],
+    "summary": "Smallest K_c means furthest left."
+   },
+   {
+    "n": 6,
+    "answer": "D",
+    "area": "Galvanic cells",
+    "why": "Zinc is the anode (E° = −0.76 V) and copper is the cathode (E° = +0.34 V). The cell potential is E°(cathode) − E°(anode) = 0.34 − (−0.76) = +1.10 V.",
+    "wrong": {
+     "A": "The electrode values were subtracted the wrong way round.",
+     "B": "−0.42 comes from adding −0.76 and 0.34.",
+     "C": "0.34 V is the value for the copper half-cell alone."
+    },
+    "key": [
+     "Standard electrode potential"
+    ],
+    "summary": "0.34 + 0.76 = +1.10 V."
+   },
+   {
+    "n": 7,
+    "answer": "B",
+    "area": "Acids",
+    "why": "Compare how much of each acid ionises. H₂SO₄ gives more H⁺ (0.10 M) than its own concentration, so it is strongest. H₃PO₄ gives about 0.013 M from 0.020 M, CH₃COOH about 0.0016 M from 0.10 M, and HCN only 0.00001 M from 0.15 M.",
+    "wrong": {
+     "A": "HCN has a much higher pH than ethanoic acid, even at a higher concentration, so it is weaker.",
+     "C": "HCN has the highest pH, so it is the weakest acid, not the strongest.",
+     "D": "This is exactly the reverse order, from weakest to strongest."
+    },
+    "key": [
+     "Acid strength",
+     "Degree of ionisation"
+    ],
+    "summary": "More ionisation means a stronger acid."
+   },
+   {
+    "n": 8,
+    "answer": "C",
+    "area": "Organic reactions",
+    "why": "Hydrogen carbonate reacts with acids to give carbon dioxide, water and a salt. Of the four choices, only a carboxylic acid is acidic enough. Fizzing with NaHCO₃ is a standard test for this group.",
+    "wrong": {
+     "A": "Amines are bases, so they do not release CO₂.",
+     "B": "Haloalkanes are not acidic.",
+     "D": "Alcohols are far too weakly acidic to react."
+    },
+    "key": [
+     "Carboxylic acids",
+     "Chemical tests"
+    ],
+    "summary": "Fizzing with NaHCO₃ shows a carboxylic acid."
+   },
+   {
+    "n": 9,
+    "answer": "C",
+    "area": "Equilibrium",
+    "why": "There are two moles of gas on the left and one on the right. Higher pressure pushes the system towards fewer gas particles, so more phosgene forms. K_c changes only with temperature, so it stays the same.",
+    "wrong": {
+     "A": "Removing Cl₂ shifts the system left, which lowers the yield.",
+     "B": "A catalyst speeds up both directions equally and does not change the yield.",
+     "D": "The reaction is exothermic, so cooling increases the yield, and it also changes K_c."
+    },
+    "key": [
+     "Le Châtelier’s principle",
+     "Equilibrium constant"
+    ],
+    "summary": "Higher pressure favours fewer gas moles; K_c is unchanged."
+   },
+   {
+    "n": 10,
+    "answer": "D",
+    "area": "Electrolytic cells",
+    "why": "A power source is needed, so the reaction is non-spontaneous. Oxidation always happens at the anode, where silver dissolves. Electrons flow through the wire from the negative terminal to the negative electrode, the fork.",
+    "wrong": {
+     "A": "The reaction needs a power source, so it is not spontaneous.",
+     "B": "The reaction is not spontaneous, and electrons do not travel through the electrolyte.",
+     "C": "In an electrolytic cell the anode is positive, and electrons do not travel through the electrolyte."
+    },
+    "key": [
+     "Electroplating",
+     "Anode and cathode"
+    ],
+    "summary": "Non-spontaneous, with oxidation at the anode."
+   },
+   {
+    "n": 11,
+    "answer": "B",
+    "area": "Indicators",
+    "why": "Bromocresol green changes colour between about pH 3.8 and 5.4. It is yellow below that range and blue above it. At pH 9.6 the solution is well above the range, so it is blue.",
+    "wrong": {
+     "A": "Pink is the colour of a different indicator, phenolphthalein, in base.",
+     "C": "Green appears only within the changeover range.",
+     "D": "Yellow appears only in more acidic solutions, below about pH 3.8."
+    },
+    "key": [
+     "Acid–base indicators"
+    ],
+    "summary": "Above pH 5.4 it is blue."
+   },
+   {
+    "n": 12,
+    "answer": "A",
+    "area": "Organic nomenclature",
+    "why": "The longest chain through the double bond has five carbons, and the double bond starts at carbon 2, so it is 2-pentene. The CH₃ and CH₂CH₃ groups are on the same side of the double bond, which makes it cis.",
+    "wrong": {
+     "B": "Trans would have the two carbon groups on opposite sides.",
+     "C": "The name must be based on the longest chain, which has five carbons.",
+     "D": "The name must be based on the longest chain, and the groups are on the same side."
+    },
+    "key": [
+     "Geometric isomers",
+     "IUPAC naming"
+    ],
+    "summary": "Same side and five carbons: cis-2-pentene."
+   },
+   {
+    "n": 13,
+    "answer": "D",
+    "area": "Titration",
+    "why": "The equivalence point is in the middle of the steepest part of the curve, where the acid and base have reacted completely. That is point IV, near pH 7. A pH near 7 fits a strong acid and a strong base.",
+    "wrong": {
+     "A": "Point I is the start, before any base is added.",
+     "B": "At point II there is still plenty of acid left.",
+     "C": "Point III is at the bottom of the steep section, just before equivalence."
+    },
+    "key": [
+     "Equivalence point",
+     "Titration curve"
+    ],
+    "summary": "Middle of the vertical section, near pH 7."
+   },
+   {
+    "n": 14,
+    "answer": "D",
+    "area": "Equilibrium",
+    "why": "Products go on top and reactants go on the bottom, each raised to its coefficient. All the substances are gases, so all of them are included. This gives [N₂]²[H₂O]⁶/([NH₃]⁴[O₂]³).",
+    "wrong": {
+     "A": "It is upside down and has no powers.",
+     "B": "The coefficients must be used as powers.",
+     "C": "The products and reactants are the wrong way round."
+    },
+    "key": [
+     "Equilibrium constant"
+    ],
+    "summary": "Products over reactants, with coefficients as powers."
+   },
+   {
+    "n": 15,
+    "answer": "A",
+    "area": "Fatty acids",
+    "why": "Unsaturated means there is at least one C=C double bond in the carbon chain. Fatty acid means there is a –COOH group at the end. This molecule has both.",
+    "wrong": {
+     "B": "A long chain with –COOH describes any fatty acid, including saturated ones.",
+     "C": "The end group is a carboxylic acid, not separate aldehyde and hydroxyl groups.",
+     "D": "The end group is a carboxylic acid, and the double bond is what makes it unsaturated."
+    },
+    "key": [
+     "Unsaturated fatty acids",
+     "Carboxylic acid"
+    ],
+    "summary": "C=C makes it unsaturated; –COOH makes it an acid."
+   },
+   {
+    "n": 16,
+    "answer": "B",
+    "area": "Organic reactions",
+    "why": "CH₃CN is a nitrile and CH₃CH₂NH₂ is an amine. The nitrile gains hydrogen over a nickel catalyst. Gaining hydrogen is reduction.",
+    "wrong": {
+     "A": "The change goes from nitrile to amine, not the other way.",
+     "C": "Hydrogen is gained, which is reduction, and the direction is wrong.",
+     "D": "No atom is replaced; hydrogen is added across the triple bond."
+    },
+    "key": [
+     "Reduction of nitriles"
+    ],
+    "summary": "Nitrile + H₂ gives an amine."
+   },
+   {
+    "n": 17,
+    "answer": "C",
+    "area": "Redox reactions",
+    "why": "Zinc is oxidised (E° = −0.76 V) and chlorine is reduced (E° = +1.36 V). The cell potential is 1.36 − (−0.76) = +2.12 V. It is positive, so the reaction is spontaneous and the value given is correct.",
+    "wrong": {
+     "A": "The true value is −3.79 V, so this reaction is not spontaneous.",
+     "B": "The value is negative, so the reaction is not spontaneous.",
+     "D": "It is spontaneous, but the correct value is −0.14 − (−1.68) = +1.54 V. The value 1.82 V comes from adding 0.14 instead of subtracting it."
+    },
+    "key": [
+     "Standard electrode potential",
+     "Spontaneous reactions"
+    ],
+    "summary": "1.36 + 0.76 = +2.12 V."
+   },
+   {
+    "n": 18,
+    "answer": "D",
+    "area": "pH",
+    "why": "A lower pH means more acidic, so A is more acidic. Each pH unit is a factor of 10 in hydrogen ion concentration. Three units apart gives 10³ = 1000 times.",
+    "wrong": {
+     "A": "A has the lower pH, so it is more acidic.",
+     "B": "pH is a logarithmic scale, so 6 ÷ 3 = 2 does not give the ratio.",
+     "C": "A has the lower pH, so it is more acidic, not less."
+    },
+    "key": [
+     "pH scale",
+     "Logarithms"
+    ],
+    "summary": "10⁶⁻³ = 1000 times more H⁺."
+   },
+   {
+    "n": 19,
+    "answer": "C",
+    "area": "Proteins",
+    "why": "The tertiary structure is the overall folded shape of one protein chain. It is held by interactions between the side chains: dispersion forces, hydrogen bonds, ionic bonds and disulfide bridges.",
+    "wrong": {
+     "A": "The primary structure is the order of amino acids, held by peptide bonds.",
+     "B": "The secondary structure is held by hydrogen bonds along the backbone only.",
+     "D": "The quaternary structure is how several chains fit together, and not all proteins have it."
+    },
+    "key": [
+     "Tertiary structure",
+     "Side-chain interactions"
+    ],
+    "summary": "Side-chain interactions fold the chain."
+   },
+   {
+    "n": 20,
+    "answer": "D",
+    "area": "Galvanic cells",
+    "why": "The published paper refers to a figure of a cell made from copper and silver half-cells. Copper is more easily oxidised than silver, so it is the anode. Copper atoms lose electrons at the metal surface and go into solution as Cu²⁺.",
+    "wrong": {
+     "A": "Silver ions are reduced; copper ions are produced.",
+     "B": "In a galvanic cell the anode is negative, so copper is the negative electrode.",
+     "C": "Ions move through the salt bridge; electrons move through the wire."
+    },
+    "key": [
+     "Anode",
+     "Oxidation"
+    ],
+    "summary": "Copper is the anode, so it is oxidised."
+   }
+  ]
+ },
+ "made": "2026-12-26"
+}

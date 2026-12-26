@@ -1,0 +1,1316 @@
+{
+ "cc": "ae",
+ "lang": "en-AE",
+ "country": "United Arab Emirates",
+ "flag": "🇦🇪",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-AE",
+ "_note": "아랍에미리트 영어(/ae/, en-AE). 만드는 스크립트: data/_make_ae.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "whatsapp",
+  "telegram",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exclude": [],
+ "lang_fix": {
+  "/ae/benefits/": "en-AE"
+ },
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "For information only — not medical advice. Please speak to your doctor.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "stock",
+  "money",
+  "car"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or financial advice. Rules and amounts change, so check with MOHRE, the Federal Tax Authority, your employer or a licensed adviser.",
+ "rules": [
+  [
+   "/ae/benefits/",
+   "benefits"
+  ],
+  [
+   "/ae/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/ae/gratuity-calculator.html": "gw",
+  "/ae/annual-leave-calculator.html": "gw",
+  "/ae/overtime-calculator.html": "gw",
+  "/ae/maternity-leave-pay-calculator.html": "gw",
+  "/ae/vat-calculator.html": "tax",
+  "/ae/unemployment-insurance-calculator.html": "benefits",
+  "/ae/property-transfer-fee-calculator.html": "estate",
+  "/ae/rent-vs-buy-calculator.html": "estate",
+  "/ae/loan-amortization-calculator.html": "estate",
+  "/ae/retirement-savings-calculator.html": "save",
+  "/ae/savings-goal-calculator.html": "save",
+  "/ae/emergency-fund-calculator.html": "save",
+  "/ae/compound-interest-calculator.html": "stock",
+  "/ae/debt-payoff-calculator.html": "money",
+  "/ae/50-30-20-budget-calculator.html": "money",
+  "/ae/inflation-calculator.html": "money",
+  "/ae/fuel-cost-calculator.html": "car",
+  "/ae/benefits/": "benefits"
+ },
+ "label_names": {
+  "/ae/gratuity-calculator.html": "End of service gratuity 2026",
+  "/ae/annual-leave-calculator.html": "Annual leave & leave pay",
+  "/ae/overtime-calculator.html": "Overtime pay",
+  "/ae/maternity-leave-pay-calculator.html": "Maternity leave pay",
+  "/ae/vat-calculator.html": "VAT: add or remove 5%",
+  "/ae/unemployment-insurance-calculator.html": "ILOE unemployment pay",
+  "/ae/property-transfer-fee-calculator.html": "Dubai DLD transfer fee",
+  "/ae/rent-vs-buy-calculator.html": "Rent or buy?",
+  "/ae/loan-amortization-calculator.html": "Loan repayment schedule",
+  "/ae/retirement-savings-calculator.html": "Retirement savings",
+  "/ae/savings-goal-calculator.html": "Savings goal",
+  "/ae/emergency-fund-calculator.html": "Emergency fund",
+  "/ae/compound-interest-calculator.html": "Compound interest",
+  "/ae/debt-payoff-calculator.html": "Debt payoff",
+  "/ae/50-30-20-budget-calculator.html": "50/30/20 budget",
+  "/ae/inflation-calculator.html": "Inflation",
+  "/ae/fuel-cost-calculator.html": "Fuel cost per trip",
+  "/ae/benefits/": "Government benefits in the UAE"
+ },
+ "folds_default": [
+  [
+   "Work & pay",
+   [
+    [
+     "MOHRE — Ministry of Human Resources and Emiratisation",
+     "https://www.mohre.gov.ae/"
+    ],
+    [
+     "UAE government portal (u.ae)",
+     "https://u.ae/"
+    ]
+   ]
+  ],
+  [
+   "Tax",
+   [
+    [
+     "Federal Tax Authority",
+     "https://tax.gov.ae/"
+    ]
+   ]
+  ],
+  [
+   "Money",
+   [
+    [
+     "Central Bank of the UAE",
+     "https://www.centralbank.ae/"
+    ],
+    [
+     "FCSC — Federal Competitiveness and Statistics Centre",
+     "https://fcsc.gov.ae/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "salary-and-gratuity",
+   "name": "Salary & gratuity",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "End of service gratuity, annual leave, overtime and maternity leave pay under the UAE Labour Law.",
+   "about": "Pay and leave calculators for private-sector jobs in the UAE, based on Federal Decree-Law No. 33 of 2021: your end of service gratuity (21 days’ basic pay for each of the first five years, 30 days for each year after), annual leave and pay for unused days, overtime at +25% or +50% at night, and maternity leave pay (45 days on full pay, 15 on half pay). Salaries in the private sector are paid through the Wage Protection System (WPS), and MOHRE handles labour contracts and complaints.",
+   "ex": "gratuity, overtime, annual leave",
+   "subcats": [
+    [
+     "Gratuity",
+     "gratuity"
+    ],
+    [
+     "Annual leave",
+     "annual-leave"
+    ],
+    [
+     "Overtime",
+     "overtime"
+    ],
+    [
+     "Maternity leave",
+     "maternity"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Labour law",
+     [
+      [
+       "MOHRE — Ministry of Human Resources and Emiratisation",
+       "https://www.mohre.gov.ae/"
+      ],
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Money matters",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "vat-and-tax",
+   "name": "VAT & tax",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Add or remove 5% VAT in AED, find the VAT in a price and estimate a tourist refund.",
+   "about": "Tax calculators built on Federal Tax Authority rules: add 5% VAT to a price or take it out of a VAT-inclusive amount, and see roughly what a tourist gets back. The UAE has no personal income tax on salaries.",
+   "ex": "VAT, tourist refund",
+   "subcats": [
+    [
+     "VAT",
+     "vat"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "VAT",
+     [
+      [
+       "Federal Tax Authority",
+       "https://tax.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Money matters",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "iloe-and-benefits",
+   "name": "ILOE & benefits",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "The ILOE unemployment insurance payout and a guide to UAE government benefits.",
+   "about": "Your monthly payout from the Involuntary Loss of Employment (ILOE) scheme — 60% of your average basic salary, for up to three months — and a guide to the main support schemes in the UAE, with official links. Always confirm amounts and eligibility with the agency in charge.",
+   "ex": "ILOE, benefits",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Work & ILOE",
+     [
+      [
+       "MOHRE — Ministry of Human Resources and Emiratisation",
+       "https://www.mohre.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "property-and-home-loans",
+   "name": "Property & home loans",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Dubai Land Department fees, rent or buy, and a repayment schedule for a home loan.",
+   "about": "Calculators for buying a home in the UAE: the Dubai Land Department (DLD) transfer fee of 4% with registration and mortgage fees, whether renting or buying leaves you better off, and a repayment schedule that shows how much of each instalment goes to interest. Other emirates have their own fee schedules.",
+   "ex": "DLD fee, rent or buy, mortgage",
+   "subcats": [
+    [
+     "Transfer fee",
+     "transfer-fee"
+    ],
+    [
+     "Rent or buy",
+     "rent"
+    ],
+    [
+     "Repayments",
+     "amortization|loan"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Interest rates",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "savings-and-retirement",
+   "name": "Savings & retirement",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Retirement savings, a savings goal and an emergency fund in AED.",
+   "about": "Savings calculators: how big a nest egg you need to retire, how much to put away each month to reach a goal and how many months of expenses to keep in an emergency fund.",
+   "ex": "retirement, savings goal",
+   "subcats": [
+    [
+     "Retirement",
+     "retire"
+    ],
+    [
+     "Goals",
+     "goal"
+    ],
+    [
+     "Emergency fund",
+     "emergency"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Money matters",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ],
+    [
+     "Prices & inflation",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "debt-and-budget",
+   "name": "Debt & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Pay off a credit card or loan, a 50/30/20 budget and what inflation does to your money.",
+   "about": "Budget and debt calculators: how many months it takes to pay off a credit card or personal loan, a simple 50/30/20 split of your monthly pay and what inflation does to prices and your savings over time.",
+   "ex": "debt payoff, budget, inflation",
+   "subcats": [
+    [
+     "Debt",
+     "debt"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Banks & credit",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ],
+    [
+     "Prices & inflation",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "business",
+   "name": "Business",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Calculators for small businesses and freelancers.",
+   "about": "Calculators for small businesses and freelancers. Our UAE business calculators are on the way — for now, see the full library.",
+   "ex": "business",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-fuel",
+   "name": "Cars & fuel",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Fuel cost for any trip, split between the people in the car.",
+   "about": "Car calculators for the UAE: the fuel cost of a trip from the distance, your car’s fuel economy and the price per litre in AED, and what each person pays if you share the ride.",
+   "ex": "fuel cost",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Prices",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Money matters",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Handy tools for everyday life.",
+   "about": "Handy tools for everyday life. More UAE tools are on the way — for now, see the full library.",
+   "ex": "tools",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "emsat-and-exams",
+   "name": "EmSAT & exams",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "EmSAT and EmSAT Achieve from the Ministry of Education — official sample tests in preparation.",
+   "about": "EmSAT (Emirates Standardised Test) and EmSAT Achieve from the Ministry of Education. EmSAT was cancelled as a Grade 12 university admission requirement in November 2024. Past test items and answer keys are not public, so we only open an official sample test once every answer has been checked against the official key.",
+   "ex": "EmSAT, EmSAT Achieve",
+   "subcats": [],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Ministry of Education",
+     [
+      [
+       "Ministry of Education",
+       "https://www.moe.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "investing",
+   "name": "Investing",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Compound interest on a lump sum with monthly deposits.",
+   "about": "Investing calculators: see how a starting amount and monthly deposits grow with compound interest. Past returns don’t guarantee future returns.",
+   "ex": "compound interest",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Money matters",
+     [
+      [
+       "Central Bank of the UAE",
+       "https://www.centralbank.ae/"
+      ]
+     ]
+    ],
+    [
+     "Statistics",
+     [
+      [
+       "FCSC — Federal Competitiveness and Statistics Centre",
+       "https://fcsc.gov.ae/"
+      ]
+     ]
+    ],
+    [
+     "Government services",
+     [
+      [
+       "UAE government portal (u.ae)",
+       "https://u.ae/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, calories, fitness and wellness calculators.",
+   "about": "Health, fitness and wellness calculators. Results are for information only and don’t replace advice from a doctor.",
+   "ex": "BMI, calories",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-kids",
+   "name": "Pregnancy & kids",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Due dates, ovulation and the cost of raising children.",
+   "about": "Calculators for pregnancy and raising children.",
+   "ex": "due date, ovulation",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "maths-and-statistics",
+   "name": "Maths & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentages, fractions, geometry, statistics and more.",
+   "about": "Maths and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulas.",
+   "about": "Physics and chemistry calculators with the formulas shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Data sizes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature and more.",
+   "about": "Everyday unit converters for metric measures.",
+   "ex": "km to miles, kg",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Cricket and football stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "cricket, odds",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI tool costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business maths.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "New year money check",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ae/50-30-20-budget-calculator.html",
+    "/ae/savings-goal-calculator.html",
+    "/ae/debt-payoff-calculator.html",
+    "/ae/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Pay, leave and gratuity",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ae/gratuity-calculator.html",
+    "/ae/annual-leave-calculator.html",
+    "/ae/overtime-calculator.html",
+    "/ae/vat-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Summer leave & travel",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ae/annual-leave-calculator.html",
+    "/ae/fuel-cost-calculator.html",
+    "/ae/savings-goal-calculator.html",
+    "/ae/50-30-20-budget-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Back to school & budgets",
+   "sd": "What people are checking right now",
+   "items": [
+    "/ae/50-30-20-budget-calculator.html",
+    "/ae/inflation-calculator.html",
+    "/ae/debt-payoff-calculator.html",
+    "/ae/emergency-fund-calculator.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Pay & leave",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/ae/gratuity-calculator.html",
+    "/ae/annual-leave-calculator.html",
+    "/ae/overtime-calculator.html",
+    "/ae/maternity-leave-pay-calculator.html"
+   ]
+  },
+  {
+   "name": "Losing a job",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/ae/unemployment-insurance-calculator.html",
+    "/ae/gratuity-calculator.html",
+    "/ae/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "name": "Buying a home",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/ae/property-transfer-fee-calculator.html",
+    "/ae/rent-vs-buy-calculator.html",
+    "/ae/loan-amortization-calculator.html"
+   ]
+  },
+  {
+   "name": "Saving",
+   "icon": "ic-biz.svg",
+   "items": [
+    "/ae/emergency-fund-calculator.html",
+    "/ae/savings-goal-calculator.html",
+    "/ae/retirement-savings-calculator.html",
+    "/ae/compound-interest-calculator.html"
+   ]
+  },
+  {
+   "name": "Debt & budget",
+   "icon": "ic-money.svg",
+   "items": [
+    "/ae/debt-payoff-calculator.html",
+    "/ae/50-30-20-budget-calculator.html",
+    "/ae/inflation-calculator.html",
+    "/ae/vat-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your pay",
+   "items": [
+    "/ae/overtime-calculator.html",
+    "/ae/annual-leave-calculator.html",
+    "/ae/maternity-leave-pay-calculator.html"
+   ]
+  },
+  {
+   "title": "Leaving a job",
+   "items": [
+    "/ae/gratuity-calculator.html",
+    "/ae/unemployment-insurance-calculator.html",
+    "/ae/emergency-fund-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying a home",
+   "items": [
+    "/ae/rent-vs-buy-calculator.html",
+    "/ae/property-transfer-fee-calculator.html",
+    "/ae/loan-amortization-calculator.html"
+   ]
+  },
+  {
+   "title": "Building your savings",
+   "items": [
+    "/ae/savings-goal-calculator.html",
+    "/ae/compound-interest-calculator.html",
+    "/ae/retirement-savings-calculator.html"
+   ]
+  },
+  {
+   "title": "Getting out of debt",
+   "items": [
+    "/ae/50-30-20-budget-calculator.html",
+    "/ae/debt-payoff-calculator.html",
+    "/ae/inflation-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: gratuity, VAT, ILOE",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "Calculators for the <em>UAE</em> 2026",
+  "main_lead": "End of service gratuity, annual leave, overtime, VAT, ILOE and Dubai property fees — free, no sign-up, works on your phone.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "sample tests",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Basic salary per month (AED)",
+  "mo_f1a_v": 10000,
+  "mo_f1b": "Under the UAE Labour Law",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the maths shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for the UAE",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official UAE rules and amounts — the UAE Labour Law (Federal Decree-Law No. 33 of 2021), Federal Tax Authority VAT rules, the ILOE scheme and Dubai Land Department fees, with the source named on each page. The maths runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "copy": "Copy link",
+   "fav": "☆ Save",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "sms": "SMS",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick maths on your phone",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Exam dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The maths runs in your own browser."
+   ],
+   [
+    "Where do the rules and amounts come from?",
+    "From the official sources listed on each page — for example the UAE Labour Law on the government portal u.ae, MOHRE, the Federal Tax Authority, the ILOE scheme and the Dubai Land Department."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or financial advice. Always check with MOHRE, the Federal Tax Authority, your employer or the agency in charge."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Have a look at this calculator:",
+  "cat_n_forms": [
+   "calculator",
+   "calculators"
+  ],
+  "cnt_calcs_forms": [
+   "calculator",
+   "calculators"
+  ],
+  "cat_title_n": "tools"
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "EmSAT & exams: <b>EmSAT and EmSAT Achieve</b>",
+  "home_lead": "EmSAT (Emirates Standardised Test) and EmSAT Achieve from the Ministry of Education. EmSAT was cancelled as a Grade 12 university admission requirement in November 2024. Past test items and answer keys are not public — we only open an official sample test here once every answer has been checked against the official key, so this section is in preparation.",
+  "search_ph": "Search: EmSAT",
+  "rows": [
+   [
+    "University admission",
+    "group:vestibular"
+   ]
+  ],
+  "subjects": [],
+  "links": [],
+  "groups": {
+   "vestibular": "University admission",
+   "outro": "Other exams",
+   "licenca": "Other exams",
+   "servidor": "Other exams",
+   "policia": "Other exams",
+   "militar": "Other exams",
+   "professor": "Other exams"
+  },
+  "tabs": [
+   "University admission",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} sample test",
+  "ban_sub": "Official answers for {n} sample tests",
+  "solve_h": "Exams on this site",
+  "solve_sd": "Pick by type or search by name",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We link to the sample tests published by the Ministry of Education and check every answer against the official key before a test opens here. Once a test is ready, you can mark your answers on the answer sheet — no sign-up — and see your result straight away.",
+  "prep": "in preparation",
+  "resolve": "Check answers",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Tests & answers",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>sample tests & answers</b> {y0}–{y1}",
+  "list_title": "{exam} sample tests and answers {y0}–{y1}",
+  "list_desc": "Official {exam} sample tests ({org}). Mark your answers and check them against the official key.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "Sample tests",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: official sample test and answers",
+  "round_desc": "Official {exam} {year} sample test with the {org} answers.",
+  "round_h1": "{exam} {year} <b>sample test & answers</b>",
+  "round_lead": "{exam} {year} sample test and answers ({org}). ▶ opens an answer sheet that is marked as soon as you finish.",
+  "applied": "given {d}",
+  "pick_part": "Find your subject below. ▶ opens the answer sheet; once you’ve filled it in, it’s marked right away.",
+  "file_prova": "Sample test",
+  "file_gab": "Official answers",
+  "file_essay": "Written answers — see the sample test",
+  "official": "official file",
+  "whole": "▶ Whole paper · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "cancelled",
+  "open_item": "not marked",
+  "gab": "answers",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Check answers” works",
+  "how_resolver": "Tap ▶ next to a test. A new window opens with the answer sheet. Mark your answers; when you finish, they’re checked against the official key.",
+  "tri_h": "Why your score isn't just the number right",
+  "tri": "When an exam uses scaled scores, each question's difficulty counts. That's why we show the number right by category.",
+  "faq": [
+   [
+    "Where do the answers come from?",
+    "From the official sample tests and answers published by the {org}. Cancelled questions count as correct for everyone."
+   ],
+   [
+    "Can I do just one section?",
+    "Yes. Each section has its own ▶ button."
+   ],
+   [
+    "Is the test itself on this site?",
+    "No. We link to the official sample tests ({org}). Keep the test open next to you and mark your answers."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official EmSAT sample tests. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "Answer sheet",
+  "r_card_hint": "Mark the answers you chose. Tap again to clear.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Mark it now or go back and check.",
+  "r_done_go": "Mark it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The test opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your score",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By section",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} explained",
+  "r_sisu": "More tools",
+  "r_whole": "Whole test",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your marked attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers are saved — come back and you’ll see Resume.",
+   "Pen marks and highlights are kept for each test.",
+   "Every marked attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have a test in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other years",
+  "r_timeup": "Time’s up. Your answers have been marked.",
+  "r_annulled_note": "Cancelled questions count as correct for everyone.",
+  "e_title": "{exam} {year} · Written answer",
+  "e_start": "Start",
+  "e_theme": "Topic",
+  "e_theme_note": "The topic and any source texts are in the official test. Open the test to read them.",
+  "e_open_pdf": "Open the official test",
+  "e_open_rubric": "Official marking criteria",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Hand it in and mark it",
+  "e_self_h": "Mark it yourself with the official criteria",
+  "e_self_note": "Pick a level for each criterion by comparing your writing with the official marking criteria.",
+  "e_total": "Estimated score",
+  "e_tips_h": "Before you hand it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} writing task explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Try one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} sample test and answers{secs}",
+  "t_title_1": "{ex} {y} sample test and answers ({a})",
+  "t_title_n": "{ex} {y} sample test and answers ({a}, {b})",
+  "t_desc": "{ex} {y} — {what}. Official sample test and answers ({org}){cads}: mark your answers against the official key.",
+  "t_desc_cads": " for {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — sample test & answers",
+  "t_file_label_only": true,
+  "t_card_only": "Answer sheet",
+  "t_card_only_note": "The test isn’t posted here — keep it open next to you and mark your answers.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} scored?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Years with sample tests and answers we’ve checked against the official key have a ▶ button. The others show “{prep}” until we’ve checked them.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "{n} sections",
+  "t_home_title": "EmSAT & EmSAT Achieve sample tests (in preparation) | {site}",
+  "result_link": "",
+  "map_video_q": "{exam} {year} question {q} explained",
+  "r_score": "Score",
+  "r_attempt_note": "Only the first {n} questions you answered are marked.",
+  "r_nopdf": "The test isn’t posted here. Keep it open next to you and mark your answers on the answer sheet.",
+  "t_cad_faq_q": "How do I check my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶. The answer sheet is already loaded with the official answers for {cad}{ann}.",
+  "t_cad_faq_ann": " — cancelled questions ({q}) count as correct for everyone",
+  "tabs_all": "All exams",
+  "k_nof": "{n} of {o}",
+  "names": {
+   "emsat": "EmSAT (Emirates Standardised Test)"
+  },
+  "orgs": {
+   "emsat": "Ministry of Education"
+  },
+  "abbr": {
+   "emsat": "EmSAT"
+  },
+  "full": {
+   "emsat": "Emirates Standardised Test, including EmSAT Achieve"
+  },
+  "full_fmt": " — {full}"
+ }
+}

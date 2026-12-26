@@ -1,0 +1,153 @@
+{
+ "cc": "jp",
+ "lang": "ja",
+ "exam": "公認会計士試験 短答式試験",
+ "slug": "kaikeishi-tantou",
+ "group": "licenca",
+ "group_local": "国家試験",
+ "org": "公認会計士・監査審査会（金融庁）",
+ "official_url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantou_mondai_r08a.html",
+ "applicants": {
+  "n": null,
+  "year": 2026,
+  "kind": "願書提出者",
+  "src": null
+ },
+ "license": {
+  "level": "○?",
+  "text": "利用ルール（https://www.fsa.go.jp/cpaaob/copyright.html）未確認",
+  "src": "https://www.fsa.go.jp/cpaaob/copyright.html",
+  "rehost": false
+ },
+ "format": {
+  "options": "123456",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "配点（令和8年第Ⅰ回）：財務会計論200点（問1～23・25・28は各6点、問24・26・27・29～35は各5点）、管理会計論100点（問1～8各5点、問9～18各6点）、監査論100点（各5点）、企業法100点（各5点）。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "令和8年 第Ⅰ回短答式試験 · 企業法",
+   "date": "2025-12-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "企業法",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/tantou_mondai_r08a/01.pdf",
+     "label_local": "試験問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+     "label_local": "正解・配点"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年 第Ⅰ回短答式試験 · 管理会計論",
+   "date": "2025-12-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "管理会計論",
+     "from": 1,
+     "to": 18
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/tantou_mondai_r08a/02.pdf",
+     "label_local": "試験問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+     "label_local": "正解・配点"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年 第Ⅰ回短答式試験 · 監査論",
+   "date": "2025-12-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "監査論",
+     "from": 1,
+     "to": 20
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/tantou_mondai_r08a/03.pdf",
+     "label_local": "試験問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+     "label_local": "正解・配点"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "令和8年 第Ⅰ回短答式試験 · 財務会計論",
+   "date": "2025-12-14",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "財務会計論",
+     "from": 1,
+     "to": 35
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/tantou_mondai_r08a/04.pdf",
+     "label_local": "試験問題"
+    },
+    {
+     "kind": "gabarito",
+     "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+     "label_local": "正解・配点"
+    }
+   ],
+   "key": null,
+   "key_variants": null,
+   "annulled": null,
+   "key_src": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/tantougoukaku_r08-1/06.pdf",
+   "key_checked": null
+  }
+ ],
+ "todo_local": "정답표에 과목 제목이 없어(5개 열) 企業法·監査論(둘 다 20문항) 열 구분을 판독으로 확정 못 함 → 정답 비움. PDF 도구로 열 순서 확인 후 채울 것. 利用ルール 페이지 확인 전 rehost=false. 第Ⅱ回(r08-2) 미작성.",
+ "checked": "2026-12-23"
+}

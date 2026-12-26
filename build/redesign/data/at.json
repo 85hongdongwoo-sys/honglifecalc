@@ -1,0 +1,1649 @@
+{
+ "_note": "Österreich (/at/, html lang de-AT). Erzeugt von data/_make_at.py — im Skript ändern, nicht in dieser Datei",
+ "cc": "at",
+ "lang": "de-AT",
+ "country": "Österreich",
+ "flag": "🇦🇹",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "de-AT",
+ "cat_dir": "kategorie",
+ "exam_dir": "pruefungen",
+ "notices_slug": "hinweise.html",
+ "faq_slug": "fragen.html",
+ "date_sep": ".",
+ "date_fmt": "{dd}.{mm}.{y}",
+ "notices_date_local": true,
+ "thousands_sep": ".",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Ergebnis zur Information. Ersetzt keine Untersuchung oder Beratung durch eine Ärztin, einen Arzt oder andere Gesundheitsberufe.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "stock"
+ ],
+ "legal_note": "Unverbindliche Schätzung ohne Gewähr – keine Steuer-, Rechts- oder Anlageberatung. Prüfen Sie im Zweifel beim Finanzamt Österreich, bei der ÖGK bzw. Ihrem Sozialversicherungsträger, beim AMS oder bei Ihrer Bank nach.",
+ "rules": [
+  [
+   "/at/benefits/",
+   "benefits"
+  ],
+  [
+   "/at/pruefungen/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [],
+ "overrides": {
+  "/at/brutto-netto-rechner.html": "gw",
+  "/at/ueberstunden-rechner.html": "gw",
+  "/at/abfertigung-rechner.html": "gw",
+  "/at/umsatzsteuer-rechner.html": "tax",
+  "/at/pendlerpauschale-rechner.html": "tax",
+  "/at/familienbonus-plus-rechner.html": "benefits",
+  "/at/grunderwerbsteuer-rechner.html": "estate",
+  "/at/mieten-oder-kaufen-rechner.html": "estate",
+  "/at/altersvorsorge-rechner.html": "save",
+  "/at/sparziel-rechner.html": "save",
+  "/at/notgroschen-rechner.html": "save",
+  "/at/haushaltsbudget-rechner.html": "money",
+  "/at/schuldenabbau-rechner.html": "money",
+  "/at/vermoegen-berechnen.html": "money",
+  "/at/motorbezogene-versicherungssteuer-rechner.html": "car",
+  "/at/waehrungsrechner.html": "tools",
+  "/at/rabatt-rechner.html": "tools",
+  "/at/tage-rechner.html": "tools",
+  "/at/feiertage-2027.html": "tools",
+  "/at/rendite-rechner-cagr.html": "stock",
+  "/at/benefits/": "benefits"
+ },
+ "label_names": {
+  "/at/brutto-netto-rechner.html": "Brutto-Netto 2026 mit 13./14. Gehalt",
+  "/at/ueberstunden-rechner.html": "Überstunden: 50 % und 100 % Zuschlag",
+  "/at/abfertigung-rechner.html": "Abfertigung Alt und Neu 2026",
+  "/at/umsatzsteuer-rechner.html": "Umsatzsteuer: netto und brutto",
+  "/at/pendlerpauschale-rechner.html": "Pendlerpauschale und Pendlereuro 2026",
+  "/at/familienbonus-plus-rechner.html": "Familienbonus Plus pro Kind",
+  "/at/benefits/": "Förderungen und Leistungen im Überblick",
+  "/at/grunderwerbsteuer-rechner.html": "Grunderwerbsteuer und Grundbuch",
+  "/at/mieten-oder-kaufen-rechner.html": "Mieten oder kaufen?",
+  "/at/altersvorsorge-rechner.html": "Pensionslücke und Vorsorge",
+  "/at/sparziel-rechner.html": "Sparziel: monatliche Sparrate",
+  "/at/notgroschen-rechner.html": "Notgroschen: wie viel Reserve?",
+  "/at/haushaltsbudget-rechner.html": "Budget 50/30/20",
+  "/at/schuldenabbau-rechner.html": "Wann bin ich schuldenfrei?",
+  "/at/vermoegen-berechnen.html": "Nettovermögen",
+  "/at/motorbezogene-versicherungssteuer-rechner.html": "Motorbezogene Versicherungssteuer 2026",
+  "/at/waehrungsrechner.html": "Euro umrechnen",
+  "/at/rabatt-rechner.html": "Preis nach Rabatt",
+  "/at/tage-rechner.html": "Tage zwischen zwei Daten",
+  "/at/feiertage-2027.html": "Feiertage 2027 und Fenstertage",
+  "/at/rendite-rechner-cagr.html": "Jährliche Rendite (CAGR)"
+ },
+ "src_sub": {
+  "/at/sparziel-rechner.html": [
+   [
+    "Zinsen über dem Sparerpauschbetrag (1.000 €) sind steuerpflichtig.",
+    "Zinsen auf Sparguthaben unterliegen in Österreich der Kapitalertragsteuer (KESt), die die Bank direkt einbehält."
+   ]
+  ],
+  "/at/notgroschen-rechner.html": [
+   [
+    "Der Notgroschen gehört aufs Tagesgeldkonto.",
+    "Der Notgroschen gehört auf ein täglich fälliges Sparkonto."
+   ]
+  ],
+  "/at/vermoegen-berechnen.html": [
+   [
+    "Konten und Tagesgeld (€)",
+    "Konten und Sparbücher (€)"
+   ],
+   [
+    "Restschuld Baufinanzierung (€)",
+    "Restschuld Wohnkredit (€)"
+   ],
+   [
+    "Dispo und Kreditkarten (€)",
+    "Kontoüberziehung und Kreditkarten (€)"
+   ]
+  ],
+  "/at/schuldenabbau-rechner.html": [
+   [
+    "Rückzahlung von Dispo, Kreditkarte oder Ratenkredit",
+    "Rückzahlung von Kontoüberziehung, Kreditkarte oder Ratenkredit"
+   ],
+   [
+    "Dispozinsen liegen oft über 10 %.",
+    "Überziehungszinsen liegen oft über 10 %."
+   ]
+  ],
+  "/at/mieten-oder-kaufen-rechner.html": [
+   [
+    "Kaufpreis, Eigenkapital, Bauzins, vergleichbare Kaltmiete und Anlagedauer eingeben.",
+    "Kaufpreis, Eigenkapital, Kreditzins, vergleichbare Nettomiete und Anlagedauer eingeben."
+   ],
+   [
+    "Bauzins (%)",
+    "Kreditzins (%)"
+   ],
+   [
+    "Kaufnebenkosten (Grunderwerbsteuer, Notar, Makler)",
+    "Kaufnebenkosten (Grunderwerbsteuer, Grundbuchseintragung, Notar, Makler)"
+   ]
+  ],
+  "/at/altersvorsorge-rechner.html": [
+   [
+    "Rentenlücke",
+    "Pensionslücke"
+   ],
+   [
+    "gesetzliche Rente",
+    "gesetzliche Pension"
+   ],
+   [
+    "für die Rente",
+    "für die Pension"
+   ]
+  ],
+  "/at/rabatt-rechner.html": [
+   [
+    "Aufschlag Mehrwertsteuer (%, nur bei Nettopreisen)",
+    "Aufschlag Umsatzsteuer (%, nur bei Nettopreisen)"
+   ]
+  ],
+  "/at/feiertage-2027.html": [
+   [
+    "<small>New Year&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>Epiphany</small>",
+    ""
+   ],
+   [
+    "<small>Saint Joseph&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>Easter Sunday</small>",
+    ""
+   ],
+   [
+    "<small>Easter Monday</small>",
+    ""
+   ],
+   [
+    "<small>National Holiday</small>",
+    ""
+   ],
+   [
+    "<small>Saint Florian&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>Ascension Day</small>",
+    ""
+   ],
+   [
+    "<small>Pentecost</small>",
+    ""
+   ],
+   [
+    "<small>Whit Monday</small>",
+    ""
+   ],
+   [
+    "<small>Corpus Christi</small>",
+    ""
+   ],
+   [
+    "<small>Assumption Day</small>",
+    ""
+   ],
+   [
+    "<small>Saint Rupert&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>All Saints&#x27; Day</small>",
+    ""
+   ],
+   [
+    "<small>Saint Martin&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>Saint Leopold&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "<small>Immaculate Conception</small>",
+    ""
+   ],
+   [
+    "<small>Christmas Day</small>",
+    ""
+   ],
+   [
+    "<small>St. Stephen&#x27;s Day</small>",
+    ""
+   ],
+   [
+    "regional: 2, 6, 7, 8",
+    "regional: Kärnten, Steiermark, Tirol, Vorarlberg"
+   ],
+   [
+    "regional: 3, 9",
+    "regional: Niederösterreich, Wien"
+   ],
+   [
+    "regional: 4",
+    "regional: Oberösterreich"
+   ],
+   [
+    "regional: 5",
+    "regional: Salzburg"
+   ],
+   [
+    "regional: 1",
+    "regional: Burgenland"
+   ],
+   [
+    "Januar",
+    "Jänner"
+   ],
+   [
+    "je nach Bundesland bzw. Kanton",
+    "je nach Bundesland"
+   ]
+  ],
+  "/at/familienbonus-plus-rechner.html": [
+   [
+    "data-l=\"Alleinverdiener-/Alleinerzieherabsetzbetrag\"",
+    "data-l=\"Alleinverdiener-/ Alleinerzieher­absetzbetrag\""
+   ]
+  ],
+  "/at/benefits/": [
+   [
+    "<option value=\"old\">Rente</option>",
+    "<option value=\"old\">Pension</option>"
+   ]
+  ],
+  "/at/": [
+   [
+    "Sparen &amp; Rente",
+    "Sparen &amp; Pension"
+   ]
+  ]
+ },
+ "folds_default": [
+  [
+   "Steuern",
+   [
+    [
+     "Bundesministerium für Finanzen (BMF)",
+     "https://www.bmf.gv.at/"
+    ]
+   ]
+  ],
+  [
+   "Sozialversicherung",
+   [
+    [
+     "Österreichische Sozialversicherung",
+     "https://www.sozialversicherung.at/"
+    ]
+   ]
+  ],
+  [
+   "Behörden",
+   [
+    [
+     "oesterreich.gv.at – Amtshelfer",
+     "https://www.oesterreich.gv.at/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbeit-und-gehalt",
+   "name": "Arbeit & Gehalt",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Brutto-Netto mit Sozialversicherung und Lohnsteuer, 13./14. Gehalt, Überstundenzuschläge und Abfertigung für 2026.",
+   "about": "Rechner rund um Ihr Gehalt in Österreich: vom Brutto zum Netto nach Sozialversicherung und Lohnsteuer, mit den Sonderzahlungen (13. und 14. Gehalt), die Überstunden mit 50 % und 100 % Zuschlag sowie die Abfertigung Alt und Neu. Die Werte gelten für 2026 und werden für 2027 aktualisiert, sobald sie veröffentlicht sind.",
+   "ex": "Brutto-Netto, Abfertigung",
+   "subcats": [
+    [
+     "Brutto-Netto",
+     "brutto-netto"
+    ],
+    [
+     "Überstunden",
+     "ueberstunden"
+    ],
+    [
+     "Abfertigung",
+     "abfertigung"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Sozialversicherung",
+     [
+      [
+       "Österreichische Sozialversicherung",
+       "https://www.sozialversicherung.at/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "steuern-und-abgaben",
+   "name": "Steuern & Abgaben",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Umsatzsteuer hinzurechnen und herausrechnen, Pendlerpauschale und Pendlereuro für die Arbeitnehmerveranlagung.",
+   "about": "Rechner zu Steuern in Österreich: die Umsatzsteuer (USt) zu einem Nettobetrag hinzurechnen oder aus einem Bruttobetrag herausrechnen und das Pendlerpauschale mit dem Pendlereuro für die Arbeitnehmerveranlagung. Die Grunderwerbsteuer finden Sie unter „Wohnen & Eigentum“, den Familienbonus Plus unter „Familie & Leistungen“ und die motorbezogene Versicherungssteuer unter „Auto & Verkehr“.",
+   "ex": "Umsatzsteuer, Pendlerpauschale",
+   "subcats": [
+    [
+     "Umsatzsteuer",
+     "umsatzsteuer"
+    ],
+    [
+     "Pendlerpauschale",
+     "pendler"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "familie-und-leistungen",
+   "name": "Familie & Leistungen",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Familienbonus Plus pro Kind sowie Familienbeihilfe, Kinderbetreuungsgeld, Wochengeld, Arbeitslosengeld und Pension im Überblick.",
+   "about": "Rechner und Überblick zu Familienleistungen und staatlichen Leistungen in Österreich: der Familienbonus Plus pro Kind mit Aufteilung zwischen den Eltern, dazu Familienbeihilfe, Kinderabsetzbetrag, Kinderbetreuungsgeld, Wochengeld, Arbeitslosengeld des AMS, Wohnbeihilfe und die Alterspension. Maßgeblich sind immer das Finanzamt Österreich, die ÖGK, das AMS und die Stellen Ihres Bundeslandes.",
+   "ex": "Familienbonus, Familienbeihilfe",
+   "subcats": [
+    [
+     "Familienbonus Plus",
+     "familienbonus"
+    ],
+    [
+     "Leistungen",
+     "benefits"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Sozialversicherung",
+     [
+      [
+       "Österreichische Sozialversicherung",
+       "https://www.sozialversicherung.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "wohnen-und-eigentum",
+   "name": "Wohnen & Eigentum",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Grunderwerbsteuer mit Grundbuchseintragung und Pfandrecht, dazu: mieten oder kaufen?",
+   "about": "Rechner für Wohnungs- und Hauskauf in Österreich: Grunderwerbsteuer, Eintragungsgebühr für das Grundbuch und Pfandrechtseintragung auf den Kaufpreis, sowie der Vergleich zwischen Eigentum mit Wohnkredit und Miete mit angelegtem Eigenkapital.",
+   "ex": "Grunderwerbsteuer",
+   "subcats": [
+    [
+     "Grunderwerbsteuer",
+     "grunderwerb"
+    ],
+    [
+     "Mieten oder kaufen",
+     "mieten"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Zinsen",
+     [
+      [
+       "Oesterreichische Nationalbank (OeNB)",
+       "https://www.oenb.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "sparen-und-pension",
+   "name": "Sparen & Pension",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Pensionslücke neben der gesetzlichen Pension, Sparziel und Notgroschen.",
+   "about": "Rechner fürs Sparen und die Vorsorge: wie viel Vermögen Sie für die Lücke neben der gesetzlichen Pension brauchen, welche monatliche Sparrate ein Sparziel erreicht und wie hoch der Notgroschen sein sollte.",
+   "ex": "Pension, Sparziel",
+   "subcats": [
+    [
+     "Pension",
+     "altersvorsorge"
+    ],
+    [
+     "Sparen",
+     "sparziel|notgroschen"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Pension",
+     [
+      [
+       "Österreichische Sozialversicherung",
+       "https://www.sozialversicherung.at/"
+      ]
+     ]
+    ],
+    [
+     "Zinsen",
+     [
+      [
+       "Oesterreichische Nationalbank (OeNB)",
+       "https://www.oenb.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "budget-und-schulden",
+   "name": "Budget & Schulden",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Haushaltsbudget nach 50/30/20, Schulden abbauen und Nettovermögen.",
+   "about": "Rechner für das Haushaltsbudget nach der 50/30/20-Regel, für den Abbau von Kontoüberziehung, Kreditkarten- und Ratenkreditschulden und für das eigene Nettovermögen.",
+   "ex": "Budget, Schulden",
+   "subcats": [
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Schulden",
+     "schulden"
+    ],
+    [
+     "Vermögen",
+     "vermoegen"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Preise",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ],
+    [
+     "Zinsen",
+     [
+      [
+       "Oesterreichische Nationalbank (OeNB)",
+       "https://www.oenb.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "auto-und-verkehr",
+   "name": "Auto & Verkehr",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Motorbezogene Versicherungssteuer für Pkw, Plug-in-Hybride und Elektroautos.",
+   "about": "Was kostet die motorbezogene Versicherungssteuer für Ihr Auto? Berechnung nach Leistung und CO2-Ausstoß (WLTP) bzw. bei Elektroautos nach Dauerleistung und Eigengewicht, monatlich und jährlich.",
+   "ex": "Versicherungssteuer",
+   "subcats": [
+    [
+     "Versicherungssteuer",
+     "versicherungssteuer"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "alltagshelfer",
+   "name": "Alltagshelfer",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Euro umrechnen, Preis nach Rabatt, Tage zwischen zwei Daten und Feiertage 2027 mit Fenstertagen.",
+   "about": "Praktische Rechner für jeden Tag: Euro mit den Referenzkursen in andere Währungen umrechnen, den Preis nach Rabatt, die Tage und Werktage zwischen zwei Daten sowie die Feiertage 2027 in Österreich mit Fenstertagen und langen Wochenenden.",
+   "ex": "Euro, Rabatt, Feiertage",
+   "subcats": [
+    [
+     "Währung",
+     "waehrung"
+    ],
+    [
+     "Einkaufen",
+     "rabatt"
+    ],
+    [
+     "Datum & Feiertage",
+     "tage|feiertage"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Wechselkurse",
+     [
+      [
+       "Oesterreichische Nationalbank (OeNB)",
+       "https://www.oenb.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "matura-und-studium",
+   "name": "Matura & Studium",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Zentralmatura (SRDP) in Deutsch, Englisch und Mathematik (AHS) sowie MedAT: Auswertung in Vorbereitung.",
+   "about": "Hier sammeln wir amtliche Prüfungen zum Auswerten. Die Aufgaben der standardisierten Reife- und Diplomprüfung (SRDP, „Zentralmatura“) an AHS und BHS veröffentlicht das Bildungsministerium mit den Korrekturheften. Wir schalten einen Termin erst frei, wenn wir jede Lösung mit dem amtlichen Korrekturheft abgeglichen haben. Die Aufgaben des Aufnahmetests für das Medizinstudium (MedAT) werden nicht veröffentlicht.",
+   "ex": "Zentralmatura, MedAT",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Zentralmatura",
+     [
+      [
+       "matura.gv.at – Zentralmatura (SRDP)",
+       "https://www.matura.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Behörden",
+     [
+      [
+       "oesterreich.gv.at – Amtshelfer",
+       "https://www.oesterreich.gv.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "rendite-und-anlagen",
+   "name": "Rendite & Anlagen",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Durchschnittliche jährliche Rendite (CAGR) einer Geldanlage.",
+   "about": "Rechner für Geldanlagen: die durchschnittliche jährliche Rendite (CAGR) aus Anfangs- und Endwert. Vergangene Renditen sind keine Garantie für die Zukunft.",
+   "ex": "Rendite, CAGR",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "Zinsen",
+     [
+      [
+       "Oesterreichische Nationalbank (OeNB)",
+       "https://www.oenb.at/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "Statistik Austria",
+       "https://www.statistik.at/"
+      ]
+     ]
+    ],
+    [
+     "Steuern",
+     [
+      [
+       "Bundesministerium für Finanzen (BMF)",
+       "https://www.bmf.gv.at/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "gesundheit",
+   "name": "Gesundheit",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, Kalorien, Schlaf und Sport.",
+   "about": "Rechner zu Gesundheit und Sport. Die Ergebnisse dienen der Information und ersetzen keinen ärztlichen Rat.",
+   "ex": "BMI, Kalorien",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "schwangerschaft-und-kinder",
+   "name": "Schwangerschaft & Kinder",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Geburtstermin, Eisprung und Rechner für Babys und Kinder.",
+   "about": "Rechner für Schwangerschaft und die ersten Jahre mit Kind. Die Ergebnisse ersetzen keine ärztliche Begleitung.",
+   "ex": "Geburtstermin",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "mathe-und-statistik",
+   "name": "Mathe & Statistik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Prozente, Brüche, Geometrie, Gleichungen und Statistik.",
+   "about": "Rechner für Mathematik und Statistik – mit dem Rechenweg.",
+   "ex": "Prozent, Schlussrechnung",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "naturwissenschaft",
+   "name": "Naturwissenschaft",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physik und Chemie: ohmsches Gesetz, Dichte, Kraft und mehr.",
+   "about": "Rechner für Physik und Chemie mit den Formeln zum Nachvollziehen.",
+   "ex": "Ohmsches Gesetz",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-und-technik",
+   "name": "IT & Technik",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes umrechnen, Passwörter erzeugen und mehr.",
+   "about": "Werkzeuge für IT und Technik.",
+   "ex": "Byte, Passwort",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "einheiten-umrechnen",
+   "name": "Einheiten umrechnen",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Längen, Gewicht, Temperatur und Größen umrechnen.",
+   "about": "Umrechner für Maße und Einheiten im Alltag.",
+   "ex": "Zoll in cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spiele-und-sport",
+   "name": "Spiele & Sport",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Kleine Spiele und Sportstatistik im Browser.",
+   "about": "Kleine Spiele und Sportrechner, die direkt im Browser laufen – ohne Installation.",
+   "ex": "Spiele",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ki-und-unternehmen",
+   "name": "KI & Unternehmen",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Kosten von KI-Werkzeugen und Rechnungen für Unternehmen.",
+   "about": "Rechner zu Kosten von künstlicher Intelligenz und für Unternehmen.",
+   "ex": "KI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Jahreswechsel · neue Werte 2027 und Feiertage",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/at/brutto-netto-rechner.html",
+    "/at/feiertage-2027.html",
+    "/at/pendlerpauschale-rechner.html",
+    "/at/familienbonus-plus-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Frühling · Arbeitnehmerveranlagung",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/at/pendlerpauschale-rechner.html",
+    "/at/familienbonus-plus-rechner.html",
+    "/at/umsatzsteuer-rechner.html",
+    "/at/sparziel-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Sommer · Urlaubsgeld und Reisen",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/at/brutto-netto-rechner.html",
+    "/at/waehrungsrechner.html",
+    "/at/feiertage-2027.html",
+    "/at/tage-rechner.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Herbst · Weihnachtsgeld und Budget",
+   "sd": "Was jetzt am häufigsten gesucht wird",
+   "items": [
+    "/at/brutto-netto-rechner.html",
+    "/at/haushaltsbudget-rechner.html",
+    "/at/notgroschen-rechner.html",
+    "/at/altersvorsorge-rechner.html"
+   ]
+  }
+ ],
+ "pick": null,
+ "topics": [
+  {
+   "name": "Gehalt",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/at/brutto-netto-rechner.html",
+    "/at/ueberstunden-rechner.html",
+    "/at/abfertigung-rechner.html",
+    "/at/pendlerpauschale-rechner.html"
+   ]
+  },
+  {
+   "name": "Familie",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/at/familienbonus-plus-rechner.html",
+    "/at/benefits/",
+    "/at/haushaltsbudget-rechner.html",
+    "/at/brutto-netto-rechner.html"
+   ]
+  },
+  {
+   "name": "Wohnen",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/at/grunderwerbsteuer-rechner.html",
+    "/at/mieten-oder-kaufen-rechner.html",
+    "/at/sparziel-rechner.html",
+    "/at/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "name": "Geld im Griff",
+   "icon": "ic-money.svg",
+   "items": [
+    "/at/haushaltsbudget-rechner.html",
+    "/at/schuldenabbau-rechner.html",
+    "/at/notgroschen-rechner.html",
+    "/at/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "name": "Vorsorge",
+   "icon": "ic-save.svg",
+   "items": [
+    "/at/altersvorsorge-rechner.html",
+    "/at/sparziel-rechner.html",
+    "/at/rendite-rechner-cagr.html",
+    "/at/notgroschen-rechner.html"
+   ]
+  },
+  {
+   "name": "Einkaufen & Reisen",
+   "icon": "ic-tools.svg",
+   "items": [
+    "/at/rabatt-rechner.html",
+    "/at/umsatzsteuer-rechner.html",
+    "/at/waehrungsrechner.html",
+    "/at/feiertage-2027.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Gehalt verstehen",
+   "items": [
+    "/at/brutto-netto-rechner.html",
+    "/at/ueberstunden-rechner.html",
+    "/at/pendlerpauschale-rechner.html"
+   ]
+  },
+  {
+   "title": "Job wechseln",
+   "items": [
+    "/at/abfertigung-rechner.html",
+    "/at/notgroschen-rechner.html",
+    "/at/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "title": "Familie",
+   "items": [
+    "/at/familienbonus-plus-rechner.html",
+    "/at/benefits/",
+    "/at/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "title": "Steuern sparen",
+   "items": [
+    "/at/pendlerpauschale-rechner.html",
+    "/at/familienbonus-plus-rechner.html",
+    "/at/umsatzsteuer-rechner.html"
+   ]
+  },
+  {
+   "title": "Wohnung kaufen",
+   "items": [
+    "/at/sparziel-rechner.html",
+    "/at/grunderwerbsteuer-rechner.html",
+    "/at/mieten-oder-kaufen-rechner.html"
+   ]
+  },
+  {
+   "title": "Vorsorge aufbauen",
+   "items": [
+    "/at/altersvorsorge-rechner.html",
+    "/at/sparziel-rechner.html",
+    "/at/rendite-rechner-cagr.html"
+   ]
+  },
+  {
+   "title": "Schulden abbauen",
+   "items": [
+    "/at/haushaltsbudget-rechner.html",
+    "/at/schuldenabbau-rechner.html",
+    "/at/vermoegen-berechnen.html"
+   ]
+  },
+  {
+   "title": "Auto",
+   "items": [
+    "/at/motorbezogene-versicherungssteuer-rechner.html",
+    "/at/pendlerpauschale-rechner.html",
+    "/at/haushaltsbudget-rechner.html"
+   ]
+  },
+  {
+   "title": "Einkaufen",
+   "items": [
+    "/at/rabatt-rechner.html",
+    "/at/umsatzsteuer-rechner.html",
+    "/at/waehrungsrechner.html"
+   ]
+  },
+  {
+   "title": "Urlaub planen",
+   "items": [
+    "/at/feiertage-2027.html",
+    "/at/tage-rechner.html",
+    "/at/waehrungsrechner.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "Alle",
+  "all_title": "Alle Kategorien",
+  "more": "Mehr",
+  "close": "Schließen",
+  "home": "Start",
+  "search_ph": "Rechner suchen",
+  "search_main_ph": "z. B. Brutto-Netto, Abfertigung",
+  "search_cat_ph": "Suchen: {ex}",
+  "search_btn": "Suchen",
+  "see_subcats": "Unterkategorien",
+  "no_result": "In dieser Kategorie nichts gefunden.",
+  "main_h1_html": "<em>Rechner</em> für Österreich 2026",
+  "main_lead": "Gehalt, Lohnsteuer, Sozialversicherung, Familienbonus Plus und Abfertigung – kostenlos, ohne Anmeldung, auch auf dem Handy.",
+  "cnt_calcs": "Rechner",
+  "cnt_exams": "Prüfungen zum Auswerten",
+  "cnt_year": "neue Werte, sobald veröffentlicht",
+  "mo_aria": "So funktioniert es",
+  "mo_steps": [
+   "Schritt 1",
+   "Schritt 2",
+   "Schritt 3"
+  ],
+  "mo_t1": "Zahlen eingeben.",
+  "mo_f1a": "Bruttogehalt (€)",
+  "mo_f1a_v": 3500,
+  "mo_f1b": "Jahr",
+  "mo_t2": "Ergebnis sofort sehen.",
+  "mo_f2": "Jede Rechenzeile sichtbar",
+  "mo_t3": "Speichern, vergleichen, als App nutzen.",
+  "mo_f3a": "⤓ App der Kategorie",
+  "mo_f3a_v": "Funktioniert offline",
+  "mo_f3b": "☆ Merkliste",
+  "mo_f3b_v": "Bleibt auf diesem Gerät",
+  "sec_new": "Zuletzt aktualisiert",
+  "sec_new_sd": "Die Rechner, die wir zuletzt überarbeitet haben",
+  "sec_top": "Am häufigsten genutzt",
+  "sec_top_sd": "Kostenlos und ohne Anmeldung.",
+  "sec_topic": "Nach Thema",
+  "sec_topic_sd": "Wählen Sie, was Sie gerade klären möchten",
+  "sec_cat": "Nach Kategorie",
+  "sec_cat_sd": "Alle Kategorien für Österreich",
+  "sec_about": "Über Hong Life Calculators",
+  "about": "Rechner nach den amtlichen Regeln und Werten in Österreich (Lohnsteuer nach dem Einkommensteuergesetz, Sozialversicherung, Familienbonus Plus, Pendlerpauschale und Grunderwerbsteuer). Die Berechnung läuft auf Ihrem Gerät, eine Anmeldung ist nicht nötig.",
+  "sec_share": "Speichern und teilen",
+  "share_lead": "Zum Wiederfinden merken oder direkt an jemanden schicken.",
+  "pick_tag": "Neu",
+  "pick_btn": "Jetzt auswerten →",
+  "use_now": "Jetzt nutzen →",
+  "use_now_btn": "Jetzt nutzen",
+  "app_btn": "⤓ App laden",
+  "fav_btn": "☆ Merken",
+  "fav_on": "★ Gemerkt",
+  "share_btn": "↗ Teilen",
+  "copied": "Link kopiert",
+  "insta_tip": "Link kopiert – in Instagram einfügen (Story oder Bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "email": "E-Mail",
+   "sms": "SMS",
+   "fav": "☆ Merkliste",
+   "copy": "Link kopieren"
+  },
+  "chips_card": [
+   "Kostenlos",
+   "Ohne Anmeldung"
+  ],
+  "chip_top": "Beliebt",
+  "uses_default": [
+   "Schnell auf dem Handy rechnen",
+   "Speichern und später vergleichen"
+  ],
+  "sub_default": "Zahlen eingeben und das Ergebnis sofort sehen.",
+  "cat_n": "Rechner",
+  "cat_year": "neue Werte, sobald veröffentlicht",
+  "cat_zero": "Anmeldung",
+  "cat_steps": [
+   "Zahlen eingeben",
+   "Ergebnis sofort sehen",
+   "App der Kategorie installieren und offline nutzen"
+  ],
+  "sub_type": "Art",
+  "sub_ex": "Beispiele",
+  "tab_all": "Alle",
+  "tab_calc": "Rechner",
+  "tab_ex": "Beispiele",
+  "sort_top": "Beliebteste",
+  "sort_new": "Neueste",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Meine gemerkten Rechner",
+  "saved_empty": "Tippen Sie bei einem Rechner auf ☆ Merken – er erscheint dann hier.",
+  "saved_note": "Bleibt nur auf diesem Gerät.",
+  "other_cats": "Weitere Kategorien",
+  "about_cat": "Über diese Kategorie",
+  "en_more": "Weitere {n} Rechner dieser Kategorie auf Englisch →",
+  "en_only": "Für diese Kategorie gibt es noch keine Rechner auf Deutsch. Hier geht es zu den englischen Versionen:",
+  "crumb_cat": "Kategorie",
+  "meta_cat": "Kategorie",
+  "meta_where": "Nutzbar",
+  "meta_where_v": "Web · Android · iPhone · PC",
+  "meta_price": "Preis",
+  "meta_price_v": "kostenlos · ohne Anmeldung",
+  "chip_updated": "Stand {y}",
+  "chip_offline": "Funktioniert offline",
+  "how_h": "So geht's · 3 Schritte",
+  "step_lbl": "SCHRITT {n}",
+  "step1": "Eingeben: {fields}",
+  "step1_default": "Ihre Zahlen eingeben",
+  "step2": "Ergebnis sofort sehen, Zeile für Zeile",
+  "step3": "Merken oder teilen",
+  "flow_now": "(hier)",
+  "flow_h": "Nächste Schritte",
+  "inst_h": "Als App installieren",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Auf ⤓ App laden tippen (oder in Chrome Menü ⋮ → App installieren)",
+   "„Installieren“ bestätigen",
+   "Das Symbol „{cat}“ erscheint auf dem Startbildschirm"
+  ],
+  "inst_iphone": [
+   "Diese Seite in Safari öffnen",
+   "Auf Teilen (□↑) tippen",
+   "„Zum Home-Bildschirm“ wählen"
+  ],
+  "inst_pc": [
+   "In Chrome oder Edge auf das Installieren-Symbol in der Adressleiste klicken",
+   "Oder Menü → App installieren",
+   "Über das Startmenü oder das Dock öffnen"
+  ],
+  "app_note": "Die App bündelt die Rechner aus „{cat}“ und öffnet nach dem ersten Besuch auch ohne Internet.",
+  "similar_h": "Ähnliche Rechner",
+  "vis": [
+   "Jetzt",
+   "Heute",
+   "Gestern"
+  ],
+  "pop_tab": "Beliebt",
+  "new_tab": "Neu",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Termine",
+   "notices": "Hinweise"
+  },
+  "g12_notice": "Hinweise",
+  "g12_notice_s": "Neuigkeiten",
+  "g12_faq": "Fragen",
+  "g12_faq_s": "Antworten",
+  "g12_req": "Rechner wünschen",
+  "g12_req_s": "Vorschlag",
+  "see_all": "Alle ansehen →",
+  "en_lbl": "auf Englisch",
+  "page_n": "Seite {n}",
+  "notices_h1": "Hinweise und Neuigkeiten",
+  "notices_lead": "Die Seiten, die wir zuletzt überarbeitet haben – mit Datum der Überarbeitung.",
+  "faq_h1": "Häufige Fragen",
+  "faq_lead": "Kurze Antworten dazu, wie die Rechner funktionieren.",
+  "faq": [
+   [
+    "Sind die Rechner kostenlos?",
+    "Ja. Alle Rechner sind kostenlos und ohne Anmeldung nutzbar."
+   ],
+   [
+    "Werden meine Eingaben irgendwohin gesendet?",
+    "Nein. Die Berechnung läuft direkt in Ihrem Browser."
+   ],
+   [
+    "Woher stammen Regeln und Werte?",
+    "Aus den amtlichen Quellen, die unten auf jeder Seite genannt sind – zum Beispiel oesterreich.gv.at, das Bundesministerium für Finanzen (BMF), die Österreichische Gesundheitskasse (ÖGK) und das AMS."
+   ],
+   [
+    "Ersetzt das Ergebnis eine Beratung?",
+    "Nein. Die Werte sind Schätzungen zur Orientierung und keine Steuer- oder Rechtsberatung. Prüfen Sie im Zweifel beim Finanzamt Österreich, bei Ihrem Sozialversicherungsträger oder beim AMS nach."
+   ],
+   [
+    "Wie merke ich mir einen Rechner?",
+    "Tippen Sie auf ☆ Merken. Der Rechner erscheint dann unter „Meine gemerkten Rechner“ auf diesem Gerät."
+   ],
+   [
+    "Ich habe einen Fehler gefunden. Wie melde ich ihn?",
+    "Über die Seite „Fehler melden“ unten auf jeder Seite. Wir korrigieren so schnell wie möglich."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Schau dir diesen Rechner an:",
+  "cat_title_n": "online berechnen"
+ },
+ "exam": {
+  "home_h1_html": "Matura & Studium: <b>Zentralmatura (SRDP) und MedAT</b>",
+  "home_lead": "Standardisierte Reife- und Diplomprüfung (SRDP, „Zentralmatura“) in Deutsch, Englisch und Mathematik (AHS) sowie der Aufnahmetest Medizin (MedAT): Die Auswertung ist in Vorbereitung. Wir schalten einen Termin erst frei, wenn wir jede Lösung mit dem amtlichen Korrekturheft des Bildungsministeriums abgeglichen haben.",
+  "search_ph": "Prüfung suchen: Zentralmatura, MedAT",
+  "rows": [
+   [
+    "Zentralmatura (SRDP)",
+    "group:matura"
+   ],
+   [
+    "Aufnahmetest Medizin",
+    "group:medizin"
+   ],
+   [
+    "Direkt zu",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [],
+  "result_link": "",
+  "groups": {
+   "matura": "Zentralmatura",
+   "medizin": "Aufnahmetest Medizin",
+   "vestibular": "Zentralmatura",
+   "outro": "Zentralmatura"
+  },
+  "tabs": [
+   "Zentralmatura",
+   "Aufnahmetest Medizin",
+   "Alle"
+  ],
+  "part_strip_year": true,
+  "cad_rx": "^Gruppe\\s+",
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} Frage {q}",
+  "t_and": " und ",
+  "t_title_n": "{ex} {y}: Lösungsschlüssel Gruppe {a} und {b} auswerten",
+  "t_title_1": "{ex} {y} Gruppe {a}: Lösungsschlüssel und Auswertung",
+  "t_title_0": "{ex} {y}{secs}: Lösungsschlüssel und Auswertung",
+  "t_title_s": [
+   "{ex} {y}: Lösungsschlüssel"
+  ],
+  "t_desc": "{ex} {y} – {what}. Amtlicher Lösungsschlüssel{cads}: Antworten online ankreuzen und sofort sehen, wie viele richtig sind.",
+  "t_desc_cads": " für Gruppe {c}",
+  "t_nq": "{n} Fragen",
+  "t_q": "Fragen",
+  "t_cad_h": ": Lösungsschlüssel und Auswertung",
+  "t_nopt": "{n} Antwortmöglichkeiten ({a}–{b})",
+  "t_secs": "{s}: Fragen {a} bis {b}",
+  "t_faq_score_q": "Wie wird die {ex} bewertet?",
+  "t_faq_tri_q": "Wie viele richtige Antworten brauche ich in der {ex} {y}?",
+  "t_faq_tri_a": "Das hängt von der Wertung ab: {tri}",
+  "t_years_q": "Welche Jahre der {ex} gibt es hier?",
+  "t_years_a": "Jahre mit amtlichem, von uns abgeglichenem Lösungsschlüssel haben die Schaltfläche ▶. Die übrigen stehen als „{prep}“ da, bis wir den Lösungsschlüssel geprüft haben.",
+  "t_about_ex": "Über die {ex}",
+  "t_ncad": "Gruppen: {n}",
+  "t_home_title": "Zentralmatura (SRDP) und MedAT: Matura & Studium | {site}",
+  "t_cad_faq_q": "Wie werte ich die {ex} {y} für {cad} aus?",
+  "t_cad_faq_a": "Öffnen Sie auf dieser Seite den Abschnitt „{cad}“ und tippen Sie auf ▶. Der Antwortbogen enthält bereits den amtlichen Lösungsschlüssel dieser Gruppe{ann}.",
+  "t_cad_faq_ann": "; Fragen, die aus der Wertung genommen wurden ({q}), zählen als richtig",
+  "t_card_only": "Antwortbogen mit Lösungsschlüssel",
+  "t_card_only_note": "Der Fragebogen selbst ist nicht frei veröffentlicht. Kreuzen Sie Ihre Antworten aus der Prüfung an – die Auswertung kommt sofort.",
+  "ban_new": "Neu: {exam} {year} zum Auswerten",
+  "ban_sub": "Gruppen: {n} · amtlicher Lösungsschlüssel · Auswertung sofort",
+  "solve_h": "Prüfungen zum Auswerten",
+  "solve_sd": "Nach Art oder Prüfung wählen",
+  "latest_h": "Zuletzt veröffentlicht",
+  "most_h": "Am häufigsten ausgewertet",
+  "most_empty": "Sobald es Auswertungen gibt, erscheinen hier die meistgenutzten Prüfungen.",
+  "about_h": "Über diesen Bereich",
+  "about": "Wir sammeln amtliche Prüfungen, deren Aufgaben und Lösungen die zuständigen Stellen frei veröffentlichen, und gleichen jede Lösung mit dem amtlichen Korrekturheft ab. Sie kreuzen Ihre Antworten im Browser an, ohne Anmeldung, und sehen sofort, wie viele richtig sind. Über die Note entscheidet allein die Prüfungskommission Ihrer Schule.",
+  "prep": "in Vorbereitung",
+  "resolve": "▶ Auswerten",
+  "write": "✎ Schreiben",
+  "year_col": "Jahr",
+  "files_col": "Prüfungen und Auswertung",
+  "tab_all": "Alle",
+  "essay_tab": "Aufsatz",
+  "list_h1": "{exam} <b>Lösungsschlüssel</b> {y0}–{y1}",
+  "list_title": "{exam}: Lösungsschlüssel {y0}–{y1} – Antworten auswerten",
+  "list_desc": "Amtliche Lösungsschlüssel der {exam} ({org}): Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "chips_org": "{org} · amtlich",
+  "chips_q": "{n} Fragen",
+  "chips_opt": "{n} Antwortmöglichkeiten",
+  "chips_days": "{n} Termine",
+  "chips_essay": "Aufsatz",
+  "saved_h": "⭐ Meine gemerkten Prüfungen",
+  "saved_empty": "Tippen Sie bei einer Prüfung auf ☆, um sie hier zu sammeln. Bleibt nur auf diesem Gerät.",
+  "save": "☆ Prüfung merken",
+  "saved": "★ Gemerkt",
+  "round_title": "{exam} {year}: amtliche Lösungsschlüssel zum Auswerten",
+  "round_desc": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Antworten im Antwortbogen ankreuzen und sofort sehen, wie viele richtig sind.",
+  "round_h1": "{exam} {year} <b>Lösungsschlüssel nach Gruppe</b>",
+  "round_lead": "Amtliche Lösungsschlüssel der {exam} {year} ({org}). Wählen Sie Ihre Gruppe; ▶ Auswerten öffnet ein neues Fenster mit dem Antwortbogen, die Auswertung kommt sofort.",
+  "applied": "Prüfung am {d}",
+  "pick_part": "Wählen Sie den Teil. ▶ Auswerten öffnet den Antwortbogen; sobald alles angekreuzt ist, kommt die Auswertung.",
+  "file_prova": "Prüfung",
+  "file_gab": "Amtliches Korrekturheft",
+  "file_essay": "Aufsatz – Thema und Texte im Prüfungsheft",
+  "official": "amtliche Datei",
+  "whole": "▶ {part} komplett · {n} Fragen{t}",
+  "map_h": "Lösungen im Überblick",
+  "map_hint": "Nummer antippen, um die Lösung zu sehen",
+  "map_info": "Tippen Sie auf eine Nummer, um die amtliche Lösung zu sehen und eine Erklärung zu suchen.",
+  "annulled": "alle richtig",
+  "open_item": "offen",
+  "gab": "Lsg.",
+  "vote_h": "Wie war die Prüfung?",
+  "vote_note": "Ihre Stimme bleibt auf diesem Gerät.",
+  "votes": [
+   "Sehr schwer",
+   "Schwer",
+   "Mittel",
+   "Leicht",
+   "Sehr leicht"
+  ],
+  "how_h": "So ist die {exam} {year} aufgebaut",
+  "how_resolver_h": "So funktioniert „Auswerten“",
+  "how_resolver": "Tippen Sie neben Ihrer Gruppe auf ▶ Auswerten. Es öffnet sich ein Fenster mit dem Antwortbogen und einer Uhr. Kreuzen Sie Ihre Antworten aus der Prüfung an – bei Mehrfachauswahl auch zwei Buchstaben. Mit „Abgeben“ sehen Sie sofort, wie viele Fragen richtig sind.",
+  "tri_h": "Warum die Note nicht nur aus richtigen Antworten besteht",
+  "tri": "Wenn eine Prüfung skaliert bewertet wird, zählt auch der Schwierigkeitsgrad jeder Aufgabe. Wir zeigen deshalb die Zahl der richtigen Antworten.",
+  "faq": [
+   [
+    "Woher stammt der Lösungsschlüssel?",
+    "Aus dem amtlichen Korrekturheft, das {org} veröffentlicht hat."
+   ],
+   [
+    "Kann ich auch nur einen Teil auswerten?",
+    "Ja. Sie können jederzeit „Abgeben“ wählen; nicht angekreuzte Aufgaben zählen dann als leer."
+   ],
+   [
+    "Gibt es verschiedene Termine?",
+    "Ja. Haupttermin, Herbsttermin und Wintertermin haben eigene Aufgaben und eigene Korrekturhefte – wählen Sie den Termin in der Liste."
+   ],
+   [
+    "Sagt mir das Ergebnis meine Note?",
+    "Nein. Sie sehen die Zahl der richtigen Antworten. Die Note legt allein die Prüfungskommission fest."
+   ]
+  ],
+  "other_years": "{exam} – weitere Termine",
+  "see_also": "Siehe auch",
+  "src": "Quelle: {org} – amtliche Lösungsschlüssel ({lic}).",
+  "lang_choice": "Fremdsprache",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Weiter",
+  "r_side": "⧉ Nebeneinander",
+  "r_newtab": "Prüfung in neuem Tab öffnen",
+  "r_close": "✕ Schließen",
+  "r_finish": "Abgeben",
+  "r_card": "Antwortbogen",
+  "r_card_hint": "Kreuzen Sie Ihre Antworten an. Erneut tippen löscht das Kreuz. Bei Mehrfachauswahl können Sie zwei Buchstaben wählen.",
+  "r_done": "Alles angekreuzt!",
+  "r_done_s": "Jetzt abgeben oder noch einmal prüfen.",
+  "r_done_go": "Jetzt auswerten",
+  "r_done_no": "Prüfen",
+  "r_tools": {
+   "view": "Ansehen",
+   "tx": "T Text",
+   "pen": "✎ Stift",
+   "pen2": "Roter Stift",
+   "ul": "Unterstreichen",
+   "hl": "Textmarker",
+   "er": "Radierer",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Leeren"
+  },
+  "r_page": "S.",
+  "r_iframe_note": "Die Prüfung öffnet sich von der amtlichen Seite. Wird sie hier nicht angezeigt, nutzen Sie „Prüfung in neuem Tab öffnen“ oder „Nebeneinander“. Stift und Marker zeichnen auf einer Notizebene darüber.",
+  "r_nopdf": "Der Fragebogen dieser Prüfung ist nicht frei veröffentlicht. Kreuzen Sie rechts im Antwortbogen Ihre Antworten aus der Prüfung an – die Auswertung nutzt den amtlichen Lösungsschlüssel.",
+  "r_res_h": "Ergebnis",
+  "r_ok": "Richtig",
+  "r_wrong": "Falsch",
+  "r_blank": "Leer",
+  "r_by_area": "Nach Teil",
+  "r_wrong_list": "Falsch oder leer",
+  "r_redo": "Nur die falschen wiederholen",
+  "r_again": "Neu beginnen",
+  "r_video": "▶ Erklärvideo suchen",
+  "r_video_q": "{exam} {year} Frage {q}",
+  "r_sisu": "Note berechnen",
+  "r_hist_h": "Verlauf",
+  "r_hist_empty": "Ihre Auswertungen erscheinen hier.",
+  "r_autosave_h": "Automatisch gespeichert",
+  "r_autosave": [
+   "Kreuze und Restzeit bleiben gespeichert – beim nächsten Mal erscheint „Weiter“.",
+   "Stift und Marker bleiben je Prüfung erhalten.",
+   "Jede Auswertung landet im Verlauf, mit „Nur die falschen wiederholen“."
+  ],
+  "r_continue": "Sie haben eine angefangene Auswertung. Dort weitermachen?",
+  "r_continue_yes": "Weitermachen",
+  "r_continue_no": "Neu beginnen",
+  "r_other_years": "Gleiche Prüfung, andere Termine",
+  "r_timeup": "Die Zeit ist um. Die Prüfung wurde ausgewertet.",
+  "r_annulled_note": "Fragen, die aus der Wertung genommen wurden, zählen als richtig.",
+  "e_title": "{exam} {year} · Aufsatz",
+  "e_start": "Starten",
+  "e_theme": "Thema",
+  "e_theme_note": "Thema und Materialien stehen im amtlichen Prüfungsheft. Öffnen Sie die Prüfung, um die Aufgabe zu lesen.",
+  "e_open_pdf": "Amtliches Prüfungsheft öffnen",
+  "e_open_rubric": "Amtliches Korrekturheft",
+  "e_sheet": "Aufsatzbogen",
+  "e_lines": "{n} Zeilen",
+  "e_modes": [
+   "Zeilen",
+   "✎ Stift",
+   "⌨ Tastatur"
+  ],
+  "e_ph": "Hier schreiben wie auf dem amtlichen Bogen…",
+  "e_count": "{l} Zeilen · {w} Wörter",
+  "e_limit": "{lim}",
+  "e_send": "Abgeben und bewerten",
+  "e_self_h": "Selbst bewerten nach den amtlichen Kriterien",
+  "e_self_note": "Wählen Sie für jedes Kriterium die Stufe, die Ihr Text im Vergleich mit dem amtlichen Beurteilungsraster erreicht.",
+  "e_total": "Geschätzte Punktzahl",
+  "e_tips_h": "Vor dem Abgeben",
+  "e_video": "▶ Videos zum Aufsatz",
+  "e_video_q": "{exam} {year} Aufsatz",
+  "e_clear": "Bogen leeren",
+  "e_saved": "Entwurf auf diesem Gerät gespeichert",
+  "side_upcoming": "📅 Nächste Termine",
+  "side_upcoming_sm": "· amtliche Termine",
+  "side_solve": "⭐ Jetzt auswerten",
+  "side_saved": "⭐ Meine gemerkten Prüfungen",
+  "solve_slug": "auswerten.html",
+  "essay_slug": "aufsatz.html",
+  "upcoming": [
+   {
+    "name": "Zentralmatura Deutsch",
+    "what": "Wintertermin 2027",
+    "date": "2027-01-11",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   },
+   {
+    "name": "Zentralmatura Englisch",
+    "what": "Wintertermin 2027",
+    "date": "2027-01-12",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   },
+   {
+    "name": "Zentralmatura Mathematik",
+    "what": "Wintertermin 2027",
+    "date": "2027-01-13",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   },
+   {
+    "name": "Zentralmatura Deutsch",
+    "what": "Haupttermin 2027",
+    "date": "2027-05-05",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   },
+   {
+    "name": "Zentralmatura Mathematik",
+    "what": "Haupttermin 2027",
+    "date": "2027-05-10",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   },
+   {
+    "name": "Zentralmatura Englisch",
+    "what": "Haupttermin 2027",
+    "date": "2027-05-11",
+    "src": "https://ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2025_II_19/BGBLA_2025_II_19.pdf"
+   }
+  ],
+  "tabs_all": "Alle",
+  "names": {
+   "zentralmatura-deutsch": "Zentralmatura Deutsch (SRDP)",
+   "zentralmatura-englisch": "Zentralmatura Englisch (SRDP)",
+   "zentralmatura-mathematik-ahs": "Zentralmatura Mathematik AHS (SRDP)",
+   "medat": "MedAT – Aufnahmetest Medizin"
+  },
+  "orgs": {
+   "zentralmatura-deutsch": "Bundesministerium für Bildung (BMB)",
+   "zentralmatura-englisch": "Bundesministerium für Bildung (BMB)",
+   "zentralmatura-mathematik-ahs": "Bundesministerium für Bildung (BMB)",
+   "medat": "Medizinische Universitäten Wien, Innsbruck, Graz und JKU Linz"
+  },
+  "abbr": {
+   "zentralmatura-deutsch": "SRDP",
+   "zentralmatura-englisch": "SRDP",
+   "zentralmatura-mathematik-ahs": "SRDP",
+   "medat": "MedAT"
+  },
+  "full": {
+   "zentralmatura-deutsch": "standardisierte Reife- und Diplomprüfung",
+   "zentralmatura-englisch": "standardisierte Reife- und Diplomprüfung",
+   "zentralmatura-mathematik-ahs": "standardisierte Reifeprüfung",
+   "medat": "Aufnahmetest für das Medizinstudium"
+  },
+  "notes": {
+   "zentralmatura-deutsch": "Schreibaufgaben, beurteilt nach dem amtlichen Beurteilungsraster. Die Auswertung öffnet erst, wenn wir die amtlichen Unterlagen geprüft haben.",
+   "zentralmatura-englisch": "Lesen, Hören, Sprachverwendung im Kontext (geschlossene Formate) und Schreiben. Die Auswertung öffnet erst, wenn wir jede Lösung mit dem amtlichen Korrekturheft abgeglichen haben.",
+   "zentralmatura-mathematik-ahs": "Teil 1 (Grundkompetenzen) und Teil 2. Die Auswertung öffnet erst, wenn wir jede Lösung mit dem amtlichen Korrekturheft abgeglichen haben.",
+   "medat": "Aufnahmetest für Human- und Zahnmedizin. Die Testaufgaben werden nicht veröffentlicht – deshalb gibt es hier keine Auswertung."
+  }
+ }
+}

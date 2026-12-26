@@ -1,0 +1,1748 @@
+{
+ "_note": "skapad av _make_se.py — ändra i skriptet, inte i den här filen",
+ "cc": "se",
+ "lang": "sv-SE",
+ "country": "Sverige",
+ "flag": "🇸🇪",
+ "site_name": "Hong Life",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "sv-SE",
+ "cat_dir": "kategori",
+ "exam_dir": "prov",
+ "notices_slug": "uppdateringar.html",
+ "faq_slug": "fragor.html",
+ "date_iso": true,
+ "thousands_sep": " ",
+ "label_inline_fix": true,
+ "s": {
+  "all": "Alla",
+  "all_title": "Alla kategorier",
+  "more": "Mer",
+  "close": "Stäng",
+  "home": "Start",
+  "search_ph": "Sök verktyg",
+  "search_main_ph": "t.ex. lön efter skatt, moms",
+  "search_cat_ph": "Sök: {ex}",
+  "search_btn": "Sök",
+  "see_subcats": "Underkategorier",
+  "no_result": "Inga träffar i den här kategorin.",
+  "main_h1_html": "<em>Verktyg</em> för Sverige",
+  "main_lead": "Lön efter skatt, moms, föräldrapenning, lagfart, lån och sparande – gratis, utan inloggning och även i mobilen.",
+  "cnt_calcs": "verktyg",
+  "cnt_exams": "prov",
+  "cnt_year": "när de nya beloppen kommer",
+  "mo_aria": "Så fungerar det",
+  "mo_steps": [
+   "Steg 1",
+   "Steg 2",
+   "Steg 3"
+  ],
+  "mo_t1": "Fyll i dina siffror.",
+  "mo_f1a": "Månadslön före skatt (kr)",
+  "mo_f1a_v": 38000,
+  "mo_f1b": "År",
+  "mo_t2": "Se resultatet direkt.",
+  "mo_f2": "Varje rad i uträkningen visas",
+  "mo_t3": "Spara, jämför och använd som app.",
+  "mo_f3a": "⤓ Kategori-app",
+  "mo_f3a_v": "Fungerar även offline",
+  "mo_f3b": "☆ Mina sparade",
+  "mo_f3b_v": "Sparas på den här enheten",
+  "sec_new": "Senast uppdaterade",
+  "sec_new_sd": "Verktygen vi senast har gått igenom",
+  "sec_top": "Mest använda",
+  "sec_top_sd": "Gratis och utan inloggning.",
+  "sec_topic": "Efter ämne",
+  "sec_topic_sd": "Välj det du håller på med just nu",
+  "sec_cat": "Efter kategori",
+  "sec_cat_sd": "Alla kategorier för Sverige",
+  "sec_about": "Om Hong Life",
+  "about": "Verktyg byggda efter svenska regler och belopp (bl.a. inkomstskattelagen, mervärdesskattelagen och reglerna för föräldrapenning och barnbidrag). Uträkningen sker på din egen enhet, och du behöver inte logga in.",
+  "sec_share": "Spara och dela",
+  "share_lead": "Spara sidan så att du lätt hittar tillbaka, eller skicka den till någon direkt.",
+  "pick_tag": "Nytt",
+  "pick_btn": "Se nu →",
+  "use_now": "Använd nu →",
+  "use_now_btn": "Använd nu",
+  "app_btn": "⤓ Hämta app",
+  "fav_btn": "☆ Spara",
+  "fav_on": "★ Sparad",
+  "share_btn": "↗ Dela",
+  "copied": "Länken är kopierad",
+  "insta_tip": "Länken är kopierad – klistra in den i en story eller i din profil på Instagram.",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "messenger": "Messenger",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "linkedin": "LinkedIn",
+   "email": "E-post",
+   "sms": "Sms",
+   "fav": "☆ Mina sparade",
+   "copy": "Kopiera länk"
+  },
+  "chips_card": [
+   "Gratis",
+   "Utan inloggning"
+  ],
+  "chip_top": "Populär",
+  "uses_default": [
+   "Räkna snabbt i mobilen",
+   "Spara och jämför senare"
+  ],
+  "sub_default": "Fyll i dina siffror och se resultatet direkt.",
+  "cat_n": "verktyg",
+  "cat_year": "när de nya beloppen kommer",
+  "cat_zero": "inloggning",
+  "cat_steps": [
+   "Fyll i dina siffror",
+   "Se resultatet direkt",
+   "Installera kategori-appen och använd den offline"
+  ],
+  "sub_type": "Typ",
+  "sub_ex": "Exempel",
+  "tab_all": "Alla",
+  "tab_calc": "Verktyg",
+  "tab_ex": "Exempel",
+  "sort_top": "Populärast",
+  "sort_new": "Nyast",
+  "sort_az": "A–Ö",
+  "saved_h": "⭐ Mina sparade verktyg",
+  "saved_empty": "Tryck på ☆ Spara i ett verktyg så visas det här.",
+  "saved_note": "Sparas bara på den här enheten.",
+  "other_cats": "Andra kategorier",
+  "about_cat": "Om den här kategorin",
+  "en_more": "Fler{n} verktyg i den här kategorin på engelska →",
+  "en_only": "Det finns ännu inga svenska verktyg i den här kategorin. De engelska versionerna hittar du här:",
+  "crumb_cat": "Kategori",
+  "meta_cat": "Kategori",
+  "meta_where": "Fungerar på",
+  "meta_where_v": "Webb · Android · iPhone · dator",
+  "meta_price": "Pris",
+  "meta_price_v": "gratis · utan inloggning",
+  "chip_updated": "Uppdaterad {y}",
+  "chip_offline": "Fungerar även offline",
+  "how_h": "Så använder du det · 3 steg",
+  "step_lbl": "STEG {n}",
+  "step1": "Fyll i: {fields}",
+  "step1_default": "Fyll i dina siffror",
+  "step2": "Se resultatet rad för rad direkt",
+  "step3": "Spara eller dela",
+  "flow_now": "(du är här)",
+  "flow_h": "Nästa steg",
+  "inst_h": "Installera som app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "Dator"
+  ],
+  "inst_android": [
+   "Tryck på ⤓ Hämta app (eller i Chrome: menyn ⋮ → Installera app)",
+   "Bekräfta med ”Installera”",
+   "Ikonen ”{cat}” visas på hemskärmen"
+  ],
+  "inst_iphone": [
+   "Öppna sidan i Safari",
+   "Tryck på Dela (□↑)",
+   "Välj ”Lägg till på hemskärmen”"
+  ],
+  "inst_pc": [
+   "Klicka på installationsikonen i adressfältet i Chrome eller Edge",
+   "Eller: menyn → Installera app",
+   "Öppna den från Start-menyn eller Dock"
+  ],
+  "app_note": "Appen samlar verktygen i kategorin ”{cat}” och kan öppnas även offline efter första besöket.",
+  "similar_h": "Liknande verktyg",
+  "vis": [
+   "Nu",
+   "I dag",
+   "I går"
+  ],
+  "pop_tab": "Populära",
+  "new_tab": "Nya",
+  "news_tabs": {
+   "news": "Nyheter",
+   "dates": "Datum",
+   "notices": "Uppdateringar"
+  },
+  "g12_notice": "Uppdateringar",
+  "g12_notice_s": "Nytt",
+  "g12_faq": "Frågor",
+  "g12_faq_s": "Svar",
+  "g12_req": "Önska ett verktyg",
+  "g12_req_s": "Förslag",
+  "see_all": "Visa alla →",
+  "en_lbl": "Engelska",
+  "page_n": "Sida {n}",
+  "notices_h1": "Uppdateringar och nyheter",
+  "notices_lead": "Sidorna vi senast har gått igenom, med datum för uppdateringen.",
+  "faq_h1": "Vanliga frågor",
+  "faq_lead": "Korta svar om hur verktygen fungerar.",
+  "faq": [
+   [
+    "Är verktygen gratis?",
+    "Ja. Alla verktyg är gratis och kan användas utan inloggning."
+   ],
+   [
+    "Var kommer reglerna och beloppen ifrån?",
+    "Från de officiella källor som anges längst ned på varje sida – till exempel Skatteverket, Försäkringskassan och Pensionsmyndigheten."
+   ],
+   [
+    "Kan jag använda resultatet som rådgivning?",
+    "Nej. Siffrorna är ungefärliga uppskattningar och är inte skatte-, juridisk eller ekonomisk rådgivning. Är du osäker, fråga Skatteverket, Försäkringskassan, din kommun eller en rådgivare."
+   ],
+   [
+    "Hur sparar jag ett verktyg?",
+    "Tryck på ☆ Spara. Då hittar du verktyget under ”Mina sparade verktyg” på den här enheten."
+   ],
+   [
+    "Jag har hittat ett fel. Hur säger jag till?",
+    "Använd länken ”Rapportera ett fel” längst ned på sidan. Vi rättar det så snabbt vi kan."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Kolla in det här verktyget:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "arbete-och-lon",
+   "name": "Arbete och lön",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Lön efter skatt, bruttolön från nettolön, arbetstid, årslön och lön per sekund.",
+   "about": "Verktyg för lön efter skatt (kommunalskatt, statlig inkomstskatt och jobbskatteavdrag), bruttolön räknad baklänges från nettolön, arbetstid och tidrapport, timmar till decimaltal och årslön utifrån timlön eller månadslön. Beloppen gäller 2026 och uppdateras när beloppen för 2027 kommer.",
+   "ex": "nettolön",
+   "subcats": [
+    [
+     "Lön",
+     "lon|arslon|netto"
+    ],
+    [
+     "Arbetstid",
+     "arbetstid|timmar"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Myndigheter",
+     [
+      [
+       "Skatteverket",
+       "https://www.skatteverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Arbetsgivare",
+     [
+      [
+       "Verksamt.se",
+       "https://www.verksamt.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "skatt-och-avgifter",
+   "name": "Skatt och avgifter",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Moms 25, 12 och 6 %, rot- och rutavdrag och lagfart och pantbrev vid bostadsköp.",
+   "about": "Räkna ut priser med och utan moms (25 %, 12 % och 6 %), hur mycket du får tillbaka med rot- och rutavdrag och vad lagfart och pantbrev kostar när du köper bostad – med de regler som gäller 2026.",
+   "ex": "moms",
+   "subcats": [
+    [
+     "Moms",
+     "moms"
+    ],
+    [
+     "Rot och rut",
+     "rot-rut"
+    ],
+    [
+     "Lagfart och pantbrev",
+     "lagfart|pantbrev"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Myndigheter",
+     [
+      [
+       "Skatteverket",
+       "https://www.skatteverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Lagfart",
+     [
+      [
+       "Lantmäteriet",
+       "https://www.lantmateriet.se/"
+      ]
+     ]
+    ],
+    [
+     "Lagar och regler",
+     [
+      [
+       "Sveriges riksdag",
+       "https://www.riksdagen.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "bidrag-och-pension",
+   "name": "Bidrag och pension",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Föräldrapenning, barnbidrag, statliga bidrag och hur mycket du behöver till pensionen.",
+   "about": "Statliga bidrag i Sverige samlade på ett ställe: föräldrapenning per dag och månad, barnbidrag med flerbarnstillägg, vilka bidrag du kan få och hur stort kapital du behöver när du går i pension.",
+   "ex": "föräldrapenning",
+   "subcats": [
+    [
+     "Bidrag",
+     "bidrag|foraldrapenning"
+    ],
+    [
+     "Pension",
+     "pension"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Myndigheter",
+     [
+      [
+       "Försäkringskassan",
+       "https://www.forsakringskassan.se/"
+      ],
+      [
+       "Pensionsmyndigheten",
+       "https://www.pensionsmyndigheten.se/"
+      ]
+     ]
+    ],
+    [
+     "Skatt",
+     [
+      [
+       "Skatteverket",
+       "https://www.skatteverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "bostad-och-hyra",
+   "name": "Bostad och hyra",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Hyra eller köpa, kontantinsats, kvadratmeterpris, dela hyran och golvyta.",
+   "about": "Verktyg för dig som ska köpa eller hyra bostad: hyra eller köpa med amorteringskrav och ränteavdrag, kontantinsats och belåningsgrad, kvadratmeterpris, att dela hyran rättvist, hyra för en del av månaden och golvyta och kakel i kvadratmeter.",
+   "ex": "kontantinsats",
+   "subcats": [
+    [
+     "Köpa bostad",
+     "kopa|kontantinsats|kvadratmeterpris"
+    ],
+    [
+     "Hyra",
+     "hyra"
+    ],
+    [
+     "Yta",
+     "kvadratmeter|kakel"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Bostad",
+     [
+      [
+       "Lantmäteriet",
+       "https://www.lantmateriet.se/"
+      ],
+      [
+       "Skatteverket",
+       "https://www.skatteverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Tillsyn",
+     [
+      [
+       "Finansinspektionen",
+       "https://www.fi.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik och räntor",
+     [
+      [
+       "Sveriges riksbank",
+       "https://www.riksbank.se/"
+      ],
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "sparande-och-ranta",
+   "name": "Sparande och ränta",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "Ränta på ränta, sparmål, buffert, inflation och effektiv ränta.",
+   "about": "Se vad ränta på ränta ger över tid, hur lång tid det tar att nå ett sparmål, hur stor buffert du bör ha, hur inflationen påverkar köpkraften och hur nominell ränta blir effektiv ränta.",
+   "ex": "ränta på ränta",
+   "subcats": [
+    [
+     "Ränta",
+     "ranta|72-regeln"
+    ],
+    [
+     "Sparmål",
+     "sparmal|buffert|miljonar|sparkvot"
+    ],
+    [
+     "Inflation",
+     "inflation"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Statistik och räntor",
+     [
+      [
+       "Sveriges riksbank",
+       "https://www.riksbank.se/"
+      ],
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ],
+    [
+     "Tillsyn",
+     [
+      [
+       "Finansinspektionen",
+       "https://www.fi.se/"
+      ]
+     ]
+    ],
+    [
+     "Konsument",
+     [
+      [
+       "Konsumentverket",
+       "https://www.konsumentverket.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "lan-och-budget",
+   "name": "Lån och budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Lånekalkyl, avbetalning, samla lån, månadsbudget och nettoförmögenhet.",
+   "about": "Månadskostnad och amorteringsplan för lån, hur många månader det tar att betala av en skuld, samla lån, enkel ränta, kreditutnyttjande, månadsbudget enligt 50/30/20-regeln, bröllopsbudget och nettoförmögenhet.",
+   "ex": "lån, budget",
+   "subcats": [
+    [
+     "Lån",
+     "lan|ranta"
+    ],
+    [
+     "Skuld",
+     "avbetalning|kredit"
+    ],
+    [
+     "Budget",
+     "budget"
+    ],
+    [
+     "Förmögenhet",
+     "formogenhet"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tillsyn",
+     [
+      [
+       "Finansinspektionen",
+       "https://www.fi.se/"
+      ],
+      [
+       "Sveriges riksbank",
+       "https://www.riksbank.se/"
+      ]
+     ]
+    ],
+    [
+     "Konsument",
+     [
+      [
+       "Konsumentverket",
+       "https://www.konsumentverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Lagar och regler",
+     [
+      [
+       "Sveriges riksdag",
+       "https://www.riksdagen.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "bil-och-bransle",
+   "name": "Bil och bränsle",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Fordonsskatt med malus, bränslekostnad för resan och bränsleförbrukning.",
+   "about": "Räkna ut fordonsskatten för din bil (med malus), vad resan kostar i bensin eller diesel, vad det blir per person och hur mycket bilen drar per mil.",
+   "ex": "bensin",
+   "subcats": [
+    [
+     "Fordonsskatt",
+     "fordonsskatt"
+    ],
+    [
+     "Bränsle",
+     "bransle|bensin"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Myndigheter",
+     [
+      [
+       "Transportstyrelsen",
+       "https://www.transportstyrelsen.se/"
+      ],
+      [
+       "Skatteverket",
+       "https://www.skatteverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ],
+    [
+     "Konsument",
+     [
+      [
+       "Konsumentverket",
+       "https://www.konsumentverket.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "vardagsverktyg",
+   "name": "Vardagsverktyg",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Ålder, dagar mellan datum, röda dagar, elkostnad, valuta, norrsken, kök och husdjur.",
+   "about": "Verktyg för vardagen: ålder och dagar mellan två datum, nedräkning till jul, röda dagar och klämdagar, elkostnad, valutaomvandlare, norrskensprognos, resebudget, jämförpris, recept och mått i köket, hundår och kattår, ordräknare, stoppur och mycket mer.",
+   "ex": "ålder, el",
+   "subcats": [
+    [
+     "Datum och tid",
+     "alder|dagar|tid|stoppur|tillsammans|helgdagar"
+    ],
+    [
+     "El och hem",
+     "el|kakel"
+    ],
+    [
+     "Kök",
+     "cups|kalkon|kaffe|bakform|recept|ris|pizza|agg"
+    ],
+    [
+     "Inköp och resor",
+     "jamforpris|prenumeration|rese|valuta"
+    ],
+    [
+     "Husdjur",
+     "hund|katt"
+    ],
+    [
+     "Text och läsning",
+     "ord|las|taltid|skriv|namn"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "El",
+     [
+      [
+       "Energimarknadsinspektionen",
+       "https://ei.se/"
+      ]
+     ]
+    ],
+    [
+     "Konsument",
+     [
+      [
+       "Konsumentverket",
+       "https://www.konsumentverket.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "exam",
+   "slug": "prov-och-antagning",
+   "name": "Prov och antagning",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "exam": true,
+   "desc": "Högskoleprovet (HP) med facit, betyg, provresultat i procent och poäng som krävs på tentan.",
+   "about": "Rätta dina svar på högskoleprovet (HP) med UHR:s officiella facit, räkna ut ditt viktade betygssnitt, ditt provresultat i procent och hur många poäng du behöver på tentan. Ett provtillfälle öppnas här först när facit är kontrollerat mot den officiella källan.",
+   "ex": "HP, betyg",
+   "subcats": [
+    [
+     "Betyg",
+     "betyg"
+    ],
+    [
+     "Prov",
+     "prov"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Högskoleprovet",
+     [
+      [
+       "Studera.nu",
+       "https://www.studera.nu/"
+      ],
+      [
+       "Universitets- och högskolerådet (UHR)",
+       "https://www.uhr.se/"
+      ]
+     ]
+    ],
+    [
+     "Statistik",
+     [
+      [
+       "SCB – Statistiska centralbyrån",
+       "https://www.scb.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "aktier-och-investering",
+   "name": "Aktier och investering",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Avkastning, CAGR, ROI, direktavkastning och ”om jag hade investerat”.",
+   "about": "Verktyg för aktier och investeringar: avkastning med insättningar, CAGR, ROI, direktavkastning och vad en investering hade varit värd i dag.",
+   "ex": "direktavkastning",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "halsa-och-test",
+   "name": "Hälsa och test",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, kalorier, sömn, löpning, mens, IQ, MBTI och horoskop.",
+   "about": "Verktyg för hälsa, träning och välmående, IQ- och personlighetstest och koreanskt horoskop. Resultaten är bara information och ersätter inte råd från vården.",
+   "ex": "BMI, kalorier",
+   "subcats": [
+    [
+     "Vikt och kost",
+     "bmi|bmr|kalori|makro|fett|vikt|protein|kolhydrat|vatten|midja|kropps|tdee"
+    ],
+    [
+     "Träning",
+     "tempo|1rm|lop|puls|steg|reps|vandring|reaktion"
+    ],
+    [
+     "Sömn",
+     "somn"
+    ],
+    [
+     "Kvinnohälsa",
+     "mens|agglossning|lutealfas|p-piller"
+    ],
+    [
+     "Rökning och alkohol",
+     "rok|alkohol|promille|koffein|nykter"
+    ],
+    [
+     "IQ och personlighet",
+     "iq|mbti|personlighet|kpop"
+    ],
+    [
+     "Horoskop och saju",
+     "horoskop|saju|zodiac"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Vård",
+     [
+      [
+       "1177",
+       "https://www.1177.se/"
+      ],
+      [
+       "Folkhälsomyndigheten",
+       "https://www.folkhalsomyndigheten.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baby",
+   "slug": "graviditet-och-barn",
+   "name": "Graviditet och barn",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Beräknad förlossning, graviditetsvecka, tillväxtkurva och hur mycket mjölk bebisen behöver.",
+   "about": "Verktyg för graviditeten och barnets första år. Resultaten är bara information och ersätter inte kontroller hos barnmorska eller läkare.",
+   "ex": "BF",
+   "subcats": [
+    [
+     "Graviditet",
+     "bf|graviditet|implantation|befruktning"
+    ],
+    [
+     "Bebis och barn",
+     "bebis|barn|prematur"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Vård",
+     [
+      [
+       "1177",
+       "https://www.1177.se/"
+      ]
+     ]
+    ],
+    [
+     "Föräldraledighet",
+     [
+      [
+       "Försäkringskassan",
+       "https://www.forsakringskassan.se/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "math",
+   "slug": "matematik",
+   "name": "Matematik",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Procent, bråk, area och volym, ekvationer och statistik.",
+   "about": "Verktyg för matematik och statistik – med uträkningen steg för steg.",
+   "ex": "procent, bråk",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "fysik-och-kemi",
+   "name": "Fysik och kemi",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Ohms lag, densitet, kraft och molaritet.",
+   "about": "Verktyg för fysik och kemi, med formlerna förklarade.",
+   "ex": "Ohms lag",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "teknik",
+   "name": "Teknik",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Omvandla byte och skapa säkra lösenord.",
+   "about": "IT-verktyg: omvandla KB, MB och GB och generera slumpmässiga lösenord.",
+   "ex": "lösenord",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "omvandling",
+   "name": "Omvandling",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Längd, vikt, temperatur, storlekar och mått.",
+   "about": "Omvandla mått och enheter i vardagen – från tum till centimeter och skostorlekar.",
+   "ex": "tum till cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "spel",
+   "name": "Spel",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Små spel i webbläsaren.",
+   "about": "Små spel som körs direkt i webbläsaren utan installation.",
+   "ex": "spel",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-och-foretag",
+   "name": "AI och företag",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Vad AI-verktyg kostar och uträkningar för företag.",
+   "about": "Kostnader för artificiell intelligens och verktyg för företag.",
+   "ex": "AI",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/"
+ },
+ "exclude": [
+  "/se/50-30-20-budget-calculator.html",
+  "/se/compound-interest-calculator.html",
+  "/se/debt-payoff-calculator.html",
+  "/se/emergency-fund-calculator.html",
+  "/se/fuel-cost-calculator.html",
+  "/se/inflation-calculator.html",
+  "/se/loan-amortization-calculator.html",
+  "/se/parental-benefit-calculator.html",
+  "/se/rent-vs-buy-calculator.html",
+  "/se/retirement-savings-calculator.html",
+  "/se/rot-rut-deduction-calculator.html",
+  "/se/salary-after-tax-calculator.html",
+  "/se/savings-goal-calculator.html",
+  "/se/stamp-duty-calculator.html",
+  "/se/vat-calculator.html",
+  "/se/benefits/"
+ ],
+ "lang_fix": {
+  "/se/valutaomvandlare.html": "sv",
+  "/se/norrsken-prognos.html": "sv",
+  "/se/helgdagar-2027.html": "sv"
+ },
+ "page_sub": {
+  "/se/valutaomvandlare.html": [
+   [
+    "<nav class=\"hl-next\" aria-label=\"Next, work out\"><span>Next, work out</span>",
+    "<nav class=\"hl-next\" aria-label=\"Räkna också\"><span>Räkna också</span>"
+   ],
+   [
+    "🇸🇪 All calculators →",
+    "🇸🇪 Alla verktyg →"
+   ],
+   [
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">You may also like</h2>",
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">Det här kanske också intresserar dig</h2>"
+   ],
+   [
+    "<footer><a href=\"/se/\">All calculators</a> · <a href=\"/privacy.html\">Privacy</a>",
+    "<footer><a href=\"/se/\">Alla svenska kalkylatorer</a> · <a href=\"/privacy.html\">Integritet</a>"
+   ],
+   [
+    "\">Contact</a><br>Estimates for information only – not financial advice.",
+    "\">Kontakt</a><br>Endast vägledande beräkningar – inte skatte-, juridisk eller ekonomisk rådgivning."
+   ],
+   [
+    "Last reviewed: November 2026 · <a href=\"/about.html\">About</a> · <a href=\"/editorial-policy.html\">Editorial policy</a> · <a href=\"/report-error.html\">Report an error</a> · <a href=\"/terms.html\">Terms</a> · <a href=\"/contact.html\">Contact</a>",
+    "Senast granskad: november 2026 · <a href=\"/about.html\">Om sidan</a> · <a href=\"/editorial-policy.html\">Redaktionell policy</a> · <a href=\"/report-error.html\">Rapportera ett fel</a> · <a href=\"/terms.html\">Användarvillkor</a> · <a href=\"/contact.html\">Kontakt</a>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-deduction-calculator.html\"><b>ROT and RUT deduction 2026</b><span>Work out your ROT and RUT tax deduction on labour costs in Sweden, within the yearly caps. Enter the labour cost to see your saving.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-kalkylator.html\"><b>Rot- och rutavdrag 2026</b><span>Räkna ut ditt rot- och rutavdrag för 2026 (30 % av arbetskostnaden för rot, 50 % för rut) inom taken per person.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"salary-after-tax-calculator.html\"><b>Sweden salary after tax 2026</b><span>See your net pay after tax in Sweden, with state tax, the job tax credit and examples. Enter your monthly salary to see your own.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"lon-efter-skatt-kalkylator.html\"><b>Lön efter skatt 2026</b><span>Räkna ut din lön efter skatt i Sverige 2026 med kommunalskatt, statlig inkomstskatt, grundavdrag och jobbskatteavdrag.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"stamp-duty-calculator.html\"><b>Sweden stamp duty</b><span>Work out what you will pay in lagfart and pantbrev when buying a house in Sweden. Enter the price and mortgage deed amounts.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"lagfart-pantbrev-kalkylator.html\"><b>Lagfart och pantbrev 2026</b><span>Räkna ut stämpelskatten vid husköp: lagfart och pantbrev på nya pantbrev. Ange priset och lånebeloppet.</span></a></li>"
+   ]
+  ],
+  "/se/norrsken-prognos.html": [
+   [
+    "<nav class=\"hl-next\" aria-label=\"Next, work out\"><span>Next, work out</span>",
+    "<nav class=\"hl-next\" aria-label=\"Räkna också\"><span>Räkna också</span>"
+   ],
+   [
+    "🇸🇪 All calculators →",
+    "🇸🇪 Alla verktyg →"
+   ],
+   [
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">You may also like</h2>",
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">Det här kanske också intresserar dig</h2>"
+   ],
+   [
+    "<footer><a href=\"/se/\">All calculators</a> · <a href=\"/privacy.html\">Privacy</a>",
+    "<footer><a href=\"/se/\">Alla svenska kalkylatorer</a> · <a href=\"/privacy.html\">Integritet</a>"
+   ],
+   [
+    "\">Contact</a><br>Estimates for information only – not financial advice.",
+    "\">Kontakt</a><br>Endast vägledande beräkningar – inte skatte-, juridisk eller ekonomisk rådgivning."
+   ],
+   [
+    "Last reviewed: November 2026 · <a href=\"/about.html\">About</a> · <a href=\"/editorial-policy.html\">Editorial policy</a> · <a href=\"/report-error.html\">Report an error</a> · <a href=\"/terms.html\">Terms</a> · <a href=\"/contact.html\">Contact</a>",
+    "Senast granskad: november 2026 · <a href=\"/about.html\">Om sidan</a> · <a href=\"/editorial-policy.html\">Redaktionell policy</a> · <a href=\"/report-error.html\">Rapportera ett fel</a> · <a href=\"/terms.html\">Användarvillkor</a> · <a href=\"/contact.html\">Kontakt</a>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-deduction-calculator.html\"><b>ROT and RUT deduction 2026</b><span>Work out your ROT and RUT tax deduction on labour costs in Sweden, within the yearly caps. Enter the labour cost to see your saving.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-kalkylator.html\"><b>Rot- och rutavdrag 2026</b><span>Räkna ut ditt rot- och rutavdrag för 2026 (30 % av arbetskostnaden för rot, 50 % för rut) inom taken per person.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"salary-after-tax-calculator.html\"><b>Sweden salary after tax 2026</b><span>See your net pay after tax in Sweden, with state tax, the job tax credit and examples. Enter your monthly salary to see your own.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"lon-efter-skatt-kalkylator.html\"><b>Lön efter skatt 2026</b><span>Räkna ut din lön efter skatt i Sverige 2026 med kommunalskatt, statlig inkomstskatt, grundavdrag och jobbskatteavdrag.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"stamp-duty-calculator.html\"><b>Sweden stamp duty</b><span>Work out what you will pay in lagfart and pantbrev when buying a house in Sweden. Enter the price and mortgage deed amounts.</span></a></li>",
+    ""
+   ]
+  ],
+  "/se/helgdagar-2027.html": [
+   [
+    "<nav class=\"hl-next\" aria-label=\"Next, work out\"><span>Next, work out</span>",
+    "<nav class=\"hl-next\" aria-label=\"Räkna också\"><span>Räkna också</span>"
+   ],
+   [
+    "🇸🇪 All calculators →",
+    "🇸🇪 Alla verktyg →"
+   ],
+   [
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">You may also like</h2>",
+    "<h2 class=\"hl-rel-t\" id=\"hl-rel-t\">Det här kanske också intresserar dig</h2>"
+   ],
+   [
+    "<footer><a href=\"/se/\">All calculators</a> · <a href=\"/privacy.html\">Privacy</a>",
+    "<footer><a href=\"/se/\">Alla svenska kalkylatorer</a> · <a href=\"/privacy.html\">Integritet</a>"
+   ],
+   [
+    "\">Contact</a><br>Estimates for information only – not financial advice.",
+    "\">Kontakt</a><br>Endast vägledande beräkningar – inte skatte-, juridisk eller ekonomisk rådgivning."
+   ],
+   [
+    "Last reviewed: November 2026 · <a href=\"/about.html\">About</a> · <a href=\"/editorial-policy.html\">Editorial policy</a> · <a href=\"/report-error.html\">Report an error</a> · <a href=\"/terms.html\">Terms</a> · <a href=\"/contact.html\">Contact</a>",
+    "Senast granskad: november 2026 · <a href=\"/about.html\">Om sidan</a> · <a href=\"/editorial-policy.html\">Redaktionell policy</a> · <a href=\"/report-error.html\">Rapportera ett fel</a> · <a href=\"/terms.html\">Användarvillkor</a> · <a href=\"/contact.html\">Kontakt</a>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-deduction-calculator.html\"><b>ROT and RUT deduction 2026</b><span>Work out your ROT and RUT tax deduction on labour costs in Sweden, within the yearly caps. Enter the labour cost to see your saving.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-kalkylator.html\"><b>Rot- och rutavdrag 2026</b><span>Räkna ut ditt rot- och rutavdrag för 2026 (30 % av arbetskostnaden för rot, 50 % för rut) inom taken per person.</span></a></li>"
+   ]
+  ],
+  "/se/lagfart-pantbrev-kalkylator.html": [
+   [
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-deduction-calculator.html\"><b>ROT and RUT deduction 2026</b><span>Work out your ROT and RUT tax deduction on labour costs in Sweden, within the yearly caps. Enter the labour cost to see your saving.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"rot-rut-kalkylator.html\"><b>Rot- och rutavdrag 2026</b><span>Räkna ut ditt rot- och rutavdrag för 2026 (30 % av arbetskostnaden för rot, 50 % för rut) inom taken per person.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"salary-after-tax-calculator.html\"><b>Sweden salary after tax 2026</b><span>See your net pay after tax in Sweden, with state tax, the job tax credit and examples. Enter your monthly salary to see your own.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"lon-efter-skatt-kalkylator.html\"><b>Lön efter skatt 2026</b><span>Räkna ut din lön efter skatt i Sverige 2026 med kommunalskatt, statlig inkomstskatt, grundavdrag och jobbskatteavdrag.</span></a></li>"
+   ],
+   [
+    "<a href=\"stamp-duty-calculator.html\">Sweden stamp duty</a>",
+    ""
+   ]
+  ],
+  "/se/barnbidrag-kalkylator.html": [
+   [
+    "<li><a class=\"hl-rel-a\" href=\"salary-after-tax-calculator.html\"><b>Sweden salary after tax 2026</b><span>See your net pay after tax in Sweden, with state tax, the job tax credit and examples. Enter your monthly salary to see your own.</span></a></li>",
+    "<li><a class=\"hl-rel-a\" href=\"lon-efter-skatt-kalkylator.html\"><b>Lön efter skatt 2026</b><span>Räkna ut din lön efter skatt i Sverige 2026 med kommunalskatt, statlig inkomstskatt, grundavdrag och jobbskatteavdrag.</span></a></li>"
+   ],
+   [
+    "<li><a class=\"hl-rel-a\" href=\"stamp-duty-calculator.html\"><b>Sweden stamp duty</b><span>Work out what you will pay in lagfart and pantbrev when buying a house in Sweden. Enter the price and mortgage deed amounts.</span></a></li>",
+    ""
+   ]
+  ],
+  "/se/fordonsskatt-kalkylator.html": [
+   [
+    "<li><a class=\"hl-rel-a\" href=\"stamp-duty-calculator.html\"><b>Sweden stamp duty</b><span>Work out what you will pay in lagfart and pantbrev when buying a house in Sweden. Enter the price and mortgage deed amounts.</span></a></li>",
+    ""
+   ]
+  ]
+ },
+ "rules": [
+  [
+   "/se/money/",
+   "money"
+  ],
+  [
+   "/se/home/",
+   "tools"
+  ],
+  [
+   "/se/health/",
+   "health"
+  ],
+  [
+   "/se/iq/",
+   "health"
+  ],
+  [
+   "/se/mbti/",
+   "health"
+  ],
+  [
+   "/se/zodiac/",
+   "health"
+  ],
+  [
+   "/se/saju/",
+   "health"
+  ],
+  [
+   "/se/math/",
+   "math"
+  ],
+  [
+   "/se/science/",
+   "sci"
+  ],
+  [
+   "/se/tech/",
+   "tech"
+  ],
+  [
+   "/se/convert/",
+   "conv"
+  ],
+  [
+   "/se/bidrag/",
+   "benefits"
+  ],
+  [
+   "/se/prov/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/se/lon-efter-skatt-kalkylator.html": "gw",
+  "/se/brutto-fran-netto-kalkylator.html": "gw",
+  "/se/rakna-ut-arbetstid.html": "gw",
+  "/se/momskalkylator.html": "tax",
+  "/se/rot-rut-kalkylator.html": "tax",
+  "/se/lagfart-pantbrev-kalkylator.html": "tax",
+  "/se/bidrag/": "benefits",
+  "/se/barnbidrag-kalkylator.html": "benefits",
+  "/se/foraldrapenning-kalkylator.html": "benefits",
+  "/se/pensionskalkylator.html": "benefits",
+  "/se/hyra-eller-kopa-kalkylator.html": "estate",
+  "/se/ranta-pa-ranta-kalkylator.html": "save",
+  "/se/ranta-pa-ranta-kalkylator-2.html": "save",
+  "/se/sparmal-kalkylator.html": "save",
+  "/se/buffertkalkylator.html": "save",
+  "/se/inflationskalkylator.html": "save",
+  "/se/lanekalkylator.html": "money",
+  "/se/lanekalkyl.html": "money",
+  "/se/avbetalningskalkylator.html": "money",
+  "/se/50-30-20-budgetkalkylator.html": "money",
+  "/se/branslekostnad-kalkylator.html": "car",
+  "/se/fordonsskatt-kalkylator.html": "car",
+  "/se/rakna-ut-alder.html": "tools",
+  "/se/rakna-dagar-mellan-datum.html": "tools",
+  "/se/dagar-kvar-till-jul.html": "tools",
+  "/se/rakna-ut-elkostnad.html": "tools",
+  "/se/resebudget-kalkylator.html": "tools",
+  "/se/rakna-ord.html": "tools",
+  "/se/stoppur-online.html": "tools",
+  "/se/koreanskt-namn-generator.html": "tools",
+  "/se/valutaomvandlare.html": "tools",
+  "/se/norrsken-prognos.html": "tools",
+  "/se/helgdagar-2027.html": "tools",
+  "/se/bmi-kalkylator.html": "health",
+  "/se/rakna-ut-agglossning.html": "health",
+  "/se/forvantad-livslangd-kalkylator.html": "health",
+  "/se/iq-test-gratis.html": "health",
+  "/se/personlighetstest.html": "health",
+  "/se/mbti-kompatibilitet.html": "health",
+  "/se/kpop-kompatibilitetstest.html": "health",
+  "/se/koreansk-saju.html": "health",
+  "/se/koreanskt-horoskop-2027.html": "health",
+  "/se/rakna-ut-bf.html": "baby",
+  "/se/procentraknare.html": "math",
+  "/se/brakraknare.html": "math",
+  "/se/roten-ur-kalkylator.html": "math",
+  "/se/miniraknare-online.html": "math",
+  "/se/vetenskaplig-miniraknare.html": "math",
+  "/se/money/rakna-ut-arslon.html": "gw",
+  "/se/money/lon-per-sekund.html": "gw",
+  "/se/money/pension-hur-mycket-behovs.html": "benefits",
+  "/se/money/rakna-ut-kontantinsats.html": "estate",
+  "/se/money/dela-hyra-rattvist.html": "estate",
+  "/se/money/hyra-del-av-manad.html": "estate",
+  "/se/money/rakna-ut-kvadratmeterpris.html": "estate",
+  "/se/money/72-regeln.html": "save",
+  "/se/money/nominell-till-effektiv-ranta.html": "save",
+  "/se/money/ranta-pa-ranta-daglig.html": "save",
+  "/se/money/nar-blir-jag-miljonar.html": "save",
+  "/se/money/rakna-ut-sparkvot.html": "save",
+  "/se/money/avkastning-med-insattningar.html": "stock",
+  "/se/money/cagr-kalkylator.html": "stock",
+  "/se/money/rakna-ut-roi.html": "stock",
+  "/se/money/rakna-ut-direktavkastning.html": "stock",
+  "/se/money/om-jag-hade-investerat.html": "stock",
+  "/se/home/timmar-till-decimaltal.html": "gw",
+  "/se/home/rakna-ut-kvadratmeter.html": "estate",
+  "/se/home/rakna-ut-kakel.html": "estate",
+  "/se/home/rakna-ut-bensinkostnad.html": "car",
+  "/se/home/rakna-ut-bransleforbrukning.html": "car",
+  "/se/home/betygsraknare.html": "exam",
+  "/se/home/rakna-ut-slutbetyg.html": "exam",
+  "/se/home/provresultat-procent.html": "exam",
+  "/se/health/blodgrupp-barn.html": "baby",
+  "/se/health/hur-lang-blir-mitt-barn.html": "baby",
+  "/se/health/hur-mycket-mjolk-bebis.html": "baby",
+  "/se/health/nar-sker-implantation.html": "baby",
+  "/se/health/korrigerad-alder-prematur.html": "baby",
+  "/se/health/rakna-ut-befruktningsdag.html": "baby",
+  "/se/health/nar-gora-graviditetstest.html": "baby",
+  "/se/health/tillvaxtkurva-bebis.html": "baby",
+  "/se/health/viktokning-graviditet.html": "baby",
+  "/se/math/iq-percentil.html": "health"
+ },
+ "label_names": {
+  "/se/hyra-eller-kopa-kalkylator.html": "Hyra eller köpa bostad",
+  "/se/bidrag/": "Statliga bidrag i Sverige 2026",
+  "/se/norrsken-prognos.html": "Norrskensprognos"
+ },
+ "example_prefixes": [
+  "/se/iq/",
+  "/se/zodiac/",
+  "/se/saju/",
+  "/se/mbti/"
+ ],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultatet är bara information och ersätter inte undersökning eller råd från läkare, barnmorska eller annan vårdpersonal.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "stock"
+ ],
+ "legal_note": "Siffrorna är ungefärliga uppskattningar utan garanti och är inte skatte-, juridisk eller investeringsrådgivning. Kontrollera med Skatteverket, Försäkringskassan, Pensionsmyndigheten eller din bank innan du bestämmer dig.",
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "title": "Jul och nyår · nya belopp",
+   "sd": "Det som många söker efter just nu",
+   "items": [
+    "/se/dagar-kvar-till-jul.html",
+    "/se/lon-efter-skatt-kalkylator.html",
+    "/se/home/kalkon-per-person.html",
+    "/se/helgdagar-2027.html"
+   ]
+  },
+  {
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "title": "Vår · högskoleprovet och betyg",
+   "sd": "Det som många söker efter just nu",
+   "items": [
+    "/se/home/betygsraknare.html",
+    "/se/home/rakna-ut-slutbetyg.html",
+    "/se/home/provresultat-procent.html",
+    "/se/rot-rut-kalkylator.html"
+   ]
+  },
+  {
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "title": "Sommar · semester och resor",
+   "sd": "Det som många söker efter just nu",
+   "items": [
+    "/se/resebudget-kalkylator.html",
+    "/se/branslekostnad-kalkylator.html",
+    "/se/valutaomvandlare.html",
+    "/se/lon-efter-skatt-kalkylator.html"
+   ]
+  },
+  {
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "title": "Höst · bostad, lån och el",
+   "sd": "Det som många söker efter just nu",
+   "items": [
+    "/se/rakna-ut-elkostnad.html",
+    "/se/hyra-eller-kopa-kalkylator.html",
+    "/se/lanekalkylator.html",
+    "/se/norrsken-prognos.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Lön",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/se/lon-efter-skatt-kalkylator.html",
+    "/se/brutto-fran-netto-kalkylator.html",
+    "/se/rakna-ut-arbetstid.html",
+    "/se/money/rakna-ut-arslon.html"
+   ]
+  },
+  {
+   "name": "Bidrag",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/se/foraldrapenning-kalkylator.html",
+    "/se/barnbidrag-kalkylator.html",
+    "/se/bidrag/",
+    "/se/pensionskalkylator.html"
+   ]
+  },
+  {
+   "name": "Köpa bostad",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/se/hyra-eller-kopa-kalkylator.html",
+    "/se/lagfart-pantbrev-kalkylator.html",
+    "/se/money/rakna-ut-kontantinsats.html",
+    "/se/lanekalkylator.html"
+   ]
+  },
+  {
+   "name": "Sparande",
+   "icon": "ic-save.svg",
+   "items": [
+    "/se/ranta-pa-ranta-kalkylator.html",
+    "/se/sparmal-kalkylator.html",
+    "/se/buffertkalkylator.html",
+    "/se/inflationskalkylator.html"
+   ]
+  },
+  {
+   "name": "Familj",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/se/rakna-ut-bf.html",
+    "/se/rakna-ut-agglossning.html",
+    "/se/foraldrapenning-kalkylator.html",
+    "/se/health/tillvaxtkurva-bebis.html"
+   ]
+  },
+  {
+   "name": "På resa",
+   "icon": "ic-car.svg",
+   "items": [
+    "/se/branslekostnad-kalkylator.html",
+    "/se/home/rakna-ut-bransleforbrukning.html",
+    "/se/resebudget-kalkylator.html",
+    "/se/valutaomvandlare.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Förstå din lön",
+   "items": [
+    "/se/lon-efter-skatt-kalkylator.html",
+    "/se/brutto-fran-netto-kalkylator.html",
+    "/se/rakna-ut-arbetstid.html",
+    "/se/money/rakna-ut-arslon.html"
+   ]
+  },
+  {
+   "title": "Föräldraledig",
+   "items": [
+    "/se/foraldrapenning-kalkylator.html",
+    "/se/barnbidrag-kalkylator.html",
+    "/se/money/budgetkalkyl.html",
+    "/se/buffertkalkylator.html"
+   ]
+  },
+  {
+   "title": "Köpa bostad",
+   "items": [
+    "/se/money/rakna-ut-kontantinsats.html",
+    "/se/lagfart-pantbrev-kalkylator.html",
+    "/se/lanekalkylator.html",
+    "/se/hyra-eller-kopa-kalkylator.html"
+   ]
+  },
+  {
+   "title": "Spara",
+   "items": [
+    "/se/buffertkalkylator.html",
+    "/se/sparmal-kalkylator.html",
+    "/se/ranta-pa-ranta-kalkylator.html",
+    "/se/inflationskalkylator.html"
+   ]
+  },
+  {
+   "title": "Bebis på väg",
+   "items": [
+    "/se/rakna-ut-agglossning.html",
+    "/se/rakna-ut-bf.html",
+    "/se/foraldrapenning-kalkylator.html",
+    "/se/health/tillvaxtkurva-bebis.html"
+   ]
+  },
+  {
+   "title": "Betyg",
+   "items": [
+    "/se/home/provresultat-procent.html",
+    "/se/home/rakna-ut-slutbetyg.html",
+    "/se/home/betygsraknare.html"
+   ]
+  },
+  {
+   "title": "Bilen",
+   "items": [
+    "/se/fordonsskatt-kalkylator.html",
+    "/se/branslekostnad-kalkylator.html",
+    "/se/home/rakna-ut-bransleforbrukning.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Myndigheter",
+   [
+    [
+     "Skatteverket",
+     "https://www.skatteverket.se/"
+    ],
+    [
+     "Försäkringskassan",
+     "https://www.forsakringskassan.se/"
+    ]
+   ]
+  ],
+  [
+   "Lagar och regler",
+   [
+    [
+     "Sveriges riksdag",
+     "https://www.riksdagen.se/"
+    ]
+   ]
+  ],
+  [
+   "Statistik och räntor",
+   [
+    [
+     "SCB – Statistiska centralbyrån",
+     "https://www.scb.se/"
+    ],
+    [
+     "Sveriges riksbank",
+     "https://www.riksbank.se/"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "messenger",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {},
+ "exam": {
+  "home_h1_html": "Prov och antagning: <b>högskoleprovet (HP) och betyg</b>",
+  "home_lead": "Rätta högskoleprovet (HP) med UHR:s officiella facit och räkna ut betygssnitt, provresultat i procent och poäng som krävs på tentan. Provtillfällen vars facit ännu inte är kontrollerat står som ”under arbete”.",
+  "search_ph": "Sök: HP, betyg",
+  "rows": [
+   [
+    "Efter år",
+    "years"
+   ],
+   [
+    "Högskolan",
+    "group:vestibular"
+   ],
+   [
+    "Genvägar",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "Betygsräknare",
+    "/se/home/betygsraknare.html"
+   ],
+   [
+    "Poäng på tentan",
+    "/se/home/rakna-ut-slutbetyg.html"
+   ],
+   [
+    "Provresultat i procent",
+    "/se/home/provresultat-procent.html"
+   ]
+  ],
+  "result_link": "",
+  "groups": {
+   "vestibular": "Högskoleprovet",
+   "outro": "Gymnasiet",
+   "servidor": "Offentlig sektor",
+   "licenca": "Yrkesprov"
+  },
+  "tabs": [
+   "Högskoleprovet",
+   "Alla"
+  ],
+  "tabs_all": "Alla",
+  "names": {
+   "hogskoleprovet": "Högskoleprovet"
+  },
+  "abbr": {
+   "hogskoleprovet": "HP"
+  },
+  "abbr_fmt": "{name} ({ab})",
+  "orgs": {
+   "hogskoleprovet": "UHR"
+  },
+  "notes": {
+   "hogskoleprovet": "Högskoleprovet har fem provpass à 55 minuter; ett av dem är ett utprövningspass som inte räknas. Den verbala delen (ORD, LÄS, MEK, ELF) och den kvantitativa delen (XYZ, KVA, NOG, DTK) har 40 uppgifter per provpass med svarsalternativen A–E. Fel svar ger inga minuspoäng. Här rättar du dina svar mot UHR:s facit och ser antal rätt per provpass; det normerade resultatet (0,00–2,00) räknas fram av UHR för varje provtillfälle."
+  },
+  "part_from_label": true,
+  "part_rx": "\\b(Vårprovet|Höstprovet|Extra vårprov)\\b",
+  "part_first": true,
+  "cad_trim": true,
+  "map_video_q": "{exam} {year} uppgift {q} lösning",
+  "t_and": " och ",
+  "t_title_n": "{ex} {y} facit: {a} och {b}",
+  "t_title_1": "{ex} {y} {a}: facit",
+  "t_title_0": "{ex} {y}: facit och rättning",
+  "t_title_s": [
+   "{ex} {y}: facit"
+  ],
+  "t_desc": "{ex} {y} – {what}. Officiellt facit från {org}{cads}: fyll i dina svar och se resultatet direkt.",
+  "t_desc_cads": " ({c})",
+  "t_nq": "{n} uppgifter",
+  "t_q": "uppgifter",
+  "t_cad_h": ": facit och rättning",
+  "t_nopt": "{n} svarsalternativ ({a}–{b})",
+  "t_secs": "{s}: uppgift {a}–{b}",
+  "t_faq_score_q": "Hur räknas resultatet på {ex}?",
+  "t_faq_tri_q": "Hur många rätt behöver jag på {ex} {y}?",
+  "t_faq_tri_a": "Det finns inget fast antal: {tri}",
+  "t_years_q": "Vilka år av {ex} finns här?",
+  "t_years_a": "Provtillfällen där facit är kontrollerat mot den officiella källan har en ▶-knapp. De andra står som ”{prep}” tills kontrollen är klar.",
+  "t_about_ex": "Om {ex}",
+  "t_ncad": "Provtillfällen: {n}",
+  "t_home_title": "{cat}: högskoleprovet (HP), facit och betyg | {site}",
+  "t_cad_faq_q": "Hur rättar jag {ex} {y} {cad}?",
+  "t_cad_faq_a": "Öppna ”{cad}” på den här sidan och tryck på ▶. Svarsbladet är klart med det officiella facit{ann}.",
+  "t_cad_faq_ann": "; uppgifter som har strukits ({q}) räknas inte",
+  "t_card_only": "Svarsblad och facit",
+  "t_card_only_note": "Fyll i dina svar på svarsbladet; resultatet räknas ut med det officiella facit direkt.",
+  "t_hm": "{h} tim {m} min",
+  "t_m": "{m} min",
+  "ban_new": "Nytt: {exam} {year} med facit",
+  "ban_sub": "Provtillfällen: {n} · officiellt facit · resultat direkt",
+  "solve_h": "Prov",
+  "solve_sd": "Välj efter typ",
+  "latest_h": "Senast tillagda",
+  "most_h": "Mest rättade",
+  "most_empty": "När fler rättar prov här ser du de mest använda här.",
+  "about_h": "Om den här delen",
+  "about": "Här samlar vi verktyg för betyg och prov. Ett provtillfälle öppnas här först när facit är kontrollerat mot den officiella källan – tills dess står det som ”under arbete”. Det officiella resultatet och normeringen tas bara fram av UHR.",
+  "prep": "under arbete",
+  "resolve": "▶ Rätta dina svar",
+  "write": "✎ Skriv",
+  "year_col": "År",
+  "files_col": "Provpass och facit",
+  "tab_all": "Alla",
+  "essay_tab": "Skrivuppgift",
+  "list_h1": "{exam} <b>med facit</b> {y0}–{y1}",
+  "list_title": "{exam}: tidigare prov med facit {y0}–{y1}",
+  "list_desc": "{exam} ({org}): officiella provpass och facit – fyll i dina svar och se resultatet direkt.",
+  "chips_org": "{org} · officiellt",
+  "chips_q": "{n} uppgifter",
+  "chips_opt": "{n} svarsalternativ",
+  "chips_days": "Provtillfällen: {n}",
+  "chips_essay": "Skrivuppgift",
+  "saved_h": "⭐ Mina sparade prov",
+  "saved_empty": "Tryck på ☆ vid ett prov för att samla det här. Sparas bara på den här enheten.",
+  "save": "☆ Spara provet",
+  "saved": "★ Sparat",
+  "round_title": "{exam} {year}: officiellt facit",
+  "round_desc": "{exam} {year} med officiellt facit ({org}). Fyll i dina svar och se resultatet direkt.",
+  "round_h1": "{exam} {year} <b>facit</b>",
+  "round_lead": "{exam} {year} med officiellt facit ({org}). Välj ditt provpass; ▶ Rätta dina svar öppnar svarsbladet i ett nytt fönster, och resultatet räknas ut direkt.",
+  "applied": "Provdag: {d}",
+  "pick_part": "Välj ditt provpass. Fyll i svaren i samma ordning som i provhäftet.",
+  "file_prova": "Officiell fil",
+  "file_gab": "Officiellt facit",
+  "file_essay": "Skrivuppgift – uppgiften står i provhäftet",
+  "official": "öppnas på den officiella webbplatsen",
+  "whole": "▶ Hela provet · {n} uppgifter{t}",
+  "map_h": "Facit",
+  "map_hint": "Tryck på ett nummer för att se svaret",
+  "map_info": "Tryck på ett nummer för att se det officiella svaret och söka efter en video med lösningen.",
+  "annulled": "rätt för alla",
+  "open_item": "struken",
+  "gab": "Svar",
+  "vote_h": "Hur var provet?",
+  "vote_note": "Din röst sparas på den här enheten.",
+  "votes": [
+   "Mycket svårt",
+   "Svårt",
+   "Lagom",
+   "Lätt",
+   "Mycket lätt"
+  ],
+  "how_h": "Hur är {exam} {year}?",
+  "how_resolver_h": "Så fungerar ”Rätta dina svar”",
+  "how_resolver": "Tryck på ▶ vid ditt provpass. Svarsbladet och en klocka öppnas. Fyll i de svar du gav på provet och tryck på ”Klar”, så ser du antal rätt, fel och obesvarade.",
+  "tri_h": "Varför är resultatet inte bara antalet rätt?",
+  "tri": "Antalet rätt på den verbala och den kvantitativa delen normeras av UHR till en skala 0,0–2,0 för varje provtillfälle, och totalresultatet är medelvärdet av de två delarna. Här visar vi antal rätt, fel och obesvarade per provpass.",
+  "faq": [
+   [
+    "Var kommer facit ifrån?",
+    "Från det officiella facit som {org} har publicerat för provtillfället. Utprövningspasset räknas inte och finns inte med."
+   ],
+   [
+    "Kan jag rätta bara ett provpass?",
+    "Ja. Varje provpass har sin egen ▶-knapp, och klockan anpassas efter antalet uppgifter."
+   ],
+   [
+    "Får jag mitt normerade resultat?",
+    "Nej. Vi visar antal rätt, fel och obesvarade. Det normerade resultatet (0,00–2,00) tas bara fram av {org}."
+   ]
+  ],
+  "other_years": "{exam} – andra år",
+  "see_also": "Se också",
+  "src": "Källa: {org} – officiella provpass och facit. Filerna öppnas från den officiella webbplatsen.",
+  "lang_choice": "Språk",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Paus",
+  "r_resume": "Fortsätt",
+  "r_side": "⧉ Sida vid sida",
+  "r_newtab": "Öppna provhäftet i en ny flik",
+  "r_close": "✕ Stäng",
+  "r_finish": "Klar",
+  "r_card": "Svarsblad",
+  "r_card_hint": "Markera ditt svar. Tryck på samma alternativ igen för att ta bort markeringen.",
+  "r_done": "Allt är besvarat!",
+  "r_done_s": "Rätta nu, eller gå igenom svaren en gång till.",
+  "r_done_go": "Se resultatet",
+  "r_done_no": "Gå igenom",
+  "r_tools": {
+   "view": "Visa",
+   "tx": "T Text",
+   "pen": "✎ Penna",
+   "pen2": "Röd penna",
+   "ul": "Understryk",
+   "hl": "Överstrykningspenna",
+   "er": "Suddgummi",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Rensa"
+  },
+  "r_page": "s.",
+  "r_iframe_note": "Provhäftet öppnas från den officiella webbplatsen. Visas det inte här, använd ”Öppna provhäftet i en ny flik” eller ”Sida vid sida”. Pennan och överstrykningspennan ritar på ett separat anteckningslager ovanpå.",
+  "r_nopdf": "Provhäftet kan inte öppnas här. Markera de svar du gav på provet i svarsbladet till höger; resultatet räknas ut med det officiella facit.",
+  "r_res_h": "Resultat",
+  "r_ok": "Rätt",
+  "r_wrong": "Fel",
+  "r_blank": "Obesvarade",
+  "r_score": "Poäng",
+  "r_dec": ",",
+  "r_by_area": "Rätt per provpass",
+  "r_wrong_list": "Fel eller obesvarade",
+  "r_redo": "Gör bara om de felaktiga",
+  "r_again": "Börja om",
+  "r_video": "▶ Sök efter en video med lösningen",
+  "r_video_q": "{exam} {year} uppgift {q} lösning",
+  "r_sisu": "Fler verktyg",
+  "r_hist_h": "Historik",
+  "r_hist_empty": "De provpass du har rättat visas här.",
+  "r_autosave_h": "Sparas automatiskt",
+  "r_autosave": [
+   "Markeringarna och den återstående tiden sparas – nästa gång ser du ”Fortsätt”.",
+   "Det du ritar med penna och överstrykningspenna sparas för varje prov.",
+   "Varje rättning hamnar i historiken med ”Gör bara om de felaktiga”."
+  ],
+  "r_continue": "Du har ett provpass som inte är klart. Vill du fortsätta där du slutade?",
+  "r_continue_yes": "Fortsätt",
+  "r_continue_no": "Börja om",
+  "r_other_years": "Samma prov, andra år",
+  "r_timeup": "Tiden är slut. Provpasset är rättat.",
+  "r_annulled_note": "Uppgifter som har strukits räknas inte.",
+  "r_whole": "Hela provet",
+  "e_title": "{exam} {year} · Skrivuppgift",
+  "e_start": "Starta",
+  "e_theme": "Uppgift",
+  "e_theme_note": "Uppgiften och texterna står i det officiella provhäftet. Öppna provhäftet för att läsa uppgiften.",
+  "e_open_pdf": "Öppna det officiella provhäftet",
+  "e_open_rubric": "Officiella bedömningsanvisningar",
+  "e_sheet": "Skrivblad",
+  "e_lines": "{n} rader",
+  "e_modes": [
+   "Rader",
+   "✎ Penna",
+   "⌨ Tangentbord"
+  ],
+  "e_ph": "Skriv här, som på det officiella bladet …",
+  "e_count": "{l} rader · {w} ord",
+  "e_limit": "{lim}",
+  "e_send": "Lämna in och bedöm",
+  "e_self_h": "Bedöm dig själv enligt de officiella bedömningsanvisningarna",
+  "e_self_note": "Välj den nivå som ditt svar når för varje punkt.",
+  "e_total": "Uppskattad poäng",
+  "e_tips_h": "Innan du lämnar in",
+  "e_video": "▶ Videor om skrivuppgiften",
+  "e_video_q": "{exam} {year} skrivuppgift",
+  "e_clear": "Rensa bladet",
+  "e_saved": "Utkastet är sparat på den här enheten",
+  "side_upcoming": "📅 Kommande prov",
+  "side_upcoming_sm": "· officiella datum",
+  "side_solve": "⭐ Rätta dina svar nu",
+  "side_saved": "⭐ Mina sparade prov",
+  "solve_slug": "svarsblad.html",
+  "essay_slug": "skrivuppgift.html",
+  "upcoming": []
+ }
+}

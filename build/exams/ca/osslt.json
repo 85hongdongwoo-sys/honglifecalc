@@ -1,0 +1,27 @@
+{
+ "cc": "ca",
+ "lang": "en-CA",
+ "exam": "Ontario Secondary School Literacy Test (OSSLT)",
+ "slug": "osslt",
+ "group": "outro",
+ "group_local": "Literacy Requirement (Ontario)",
+ "org": "Education Quality and Accountability Office (EQAO)",
+ "official_url": null,
+ "applicants": null,
+ "license": {
+  "level": "×",
+  "text": null,
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": null,
+  "wrong_penalty": 0,
+  "scoring": "essay_rubric",
+  "notes_local": null
+ },
+ "scale_table_src": null,
+ "rounds": [],
+ "todo_local": "EQAO 공식 사이트(eqao.com)의 OSSLT 샘플 시험·채점 기준(scoring guide) 주소를 검색으로 못 찾음 — 검색 결과는 교육청 학교 사이트에 올린 옛 사본(2013–2019)뿐이라 공식 출처로 쓰지 않음. 회차 없음(rounds 빈 목록). 형식(보기 수·문항 수·시간)은 공식 출처 미확인이라 비움. 다음 작업: eqao.com 'OSSLT sample test' 검색 후 writing task 채점 항목을 essay_parts로 추가.",
+ "checked": "2026-12-23"
+}

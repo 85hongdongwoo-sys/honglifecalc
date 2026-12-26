@@ -1,0 +1,87 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "exam": "JEE (Main)",
+ "group": "vestibular",
+ "group_local": "Engineering Entrance",
+ "org": "National Testing Agency (NTA)",
+ "official_url": "https://jeemain.nta.nic.in/document-category/2026-public-notices/",
+ "applicants": null,
+ "license": {
+  "level": "△",
+  "text": "NTA 공식 정답지 — 재게시 허락 문구 확인 못함. 링크+채점만",
+  "src": null,
+  "rehost": false
+ },
+ "format": {
+  "options": "1234",
+  "wrong_penalty": 1,
+  "correct_marks": 4,
+  "scoring": "net",
+  "notes_local": "B.E./B.Tech paper: Mathematics, Physics, Chemistry — 25 questions each (20 MCQ + 5 numerical). Final keys list Question ID → Correct Option ID (numerical: the value). Dropped questions marked 'Drop'; some questions accept more than one option ID."
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "JEE (Main) 2026 Session 1 · B.E./B.Tech (21, 22, 23, 24, 28 Jan 2026, 2 shifts each)",
+   "date": "2026-01-21",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "Mathematics",
+     "from": 1,
+     "to": 25
+    },
+    {
+     "name_local": "Physics",
+     "from": 26,
+     "to": 50
+    },
+    {
+     "name_local": "Chemistry",
+     "from": 51,
+     "to": 75
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602161216637872.pdf",
+     "label_local": "Session 1 Final Answer Key (16-02-2026)"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/202602161216637872.pdf",
+   "key_checked": null
+  },
+  {
+   "year": 2026,
+   "label_local": "JEE (Main) 2026 Session 2",
+   "date": "2026-04-02",
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "",
+     "from": 1,
+     "to": 75
+    }
+   ],
+   "files": [
+    {
+     "kind": "gabarito",
+     "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+     "label_local": "Session 2 Final Answer Key"
+    }
+   ],
+   "key": null,
+   "annulled": [],
+   "key_src": null,
+   "key_checked": null
+  }
+ ],
+ "todo_local": "정답지가 '문항 ID → 정답 옵션 ID' 형식이고 응시자마다 문항 순서가 달라(CBT) 문항 번호 순 정답 문자열을 만들 수 없음 → key=null. 채점기는 '응답지(Response Sheet) 붙여넣기 → 문항ID로 대조' 방식이 맞음. +4/−1은 작업 지시서 기준이고 2026 안내서(Information Bulletin)로 오늘 대조 못함(수치형 감점 여부 포함). 시험시간·지원자 수 미확인. Session 2 PDF는 검색 결과 제목(시험일 02.04.2026)만 확인, 열어보지 않음. 2017-2025 미조사.",
+ "slug": "jee-main",
+ "checked": "2026-12-23"
+}

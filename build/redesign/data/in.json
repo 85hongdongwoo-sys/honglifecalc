@@ -1,0 +1,1730 @@
+{
+ "cc": "in",
+ "lang": "en-IN",
+ "country": "India",
+ "flag": "🇮🇳",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "en-IN",
+ "_note": "인도 영어(/in/). 힌디어는 /hi/ 따로 — 여기서 건드리지 않음. 만드는 스크립트: data/_make_in.py",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "thousands_sep": ",",
+ "tpl_from": "/in/salary-in-hand-calculator.html",
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "stock": "/en/money/",
+  "health": "/en/health/",
+  "baby": "/en/health/",
+  "math": "/en/math/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "games": "/en/sports/",
+  "ai": "/en/ai/",
+  "biz": "/en/biz/",
+  "tools": "/en/home/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "telegram",
+  "x",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/in/exams/neet-ug/": {
+   "sub": "Check your answers by test booklet code — Physics, Chemistry and Biology."
+  },
+  "/in/exams/clat/": {
+   "sub": "Check your answers for Set A, B, C or D against the final key."
+  }
+ },
+ "medical_cats": [
+  "health"
+ ],
+ "medical_note": "For information only — not medical advice. Please talk to your doctor.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "save",
+  "stock",
+  "baby"
+ ],
+ "legal_note": "Estimates for planning only — not tax, legal or investment advice. Rules and rates change, so check the official source or a qualified professional (CA or SEBI-registered adviser).",
+ "rules": [
+  [
+   "/in/lpa/",
+   "gw"
+  ],
+  [
+   "/in/salary/",
+   "gw"
+  ],
+  [
+   "/in/gratuity/",
+   "gw"
+  ],
+  [
+   "/in/hra/",
+   "gw"
+  ],
+  [
+   "/in/gst/",
+   "tax"
+  ],
+  [
+   "/in/emi/",
+   "estate"
+  ],
+  [
+   "/in/epf/",
+   "save"
+  ],
+  [
+   "/in/nps/",
+   "save"
+  ],
+  [
+   "/in/rd/",
+   "save"
+  ],
+  [
+   "/in/sukanya-samriddhi/",
+   "save"
+  ],
+  [
+   "/in/benefits/",
+   "benefits"
+  ],
+  [
+   "/in/exams/",
+   "exam"
+  ]
+ ],
+ "example_prefixes": [
+  "/in/lpa/",
+  "/in/salary/",
+  "/in/emi/",
+  "/in/gratuity/",
+  "/in/hra/",
+  "/in/gst/",
+  "/in/epf/",
+  "/in/nps/",
+  "/in/rd/",
+  "/in/sukanya-samriddhi/"
+ ],
+ "overrides": {
+  "/in/salary-in-hand-calculator.html": "gw",
+  "/in/salary-hike-calculator.html": "gw",
+  "/in/gratuity-calculator.html": "gw",
+  "/in/hra-exemption-calculator.html": "gw",
+  "/in/leave-encashment-calculator.html": "gw",
+  "/in/esic-contribution-calculator.html": "gw",
+  "/in/income-tax-calculator.html": "tax",
+  "/in/advance-tax-calculator.html": "tax",
+  "/in/capital-gains-tax-calculator.html": "tax",
+  "/in/section-80c-calculator.html": "tax",
+  "/in/tds-on-property-calculator.html": "tax",
+  "/in/gst-calculator.html": "tax",
+  "/in/atal-pension-yojana-calculator.html": "benefits",
+  "/in/home-loan-eligibility-calculator.html": "estate",
+  "/in/home-loan-prepayment-calculator.html": "estate",
+  "/in/rent-vs-buy-calculator.html": "estate",
+  "/in/land-area-converter.html": "estate",
+  "/in/ppf-calculator.html": "save",
+  "/in/fd-calculator.html": "save",
+  "/in/rd-calculator.html": "save",
+  "/in/nsc-calculator.html": "save",
+  "/in/kvp-calculator.html": "save",
+  "/in/scss-calculator.html": "save",
+  "/in/post-office-mis-calculator.html": "save",
+  "/in/post-office-time-deposit-calculator.html": "save",
+  "/in/sukanya-samriddhi-calculator.html": "save",
+  "/in/epf-calculator.html": "save",
+  "/in/nps-calculator.html": "save",
+  "/in/retirement-corpus-calculator.html": "save",
+  "/in/savings-goal-calculator.html": "save",
+  "/in/emergency-fund-calculator.html": "save",
+  "/in/net-worth-calculator.html": "save",
+  "/in/emi-calculator.html": "money",
+  "/in/personal-loan-calculator.html": "money",
+  "/in/education-loan-calculator.html": "money",
+  "/in/gold-loan-calculator.html": "money",
+  "/in/credit-card-interest-calculator.html": "money",
+  "/in/50-30-20-budget-calculator.html": "money",
+  "/in/inflation-calculator.html": "money",
+  "/in/presumptive-tax-calculator.html": "biz",
+  "/in/upi-qr-code-generator.html": "biz",
+  "/in/car-on-road-price-calculator.html": "car",
+  "/in/car-loan-calculator.html": "car",
+  "/in/fuel-cost-calculator.html": "car",
+  "/in/rahu-kaal-today.html": "tools",
+  "/in/discount-calculator.html": "tools",
+  "/in/split-bill-calculator.html": "tools",
+  "/in/unit-price-calculator.html": "tools",
+  "/in/days-between-dates-calculator.html": "tools",
+  "/in/electricity-cost-calculator.html": "tools",
+  "/in/gold-jewellery-price-calculator.html": "tools",
+  "/in/sip-calculator.html": "stock",
+  "/in/step-up-sip-calculator.html": "stock",
+  "/in/lumpsum-calculator.html": "stock",
+  "/in/swp-calculator.html": "stock",
+  "/in/cagr-calculator.html": "stock",
+  "/in/percentage-change-calculator.html": "math",
+  "/in/maternity-benefit-calculator.html": "baby",
+  "/in/board-percentage-jee-rank-calculator.html": "exam",
+  "/in/cbse-cgpa-to-percentage-calculator.html": "exam",
+  "/in/cuet-score-calculator.html": "exam",
+  "/in/jee-main-score-calculator.html": "exam",
+  "/in/neet-score-calculator.html": "exam",
+  "/in/nta-percentile-calculator.html": "exam",
+  "/in/emi/car-loan-emi-5-lakh.html": "car",
+  "/in/emi/car-loan-emi-8-lakh.html": "car",
+  "/in/emi/car-loan-emi-10-lakh.html": "car",
+  "/in/emi/car-loan-emi-15-lakh.html": "car",
+  "/in/emi/personal-loan-emi-1-lakh.html": "money",
+  "/in/emi/personal-loan-emi-2-lakh.html": "money",
+  "/in/emi/personal-loan-emi-5-lakh.html": "money",
+  "/in/emi/personal-loan-emi-10-lakh.html": "money"
+ },
+ "folds_default": [
+  [
+   "Official sources",
+   [
+    [
+     "Income Tax Department",
+     "https://www.incometaxindia.gov.in/"
+    ],
+    [
+     "EPFO",
+     "https://www.epfindia.gov.in/"
+    ]
+   ]
+  ],
+  [
+   "Savings & banking",
+   [
+    [
+     "Reserve Bank of India",
+     "https://www.rbi.org.in/"
+    ],
+    [
+     "India Post — savings schemes",
+     "https://www.indiapost.gov.in/"
+    ]
+   ]
+  ],
+  [
+   "Government schemes",
+   [
+    [
+     "myScheme",
+     "https://www.myscheme.gov.in/"
+    ],
+    [
+     "PFRDA (NPS & Atal Pension)",
+     "https://www.pfrda.org.in/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "salary-and-jobs",
+   "name": "Salary & jobs",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "In-hand salary from CTC, salary hike, gratuity, HRA, leave encashment and ESIC — FY 2026-27 rules.",
+   "about": "Salary calculators for India: turn your CTC into monthly in-hand pay, see what a hike really adds, and work out gratuity, HRA exemption, leave encashment and ESIC contributions. LPA and lakh salary tables are listed as examples.",
+   "ex": "in-hand salary, gratuity, HRA",
+   "subcats": [
+    [
+     "In-hand salary",
+     "in-hand|salary-in-hand|lpa"
+    ],
+    [
+     "Salary hike",
+     "hike"
+    ],
+    [
+     "Gratuity",
+     "gratuity"
+    ],
+    [
+     "HRA",
+     "hra"
+    ],
+    [
+     "Leave & ESIC",
+     "leave|esic"
+    ]
+   ],
+   "examples": [
+    [
+     "By LPA",
+     "lpa/\\d"
+    ],
+    [
+     "By lakh salary",
+     "salary/\\d"
+    ]
+   ],
+   "folds": [
+    [
+     "Pay rules",
+     [
+      [
+       "Ministry of Labour & Employment",
+       "https://labour.gov.in/"
+      ],
+      [
+       "EPFO",
+       "https://www.epfindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Tax on salary",
+     [
+      [
+       "Income Tax Department",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "Income tax e-filing portal",
+       "https://www.incometax.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Insurance",
+     [
+      [
+       "ESIC",
+       "https://www.esic.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "income-tax-and-gst",
+   "name": "Income tax & GST",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Income tax under the new and old regime for FY 2026-27, capital gains on shares and mutual funds, advance tax, Section 80C, TDS on property and GST.",
+   "about": "Tax calculators built on the Income-tax Act 2025 and the Finance Act 2026: compare the new and old regime, work out capital gains on shares and mutual funds, advance tax instalments, Section 80C savings and TDS when you buy property, and add or remove GST from any price.",
+   "ex": "income tax, GST, capital gains",
+   "subcats": [
+    [
+     "Income tax",
+     "income-tax|advance-tax|80c"
+    ],
+    [
+     "Capital gains",
+     "capital-gains"
+    ],
+    [
+     "TDS",
+     "tds"
+    ],
+    [
+     "GST",
+     "gst"
+    ]
+   ],
+   "examples": [
+    [
+     "GST guides",
+     "gst/"
+    ]
+   ],
+   "folds": [
+    [
+     "Income tax",
+     [
+      [
+       "Income Tax Department",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "Income tax e-filing portal",
+       "https://www.incometax.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "GST",
+     [
+      [
+       "GST portal",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Banking",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "government-schemes",
+   "name": "Government schemes",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "Atal Pension Yojana and a guide to central government schemes — who qualifies and what you get.",
+   "about": "Calculators and guides for central government schemes: the guaranteed pension under Atal Pension Yojana and an overview of schemes for families, farmers and senior citizens. Always confirm eligibility on the official scheme portal.",
+   "ex": "Atal Pension, schemes",
+   "subcats": [
+    [
+     "Pension",
+     "pension|atal"
+    ],
+    [
+     "All schemes",
+     "benefits/"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Find a scheme",
+     [
+      [
+       "myScheme",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Pension",
+     [
+      [
+       "PFRDA (NPS & Atal Pension)",
+       "https://www.pfrda.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Savings schemes",
+     [
+      [
+       "India Post — savings schemes",
+       "https://www.indiapost.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "home-loan-and-property",
+   "name": "Home loan & property",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "Home loan eligibility, prepayment, rent vs buy and a land area converter for bigha, acre, guntha and marla.",
+   "about": "Calculators for buying a home in India: how much home loan you can get on your salary, how much interest a prepayment saves, whether renting or buying works out better, and a land area converter for state units like bigha, biswa, katha, guntha and marla. EMI tables by loan amount are listed as examples.",
+   "ex": "home loan, EMI, bigha",
+   "subcats": [
+    [
+     "Home loan",
+     "home-loan|emi"
+    ],
+    [
+     "Rent or buy",
+     "rent"
+    ],
+    [
+     "Land area",
+     "land|bigha|acre"
+    ]
+   ],
+   "examples": [
+    [
+     "EMI by loan amount",
+     "emi/emi-for"
+    ]
+   ],
+   "folds": [
+    [
+     "Home loans",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Tax on property",
+     [
+      [
+       "Income Tax Department",
+       "https://www.incometaxindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Schemes",
+     [
+      [
+       "myScheme",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "savings-and-retirement",
+   "name": "Savings & retirement",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "PPF, FD, RD, Sukanya Samriddhi, post office schemes, EPF and NPS — with the current small savings rates.",
+   "about": "Savings calculators for India: PPF, fixed and recurring deposits, NSC, Kisan Vikas Patra, SCSS, Post Office MIS and Time Deposit, Sukanya Samriddhi, EPF and NPS, plus a retirement corpus planner, savings goals, an emergency fund and your net worth. Small savings rates follow the Ministry of Finance notification for the current quarter.",
+   "ex": "PPF, FD, EPF, NPS",
+   "subcats": [
+    [
+     "PPF & post office",
+     "ppf|post-office|nsc|kvp|scss"
+    ],
+    [
+     "FD & RD",
+     "fd-|rd-|rd/"
+    ],
+    [
+     "Sukanya Samriddhi",
+     "sukanya|ssy"
+    ],
+    [
+     "EPF & NPS",
+     "epf|nps"
+    ],
+    [
+     "Retirement",
+     "retire"
+    ],
+    [
+     "Goals & net worth",
+     "goal|emergency|net-worth"
+    ]
+   ],
+   "examples": [
+    [
+     "EPF examples",
+     "epf/"
+    ],
+    [
+     "NPS examples",
+     "nps/"
+    ],
+    [
+     "RD examples",
+     "rd/"
+    ],
+    [
+     "SSY examples",
+     "sukanya-samriddhi/"
+    ]
+   ],
+   "folds": [
+    [
+     "Small savings",
+     [
+      [
+       "India Post — savings schemes",
+       "https://www.indiapost.gov.in/"
+      ],
+      [
+       "National Savings Institute",
+       "https://www.nsiindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Provident fund & pension",
+     [
+      [
+       "EPFO",
+       "https://www.epfindia.gov.in/"
+      ],
+      [
+       "PFRDA (NPS & Atal Pension)",
+       "https://www.pfrda.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Deposits",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "loans-and-budget",
+   "name": "Loans, EMI & budget",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "Loan EMI, personal, education and gold loans, credit card interest, inflation and the 50/30/20 budget.",
+   "about": "Loan and budgeting calculators: monthly EMI for any loan, personal, education and gold loans, how fast credit card interest adds up, what inflation does to your money and a simple 50/30/20 budget for your take-home pay.",
+   "ex": "EMI, personal loan, gold loan",
+   "subcats": [
+    [
+     "EMI & loans",
+     "emi|loan"
+    ],
+    [
+     "Credit card",
+     "credit-card"
+    ],
+    [
+     "Budget & inflation",
+     "budget|inflation"
+    ]
+   ],
+   "examples": [
+    [
+     "Personal loan EMI",
+     "personal-loan-emi"
+    ]
+   ],
+   "folds": [
+    [
+     "Loans & cards",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Consumer help",
+     [
+      [
+       "RBI — complaints (CMS)",
+       "https://cms.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Schemes",
+     [
+      [
+       "myScheme",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "business-and-self-employed",
+   "name": "Business & self-employed",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "Presumptive tax for small businesses and professionals, and a UPI QR code generator for your shop.",
+   "about": "Tools for shop owners, freelancers and professionals: presumptive tax on turnover or gross receipts, and a free UPI QR code you can print for your counter.",
+   "ex": "presumptive tax, UPI QR",
+   "subcats": [
+    [
+     "Tax",
+     "tax"
+    ],
+    [
+     "UPI payments",
+     "upi"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Tax",
+     [
+      [
+       "Income Tax Department",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "GST portal",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Payments",
+     [
+      [
+       "NPCI — UPI",
+       "https://www.npci.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Banking",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-fuel",
+   "name": "Cars & fuel",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "Car on-road price with GST and road tax, car loan EMI and fuel cost for any trip.",
+   "about": "Car calculators for India: the on-road price from the ex-showroom price with GST, road tax and insurance, your car loan EMI and the fuel cost of a trip from your car’s mileage. Car loan EMI tables are listed as examples.",
+   "ex": "on-road price, car loan, fuel",
+   "subcats": [
+    [
+     "On-road price",
+     "on-road"
+    ],
+    [
+     "Car loan",
+     "car-loan"
+    ],
+    [
+     "Fuel",
+     "fuel"
+    ]
+   ],
+   "examples": [
+    [
+     "Car loan EMI tables",
+     "car-loan-emi"
+    ]
+   ],
+   "folds": [
+    [
+     "Vehicles",
+     [
+      [
+       "Parivahan Sewa",
+       "https://parivahan.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Loans",
+     [
+      [
+       "Reserve Bank of India",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "Tax",
+     [
+      [
+       "GST portal",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "Everyday tools",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Rahu Kaal today, gold jewellery price, discounts, split the bill, unit price, days between dates and electricity cost.",
+   "about": "Handy tools for everyday life in India: today’s Rahu Kaal for your city, the price of gold jewellery with making charges and GST, discounts, splitting a bill, comparing unit prices, counting days between dates and the running cost of your appliances.",
+   "ex": "Rahu Kaal, gold price, discount",
+   "subcats": [
+    [
+     "Rahu Kaal",
+     "rahu"
+    ],
+    [
+     "Gold",
+     "gold"
+    ],
+    [
+     "Shopping",
+     "discount|unit-price|split"
+    ],
+    [
+     "Dates",
+     "days|date"
+    ],
+    [
+     "Electricity",
+     "electricity"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "exams-and-results",
+   "name": "Exams & results",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "NEET (UG) and CLAT official answer keys to check online, plus NEET, JEE Main, CUET, NTA percentile and CBSE calculators.",
+   "about": "Official final answer keys for NEET (UG) and CLAT — mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject — and calculators for NEET and JEE Main marks, NTA percentile, CUET scores, board percentage and CBSE CGPA.",
+   "ex": "NEET, JEE Main, CUET",
+   "subcats": [
+    [
+     "NEET & JEE",
+     "neet|jee"
+    ],
+    [
+     "CUET & percentile",
+     "cuet|percentile"
+    ],
+    [
+     "Board exams",
+     "cbse|board"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "Testing agency",
+     [
+      [
+       "National Testing Agency",
+       "https://nta.ac.in/"
+      ],
+      [
+       "NEET (UG) — NTA",
+       "https://neet.nta.nic.in/"
+      ]
+     ]
+    ],
+    [
+     "Law entrance",
+     [
+      [
+       "Consortium of NLUs (CLAT)",
+       "https://consortiumofnlus.ac.in/"
+      ]
+     ]
+    ],
+    [
+     "School boards",
+     [
+      [
+       "CBSE",
+       "https://www.cbse.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "mutual-funds-and-sip",
+   "name": "Mutual funds & SIP",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "SIP, step-up SIP, lumpsum, SWP and CAGR calculators for mutual funds and stocks.",
+   "about": "Investing calculators for mutual funds and shares: monthly SIP and step-up SIP, one-time lumpsum, systematic withdrawal (SWP) and CAGR. Mutual fund investments are subject to market risks; past returns don’t guarantee future returns.",
+   "ex": "SIP, lumpsum, SWP",
+   "subcats": [
+    [
+     "SIP",
+     "sip"
+    ],
+    [
+     "Lumpsum",
+     "lumpsum"
+    ],
+    [
+     "SWP",
+     "swp"
+    ],
+    [
+     "CAGR",
+     "cagr"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Mutual funds",
+     [
+      [
+       "AMFI",
+       "https://www.amfiindia.com/"
+      ]
+     ]
+    ],
+    [
+     "Markets",
+     [
+      [
+       "SEBI",
+       "https://www.sebi.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "Tax on gains",
+     [
+      [
+       "Income Tax Department",
+       "https://www.incometaxindia.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "Health & fitness",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, calories, fitness and wellness calculators.",
+   "about": "Health, fitness and wellness calculators. Results are for information only and don’t replace advice from a doctor.",
+   "ex": "BMI, calories",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-kids",
+   "name": "Pregnancy & kids",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Maternity benefit, due dates, ovulation and the cost of raising children.",
+   "about": "Calculators for pregnancy and raising children, including your maternity benefit under the labour codes.",
+   "ex": "maternity, due date",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "math-and-statistics",
+   "name": "Maths & statistics",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Percentage change, fractions, geometry, statistics and more.",
+   "about": "Maths and statistics calculators that show each step.",
+   "ex": "percentage, fractions",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "Science & engineering",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Physics, chemistry and engineering formulas.",
+   "about": "Physics and chemistry calculators with the formulas shown.",
+   "ex": "Ohm’s law, density",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT & development",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, passwords and tools for developers.",
+   "about": "Tools for tech work: data sizes, passwords, encoders and more.",
+   "ex": "bytes, password",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "Unit converters",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convert length, weight, temperature, lakh and crore, and more.",
+   "about": "Everyday unit converters for metric measures and Indian number units like lakh and crore.",
+   "ex": "lakh to million, cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "games-and-sports",
+   "name": "Games & sports",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Cricket and sports stats, game odds and quick browser games.",
+   "about": "Sports and game calculators that run right in your browser.",
+   "ex": "cricket, odds",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI & business",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI API costs and numbers for businesses.",
+   "about": "Calculators for the cost of AI tools and other business maths.",
+   "ex": "AI cost",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "Tax-saving season · before 31 March",
+   "sd": "What people are checking right now",
+   "items": [
+    "/in/section-80c-calculator.html",
+    "/in/income-tax-calculator.html",
+    "/in/ppf-calculator.html",
+    "/in/nps-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "title": "New financial year · ITR time",
+   "sd": "What people are checking right now",
+   "items": [
+    "/in/income-tax-calculator.html",
+    "/in/salary-in-hand-calculator.html",
+    "/in/hra-exemption-calculator.html",
+    "/in/advance-tax-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "Festive season",
+   "sd": "What people are checking right now",
+   "items": [
+    "/in/gold-jewellery-price-calculator.html",
+    "/in/car-on-road-price-calculator.html",
+    "/in/discount-calculator.html",
+    "/in/personal-loan-calculator.html"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "NEET (UG) with the official NTA final answer key",
+  "text": "Pick your test booklet code, mark the answers you gave on the online OMR sheet and see how many you got right in Physics, Chemistry and Biology straight away.",
+  "href": "/in/exams/neet-ug/",
+  "sec": "Featured this week",
+  "sd": "New on the site",
+  "omr_title": "OMR sheet"
+ },
+ "topics": [
+  {
+   "name": "Salary & tax",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/in/salary-in-hand-calculator.html",
+    "/in/income-tax-calculator.html",
+    "/in/hra-exemption-calculator.html",
+    "/in/section-80c-calculator.html"
+   ]
+  },
+  {
+   "name": "Home loan",
+   "icon": "ic-estate.svg",
+   "items": [
+    "/in/emi-calculator.html",
+    "/in/home-loan-eligibility-calculator.html",
+    "/in/home-loan-prepayment-calculator.html",
+    "/in/rent-vs-buy-calculator.html"
+   ]
+  },
+  {
+   "name": "SIP & mutual funds",
+   "icon": "ic-stock.svg",
+   "items": [
+    "/in/sip-calculator.html",
+    "/in/step-up-sip-calculator.html",
+    "/in/lumpsum-calculator.html",
+    "/in/swp-calculator.html"
+   ]
+  },
+  {
+   "name": "Small savings",
+   "icon": "ic-save.svg",
+   "items": [
+    "/in/ppf-calculator.html",
+    "/in/fd-calculator.html",
+    "/in/sukanya-samriddhi-calculator.html",
+    "/in/post-office-mis-calculator.html"
+   ]
+  },
+  {
+   "name": "Exams",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/in/exams/neet-ug/",
+    "/in/neet-score-calculator.html",
+    "/in/jee-main-score-calculator.html",
+    "/in/nta-percentile-calculator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Your in-hand salary",
+   "items": [
+    "/in/salary-in-hand-calculator.html",
+    "/in/income-tax-calculator.html",
+    "/in/hra-exemption-calculator.html",
+    "/in/section-80c-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying a home",
+   "items": [
+    "/in/home-loan-eligibility-calculator.html",
+    "/in/emi-calculator.html",
+    "/in/home-loan-prepayment-calculator.html",
+    "/in/tds-on-property-calculator.html"
+   ]
+  },
+  {
+   "title": "Investing",
+   "items": [
+    "/in/sip-calculator.html",
+    "/in/step-up-sip-calculator.html",
+    "/in/lumpsum-calculator.html",
+    "/in/swp-calculator.html"
+   ]
+  },
+  {
+   "title": "Planning retirement",
+   "items": [
+    "/in/epf-calculator.html",
+    "/in/nps-calculator.html",
+    "/in/retirement-corpus-calculator.html",
+    "/in/scss-calculator.html"
+   ]
+  },
+  {
+   "title": "Buying a car",
+   "items": [
+    "/in/car-on-road-price-calculator.html",
+    "/in/car-loan-calculator.html",
+    "/in/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "title": "Leaving a job",
+   "items": [
+    "/in/gratuity-calculator.html",
+    "/in/leave-encashment-calculator.html",
+    "/in/epf-calculator.html"
+   ]
+  },
+  {
+   "title": "NEET & JEE results",
+   "items": [
+    "/in/neet-score-calculator.html",
+    "/in/jee-main-score-calculator.html",
+    "/in/nta-percentile-calculator.html",
+    "/in/board-percentage-jee-rank-calculator.html"
+   ]
+  },
+  {
+   "title": "Tax for your business",
+   "items": [
+    "/in/presumptive-tax-calculator.html",
+    "/in/advance-tax-calculator.html",
+    "/in/gst-calculator.html"
+   ]
+  },
+  {
+   "title": "Saving for your daughter",
+   "items": [
+    "/in/sukanya-samriddhi-calculator.html",
+    "/in/ppf-calculator.html",
+    "/in/fd-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "All",
+  "all_title": "All categories",
+  "more": "More",
+  "close": "Close",
+  "home": "Home",
+  "search_ph": "Search calculators",
+  "search_main_ph": "Try: income tax, SIP, EMI",
+  "search_cat_ph": "Search: {ex}",
+  "search_btn": "Search",
+  "see_subcats": "Browse by type",
+  "no_result": "Nothing found in this category.",
+  "main_h1_html": "India <em>Calculators</em> FY 2026-27",
+  "main_lead": "Income tax, in-hand salary, SIP, EMI and PPF — free, no sign-up, works on your phone.",
+  "cnt_calcs": "calculators",
+  "cnt_exams": "answer keys",
+  "cnt_year": "new figures as soon as they're out",
+  "mo_aria": "How it works",
+  "mo_steps": [
+   "Step 1",
+   "Step 2",
+   "Step 3"
+  ],
+  "mo_t1": "Enter your numbers.",
+  "mo_f1a": "Monthly salary (₹)",
+  "mo_f1a_v": 75000,
+  "mo_f1b": "Financial year from April",
+  "mo_t2": "See the result instantly.",
+  "mo_f2": "Every line of the maths shown",
+  "mo_t3": "Save, compare and install the app.",
+  "mo_f3a": "⤓ Category app",
+  "mo_f3a_v": "Works offline",
+  "mo_f3b": "☆ Saved",
+  "mo_f3b_v": "Stays on this device",
+  "sec_new": "Recently updated",
+  "sec_new_sd": "The calculators we reviewed most recently",
+  "sec_top": "Most used",
+  "sec_top_sd": "Free, no sign-up.",
+  "sec_topic": "By topic",
+  "sec_topic_sd": "Pick what you want to figure out",
+  "sec_cat": "By category",
+  "sec_cat_sd": "Every category for India",
+  "sec_about": "About Hong Life Calculators",
+  "about": "Calculators built on official Indian rules and rates — the Income-tax Act and Finance Act, EPFO, the Ministry of Finance small savings notifications and the agency behind each scheme. The maths runs on your device, and there’s no sign-up.",
+  "sec_share": "Save & share",
+  "share_lead": "Save it to your list or send it to someone so you can come back to it.",
+  "pick_tag": "New",
+  "pick_btn": "Start now →",
+  "use_now": "Open →",
+  "use_now_btn": "Use it now",
+  "app_btn": "⤓ Get the app",
+  "fav_btn": "☆ Save",
+  "fav_on": "★ Saved",
+  "share_btn": "↗ Share",
+  "copied": "Link copied",
+  "insta_tip": "Link copied — paste it into Instagram (Stories or bio).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "telegram": "Telegram",
+   "x": "X",
+   "instagram": "Instagram",
+   "fav": "☆ Save",
+   "copy": "Copy link",
+   "sms": "SMS",
+   "email": "Email"
+  },
+  "chips_card": [
+   "Free",
+   "No sign-up"
+  ],
+  "chip_top": "Most used",
+  "uses_default": [
+   "Quick maths on your phone",
+   "Save it and compare later"
+  ],
+  "sub_default": "Enter your numbers and see the result instantly.",
+  "cat_n": "calculators",
+  "cat_year": "new figures as soon as they're out",
+  "cat_zero": "sign-ups",
+  "cat_steps": [
+   "Enter your numbers",
+   "See the result instantly",
+   "Install the category app and use it offline"
+  ],
+  "sub_type": "Type",
+  "sub_ex": "Examples",
+  "tab_all": "All",
+  "tab_calc": "Calculators",
+  "tab_ex": "Tables & guides",
+  "sort_top": "Most used",
+  "sort_new": "Newest",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ My saved calculators",
+  "saved_empty": "Tap ☆ Save on any calculator and it shows up here.",
+  "saved_note": "Stays on this device only.",
+  "other_cats": "Other categories",
+  "about_cat": "About this category",
+  "en_more": "More calculators on this topic in our full library →",
+  "en_only": "Calculators for this topic are in our full library:",
+  "crumb_cat": "Category",
+  "meta_cat": "Category",
+  "meta_where": "Works on",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Price",
+  "meta_price_v": "free · no sign-up",
+  "chip_updated": "Updated {y}",
+  "chip_offline": "Works offline",
+  "how_h": "How to use it · 3 steps",
+  "step_lbl": "STEP {n}",
+  "step1": "Fill in: {fields}",
+  "step1_default": "Enter your numbers",
+  "step2": "See the result instantly, line by line",
+  "step3": "Save it or share it",
+  "flow_now": "(you're here)",
+  "flow_h": "Next steps",
+  "inst_h": "Install as an app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Tap ⤓ Get the app (or Chrome's ⋮ menu → Install app)",
+   "Confirm “Install”",
+   "The “{cat}” icon appears on your home screen"
+  ],
+  "inst_iphone": [
+   "Open this page in Safari",
+   "Tap Share (□↑)",
+   "Choose “Add to Home Screen”"
+  ],
+  "inst_pc": [
+   "In Chrome or Edge, click the install icon in the address bar",
+   "Or use the menu → Install app",
+   "Open it from the Start menu or the Dock"
+  ],
+  "app_note": "The app brings together the “{cat}” calculators and opens even offline after your first visit.",
+  "similar_h": "Similar calculators",
+  "vis": [
+   "Now",
+   "Today",
+   "Yesterday"
+  ],
+  "pop_tab": "Most used",
+  "new_tab": "Recent",
+  "news_tabs": {
+   "news": "News",
+   "dates": "Exam dates",
+   "notices": "Updates"
+  },
+  "g12_notice": "Updates",
+  "g12_notice_s": "what's new",
+  "g12_faq": "FAQ",
+  "g12_faq_s": "questions",
+  "g12_req": "Request a calculator",
+  "g12_req_s": "suggest one",
+  "see_all": "See all →",
+  "en_lbl": "library",
+  "page_n": "Page {n}",
+  "notices_h1": "Updates",
+  "notices_lead": "The pages on this site we reviewed most recently, with the review date.",
+  "faq_h1": "Frequently asked questions",
+  "faq_lead": "Short answers about how the calculators work.",
+  "faq": [
+   [
+    "Are the calculators free?",
+    "Yes. Every calculator is free and there’s no sign-up."
+   ],
+   [
+    "Are my numbers sent anywhere?",
+    "No. The maths runs in your own browser."
+   ],
+   [
+    "Where do the rules and rates come from?",
+    "From the official sources listed on each page — for example the Income Tax Department, EPFO, India Post and the Ministry of Finance notifications for small savings rates."
+   ],
+   [
+    "Can I use the result as an official figure?",
+    "No. Results are estimates for planning, not tax, legal or investment advice. Always check with the department in charge, your employer or a chartered accountant."
+   ],
+   [
+    "How do I save a calculator?",
+    "Tap ☆ Save. It shows up under “My saved calculators” on this device."
+   ],
+   [
+    "I found a mistake. How do I report it?",
+    "Use the “Report an error” page linked at the bottom of every page. We fix mistakes as fast as we can."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Check out this calculator:"
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "NEET (UG) & CLAT <b>official answer keys</b>",
+  "home_lead": "Official final answer keys for NEET (UG) — the National Eligibility cum Entrance Test — and CLAT (Common Law Admission Test): mark the answers you gave on an online OMR sheet and see how many you got right, subject by subject.",
+  "search_ph": "Search exams: NEET, CLAT, JEE…",
+  "rows": [
+   [
+    "By year",
+    "years"
+   ],
+   [
+    "Entrance exams",
+    "group:vestibular"
+   ],
+   [
+    "Board exams",
+    "group:outro"
+   ],
+   [
+    "Government jobs & teaching",
+    "group:servidor,policia,militar,professor"
+   ],
+   [
+    "By subject",
+    "subjects"
+   ],
+   [
+    "Score tools",
+    "links"
+   ]
+  ],
+  "subjects": [
+   [
+    "Physics",
+    "Physics"
+   ],
+   [
+    "Chemistry",
+    "Chemistry"
+   ],
+   [
+    "Biology",
+    "Biology|Botany|Zoology"
+   ]
+  ],
+  "links": [
+   [
+    "NEET score",
+    "/in/neet-score-calculator.html"
+   ],
+   [
+    "JEE Main marks",
+    "/in/jee-main-score-calculator.html"
+   ],
+   [
+    "NTA percentile",
+    "/in/nta-percentile-calculator.html"
+   ],
+   [
+    "CUET score",
+    "/in/cuet-score-calculator.html"
+   ],
+   [
+    "CBSE CGPA to %",
+    "/in/cbse-cgpa-to-percentage-calculator.html"
+   ]
+  ],
+  "groups": {
+   "vestibular": "Entrance exams",
+   "outro": "Board exams",
+   "licenca": "Government jobs",
+   "servidor": "Government jobs",
+   "policia": "Government jobs",
+   "militar": "Government jobs",
+   "professor": "Government jobs"
+  },
+  "tabs": [
+   "Entrance exams",
+   "Board exams",
+   "Government jobs",
+   "All exams"
+  ],
+  "ban_new": "New: {exam} {year} final answer key",
+  "ban_sub": "Official key for {n} booklet versions",
+  "solve_h": "Answer keys to check",
+  "solve_sd": "Pick by type, exam or subject",
+  "latest_h": "Latest exams added",
+  "most_h": "Most taken",
+  "most_empty": "Once people start taking exams here, the most popular ones show up.",
+  "about_h": "About this section",
+  "about": "We collect the final answer keys published by the bodies that run each exam. Mark the answers you gave on an online OMR sheet with the real time limit — no sign-up — and see how many you got right in each subject. Exams marked “in preparation” appear once we’ve checked their keys against the official source.",
+  "prep": "in preparation",
+  "resolve": "Check answers",
+  "write": "✎ Write",
+  "year_col": "Year",
+  "files_col": "Answer keys",
+  "tab_all": "All",
+  "essay_tab": "Essay",
+  "list_h1": "{exam} <b>answer keys</b> {y0}–{y1}",
+  "list_title": "{exam} answer key {y0}–{y1}: check your answers online",
+  "list_desc": "Official {exam} final answer keys ({org}). Mark your answers on an online OMR sheet and see how many you got right.",
+  "chips_org": "{org} · official",
+  "chips_q": "{n} questions",
+  "chips_opt": "{n} options",
+  "chips_days": "regular & re-exam",
+  "chips_essay": "essay",
+  "saved_h": "⭐ My saved exams",
+  "saved_empty": "Tap ☆ on an exam to keep it here. It stays on this device only.",
+  "save": "☆ Save exam",
+  "saved": "★ Exam saved",
+  "round_title": "{exam} {year}: official exam and answer key",
+  "round_desc": "Official {exam} {year} with the {org} answer key.",
+  "round_h1": "{exam} {year} <b>answer key & OMR check</b>",
+  "round_lead": "{exam} {year} final answer key ({org}). ▶ opens an OMR sheet loaded with the key for your booklet and scores it the moment you finish.",
+  "applied": "given {d}",
+  "pick_part": "Find your test booklet code or set below. Next to each subject, ▶ opens the OMR sheet; once you’ve filled it in, it’s scored right away.",
+  "file_prova": "Exam",
+  "file_gab": "Official answer key",
+  "file_essay": "Essay — prompt in the exam booklet",
+  "official": "official file",
+  "whole": "▶ Full paper · {n} questions{t}",
+  "map_h": "Answer map",
+  "map_hint": "tap a number to see the answer",
+  "map_info": "Tap a number to see the official answer and look up a video explanation.",
+  "annulled": "dropped",
+  "open_item": "withdrawn",
+  "gab": "ans.",
+  "vote_h": "How hard was it?",
+  "vote_note": "Your vote stays on this device.",
+  "votes": [
+   "Very hard",
+   "Hard",
+   "Average",
+   "Easy",
+   "Very easy"
+  ],
+  "how_h": "About the {exam} {year}",
+  "how_resolver_h": "How “Check answers” works",
+  "how_resolver": "Tap ▶ next to a subject. A new window opens with the OMR sheet and a clock set to the real time limit. Mark the answers you gave in your test booklet; when you finish or time runs out, it’s scored against the official key.",
+  "tri_h": "Why your score isn't just the number right",
+  "tri": "When an exam uses scaled scores, each question's difficulty counts. That's why we show the number right by category.",
+  "faq": [
+   [
+    "Where does the answer key come from?",
+    "From the official final answer key ({org}). Dropped questions count as correct for everyone; withdrawn questions are left out of scoring."
+   ],
+   [
+    "Can I check just one subject?",
+    "Yes. Each subject has its own ▶ button, with the clock cut to match the number of questions."
+   ],
+   [
+    "Is the question paper on this site?",
+    "No. We link to the official answer key files ({org}). Keep your own test booklet next to you and mark the answers you gave."
+   ]
+  ],
+  "other_years": "{exam} — other years",
+  "see_also": "See also",
+  "src": "Source: {org} — official final answer keys. The files open from the official website.",
+  "lang_choice": "Language section",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "Pause",
+  "r_resume": "Resume",
+  "r_side": "⧉ Side by side",
+  "r_newtab": "Open in a new tab",
+  "r_close": "✕ Close",
+  "r_finish": "Finish",
+  "r_card": "OMR sheet",
+  "r_card_hint": "Mark the answers you gave in your test booklet. Tap again to clear. When time runs out, it’s scored automatically.",
+  "r_done": "You've answered every question!",
+  "r_done_s": "Score it now or go back and check.",
+  "r_done_go": "Score it now",
+  "r_done_no": "Review",
+  "r_tools": {
+   "view": "View",
+   "tx": "T Text",
+   "pen": "✎ Pen",
+   "pen2": "Red pen",
+   "ul": "Underline",
+   "hl": "Highlighter",
+   "er": "Eraser",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "Clear"
+  },
+  "r_page": "p.",
+  "r_iframe_note": "The answer key opens from the official website. If it doesn’t show up here, use “Open in a new tab” or “Side by side”. The pen tools draw on a scratch layer on top.",
+  "r_res_h": "Your score",
+  "r_ok": "Correct",
+  "r_wrong": "Wrong",
+  "r_blank": "Blank",
+  "r_by_area": "By subject",
+  "r_wrong_list": "Missed",
+  "r_redo": "Retry the ones I missed",
+  "r_again": "Start over",
+  "r_video": "▶ Video explanation",
+  "r_video_q": "{exam} {year} question {q} solution",
+  "r_sisu": "More score tools",
+  "r_whole": "Full paper",
+  "r_hist_h": "History",
+  "r_hist_empty": "Your scored attempts show up here.",
+  "r_autosave_h": "Saved automatically",
+  "r_autosave": [
+   "Your answers and the time left are saved — come back and you'll see Resume.",
+   "Pen marks and highlights are kept for each exam.",
+   "Every scored attempt goes to History, with “Retry the ones I missed”."
+  ],
+  "r_continue": "You have an exam in progress. Pick up where you left off?",
+  "r_continue_yes": "Resume",
+  "r_continue_no": "Start over",
+  "r_other_years": "Same exam, other sittings",
+  "r_timeup": "Time's up. Your exam has been scored.",
+  "r_annulled_note": "Dropped questions count as correct for everyone.",
+  "e_title": "{exam} {year} · Essay",
+  "e_start": "Start",
+  "e_theme": "Prompt",
+  "e_theme_note": "The prompt and source texts are in the official exam booklet. Open the exam to read them.",
+  "e_open_pdf": "Open the official booklet",
+  "e_open_rubric": "Official scoring guide",
+  "e_sheet": "Answer sheet",
+  "e_lines": "{n} lines",
+  "e_modes": [
+   "Lines",
+   "✎ Pen",
+   "⌨ Keyboard"
+  ],
+  "e_ph": "Type here, just like on the official answer sheet…",
+  "e_count": "{l} lines · {w} words",
+  "e_limit": "{lim}",
+  "e_send": "Turn it in and score it",
+  "e_self_h": "Score it yourself with the official guide",
+  "e_self_note": "Pick a level for each part by comparing your writing with the official scoring guide.",
+  "e_total": "Estimated score",
+  "e_tips_h": "Before you turn it in",
+  "e_video": "▶ Videos about this essay",
+  "e_video_q": "{exam} {year} essay explained",
+  "e_clear": "Clear sheet",
+  "e_saved": "Draft saved on this device",
+  "side_upcoming": "📅 Upcoming exams",
+  "side_upcoming_sm": "· official dates",
+  "side_solve": "⭐ Check one now",
+  "side_saved": "⭐ My saved exams",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} answer key{secs}: check your answers online",
+  "t_title_1": "{ex} {y} answer key ({a}): check your answers online",
+  "t_title_n": "{ex} {y} answer key ({a}, {b}): check your answers online",
+  "t_desc": "{ex} {y} — {what}. Official final answer key ({org}){cads}: mark your answers on an online OMR sheet and see how many you got right in each subject.",
+  "t_desc_cads": " for {c}",
+  "t_nq": "{n} questions",
+  "t_q": "questions",
+  "t_cad_h": " — answer key & OMR check",
+  "t_file_label_only": true,
+  "t_card_only": "OMR sheet",
+  "t_card_only_note": "The question paper isn’t posted here — keep your own test booklet next to you and mark the answers you gave.",
+  "t_nopt": "{n} options ({a}–{b})",
+  "t_faq_tri_q": "How many do I need right on the {ex} {y}?",
+  "t_faq_tri_a": "There's no fixed number: {tri}",
+  "t_faq_score_q": "How is the {ex} marked?",
+  "t_secs": "{s}: questions {a}–{b}",
+  "t_years_q": "Which years of the {ex} are available?",
+  "t_years_a": "Years with a final answer key we’ve checked against the official source have a ▶ button. The others show “{prep}” until we’ve checked the official key.",
+  "t_about_ex": "About the {ex}",
+  "t_ncad": "{n} booklet versions",
+  "t_home_title": "NEET (UG) & CLAT answer keys: check online | {site}",
+  "abbr": {},
+  "result_link": "/in/category/exams-and-results.html",
+  "names": {
+   "neet-ug": "NEET (UG)",
+   "clat": "CLAT (UG)",
+   "cbse-class-10": "CBSE Class 10 board exam",
+   "cbse-class-12": "CBSE Class 12 board exam",
+   "ctet": "CTET",
+   "cuet-ug": "CUET (UG)",
+   "gate": "GATE",
+   "jee-main": "JEE Main",
+   "up-police-constable": "UP Police Constable",
+   "uppsc-pcs-prelims": "UPPSC PCS (Prelims)",
+   "upsc-cse-mains": "UPSC CSE (Civil Services) Mains",
+   "upsc-cse-prelims": "UPSC CSE (Civil Services) Prelims"
+  },
+  "full_fmt": " — {full}",
+  "full_round": false,
+  "full": {
+   "neet-ug": "National Eligibility cum Entrance Test",
+   "clat": "Common Law Admission Test",
+   "cuet-ug": "Common University Entrance Test",
+   "jee-main": "Joint Entrance Examination",
+   "gate": "Graduate Aptitude Test in Engineering",
+   "ctet": "Central Teacher Eligibility Test"
+  },
+  "orgs": {
+   "neet-ug": "NTA",
+   "clat": "Consortium of NLUs"
+  },
+  "notes": {
+   "neet-ug": "+4 for a correct answer, −1 for a wrong one and 0 if left blank (NTA Information Bulletin 2026). A dropped question gives +4 to everyone; where more than one option is correct, any of them counts. 2025–2026: 180 questions for 720 marks. 2023–2024: 200 questions with a Section B in each subject — attempt any 10 of 15, so 180 are counted: if you answer more than 10 in Section B, only the first 10 you answered are evaluated. The OMR sheet here shows your marks the same way (+4 / −1, out of 720).",
+   "clat": "120 multiple-choice questions with options A–D. Withdrawn questions are left out of scoring: CLAT 2025 (UG) was evaluated out of 113 and CLAT 2024 (UG) out of 118, as stated in the Consortium’s final answer keys."
+  },
+  "part_sub": [
+   [
+    "^NEET \\(UG\\)\\s*\\d{4}\\s*",
+    ""
+   ],
+   [
+    "^CLAT\\s*\\d{4}\\s*\\(UG\\)\\s*",
+    ""
+   ]
+  ],
+  "cad_rx": "^Test Booklet Code\\s+|^Set\\s+|\\s*\\(.*\\)\\s*$",
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} question {q} solution",
+  "r_score": "Marks",
+  "r_attempt_note": "Section B: only the first {n} questions you answered in each subject are counted.",
+  "r_nopdf": "The question paper isn’t posted here. Keep your own test booklet next to you and mark the answers you gave on the OMR sheet.",
+  "t_cad_faq_q": "How do I check my {ex} {y} answers for {cad}?",
+  "t_cad_faq_a": "Open the “{cad}” section on this page and tap ▶ next to a subject. The OMR sheet is already loaded with the official key for {cad}{ann}.",
+  "t_cad_faq_ann": " — dropped questions ({q}) count as correct for everyone"
+ }
+}
