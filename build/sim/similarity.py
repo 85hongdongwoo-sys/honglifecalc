@@ -152,8 +152,14 @@ LIMIT = 0.05
 GUIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'guides')
 PRI_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'priority.txt')
 PRI = {l.strip(): n for n, l in enumerate(open(PRI_F, encoding='utf-8')) if l.startswith('/')} if os.path.isfile(PRI_F) else {}
+# 숫자(금액·나이)만 다른 쪽이 한 폴더에 5개 이상이면 금액 쪽은 뒤로, 폴더 대표 쪽은 앞으로 → 금액 쪽은 patch_variants.py 가 대표 쪽에 합침 (2026-12-26)
+sys.path.insert(0, HERE)
+from amount_groups import groups
+_g = groups(SITE); HUBS = set(_g); VAR = {h + f for h, v in _g.items() for f in v}
 def tier(u):
     if u in TRONLY: return 9
+    if u in VAR: return 8    # 순서: 주요 도구 → 폴더 대표 쪽 → 금액 쪽 (금액 쪽 하나가 대표 쪽을 밀어내던 것 방지)
+    if u in HUBS and u not in PRI: return 1.5
     if u in PRI: return -1000 + PRI[u]   # 실제 유입이 있는 페이지 먼저 (build/sim/priority.txt 순서)
     if u == '/' or re.fullmatch(r'/[a-z]{2,3}(-[a-z]+)?/', u): return 0
     if os.path.isfile(os.path.join(GUIDES, u.lstrip('/'))): return 1

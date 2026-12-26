@@ -101,6 +101,9 @@ def cut(s, page):
 
         def a_rep(m):
             inner = m.group(1)
+            # 표 칸 안의 링크는 글자를 남긴다 (금액 칸이 통째로 비던 것, 2026-12-26)
+            if re.search(r'<t[dh]\b[^>]*>\s*(?:<(?:b|strong)>\s*)?$', m.string[max(0, m.start() - 200):m.start()]):
+                return inner
             if re.search(r'<(b|span|img|div|strong|small|svg)\b', inner):
                 return ''
             # 문장 속 링크(앞뒤에 글자가 붙어 있음)만 글자를 남기고, 목록·메뉴·칩처럼 혼자 있는 링크는 통째로 지움
