@@ -53,7 +53,19 @@ def items(D, e, r):
 
 
 def nums(D, e, r):
-    return [x['n'] for x in items(D, e, r)] or (sorted(map(int, same(D, e, r).get('map') or {})) if tx(D) else [])
+    return sorted({x['n'] for x in items(D, e, r)} | (set(map(int, same(D, e, r).get('map') or {})) if tx(D) else set()))
+
+
+LANG = {'ingles': 'Inglês', 'espanhol': 'Espanhol'}
+
+
+def body(t, x):
+    a = esc(x['answer'].replace('|', '/'))
+    w = ''.join('<li><b>%s</b> %s</li>' % (esc(k), esc(v)) for k, v in (x.get('wrong') or {}).items() if v and k not in x['answer'].split('|'))
+    return '<p><b>%s</b><br>%s</p>%s%s%s' % (
+        esc(t['why']).format(a=a), esc(x['why']), ('<p><b>%s</b></p><ul>%s</ul>' % (esc(t['wrong']), w)) if w else '',
+        ('<p><b>%s</b><br>%s</p>' % (esc(t['summ']), esc(x['summary']))) if x.get('summary') else '',
+        ('<div class="hs-k">%s</div>' % ''.join('<span>%s</span>' % esc(k) for k in x['key'][:4])) if x.get('key') else '')
 
 
 def section(D, e, pg, contact='/contact.html'):
@@ -72,15 +84,18 @@ def section(D, e, pg, contact='/contact.html'):
             continue
         s = r.get('sections') or []
         n = (s[-1]['to'] - s[0]['from'] + 1) if s else len(r.get('key') or [])
-        out.append('<h3 class="hs-sub">%s <small>%s</small></h3>' % (esc(cad or t['h']), esc(t['cnt'].format(k=len(its), n=n))))
+        out.append('<h3 class="hs-sub">%s <small>%s</small></h3>' % (esc(cad or t['h']), esc('%d–%d · Inglês/Espanhol' % (its[0]['n'], its[-1]['n']) if same(D, e, r).get('map') else t['cnt'].format(k=len(its), n=n))))
         for x in its:
+            alt = x.get('alt') or {}  # 외국어를 고르는 문항(ENEM 1~5): 같은 번호의 다른 언어 해설을 한 칸에 함께
             a = esc(x['answer'].replace('|', '/'))
-            w = ''.join('<li><b>%s</b> %s</li>' % (esc(k), esc(v)) for k, v in (x.get('wrong') or {}).items() if v and k not in x['answer'].split('|'))
-            out.append('<details class="hs-q" id="hs-%d-%d"><summary><b>%s</b><span class="hs-a">%s</span>%s</summary><div class="hs-b"><p><b>%s</b><br>%s</p>%s%s%s</div></details>' % (
-                ri, x['n'], esc(t['q'].format(n=x['n'])), esc(t['a']).format(a=a), ('<span class="hs-ar">%s</span>' % esc(x['area'])) if x.get('area') else '',
-                esc(t['why']).format(a=a), esc(x['why']), ('<p><b>%s</b></p><ul>%s</ul>' % (esc(t['wrong']), w)) if w else '',
-                (''.join('<i id="hs-%d-%d"></i>' % (a[0], a[2]) for a in al.get((key(r), x['n']), [])) + (('<p class="hs-same">%s</p>' % esc(t['same'] + ' ' + ' · '.join('%s: %d' % (a[1], a[2]) for a in al[(key(r), x['n'])]))) if (key(r), x['n']) in al else '')) + (('<p><b>%s</b><br>%s</p>' % (esc(t['summ']), esc(x['summary']))) if x.get('summary') else ''),
-                ('<div class="hs-k">%s</div>' % ''.join('<span>%s</span>' % esc(k) for k in x['key'][:4])) if x.get('key') else ''))
+            if alt:
+                a = ' · '.join('%s %s' % (esc(LANG[k]), esc(y['answer'])) for k, y in [(x['lang'], x)] + sorted(alt.items()))
+            al_k = al.get((key(r), x['n']), [])
+            sm = ''.join('<i id="hs-%d-%d"></i>' % (q[0], q[2]) for q in al_k) + (
+                '<p class="hs-same">%s</p>' % esc(t['same'] + ' ' + ' · '.join('%s: %d' % (q[1], q[2]) for q in al_k)) if al_k else '')
+            bd = body(t, x) if not alt else ''.join('<p class="hs-lang">%s</p>%s' % (esc(LANG[k]), body(t, y)) for k, y in [(x['lang'], x)] + sorted(alt.items()))
+            out.append('<details class="hs-q" id="hs-%d-%d"><summary><b>%s</b><span class="hs-a">%s</span>%s</summary><div class="hs-b">%s%s</div></details>' % (
+                ri, x['n'], esc(t['q'].format(n=x['n'])), esc(t['a']).format(a=a), ('<span class="hs-ar">%s</span>' % esc(x['area'])) if x.get('area') and not alt else '', bd, sm))
     if not out:
         return ''
     return '<section class="cardx hs-sec %s" id="hs"><h2>%s</h2><p class="hs-note">%s</p>%s</section>' % (

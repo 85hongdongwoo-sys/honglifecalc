@@ -469,3 +469,4 @@ html[dir=rtl] .rd-cnt b,html[dir=rtl] .rd-ig .nums b,html[dir=rtl] .rd-mo .mf b{
 .hst .gmap,.hs-sec.hst{--hb:#123539;--hc:#1d464b;--hl:#37686e;--hs:#2b5a60;--ha:#a5e0dc}
 .hsr .gmap,.hs-sec.hsr{--hb:#421f29;--hc:#562c38;--hl:#7b4653;--hs:#6c3946;--ha:#f8bcc0}
 .hs-sec .hs-b .hs-same{font-size:12.5px;color:#cfcac8}
+.hs-sec .hs-b .hs-lang{margin:14px 0 4px;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.12);display:inline-block;font-weight:600}
