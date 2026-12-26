@@ -46,7 +46,8 @@ def page_text(path):
     except Exception: pass
     t = ' '.join(p.parts).lower()
     t = re.sub(r'([\u3040-\u30ff\u4e00-\u9fff])', r' \1 ', t)  # 일본어·중국어는 글자 단위
-    words = re.findall(r'\w+', t)
+    # 힌디어 모음 부호(ि ा ् 등)는 \w 가 아니라서 낱말이 조각나 서로 비슷하게 나오던 것 (2026-12-26)
+    words = re.findall(r'[\w\u0900-\u0963\u0970-\u097f\u200c\u200d]+', t)
     return p.title.strip(), words
 
 
@@ -54,6 +55,8 @@ def page_text(path):
 locs = []
 HELD = set()  # 지금 보류 중인 쪽: 풀어 줄 때는 자기 글이 충분해야 함 (2026-12-24)
 HELD_MIN = 150
+HERE = os.path.dirname(os.path.abspath(__file__))
+TRONLY = set()
 for sm in ['sitemap.xml'] + [f for f in os.listdir(SITE) if f.startswith('sitemap') and f.endswith('.xml') and f != 'sitemap.xml']:
     fp = os.path.join(SITE, sm)
     if os.path.isfile(fp):
@@ -67,10 +70,20 @@ for d, _, fs in os.walk(SITE):
         if f.endswith('.html'):
             fp = os.path.join(d, f)
             with open(fp, encoding='utf-8', errors='ignore') as fh:
-                if 'name="hl-sim-hold"' in fh.read(6000):
-                    rel = '/' + os.path.relpath(fp, SITE).replace(os.sep, '/')
-                    locs.append(BASE + (rel[:-10] if rel.endswith('/index.html') else rel))
-                    HELD.add(rel[:-10] if rel.endswith('/index.html') else rel)
+                head = fh.read(6000)
+            rel = '/' + os.path.relpath(fp, SITE).replace(os.sep, '/')
+            # 안내 글이 없는 번역 공용 쪽(hl:tr)은 원본부터 검색 제외라 열리지 않는다. 남길 쪽 고르기에서 늘 맨 뒤에 둔다
+            # (앞에 두면 하루걸러 재질 때마다 같은 언어의 열린 쪽을 밀어냄)
+            if '<!--hl:tr' in head and not os.path.isfile(os.path.join(HERE, '..', 'guides', rel.lstrip('/'))):
+                TRONLY.add(rel[:-10] if rel.endswith('/index.html') else rel)
+            if 'name="hl-sim-hold"' in head:
+                locs.append(BASE + (rel[:-10] if rel.endswith('/index.html') else rel))
+                HELD.add(rel[:-10] if rel.endswith('/index.html') else rel)
+            # 검색에 열려 있는 쪽은 사이트맵에 없어도 늘 잰다. 안 재면 keep 에 없다는 이유로 다음 배포에서 닫히고,
+            # 닫히면 다시 재서 열리는 일이 되풀이됨 (2026-12-26)
+            elif (BASE == 'https://honglifecalc.com' and 'noindex' not in head and 'http-equiv="refresh"' not in head.lower() and '<head' in head and '{' not in rel
+                  and rel.split('/')[1] not in ('assets', 'widget', 'embed', '.well-known', 'provas-pdf') and f != '404.html'):
+                locs.append(BASE + (rel[:-10] if rel.endswith('/index.html') else rel))
 locs = [u for u in dict.fromkeys(locs) if u.startswith(BASE) and not u.endswith('.xml')]
 pages = []
 for u in locs:
@@ -136,6 +149,7 @@ GUIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'guides'
 PRI_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'priority.txt')
 PRI = {l.strip(): n for n, l in enumerate(open(PRI_F, encoding='utf-8')) if l.startswith('/')} if os.path.isfile(PRI_F) else {}
 def tier(u):
+    if u in TRONLY: return 9
     if u in PRI: return -1000 + PRI[u]   # 실제 유입이 있는 페이지 먼저 (build/sim/priority.txt 순서)
     if u == '/' or re.fullmatch(r'/[a-z]{2,3}(-[a-z]+)?/', u): return 0
     if os.path.isfile(os.path.join(GUIDES, u.lstrip('/'))): return 1

@@ -43,6 +43,14 @@ def add_faq(page, qs):
     return page
 
 
+SRC_NOIDX = '<meta name="robots" content="noindex,follow">'
+opened = []
+# 번역에서 빠진 말 바로잡기 (안내 글을 붙여 검색에 여는 쪽만)
+WORDS = {
+    'jp/money/price-per-square-foot-calculator.html': [('坪（韓国のピョン）', '坪')],
+    'jp/math/probability-calculator.html': [('P(A and B), independent', 'AかつB（独立）'), ('P(A or B), independent', 'AまたはB（独立）'), ('P(exactly one), independent', 'ちょうど一方（独立）'), ('P(neither), independent', 'どちらでもない（独立）'), ('P(not A)', 'Aでない')],
+    'jp/math/pie-chart-calculator.html': [('Rent 1200', '家賃 1200'), ('Food 450', '食費 450'), ('Transport 200', '交通費 200'), ('Utilities 150', '光熱費 150'), ('Savings 300', '貯金 300'), ('Other 200', 'その他 200')],
+}
 n = 0
 for dp, dn, fn in os.walk(GDIR):
     for f in fn:
@@ -55,6 +63,12 @@ for dp, dn, fn in os.walk(GDIR):
         page = open(target, encoding='utf-8').read()
         if MARK in page:
             continue
+        # 번역 공용 쪽은 원본에 검색 제외가 들어 있음 → 그 나라 글을 새로 쓴 쪽만 풀고 사이트맵에 넣는다 (2026-12-26)
+        # 5% 문턱(patch_simgate)은 그대로 적용되고, noindex_list.txt 로 제외한 쪽("noindex, follow")은 안 건드림
+        if '<!--hl:tr' in page[:6000] and SRC_NOIDX in page[:6000]:
+            page = page.replace(SRC_NOIDX, '', 1); opened.append(rel)
+        for a, b in WORDS.get(rel.replace(os.sep, '/'), []):
+            page = page.replace(a, b)
         g = open(os.path.join(dp, f), encoding='utf-8').read().strip()
         g = MARK + g
         if '<!--hl:related-->' in page:
@@ -68,3 +82,10 @@ for dp, dn, fn in os.walk(GDIR):
         page = add_faq(page, Q.findall(g))
         open(target, 'w', encoding='utf-8').write(page); n += 1
 print('guides added:', n)
+sm = os.path.join(root, 'sitemap.xml')
+if opened and os.path.isfile(sm):
+    x = open(sm, encoding='utf-8').read()
+    new = [r for r in sorted(opened) if f'<loc>https://honglifecalc.com/{r}</loc>' not in x]
+    x = x.replace('</urlset>', ''.join(f'  <url><loc>https://honglifecalc.com/{r}</loc></url>\n' for r in new) + '</urlset>')
+    open(sm, 'w', encoding='utf-8').write(x)
+print('guide: 검색 제외를 푼 번역 쪽', len(opened))
