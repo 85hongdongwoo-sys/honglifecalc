@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-26 batch (25): no-impression pages only — en/money investing terms ('formula' beats 'calculator' for Sharpe, Sortino, drawdown, EV/EBITDA), uk/au/ca running costs, car loan, fuel, mortgage, overtime; 'Calculator' kept for zero coupon bond, DTI, YTM, Kelly, Monte Carlo, DCF, Canada mortgage, time and a half
+    'en/money/dupont-roe-calculator.html': (
+        'DuPont Analysis: Split ROE Into Margin, Turnover, Leverage',
+        'Enter net income, revenue, total assets and equity to see ROE broken into net margin, asset turnover and equity multiplier, plus ROA. Works in any currency.'),
+    'en/money/ev-ebitda-calculator.html': (
+        'EV to EBITDA Formula: Enterprise Value Multiple',
+        'Enter market cap, debt, cash, minority interest and EBITDA to get enterprise value and the EV/EBITDA multiple, step by step. Works in any currency.'),
+    'en/money/max-drawdown-calculator.html': (
+        'Maximum Drawdown Formula: Worst Peak-to-Trough Fall',
+        'Paste portfolio values in time order to see the max drawdown, where it happened, the gain needed to recover and the total return from first to last value.'),
+    'en/money/sortino-ratio-calculator.html': (
+        'Sortino Ratio Formula: Return per Unit of Downside Risk',
+        'Enter annual return, target or risk-free return and downside deviation to get the Sortino ratio, and see why it counts only the falls below your target.'),
+    'en/money/zero-coupon-bond-calculator.html': (
+        'Zero Coupon Bond Calculator: Price Today From the Yield',
+        'Enter face value, yield, years to maturity and annual or semi-annual compounding to see the price today, the discount, implied interest and Macaulay duration.'),
+    'en/money/sharpe-ratio-calculator.html': (
+        'Sharpe Ratio Formula: Is the Return Worth the Risk?',
+        'Enter annual return, risk-free rate and volatility (standard deviation) to get the Sharpe ratio with a simple rating, so you can compare funds on one scale.'),
+    'en/money/debt-repayment-capacity-calculator.html': (
+        'Debt to Income Ratio Calculator: Front-End and Back-End DTI',
+        'Enter gross monthly income, housing payment, other debts and living costs to see front-end and back-end DTI, money left over and payment limits at 36% and 43%.'),
+    'en/money/bond-ytm-calculator.html': (
+        "YTM Calculator: Yield to Maturity From a Bond's Price",
+        'Enter bond price, face value, coupon rate, years left and coupons per year to solve the exact yield to maturity, the current yield and a quick approximation.'),
+    'en/money/interest-cost-ratio-calculator.html': (
+        'Total Interest on a Loan: How Much Is Interest vs Principal?',
+        'Enter loan amount, rate and term to see the monthly payment, the total repaid and interest as a share of the amount borrowed and of everything you pay.'),
+    'en/money/bond-duration-price-calculator.html': (
+        'Bond Price Change Formula: Duration and Convexity',
+        'Enter modified duration, optional convexity, the yield change in percentage points and the price now to estimate the % change and the new bond price.'),
+    'en/money/dividend-yield-payout-calculator.html': (
+        'Dividend Yield & Payout Ratio: Is the Dividend Sustainable?',
+        'Enter dividend per share, share price and earnings per share to get dividend yield, payout ratio, retention ratio and dividend cover in one go.'),
+    'en/money/funding-rate-arbitrage-calculator.html': (
+        'Funding Rate Arbitrage: Net Return After Fees',
+        'Enter position size, funding rate per 8 hours, days held and trading fees to estimate the funding collected, the net after fees and the return on both legs.'),
+    'en/money/kelly-criterion-calculator.html': (
+        'Kelly Criterion Calculator: How Much of Your Capital to Bet',
+        'Enter win probability, win/loss ratio and the fraction of Kelly to use to get the full Kelly bet size, your fractional Kelly stake and the edge per unit staked.'),
+    'en/money/securities-lending-income-calculator.html': (
+        'Securities Lending Income: How Much Do Lent Shares Earn?',
+        "Enter the value of shares lent, the annual lending fee, your share of the fee and days lent to see the gross fee, the broker's cut, your income and the yield."),
+    'en/money/portfolio-rebalancing-calculator.html': (
+        'How to Rebalance a Portfolio: Buy and Sell Amounts',
+        'Enter the value and target % of up to three assets plus any new cash to see how much to buy or sell of each to get back to your chosen mix.'),
+    'en/money/bond-tent-calculator.html': (
+        'Bond Tent Strategy: Bond Share Before and After Retiring',
+        'Enter your age, retirement age, bond % now, at retirement and 10 years later, plus portfolio value, to draw the glide path and the bonds held at retirement.'),
+    'en/money/retirement-monte-carlo-calculator.html': (
+        'Monte Carlo Retirement Calculator: Will My Money Last?',
+        'Enter your portfolio, first-year withdrawal, average real return, volatility and years to run random return paths and see the success rate and ending balances.'),
+    'en/money/discounted-cash-flow-calculator.html': (
+        'DCF Calculator: Intrinsic Value per Share, Two-Stage Model',
+        "Enter last year's free cash flow, growth, forecast years, terminal growth, WACC, net debt and shares to get enterprise value, equity value and value per share."),
+    'uk/electricity-cost-calculator.html': (
+        'Cost to Run an Appliance UK: per Hour, Day and Year',
+        'Enter watts, hours of use and your unit rate to see what an appliance costs per hour, day, month and year, with kettle, heater, dryer and shower examples.'),
+    'au/electricity-cost-calculator.html': (
+        'Cost to Run an Appliance Australia: per Hour, Day and Year',
+        'Enter watts, hours of use and your electricity rate to see what an appliance costs per hour, day and year, with appliance examples and 2026–27 default prices.'),
+    'au/car-loan-calculator.html': (
+        'Car Loan Repayments Australia: Weekly, Fortnightly, Monthly',
+        'Enter loan amount, rate, a 3, 4, 5 or 7 year term and an optional balloon to see weekly, fortnightly or monthly repayments, plus how much the rate matters.'),
+    'au/fuel-cost-calculator.html': (
+        'Trip Fuel Cost Australia: Total Cost and Split per Person',
+        'Enter distance, L/100 km and fuel price per litre to see what a trip costs in fuel and how much each person pays when you split it.'),
+    'uk/fuel-cost-calculator.html': (
+        'Journey Fuel Cost UK: Miles, MPG and Cost per Person',
+        'Enter distance, mpg or L/100 km and the pump price to see what a journey costs in fuel, the cost per mile, a return option and the split between passengers.'),
+    'ca/mortgage-calculator.html': (
+        'Mortgage Calculator Canada: Monthly or Bi-Weekly Payment',
+        'Enter price, down payment, rate and 25 or 30 years to see your payment with semi-annual compounding, CMHC insurance, bi-weekly options and total interest.'),
+    'uk/overtime-calculator.html': (
+        'Time and a Half Calculator UK: Overtime and Double Time',
+        'Enter your hourly rate, basic hours and overtime hours at 1.5x or 2x to see weekly, monthly and yearly gross pay, checked against the National Living Wage.'),
     # 2026-12-25 batch (25): no-impression pages only — au/ca/nz/ph/sg/uk money and tax 'how much'; 'Calculator' kept where it is the top search (annual leave, WFH deduction, FHSS, GIC, NZ petrol, 50/30/20, UCAS, rent increase, interest rate)
     'au/annual-leave-calculator.html': (
         'Annual Leave Calculator Australia: How Much Have I Accrued?',
