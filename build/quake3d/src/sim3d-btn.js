@@ -1,4 +1,4 @@
-// 「3D로 보기」 단추 — 싣기·던지기·빗면·충돌·진자·용수철·부력·계단·지붕·달·정지궤도 계산기 결과(#out) 아래에 붙이고, 누를 때만 3D 묶음을 불러온다.
+// 「3D로 보기」 단추 — 싣기·던지기·빗면·충돌·진자·용수철·부력·계단·지붕·달·정지궤도 계산기 결과(#out) 아래에 붙이고, 그 자리가 보일 때(또는 누를 때)만 3D 묶음을 불러온다.
 // <script src="/assets/quake3d/sim3d-btn.js?v=…" data-s3="종류" defer> — 글자는 쪽 언어(html lang: ko / 그 밖은 영어)
 // sim3d.js = 화면(three.js), sim3d-phys.js = 물리 엔진(rapier). 물리는 싣기·던지기·빗면·충돌에서만 부르고, 못 받으면 공식대로 움직인다.
 (function () {
@@ -9,8 +9,8 @@
   var ko = /^ko/i.test(document.documentElement.lang || '');
   var B = ko ? { pack: '싣는 모습 3D로 보기', projectile: '날아가는 모습 3D로 보기', incline: '미끄러짐 3D로 보기', collision: '충돌 3D로 보기', pendulum: '진자 3D로 보기', spring: '용수철 3D로 보기', buoyancy: '뜨는지 3D로 보기', stair: '계단 3D로 보기', roof: '지붕 3D로 보기', moon: '달 위치 3D로 보기', geo: '정지궤도 3D로 보기' }
     : { pack: 'See the loading in 3D', projectile: 'See the flight in 3D', incline: 'See it slide in 3D', collision: 'See the collision in 3D', pendulum: 'See the pendulum in 3D', spring: 'See the spring in 3D', buoyancy: 'See it float in 3D', stair: 'See the stairs in 3D', roof: 'See the roof in 3D', moon: 'See the Moon in 3D', geo: 'See the orbit in 3D' };
-  var T = ko ? { loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '지금은 3D 화면을 열 수 없어요. 잠시 뒤 다시 누르거나 쪽을 새로고침해 주세요. 계속 안 되면 크롬 같은 다른 브라우저에서 열어 보세요. 계산은 그대로 쓸 수 있어요.', close: '닫기' }
-    : { loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'The 3D view cannot open right now. Try again in a moment or reload the page. If it still fails, open the page in another browser. The calculator keeps working.', close: 'Close' };
+  var T = ko ? { hide: '3D 접기', hintT: '옆으로 밀어 돌리기 · 두 손가락으로 확대', hintP: '끌어서 돌리기 · 누른 뒤 휠로 확대', loading: '3D 화면 불러오는 중…', fail: '3D 화면을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.', noGL: '지금은 3D 화면을 열 수 없어요. 잠시 뒤 다시 누르거나 쪽을 새로고침해 주세요. 계속 안 되면 크롬 같은 다른 브라우저에서 열어 보세요. 계산은 그대로 쓸 수 있어요.', close: '접기' }
+    : { hide: 'Hide 3D', hintT: 'Swipe sideways to turn · pinch to zoom', hintP: 'Drag to turn · click, then scroll to zoom', loading: 'Loading 3D view…', fail: 'The 3D view could not load. Please try again in a moment.', noGL: 'The 3D view cannot open right now. Try again in a moment or reload the page. If it still fails, open the page in another browser. The calculator keeps working.', close: 'Hide' };
   if (!B[kind]) return;
   var small = 'min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-weight:400;line-height:1.2;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;text-transform:none;letter-spacing:0;';
   var css = document.createElement('style');
@@ -33,13 +33,13 @@
     'html:root body .s3-sl input{width:180px;flex:0 1 180px;min-width:80px;margin:0;padding:0;min-height:0;height:24px;accent-color:#7c81d8;box-shadow:none;border:0;background:none}' +
     'html:root body .s3-sel select{font:inherit;font-size:13px;font-weight:400;padding:4px 8px;border-radius:8px;border:1px solid #d6d3f5;background:#fbfbff;color:#1c2140;width:auto;min-height:0;height:auto;margin:0}' +
     '.s3-sl{padding-right:36px}.s3-rd{padding-right:40px;display:flex;flex-wrap:wrap;gap:4px 18px;color:#1c2140}.s3-rd b{font-weight:500;color:#3c3489}.s3-lg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;font-size:12px}.s3-lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}' +
-    '.s3-nt{flex:1 1 100%;font-size:12px;color:#7a80aa;margin:0}.s3-note{display:none;font-size:13px;color:#5b6290;margin:8px 0 0}';
+    '.s3-nt{flex:1 1 100%;font-size:12px;color:#7a80aa;margin:0}.s3-hold{min-height:104px;box-sizing:border-box}@media (max-width:600px){.s3-hold{min-height:140px}.s3-cv[data-k=pack]+.s3-hold,.s3-cv[data-k=incline]+.s3-hold{min-height:182px}}.s3-note{display:none;font-size:13px;color:#5b6290;margin:8px 0 0}';
   document.head.appendChild(css);
   var row = document.createElement('div'); row.className = 's3-row';
   var btn = document.createElement('button'); btn.type = 'button'; btn.id = 's3-btn'; btn.textContent = B[kind]; btn.setAttribute('aria-expanded', 'false'); row.appendChild(btn);
   var note = document.createElement('p'); note.className = 's3-note'; note.setAttribute('role', 'status');
   out.parentNode.insertBefore(row, out.nextSibling); row.parentNode.insertBefore(note, row.nextSibling);
-  var box = null, app = null, files = {}, glOK = null;
+  var LABEL = B[kind], box = null, app = null, files = {}, glOK = null;
   function hasGL() { if (glOK) return true; try { var c = document.createElement('canvas'), g = window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')); glOK = !!g; var x = g && g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return glOK; } catch (e) { return (glOK = false); } }
   function say(m) { note.textContent = m; note.style.display = 'block'; }
   function load(name, ver, glob) {
@@ -51,21 +51,56 @@
     });
     return files[name];
   }
-  function close() { if (app) { try { app.unmount(); } catch (e) {} app = null; } if (box) { box.parentNode.removeChild(box); box = null; } btn.setAttribute('aria-expanded', 'false'); }
+  // 저절로 열기: 자리는 미리 비워 두고(아래 글이 밀리지 않게) 쪽이 다 뜬 뒤 그 자리가 가까워지면 불러온다.
+  // 접으면 기억한다(hl3d=0). 데이터 절약·느린 통신이면 저절로 열지 않는다. 저절로 열다 실패하면 안내 없이 접는다.
+  var KEY = 'hl3d', io = null, busy = null;
+  function pref(v) { try { if (v == null) return localStorage.getItem(KEY); localStorage.setItem(KEY, v); } catch (e) {} return null; }
+  function label() { btn.textContent = box ? T.hide : LABEL; btn.setAttribute('aria-expanded', box ? 'true' : 'false'); }
+  function close() { busy = null; if (io) { io.disconnect(); io = null; } if (app) { try { app.unmount(); } catch (e) {} app = null; } if (box) { box.parentNode.removeChild(box); box = null; } label(); }
+  function fold() { pref('0'); close(); btn.focus({ preventScroll: true }); }
+  function fail(auto, m) { close(); if (!auto) say(m); }
+  function reserve() {
+    box = document.createElement('div'); box.className = 's3-box';
+    box.innerHTML = '<div class="s3-cv" data-k="' + kind + '"><div class="s3-wait">' + T.loading + '</div></div><div class="s3-bar s3-hold"></div>';
+    note.parentNode.insertBefore(box, note.nextSibling); label();
+    // 화면을 내리다 3D 에 걸리지 않게: 휠은 3D 를 한 번 누른 뒤에만 확대, 손가락은 위아래로 밀면 쪽이 내려간다
+    var on = false, my = box;
+    my.addEventListener('pointerdown', function (e) { on = !!(e.target.closest && e.target.closest('canvas')); }, true);
+    my.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') on = false; });
+    my.addEventListener('wheel', function (e) { if (!on) e.stopPropagation(); }, { capture: true, passive: true });
+  }
+  function ready() {
+    var c = box.querySelector('canvas'), h = box.querySelector('.s3-hint');
+    if (c) c.style.touchAction = 'pan-y';
+    if (h) h.textContent = matchMedia('(pointer: coarse)').matches ? T.hintT : T.hintP;
+  }
   var form = $('form') || out.parentNode, poke = function () { if (app) app.refresh(); };
   form.addEventListener('input', poke); form.addEventListener('change', poke);
-  btn.addEventListener('click', function () {
-    note.style.display = 'none';
-    if (box) { close(); btn.focus(); return; }
-    if (!hasGL()) { say(T.noGL); return; }
-    var my = box = document.createElement('div'); box.className = 's3-box';
-    box.innerHTML = '<div class="s3-cv" data-k="' + kind + '"><div class="s3-wait">' + T.loading + '</div></div>';
-    note.parentNode.insertBefore(box, note.nextSibling); btn.setAttribute('aria-expanded', 'true');
+  function start(auto) {
+    if (!hasGL()) { fail(auto, T.noGL); return; }
+    if (!box || busy === box) return;
+    var my = busy = box;
     var phys = /^(pack|projectile|incline|collision)$/.test(kind) ? load('sim3d-phys.js', __S3P_VER__, 'HLSIMPHYS').catch(function () { return null; }) : null;
     Promise.all([load('sim3d.js', __S3_VER__, 'HLSIM3D'), phys]).then(function (r) {
       if (box !== my) return;
-      try { app = r[0].mount(kind, box, { ko: ko, close: T.close, phys: r[1], onClose: function () { close(); btn.focus(); } }); }
-      catch (e) { close(); say(T.fail); }
-    }, function () { if (box === my) { close(); say(T.fail); } });
+      try { app = r[0].mount(kind, box, { ko: ko, close: T.close, phys: r[1], onClose: fold }); ready(); }
+      catch (e) { fail(auto, T.fail); }
+    }, function () { if (box === my) fail(auto, T.fail); });
+  }
+  btn.addEventListener('click', function () {
+    note.style.display = 'none';
+    if (box) { fold(); return; }
+    pref('1'); reserve(); start(false);
   });
+  var net = navigator.connection || {};
+  if (pref() !== '0' && !net.saveData && !/2g/.test(net.effectiveType || '') && window.IntersectionObserver) {
+    reserve();
+    var watch = function () {
+      if (!box || app) return;
+      io = new IntersectionObserver(function (e) { if (!e[e.length - 1].isIntersecting) return; io.disconnect(); io = null; start(true); }, { rootMargin: '200px 0px' });
+      io.observe(box);
+    };
+    var later = function () { window.requestIdleCallback ? requestIdleCallback(watch, { timeout: 1500 }) : setTimeout(watch, 300); };
+    if (document.readyState === 'complete') later(); else window.addEventListener('load', later);
+  }
 })();
