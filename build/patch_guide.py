@@ -60,6 +60,7 @@ SRC_NOIDX = '<meta name="robots" content="noindex,follow">'
 opened = []
 # 번역에서 빠진 말 바로잡기 (안내 글을 붙여 검색에 여는 쪽만)
 WORDS = {
+    'ko/loan-calculator.html': [('$250,000 주택담보대출을 연 6.5%, 30년으로 빌리면 월 약 $1,580입니다', '3억 원을 연 4%, 30년으로 빌리면 월 약 143만 2천 원입니다')],
     'us/tax-refund/when-will-i-get-my-tax-refund-2027.html': [('as of November 3, 2026', 'as of December 26, 2026'),
         ('Take Tasha, a head of household earning $50,000 with one child. Our <a href="tax-refund-on-50000-salary.html">$50,000 estimate</a> shows a refund of about $2,455, including $0 of refundable ACTC. Because of that ACTC, filing on opening day doesn’t help much: her refund still can’t leave before mid-February.', 'Take Tasha, a head of household earning $30,000 with one child. At that wage her return usually includes the Earned Income Tax Credit, so filing on opening day doesn’t help much: the whole refund still can’t leave before mid-February.')],  # 검토: ACTC 0달러인데 그 때문에 늦는다던 예시
     'us/2027-tax-brackets.html': [('$2,200 per child for 2025–2026 and indexed for inflation after that; the 2027 amount will be in the IRS release.', 'up to $2,200 per child for 2026 and $2,300 for 2027, of which up to $1,800 is refundable in 2027.')],

@@ -22,6 +22,8 @@
     ar: [{ cylinder: 'افرد الأسطوانة بعرض ثلاثي الأبعاد', cone: 'افرد المخروط بعرض ثلاثي الأبعاد', sphere: 'شاهد الكرة بعرض ثلاثي الأبعاد' }, 'إخفاء العرض', 'اسحب جانبيًا للتدوير · بإصبعين للتكبير', 'اسحب للتدوير · انقر ثم استخدم العجلة للتكبير', 'جارٍ تحميل العرض…', 'تعذّر تحميل العرض. حاول مرة أخرى بعد قليل.', 'لا يمكن فتح العرض ثلاثي الأبعاد الآن. حاول مرة أخرى أو أعد تحميل الصفحة. الحاسبة تعمل كالمعتاد.', 'إخفاء'],
   }[/^zh-(hant|tw|hk)/.test(HL) ? 'zh-hant' : HL.slice(0, 2)];
   if (XL && XL[0][kind]) { B[kind] = XL[0][kind]; T = { hide: XL[1], hintT: XL[2], hintP: XL[3], loading: XL[4], fail: XL[5], noGL: XL[6], close: XL[7] }; }
+  var COL = {"ko": ["색", "사물", "배경", "직접 고르기", "처음 색으로"], "en": ["Color", "Object", "Background", "Pick a color", "Reset"], "ja": ["色", "図形", "背景", "色を選ぶ", "元の色"], "zh-hant": ["顏色", "圖形", "背景", "自選顏色", "恢復原色"], "zh": ["颜色", "图形", "背景", "自选颜色", "恢复原色"], "ru": ["Цвет", "Фигура", "Фон", "Выбрать цвет", "Сбросить"], "hi": ["रंग", "आकृति", "पृष्ठभूमि", "रंग चुनें", "पहले जैसा"], "nl": ["Kleur", "Vorm", "Achtergrond", "Kies een kleur", "Terugzetten"], "ar": ["اللون", "الشكل", "الخلفية", "اختر لونًا", "إعادة الضبط"]}, col = ko ? COL.ko : XL && XL[0][kind] ? COL[/^zh-(hant|tw|hk)/.test(HL) ? 'zh-hant' : HL.slice(0, 2)] : COL.en;
+  var STILL = { ko: '이 브라우저에서는 3D 가 열리지 않아 예시 그림을 보여 드려요. 위 계산은 그대로 쓸 수 있어요.', en: '3D is not available in this browser, so this is an example picture. The calculator above still works.', jp: 'このブラウザでは3Dを開けないため、例の画像を表示しています。上の計算はそのまま使えます。', tw: '這個瀏覽器無法開啟 3D，因此顯示範例圖。上方計算仍可使用。', zh: '此浏览器无法打开 3D，因此显示示例图。上方计算仍可使用。', ru: 'В этом браузере 3D недоступно, поэтому показан пример. Расчёт выше работает.', hi: 'इस ब्राउज़र में 3D नहीं खुलता, इसलिए उदाहरण चित्र दिखाया गया है। ऊपर की गणना काम करती है।', nl: '3D werkt niet in deze browser, daarom zie je een voorbeeld. De berekening hierboven werkt gewoon.', ar: 'العرض ثلاثي الأبعاد غير متاح في هذا المتصفح، لذلك تظهر صورة توضيحية. الحساب أعلاه يعمل.' };
   if (!B[kind]) return;
   var small = 'min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-weight:400;line-height:1.2;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;text-transform:none;letter-spacing:0;';
   var css = document.createElement('style');
@@ -36,8 +38,12 @@
     '.s3-wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px}' +
     '.s3-hint,.s3-hud{position:absolute;left:10px;font-size:12px;line-height:1.4;color:#6b70a0;pointer-events:none}.s3-hint{bottom:8px}.s3-hud{top:12px;max-width:calc(100% - 140px);color:#3c3489;font-variant-numeric:tabular-nums}.s3-dark .s3-hint{color:#d8d6de}.s3-dark .s3-hud{color:#fff}' +
     '.s3-ctl{position:absolute;right:10px;top:8px;z-index:2;display:flex;gap:6px}html:root body .s3-ctl button{' + small + 'font-size:12px;padding:5px 10px;box-shadow:none}' +
+    '.s3-light .s3-hint,.s3-light .s3-hud{color:#17161c}.s3-light .s3-tag{background:rgba(255,255,255,.8);color:#17161c}.s3-light .s3-tag.s3-r{color:#a3305f}.s3-light .s3-tag.s3-b{color:#2553a8}' +
+    '.s3-bar>.s3-pal{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;padding:0 0 12px;border-bottom:1px solid #e8e6f2}.s3-bar>.s3-pal[hidden]{display:none}.s3-pal div{display:flex;align-items:center;gap:8px}.s3-pal b{min-width:28px;font-size:12px;font-weight:500;color:#2c2a35}' +
+    'html:root body .s3-pal [data-c]{width:24px;height:24px;min-height:0;min-width:0;padding:0;margin:0;border-radius:50%;border:1px solid #b9b6c6;box-shadow:none;cursor:pointer}html:root body .s3-pal [data-c][aria-pressed=true]{outline:2px solid #6a62c9;outline-offset:2px}' +
+    '.s3-pal label{position:relative;width:24px;height:24px;border-radius:50%;margin:0;overflow:hidden;border:1px solid #b9b6c6;background:conic-gradient(#f66,#fd6,#6d8,#6cf,#96f,#f6b,#f66);cursor:pointer;flex:none}html:root body .s3-pal label input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;padding:0;border:0;min-height:0;cursor:pointer}html:root body .s3-pal .s3-rst{' + small + 'font-size:12px;padding:5px 10px;box-shadow:none;justify-self:start}' +
     '.s3-tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}.s3-tag{position:absolute;left:0;top:0;white-space:nowrap;font-size:12px;line-height:1;font-weight:400;color:#343a86;background:rgba(255,255,255,.82);border-radius:6px;padding:3px 6px;font-variant-numeric:tabular-nums}' +
-    '.s3-tag.s3-r{color:#a04a74}.s3-tag.s3-b{color:#3f64b4}.s3-tag.s3-q{background:none;color:#6b70a0}.s3-tag.s3-w{background:none;color:#fff}.s3-dark .s3-tag{background:rgba(0,0,0,.62);color:#fff}.s3-dark .s3-tag.s3-r{color:#ffb8d2}.s3-dark .s3-tag.s3-b{color:#b3ceff}.s3-dark .s3-tag.s3-q,.s3-dark .s3-tag.s3-w{background:none}' +
+    '.s3-tag.s3-r{color:#a04a74}.s3-tag.s3-b{color:#3f64b4}.s3-tag.s3-q{background:none;color:#6b70a0}.s3-dark .s3-tag{background:rgba(0,0,0,.62);color:#fff}.s3-dark .s3-tag.s3-r{color:#ffb8d2}.s3-dark .s3-tag.s3-b{color:#b3ceff}.s3-dark .s3-tag.s3-q{background:none}' +
     '.s3-ins{position:absolute;left:10px;top:10px;width:106px}.s3-ins i{display:block;height:106px;box-sizing:border-box;border:1px solid #6f76c9;border-radius:10px}.s3-ins span{display:block;margin-top:4px;font-size:12px;line-height:1.3;color:#fff;white-space:nowrap}' +
     '.s3-bar{padding:10px 14px 12px;font-size:13px;color:#5b6290;line-height:1.55;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}.s3-bar>div{flex:1 1 100%}' +
     '.s3-sl,.s3-sel{display:flex;align-items:center;gap:8px;margin:0;font-weight:400;font-size:13px;min-width:0}.s3-sl span,.s3-sl output{white-space:nowrap;flex:none}.s3-sl output{color:#3c3489;min-width:52px;font-variant-numeric:tabular-nums}' +
@@ -87,14 +93,23 @@
   }
   var form = $('form') || out.parentNode, poke = function () { if (app) app.refresh(); };
   form.addEventListener('input', poke); form.addEventListener('change', poke);
+  // 3D 가 안 되는 브라우저: 처음 값으로 그려 둔 정지 그림을 대신 보여 준다 (overlay/assets/quake3d/still)
+  function picture() {
+    if (!box || busy === box) return; busy = box;
+    var c = ko ? 'ko' : /^zh-(hant|tw|hk)/.test(HL) ? 'tw' : HL.slice(0, 2) === 'ja' ? 'jp' : HL.slice(0, 2), my = box, im = new Image();
+    if (!(XL && XL[0][kind]) && !ko) c = 'en';
+    im.onload = function () { if (box !== my) return; var v = my.querySelector('.s3-cv'), b = my.querySelector('.s3-bar'); v.innerHTML = ''; v.style.height = 'auto'; im.style.cssText = 'display:block;width:100%;max-width:666px;height:auto;margin:0 auto'; im.alt = LABEL; v.appendChild(im); b.classList.remove('s3-hold'); b.textContent = STILL[ko ? 'ko' : c] || STILL.en; };
+    im.onerror = function () { if (box === my) { close(); say(T.noGL); } };
+    im.src = '/assets/quake3d/still/' + kind + '-' + c + '.webp';
+  }
   function start(auto) {
-    if (!hasGL()) { fail(auto, T.noGL); return; }
+    if (!hasGL()) { picture(); return; }
     if (!box || busy === box) return;
     var my = busy = box;
     var phys = /^(pack|projectile|incline|collision)$/.test(kind) ? load('sim3d-phys.js', __S3P_VER__, 'HLSIMPHYS').catch(function () { return null; }) : null;
     Promise.all([load('sim3d.js', __S3_VER__, 'HLSIM3D'), phys]).then(function (r) {
       if (box !== my) return;
-      try { app = r[0].mount(kind, box, { ko: ko, lang: HL, close: T.close, phys: r[1], onClose: fold }); ready(); }
+      try { app = r[0].mount(kind, box, { ko: ko, lang: HL, col: col, close: T.close, phys: r[1], onClose: fold }); ready(); }
       catch (e) { fail(auto, T.fail); }
     }, function () { if (box === my) fail(auto, T.fail); });
   }

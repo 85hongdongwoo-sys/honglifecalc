@@ -79,3 +79,12 @@ for (const f of ['edu3d.js', 'edu3d-btn.js']) console.log(f, readFileSync(join(o
   await build({ ...common, entryPoints: [join(here, 'src', 'sim3d-btn.js')], outfile: join(out, 'sim3d-btn.js'), define: { ...common.define, __S3_VER__: JSON.stringify(v1), __S3P_VER__: JSON.stringify(v2) } });
   for (const f of ['sim3d.js', 'sim3d-phys.js', 'sim3d-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
 }
+// 투자·대출 움직이는 그림: ECharts(Apache-2.0) 가운데 막대·선만 묶은 money.js + 단추 money-btn.js (2026-12-27)
+{
+  await build({ ...common, entryPoints: [join(here, 'src', 'money.js')], outfile: join(out, 'money.js'), treeShaking: true, banner: { js: '/*! honglifecalc money charts. Bundles Apache ECharts and zrender (Apache-2.0 / BSD-3-Clause). Licences: /assets/quake3d/THIRD-PARTY-NOTICES-money.txt */' } });
+  const lic = (p) => readFileSync(join(here, 'node_modules', p, 'LICENSE'), 'utf8').trim(), pv = (p) => JSON.parse(readFileSync(join(here, 'node_modules', p, 'package.json'), 'utf8')).version, nt = join(here, 'node_modules', 'echarts', 'NOTICE');
+  writeFileSync(join(out, 'THIRD-PARTY-NOTICES-money.txt'), 'Third-party software in /assets/quake3d/money.js (unmodified, bundled and minified)\n\n' + ['echarts', 'zrender'].map((p) => '='.repeat(72) + '\n' + p + ' ' + pv(p) + '\n' + '='.repeat(72) + '\n' + lic(p) + '\n').join('\n') + (existsSync(nt) ? '\nNOTICE\n' + readFileSync(nt, 'utf8') : ''));
+  const mv = createHash('sha256').update(readFileSync(join(out, 'money.js'))).digest('hex').slice(0, 10);
+  await build({ ...common, entryPoints: [join(here, 'src', 'money-btn.js')], outfile: join(out, 'money-btn.js'), define: { ...common.define, __MV_VER__: JSON.stringify(mv) } });
+  for (const f of ['money.js', 'money-btn.js']) console.log(f, readFileSync(join(out, f)).length, 'bytes');
+}

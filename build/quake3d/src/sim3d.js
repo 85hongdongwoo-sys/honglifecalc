@@ -7,17 +7,29 @@ import * as M from './sim3d-math.js';
 import { collSetup, HIT, AFTER } from './sim3d-sim.js';
 import { KO, EN, pick } from './sim3d-text.js';
 
-const VIO = 0x7c81d8, BLU = 0x7ba0e4, ROSE = 0xc7769c, INK = 0xf4f4f8, PALE = 0x3b3a42, LINE = 0xa3a1ad; // 검은 바탕 기준 (2026-12-27): 선은 흰색, 받침은 어두운 보라
+const VIO = 0x7c81d8, BLU = 0x7ba0e4, ROSE = 0xc7769c; let INK = 0xf4f4f8, PALE = 0x3b3a42, LINE = 0xa3a1ad, GR1 = 0x3a3942, GR2 = 0x26252c; // 검은 바탕 기준 (2026-12-27): 선은 흰색, 받침은 어두운 보라
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 물체 색도 화면마다 다르게 — 남보라(색상 0.66)에서 옮기는 정도 (2026-12-26). 싣기는 색 설명표가 있어 그대로
 const HUES = { projectile: 0.28, incline: 0.27, collision: 0.86, pendulum: 0.3, spring: 0.32, buoyancy: 0.31, stair: 0.85, roof: 0.33, cylinder: 0.82, spiral: 0.08, cone: 0.9, sphere: 0, pyramid: 0.93, torus: 0.86 };
 let hue = 0;
-const std = (color, o) => new THREE.MeshStandardMaterial({ color: new THREE.Color(color).offsetHSL(hue, 0, 0), roughness: 0.65, ...o });
+// 고른 색(사물색·배경색). 사물색은 기본 보라(VIO)가 고른 색이 되도록 다른 색까지 같은 만큼 옮긴다
+export const COLORS = ['#7cc7f2', '#4fc9b4', '#9a8cf0', '#f08bb4', '#a8d86a', '#f2f2f5'], BACKS = ['#000000', '#ffffff'];
+const okc = (x) => /^#[0-9a-f]{6}$/i.test(x || '');
+let pickC = { o: '', b: '' }; try { const p = JSON.parse(localStorage.getItem('hl3dc') || '{}'); pickC = { o: okc(p.o) ? p.o : '', b: okc(p.b) ? p.b : '' }; } catch (e) {}
+const light = (hex) => { const n = parseInt(hex.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) > 140; };
+const HV = new THREE.Color(VIO).getHSL({}), HT = {}, HC = {};
+const tone = (color) => {
+  const c = new THREE.Color(color); if (!pickC.o) return c.offsetHSL(hue, 0, 0);
+  c.getHSL(HC); if (HC.s < 0.12 || HC.l > 0.94) return c; new THREE.Color(pickC.o).getHSL(HT);
+  return c.setHSL((HC.h - HV.h + HT.h + 1) % 1, Math.min(1, (HC.s / HV.s) * HT.s), Math.max(0.08, Math.min(0.95, HC.l + (HT.l - HV.l) * 0.85)));
+};
+const std = (color, o) => new THREE.MeshStandardMaterial({ color: tone(color), roughness: 0.65, ...o });
+const ink = (lt) => { INK = lt ? 0x17161c : 0xf4f4f8; PALE = lt ? 0xdcdae4 : 0x3b3a42; LINE = lt ? 0x6d6b78 : 0xa3a1ad; GR1 = lt ? 0xc4c2cc : 0x3a3942; GR2 = lt ? 0xe2e1e7 : 0x26252c; };
 
 function stage(box, o, t, dark, kind) {
-  box.innerHTML = '<div class="s3-cv s3-dark" data-k="' + kind + '"><div class="s3-tags" aria-hidden="true"></div><div class="s3-hud"></div><div class="s3-ctl"><button type="button" data-a>' + esc(still() ? t.play : t.again) + '</button><button type="button" data-x>' + esc(o.close) + '</button></div><span class="s3-hint">' + esc(matchMedia('(pointer: coarse)').matches ? t.drag : t.dragPc) + '</span></div><div class="s3-bar"></div>';
+  box.innerHTML = '<div class="s3-cv s3-dark" data-k="' + kind + '"><div class="s3-tags" aria-hidden="true"></div><div class="s3-hud"></div><div class="s3-ctl">' + (o.col && !dark ? '<button type="button" data-k3 aria-expanded="false">' + esc(o.col[0]) + '</button>' : '') + '<button type="button" data-a>' + esc(still() ? t.play : t.again) + '</button><button type="button" data-x>' + esc(o.close) + '</button></div><span class="s3-hint">' + esc(matchMedia('(pointer: coarse)').matches ? t.drag : t.dragPc) + '</span></div><div class="s3-bar"></div>';
   const cv = box.querySelector('.s3-cv'), bar = box.querySelector('.s3-bar'), hud = box.querySelector('.s3-hud'), tl = box.querySelector('.s3-tags');
   box.querySelector('[data-x]').addEventListener('click', o.onClose);
   const r = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -35,7 +47,7 @@ function stage(box, o, t, dark, kind) {
     add(m, cast) { g.add(m); if (!dark && cast !== 0) { m.castShadow = m.receiveShadow = true; } return m; },
     box(w, h, d, mat, x = 0, y = 0, z = 0) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); return S.add(m); },
     line(pts, color = INK, op = 0.8) { const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color, transparent: true, opacity: op })); g.add(l); return l; },
-    ground(w, d, y = 0, x = 0, z = 0) { const n = Math.max(w, d), m = new THREE.GridHelper(n, Math.round(n), 0x3a3942, 0x26252c); m.position.set(x, y - 0.004, z); g.add(m); return m; },
+    ground(w, d, y = 0, x = 0, z = 0) { const n = Math.max(w, d), m = new THREE.GridHelper(n, Math.round(n), GR1, GR2); m.position.set(x, y - 0.004, z); g.add(m); return m; },
     tag(text, at, cls) { const e = document.createElement('span'); e.className = 's3-tag' + (cls ? ' ' + cls : ''); e.textContent = text; tl.appendChild(e); const q = { e, at: at.clone(), set(x) { if (e.textContent !== x) e.textContent = x; }, on: true }; tags.push(q); return q; },
     // 치수선: 두 점 사이 선 + 양 끝 눈금 + 가운데 글자
     dim(a, b, text, tick, cls) { const n = tick.clone(); S.line([a, b]); for (const p of [a, b]) S.line([p.clone().add(n), p.clone().sub(n)]); return S.tag(text, a.clone().add(b).multiplyScalar(0.5), cls); },
@@ -74,6 +86,7 @@ function stage(box, o, t, dark, kind) {
   const go = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(step); } }, stop = () => { cancelAnimationFrame(raf); raf = 0; };
   const io = new IntersectionObserver((e) => { e[e.length - 1].isIntersecting ? go() : stop(); }); io.observe(cv); go();
   S.act = (a, end) => { act = a; now = end ? a.dur || 0 : 0; playing = !end || !!a.loop; };
+  S.setTime = (x, p) => { now = act && act.dur ? Math.min(x, act.dur) : x; playing = p; };
   S.replay = () => { if (act) { now = 0; playing = true; } };
   S.time = () => ({ now, playing, running: !!raf, dur: act && act.dur });
   S.seek = (x) => { now = x; playing = false; };
@@ -95,7 +108,7 @@ D.pack = {
   calc: (v) => M.pack(v),
   opt: (t) => '<label class="s3-sel">' + esc(t.layers) + ' <select data-o="lay"><option value="1">1</option><option value="2">2</option></select></label>',
   rows: (t, f, v, r) => [[t.inOne, f(r.best, 0)], [t.inTwo, f(r.dbl, 0)], [t.lenOnly, f(r.len, 0)], [t.crossOnly, f(r.cross, 0)]].concat(r.at.length * v.lay < r.best * v.lay ? [[t.drawn, f(r.at.length * v.lay, 0)]] : []),
-  legend: (t, r) => (r.at.some((q) => q[4]) ? [[VIO, t.asIs], [BLU, t.turned]] : []),
+  legend: (t, r) => (r.at.some((q) => q[4]) ? [[tone(VIO).getHex(), t.asIs], [tone(BLU).getHex(), t.turned]] : []),
   build(S, t, f, v, r, P) {
     const L = v.L / 1000, W = v.W / 1000, H = 2.393, h = 1.1, B = 0.144;
     S.ground(L * 4, W * 8, -0.14, L / 2, W / 2);
@@ -111,7 +124,7 @@ D.pack = {
     S.used = rec ? rec.err : null;
     if (!S.boxTex) { const k = document.createElement('canvas'); k.width = k.height = 128; const x = k.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 128, 128); x.strokeStyle = 'rgba(60,60,140,.55)'; x.lineWidth = 4; x.strokeRect(2, 2, 124, 124); x.lineWidth = 1.5; x.strokeStyle = 'rgba(60,60,140,.28)'; x.beginPath(); x.moveTo(64, 0); x.lineTo(64, 128); x.moveTo(0, 64); x.lineTo(128, 64); x.stroke(); S.boxTex = new THREE.CanvasTexture(k); S.boxTex.colorSpace = THREE.SRGBColorSpace; S.tex.push(S.boxTex); }
     const G = new THREE.BoxGeometry(1, 1, 1), A = S.add(new THREE.InstancedMesh(G, std(0xffffff, { map: S.boxTex }), Math.max(1, n))), Bm = S.add(new THREE.InstancedMesh(G.clone(), std(0x9fa3cf), Math.max(1, n)));
-    A.count = Bm.count = n; A.frustumCulled = Bm.frustumCulled = false; const col = new THREE.Color(); its.forEach((q, i) => A.setColorAt(i, col.setHex(q[7] ? BLU : VIO)));
+    A.count = Bm.count = n; A.frustumCulled = Bm.frustumCulled = false; its.forEach((q, i) => A.setColorAt(i, tone(q[7] ? BLU : VIO)));
     const m = new THREE.Matrix4(), q4 = new THREE.Quaternion(), p = V3(0, 0, 0), s = V3(0, 0, 0), off = V3(0, 0, 0), b = [], end = t0 + (N ? (N - 1) * gp : 0) + 1.4; let done = -1;
     const draw = (tm) => {
       if (tm === done) return; done = tm;
@@ -138,11 +151,11 @@ D.projectile = {
   rows: (t, f, v, r) => [[t.range, f(r.range, 2) + ' m'], [t.flight, f(r.tf, 2) + t.s]].concat(r.vy >= 0 ? [[t.hmax, f(r.hmax, 2) + ' m']] : [], [[t.impact, f(r.impact, 2) + ' m/s']]),
   build(S, t, f, v, r, P) {
     const Sc = Math.max(Math.abs(r.range), r.hmax, 1e-6) / 10, X = r.range / Sc, H = v.h0 / Sc, top = Math.max(H, r.vy >= 0 ? r.hmax / Sc : H), R = 0.16, dir = X < 0 ? -1 : 1, x0 = Math.min(0, X), x1 = Math.max(0, X);
-    const gr = new THREE.GridHelper(20, 20, 0x55535f, 0x302f37); gr.position.set(X / 2, 0.002, 0); S.g.add(gr);
+    const gr = new THREE.GridHelper(20, 20, GR1, GR2); gr.position.set(X / 2, 0.002, 0); S.g.add(gr);
     if (H > 0.02) S.box(1, H, 1.2, std(PALE), -0.5 * dir + 0.16 * dir, H / 2, 0);
     const br = S.add(new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.17, 0.75, 24), std(INK))), a = (v.th * Math.PI) / 180; br.position.set(-Math.cos(a) * 0.3, H + R - Math.sin(a) * 0.3 + 0.02, 0); br.rotation.z = a - Math.PI / 2; if (br.position.y < 0.2) br.position.y = 0.2;
     const pt = (tm) => { const q = r.at(tm); return V3(q[0] / Sc, Math.max(0, q[1] / Sc) + R, 0); };
-    const N = r.tf > 0 ? 80 : 0; if (N) { const path = new THREE.Line(new THREE.BufferGeometry().setFromPoints([...Array(N + 1)].map((_, i) => pt((r.tf * i) / N))), new THREE.LineDashedMaterial({ color: 0xd9d8e6, dashSize: 0.16, gapSize: 0.12 })); path.computeLineDistances(); S.g.add(path); }
+    const N = r.tf > 0 ? 80 : 0; if (N) { const path = new THREE.Line(new THREE.BufferGeometry().setFromPoints([...Array(N + 1)].map((_, i) => pt((r.tf * i) / N))), new THREE.LineDashedMaterial({ color: INK, dashSize: 0.16, gapSize: 0.12 })); path.computeLineDistances(); S.g.add(path); }
     const ball = S.add(new THREE.Mesh(new THREE.SphereGeometry(R, 32, 20), std(ROSE, { roughness: 0.35 })));
     const K = 16, dots = new THREE.InstancedMesh(new THREE.SphereGeometry(0.055, 12, 8), std(BLU), K), m = new THREE.Matrix4(); S.g.add(dots); dots.count = 0; dots.frustumCulled = false;
     for (let i = 0; i < K; i++) { const q = pt((r.tf * i) / K); dots.setMatrixAt(i, m.makeTranslation(q.x, q.y, q.z)); }
@@ -213,7 +226,7 @@ D.pendulum = {
     const lm = D.pendulum.sl.range(base.l)[1], vl = 0.4 + 2.7 * (v.l / lm), sw = M.swing(v.th), a0 = (Math.max(-175, Math.min(175, v.th)) * Math.PI) / 180, top = 3.6, br = 0.2;
     S.ground(14, 10); S.box(3.2, 0.12, 1.7, std(PALE), 0, 0.06, -0.1); const post = std(0x9fa3cf); S.box(0.12, top + 0.1, 0.12, post, 0, (top + 0.1) / 2, -0.7); S.box(0.12, 0.12, 0.85, post, 0, top + 0.1, -0.34);
     const pv = V3(0, top, 0), A = new THREE.Group(); A.position.copy(pv); S.g.add(A); const rod = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, vl, 8), std(INK)); rod.position.y = -vl / 2; rod.castShadow = true; const bob = new THREE.Mesh(new THREE.SphereGeometry(br, 40, 24), std(VIO, { roughness: 0.35 })); bob.position.y = -vl; bob.castShadow = true; A.add(rod, bob);
-    S.line([...Array(41)].map((_, i) => { const q = a0 * (1 - i / 20); return V3(Math.sin(q) * vl, top - Math.cos(q) * vl, 0); }), 0xd9d8e6, 0.7);
+    S.line([...Array(41)].map((_, i) => { const q = a0 * (1 - i / 20); return V3(Math.sin(q) * vl, top - Math.cos(q) * vl, 0); }), INK, 0.7);
     S.line([pv, V3(0, top - vl - 0.25, 0)], LINE, 0.9); S.tag(f(v.th, 1) + '°', V3(Math.sin(a0 / 2) * (vl + 0.42), top - Math.cos(a0 / 2) * (vl + 0.42), 0)); const tl = S.tag(f(v.l, 2) + ' m', V3(0, 0, 0));
     const k = M.rate(M.pendulum(base).T, 1.1, 6), sp = t.speed(k), wx = Math.max(1.3, Math.abs(Math.sin(a0)) * vl + 0.4, Math.abs(a0) > Math.PI / 2 ? vl + 0.4 : 0);
     S.frame(V3(-wx, 0, -0.6), V3(wx, Math.abs(a0) > Math.PI / 2 ? top + vl * -Math.cos(a0) + 0.4 : top + 0.35, 0.5), V3(0.3, 0.12, 1), 1.08);
@@ -262,7 +275,7 @@ D.stair = {
   rows: (t, f, v, r) => [[t.risers, f(r.nr, 0)], [t.riser, f(r.riser, 1) + ' mm'], [t.run, f(r.run, 0) + ' mm'], [t.pitch, f(r.pitch, 1) + '°'], ['2R + G', f(r.comfort, 0) + ' mm' + (r.comfort >= 550 && r.comfort <= 700 ? ' · ' + t.comfy : '')]],
   build(S, t, f, v, r) {
     const K = 5 / Math.max(v.H, r.run, 800), R = r.riser * K, Gx = v.tgo * K, n = r.nr, Hh = v.H * K, X = r.run * K, W = Math.min(1.6, 900 * K), z1 = W / 2;
-    S.ground(24, 16, 0, X / 2, 0); const m = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), std(0xffffff), Math.max(1, n - 1)); m.count = n - 1; m.frustumCulled = false; S.add(m); const cA = new THREE.Color(0xa9adea), cB = new THREE.Color(0xc3c7f4); for (let i = 0; i < n - 1; i++) m.setColorAt(i, i % 2 ? cA : cB);
+    S.ground(24, 16, 0, X / 2, 0); const m = new THREE.InstancedMesh(new THREE.BoxGeometry(1, 1, 1), std(0xffffff), Math.max(1, n - 1)); m.count = n - 1; m.frustumCulled = false; S.add(m); const cA = pickC.o ? tone(0xa9adea) : new THREE.Color(0xa9adea), cB = pickC.o ? tone(0xc3c7f4) : new THREE.Color(0xc3c7f4); for (let i = 0; i < n - 1; i++) m.setColorAt(i, i % 2 ? cA : cB);
     const fl = 1000 * K, up = S.box(fl, Hh, W, std(0x9fa3cf), X + fl / 2, 0, 0), mt = new THREE.Matrix4(), q = new THREE.Quaternion(), p = V3(0, 0, 0), s = V3(0, 0, 0);
     // 사람(키 1.7 m) — 크기 견주기
     const ph = 1700 * K, man = new THREE.Group(), body = new THREE.Mesh(new THREE.CapsuleGeometry(ph * 0.12, ph * 0.55, 6, 16), std(ROSE)), head = new THREE.Mesh(new THREE.SphereGeometry(ph * 0.09, 20, 14), std(0xe3b9cb)); body.position.y = ph * 0.4; head.position.y = ph * 0.89; body.castShadow = head.castShadow = true; man.add(body, head); S.g.add(man);
@@ -334,7 +347,7 @@ D.cylinder = {
     const K = 5 / Math.max(r.w, v.h + 4 * v.r), R = v.r * K, H = v.h * K, W = r.w * K, N = 96;
     const sm = std(VIO, { side: THREE.DoubleSide, roughness: 0.5 }), dm = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), gm = new THREE.PlaneGeometry(1, 1, N, 1), side = S.add(new THREE.Mesh(gm, sm)); side.frustumCulled = false;
     const cap = [1, -1].map(() => S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), dm)));
-    const rl = S.line([V3(0, 0, 0), V3(0, 0, 0)], 0xffffff, 0.95), tr = S.tag('r = ' + f(v.r, 2), V3(0, 0, 0)), th = S.tag('h = ' + f(v.h, 2), V3(0, 0, 0)), tw = S.tag('2πr = ' + f(r.w, 2), V3(0, 0, 0)), ta = S.tag('πr² = ' + f(Math.PI * v.r * v.r, 2), V3(0, 0, 0));
+    const rl = S.line([V3(0, 0, 0), V3(0, 0, 0)], INK, 0.95), tr = S.tag('r = ' + f(v.r, 2), V3(0, 0, 0)), th = S.tag('h = ' + f(v.h, 2), V3(0, 0, 0)), tw = S.tag('2πr = ' + f(r.w, 2), V3(0, 0, 0)), ta = S.tag('πr² = ' + f(Math.PI * v.r * v.r, 2), V3(0, 0, 0));
     const T0 = 1.6, T1 = 4.6; let was = -1;
     return { dur: 5.2, draw(tm) {
       const g = ease((tm - T0) / (T1 - T0)); if (g === was) return; was = g;
@@ -381,7 +394,7 @@ const small = (t, f0) => (x) => (x !== 0 && Math.abs(x) < 1 ? (+x.toPrecision(3)
 const grow = (x) => { const e = 10 ** Math.floor(Math.log10(Math.max(x, 1e-9))); return [e * 0.5, Math.max(x * 2, e * 2), e / 10]; };
 const BX = new THREE.Box3(), B2 = new THREE.Box3();
 const fitTo = (S, ms, dir, pad) => { BX.makeEmpty(); for (const m of ms) { if (!m.visible) continue; if (m.userData.live) m.geometry.computeBoundingBox(); m.updateWorldMatrix(true, false); B2.setFromObject(m); BX.union(B2); } S.frame(BX.min, BX.max, dir, pad); };
-const outline = (S, n) => { const l = S.line([...Array(n)].map(() => V3(0, 0, 0)), 0xffffff, 0.95); l.frustumCulled = false; return { l, put(q) { const p = l.geometry.attributes.position; q.forEach((v, i) => p.setXYZ(i, v.x, v.y, v.z)); p.needsUpdate = true; } }; };
+const outline = (S, n) => { const l = S.line([...Array(n)].map(() => V3(0, 0, 0)), INK, 0.95); l.frustumCulled = false; return { l, put(q) { const p = l.geometry.attributes.position; q.forEach((v, i) => p.setXYZ(i, v.x, v.y, v.z)); p.needsUpdate = true; } }; };
 
 D.cone = {
   ids: ['r', 'r2', 'h'], calc: (v) => M.cone(v), live: 1, sl: { k: 'h', u: '', range: grow },
@@ -415,9 +428,9 @@ D.sphere = {
   rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.total, f(r.total, 2)], ['πr²', f(r.disc, 2)]]; },
   build(S, t, f0, v, r) {
     const f = small(t, f0), R = 1.5, ball = S.add(new THREE.Mesh(new THREE.SphereGeometry(R, 64, 40), std(VIO, { roughness: 0.4, transparent: true, opacity: 1 })));
-    const ring = (ry, rx) => { const l = S.line([...Array(97)].map((_, i) => V3(Math.cos((i / 48) * Math.PI) * R * 1.003, Math.sin((i / 48) * Math.PI) * R * 1.003, 0)), 0xffffff, 0.5); l.rotation.set(rx, ry, 0); return l; }, rg = [ring(0, Math.PI / 2), ring(0, 0), ring(Math.PI / 3, 0), ring((2 * Math.PI) / 3, 0)];
+    const ring = (ry, rx) => { const l = S.line([...Array(97)].map((_, i) => V3(Math.cos((i / 48) * Math.PI) * R * 1.003, Math.sin((i / 48) * Math.PI) * R * 1.003, 0)), INK, 0.5); l.rotation.set(rx, ry, 0); return l; }, rg = [ring(0, Math.PI / 2), ring(0, 0), ring(Math.PI / 3, 0), ring((2 * Math.PI) / 3, 0)];
     const cut = outline(S, 2); cut.put([V3(0, 0, 0), V3(R, 0, 0)]);
-    const cd = [...Array(4)].map((_, i) => { const m = S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 })), 0); const e = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([...Array(72)].map((_, k) => V3(Math.cos((k / 36) * Math.PI) * R, Math.sin((k / 36) * Math.PI) * R, 0.004))), new THREE.LineBasicMaterial({ color: 0xffffff })); m.add(e); return { m, g: S.tag('πr²', V3(0, 0, 0)), x: (i - 1.5) * R * 2.1 }; });
+    const cd = [...Array(4)].map((_, i) => { const m = S.add(new THREE.Mesh(new THREE.CircleGeometry(R, 72), std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 })), 0); const e = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([...Array(72)].map((_, k) => V3(Math.cos((k / 36) * Math.PI) * R, Math.sin((k / 36) * Math.PI) * R, 0.004))), new THREE.LineBasicMaterial({ color: INK })); m.add(e); return { m, g: S.tag('πr²', V3(0, 0, 0)), x: (i - 1.5) * R * 2.1 }; });
     const tr = S.tag('r = ' + f(v.r), V3(0, 0, 0)), T0 = 1.6, y0 = -R * 2.3; let was = -1;
     return { dur: 5.4, draw(tm) {
       ball.material.opacity = 1 - 0.3 * ease((tm - 0.3) / 1); rg.forEach((l) => { l.rotation.y += 0; }); tr.at.set(R * 0.5, 0.12, 0); tr.on = true;
@@ -432,7 +445,7 @@ D.pyramid = {
   ids: ['a', 'b', 'h'], calc: (v) => M.pyramid(v), live: 1, sl: { k: 'h', u: '', range: grow },
   rows: (t, f0, v, r) => { const g = small(t, f0), f = (x) => g(x); return [[t.vol, f(r.V, 2)], [t.total, f(r.total, 2)], [t.base, f(r.base, 2)]]; },
   build(S, t, f0, v, r) {
-    const f = small(t, f0), K = 4 / Math.max(v.a, v.b, v.h), a = v.a * K, b = v.b * K, h = v.h * K, m1 = std(VIO, { side: THREE.DoubleSide, roughness: 0.5 }), m2 = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), wl = () => new THREE.LineBasicMaterial({ color: 0xffffff });
+    const f = small(t, f0), K = 4 / Math.max(v.a, v.b, v.h), a = v.a * K, b = v.b * K, h = v.h * K, m1 = std(VIO, { side: THREE.DoubleSide, roughness: 0.5 }), m2 = std(ROSE, { side: THREE.DoubleSide, roughness: 0.5 }), wl = () => new THREE.LineBasicMaterial({ color: INK });
     const base = S.add(new THREE.Mesh(new THREE.PlaneGeometry(a, b), m2), 0); base.rotation.x = -Math.PI / 2; base.add(new THREE.LineSegments(new THREE.EdgesGeometry(base.geometry), wl()));
     // 옆면 넷: 밑변에 경첩, 0 = 펼침
     const fc = [[a, b / 2, 0], [b, a / 2, Math.PI / 2], [a, b / 2, Math.PI], [b, a / 2, -Math.PI / 2]].map(([w, d, ry]) => { const s = Math.hypot(h, d), o = new THREE.Group(), n = new THREE.Group(), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-w / 2, 0, 0, w / 2, 0, 0, 0, 0, s]), 3)); g.setIndex([0, 2, 1]); g.computeVertexNormals(); const m = new THREE.Mesh(g, m1); m.add(new THREE.LineLoop(g.clone().setIndex(null), wl())); n.add(m); n.position.z = d; o.rotation.y = ry; o.add(n); S.g.add(o); return { n, m, fold: Math.PI - Math.atan2(h, d) }; });
@@ -485,7 +498,7 @@ D.geo = {
 };
 
 function mount(kind, box, o) {
-  hue = HUES[kind] || 0;
+  hue = HUES[kind] || 0; const water = kind === 'buoyancy', free = !D[kind].dark; ink(free && !water && pickC.b ? light(pickC.b) : false);
   const t = o.lang ? pick(o.lang) : o.ko ? KO : EN, d = D[kind], S = stage(box, o, t, d.dark, kind), f = (n, k = 1) => { const x = Number(n); if (!Number.isFinite(x)) return '—'; const r = +x.toFixed(k); return Math.abs(x) >= 1e15 || (x !== 0 && Math.abs(x) < 0.5 * 10 ** -k) ? x.toPrecision(3) : (r === 0 ? 0 : r).toLocaleString(t.loc, { maximumFractionDigits: k }); };
   f.fix = (n, k) => n.toLocaleString(t.loc, { minimumFractionDigits: k, maximumFractionDigits: k });
   S.lastTag = null;
@@ -507,10 +520,26 @@ function mount(kind, box, o) {
   function all(end) { clearTimeout(timer); numbers(); draw(end); }
   rg.addEventListener('input', () => { const st = +rg.dataset.st, x = +rg.value; let q = Math.round(x / st) * st; q = +q.toFixed(6); q = Math.max(+rg.min, Math.min(+rg.max, q)); v = { ...v, [sl.k]: q }; numbers(); if (d.live) draw(true); else { clearTimeout(timer); timer = setTimeout(() => draw(false), 110); } });
   if (sel) sel.addEventListener('change', () => { v = { ...v, lay: +sel.value }; all(); });
-  range(); all();
+  // 색 고르기: 사물색·배경색 (우주 화면은 없음, 물속은 사물색만)
+  function paintBg() { if (!free || water) return; const b = pickC.b, lt = !!b && light(b); ink(lt); S.cv.style.background = b || ''; S.cv.classList.toggle('s3-dark', !lt); S.cv.classList.toggle('s3-light', lt); }
+  const redo = () => { paintBg(); const q = S.time(); draw(true); S.setTime(q.now, q.playing); };
+  const kb = box.querySelector('[data-k3]');
+  if (kb) {
+    const c = o.col, pn = document.createElement('div'); pn.className = 's3-pal'; pn.hidden = true;
+    const line = (k, name, list) => '<div role="group" aria-label="' + esc(name) + '"><b>' + esc(name) + '</b>' + list.map((x) => '<button type="button" data-c="' + k + x + '" style="background:' + x + '" aria-label="' + esc(name) + ' ' + x + '"></button>').join('') + '<label title="' + esc(c[3]) + '"><input type="color" data-i="' + k + '" aria-label="' + esc(name + ' ' + c[3]) + '"></label></div>';
+    pn.innerHTML = line('o', c[1], COLORS) + (water ? '' : line('b', c[2], BACKS)) + '<button type="button" class="s3-rst" data-z>' + esc(c[4]) + '</button>'; S.bar.prepend(pn);
+    const mark = () => { pn.querySelectorAll('[data-c]').forEach((e) => { const k = e.dataset.c[0], x = e.dataset.c.slice(1); e.setAttribute('aria-pressed', String((pickC[k] || (k === 'b' ? '#000000' : '')) === x)); }); pn.querySelectorAll('[data-i]').forEach((e) => { e.value = pickC[e.dataset.i] || (e.dataset.i === 'b' ? '#000000' : '#7c81d8'); }); };
+    const set = (k, x) => { pickC = k ? { ...pickC, [k]: x } : { o: '', b: '' }; try { localStorage.setItem('hl3dc', JSON.stringify(pickC)); } catch (e) {} redo(); mark(); if (o.onColor) o.onColor(pickC); };
+    S.mark = mark;
+    kb.addEventListener('click', () => { pn.hidden = !pn.hidden; kb.setAttribute('aria-expanded', String(!pn.hidden)); mark(); });
+    pn.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.c) set(b.dataset.c[0], b.dataset.c.slice(1)); else set(); });
+    pn.addEventListener('input', (e) => { if (e.target.dataset.i) set(e.target.dataset.i, e.target.value); });
+  }
+  paintBg(); range(); all();
   const api = {
     unmount() { clearTimeout(timer); S.dispose(); if (S.s2) S.s2.clear(); if (window.HLSIM3D.app === api) window.HLSIM3D.app = null; },
     refresh() { const n = read(); if (sel) n.lay = +sel.value; if (JSON.stringify(n) === JSON.stringify({ ...base, lay: n.lay })) return; clearTimeout(timer); base = n; v = { ...n }; range(); numbers(); timer = setTimeout(() => { S.untouch(); draw(false); }, 200); },
+    recolor(c) { pickC = { o: okc(c.o) ? c.o : '', b: okc(c.b) ? c.b : '' }; redo(); if (S.mark) S.mark(); },
     S, state: () => ({ kind, v, res, phys: S.used, ...S.time() }),
   };
   window.HLSIM3D.app = api; return api;
