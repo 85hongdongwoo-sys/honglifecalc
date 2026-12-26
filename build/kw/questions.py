@@ -9,7 +9,7 @@ os.makedirs(out, exist_ok=True)
 GL = {'us': ('en', 'us'), 'en': ('en', 'us'), 'uk': ('en', 'gb'), 'ca': ('en', 'ca'), 'au': ('en', 'au'), 'in': ('en', 'in'), 'ie': ('en', 'ie'), 'nz': ('en', 'nz'),
       'sg': ('en', 'sg'), 'ph': ('en', 'ph'), 'za': ('en', 'za'), 'ng': ('en', 'ng'), 'my': ('ms', 'my'),
       'de': ('de', 'de'), 'at': ('de', 'at'), 'ch': ('de', 'ch'), 'fr': ('fr', 'fr'), 'be': ('fr', 'be'), 'es': ('es', 'es'), 'mx': ('es', 'mx'), 'ar': ('es', 'ar'),
-      'arg': ('es', 'ar'), 'co': ('es', 'co'), 'cl': ('es', 'cl'), 'it': ('it', 'it'), 'pt': ('pt', 'pt'), 'br': ('pt', 'br'), 'nl': ('nl', 'nl'), 'pl': ('pl', 'pl'),
+      'arg': ('es', 'ar'), 'co': ('es', 'co'), 'cl': ('es', 'cl'), 'pe': ('es', 'pe'), 'it': ('it', 'it'), 'pt': ('pt', 'pt'), 'br': ('pt', 'br'), 'nl': ('nl', 'nl'), 'pl': ('pl', 'pl'),
       'jp': ('ja', 'jp'), 'tw': ('zh-TW', 'tw'), 'ru': ('ru', 'ru'), 'tr': ('tr', 'tr'), 'se': ('sv', 'se'), 'no': ('no', 'no'), 'dk': ('da', 'dk'),
       'id': ('id', 'id'), 'vn': ('vi', 'vn'), 'hi': ('hi', 'in'), 'ae': ('en', 'ae'), 'ko': ('ko', 'kr'),
       'zh': ('zh-CN', 'cn'), 'eg': ('ar', 'eg')}
