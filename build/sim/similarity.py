@@ -1,6 +1,6 @@
 """페이지별 유사도 검사 (honglifecalc.com)
 배포된 사이트(_site)의 sitemap.xml 페이지 + 검색 제외 대기 페이지(build/noindex_list.txt)를 대상으로, 본문 글자(머리말·메뉴·바닥글·스크립트 제외)를
-단어 3개 묶음(shingle)으로 쪼개 MinHash(256)로 페이지끼리 겹치는 비율(자카드 유사도)을 추정한다.
+단어 3개(일본어·중국어는 글자 6개) 묶음(shingle)으로 쪼개 MinHash(256)로 페이지끼리 겹치는 비율(자카드 유사도)을 추정한다.
 결과: out/sim.json — 페이지마다 '가장 비슷한 페이지'와 그 비율, 50% 이상 겹치는 쌍 목록, 사이트 공통 문구 비율.
 사용법: python3 build/sim/similarity.py _site out"""
 import json, os, re, sys, time, hashlib
@@ -15,10 +15,12 @@ SKIPCLASS = re.compile(r'(hl-dlink|\bnote\b|catbar|\brel\b|xnav|crumb|breadcrumb
 
 
 class Txt(HTMLParser):
+    lang = ''
     def __init__(self):
         super().__init__(); self.tagskip = 0; self.stack = []; self.skipat = None; self.parts = []; self.title = ''; self._t = False
     def handle_starttag(self, tag, a):
         if tag == 'title': self._t = True
+        if tag == 'html': self.lang = (dict(a).get('lang') or '').strip().lower()
         if tag in SKIP_TAGS: self.tagskip += 1
         if tag in VOID: return
         self.stack.append(tag)
@@ -48,7 +50,7 @@ def page_text(path):
     t = re.sub(r'([\u3040-\u30ff\u4e00-\u9fff])', r' \1 ', t)  # 일본어·중국어는 글자 단위
     # 힌디어 모음 부호(ि ा ् 등)는 \w 가 아니라서 낱말이 조각나 서로 비슷하게 나오던 것 (2026-12-26)
     words = re.findall(r'[\w\u0900-\u0963\u0970-\u097f\u200c\u200d]+', t)
-    return p.title.strip(), words
+    return p.title.strip(), words, p.lang
 
 
 # 1) sitemap 페이지
@@ -98,8 +100,10 @@ print('sitemap urls', len(locs), 'files found', len(pages))
 docs = []
 df = {}
 for url, fp in pages:
-    title, w = page_text(fp)
-    sh = {' '.join(w[i:i + 3]) for i in range(max(0, len(w) - 2))} or ({' '.join(w)} if w else set())
+    title, w, lang = page_text(fp)
+    # 일본어·중국어는 글자 하나가 한 칸이라 3칸이면 'します' 같은 흔한 말도 겹침으로 셈 → 6칸(다른 말의 낱말 3개쯤). 5% 기준은 그대로 (사용자 결정 2026-12-26)
+    k = 6 if lang.startswith(('ja', 'zh')) else 3
+    sh = {' '.join(w[i:i + k]) for i in range(max(0, len(w) - k + 1))} or ({' '.join(w)} if w else set())
     docs.append((url, title, len(w), sh))
     for s in sh: df[s] = df.get(s, 0) + 1
 N = len(docs)
@@ -185,7 +189,7 @@ for i in order:
 print('keep', len(keep), 'drop', len(drop))
 os.makedirs(OUT, exist_ok=True)
 json.dump({'built': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'site': BASE, 'n': N,
-           'method': '본문(메뉴·머리말·바닥글 제외)에서 사이트 공통 문구를 빼고, 단어 3개 묶음이 겹치는 비율(MinHash 256 추정)',
+           'method': '본문(메뉴·머리말·바닥글 제외)에서 사이트 공통 문구를 빼고, 단어 3개(일본어·중국어는 글자 6개) 묶음이 겹치는 비율(MinHash 256 추정)',
            'limit': LIMIT, 'keep': keep, 'drop': drop,
            'pages': info, 'pairs': [[info[i]['u'], info[j]['u'], v] for i, j, v in pairs[:20000]], 'npairs': len(pairs)},
           open(os.path.join(OUT, 'sim.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
