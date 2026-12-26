@@ -1,0 +1,1282 @@
+{
+ "cc": "zh",
+ "lang": "zh-CN",
+ "exam": "CCF编程能力等级认证（GESP）Python",
+ "slug": "gesp-python",
+ "group": "licenca",
+ "group_local": "编程等级认证",
+ "org": "中国计算机学会（CCF）",
+ "official_url": "https://gesp.ccf.org.cn/101/1010/index.html",
+ "applicants": {
+  "n": null,
+  "year": null,
+  "kind": "报考人数",
+  "src": null
+ },
+ "license": {
+  "level": "△",
+  "rehost": false,
+  "text": "版权所有：中国计算机学会。本站只链接官方文件，只做单选题对答案",
+  "src": "https://gesp.ccf.org.cn/101/1010/index.html"
+ },
+ "format": {
+  "options": "ABCD",
+  "wrong_penalty": 0,
+  "scoring": "count",
+  "notes_local": "每份试卷15道单选题（每题2分，共30分）可以自动对答案。判断题和编程题暂未收录。"
+ },
+ "scale_table_src": null,
+ "rounds": [
+  {
+   "year": 2026,
+   "label_local": "9月 · 一级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259292827680.pdf",
+     "label_local": "2026年9月GESP Python 一级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "A",
+    "C",
+    "B",
+    "A",
+    "A",
+    "D",
+    "A",
+    "D",
+    "D",
+    "B",
+    "C",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259292827680.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 二级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259324284960.pdf",
+     "label_local": "2026年9月GESP Python 二级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+    "B",
+    "D",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259324284960.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 三级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259349450784.pdf",
+     "label_local": "2026年9月GESP Python 三级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "B",
+    "B",
+    "A",
+    "D",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259349450784.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 四级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259376713760.pdf",
+     "label_local": "2026年9月GESP Python 四级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "B",
+    "A",
+    "C",
+    "D",
+    "C",
+    "D",
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259376713760.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 五级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259395588128.pdf",
+     "label_local": "2026年9月GESP Python 五级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "A",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "A",
+    "D",
+    "C",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259395588128.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 六级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259433336864.pdf",
+     "label_local": "2026年9月GESP Python 六级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "B",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259433336864.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "9月 · 八级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1767259462696992.pdf",
+     "label_local": "2026年9月GESP Python 八级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10300.html",
+     "label_local": "2026年9月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "D",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1767259462696992.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 一级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295446081568.pdf",
+     "label_local": "2026年6月GESP Python 一级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "D",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295446081568.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 二级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295469150240.pdf",
+     "label_local": "2026年6月GESP Python 二级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "D",
+    "C",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "D",
+    "A",
+    "B",
+    "D",
+    "B",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295469150240.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 三级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295490121760.pdf",
+     "label_local": "2026年6月GESP Python 三级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "C",
+    "B",
+    "B",
+    "B",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295490121760.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 四级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295519481888.pdf",
+     "label_local": "2026年6月GESP Python 四级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "B",
+    "B",
+    "D",
+    "A",
+    "B",
+    "B",
+    "B",
+    "D",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295519481888.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 五级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295542550560.pdf",
+     "label_local": "2026年6月GESP Python 五级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "A",
+    "B",
+    "A",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "B",
+    "B",
+    "A",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295542550560.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 六级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295565619232.pdf",
+     "label_local": "2026年6月GESP Python 六级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "D",
+    "B",
+    "C",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "D",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295565619232.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "6月 · 七级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1753295584493600.pdf",
+     "label_local": "2026年6月GESP Python 七级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10284.html",
+     "label_local": "2026年6月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "A",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "D",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1753295584493600.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 一级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1734124750503968.pdf",
+     "label_local": "2026年3月GESP Python 一级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "D",
+    "B",
+    "A",
+    "A",
+    "B",
+    "D",
+    "D",
+    "C",
+    "B",
+    "B",
+    "B",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1734124750503968.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 二级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1734124767281184.pdf",
+     "label_local": "2026年3月GESP Python 二级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "D",
+    "D",
+    "C",
+    "B",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "B",
+    "A",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1734124767281184.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 三级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1734124794544160.pdf",
+     "label_local": "2026年3月GESP Python 三级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "D",
+    "D",
+    "A",
+    "A",
+    "D",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1734124794544160.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 四级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1734124815515680.pdf",
+     "label_local": "2026年3月GESP Python 四级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "D",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B",
+    "D",
+    "C",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1734124815515680.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 五级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1734124834390048.pdf",
+     "label_local": "2026年3月GESP Python 五级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "B",
+    "A",
+    "D",
+    "A",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1734124834390048.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2026,
+   "label_local": "3月 · 六级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1738426040713248.pdf",
+     "label_local": "2026年3月GESP Python 六级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10269.html",
+     "label_local": "2026年3月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "D",
+    "A",
+    "D",
+    "B",
+    "A",
+    "C",
+    "D",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1738426040713248.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 一级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013061935136.pdf",
+     "label_local": "2025年12月GESP Python 一级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "D",
+    "B",
+    "B",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013061935136.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 二级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013082906656.pdf",
+     "label_local": "2025年12月GESP Python 二级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "D",
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013082906656.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 三级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013110169632.pdf",
+     "label_local": "2025年12月GESP Python 三级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "A",
+    "B",
+    "A",
+    "D"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013110169632.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 四级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013129044000.pdf",
+     "label_local": "2025年12月GESP Python 四级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "B",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "B",
+    "A",
+    "C",
+    "C",
+    "D",
+    "B",
+    "C",
+    "A",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013129044000.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 五级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013152112672.pdf",
+     "label_local": "2025年12月GESP Python 五级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "B",
+    "C",
+    "D",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "C",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013152112672.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 六级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013175181344.pdf",
+     "label_local": "2025年12月GESP Python 六级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "C",
+    "B",
+    "A",
+    "B",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "A",
+    "C",
+    "B",
+    "B",
+    "B"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013175181344.pdf",
+   "key_checked": "2026-12-26"
+  },
+  {
+   "year": 2025,
+   "label_local": "12月 · 七级",
+   "date": null,
+   "duration_min": null,
+   "sections": [
+    {
+     "name_local": "单选题",
+     "from": 1,
+     "to": 15
+    }
+   ],
+   "files": [
+    {
+     "kind": "prova",
+     "url": "https://gesp.ccf.org.cn/101/attach/1723013196152864.pdf",
+     "label_local": "2025年12月GESP Python 七级真题（含单选题答案，CCF官方）"
+    },
+    {
+     "kind": "pagina",
+     "url": "https://gesp.ccf.org.cn/101/1010/10242.html",
+     "label_local": "2025年12月GESP认证真题（官方发布页）"
+    }
+   ],
+   "key": [
+    "C",
+    "A",
+    "D",
+    "C",
+    "B",
+    "D",
+    "B",
+    "B",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "C"
+   ],
+   "key_variants": null,
+   "annulled": [],
+   "key_src": "https://gesp.ccf.org.cn/101/attach/1723013196152864.pdf",
+   "key_checked": "2026-12-26"
+  }
+ ],
+ "todo_local": "실제 회차 真题(样题 아님). 判断题 10문항은 공식 PDF 정답 칸이 글자가 아니라 기호 그림이라 웹 읽기 도구로 빈칸으로 나옴 → 뺌(화면으로 PDF 를 보면 읽을 수 있을 것; 문항당 2점, 20점). date 는 문서에 시행일이 없어 null. 남은 것: C++ 2023-12·2023-09·2023-06(10119·10105·10092), 2024-09 四级(파일 주소가 cms/api 형식); Python 2025-09 이전; 图形化 전체; 样题(10088). 모든 주소는 발행 페이지에 있음.",
+ "checked": "2026-12-26",
+ "part_slug": {
+  "12月": "12",
+  "9月": "09",
+  "6月": "06",
+  "3月": "03"
+ },
+ "only_pub": true
+}

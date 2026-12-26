@@ -250,7 +250,7 @@
         (C.r_attempt_note && secs.some(function (s) { return s.attempt; }) ? '<p class="wr sm">' + esc(C.r_attempt_note.replace('{n}', secs.filter(function (s) { return s.attempt; })[0].attempt.n)) + '</p>' : '') +
         '<div class="acts">' + (wrong.length ? '<a href="#" id="rx-redo">' + esc(C.r_redo) + '</a>' : '') + '<a href="#" id="rx-again">' + esc(C.r_again) + '</a>' +
         (wrong.length ? '<a class="yt" href="' + yt(wrong[0]) + '" target="_blank" rel="noopener">' + esc(C.r_video) + '</a>' : '') +
-        (C.sisu ? '<a href="' + esc(C.sisu) + '">' + esc(C.r_sisu) + '</a>' : '') + '</div>';
+        (C.sisu && !D.undated && D.sisu !== 0 ? '<a href="' + esc(C.sisu) + '">' + esc(C.r_sisu) + '</a>' : '') + '</div>';
       res.classList.add('on'); res.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       var H = jl('rdx-hist', []); H.unshift({ k: KEY, t: title + ' · ' + R.label, ok: ok, n: ok + no + bl, d: new Date().toISOString().slice(0, 16).replace('T', ' '), w: wrong, u: location.pathname + location.search });
       ls('rdx-hist', JSON.stringify(H.slice(0, 30))); ls(KEY, null); hist();

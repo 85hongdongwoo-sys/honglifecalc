@@ -721,7 +721,7 @@ def source_only(cc):
         errs, nr, nq = [], 0, 0
         fo = (e.get('format') or {})
         for r in e.get('rounds', []):
-            if not (G.publishable(r) and r.get('year') in yrs):
+            if not (G.publishable(r) and (e.get('undated') or r.get('year') in yrs)):
                 continue
             k = G.norm_key(r)
             nr += 1

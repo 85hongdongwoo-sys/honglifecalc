@@ -32,6 +32,8 @@ def XD(D):
 
 def YL(D, y, part, sep=' '):
     """연도 + 부 이름. 기본 '2025 1º dia'(브라질), exam.part_first 이면 'October 2024'(미국)"""
+    if not y:  # 연도 없는 시험(시험 파일 "undated": HSK 급수별 공식 견본 등) — 부(급수) 이름만 (zh 2026-12-26)
+        return part
     if not part:
         return str(y)
     if D['exam'].get('part_first'):
@@ -61,6 +63,8 @@ def pub_years(e, years):
 
 
 def one_year(s, y0, y1):
+    if not y0:
+        return re.sub(r'\s*0–0', '', s)
     return s.replace('%d–%d' % (y0, y1), str(y0)) if y0 == y1 else s
 
 
@@ -277,21 +281,25 @@ def build(root, D, ctx, pages, tpl, footer):
         if not status:
             model.append(e)
             continue
-        rounds = [r for r in e.get('rounds', []) if publishable(r) and r.get('year') in years]
+        rounds = [r for r in e.get('rounds', []) if publishable(r) and (e.get('undated') or r.get('year') in years)]
         groups = {}
         for r in rounds:
             part, cad = split_part(D, r)
-            if D['exam'].get('part_strip_year') and part:
+            if D['exam'].get('part_strip_year') and part and r.get('year'):
                 # 독일 'März 2026 · Gruppe A' → 부 'März' (연도는 따로 붙으므로 겹치지 않게)
                 part = re.sub(r'\s*\b%d\b\s*' % r['year'], ' ', part).strip()
             for a_, b_ in D['exam'].get('part_sub') or []:
                 # 인도 'NEET (UG) 2025 · Test Booklet Code 45': '부' 자리에 시험 이름·연도가 들어 있어 데이터 규칙으로 지움 → '' (재시험은 'Re-exam') (in 2026-12-23)
                 part = re.sub(a_, b_, part).strip()
-            groups.setdefault((r['year'], part), []).append((cad, r))
+            groups.setdefault((0 if e.get('undated') else r['year'], part), []).append((cad, r))
+        ord_ = {k_: i_ for i_, k_ in enumerate(e.get('part_slug') or {})}  # part_slug 를 적은 차례대로
         mon = re.findall(r'\w+', MONTHS_RX.split('(')[1])
-        for (y, part), lst in sorted(groups.items(), key=lambda x: (-x[0][0], -mon.index(x[0][1]) if D['exam'].get('part_from_label') and x[0][1] in mon else 0, x[0][1])):
+        for (y, part), lst in sorted(groups.items(), key=lambda x: (-x[0][0], ord_.get(x[0][1], 0), -mon.index(x[0][1]) if D['exam'].get('part_from_label') and x[0][1] in mon else 0, x[0][1])):
             pid = '%d-%s' % (y, R.slugify(part)) if part else str(y)
-            if part and D['exam'].get('part_slug_rx'):
+            ps_ = (e.get('part_slug') or {}).get(part)  # 부 이름 → 주소 (시험 파일 part_slug, 예 {'一级': 'level-1'})
+            if ps_:
+                pid = '%d-%s' % (y, ps_) if y else ps_
+            if part and not ps_ and D['exam'].get('part_slug_rx'):
                 # 한자 '부' 이름은 slugify 하면 비거나 숫자만 남음(일본 '令和元年度秋期' → '') → 데이터 파일 규칙으로 바꾼 뒤 slug (jp 2026-12-23)
                 ps = part
                 for a_, b_ in D['exam']['part_slug_rx']:
@@ -431,10 +439,12 @@ def essay_url(D, pg, ri):
 
 
 def page_data(root, D, e, pg):
-    out = {'exam': e['exam'], 'slug': e['slug'], 'org': e.get('org', ''), 'year': pg['year'], 'part': pg['part'],
+    out = {'exam': e['exam'], 'slug': e['slug'], 'org': e.get('org', ''), 'year': pg['year'] or '', 'part': pg['part'],
            'options': (e.get('format') or {}).get('options', 'ABCDE'), 'page': pg['url'], 'list': '/%s/%s/%s/' % (D['cc'], XD(D), e['slug']),
            'scoring': (e.get('format') or {}).get('scoring', 'count'), 'rounds': [],
-           'years': [[p['year'], p['url']] for p in e['_pages'] if p['part'] == pg['part']]}
+           'years': [[p['year'] or p['part'], p['url']] for p in e['_pages'] if p['part'] == pg['part'] or not p['year']]}
+    if e.get('undated') or e.get('only_pub'):  # 입시가 아닌 자격·등급 시험: 결과의 '내 석차 어림' 링크 숨김 (zh)
+        out['sisu'] = 0
     fm = e.get('format') or {}
     if fm.get('correct_marks'):
         # 점수(+맞음 / −틀림)를 보여 줄 시험만 (인도 NEET +4/−1). 영역의 "attempt": {"from","to","n"} = 그 구간은 먼저 답한 n개만 채점 (NEET 2022~2024 Section B, in 2026-12-23)
@@ -473,6 +483,9 @@ def write_pages(root, D, ctx, pages, tpl, footer, info):
             write(root, pg['data'], json.dumps(data, ensure_ascii=False, separators=(',', ':')))
             write(root, pg['url'], round_page(D, e, pg, data, info, tpl, footer, side))
         write(root, '/%s/%s/%s/' % (cc, XD(D), e['slug']), list_page(D, e, info, tpl, footer, side))
+        for old_, new_ in (e.get('moved') or {}).items():  # 주소를 바꾼 회차 쪽: 새 주소로 넘김 (zh NCRE 2026-12-26)
+            nu = '/%s/%s/%s/%s' % (cc, XD(D), e['slug'], new_)
+            write(root, '/%s/%s/%s/%s' % (cc, XD(D), e['slug'], old_), '<!DOCTYPE html><html lang="%s"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>%s</title><link rel="canonical" href="%s"><meta http-equiv="refresh" content="0;url=%s"></head><body><a href="%s">%s</a></body></html>' % (D['lang'], esc(e['exam']), R.SITE + nu, nu, nu, esc(e['exam'])))
         pe_off(D, _pe)
     write(root, R.cat_url(D, info['exam_cat']), exam_home(D, ctx, pages, info, tpl, footer, side))
     write(root, '/%s/%s/%s' % (cc, XD(D), D['exam'].get('solve_slug', 'resolver.html')), solve_window(D, tpl, footer, 'resolver'))
@@ -623,7 +636,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                     cells.append('<button type="button" class="gc2%s" data-s="%d" data-q="%d"%s><b>%d</b><span>%s %s</span></button>' % (
                         ' hs' if q in hsn else '', si, q, '' if si == 0 else ' hidden', q, esc(E['gab']), esc(lab)))
             grid = (('<details class="gb gmap" data-ri="' + str(ri) + '" data-ex="%s" data-y="%d"' + ((' data-vq="%s"' % esc(E['map_video_q'])) if E.get('map_video_q') else '') + '%s><summary class="bh"><h3>%s</h3><span>%s</span></summary><div class="stabs">%s</div>'
-                    '<div class="ggrid">%s</div><p class="ginfo">%s</p></details>') % (esc(ex), y, ' open' if ri == 0 else '', esc('%s — %s' % (E['map_h'], cad) if cad else E['map_h']), esc(HS.tx(D)['hint'] if hsn else E['map_hint']), stabs, ''.join(cells), esc(E['map_info'])))
+                    '<div class="ggrid">%s</div><p class="ginfo">%s</p></details>') % (esc(ex if y else '%s %s' % (ex, part)), y, ' open' if ri == 0 else '', esc('%s — %s' % (E['map_h'], cad) if cad else E['map_h']), esc(HS.tx(D)['hint'] if hsn else E['map_hint']), stabs, ''.join(cells), esc(E['map_info'])))
         ann_txt = (' · %s: %s' % (E['annulled'], ', '.join(ann))) if ann else ''
         vt = ''
         if rd['variants']:
@@ -660,8 +673,8 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                (L(D, 't_faq_score_q', 'Como é a pontuação do {ex}?', ex=ex), (e.get('format') or {}).get('notes_local') or ''))
     faq = [x for x in faq if x[1]]
     other = ''.join('<a class="%s" href="%s">%s %s</a>' % ('on' if p['year'] == y and p['part'] == part else '', p['url'], esc(ex),
-                                                       esc(YL(D, p['year'], p['part'])) if D['exam'].get('part_from_label') else p['year'])
-                    for p in e['_pages'] if p['part'] == part or D['exam'].get('part_from_label'))
+                                                       esc(YL(D, p['year'], p['part'])) if D['exam'].get('part_from_label') or not y else p['year'])
+                    for p in e['_pages'] if p['part'] == part or D['exam'].get('part_from_label') or not y)
     see = ''.join('<li><a href="%s"><b>%s</b><span>%s</span></a></li>' % (esc(u), esc(n), esc(s)) for n, u, s in
                   [(n, u, '') for n, u in E['links']] + [(ex + ' — ' + E['tab_all'], '/%s/%s/%s/' % (cc, XD(D), e['slug']), '')])
     vote = '<div class="vt" data-vote="%s"><p>%s <span>· %s</span></p><div class="vs">%s</div></div>' % (
@@ -676,7 +689,15 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         for ri, (cad, r) in enumerate(pg['rounds']):
             ro = data['rounds'][ri].get('options') or data['options'] or ''
             f_ = ([X(D, 'applied', d=fmt_date(r['date'], D))] if r.get('date') else []) + [L(D, 't_nq', '{n} questões', n=qrange(r)[1] - qrange(r)[0] + 1)]
-            if ro:
+            io_ = {len(v) for v in (data['rounds'][ri].get('item_opts') or {}).values() if v != 'num'}
+            if io_ and (io_ | {len(ro)}) != {len(ro)}:  # 문항마다 보기 수가 다른 회차: '2–6 个选项' (검토 10번 보고, zh 2026-12-26)
+                nio = len(data['rounds'][ri]['item_opts'])
+                al_ = io_ if nio >= qrange(r)[1] - qrange(r)[0] + 1 else io_ | {len(ro)}
+                if len(al_) > 1:
+                    f_.append(X(D, 'chips_opt', n='%d–%d' % (min(al_), max(al_))))
+                else:
+                    f_.append(X(D, 'chips_opt', n=min(al_)))
+            elif ro:
                 f_.append(L(D, 't_nopt', '{n} alternativas ({a}–{b})', n=len(ro), a=ro[0], b=ro[-1]))
             cf.append(L(D, 't_cf', '{c}: {f}', c=colors[ri] or cad, f=L(D, 't_fact_sep', ', ').join(f_)))  # 중국어 '英语：70 题，…' (exam.t_cf·t_fact_sep, zh 2026-12-24 검토)
         howfacts = L(D, 't_howfacts_n', '{ex} {y} — {f}. {n}', ex=ex, y=YL(D, y, part), f=L(D, 't_secs_join', '; ').join(cf), n=(e.get('format') or {}).get('notes_local') or '')
@@ -735,8 +756,13 @@ def list_page(D, e, info, tpl, footer, side):
     if has_essay:
         tabs.append('<button type="button" data-t="essay">%s</button>' % esc(E['essay_tab']))
     rows = []
+    if e.get('undated'):  # 연도 대신 급수 줄
+        rows = ['<tr><td class="y">%s</td><td><a class="gomr" data-t="%s" href="%s">%s</a></td></tr>' % (esc(p['part']), esc(R.slugify(p['part'])), p['url'], esc(X(D, 'resolve') + ' · ' + L(D, 't_ncad', '{n} cadernos', n=len(p['rounds'])))) for p in e['_pages']]
+        tabs, years = tabs[:1], []
     for y in years:
         ps = [p for p in e['_pages'] if p['year'] == y]
+        if not ps and e.get('only_pub'):  # 실린 연도만 (매년 회차가 있는 시험이 아니거나 앞 연도 근거가 없는 시험)
+            continue
         if not ps:
             rows.append('<tr id="y%d"><td class="y">%d</td><td><span class="prep">%s</span></td></tr>' % (y, y, esc(E['prep'])))
             continue
@@ -830,8 +856,8 @@ def exam_home(D, ctx, pages, info, tpl, footer, side):
         secn = [short_sec(s['name_local']) for _, r in _rr for s in (r.get('sections') or [])]
         secn = ' · '.join(list(dict.fromkeys(secn)) if E.get('list_all_cads') else secn)
         subj = ' '.join(s['name_local'] for _, r in _rr for s in (r.get('sections') or [])) + (' essay' if any(r.get('essay_parts') for _, r in p['rounds']) else '')
-        items.append('<div class="xli" data-g="%s" data-y="%d" data-sub="%s" data-n="%s"><span class="yb">%d</span><span class="tx"><b>%s %s</b><span>%s · %s</span></span><a class="go" href="%s">%s</a></div>' % (
-            esc(g), y, esc(subj), esc(('%s %d %s %s' % (e['exam'], y, p['part'], secn)).lower()), y, esc(e['exam']), esc(YL(D, y, p['part'], ' · ')),
+        items.append('<div class="xli" data-g="%s" data-y="%d" data-sub="%s" data-n="%s"><span class="yb">%s</span><span class="tx"><b>%s %s</b><span>%s · %s</span></span><a class="go" href="%s">%s</a></div>' % (
+            esc(g), y, esc(subj), esc(('%s %d %s %s' % (e['exam'], y, p['part'], secn)).lower()), y or '★', esc(e['exam']), esc(YL(D, y, p['part'], ' · ')),
             esc(secn), esc(L(D, 't_ncad_1' if len(p['rounds']) == 1 and 't_ncad_1' in E else 't_ncad', '{n} cadernos', n=len(p['rounds']))), p['url'], esc(E['resolve'])))
     for e in info['model']:
         if not e['_pages']:
