@@ -1,15 +1,18 @@
 // 투자·대출 그림 자리 — 결과(#out) 아래. 자리는 미리 비워 두고 가까워지면 money.js 를 불러온다. 접으면 기억(hl3d=0)
 // <script src="/assets/quake3d/money-btn.js?v=…" data-mv="grow|loan" defer>
 import { text } from './money-text.js';
+import { more } from './flow-text.js';
+import { RULE } from './flow-math.js';
 (function () {
-  var $ = function (id) { return document.getElementById(id); }, me = document.currentScript || document.querySelector('script[data-mv]'), kind = me && me.getAttribute('data-mv'), out = $('out');
+  var $ = function (id) { return document.getElementById(id); }, me = document.currentScript || document.querySelector('script[data-mv]'), kind = me && me.getAttribute('data-mv'), cc = me && me.getAttribute('data-cc'), out = $((me && me.getAttribute('data-out')) || 'out');
   if (!kind || !out || $('mv-btn')) return;
-  var lang = document.documentElement.lang || 'en', L2 = lang.slice(0, 2).toLowerCase(), t = text(lang), sg = /^\/sg\//.test(location.pathname);
+  var lang = document.documentElement.lang || 'en', L2 = lang.slice(0, 2).toLowerCase(), t = more(lang, kind, text(lang)), sg = /^\/sg\//.test(location.pathname);
   var loc = window.HLLOC || (sg ? 'en-SG' : { en: 'en-US', es: 'es-MX', id: 'id-ID' }[L2] || lang), cur = window.HLCUR || (sg ? ['$', ''] : { en: ['$', ''], es: ['$', ''], id: ['Rp ', ''] }[L2] || ['', '']);
+  if (cc) { loc = { us: 'en-US', ca: 'en-CA', jp: 'ja-JP', uk: 'en-GB', de: 'de-DE', gw: 'ko-KR' }[cc]; cur = { us: ['$', ''], ca: ['$', ''], jp: ['', '円'], uk: ['£', ''], de: ['', ' €'], gw: ['', '원'] }[cc]; }
   var dc = (1.5).toLocaleString(loc).indexOf(',') > 0;
-  function num(id) { var e = $(id); if (!e) return NaN; var s = String(e.value).replace(/[^\d.,-]/g, ''); if (dc) s = s.indexOf(',') >= 0 ? s.replace(/\./g, '').replace(',', '.') : !/_(rate|yrs|tax)$/.test(id) && /\./.test(s) && (L2 === 'id' || /^\d{1,3}(\.\d{3})+$/.test(s)) ? s.replace(/\./g, '') : s; else s = s.replace(/,/g, ''); return s === '' ? 0 : parseFloat(s); }
+  function num(id) { var e = $(id); if (!e) return NaN; var own = /^(mg|hl|sl)$/.test(id), s = String(e.value).replace(/[٠-٩]/g, function (c) { return c.charCodeAt(0) - 1632; }).replace(/٫/g, '.').replace(/[^\d.,-]/g, ''); if (own) return parseFloat(dc ? s.replace(',', '.') : s.replace(/,/g, '')); if (dc) s = s.indexOf(',') >= 0 ? s.replace(/\./g, '').replace(',', '.') : !/_(rate|yrs|tax)$/.test(id) && /\./.test(s) && (L2 === 'id' || /^\d{1,3}(\.\d{3})+$/.test(s)) ? s.replace(/\./g, '') : s; else s = s.replace(/,/g, ''); return s === '' ? 0 : parseFloat(s); }
   function ids() { return $('f_yrs') ? { p: 'f_p', m: 'f_m', rate: 'f_rate', yrs: 'f_yrs', tax: 'f_tax', amt: 'f_amt' } : { p: 'P', m: 'm', rate: 'r', yrs: 'y' }; }
-  function read() { var A = ids(); return kind === 'loan' ? { amt: num(A.amt), rate: num(A.rate), yrs: num(A.yrs), type: $('f_type') ? $('f_type').value : 'ann' } : { p: num(A.p), m: num(A.m), rate: num(A.rate), yrs: num(A.yrs), tax: A.tax && $(A.tax) ? num(A.tax) : 0 }; }
+  function read() { if (kind === 'decay') return { mg: num('mg'), hl: num('hl'), sl: num('sl') }; if (kind === 'pension') return RULE[cc](num); var A = ids(); return kind === 'loan' ? { amt: num(A.amt), rate: num(A.rate), yrs: num(A.yrs), type: $('f_type') ? $('f_type').value : 'ann' } : { p: num(A.p), m: num(A.m), rate: num(A.rate), yrs: num(A.yrs), tax: A.tax && $(A.tax) ? num(A.tax) : 0 }; }
   var small = 'min-height:30px;height:auto;width:auto;min-width:0;margin:0;font:inherit;font-size:12.5px;font-weight:400;line-height:1.2;padding:6px 12px;border-radius:8px;border:1px solid #c9c5f3;background:#fff;color:#3c3489;cursor:pointer;text-transform:none;letter-spacing:0;';
   var css = document.createElement('style');
   css.textContent = '.mv-row{display:flex;justify-content:flex-end;margin:14px 0 0}.mv-row,.mv-note,.mv-box{grid-column:1/-1}html:root body #mv-btn{' + small + 'box-shadow:0 1px 3px rgba(28,33,64,.10)}html:root body #mv-btn[aria-expanded=true]{background:#efeefe}' +
@@ -21,14 +24,14 @@ import { text } from './money-text.js';
   document.head.appendChild(css);
   var row = document.createElement('div'), btn = document.createElement('button'), note = document.createElement('p'), box = null, app = null, io = null, busy = null, wait = null, KEY = 'hl3d';
   row.className = 'mv-row'; btn.type = 'button'; btn.id = 'mv-btn'; row.appendChild(btn); note.className = 'mv-note'; note.setAttribute('role', 'status');
-  var form = $('form'), phone = window.innerWidth <= 700; var par = out.parentNode, wide = !phone && form && form.parentNode === par; if (wide) par.parentNode.insertBefore(row, par.nextSibling); else par.insertBefore(row, phone ? out : out.nextSibling); // 휴대폰은 결과표가 길어서 그림을 결과 위에, PC 는 두 칸 아래 넓게
+  var form = $('form'), par = out.parentNode, two = window.innerWidth > 700 && ((form && form.parentNode === par) || (/grid/.test(getComputedStyle(par).display) && getComputedStyle(par).gridTemplateColumns.trim().split(/\s+/).length > 1)); (two ? par.parentNode : par).insertBefore(row, (two ? par : out).nextSibling); // 결과와 표 아래에 (위쪽에 그림이 두 개 겹치지 않게, 2026-12-27)
   row.parentNode.insertBefore(note, row.nextSibling);
   function pref(v) { try { if (v == null) return localStorage.getItem(KEY); localStorage.setItem(KEY, v); } catch (e) {} return null; }
   function label() { btn.textContent = box ? t.hide : t.open; btn.setAttribute('aria-expanded', box ? 'true' : 'false'); }
   function close() { busy = null; if (io) { io.disconnect(); io = null; } if (app) { try { app.unmount(); } catch (e) {} app = null; } if (box) { box.remove(); box = null; } label(); }
   function reserve() { box = document.createElement('div'); box.className = 'mv-box'; box.innerHTML = '<div class="mv-hold">' + t.load + '</div>'; note.parentNode.insertBefore(box, note.nextSibling); label(); }
   function load() { if (window.HLMONEY) return Promise.resolve(); if (!wait) wait = new Promise(function (ok, no) { var s = document.createElement('script'); s.src = '/assets/quake3d/money.js?v=' + __MV_VER__; s.async = true; s.onload = function () { window.HLMONEY ? ok() : no(); }; s.onerror = function () { wait = null; no(); }; document.head.appendChild(s); }); return wait; }
-  function start(auto) { if (!box || busy === box) return; var my = busy = box, bad = function () { if (box !== my) return; close(); if (!auto) { note.textContent = t.fail; note.style.display = 'block'; } }; load().then(function () { if (box !== my) return; try { app = window.HLMONEY.mount(kind, box, { t: t, loc: loc, cur: cur, read: read }); } catch (e) { bad(); } }, bad); }
+  function start(auto) { if (!box || busy === box) return; var my = busy = box, bad = function () { if (box !== my) return; close(); if (!auto) { note.textContent = t.fail; note.style.display = 'block'; } }; load().then(function () { if (box !== my) return; try { app = window.HLMONEY.mount(kind, box, { t: t, cc: cc, loc: loc, cur: cur, read: read }); } catch (e) { bad(); } }, bad); }
   var poke = function () { if (app) app.refresh(); }; (form || document).addEventListener('input', poke); (form || document).addEventListener('change', poke);
   btn.addEventListener('click', function () { note.style.display = 'none'; if (box) { pref('0'); close(); btn.focus({ preventScroll: true }); return; } pref('1'); reserve(); start(false); });
   label(); var net = navigator.connection || {};

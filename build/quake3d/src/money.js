@@ -1,16 +1,16 @@
 // 투자·대출 움직이는 그림 (ECharts 가운데 막대·선만). money-btn.js 가 자리가 보일 때 불러온다
 import { init, use } from 'echarts/core';
 import { LineChart, BarChart } from 'echarts/charts';
-import { GridComponent, LegendComponent, TooltipComponent } from 'echarts/components';
+import { MarkLineComponent, MarkPointComponent, GridComponent, LegendComponent, TooltipComponent } from 'echarts/components';
 import { CanvasRenderer } from 'echarts/renderers';
 import { grow, loan } from './money-math.js';
-use([LineChart, BarChart, GridComponent, LegendComponent, TooltipComponent, CanvasRenderer]);
-const OB = ['#7cc7f2', '#4fc9b4', '#9a8cf0', '#f08bb4', '#a8d86a', '#f2f2f5'], BB = ['#000000', '#ffffff'], okc = (x) => /^#[0-9a-f]{6}$/i.test(x || '');
-const rgb = (h) => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }, lum = (h) => { const [r, g, b] = rgb(h); return 0.299 * r + 0.587 * g + 0.114 * b; }, mix = (h, k) => 'rgb(' + rgb(h).map((x) => Math.round(x + ((k > 0 ? 255 : 0) - x) * Math.abs(k))).join(',') + ')';
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-let col = { o: '', b: '' }; try { const p = JSON.parse(localStorage.getItem('hl3dc') || '{}'); col = { o: okc(p.o) ? p.o : '', b: okc(p.b) ? p.b : '' }; } catch (e) {}
+import { rgb, lum, esc, col, palette } from './pal.js';
+import { flow } from './flow.js';
+use([LineChart, BarChart, MarkLineComponent, MarkPointComponent, GridComponent, LegendComponent, TooltipComponent, CanvasRenderer]);
+const mix = (h, k) => 'rgb(' + rgb(h).map((x) => Math.round(x + ((k > 0 ? 255 : 0) - x) * Math.abs(k))).join(',') + ')';
 
 export function mount(kind, box, o) {
+  if (kind === 'decay' || kind === 'pension') return flow(init, kind, box, o);
   const t = o.t, still = matchMedia('(prefers-reduced-motion: reduce)').matches, big = kind === 'grow', nf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 0 }), cf = new Intl.NumberFormat(o.loc, { notation: 'compact', maximumFractionDigits: 1 }), pf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 1 });
   const mon = (x) => o.cur[0] + nf.format(Math.round(x)) + o.cur[1], sm = (x) => (/^\s/.test(o.cur[1]) || !o.cur[1] ? o.cur[0].trim() : '') + cf.format(x), yr = (k, n) => (n === 1 && t[k + '1'] ? t[k + '1'] : t[k].replace('{n}', pf.format(n)));
   box.innerHTML = '<div class="mv-top"><p class="mv-big"></p><span class="mv-ctl"><button type="button" data-k aria-expanded="false">' + esc(t.color) + '</button><button type="button" data-p>' + esc(t.again) + '</button></span></div><div class="mv-ch" role="img"></div><div class="mv-bar"><div class="mv-pal" hidden></div><label class="mv-sl"><span>' + esc(t.year) + '</span><input type="range" min="0" step="1"><output></output></label><div class="mv-rd"></div></div>';
@@ -35,12 +35,7 @@ export function mount(kind, box, o) {
   const stop = () => cancelAnimationFrame(raf), play = () => { stop(); if (!d || still) { draw(d ? d.n : 0); return; } const t0 = performance.now(), T = Math.min(7000, 2500 + d.n * 150), f = (now) => { const u = Math.max(0, Math.min(1, (now - t0) / T)); draw(u * d.n); if (u < 1) raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); };
   const load = () => { d = (big ? grow : loan)(o.read()); if (d) rg.max = d.n; rg.disabled = !d; };
   rg.addEventListener('input', () => { stop(); draw(+rg.value); }); q('[data-p]').addEventListener('click', play);
-  const pn = q('.mv-pal'), kb = q('[data-k]'), line = (k, name, list) => '<div role="group" aria-label="' + esc(name) + '"><b>' + esc(name) + '</b>' + list.map((x) => '<button type="button" data-c="' + k + x + '" style="background:' + x + '" aria-label="' + esc(name) + ' ' + x + '"></button>').join('') + '<label title="' + esc(t.pick) + '"><input type="color" data-i="' + k + '" aria-label="' + esc(name + ' ' + t.pick) + '"></label></div>';
-  pn.innerHTML = line('o', t.shape, OB) + line('b', t.back, BB) + '<button type="button" class="mv-rst">' + esc(t.reset) + '</button>';
-  const mark = () => { pn.querySelectorAll('[data-c]').forEach((e) => { const k = e.dataset.c[0]; e.setAttribute('aria-pressed', String((col[k] || (k === 'b' ? '#000000' : '')) === e.dataset.c.slice(1))); }); pn.querySelectorAll('[data-i]').forEach((e) => { e.value = col[e.dataset.i] || (e.dataset.i === 'b' ? '#000000' : big ? '#7cc7f2' : '#9a8cf0'); }); };
-  const set = (k, x) => { col = k ? { ...col, [k]: x } : { o: '', b: '' }; try { localStorage.setItem('hl3dc', JSON.stringify(col)); } catch (e) {} draw(at); mark(); };
-  kb.addEventListener('click', () => { pn.hidden = !pn.hidden; kb.setAttribute('aria-expanded', String(!pn.hidden)); mark(); });
-  pn.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) b.dataset.c ? set(b.dataset.c[0], b.dataset.c.slice(1)) : set(); }); pn.addEventListener('input', (e) => { if (e.target.dataset.i) set(e.target.dataset.i, e.target.value); });
+  palette(q('.mv-pal'), q('[data-k]'), t, big ? '#7cc7f2' : '#9a8cf0', () => draw(at));
   const ro = new ResizeObserver(() => { ch.resize(); if (!raf || at) draw(at); }); ro.observe(el); load(); draw(0); play(); let tm = 0;
   return { refresh() { clearTimeout(tm); tm = setTimeout(() => { const was = JSON.stringify(d); load(); if (JSON.stringify(d) !== was) { stop(); draw(d ? d.n : 0); } }, 120); }, unmount() { stop(); clearTimeout(tm); ro.disconnect(); ch.dispose(); box.innerHTML = ''; }, seek(x) { stop(); draw(x); } };
 }

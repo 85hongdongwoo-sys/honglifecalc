@@ -37,6 +37,11 @@ CHART = {'ko/compound-interest-calculator': 'grow', 'en/compound-interest-calcul
          'ko/loan-calculator': 'loan', 'en/loan-calculator': 'loan', 'es/calculadora-prestamos': 'loan', 'id/kalkulator-kredit': 'loan',
          'jp/compound-interest-calculator': 'grow', 'ru/compound-interest-calculator': 'grow', 'de/zinseszinsrechner': 'grow', 'jp/loan-calculator': 'loan', 'tw/loan-calculator': 'loan', 'it/calcolo-rata-prestito': 'loan'}
 
+# 카페인(공용, 언어별 한 쪽)과 연금(나라별) — 결과와 표 아래에 하나 더 (2026-12-27)
+CHART.update({l + '/health/caffeine-dose-calculator': 'decay' for l in ('ko', 'en', 'jp', 'tw', 'zh', 'ru', 'hi', 'ar')})
+PENSION = {'us/social-security-calculator': 'us', 'ca/cpp-oas-calculator': 'ca', 'jp/nenkin-kurisage': 'jp', 'uk/state-pension-calculator': 'uk', 'de/rentenpunkte-rechner': 'de', 'ko/gw-pension': 'gw'}
+CHART.update({p: 'pension' for p in PENSION})
+
 
 def swap(s, a, b):
     if s.count(a) != 1:
@@ -61,6 +66,14 @@ def main():
             s = swap(s, "const dv=T(a);", "const dv=DEF[key] ?? T(a);")
             s = swap(s, "const s= LANG==='id' ? raw", "const PCT=/^(rate|yrs|tax)$/.test(key) && !!document.querySelector('[data-calc=loan],[data-calc=compound]'), s= DC && window.HLCUR ? (raw.includes(',') ? raw.replace(/\\./g,'').replace(',','.') : !PCT && /^\\d{1,3}(\\.\\d{3})+$/.test(raw) ? raw.replace(/\\./g,'') : raw) : LANG==='id' && !(PCT && !raw.includes(',')) ? raw")
             open(p, 'w', encoding='utf-8').write(s)
+    # 공무원연금: 조기수령 표에서 퇴직 전 나이는 뺀다 (퇴직한 뒤에만 받을 수 있음)
+    f = os.path.join(ROOT, 'ko', 'gw-pension.html'); a = '`+[0,1,2,3,4,5].map(k=>`<tr><td>${sa-k}세'
+    if os.path.exists(f):
+        s = open(f, encoding='utf-8').read()
+        if a in s:
+            open(f, 'w', encoding='utf-8').write(s.replace(a, '`+[0,1,2,3,4,5].filter(k=>!k||sa-k>=ey-by).map(k=>`<tr><td>${sa-k}세'))
+        elif 'filter(k=>!k||sa-k>=ey-by)' not in s:
+            print('money: gw table changed')
     n = 0
     for page in PAGES:
         f = os.path.join(ROOT, page + '.html')
@@ -88,12 +101,23 @@ def main():
         s = open(f, encoding='utf-8').read()
         if 'money-btn.js' in s:
             c += 1; continue
-        if 'id="out"' not in s and 'id=out' not in s or '</body>' not in s:
+        o = 'penOut' if PENSION.get(page) == 'gw' else 'out'
+        if 'id="%s"' % o not in s and 'id=%s' % o not in s or '</body>' not in s:
             print('money: skipped', page); continue
         i = s.rfind('</body>')
-        s = s[:i] + '<script src="/assets/quake3d/money-btn.js?v=%s" data-mv="%s" defer></script>' % (v, kind) + s[i:]
+        s = s[:i] + '<script src="/assets/quake3d/money-btn.js?v=%s" data-mv="%s"%s defer></script>' % (v, kind, (' data-cc="%s"' % PENSION[page] if page in PENSION else '') + (' data-out="penOut"' if o != 'out' else '')) + s[i:]
         open(f, 'w', encoding='utf-8').write(s); c += 1
     print('money: %d chart pages' % c)
+    # 다시 온 사람 브라우저에 옛 g.js 가 남아 있어 한 번은 'undefined' 가 보인다 → 주소에 버전을 붙인다
+    if os.path.exists(p):
+        g = hashlib.sha256(open(p, 'rb').read()).hexdigest()[:10]; k = 0
+        for dp, _, fn in os.walk(ROOT):
+            for x in fn:
+                if x.endswith('.html'):
+                    f = os.path.join(dp, x); s = open(f, encoding='utf-8', errors='surrogateescape').read()
+                    if re.search(r'src="(?:/|\.\./)g\.js"', s):
+                        open(f, 'w', encoding='utf-8', errors='surrogateescape').write(re.sub(r'src="(/|\.\./)g\.js"', lambda m: 'src="%sg.js?v=%s"' % (m.group(1), g), s)); k += 1
+        print('money: g.js version on %d pages' % k)
 
 
 if __name__ == '__main__':
