@@ -5,10 +5,12 @@ B = 'https://honglifecalc.com'
 pages = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'new_pages.json'), encoding='utf-8'))
 sm = os.path.join(root, 'sitemap.xml'); s = open(sm, encoding='utf-8').read(); add = 0
 for p in pages:
-    if not os.path.isfile(os.path.join(root, p['url'].lstrip('/'))):
+    if not os.path.isfile(os.path.join(root, p['url'].lstrip('/') + ('index.html' if p['url'].endswith('/') else ''))):  # 나라 첫 화면(/pe/)도
         continue
     if f'<loc>{B}{p["url"]}</loc>' not in s:
         s = s.replace('</urlset>', f'  <url><loc>{B}{p["url"]}</loc><lastmod>{time.strftime("%Y-%m-%d")}</lastmod></url>\n</urlset>', 1); add += 1
+    if not p.get('after'):
+        continue
     hp = os.path.join(root, p['hub'].lstrip('/'))
     if os.path.isfile(hp):
         h = open(hp, encoding='utf-8').read()

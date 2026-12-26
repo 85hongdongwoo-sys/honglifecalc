@@ -1,0 +1,783 @@
+{
+ "_note": "Perú (/pe/) — datos del diseño. Generado con hs_work/pe/gen/hub_data.py (2026-12-26). Sin categoría de exámenes hasta verificar las claves.",
+ "cc": "pe",
+ "lang": "es-PE",
+ "country": "Perú",
+ "flag": "🇵🇪",
+ "site_name": "Hong Life Calculators",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "es-PE",
+ "thousands_sep": ",",
+ "cat_dir": "categoria",
+ "notices_slug": "novedades.html",
+ "faq_slug": "preguntas-frecuentes.html",
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "save",
+  "tools"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "games": "/en/",
+  "ai": "/en/ai/",
+  "stock": "/en/money/",
+  "sci": "/en/science/",
+  "tech": "/en/tech/",
+  "conv": "/en/convert/",
+  "math": "/en/math/",
+  "health": "/en/health/",
+  "baby": "/en/health/"
+ },
+ "rules": [],
+ "overrides": {
+  "/pe/sueldo-neto.html": "gw",
+  "/pe/cts.html": "gw",
+  "/pe/gratificacion.html": "gw",
+  "/pe/liquidacion.html": "gw",
+  "/pe/despido-arbitrario.html": "gw",
+  "/pe/recibo-por-honorarios.html": "tax",
+  "/pe/uit.html": "tax",
+  "/pe/afp-u-onp.html": "save",
+  "/pe/feriados-2027.html": "tools"
+ },
+ "example_prefixes": [],
+ "label_names": {
+  "/pe/sueldo-neto.html": "Sueldo neto 2026",
+  "/pe/cts.html": "CTS 2026 y mayo 2027",
+  "/pe/gratificacion.html": "Gratificación de julio y diciembre",
+  "/pe/liquidacion.html": "Liquidación por renuncia",
+  "/pe/despido-arbitrario.html": "Indemnización por despido arbitrario",
+  "/pe/recibo-por-honorarios.html": "Recibo por honorarios 2026",
+  "/pe/uit.html": "UIT 2026 en soles",
+  "/pe/afp-u-onp.html": "AFP u ONP: cuánto descuenta cada una",
+  "/pe/feriados-2027.html": "Feriados 2027 en Perú"
+ },
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "Resultado informativo. Ante cualquier síntoma, consulta a un profesional de la salud.",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "save",
+  "stock"
+ ],
+ "legal_note": "Cálculo referencial. No sustituye la asesoría de un abogado o contador; confirma tu caso con SUNAT, SUNAFIL, la SBS, la ONP o tu empleador.",
+ "seasons": [
+  {
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "title": "Fin de año: gratificación, CTS y feriados",
+   "sd": "Lo que más se consulta en estas semanas",
+   "items": [
+    "/pe/gratificacion.html",
+    "/pe/cts.html",
+    "/pe/feriados-2027.html",
+    "/pe/uit.html"
+   ]
+  },
+  {
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "title": "Honorarios, SUNAT y AFP",
+   "sd": "Para empezar el año con las cuentas claras",
+   "items": [
+    "/pe/recibo-por-honorarios.html",
+    "/pe/afp-u-onp.html",
+    "/pe/uit.html",
+    "/pe/sueldo-neto.html"
+   ]
+  },
+  {
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "title": "CTS de mayo y gratificación de julio",
+   "sd": "Los dos pagos de mitad de año",
+   "items": [
+    "/pe/cts.html",
+    "/pe/gratificacion.html",
+    "/pe/sueldo-neto.html",
+    "/pe/feriados-2027.html"
+   ]
+  },
+  {
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "title": "Sueldo y cambios de trabajo",
+   "sd": "Antes de renunciar o firmar",
+   "items": [
+    "/pe/liquidacion.html",
+    "/pe/despido-arbitrario.html",
+    "/pe/sueldo-neto.html",
+    "/pe/afp-u-onp.html"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Mi boleta",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/pe/sueldo-neto.html",
+    "/pe/afp-u-onp.html",
+    "/pe/uit.html"
+   ]
+  },
+  {
+   "name": "Pagos del año",
+   "icon": "ic-benefit.svg",
+   "items": [
+    "/pe/gratificacion.html",
+    "/pe/cts.html",
+    "/pe/feriados-2027.html"
+   ]
+  },
+  {
+   "name": "Dejo el trabajo",
+   "icon": "ic-look.svg",
+   "items": [
+    "/pe/liquidacion.html",
+    "/pe/despido-arbitrario.html",
+    "/pe/cts.html"
+   ]
+  },
+  {
+   "name": "Trabajo por recibos",
+   "icon": "ic-tax.svg",
+   "items": [
+    "/pe/recibo-por-honorarios.html",
+    "/pe/uit.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "Si dejas tu trabajo",
+   "items": [
+    "/pe/liquidacion.html",
+    "/pe/despido-arbitrario.html",
+    "/pe/cts.html"
+   ]
+  },
+  {
+   "title": "Lo que cobras en planilla",
+   "items": [
+    "/pe/sueldo-neto.html",
+    "/pe/gratificacion.html",
+    "/pe/afp-u-onp.html"
+   ]
+  },
+  {
+   "title": "Independientes",
+   "items": [
+    "/pe/recibo-por-honorarios.html",
+    "/pe/uit.html",
+    "/pe/afp-u-onp.html"
+   ]
+  }
+ ],
+ "folds_default": [
+  [
+   "Entidades oficiales",
+   [
+    [
+     "SUNAT",
+     "https://www.sunat.gob.pe/"
+    ],
+    [
+     "SUNAFIL",
+     "https://www.gob.pe/sunafil"
+    ],
+    [
+     "Ministerio de Trabajo",
+     "https://www.gob.pe/mtpe"
+    ]
+   ]
+  ],
+  [
+   "Normas y datos",
+   [
+    [
+     "El Peruano, normas legales",
+     "https://busquedas.elperuano.pe/"
+    ],
+    [
+     "Banco Central (BCRP)",
+     "https://www.bcrp.gob.pe/"
+    ],
+    [
+     "INEI",
+     "https://www.gob.pe/inei"
+    ]
+   ]
+  ]
+ ],
+ "share": [
+  "whatsapp",
+  "facebook",
+  "x",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "cards": {
+  "/pe/sueldo-neto.html": {
+   "sub": "Pon tu sueldo bruto, tu AFP u ONP y mira el depósito.",
+   "desc": "De bruto a neto con pensión y renta de quinta, y lo que llega en julio y diciembre.",
+   "uses": [
+    "¿Cuánto me queda de S/ 3,000?",
+    "¿Desde qué sueldo pago quinta?"
+   ]
+  },
+  "/pe/cts.html": {
+   "sub": "Sueldo, gratificación cobrada y meses del semestre.",
+   "desc": "Tu depósito de noviembre o mayo, con el sexto de la gratificación y los días sueltos.",
+   "uses": [
+    "¿Cuánto me toca de CTS?",
+    "¿Hasta cuándo retiro el 100 %?"
+   ]
+  },
+  "/pe/gratificacion.html": {
+   "sub": "Sueldo, fecha de ingreso y tipo de seguro.",
+   "desc": "La gratificación más el bono de 9 % o 6.75 %, completa o por meses.",
+   "uses": [
+    "Entré en agosto, ¿cuánto cobro?",
+    "¿Hasta qué día la pagan?"
+   ]
+  },
+  "/pe/liquidacion.html": {
+   "sub": "Tu ingreso, tu último día y tu sueldo.",
+   "desc": "CTS, gratificación y vacaciones truncas, cada una con sus propias fechas.",
+   "uses": [
+    "¿Cuánto me deben pagar si renuncio?",
+    "¿En cuántos días pagan?"
+   ]
+  },
+  "/pe/despido-arbitrario.html": {
+   "sub": "Tipo de contrato, sueldo y fechas.",
+   "desc": "Sueldo y medio por año con tope de doce; días por año en micro y pequeña empresa.",
+   "uses": [
+    "¿Cuánto toca por año trabajado?",
+    "¿Y si era contrato a plazo fijo?"
+   ]
+  },
+  "/pe/recibo-por-honorarios.html": {
+   "sub": "El monto de tu recibo o el neto que quieres.",
+   "desc": "Retención de 8 %, suspensión de cuarta y si te sale devolución.",
+   "uses": [
+    "¿Cuánto cobro para recibir S/ 3,000?",
+    "¿Puedo pedir la suspensión?"
+   ]
+  },
+  "/pe/uit.html": {
+   "sub": "Cantidad de UIT, soles o porcentaje.",
+   "desc": "Convierte con el valor de cualquier año entre 2015 y 2026.",
+   "uses": [
+    "¿Cuánto son 7 UIT?",
+    "¿Ya salió la UIT 2027?"
+   ]
+  },
+  "/pe/afp-u-onp.html": {
+   "sub": "Tu sueldo y cómo pagas la comisión.",
+   "desc": "Las cuatro AFP y la ONP lado a lado, con la prima que baja en enero.",
+   "uses": [
+    "¿Qué AFP cobra menos?",
+    "¿Remuneración o saldo?"
+   ]
+  },
+  "/pe/feriados-2027.html": {
+   "sub": "Elige una fecha y mira cuánto falta.",
+   "desc": "Los 16 feriados, los fines de semana largos y el pago por trabajar.",
+   "uses": [
+    "¿Cuándo es Semana Santa 2027?",
+    "¿Cuánto pagan en feriado?"
+   ]
+  }
+ },
+ "s": {
+  "all": "Todas",
+  "all_title": "Todas las categorías",
+  "more": "Más",
+  "close": "Cerrar",
+  "home": "Inicio",
+  "search_ph": "Buscar en el sitio",
+  "search_main_ph": "Ej.: CTS, sueldo neto",
+  "search_cat_ph": "Buscar: {ex}",
+  "search_btn": "Buscar",
+  "see_subcats": "Ver subcategorías",
+  "no_result": "No encontramos nada en esta categoría.",
+  "main_h1_html": "Tu sueldo y tus cuentas en <em>Perú</em> 2026",
+  "main_lead": "CTS, gratificación, sueldo neto, liquidación y recibos por honorarios, con la norma y el paso a paso.",
+  "cnt_calcs": "páginas para calcular",
+  "cnt_calcs_forms": [
+   "página para calcular",
+   "páginas para calcular"
+  ],
+  "cnt_exams": "pruebas con claves",
+  "cnt_year": "valores nuevos cuando se publiquen",
+  "mo_aria": "Cómo funciona",
+  "mo_steps": [
+   "Paso 1",
+   "Paso 2",
+   "Paso 3"
+  ],
+  "mo_t1": "Escribe tu sueldo.",
+  "mo_f1a": "Sueldo bruto mensual (S/)",
+  "mo_f1a_v": 3000,
+  "mo_f1b": "Año",
+  "mo_t2": "Mira el resultado y la cuenta.",
+  "mo_f2": "Cada descuento por separado",
+  "mo_t3": "Guárdala o compártela.",
+  "mo_f3a": "⤓ App de la categoría",
+  "mo_f3a_v": "Funciona sin internet",
+  "mo_f3b": "☆ Favoritos",
+  "mo_f3b_v": "Queda en este dispositivo",
+  "sec_new": "Actualizadas hace poco",
+  "sec_new_sd": "Las últimas que revisamos",
+  "sec_top": "Para empezar",
+  "sec_top_sd": "Gratis y sin crear cuenta.",
+  "sec_topic": "Por tema",
+  "sec_topic_sd": "Según lo que te está pasando",
+  "sec_cat": "Por categoría",
+  "sec_cat_sd": "Todo lo que hay para Perú",
+  "sec_about": "Sobre Hong Life Calculators",
+  "about": "Reunimos en un solo lugar las cuentas que un trabajador del Perú hace cada año: planilla, CTS, gratificaciones, liquidación, recibos por honorarios y pensión. Los valores salen de normas publicadas en El Peruano y de SUNAT, la SBS y el Ministerio de Trabajo; cada página muestra desde cuándo rigen y enlaza la fuente. Todo se calcula en tu dispositivo.",
+  "sec_share": "Guardar y compartir",
+  "share_lead": "Mándasela a quien le sirva o guárdala para después.",
+  "pick_tag": "Destacada",
+  "pick_btn": "Ver ahora →",
+  "use_now": "Usar ahora →",
+  "use_now_btn": "Usar ahora",
+  "app_btn": "⤓ Descargar app",
+  "fav_btn": "☆ Guardar",
+  "fav_on": "★ Guardada",
+  "share_btn": "↗ Compartir",
+  "copied": "Enlace copiado",
+  "insta_tip": "Enlace copiado: pégalo en Instagram (historias o biografía).",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "x": "X",
+   "telegram": "Telegram",
+   "instagram": "Instagram",
+   "fav": "☆ Favoritos",
+   "copy": "Copiar enlace"
+  },
+  "chips_card": [
+   "Gratis",
+   "Sin registro"
+  ],
+  "chip_top": "Recomendada",
+  "uses_default": [
+   "Resultado al instante",
+   "Con la cuenta paso a paso"
+  ],
+  "sub_default": "Completa tus datos y mira el resultado.",
+  "cat_n": "páginas",
+  "cat_n_forms": [
+   "página",
+   "páginas"
+  ],
+  "cat_title_n": "herramientas",
+  "cat_year": "valores nuevos cuando se publiquen",
+  "cat_zero": "registro",
+  "cat_steps": [
+   "Ingresa tus números",
+   "Revisa el resultado al instante",
+   "Instala la app de la categoría y úsala sin internet"
+  ],
+  "sub_type": "Tipo",
+  "sub_ex": "Ejemplos",
+  "tab_all": "Todas",
+  "tab_calc": "Calculadoras",
+  "tab_ex": "Ejemplos",
+  "sort_top": "Principales",
+  "sort_new": "Más recientes",
+  "sort_az": "A–Z",
+  "saved_h": "⭐ Mis calculadoras guardadas",
+  "saved_empty": "Cuando toques ☆ Guardar en una página, la verás aquí.",
+  "saved_note": "Queda solo en este dispositivo.",
+  "other_cats": "Otras categorías",
+  "about_cat": "Sobre esta categoría",
+  "en_more": "{n} calculadoras más de esta categoría en inglés →",
+  "en_only": "Esta categoría todavía no tiene calculadoras en español. Revisa las versiones en inglés:",
+  "crumb_cat": "Categoría",
+  "meta_cat": "Categoría",
+  "meta_where": "Dónde usarla",
+  "meta_where_v": "web · Android · iPhone · PC",
+  "meta_price": "Precio",
+  "meta_price_v": "gratis · sin registro",
+  "chip_updated": "Actualizada {y}",
+  "chip_offline": "Funciona sin internet",
+  "how_h": "Cómo usarla · 3 pasos",
+  "step_lbl": "PASO {n}",
+  "step1": "Completa: {fields}",
+  "step1_default": "Ingresa tus números",
+  "step2": "Revisa el resultado al instante, paso a paso",
+  "step3": "Guárdala en favoritos o compártela",
+  "step_sep": ", ",
+  "flow_now": "(aquí)",
+  "flow_h": "Siguientes pasos",
+  "inst_h": "Instalar como app",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "Toca ⤓ Descargar app (o, en el menú ⋮ de Chrome, Instalar app)",
+   "Confirma «Instalar»",
+   "El ícono «{cat}» aparece en tu pantalla de inicio"
+  ],
+  "inst_iphone": [
+   "Abre esta página en Safari",
+   "Toca Compartir (□↑)",
+   "Elige «Agregar a pantalla de inicio»"
+  ],
+  "inst_pc": [
+   "En Chrome o Edge, haz clic en el ícono de instalar de la barra de direcciones",
+   "O usa el menú → Instalar app",
+   "Ábrela desde el menú Inicio o el Dock"
+  ],
+  "app_note": "La app reúne las calculadoras de «{cat}» y abre incluso sin internet después de la primera visita.",
+  "similar_h": "Calculadoras parecidas",
+  "vis": [
+   "Ahora",
+   "Hoy",
+   "Ayer"
+  ],
+  "pop_tab": "Principales",
+  "new_tab": "Recientes",
+  "news_tabs": {
+   "news": "Noticias",
+   "dates": "Fechas",
+   "notices": "Avisos"
+  },
+  "g12_notice": "Avisos",
+  "g12_notice_s": "novedades",
+  "g12_faq": "Dudas",
+  "g12_faq_s": "preguntas",
+  "g12_req": "Pedir calculadora",
+  "g12_req_s": "sugiere una",
+  "see_all": "Ver todo →",
+  "en_lbl": "en inglés",
+  "page_n": "Página {n}",
+  "notices_h1": "Avisos y novedades",
+  "notices_lead": "Páginas revisadas o publicadas hace poco, con su fecha.",
+  "faq_h1": "Preguntas frecuentes",
+  "faq_lead": "Cómo usamos los datos y de dónde salen los valores.",
+  "faq": [
+   [
+    "¿Cuesta algo usar estas páginas?",
+    "No. Son gratuitas y no piden crear una cuenta."
+   ],
+   [
+    "¿Se guardan los sueldos que escribo?",
+    "El cálculo ocurre en tu navegador y no enviamos tus montos."
+   ],
+   [
+    "¿Con qué normas calculan?",
+    "Con las que citamos al final de cada página: leyes y decretos de El Peruano, y las tasas de SUNAT y la SBS."
+   ],
+   [
+    "¿Qué pasa cuando cambia la UIT o el sueldo mínimo?",
+    "Actualizamos el valor cuando la norma se publica. No usamos proyecciones."
+   ],
+   [
+    "¿Puedo presentar este resultado como prueba?",
+    "No. Es una referencia para que revises tu boleta o converses con tu empleador. El documento válido es tu boleta o tu liquidación firmada."
+   ],
+   [
+    "Encontré un dato equivocado, ¿dónde lo digo?",
+    "En «Informar de un error», al pie de la página. Si puedes, indica la norma o la boleta donde viste el dato correcto."
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "Mira esta cuenta:"
+ },
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "trabajo-y-sueldo",
+   "name": "Trabajo y sueldo",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "Sueldo neto, CTS, gratificación, liquidación e indemnización de la planilla privada.",
+   "about": "Para quien está en planilla en una empresa privada: cuánto llega a la cuenta después de la pensión y la quinta, qué depositan de CTS en mayo y noviembre, cuánto son las gratificaciones de julio y diciembre, y qué se cobra al renunciar o ser despedido. Cada página separa el régimen general de la pequeña empresa y la microempresa.",
+   "ex": "CTS, sueldo neto",
+   "subcats": [
+    [
+     "Sueldo",
+     "sueldo-neto"
+    ],
+    [
+     "CTS",
+     "cts"
+    ],
+    [
+     "Gratificación",
+     "gratificacion"
+    ],
+    [
+     "Fin del contrato",
+     "liquidacion|despido"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Entidades oficiales",
+     [
+      [
+       "SUNAFIL",
+       "https://www.gob.pe/sunafil"
+      ],
+      [
+       "Ministerio de Trabajo",
+       "https://www.gob.pe/mtpe"
+      ],
+      [
+       "SUNAT",
+       "https://www.sunat.gob.pe/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "impuestos-y-sunat",
+   "name": "Impuestos y SUNAT",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "Recibo por honorarios, suspensión de cuarta y UIT en soles.",
+   "about": "Retención de 8 % en los recibos por honorarios, límite para pedir la suspensión, impuesto anual de cuarta y conversión de UIT a soles con el valor de cada año.",
+   "ex": "honorarios, UIT",
+   "subcats": [
+    [
+     "Honorarios",
+     "honorarios"
+    ],
+    [
+     "UIT",
+     "uit"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Entidades oficiales",
+     [
+      [
+       "SUNAT",
+       "https://www.sunat.gob.pe/"
+      ],
+      [
+       "El Peruano, normas legales",
+       "https://busquedas.elperuano.pe/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "afp-y-pensiones",
+   "name": "AFP y pensiones",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "AFP frente a ONP: comisión, seguro y descuento mensual.",
+   "about": "Compara cuánto descuentan Habitat, Integra, Prima y Profuturo con lo que descuenta la ONP, y revisa si te acomoda más la comisión sobre la remuneración o sobre el saldo.",
+   "ex": "AFP, ONP",
+   "subcats": [
+    [
+     "AFP y ONP",
+     "afp"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Entidades oficiales",
+     [
+      [
+       "SBS",
+       "https://www.sbs.gob.pe/"
+      ],
+      [
+       "ONP",
+       "https://www.gob.pe/onp"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "feriados-y-fechas",
+   "name": "Feriados y fechas",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "Feriados nacionales y fines de semana largos de 2027.",
+   "about": "El calendario de feriados del Perú para organizar viajes y vacaciones, con cuenta regresiva y pago por trabajar en feriado.",
+   "ex": "feriados",
+   "subcats": [
+    [
+     "Feriados",
+     "feriados"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "Normas y datos",
+     [
+      [
+       "El Peruano, normas legales",
+       "https://busquedas.elperuano.pe/"
+      ],
+      [
+       "INEI",
+       "https://www.gob.pe/inei"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "acciones-y-fondos",
+   "name": "Acciones y fondos",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "Dividendos, rentabilidad y crecimiento de una inversión.",
+   "about": "Cuentas para inversiones en acciones y fondos.",
+   "ex": "dividendos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "health",
+   "slug": "salud-y-bienestar",
+   "name": "Salud y bienestar",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "Peso, sueño y hábitos: resultados informativos.",
+   "about": "Cuentas sencillas de salud y bienestar. Son informativas y no reemplazan una consulta médica.",
+   "ex": "salud",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "embarazo-e-hijos",
+   "name": "Embarazo e hijos",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "Embarazo y primeros años del bebé.",
+   "about": "Fechas y medidas para el embarazo y los primeros años. No reemplazan el control médico.",
+   "ex": "embarazo",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "matematica-y-estadistica",
+   "name": "Matemática y estadística",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "Porcentajes, fracciones, geometría y estadística.",
+   "about": "Matemática con el procedimiento a la vista.",
+   "ex": "porcentaje",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "ciencia-e-ingenieria",
+   "name": "Ciencia e ingeniería",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "Física, química e ingeniería.",
+   "about": "Calculadoras de física y química con las fórmulas a la vista.",
+   "ex": "física",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "tecnologia-y-programacion",
+   "name": "Tecnología y programación",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "Bytes, contraseñas y herramientas para quien trabaja en tecnología.",
+   "about": "Herramientas de tecnología: conversor de bytes, generador de contraseñas y más.",
+   "ex": "bytes",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unidades-y-medidas",
+   "name": "Unidades y medidas",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "Convierte medidas de longitud, peso, temperatura y más.",
+   "about": "Conversores de unidades y medidas de todos los días.",
+   "ex": "pulgadas a cm",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "juegos",
+   "name": "Juegos",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "Juegos rápidos para el navegador.",
+   "about": "Juegos rápidos que funcionan en el navegador, sin instalar nada.",
+   "ex": "juegos",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ia-y-empresas",
+   "name": "IA y empresas",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "Costos de herramientas de IA y cálculos para empresas.",
+   "about": "Calculadoras sobre costos de inteligencia artificial y de empresas.",
+   "ex": "IA",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "pick": null
+}

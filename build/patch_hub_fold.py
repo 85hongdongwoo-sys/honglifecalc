@@ -6,7 +6,7 @@ Usage: python3 build/patch_hub_fold.py _site"""
 import os, re, sys
 
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
-HUBS = ('us uk ca au nz ie sg za ng ph in ae en de at ch fr be es mx arg cl co it pt br nl se dk no pl ru tr '
+HUBS = ('us uk ca au nz ie sg za ng ph in ae en de at ch fr be es mx arg cl co pe it pt br nl se dk no pl ru tr '
         'vn id my jp tw hk zh hi ar eg').split()
 CSS = ('<style id="hl-hub-fold">'
        '.hlu-all h2{margin-bottom:12px}'

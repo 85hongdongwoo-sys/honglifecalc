@@ -12,7 +12,7 @@ Usage: python3 build/patch_hub_unify.py _site"""
 import os, re, sys
 
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
-HUBS = ('us uk ca au nz ie sg za ng ph in ae en de at ch fr be es mx arg cl co it pt br nl se dk no pl ru tr '
+HUBS = ('us uk ca au nz ie sg za ng ph in ae en de at ch fr be es mx arg cl co pe it pt br nl se dk no pl ru tr '
         'vn id my jp tw zh hi ar eg').split()
 CSS = ('<style id="hl-hub-unify">'
        'html body .hl-home .hlh-tiles{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(92px,1fr))!important;gap:8px!important}'

@@ -31,6 +31,18 @@ if s >= 0:
     if m and 'getElementById("cq")' in m.group(0):
         e += m.end()
     countries = root[s:e]
+    # 원본(pkg) 뒤에 새로 만든 나라: 그 나라 폴더가 있을 때만 카드 하나를 지정한 나라 카드 뒤에 넣음 (pe 2026-12-26)
+    NEW_COUNTRIES = [  # (폴더, 이 나라 카드 뒤, 국기+이름, 설명, 찾기 낱말)
+        ("pe", "cl", "🇵🇪 Perú", "Sueldo neto, CTS, gratificación, liquidación, AFP", "peru pe"),
+    ]
+    for cc_, after_, name_, desc_, kw_ in NEW_COUNTRIES:
+        if f'href="/{cc_}/"' in countries or not os.path.isfile(os.path.join(SITE, cc_, "index.html")):
+            continue
+        i_ = countries.find(f'href="/{after_}/"')
+        j_ = countries.find("</a>", i_) + 4
+        if i_ >= 0 and j_ > 4:
+            card_ = f'<a data-k="{(name_ + " " + desc_ + " " + kw_).lower()}" href="/{cc_}/"><b>{name_}</b><span>{desc_}</span></a>'
+            countries = countries[:j_] + card_ + countries[j_:]
 
 ATTR = re.compile(r'((?:href|src|action)\s*=\s*)(["\'])([^"\']*)\2', re.I)
 
