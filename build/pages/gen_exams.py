@@ -115,6 +115,12 @@ def qrange(r):
     return 1, n
 
 
+def nqs(r):
+    """화면에 보일 문항 수: 채점하지 않는 문항(withdrawn — 받아쓰기 등)을 뺀 수. D['exam'].count_withdrawn 이 아니라 회차 only_scored 표시가 있을 때만 (zh 2026-12-26)"""
+    q0, q1 = qrange(r)
+    return q1 - q0 + 1 - (len(r.get('withdrawn') or []) if r.get('only_scored') else 0)
+
+
 def norm_key(r):
     """returns list of strings (one per question, index 0 = first question) or None"""
     q0, q1 = qrange(r)
@@ -320,7 +326,7 @@ def build(root, D, ctx, pages, tpl, footer):
         lu = '/%s/%s/%s/' % (cc, XD(D), e['slug'])
         urls.append(lu)
         y0, y1 = pub_years(e, years)
-        nq = sum(qrange(r)[1] - qrange(r)[0] + 1 for _, r in e['_pages'][0]['rounds'][:1]) if e['_pages'] else 0
+        nq = sum(nqs(r) for _, r in e['_pages'][0]['rounds'][:1]) if e['_pages'] else 0
         pages[lu] = {'url': lu, 'title': one_year(X(D, 'list_title', exam=e['exam'], y0=y0, y1=y1), y0, y1), 'desc': X(D, 'list_desc', exam=e.get('_hn', e['exam']), org=e.get('org', '')),
                      'h1': e['exam'], 'h1_html': esc(e['exam']), 'hp': X(D, 'list_desc', exam=e.get('_hn', e['exam']), org=e.get('org', '')),
                      'faqs': [q.replace('{org}', e.get('org', '')) for q, a in D['exam']['faq']][:2], 'noindex': False, 'stub': False,
@@ -615,7 +621,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         whole = ''
         if k and len(rd['sections']) > 1:
             whole = '<a class="gfull" href="%s" target="_blank" rel="noopener">%s</a>' % (
-                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=qrange(r)[1] - qrange(r)[0] + 1, t=(' · ' + hm(dur, D)) if dur else '')))  # cad_nq: 묶음마다 자기 문항 수 (zh 2026-12-24, 江苏卷 '整套物理 · 70 题' 고침)
+                resolver_url(D, pg, ri), esc(X(D, 'whole', part=part or cad, n=nqs(r), t=(' · ' + hm(dur, D)) if dur else '')))  # cad_nq: 묶음마다 자기 문항 수 (zh 2026-12-24, 江苏卷 '整套物理 · 70 题' 고침)
         grid = ''
         if k:
             stabs = ''.join('<button type="button" class="st%s" data-s="%d">%s</button>' % (' on' if si == 0 else '', si, esc(short_sec(s['name_local']))) for si, s in enumerate(rd['sections']))
@@ -645,7 +651,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
                       '<div class="gb gfiles">%s</div>%s%s</section>') % (
                           HS.tone(e), aid, esc(ex), ' ' + esc(YL(D, y, part)), '' if (not cad and E.get('cad_trim')) else ' ', esc(cad[:1].lower() + cad[1:] if cad.lower().startswith('caderno') else cad),
                           ' · '.join('%s (%d–%d)' % (esc(short_sec(s['name_local'])), s['from'], s['to']) for s in rd['sections']),
-                          qrange(r)[1] - qrange(r)[0] + 1, esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
+                          nqs(r), esc(L(D, 't_q', 'questões')), esc(ann_txt), esc(vt), ''.join(files), whole, grid))  # exam.cad_nq: 묶음마다 자기 문항 수 (cl 2026-12-23)
         if data.get('options') is None:  # 글쓰기만 있는 시험(보기·문항 없음, 이탈리아 Maturità 1차): '(1–0) · 0 문항' 줄을 빼기 (it 2026-12-23)
             blocks[-1] = re.sub(r'<p class="subs">.*?</p>', '', blocks[-1], count=1, flags=re.S)
         if cad and E.get('t_cad_faq_q'):
@@ -688,7 +694,7 @@ def round_page(D, e, pg, data, info, tpl, footer, side):
         cf = []
         for ri, (cad, r) in enumerate(pg['rounds']):
             ro = data['rounds'][ri].get('options') or data['options'] or ''
-            f_ = ([X(D, 'applied', d=fmt_date(r['date'], D))] if r.get('date') else []) + [L(D, 't_nq', '{n} questões', n=qrange(r)[1] - qrange(r)[0] + 1)]
+            f_ = ([X(D, 'applied', d=fmt_date(r['date'], D))] if r.get('date') else []) + [L(D, 't_nq', '{n} questões', n=nqs(r))]
             io_ = {len(v) for v in (data['rounds'][ri].get('item_opts') or {}).values() if v != 'num'}
             if io_ and (io_ | {len(ro)}) != {len(ro)}:  # 문항마다 보기 수가 다른 회차: '2–6 个选项' (검토 10번 보고, zh 2026-12-26)
                 nio = len(data['rounds'][ri]['item_opts'])
@@ -775,14 +781,14 @@ def list_page(D, e, info, tpl, footer, side):
                     break
         rows.append('<tr id="y%d"><td class="y">%d</td><td>%s</td></tr>' % (y, y, ''.join(btns)))
     r0 = e['_pages'][0]['rounds'][0][1]
-    nq_total = sum(qrange(r)[1] - qrange(r)[0] + 1 for p in e['_pages'] if p['year'] == e['_pages'][0]['year'] for _, r in p['rounds'][:1])
+    nq_total = sum(nqs(r) for p in e['_pages'] if p['year'] == e['_pages'][0]['year'] for _, r in p['rounds'][:1])
     if (e.get('format') or {}).get('options', 'ABCDE') is None:  # 글쓰기만 있는 시험(보기 없음 — 이탈리아 Maturità 1차): 문항·보기 수 칩 없음 (it 2026-12-23)
         chips = [X(D, 'chips_org', org=org)]
     else:
         chips = [X(D, 'chips_org', org=org), X(D, 'chips_q', n=nq_total), X(D, 'chips_opt', n=len((e.get('format') or {}).get('options', 'ABCDE')))]
     if E.get('cad_nq'):  # 묶음마다 문항·보기 수가 다른 시험(칠레 PAES CL·M1 65, M2 55문항, M2 일부 A–E): 첫 묶음 값 대신 범위 '55–65', '4–5' (검토 10, 2026-12-24)
         rr = [r for p in e['_pages'] for _, r in p['rounds']]
-        qs = sorted({qrange(r)[1] - qrange(r)[0] + 1 for r in rr})
+        qs = sorted({nqs(r) for r in rr})
         os_ = sorted({len(r.get('options') or (e.get('format') or {}).get('options') or 'ABCDE') for r in rr}
                      | {len(v) for r in rr for v in (r.get('options_per_item') or {}).values() if v != 'num'})  # 문항마다 보기 수가 다른 회차(콜롬비아 영어 A–G) — 범위에 넣음 (검토 11)
         rng = lambda v: '%d–%d' % (v[0], v[-1]) if len(v) > 1 else str(v[0])

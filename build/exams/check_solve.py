@@ -22,7 +22,8 @@ sys.path.insert(0, os.path.join(BUILD, 'redesign'))
 import gen_exams as G  # noqa: E402  (생성기 자신의 정리 함수를 그대로 씀)
 import rdlib as R  # noqa: E402
 
-KNOWN_ROUND = {'year', 'label_local', 'date', 'duration_min', 'sections', 'files', 'key', 'key_items', 'key_multi', 'multi_correct',
+KNOWN_ROUND = {'only_scored',  # 화면의 문항 수에서 withdrawn 을 뺄지(표시만, 채점과 무관 — gen_exams.nqs, zh 2026-12-26)
+               'year', 'label_local', 'date', 'duration_min', 'sections', 'files', 'key', 'key_items', 'key_multi', 'multi_correct',
                'withdrawn', 'annulled', 'key_variants', 'key_src', 'key_checked', 'essay_parts', 'merged_from', 'key_status_local', 'key_note_local', 'set_local', 'citations',
                'notes_local', 'applicants', 'label', 'todo_local', 'options', 'options_per_item', 'pilot_answers', 'label_alt_local', 'key_checked_src'}
 # 채점에 영향을 주는데 norm_key 가 읽지 않는 칸 → 반영 안 됐으면 어긋남
