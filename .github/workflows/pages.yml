@@ -262,10 +262,16 @@ jobs:
         run: python3 build/patch_trust_links.py _site
       - name: 첫 화면(/)을 미국 계산기로 (+ 나라별 목록), /us/ 는 / 로
         run: python3 build/patch_root_us.py _site
+      - name: 깊은 공용 쪽 — 언어마다 한 쪽 (환율·페인트, build/deep)
+        run: python3 build/deep/gen_deep.py _site
       - name: 새 디자인 (데이터 파일이 있는 나라만 — build/redesign/data/<cc>.json) + 시험 분야(build/pages/gen_exams.py)
         run: python3 build/redesign/patch_redesign.py _site
       - name: 새 디자인으로 만든 쪽도 유사도 5% 미만만 검색에 남기기 (측정 전 새 쪽은 다음 측정까지 보류)
         run: python3 build/patch_simgate.py _site /tmp/sim.json
+      - name: 도구 사이트 링크 한 번 더 빼기 (프로그램 받기 쪽은 앞 단계 뒤에 만들어짐)
+        run: python3 build/patch_no_tools_link.py _site
+      - name: 합친 쪽 옮기기 (나라별 환율 → 공용 환율, build/deep/moved.json)
+        run: python3 build/deep/move_pages.py _site
       - name: 검색 제외 페이지에서 광고 코드 빼기 (애드센스 심사 대비)
         run: python3 build/patch_ads_noindex.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)
@@ -287,6 +293,9 @@ jobs:
       - name: 복리·대출 17개 언어 글자·통화 바로잡기 + 움직이는 그림 15쪽 (2026-12-27)
         continue-on-error: true
         run: python3 build/patch_money.py _site
+      - name: 어려운 공식 13쪽 맨 아래에 매님 움직이는 그래프 (build/quake3d, 자리가 보일 때만 불러옴)
+        continue-on-error: true
+        run: python3 build/patch_motion.py _site
       - name: 공무원 3쪽 — 3.9%는 봉급 인상률 표시, 위쪽 단추 3개 되살리기 (2026-12-26)
         continue-on-error: true
         run: python3 build/patch_gw_label.py _site

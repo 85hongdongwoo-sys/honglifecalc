@@ -19,6 +19,10 @@ from rdlib import esc, T  # noqa
 root = sys.argv[1] if len(sys.argv) > 1 else '_site'
 
 
+class NoExams(Exception):
+    """데이터 파일 "no_exams": true — 시험 생성기를 부르지 않음 (ko 2026-12-27)"""
+
+
 def plural_n(D, key, n):
     """'13 калькуляторов' / '3 калькулятора': 데이터 파일 s.<key>_forms = [1, 2~4, 5~] 이 있으면 슬라브어식 복수형, 없으면 그대로 (ru 2026-12-23)"""
     f = D['s'].get(key + '_forms')
@@ -61,12 +65,17 @@ def tool_card(D, p, hero_html):
           % (esc(cat['name']), R.icon(cat['id'], D), esc(name), esc(sub)))
     h1 = p['h1_html'] or esc(p['h1'])
     lead = p.get('hp') or p.get('desc') or ''
+    if p.get('compact'):  # 계산 칸이 첫 화면에 바로 보이는 쪽: 제목 한 줄 + 한 줄 설명만, 단추는 계산 뒤 (<meta name="hl-compact">, 2026-12-27)
+        return ('<section class="rd-tcard rd-cmp" data-cat="%s" data-man="%s"><nav class="rd-bc"><a href="%s">%s</a> › <a href="%s">%s</a> › <span>%s</span></nav><h1>%s</h1><p class="rd-tp">%s</p>'
+                '<div class="rd-acts"><button type="button" data-act="fav" data-on="%s" data-off="%s">%s</button><button type="button" data-act="share">%s</button><button type="button" data-act="app">%s</button></div><div class="rd-pop" hidden></div></section>'
+                ) % (cat['id'], R.manifest_path(D, cat['id']), D['home'], esc(T(D, 'home')), cu, esc(cat['name']), esc(name), h1, esc(lead),
+                     esc(T(D, 'fav_on')), esc(T(D, 'fav_btn')), esc(T(D, 'fav_btn')), esc(T(D, 'share_btn')), esc(T(D, 'app_btn')))
     return ('<form class="rd-srow" action="%s" method="get" role="search"><b><img src="%s" alt="" width="22" height="22">%s</b>'
             '<input name="q" type="search" placeholder="%s" aria-label="%s"><a class="rd-sel" href="%s#subt">%s ▾</a></form>'
             '<section class="rd-tcard" data-cat="%s" data-man="%s"><div>'
             '<nav class="rd-bc"><a href="%s">%s</a> › <a href="%s">%s</a> › <span>%s</span></nav>'
             '<div class="rd-tt"><span class="ti"><img src="%s" alt="" width="40" height="40"></span><h1>%s</h1></div>'
-            '<p class="rd-tp">%s</p>'
+            '<p class="rd-tp"%s>%s</p>'
             '<div class="rd-meta"><span>%s <b>%s</b></span><span>%s <b>%s</b></span><span>%s <b>%s</b></span></div>'
             '<div class="rd-chips">%s</div>%s'
             '<div class="rd-acts"><button type="button" class="a1" data-act="app">%s</button><button type="button" class="a2" data-act="use">%s</button>'
@@ -75,7 +84,7 @@ def tool_card(D, p, hero_html):
             ) % (cu, R.icon(cat['id'], D), esc(cat['name']), esc(T(D, 'search_cat_ph', ex=cat.get('ex', ''))), esc(T(D, 'search_ph')), cu,
                  esc(T(D, 'see_subcats')), cat['id'], R.manifest_path(D, cat['id']),
                  D['home'], esc(T(D, 'home')), cu, esc(cat['name']), esc(name),
-                 R.icon(cat['id'], D), h1, esc(lead),
+                 R.icon(cat['id'], D), h1, (' id="%s"' % p['lead_id']) if p.get('lead_id') else '', esc(lead),
                  esc(T(D, 'meta_cat')), esc(cat['name']), esc(T(D, 'meta_where')), esc(T(D, 'meta_where_v')),
                  esc(T(D, 'meta_price')), esc(T(D, 'meta_price_v')), chips, note,
                  esc(T(D, 'app_btn')), esc(T(D, 'use_now_btn')), esc(T(D, 'fav_on')), esc(T(D, 'fav_btn')), esc(T(D, 'fav_btn')),
@@ -195,6 +204,17 @@ def decorate(D, p, ctx, pages):
             fi = len(rest)
     fi = balanced_cut(rest, fi)
     content, tail = rest[:fi], rest[fi:]
+    if p.get('plain'):  # 글·안내·목록 쪽: 원래 머리글·본문 그대로 + 사이드바·공유 (데이터 파일 "plain_rx", ko 2026-12-27)
+        cat = D['catmap'][p['cat']]
+        bc = '' if p.get('nolist') or 'class="crumb"' in content else '<nav class="rd-bc"><a href="%s">%s</a> › <a href="%s">%s</a> › <span>%s</span></nav>' % (
+            D['home'], esc(T(D, 'home')), R.cat_url(D, cat['id']), esc(cat['name']), esc(p['label']))
+        content = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', content, flags=re.S)
+        tail = re.sub(r'<!--hl:related-->.*?<!--/hl:related-->', '', tail, flags=re.S)
+        more = '' if p.get('nolist') else similar(D, p, ctx) + R.share_block(D)
+        act = None if p.get('nolist') else p['cat']
+        out = pre + R.header(D, act) + '\n<div class="rd-page"><div class="rd-main" id="rd-main"><div class="rd-plain">' + bc + content + '</div>' + more + '</div>' + R.sidebar(D, ctx, act) + '</div>\n' + tail
+        open(fp, 'w', encoding='utf-8').write(out)
+        return True
     # hero → tool card
     hm = re.search(r'<header class="(?:hero|top)"[^>]*>.*?</header>\s*', content, re.S)
     hero = hm.group(0) if hm else ''
@@ -232,7 +252,7 @@ def decorate(D, p, ctx, pages):
     if p['cat'] in D.get('legal_cats', []):
         legal = '<p class="rd-note">%s</p>' % esc(D['legal_note'])
     content += legal + similar(D, p, ctx) + R.share_block(D)
-    side = R.sidebar(D, ctx, p['cat'])
+    side = R.sidebar(D, ctx, p['cat'], near=p if p.get('compact') else None)
     out = pre + R.header(D, p['cat']) + '\n<div class="rd-page"><div class="rd-main" id="rd-main">' + content + '</div>' + side + '</div>\n' + tail
     for a_, b_ in (D.get('page_sub') or {}).get(p['url'], []):  # 그 쪽에만 남은 영어 틀 글자 → 나라 말 (데이터 파일 "page_sub", dk 전기 요금 쪽, 최종 검토 6)
         out = out.replace(a_, b_)
@@ -248,7 +268,8 @@ def build_category(D, c, ctx, pages, tpl, footer):
     items = sorted(ctx['by_cat'].get(cid, []), key=lambda x: (x['example'], x['rank']))
     n = len(items)
     top_urls = set(q['url'] for q in sorted(items, key=lambda x: x['rank'])[:1] if q['rank'] < 10000)
-    cards = ''.join(R.card(D, q, top=q['url'] in top_urls) for q in items)
+    lite = bool(D.get('lite_over')) and n > D['lite_over']
+    cards = ''.join(R.card(D, q, top=q['url'] in top_urls, lite=lite) for q in items) if lite else ''.join(R.card(D, q, top=q['url'] in top_urls) for q in items)
     # subcategory table
     def chips(defs):
         out = []
@@ -265,7 +286,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
     if se:
         rows += '<div><b>%s</b><span>%s</span></div>' % (esc(T(D, 'sub_ex')), se)
     subt = ('<div class="rd-subt" id="subt">%s</div>' % rows) if rows else '<div id="subt"></div>'
-    letters = sorted(set((R.card_text(D, q)[0][:1] or '#').upper() for q in items))
+    letters = sorted(set(R.letter_of(D, R.card_text(D, q)[0]) for q in items))
     az = '<div class="rd-az">%s</div>' % ''.join('<button type="button" data-l="%s">%s</button>' % (esc(l), esc(l)) for l in letters) if len(items) > 8 else ''
     has_ex = any(q['example'] for q in items)
     tabs = ('<div class="rd-tb rd-ltab"><button type="button" class="on" data-f="all">%s</button><button type="button" data-f="calc">%s</button><button type="button" data-f="ex">%s</button></div>'
@@ -290,7 +311,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
         '<div class="rd-ig" aria-hidden="true"><div class="nums"><div><b data-to="%d">%d</b><small>%s</small></div><div><b>%s</b><small>%s</small></div><div><b>0</b><small>%s</small></div></div>%s</div></section>'
         '<form class="rd-srow" onsubmit="return false" role="search"><b><img src="%s" alt="" width="22" height="22">%s</b><input type="search" class="rd-cq" placeholder="%s" aria-label="%s">'
         '<a class="rd-sel" href="#subt">%s ▾</a></form>%s%s'
-        '<div class="rd-lhead">%s%s</div>%s<div class="rd-list" id="rd-list" data-per="8">%s</div><p class="rd-empty rd-mut" hidden>%s</p><div class="rd-pg"></div>%s%s'
+        '<div class="rd-lhead">%s%s</div>%s<div class="rd-list%s" id="rd-list" data-per="%d"%s>%s</div><p class="rd-empty rd-mut" hidden>%s</p><div class="rd-pg"></div>%s%s'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-card rd-saved" data-empty="%s"><p class="rd-mut">%s</p></div></section>'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-ocat">%s</div></section>'
         '<section class="rd-sec"><h2>%s</h2><div class="rd-card">%s</div></section>%s'
@@ -298,7 +319,7 @@ def build_category(D, c, ctx, pages, tpl, footer):
          n, n, esc(plural_n(D, 'cat_n', n)), D['next_year'], esc(T(D, 'cat_year')), esc(T(D, 'cat_zero')),
          ''.join('<div class="st"><i>%d</i>%s</div>' % (i + 1, esc(s)) for i, s in enumerate(D['s']['cat_steps'])),
          R.icon(cid, D), esc(c['name']), esc(T(D, 'search_cat_ph', ex=c.get('ex', ''))), esc(T(D, 'search_ph')),
-         esc(T(D, 'see_subcats')), subt, az, tabs, sort, en if not n else '', cards, esc(T(D, 'no_result')), en if n else '', note,
+         esc(T(D, 'see_subcats')), subt, az, tabs, sort, en if not n else '', ' rd-llist' if lite else '', D.get('lite_per', 24) if lite else 8, ' data-pgw="1"' if D.get('lite_over') else '', cards, esc(T(D, 'no_result')), en if n else '', note,
          esc(T(D, 'saved_h')), esc(T(D, 'saved_empty')), esc(T(D, 'saved_empty')),
          esc(T(D, 'other_cats')), others, esc(T(D, 'about_cat')), esc(c.get('about') or c['desc']), R.share_block(D))
     title = '%s: %s %s | %s' % (c['name'], D['s'].get('cat_title_n') or T(D, 'cat_n'), D['year'], D['site_name'])  # cat_title_n = 제목용 낱말(러시아어는 숫자 옆 복수형과 달라서, ru 2026-12-23)
@@ -335,7 +356,7 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     ctys = re.search(r'<section class="card" id="countries">.*?</section>(?:\s*<script>(?:(?!</script>).)*getElementById\("cq"\)(?:(?!</script>).)*</script>)?', h, re.S)
     ctys = ctys.group(0) if ctys else ''
     h1 = re.search(r'<h1>(.*?)</h1>', h, re.S)
-    calcs = [p for p in pages.values() if not p['example'] and not p.get('exam_page')]
+    calcs = [p for p in pages.values() if not p['example'] and not p.get('exam_page') and not p.get('nolist')]
     S = D['s']
     month = datetime.date.today().month
     season = next((s for s in D.get('seasons', []) if month in s['months']), None)
@@ -366,10 +387,14 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
                     '<div class="om" aria-hidden="true"><b>%s</b><div>1 <i>A</i><i class="on">B</i><i>C</i><i>D</i><i>E</i></div><div>2 <i>A</i><i>B</i><i>C</i><i class="on">D</i><i>E</i></div>'
                     '<div>3 <i class="on">A</i><i>B</i><i>C</i><i>D</i><i>E</i></div></div></div></section>' % (
                         esc(pk['sec']), esc(pk['sd']), esc(S['pick_tag']), esc(pk['title']), esc(pk['text']), esc(pk['href']), esc(S['pick_btn']), esc(pk['omr_title'])))
+        for a_, b_ in zip('ABCDE', pk.get('opts') or ()):  # 답안지 그림의 보기 글자 (데이터 파일 pick.opts, ko ①~⑤ 2026-12-27)
+            secs[-1] = secs[-1].replace('<i>%s</i>' % a_, '<i>%s</i>' % b_).replace('<i class="on">%s</i>' % a_, '<i class="on">%s</i>' % b_)
     new = ''.join('<a href="%s"><img src="%s" alt="" width="36" height="36" loading="lazy"><span>%s<small>%s</small></span></a>' % (
         esc(p['url']), R.icon(p['cat'], D), esc(p['label']), R.fmt_d(p['lastmod'], D)) for p in ctx['new'][:8])
     secs.append('<section class="rd-msec"><h2>%s</h2><p class="sd">%s</p><div class="rd-newr">%s</div></section>' % (esc(S['sec_new']), esc(S['sec_new_sd']), new))
     top = ctx['pop'][:8]
+    if D.get('pop_skip_season') and season:  # 바로 위 시즌 묶음에 나온 것은 빼고 (ko 2026-12-27)
+        top = [q for q in ctx['pop'] if q['url'] not in season['items']][:8]
     secs.append('<section class="rd-msec"><h2>%s</h2><p class="sd">%s</p><div class="rd-list rd-c4">%s</div></section>' % (
         esc(S['sec_top']), esc(S['sec_top_sd']), ''.join(R.card(D, q, top=i < 3) for i, q in enumerate(top))))
     tts, tls = [], []
@@ -391,11 +416,13 @@ def build_main(D, ctx, pages, hub_html, n_exam_rounds):
     secs.append('<section class="rd-msec"><h2>%s</h2><div class="rd-card">%s</div></section>' % (esc(S['sec_about']), esc(S['about'])))
     if allsec:
         secs.append(allsec.replace('<section class="hlu-all"', '<section class="hlu-all rd-msec"'))
+    if D.get('hub_keep'):  # 앞 단계(prep)가 원래 첫 화면에서 남긴 묶음 (ko 2026-12-27)
+        secs.append(D['hub_keep'])
     if ctys:
         secs.append(ctys.replace('<section class="card" id="countries">', '<section class="card rd-msec" id="countries">', 1))
     secs.append(R.share_block(D))
     body = ('<body class="rd rd-home" data-page="hub" data-rd-cc="%s">\n%s\n<div class="rd-page rd-wide"><main class="rd-main" id="rd-main">%s</main></div>\n%s\n%s</body>\n</html>\n'
-            % (cc, R.header(D, None), ''.join(secs), footer, tail_scripts))
+            % (cc, R.header(D, None), ''.join(secs), footer, tail_scripts + (D.get('hub_hash') or '')))
     open(fp, 'w', encoding='utf-8').write(head + '\n' + body)
 
 
@@ -424,6 +451,10 @@ def run(cc):
     if 'data-rd-cc=' in hub_html:
         print('redesign: %s already applied' % cc)
         return
+    if D.get('prep'):  # 틀이 다른 나라를 엔진 모양으로 맞추는 앞 단계 모듈 (데이터 파일 "prep", ko 2026-12-27)
+        import importlib
+        importlib.import_module(D['prep']).prep(root, D)
+        hub_html = open(hubp, encoding='utf-8').read()
     # 원래 쪽에 남은 다른 나라 말투·낱말 → 그 나라 말 (데이터 파일 "src_sub": {주소: [[전, 후], ...]}, 아르헨티나 vos·멕시코 Costo·스페인 첫 화면 제목 2026-12-23).
     # 쪽 목록을 읽기 전에 원본 파일에 적용 → 제목·h1·입력 칸·카드 이름·사이드바·검색 목록까지 같은 말
     for u_, subs_ in (D.get('src_sub') or {}).items():
@@ -457,6 +488,8 @@ def run(cc):
     # exams first (adds exam pages to the index)
     n_rounds, exam_urls, exam_info = 0, [], None
     try:
+        if D.get('no_exams'):  # 기출 시험이 없는 나라: 시험 분야도 보통 분야 쪽으로 (ko 2026-12-27)
+            raise NoExams
         import gen_exams
         exam_info = gen_exams.build(root, D, ctx, pages, tpl, footer)
         n_rounds = exam_info['n_rounds']
@@ -464,6 +497,8 @@ def run(cc):
         ctx = make_ctx(D, pages)
         ctx['exam_side'] = exam_info.get('side', '')
         ctx['dates'] = exam_info.get('dates', [])
+    except NoExams:
+        pass
     except Exception as e:  # keep the rest working
         import traceback
         traceback.print_exc()
@@ -499,6 +534,10 @@ def run(cc):
     print('redesign %s: pages decorated %d, categories %d, exam rounds %d, new urls %d (sitemap +%d)' % (cc, deco, cats, n_rounds, len(new_urls), added))
 
 
+def classify_url(D, u):
+    return R.classify(D, re.sub(r'index\.html$', '', u), D.get('hub_map_extra') or {})
+
+
 def add_search(D, pages, urls):
     p = os.path.join(root, 'assets', 'search', D['cc'] + '.json')
     if not os.path.exists(p):
@@ -507,6 +546,18 @@ def add_search(D, pages, urls):
     for r in j.get('i', []):  # "src_sub" 로 이름이 바뀐 쪽은 검색 목록 이름도 새 이름으로 (2026-12-23)
         if r[1] in (D.get('src_sub') or {}) and pages.get(r[1]):
             r[0] = pages[r[1]]['label']
+    if D.get('search_fix'):
+        # 검색 목록의 분야 이름·순서를 새 분야로, '2 연말정산 환급 저축·연금'(옛 인기 목록 글자가 섞인 것) 같은 이름을 바로잡음 (데이터 파일 "search_fix", ko 2026-12-27)
+        j['c'] = [c['name'] for c in D['categories']]
+        for r in j.get('i', []):
+            pg = pages.get(r[1]) or pages.get(re.sub(r'index\.html$', '', r[1]))
+            old = r[0]
+            if pg:
+                r[2] = j['c'].index(D['catmap'][pg['cat']]['name'])
+                if re.match(r'^[1-9] ', old):
+                    r[0] = pg['label']
+            else:
+                r[2] = j['c'].index(D['catmap'][classify_url(D, r[1])]['name'])
     have = set(r[1] for r in j.get('i', []))
     cats = j.get('c', [])
     for u in urls:
@@ -531,10 +582,10 @@ def add_search(D, pages, urls):
 def make_ctx(D, pages):
     by_cat = {}
     for p in pages.values():
-        if p.get('hide') or (p['noindex'] and p['example']):
+        if p.get('hide') or p.get('nolist') or (p['noindex'] and p['example']):
             continue
         by_cat.setdefault(p['cat'], []).append(p)
-    calcs = [p for p in pages.values() if not p['example'] and not p['noindex'] and not p.get('round')]
+    calcs = [p for p in pages.values() if not p['example'] and not p['noindex'] and not p.get('round') and not p.get('nolist')]
     pop = sorted(calcs, key=lambda x: x['rank'])
     new = sorted([p for p in calcs if p.get('lastmod')], key=lambda x: x['lastmod'], reverse=True)
     notices = [(p['label'], p['url'], R.fmt_d(p['lastmod'], D)) for p in new[:6]]

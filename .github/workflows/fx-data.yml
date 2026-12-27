@@ -14,6 +14,10 @@ jobs:
         with: {sparse-checkout: build}
       - run: python3 build/fx/fetch_fx.py out
       - run: python3 build/fx/fetch_hol.py out || true
+      - name: 콜롬비아·칠레·페루·아르헨티나 공식 환율 (실패하면 지난 값)
+        run: |
+          curl -fsS -m 30 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/data-fx/fx/latam.json" -o /tmp/latam_old.json || true
+          python3 build/fx/fetch_latam.py out /tmp/latam_old.json || true
       - name: Publish to data-fx branch and redeploy
         env:
           GH_TOKEN: ${{ github.token }}

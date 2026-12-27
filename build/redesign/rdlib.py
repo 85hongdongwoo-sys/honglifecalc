@@ -9,7 +9,8 @@ import html, json, os, re, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT_BUILD = os.path.dirname(HERE)
 SITE = 'https://honglifecalc.com'
-ASSET_V = '20261225r'  # 시험지 PDF 출처 줄(rd-exam.js·css, 2026-12-25) / 이전: 최종 검토 13: at·ae·ph 묶음 (rd.js 오스트리아 숫자·필리핀 바이버 단추, rd-exam.js 글쓰기 칸 줄 수) (2026-12-24)
+LATE = ('ko', 'en', 'hi')  # 남의 카드 그림을 다시 쓰는 나라: 그림 설명 글이 서로 섞이지 않게
+ASSET_V = '20261227b'  # 시험지 PDF 출처 줄(rd-exam.js·css, 2026-12-25) / 이전: 최종 검토 13: at·ae·ph 묶음 (rd.js 오스트리아 숫자·필리핀 바이버 단추, rd-exam.js 글쓰기 칸 줄 수) (2026-12-24)
 
 
 def esc(s):
@@ -56,7 +57,15 @@ def load(cc):
             alts = json.load(open(pa, encoding='utf-8'))
         except Exception:
             alts = {}
-    D['card_alt_img'] = {v: alts[k] for k, v in imgs.items() if alts.get(k)}
+    # 뒤에 들어온 나라(LATE)가 다른 나라 그림을 같이 쓸 때: 먼저 있던 나라의 설명 글은 그대로, 그 나라 쪽에서는 자기 말 설명만 (2026-12-27)
+    late = tuple('/%s/' % c for c in LATE)
+    if cc in LATE:
+        D['card_alt_img'] = {v: alts[k] for k, v in imgs.items() if alts.get(k) and k.startswith('/%s/' % cc)}
+    else:
+        D['card_alt_img'] = {v: alts[k] for k, v in imgs.items() if alts.get(k) and not k.startswith(late)}
+        for k, v in imgs.items():
+            if alts.get(k) and k.startswith(late):
+                D['card_alt_img'].setdefault(v, alts[k])
     D['img_shown'] = []  # (페이지 주소, 그 페이지 자기 카드 그림) — 그림 사이트맵용
     return D
 
@@ -120,7 +129,7 @@ def page_info(path_rel, h):
         if 2 < len(t) < 40 and t not in labels:
             labels.append(t)
     return {'url': path_rel, 'title': title, 'desc': desc, 'h1': strip_tags(h1), 'h1_html': h1.strip(),
-            'hp': hp, 'faqs': faqs, 'noindex': noindex or refresh, 'stub': not h1, 'labels': labels[:4]}
+            'compact': 'name="hl-compact"' in h[:20000], 'hp': hp, 'faqs': faqs, 'noindex': noindex or refresh, 'stub': not h1, 'labels': labels[:4]}
 
 
 def short_name(t):
@@ -131,11 +140,33 @@ def short_name(t):
     return t.strip()
 
 
+def is_plain(D, url):
+    """글·안내·목록 쪽: 계산기 카드 없이 원래 내용 그대로 새 머리글·사이드바만 (데이터 파일 "plain_rx": [정규식], ko 2026-12-27)"""
+    return any(re.search(rx, url) for rx in D.get('plain_rx', ()))
+
+
+CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
+
+
+def letter_of(D, name):
+    """이름 첫 글자. 데이터 파일 "letters": "ko" 이면 한글은 첫소리(ㄱㄴㄷ, 된소리는 예사소리로), 숫자는 0–9, 영문은 A–Z 하나로 (ko 2026-12-27)"""
+    c = (name[:1] or '#').upper()
+    if D.get('letters') == 'ko':
+        if '가' <= c <= '힣':
+            c = CHO[(ord(c) - 0xac00) // 588]
+            return {'ㄲ': 'ㄱ', 'ㄸ': 'ㄷ', 'ㅃ': 'ㅂ', 'ㅆ': 'ㅅ', 'ㅉ': 'ㅈ'}.get(c, c)
+        return '0–9' if c.isdigit() else 'A–Z' if 'A' <= c <= 'Z' else '#'
+    return c
+
+
 def classify(D, url, hub_map):
     if url in D.get('overrides', {}):
         return D['overrides'][url]
     if url in hub_map and hub_map[url] in D['catmap']:
         return hub_map[url]
+    for rx, cid in D.get('rules_rx', []):  # 주소 정규식 → 분야: 날마다 새로 생기는 글(/ko/today/…)도 주제별로 (데이터 파일 "rules_rx", ko 2026-12-27)
+        if re.search(rx, url):
+            return cid
     for pre, cid in D.get('rules', []):
         if url.startswith(pre):
             return cid
@@ -171,6 +202,10 @@ def index_pages(root, D, hub_html):
     cc = D['cc']
     base = os.path.join(root, cc)
     hub_map, hub_lab = hub_labels(hub_html)
+    for k, v in (D.get('hub_map_extra') or {}).items():  # 앞 단계(prep)가 첫 화면에서 읽은 분야·이름 (ko 2026-12-27)
+        hub_map.setdefault(k, v)
+    for k, v in (D.get('hub_lab_extra') or {}).items():
+        hub_lab.setdefault(k, v)
     lm = sitemap_lastmod(root)
     pages = {}
     for d, _, fs in os.walk(base):
@@ -200,9 +235,18 @@ def index_pages(root, D, hub_html):
             if D.get('label_cjk_join'):
                 # '年终奖 个税计算器' → '年终奖个税计算器': 한자 사이 띄어쓰기(제목 꾸밈 흔적)만 지움 (데이터 파일 "label_cjk_join", zh 2026-12-23)
                 info['label'] = re.sub(r'(?<=[\u3400-\u9fff\uff08\uff09])\s+(?=[\u3400-\u9fff\uff08\uff09])', '', info['label'])
+            for a_, b_ in D.get('label_sub', ()):  # 이름 다듬기 정규식 (데이터 파일 "label_sub", 예: 끝의 '계산기' 빼기, ko 2026-12-27)
+                info['label'] = re.sub(a_, b_, info['label']).strip() or info['label']
             if url in D.get('label_names', {}):  # 첫 화면 링크 글자에 띄어쓰기·다른 말이 섞인 것을 짧은 이름으로 (데이터 파일 "label_names", zh 2026-12-23)
                 info['label'] = D['label_names'][url]
             info['lastmod'] = lm.get(url, '')
+            if D.get('lastmod_index') and url.endswith('/') and not info['lastmod']:  # 사이트맵이 '/x/index.html' 로 적는 나라 (ko 2026-12-27)
+                info['lastmod'] = lm.get(url + 'index.html', '')
+            info['plain'] = is_plain(D, url)
+            info['nolist'] = any(re.search(rx, url) for rx in D.get('nolist_rx', ()))  # 약관·소개처럼 분야·인기·최근 목록에 안 넣을 쪽
+            lid = _first(r'<header class="hero">.*?</h1><p class="sub" id="([\w-]+)">', h) if D.get('prep') else ''
+            if lid:
+                info['lead_id'] = lid  # 쪽 스크립트가 고쳐 쓰는 한 줄 설명(공무원 3쪽 #lede)
             info['exam_page'] = url.startswith('/%s/%s/' % (cc, D.get('exam_dir', 'provas')))
             pages[url] = info
     # popularity rank: popular.json hub list first, then sitemap order
@@ -212,6 +256,7 @@ def index_pages(root, D, hub_html):
         pop = pj.get('hubs', {}).get(cc, [])
     except Exception:
         pass
+    pop = D.get('popular') or pop
     order = list(pop) + [u for u in hub_map if u not in pop]
     for i, u in enumerate(order):
         if u in pages:
@@ -268,15 +313,21 @@ def share_block(D, lead=True):
                esc(T(D, 'share_text')), btns))
 
 
-def card(D, p, top=False):
+def card(D, p, top=False, lite=False):
     name, sub, desc, uses, img = card_text(D, p)
     cat = D['catmap'][p['cat']]
+    if lite:
+        # 계산기가 수백 개인 분야: 카드 글을 짧게 해서 쪽 크기를 줄임 (데이터 파일 "lite_over", ko 2026-12-27)
+        d_ = desc if len(desc) <= 64 else desc[:62].rstrip() + '…'
+        return ('<a class="rd-kc rd-lite" href="%s" data-n="%s" data-l="%s" data-ex="%d" data-r="%d" data-d="%s">%s<b class="nm">%s</b><span class="ds">%s</span></a>') % (
+            esc(p['url']), esc(name.lower()), esc(letter_of(D, strip_tags(name))), 1 if p.get('example') else 0, p.get('rank', 99999), esc(p.get('lastmod', '')),
+            '<img src="%s" alt="" loading="lazy" decoding="async"%s>' % ((esc(img), '') if img else (icon(cat['id'], D), ' class="ic"')), esc(name), esc(d_))
     chips = ''.join('<span class="%s">%s</span>' % ('f' if i == 0 else '', esc(c)) for i, c in enumerate(D['s']['chips_card']))
     if top:
         chips += '<span class="h">%s</span>' % esc(T(D, 'chip_top'))
     vis = ('<div class="rd-kimg"><img src="%s" alt="%s" loading="lazy" decoding="async"></div>' % (esc(img), esc(img_alt(D, img)))) if img else \
           ('<div class="rd-lg"><img src="%s" alt="" width="38" height="38" loading="lazy"></div>' % icon(cat['id'], D))
-    letter = (strip_tags(name)[:1] or '#').upper()
+    letter = letter_of(D, strip_tags(name))
     return ('<a class="rd-kc%s" href="%s" data-n="%s" data-l="%s" data-ex="%d" data-r="%d" data-d="%s">%s'
             '<b class="nm">%s</b><span class="sb">%s</span><span class="ds">%s</span>'
             '<span class="us"><span>%s</span><span>%s</span></span><span class="bdg">%s</span>'
@@ -334,9 +385,12 @@ def fmt_d(d, D=None):
         return d
 
 
-def sidebar(D, ctx, active=None, exam=False):
+def sidebar(D, ctx, active=None, exam=False, near=None):
     """ctx: dict with pop, new (lists of pages), by_cat, dates, notices, exam_side"""
     parts = [visitors(D)]
+    if near:  # 같은 분야 계산기를 맨 위로 (2026-12-27)
+        sib = [q for q in sorted(ctx['by_cat'].get(active, []), key=lambda x: (x['noindex'], x['example'], x['rank'])) if q['url'] != near['url']][:10]
+        parts.append('<div class="rd-card rd-near"><h3>%s</h3>%s</div>' % (esc(D['catmap'][active]['name']), ''.join('<a href="%s">%s</a>' % (esc(q['url']), esc(q['label'])) for q in sib)))
     if exam:
         parts.append(ctx.get('exam_side', ''))
     else:
@@ -363,6 +417,10 @@ def sidebar(D, ctx, active=None, exam=False):
 
 
 def assets_head(D):
+    if D.get('css_extra'):  # 그 나라에만 붙는 모양 파일·파일 버전 (데이터 파일 "css_extra", "asset_v", ko 2026-12-27)
+        v = D.get('asset_v') or ASSET_V
+        return ('<link rel="stylesheet" href="/assets/rd/rd.css?v=%s" id="rd-css"><link rel="stylesheet" href="/assets/rd/%s?v=%s">'
+                '<script src="/assets/rd/rd.js?v=%s" defer></script>') % (v, D['css_extra'], v, v)
     return ('<link rel="stylesheet" href="/assets/rd/rd.css?v=%s" id="rd-css">'
             '<script src="/assets/rd/rd.js?v=%s" defer></script>') % (ASSET_V, ASSET_V)
 
@@ -393,7 +451,7 @@ def new_head(D, tpl_head, title, desc, url, ld=None, noindex=False, manifest=Non
         h.append('<link rel="stylesheet" href="%s">' % esc(D['font_css']))
     for x in ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False).replace('</', '<\\/'))
-    h.append('<script src="/assets/app.js" defer></script><script src="/assets/hl-extras-g.js" defer></script>')
+    h.append(D.get('new_scripts') or '<script src="/assets/app.js" defer></script><script src="/assets/hl-extras-g.js" defer></script>')
     h.append(assets_head(D))
     h.append('</head>')
     return '\n'.join(h)

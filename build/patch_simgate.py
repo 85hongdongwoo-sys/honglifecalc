@@ -11,6 +11,8 @@ try:
     keep = set(d['keep']); drop = set(d.get('drop', []))
     _nf = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sim', 'new_exempt.txt')
     NEW = {l.strip() for l in open(_nf) if l.strip().startswith('/')} - drop if os.path.isfile(_nf) else set()  # 새 페이지: 다음 측정 전까지 색인 허용
+    _dp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'deep', 'pages.json')
+    if os.path.isfile(_dp): NEW |= {x['url'] for x in json.load(open(_dp, encoding='utf-8'))}  # 통째로 새로 쓴 깊은 공용 쪽: 지난 측정값은 옛 내용 기준이라 쓰지 않음 (2026-12-27)
 except Exception as e:
     print('simgate: no keep list, skipped', e); sys.exit(0)
 if len(keep) < 50:

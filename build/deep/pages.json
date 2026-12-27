@@ -1,0 +1,55 @@
+[
+ {
+  "kind": "fx",
+  "lang": "en",
+  "url": "/en/currency-converter.html",
+  "shell": "/en/loan-calculator.html",
+  "body": "fx_en.html",
+  "js": "fx.js",
+  "app": "FinanceApplication",
+  "alt": {
+   "en": "/en/currency-converter.html",
+   "es": "/es/conversor-divisas.html",
+   "x-default": "/en/currency-converter.html"
+  },
+  "h1": "Currency Converter: Today’s Exchange Rates",
+  "sub": "Pick your country and your own currency comes first. Add your bank fee to see the real cost.",
+  "title": "Currency Converter: Today’s Exchange Rates for 34 Currencies",
+  "desc": "Convert dollars, euros, pounds, rupees, pesos and 29 more at the official daily rate. Check a bank’s offer, add the card fee, total a trip and see 90 days on a chart.",
+  "img": "/assets/cards/uk-currency.webp"
+ },
+ {
+  "kind": "fx",
+  "lang": "es",
+  "url": "/es/conversor-divisas.html",
+  "shell": "/es/calculadora-porcentajes.html",
+  "body": "fx_es.html",
+  "js": "fx.js",
+  "app": "FinanceApplication",
+  "alt": {
+   "en": "/en/currency-converter.html",
+   "es": "/es/conversor-divisas.html",
+   "x-default": "/en/currency-converter.html"
+  },
+  "h1": "Conversor de divisas: tipo de cambio de hoy",
+  "sub": "Elige tu país y tu moneda sale primero. Añade la comisión del banco y verás lo que pagas de verdad.",
+  "title": "Conversor de monedas: precio del dólar, euro y peso hoy",
+  "desc": "Convierte dólares, euros, pesos mexicanos, colombianos, chilenos, argentinos, soles y más al tipo oficial del día. Comprueba la oferta de tu banco y la comisión.",
+  "img": "/assets/cards/uk-currency.webp"
+ },
+ {
+  "kind": "static",
+  "lang": "en",
+  "url": "/en/home/paint-calculator.html",
+  "shell": "/en/loan-calculator.html",
+  "body": "paint_en.html",
+  "js": "paint.js",
+  "app": "UtilitiesApplication",
+  "date": "2026-12-27",
+  "h1": "Paint Calculator: How Much Paint Do I Need?",
+  "sub": "Type the room size in feet, inches or metres and get gallons, litres and cans to buy.",
+  "title": "Paint Calculator: How Much Paint Do I Need?",
+  "desc": "Work out gallons or litres for walls and ceiling, minus doors and windows. Mix can sizes, add several rooms, use paint you already have and see the cost.",
+  "img": "/assets/og/en-percentage-calculator.png"
+ }
+]

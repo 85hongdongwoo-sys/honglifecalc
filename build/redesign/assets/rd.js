@@ -80,6 +80,7 @@
       whatsapp: 'https://wa.me/?text=' + enc(txt + ' ' + u),
       facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + enc(u),
       x: 'https://twitter.com/intent/tweet?url=' + enc(u) + '&text=' + enc(t),
+      threads: 'https://www.threads.net/intent/post?text=' + enc(txt + ' ' + u),  /* 스레드 (ko 2026-12-27) */
       linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + enc(u),  /* 네덜란드 (nl 2026-12-23) */
       telegram: 'https://t.me/share/url?url=' + enc(u) + '&text=' + enc(t),
       line: 'https://social-plugins.line.me/lineit/share?url=' + enc(u),  /* 일본 (jp 2026-12-23) */
@@ -197,7 +198,7 @@
   if (list) {
     var cards = $$('.rd-kc', list), per = +list.getAttribute('data-per') || 8, page = 1;
     var st = { q: '', rx: null, l: '', f: 'all' };
-    var pgb = $('.rd-pg'), empty = $('.rd-empty');
+    var pgb = $('.rd-pg'), empty = $('.rd-empty'); var pgw = list.hasAttribute('data-pgw');  /* 쪽 번호가 많으면 앞뒤만 (ko 2026-12-27) */
     var qp = new URLSearchParams(location.search).get('q');
     var cq = $('.rd-cq'); if (qp && cq) { cq.value = qp; st.q = nz(qp); }
     var apply = function () {
@@ -213,7 +214,7 @@
       cards.forEach(function (c) { c.hidden = true; });
       vis.forEach(function (c, k) { c.hidden = !(k >= (page - 1) * per && k < page * per); });
       if (empty) empty.hidden = vis.length > 0;
-      if (pgb) { var h = ''; if (n > 1) for (var k = 1; k <= n; k++) h += '<button type="button" class="' + (k === page ? 'on' : '') + '" data-pg="' + k + '">' + k + '</button>'; pgb.innerHTML = h; }
+      if (pgb) { var h = ''; if (n > 1) for (var k = 1; k <= n; k++) if (pgw && n > 9 && k > 1 && k < n && Math.abs(k - page) > 2) { if (k === 2 || k === n - 1) h += '<span class="gap">…</span>'; } else h += '<button type="button" class="' + (k === page ? 'on' : '') + '" data-pg="' + k + '">' + k + '</button>'; pgb.innerHTML = h; }
     };
     var sortBy = function (m) {
       var s = cards.slice().sort(function (a, b) {
@@ -304,4 +305,12 @@
     var x = window.open(a.href, 'rdxsolve', 'left=0,top=0,width=' + W + ',height=' + H);
     if (x) { e.preventDefault(); try { x.focus(); } catch (_) {} }
   });
+})();
+
+/* 나라 안내 띠: 카드를 가리지 않게 머리글 바로 아래 한 줄로 옮김 (2026-12-27) */
+(function () {
+  var n = 0, t = setInterval(function () {
+    var b = document.querySelector('body.rd>.hl-lgbar'), p = document.querySelector('.rd-page');
+    if (b && p) { p.parentNode.insertBefore(b, p); b.classList.add('rd-lg'); clearInterval(t); var c = function () { b.querySelectorAll('a,button').forEach(function (x) { x.style.setProperty('color', '#3730a3', 'important'); }); }; c(); setTimeout(c, 1200); setTimeout(c, 3500); } else if (++n > 40) clearInterval(t);
+  }, 150);
 })();

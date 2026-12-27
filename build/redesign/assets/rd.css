@@ -470,3 +470,18 @@ html[dir=rtl] .rd-cnt b,html[dir=rtl] .rd-ig .nums b,html[dir=rtl] .rd-mo .mf b{
 .hsr .gmap,.hs-sec.hsr{--hb:#421f29;--hc:#562c38;--hl:#7b4653;--hs:#6c3946;--ha:#f8bcc0}
 .hs-sec .hs-b .hs-same{font-size:12.5px;color:#cfcac8}
 .hs-sec .hs-b .hs-lang{margin:14px 0 4px;padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.12);display:inline-block;font-weight:600}
+
+/* 계산 칸을 첫 화면으로 (hl-compact 쪽, 2026-12-27) */
+.rd-tcard.rd-cmp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;background:none;border:0;border-radius:0;padding:0;margin:0 0 10px}
+.rd-cmp .rd-bc{grid-column:1/-1;font-size:13px}
+html:not(#rd0) body.rd .rd-tcard.rd-cmp h1{font-size:clamp(20px,2.2vw,26px)!important;letter-spacing:-.01em!important;line-height:1.25!important;margin:0!important;font-weight:600!important}
+.rd-cmp .rd-tp{grid-column:1;font-size:14.5px;line-height:1.45}
+.rd-cmp .rd-acts{grid-column:2;grid-row:2/4;margin:0;display:flex;gap:6px;flex-wrap:wrap}
+.rd-cmp .rd-pop{grid-column:1/-1}
+.rd-near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}.rd-near h3{grid-column:1/-1}
+.rd-near a{padding:8px 0;border-top:1px solid #eef0f6;font-size:14px;line-height:1.35;text-decoration:none}
+@media(max-width:700px){.rd-cmp .rd-bc,.rd-tcard.rd-cmp .rd-acts{display:none}.rd-tcard.rd-cmp{grid-template-columns:minmax(0,1fr);margin-bottom:8px}}
+html:not(#rd0) body.rd .hl-lgbar.rd-lg{position:static;transform:none;max-width:1208px;margin:10px auto 0;width:calc(100% - 32px);box-sizing:border-box;justify-content:space-between;border-radius:12px;background:var(--rd-soft);border:1px solid #c7d2fe;box-shadow:none;padding:2px 4px}
+html:not(#rd0):not(#rd1) body.rd .hl-lgbar.rd-lg a{color:#3730a3!important;white-space:normal;font-weight:500;font-size:14px;line-height:1.35}
+html:not(#rd0):not(#rd1) body.rd .hl-lgbar.rd-lg button{color:#3730a3!important;flex:none}
+html:not(#rd0) body.rd .rd-pick h3{color:#fff!important}html:not(#rd0) body.rd .rd-pick p{color:#e0e7ff!important}

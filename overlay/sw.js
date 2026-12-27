@@ -1,5 +1,5 @@
 /* Hong Life service worker. Bump VERSION to drop old caches. */
-const VERSION = 'hlg-v5';
+const VERSION = 'hlg-v6';
 const PAGES = VERSION + '-pages';
 const STATIC = VERSION + '-static';
 const PRECACHE = ['/offline.html', '/assets/app.js', '/assets/icons/icon-192.png', '/manifest.webmanifest'];
@@ -82,7 +82,7 @@ self.addEventListener('fetch', (e) => {
       e.respondWith(networkFirst(req));
       return;
     }
-    if (/\.css$/.test(url.pathname)) { e.respondWith(networkFirstStatic(req)); return; }
+    if (/\.css$/.test(url.pathname) || /^\/fx\//.test(url.pathname)) { e.respondWith(networkFirstStatic(req)); return; }
     if (/\.(?:js|json|webmanifest)$/.test(url.pathname)) { e.respondWith(staleWhileRevalidate(req, e)); return; }
     if (/\.(?:png|jpe?g|gif|webp|svg|ico|woff2?)$/.test(url.pathname)) { e.respondWith(cacheFirst(req)); return; }
     return;

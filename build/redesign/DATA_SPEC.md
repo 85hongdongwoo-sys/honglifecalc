@@ -96,3 +96,12 @@
 - `exam.part_from_label` (+`part_first`, `part_rx`): 회차 이름의 달 이름을 '부'로 → 한 해 여러 번 치는 시험을 회차마다 따로 페이지(`2024-october.html`), 제목은 'October 2024' 순서.
 - `exam.t_*`: 회차·목록 페이지에 박혀 있던 포르투갈어 문장(제목·설명·문항 수·보기 수·문답 등)을 나라 말로. 키 목록은 `us.json` 의 `t_` 키, 기본값은 `gen_exams.py` 의 `L()` 호출.
 - `exam.t_file_label_only`: 부 이름이 없을 때 파일 줄에 파일 이름만. `exam.r_whole`: 영역 3개 이상 전체 풀기 창 제목('Full exam').
+
+## 10. 한국(ko) 작업에서 더한 선택 키 (2026-12-27 — 없으면 예전과 똑같이 동작)
+- `prep`: 쪽 목록을 읽기 전에 부르는 모듈 이름(`prep_ko` = `build/redesign/prep_ko.py`, 틀이 다른 한국어 쪽을 엔진 모양으로 맞춤). 모듈이 `hub_map_extra`·`hub_lab_extra`·`hub_keep`·`hub_hash`·`news` 를 채운다.
+- `no_exams`: 시험 생성기를 부르지 않음. `css_extra`, `asset_v`: 그 나라에만 붙는 모양 파일과 파일 버전.
+- `plain_rx`: 글·안내·목록 쪽(원래 머리글·본문 그대로 + 새 머리글·사이드바). `nolist_rx`: 분야·인기·최근 목록에서 뺄 쪽.
+- `rules_rx`: 주소 정규식 → 분야(`rules` 보다 먼저). `label_sub`: 이름 다듬기 `[[정규식, 바꿀 글]]`. `popular`: 인기 순서. `lastmod_index`: 사이트맵이 `/x/index.html` 로 적는 나라.
+- `letters: "ko"`: 이름 찾기 단추를 첫소리(ㄱㄴㄷ)로. `lite_over`, `lite_per`: 계산기가 이 수보다 많은 분야는 작은 카드·쪽마다 개수.
+- `pop_skip_season`, `pick.opts`, `search_fix`(검색 목록 이름·분야 바로잡기), `new_scripts`(새 쪽 스크립트), 공유 단추 `threads`.
+- 카드 그림을 다른 나라 것과 같이 쓰는 나라는 `rdlib.LATE` 에 적는다(그림 설명 글이 서로 섞이지 않게).

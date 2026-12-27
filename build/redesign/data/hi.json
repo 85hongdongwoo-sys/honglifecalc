@@ -1,0 +1,3583 @@
+{
+ "_note": "_make_hi.py से बनी फ़ाइल — इसे नहीं, स्क्रिप्ट को बदलें",
+ "cc": "hi",
+ "lang": "hi",
+ "country": "भारत",
+ "flag": "🇮🇳",
+ "site_name": "Hong Life कैलकुलेटर",
+ "font_css": "https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap",
+ "year": 2026,
+ "next_year": 2027,
+ "num_locale": "hi-IN",
+ "thousands_sep": ",",
+ "cat_dir": "category",
+ "exam_dir": "exams",
+ "notices_slug": "updates.html",
+ "faq_slug": "faq.html",
+ "step_label_fix": true,
+ "label_inline_fix": true,
+ "bar": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "car",
+  "tools",
+  "exam"
+ ],
+ "g12": [
+  "stock",
+  "health",
+  "baby",
+  "math",
+  "sci",
+  "tech",
+  "conv",
+  "games",
+  "ai"
+ ],
+ "en_hubs": {
+  "ai": "/en/ai/"
+ },
+ "share": [
+  "whatsapp",
+  "facebook",
+  "telegram",
+  "x",
+  "instagram",
+  "fav",
+  "copy"
+ ],
+ "visitors_api": null,
+ "news": [],
+ "medical_cats": [
+  "health",
+  "baby"
+ ],
+ "medical_note": "यह सिर्फ़ जानकारी के लिए है, डॉक्टरी सलाह नहीं। सेहत से जुड़ा फ़ैसला डॉक्टर से पूछकर लें।",
+ "legal_cats": [
+  "gw",
+  "tax",
+  "benefits",
+  "estate",
+  "save",
+  "money",
+  "biz",
+  "stock"
+ ],
+ "legal_note": "ये आँकड़े अनुमान हैं — टैक्स, क़ानून या निवेश की सलाह नहीं। नियम और दरें बदलती रहती हैं, इसलिए आधिकारिक वेबसाइट, अपने बैंक या CA से पक्का कर लें।",
+ "example_prefixes": [],
+ "rules": [
+  [
+   "/hi/health/",
+   "health"
+  ],
+  [
+   "/hi/math/",
+   "math"
+  ],
+  [
+   "/hi/science/",
+   "sci"
+  ],
+  [
+   "/hi/tech/",
+   "tech"
+  ],
+  [
+   "/hi/convert/",
+   "conv"
+  ],
+  [
+   "/hi/money/",
+   "money"
+  ],
+  [
+   "/hi/home/",
+   "tools"
+  ],
+  [
+   "/hi/exams/",
+   "exam"
+  ]
+ ],
+ "overrides": {
+  "/hi/gratuity-calculator.html": "gw",
+  "/hi/salary-in-hand-calculator.html": "gw",
+  "/hi/salary-hike-calculator.html": "gw",
+  "/hi/hra-exemption-calculator.html": "gw",
+  "/hi/leave-encashment-calculator.html": "gw",
+  "/hi/hours-calculator.html": "gw",
+  "/hi/money/annual-income-calculator.html": "gw",
+  "/hi/money/salary-per-second-calculator.html": "gw",
+  "/hi/home/hours-to-decimal-calculator.html": "gw",
+  "/hi/income-tax-calculator.html": "tax",
+  "/hi/gst-calculator.html": "tax",
+  "/hi/section-80c-calculator.html": "tax",
+  "/hi/advance-tax-calculator.html": "tax",
+  "/hi/capital-gains-tax-calculator.html": "tax",
+  "/hi/tds-on-property-calculator.html": "tax",
+  "/hi/benefits/": "benefits",
+  "/hi/home-loan-eligibility-calculator.html": "estate",
+  "/hi/home-loan-prepayment-calculator.html": "estate",
+  "/hi/rent-vs-buy-calculator.html": "estate",
+  "/hi/convert/land-area-converter.html": "estate",
+  "/hi/money/down-payment-calculator.html": "estate",
+  "/hi/money/price-per-square-foot-calculator.html": "estate",
+  "/hi/home/square-footage-calculator.html": "estate",
+  "/hi/home/tile-calculator.html": "estate",
+  "/hi/money/prorated-rent-calculator.html": "estate",
+  "/hi/money/rent-split-calculator.html": "estate",
+  "/hi/ppf-calculator.html": "save",
+  "/hi/fd-calculator.html": "save",
+  "/hi/rd-calculator.html": "save",
+  "/hi/sukanya-samriddhi-calculator.html": "save",
+  "/hi/post-office-mis-calculator.html": "save",
+  "/hi/post-office-time-deposit-calculator.html": "save",
+  "/hi/nsc-calculator.html": "save",
+  "/hi/kvp-calculator.html": "save",
+  "/hi/scss-calculator.html": "save",
+  "/hi/compound-interest-calculator.html": "save",
+  "/hi/retirement-corpus-calculator.html": "save",
+  "/hi/retirement-savings-calculator.html": "save",
+  "/hi/savings-goal-calculator.html": "save",
+  "/hi/emergency-fund-calculator.html": "save",
+  "/hi/net-worth-calculator.html": "save",
+  "/hi/money/daily-compound-interest-calculator.html": "save",
+  "/hi/money/rule-of-72-calculator.html": "save",
+  "/hi/money/millionaire-calculator.html": "save",
+  "/hi/money/savings-rate-calculator.html": "save",
+  "/hi/money/retirement-fund-needed-calculator.html": "save",
+  "/hi/money/apr-to-apy-converter.html": "save",
+  "/hi/emi-calculator.html": "money",
+  "/hi/personal-loan-calculator.html": "money",
+  "/hi/gold-loan-calculator.html": "money",
+  "/hi/education-loan-calculator.html": "money",
+  "/hi/loan-calculator.html": "money",
+  "/hi/credit-card-interest-calculator.html": "money",
+  "/hi/inflation-calculator.html": "money",
+  "/hi/50-30-20-budget-calculator.html": "money",
+  "/hi/money/budget-calculator.html": "money",
+  "/hi/money/simple-interest-loan-calculator.html": "money",
+  "/hi/money/credit-utilization-calculator.html": "money",
+  "/hi/money/debt-consolidation-calculator.html": "money",
+  "/hi/money/wedding-budget-calculator.html": "money",
+  "/hi/presumptive-tax-calculator.html": "biz",
+  "/hi/goods-carriage-presumptive-income-calculator.html": "biz",
+  "/hi/car-on-road-price-calculator.html": "car",
+  "/hi/car-loan-calculator.html": "car",
+  "/hi/fuel-cost-calculator.html": "car",
+  "/hi/home/fuel-consumption-calculator.html": "car",
+  "/hi/home/mpg-calculator.html": "car",
+  "/hi/convert/mpg-to-l-100km-converter.html": "car",
+  "/hi/currency-converter.html": "tools",
+  "/hi/age-calculator.html": "tools",
+  "/hi/gold-jewellery-price-calculator.html": "tools",
+  "/hi/electricity-cost-calculator.html": "tools",
+  "/hi/discount-calculator.html": "tools",
+  "/hi/date-calculator.html": "tools",
+  "/hi/days-between-dates-calculator.html": "tools",
+  "/hi/split-bill-calculator.html": "tools",
+  "/hi/travel-budget-calculator.html": "tools",
+  "/hi/word-counter.html": "tools",
+  "/hi/stopwatch.html": "tools",
+  "/hi/calculator.html": "tools",
+  "/hi/christmas-countdown.html": "tools",
+  "/hi/nit-75-percent-eligibility-calculator.html": "exam",
+  "/hi/jee-main-marks-calculator.html": "exam",
+  "/hi/nta-percentile-calculator.html": "exam",
+  "/hi/board-percentage-jee-rank-calculator.html": "exam",
+  "/hi/home/test-grade-calculator.html": "exam",
+  "/hi/home/grade-calculator.html": "exam",
+  "/hi/home/final-grade-calculator.html": "exam",
+  "/hi/sip-calculator.html": "stock",
+  "/hi/step-up-sip-calculator.html": "stock",
+  "/hi/lumpsum-calculator.html": "stock",
+  "/hi/swp-calculator.html": "stock",
+  "/hi/cagr-calculator.html": "stock",
+  "/hi/money/roi-calculator.html": "stock",
+  "/hi/money/rate-of-return-calculator.html": "stock",
+  "/hi/money/dividend-yield-payout-calculator.html": "stock",
+  "/hi/money/what-if-i-had-invested-calculator.html": "stock",
+  "/hi/bmi-calculator.html": "health",
+  "/hi/life-expectancy-calculator.html": "health",
+  "/hi/pregnancy-due-date-calculator.html": "baby",
+  "/hi/ovulation-calculator.html": "baby",
+  "/hi/maternity-benefit-calculator.html": "baby",
+  "/hi/health/period-calculator.html": "baby",
+  "/hi/health/conception-calculator.html": "baby",
+  "/hi/health/pregnancy-test-calculator.html": "baby",
+  "/hi/health/implantation-calculator.html": "baby",
+  "/hi/health/luteal-phase-calculator.html": "baby",
+  "/hi/health/pregnancy-weight-gain-calculator.html": "baby",
+  "/hi/health/birth-control-calculator.html": "baby",
+  "/hi/health/blood-type-calculator.html": "baby",
+  "/hi/health/child-adult-height-predictor.html": "baby",
+  "/hi/health/baby-percentile-calculator.html": "baby",
+  "/hi/health/babys-milk-intake-calculator.html": "baby",
+  "/hi/health/adjusted-age-calculator.html": "baby",
+  "/hi/scientific-calculator.html": "math",
+  "/hi/percentage-calculator.html": "math",
+  "/hi/percentage-change-calculator.html": "math",
+  "/hi/fraction-calculator.html": "math",
+  "/hi/root-exponent-calculator.html": "math",
+  "/hi/personality-test.html": "games",
+  "/hi/iq-test.html": "games",
+  "/hi/mbti-compatibility.html": "games",
+  "/hi/korean-name-generator.html": "games",
+  "/hi/korean-saju-calculator.html": "games",
+  "/hi/kpop-mbti-zodiac-compatibility.html": "games",
+  "/hi/2027-korean-horoscope.html": "games",
+  "/hi/math/coin-flipper.html": "games",
+  "/hi/math/dice-roller-calculator.html": "games"
+ },
+ "src_sub": {
+  "/hi/": [
+   [
+    "<main class=\"wrap hlu\"",
+    "<section class=\"hlu-p\" id=\"hlu-p-gw\"><a href=\"/hi/gratuity-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-biz\"><a href=\"/hi/presumptive-tax-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-baby\"><a href=\"/hi/pregnancy-due-date-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-exam\"><a href=\"/hi/nit-75-percent-eligibility-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-benefits\"><a href=\"/hi/benefits/\"></a></section><section class=\"hlu-p\" id=\"hlu-p-math\"><a href=\"/hi/scientific-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-tools\"><a href=\"/hi/currency-converter.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-games\"><a href=\"/hi/personality-test.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-gw\"><a href=\"/hi/gratuity-calculator.html\"></a><a href=\"/hi/salary-in-hand-calculator.html\"></a><a href=\"/hi/salary-hike-calculator.html\"></a><a href=\"/hi/hra-exemption-calculator.html\"></a><a href=\"/hi/leave-encashment-calculator.html\"></a><a href=\"/hi/hours-calculator.html\"></a><a href=\"/hi/money/annual-income-calculator.html\"></a><a href=\"/hi/money/salary-per-second-calculator.html\"></a><a href=\"/hi/home/hours-to-decimal-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-tax\"><a href=\"/hi/income-tax-calculator.html\"></a><a href=\"/hi/gst-calculator.html\"></a><a href=\"/hi/section-80c-calculator.html\"></a><a href=\"/hi/advance-tax-calculator.html\"></a><a href=\"/hi/capital-gains-tax-calculator.html\"></a><a href=\"/hi/tds-on-property-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-benefits\"><a href=\"/hi/benefits/\"></a></section><section class=\"hlu-p\" id=\"hlu-p-estate\"><a href=\"/hi/home-loan-eligibility-calculator.html\"></a><a href=\"/hi/home-loan-prepayment-calculator.html\"></a><a href=\"/hi/rent-vs-buy-calculator.html\"></a><a href=\"/hi/convert/land-area-converter.html\"></a><a href=\"/hi/money/down-payment-calculator.html\"></a><a href=\"/hi/money/price-per-square-foot-calculator.html\"></a><a href=\"/hi/home/square-footage-calculator.html\"></a><a href=\"/hi/home/tile-calculator.html\"></a><a href=\"/hi/money/prorated-rent-calculator.html\"></a><a href=\"/hi/money/rent-split-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-save\"><a href=\"/hi/ppf-calculator.html\"></a><a href=\"/hi/fd-calculator.html\"></a><a href=\"/hi/rd-calculator.html\"></a><a href=\"/hi/sukanya-samriddhi-calculator.html\"></a><a href=\"/hi/post-office-mis-calculator.html\"></a><a href=\"/hi/post-office-time-deposit-calculator.html\"></a><a href=\"/hi/nsc-calculator.html\"></a><a href=\"/hi/kvp-calculator.html\"></a><a href=\"/hi/scss-calculator.html\"></a><a href=\"/hi/compound-interest-calculator.html\"></a><a href=\"/hi/retirement-corpus-calculator.html\"></a><a href=\"/hi/retirement-savings-calculator.html\"></a><a href=\"/hi/savings-goal-calculator.html\"></a><a href=\"/hi/emergency-fund-calculator.html\"></a><a href=\"/hi/net-worth-calculator.html\"></a><a href=\"/hi/money/daily-compound-interest-calculator.html\"></a><a href=\"/hi/money/rule-of-72-calculator.html\"></a><a href=\"/hi/money/millionaire-calculator.html\"></a><a href=\"/hi/money/savings-rate-calculator.html\"></a><a href=\"/hi/money/retirement-fund-needed-calculator.html\"></a><a href=\"/hi/money/apr-to-apy-converter.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-money\"><a href=\"/hi/emi-calculator.html\"></a><a href=\"/hi/personal-loan-calculator.html\"></a><a href=\"/hi/gold-loan-calculator.html\"></a><a href=\"/hi/education-loan-calculator.html\"></a><a href=\"/hi/loan-calculator.html\"></a><a href=\"/hi/credit-card-interest-calculator.html\"></a><a href=\"/hi/inflation-calculator.html\"></a><a href=\"/hi/50-30-20-budget-calculator.html\"></a><a href=\"/hi/money/budget-calculator.html\"></a><a href=\"/hi/money/simple-interest-loan-calculator.html\"></a><a href=\"/hi/money/credit-utilization-calculator.html\"></a><a href=\"/hi/money/debt-consolidation-calculator.html\"></a><a href=\"/hi/money/wedding-budget-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-biz\"><a href=\"/hi/presumptive-tax-calculator.html\"></a><a href=\"/hi/goods-carriage-presumptive-income-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-car\"><a href=\"/hi/car-on-road-price-calculator.html\"></a><a href=\"/hi/car-loan-calculator.html\"></a><a href=\"/hi/fuel-cost-calculator.html\"></a><a href=\"/hi/home/fuel-consumption-calculator.html\"></a><a href=\"/hi/home/mpg-calculator.html\"></a><a href=\"/hi/convert/mpg-to-l-100km-converter.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-tools\"><a href=\"/hi/currency-converter.html\"></a><a href=\"/hi/age-calculator.html\"></a><a href=\"/hi/gold-jewellery-price-calculator.html\"></a><a href=\"/hi/electricity-cost-calculator.html\"></a><a href=\"/hi/discount-calculator.html\"></a><a href=\"/hi/date-calculator.html\"></a><a href=\"/hi/days-between-dates-calculator.html\"></a><a href=\"/hi/split-bill-calculator.html\"></a><a href=\"/hi/travel-budget-calculator.html\"></a><a href=\"/hi/word-counter.html\"></a><a href=\"/hi/stopwatch.html\"></a><a href=\"/hi/calculator.html\"></a><a href=\"/hi/christmas-countdown.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-exam\"><a href=\"/hi/nit-75-percent-eligibility-calculator.html\"></a><a href=\"/hi/jee-main-marks-calculator.html\"></a><a href=\"/hi/nta-percentile-calculator.html\"></a><a href=\"/hi/board-percentage-jee-rank-calculator.html\"></a><a href=\"/hi/home/test-grade-calculator.html\"></a><a href=\"/hi/home/grade-calculator.html\"></a><a href=\"/hi/home/final-grade-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-stock\"><a href=\"/hi/sip-calculator.html\"></a><a href=\"/hi/step-up-sip-calculator.html\"></a><a href=\"/hi/lumpsum-calculator.html\"></a><a href=\"/hi/swp-calculator.html\"></a><a href=\"/hi/cagr-calculator.html\"></a><a href=\"/hi/money/roi-calculator.html\"></a><a href=\"/hi/money/rate-of-return-calculator.html\"></a><a href=\"/hi/money/dividend-yield-payout-calculator.html\"></a><a href=\"/hi/money/what-if-i-had-invested-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-health\"><a href=\"/hi/bmi-calculator.html\"></a><a href=\"/hi/life-expectancy-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-baby\"><a href=\"/hi/pregnancy-due-date-calculator.html\"></a><a href=\"/hi/ovulation-calculator.html\"></a><a href=\"/hi/maternity-benefit-calculator.html\"></a><a href=\"/hi/health/period-calculator.html\"></a><a href=\"/hi/health/conception-calculator.html\"></a><a href=\"/hi/health/pregnancy-test-calculator.html\"></a><a href=\"/hi/health/implantation-calculator.html\"></a><a href=\"/hi/health/luteal-phase-calculator.html\"></a><a href=\"/hi/health/pregnancy-weight-gain-calculator.html\"></a><a href=\"/hi/health/birth-control-calculator.html\"></a><a href=\"/hi/health/blood-type-calculator.html\"></a><a href=\"/hi/health/child-adult-height-predictor.html\"></a><a href=\"/hi/health/baby-percentile-calculator.html\"></a><a href=\"/hi/health/babys-milk-intake-calculator.html\"></a><a href=\"/hi/health/adjusted-age-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-math\"><a href=\"/hi/scientific-calculator.html\"></a><a href=\"/hi/percentage-calculator.html\"></a><a href=\"/hi/percentage-change-calculator.html\"></a><a href=\"/hi/fraction-calculator.html\"></a><a href=\"/hi/root-exponent-calculator.html\"></a></section><section class=\"hlu-p\" id=\"hlu-p-games\"><a href=\"/hi/personality-test.html\"></a><a href=\"/hi/iq-test.html\"></a><a href=\"/hi/mbti-compatibility.html\"></a><a href=\"/hi/korean-name-generator.html\"></a><a href=\"/hi/korean-saju-calculator.html\"></a><a href=\"/hi/kpop-mbti-zodiac-compatibility.html\"></a><a href=\"/hi/2027-korean-horoscope.html\"></a><a href=\"/hi/math/coin-flipper.html\"></a><a href=\"/hi/math/dice-roller-calculator.html\"></a></section><main class=\"wrap hlu\""
+   ],
+   [
+    "</main>",
+    "<section class=\"card\" id=\"countries\"><h2>दूसरे देशों के कैलकुलेटर</h2><div class=\"hf-wrap\"><details class=\"hf-fam hf-cty\"><summary><b class=\"hf-n\">एशिया और प्रशांत</b><span>12</span></summary><ul><li><a href=\"/in/\">🇮🇳 भारत (English)</a></li><li><a href=\"/jp/\">🇯🇵 जापान</a></li><li><a href=\"/zh/\">🇨🇳 चीन</a></li><li><a href=\"/tw/\">🇹🇼 ताइवान</a></li><li><a href=\"/ko/\">🇰🇷 दक्षिण कोरिया</a></li><li><a href=\"/id/\">🇮🇩 इंडोनेशिया</a></li><li><a href=\"/ph/\">🇵🇭 फ़िलीपींस</a></li><li><a href=\"/vn/\">🇻🇳 वियतनाम</a></li><li><a href=\"/my/\">🇲🇾 मलेशिया</a></li><li><a href=\"/sg/\">🇸🇬 सिंगापुर</a></li><li><a href=\"/au/\">🇦🇺 ऑस्ट्रेलिया</a></li><li><a href=\"/nz/\">🇳🇿 न्यूज़ीलैंड</a></li></ul></details><details class=\"hf-fam hf-cty\"><summary><b class=\"hf-n\">अमेरिका</b><span>8</span></summary><ul><li><a href=\"/\">🇺🇸 अमेरिका (USA)</a></li><li><a href=\"/ca/\">🇨🇦 कनाडा</a></li><li><a href=\"/mx/\">🇲🇽 मेक्सिको</a></li><li><a href=\"/br/\">🇧🇷 ब्राज़ील</a></li><li><a href=\"/arg/\">🇦🇷 अर्जेंटीना</a></li><li><a href=\"/co/\">🇨🇴 कोलंबिया</a></li><li><a href=\"/cl/\">🇨🇱 चिली</a></li><li><a href=\"/pe/\">🇵🇪 पेरू</a></li></ul></details><details class=\"hf-fam hf-cty\"><summary><b class=\"hf-n\">यूरोप</b><span>17</span></summary><ul><li><a href=\"/uk/\">🇬🇧 ब्रिटेन</a></li><li><a href=\"/ie/\">🇮🇪 आयरलैंड</a></li><li><a href=\"/de/\">🇩🇪 जर्मनी</a></li><li><a href=\"/at/\">🇦🇹 ऑस्ट्रिया</a></li><li><a href=\"/ch/\">🇨🇭 स्विट्ज़रलैंड</a></li><li><a href=\"/fr/\">🇫🇷 फ़्रांस</a></li><li><a href=\"/be/\">🇧🇪 बेल्जियम</a></li><li><a href=\"/es/\">🇪🇸 स्पेन</a></li><li><a href=\"/pt/\">🇵🇹 पुर्तगाल</a></li><li><a href=\"/it/\">🇮🇹 इटली</a></li><li><a href=\"/nl/\">🇳🇱 नीदरलैंड</a></li><li><a href=\"/pl/\">🇵🇱 पोलैंड</a></li><li><a href=\"/se/\">🇸🇪 स्वीडन</a></li><li><a href=\"/no/\">🇳🇴 नॉर्वे</a></li><li><a href=\"/dk/\">🇩🇰 डेनमार्क</a></li><li><a href=\"/ru/\">🇷🇺 रूस</a></li><li><a href=\"/tr/\">🇹🇷 तुर्किये</a></li></ul></details><details class=\"hf-fam hf-cty\"><summary><b class=\"hf-n\">मध्य पूर्व और अफ़्रीका</b><span>5</span></summary><ul><li><a href=\"/ae/\">🇦🇪 यूएई (UAE)</a></li><li><a href=\"/ar/\">🇸🇦 सऊदी अरब</a></li><li><a href=\"/eg/\">🇪🇬 मिस्र</a></li><li><a href=\"/ng/\">🇳🇬 नाइजीरिया</a></li><li><a href=\"/za/\">🇿🇦 दक्षिण अफ़्रीका</a></li></ul></details><details class=\"hf-fam hf-cty\"><summary><b class=\"hf-n\">सभी देशों के लिए</b><span>1</span></summary><ul><li><a href=\"/en/\">🌐 अंग्रेज़ी में सभी कैलकुलेटर</a></li></ul></details></div></section></main>"
+   ],
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/christmas-countdown.html": [
+   [
+    "<div class=\"brandbar\" style=\"position:relative;z-index:1\">",
+    "<div class=\"brandbar\">"
+   ],
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/2027-korean-horoscope.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/50-30-20-budget-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/advance-tax-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/age-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/benefits/": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/bmi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/board-percentage-jee-rank-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/cagr-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/capital-gains-tax-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/car-loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/car-on-road-price-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/compound-interest-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/a-paper-size-chart.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/all-in-one-unit-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/angle-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/area-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/aspect-ratio-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/billion-to-trillion-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/blood-glucose-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/bra-size-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/cholesterol-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/cooking-measurement-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/day-of-week-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/energy-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/feet-and-inches-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/gallon-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/hat-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/height-in-inches-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/horsepower-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/inches-to-fraction-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/land-area-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/leap-year-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/length-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/mattress-size-chart.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/mens-clothing-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/mg-to-ml-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/military-time-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/million-to-billion-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/mpg-to-l-100km-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/passport-photo-pixel-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/pounds-and-ounces-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/power-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/pressure-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/ring-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/screen-resolution-chart.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/shoe-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/speed-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/time-unit-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/time-zone-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/tv-size-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/tv-viewing-distance-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/us-paper-size-chart.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/volume-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/waist-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/weight-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/convert/womens-clothing-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/credit-card-interest-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/currency-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/date-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/days-between-dates-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/discount-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/education-loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/electricity-cost-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/emergency-fund-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/emi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/fd-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/fraction-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/fuel-cost-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/gold-jewellery-price-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/gold-loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/goods-carriage-presumptive-income-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/gratuity-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/gst-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/adjusted-age-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/alcohol-unit-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/asian-bmi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/baby-percentile-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/babys-milk-intake-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/bac-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/birth-control-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/blood-pressure-category-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/blood-type-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/bmr-calculator-all-formulas.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/body-fat-bmi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/body-fat-navy-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/body-frame-size-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/body-shape-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/caffeine-dose-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/child-adult-height-predictor.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/cigarette-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/conception-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/heart-rate-zone-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/hiking-time-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/ideal-weight-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/implantation-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/lean-body-mass-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/luteal-phase-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/macro-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/max-heart-rate-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/net-carbs-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/one-rep-max-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/pace-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/period-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/pregnancy-test-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/pregnancy-weight-gain-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/protein-intake-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/quit-smoking-and-save-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/race-time-predictor.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/reaction-time-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/rep-max-percentage-chart.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/reps-from-weight-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/running-calorie-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/running-pace-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/sleep-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/sleep-debt-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/smoking-recovery-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/sobriety-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/steps-to-calories-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/steps-to-distance-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/sunscreen-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/tdee-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/treadmill-calorie-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/waist-to-height-ratio-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/water-intake-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/weight-loss-calorie-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/weight-loss-goal-date-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/health/weight-loss-percentage-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home-loan-eligibility-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home-loan-prepayment-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/cake-pan-size-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/cat-age-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/coffee-ratio-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/cooking-measurement-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/dog-age-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/dog-food-amount-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/egg-boiling-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/final-grade-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/fuel-consumption-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/grade-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/hours-to-decimal-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/mpg-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/pizza-size-value-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/reading-speed-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/recipe-scaler.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/relationship-days-together-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/rice-water-ratio-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/speaking-time-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/square-footage-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/subscription-cost-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/test-grade-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/tile-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/time-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/time-difference-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/turkey-size-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/unit-price-comparison-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/home/words-per-minute-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/hours-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/hra-exemption-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/income-tax-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/inflation-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/iq-test.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/jee-main-marks-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/korean-name-generator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/korean-saju-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/kpop-mbti-zodiac-compatibility.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/kvp-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/leave-encashment-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/life-expectancy-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/lumpsum-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/maternity-benefit-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/absolute-value-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/area-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/area-of-triangle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/average-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/average-percentage-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/circle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/clock-angle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/coin-flipper.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/cone-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/cylinder-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/decimal-to-fraction-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/degrees-radians-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/descriptive-statistics-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/dice-probability-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/dice-roller-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/exponent-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/factorial-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/gcd-lcm-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/iq-percentile-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/law-of-sines-cosines-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/linear-equation-solver.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/linear-regression-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/logarithm-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/long-multiplication-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/lottery-odds-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/matrix-determinant-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/matrix-inverse-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/matrix-multiplication-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/modulo-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/monty-hall-problem-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/number-base-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/number-to-words-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/percent-difference-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/percent-error-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/percentile-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/perimeter-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/permutation-combination-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/pie-chart-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/prime-factorization-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/prime-number-checker.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/probability-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/proportion-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/quadratic-equation-solver.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/random-number-generator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/ratio-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/rectangle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/right-triangle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/roman-numeral-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/rounding-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/scientific-notation-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/significant-figures-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/slope-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/sphere-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/standard-deviation-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/surface-area-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/system-of-equations-2x2-solver.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/system-of-equations-solver.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/trapezoid-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/triangle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/trigonometry-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/unit-circle-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/volume-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/weighted-average-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/math/z-score-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/mbti-compatibility.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/annual-income-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/apr-to-apy-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/budget-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/credit-utilization-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/daily-compound-interest-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/debt-consolidation-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/dividend-yield-payout-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/down-payment-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/millionaire-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/price-per-square-foot-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/prorated-rent-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/rate-of-return-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/rent-split-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/retirement-fund-needed-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/roi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/rule-of-72-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/salary-per-second-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/savings-rate-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/simple-interest-loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/wedding-budget-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/money/what-if-i-had-invested-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/net-worth-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/nit-75-percent-eligibility-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/nsc-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/nta-percentile-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/ovulation-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/percentage-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/percentage-change-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/personal-loan-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/personality-test.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/post-office-mis-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/post-office-time-deposit-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/ppf-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/pregnancy-due-date-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/presumptive-tax-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/rd-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/rent-vs-buy-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/retirement-corpus-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/retirement-savings-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/root-exponent-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/salary-hike-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/salary-in-hand-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/savings-goal-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/density-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/force-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/ideal-gas-law-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/kinetic-energy-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/molarity-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/ohms-law-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/science/temperature-converter-scientific.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/scientific-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/scss-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/section-80c-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/sip-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/split-bill-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/step-up-sip-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/stopwatch.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/sukanya-samriddhi-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/swp-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/tds-on-property-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/tech/byte-unit-converter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/tech/random-password-generator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/travel-budget-calculator.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ],
+  "/hi/word-counter.html": [
+   [
+    "</head>",
+    "<style>html:not(#rd0) body.rd h1 b,html:not(#rd0) body.rd h1 em{padding-bottom:.25em}</style></head>"
+   ]
+  ]
+ },
+ "footer_sub": [
+  [
+   "<a href=\"./\">सभी कैलकुलेटर</a>",
+   "<a href=\"/hi/\">सभी कैलकुलेटर</a> · <a href=\"/in/\" hreflang=\"en-IN\">भारत के कैलकुलेटर (English)</a>"
+  ]
+ ],
+ "folds_default": [
+  [
+   "आधिकारिक वेबसाइट",
+   [
+    [
+     "आयकर विभाग",
+     "https://www.incometaxindia.gov.in/"
+    ],
+    [
+     "EPFO",
+     "https://www.epfindia.gov.in/"
+    ]
+   ]
+  ],
+  [
+   "बचत और बैंक",
+   [
+    [
+     "भारतीय रिज़र्व बैंक (RBI)",
+     "https://www.rbi.org.in/"
+    ],
+    [
+     "इंडिया पोस्ट",
+     "https://www.indiapost.gov.in/"
+    ]
+   ]
+  ],
+  [
+   "सरकारी योजनाएँ",
+   [
+    [
+     "myScheme — योजना खोजें",
+     "https://www.myscheme.gov.in/"
+    ],
+    [
+     "PFRDA (NPS, अटल पेंशन)",
+     "https://www.pfrda.org.in/"
+    ]
+   ]
+  ]
+ ],
+ "categories": [
+  {
+   "id": "gw",
+   "slug": "salary-and-jobs",
+   "name": "सैलरी और नौकरी",
+   "icon": "ic-gw.svg",
+   "scope": "local",
+   "desc": "CTC से इन-हैंड सैलरी, ग्रेच्युटी, HRA छूट, सैलरी हाइक और लीव इनकैशमेंट — अपने आँकड़े डालकर देखें।",
+   "about": "CTC में से हर महीने हाथ में कितना आएगा, सैलरी बढ़ने पर असल में कितना फ़र्क़ पड़ेगा, नौकरी छोड़ने पर ग्रेच्युटी और बची छुट्टियों का कितना पैसा बनेगा और HRA पर कितनी छूट मिलेगी — यहाँ सब एक जगह है।",
+   "ex": "ग्रेच्युटी, HRA",
+   "subcats": [
+    [
+     "इन-हैंड सैलरी",
+     "in-hand|annual-income|per-second"
+    ],
+    [
+     "सैलरी हाइक",
+     "hike"
+    ],
+    [
+     "ग्रेच्युटी और छुट्टी",
+     "gratuity|leave"
+    ],
+    [
+     "HRA",
+     "hra"
+    ],
+    [
+     "काम के घंटे",
+     "hours"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "वेतन के नियम",
+     [
+      [
+       "श्रम एवं रोज़गार मंत्रालय",
+       "https://labour.gov.in/"
+      ],
+      [
+       "EPFO",
+       "https://www.epfindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "सैलरी पर टैक्स",
+     [
+      [
+       "आयकर विभाग",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "आयकर ई-फ़ाइलिंग",
+       "https://www.incometax.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "सरकारी योजनाएँ",
+     [
+      [
+       "myScheme — योजना खोजें",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "slug": "income-tax-and-gst",
+   "name": "इनकम टैक्स और GST",
+   "icon": "ic-tax.svg",
+   "scope": "local",
+   "desc": "नई और पुरानी टैक्स व्यवस्था में इनकम टैक्स, धारा 80C, एडवांस टैक्स, कैपिटल गेन, प्रॉपर्टी पर TDS और GST।",
+   "about": "नई और पुरानी व्यवस्था में कितना टैक्स बनेगा, 80C से कितना बचेगा, एडवांस टैक्स की किस्त कब और कितनी, शेयर-म्यूचुअल फ़ंड बेचने पर कैपिटल गेन टैक्स, और किसी क़ीमत में GST जोड़ना या निकालना।",
+   "ex": "इनकम टैक्स, GST, 80C",
+   "subcats": [
+    [
+     "इनकम टैक्स",
+     "income-tax|advance|80c"
+    ],
+    [
+     "कैपिटल गेन",
+     "capital-gains"
+    ],
+    [
+     "TDS",
+     "tds"
+    ],
+    [
+     "GST",
+     "gst"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "इनकम टैक्स",
+     [
+      [
+       "आयकर विभाग",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "आयकर ई-फ़ाइलिंग",
+       "https://www.incometax.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "GST",
+     [
+      [
+       "GST पोर्टल",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "बैंक",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "benefits",
+   "slug": "government-schemes",
+   "name": "सरकारी योजनाएँ",
+   "icon": "ic-benefit.svg",
+   "scope": "local",
+   "desc": "केंद्र सरकार की प्रमुख योजनाएँ — क्या मिलता है, कौन पात्र है और कहाँ आवेदन करें।",
+   "about": "परिवार, किसान, बेटी, बुज़ुर्ग और कामगारों के लिए केंद्र सरकार की प्रमुख योजनाओं की सूची। आवेदन हमेशा आधिकारिक पोर्टल पर ही करें।",
+   "ex": "पीएम-किसान",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "योजना खोजें",
+     [
+      [
+       "myScheme — योजना खोजें",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "पेंशन",
+     [
+      [
+       "PFRDA (NPS, अटल पेंशन)",
+       "https://www.pfrda.org.in/"
+      ]
+     ]
+    ],
+    [
+     "बचत योजनाएँ",
+     [
+      [
+       "इंडिया पोस्ट",
+       "https://www.indiapost.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "estate",
+   "slug": "home-loan-and-property",
+   "name": "होम लोन और प्रॉपर्टी",
+   "icon": "ic-estate.svg",
+   "scope": "local",
+   "desc": "सैलरी पर कितना होम लोन मिलेगा, प्रीपेमेंट से कितना ब्याज बचेगा, किराया या ख़रीद, और ज़मीन का क्षेत्रफल।",
+   "about": "घर ख़रीदने से पहले के हिसाब: कितना होम लोन मिल सकता है, डाउन पेमेंट कितना चाहिए, बीच में पैसे चुकाने से कितना ब्याज बचता है, किराए पर रहना सस्ता है या घर लेना, और कमरे या ज़मीन का क्षेत्रफल।",
+   "ex": "होम लोन, ज़मीन",
+   "subcats": [
+    [
+     "होम लोन",
+     "home-loan|down-payment"
+    ],
+    [
+     "किराया",
+     "rent"
+    ],
+    [
+     "ज़मीन और क्षेत्रफल",
+     "land|square"
+    ],
+    [
+     "टाइल",
+     "tile"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "होम लोन",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "प्रॉपर्टी पर टैक्स",
+     [
+      [
+       "आयकर विभाग",
+       "https://www.incometaxindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "योजनाएँ",
+     [
+      [
+       "myScheme — योजना खोजें",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "save",
+   "slug": "savings-and-retirement",
+   "name": "बचत और रिटायरमेंट",
+   "icon": "ic-save.svg",
+   "scope": "local",
+   "desc": "PPF, FD, RD, सुकन्या समृद्धि, पोस्ट ऑफ़िस की योजनाएँ, चक्रवृद्धि ब्याज और रिटायरमेंट फ़ंड।",
+   "about": "PPF, FD, RD, NSC, किसान विकास पत्र, वरिष्ठ नागरिक बचत योजना, पोस्ट ऑफ़िस मासिक आय योजना और सुकन्या समृद्धि में मैच्योरिटी पर कितना मिलेगा — साथ में रिटायरमेंट फ़ंड, बचत लक्ष्य और इमरजेंसी फ़ंड का हिसाब।",
+   "ex": "PPF, FD, RD",
+   "subcats": [
+    [
+     "PPF और पोस्ट ऑफ़िस",
+     "ppf|post-office|nsc|kvp|scss"
+    ],
+    [
+     "FD और RD",
+     "/fd-|/rd-"
+    ],
+    [
+     "सुकन्या",
+     "sukanya"
+    ],
+    [
+     "ब्याज",
+     "interest|rule-of|apr"
+    ],
+    [
+     "रिटायरमेंट",
+     "retire"
+    ],
+    [
+     "लक्ष्य",
+     "goal|emergency|net-worth|millionaire|savings-rate"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "छोटी बचत योजनाएँ",
+     [
+      [
+       "इंडिया पोस्ट",
+       "https://www.indiapost.gov.in/"
+      ],
+      [
+       "राष्ट्रीय बचत संस्थान",
+       "https://www.nsiindia.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "PF और पेंशन",
+     [
+      [
+       "EPFO",
+       "https://www.epfindia.gov.in/"
+      ],
+      [
+       "PFRDA (NPS, अटल पेंशन)",
+       "https://www.pfrda.org.in/"
+      ]
+     ]
+    ],
+    [
+     "बैंक जमा",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "money",
+   "slug": "loans-and-budget",
+   "name": "लोन, EMI और बजट",
+   "icon": "ic-money.svg",
+   "scope": "local",
+   "desc": "किसी भी लोन की EMI, पर्सनल, गोल्ड और एजुकेशन लोन, क्रेडिट कार्ड का ब्याज, महँगाई और महीने का बजट।",
+   "about": "लोन की मासिक किस्त और कुल ब्याज, गोल्ड लोन में कितना पैसा मिलेगा, क्रेडिट कार्ड का बिल पूरा न भरने पर कितना ब्याज लगेगा, महँगाई से पैसे की क़ीमत कितनी घटेगी, और सैलरी को ख़र्च-बचत में कैसे बाँटें।",
+   "ex": "EMI, गोल्ड लोन",
+   "subcats": [
+    [
+     "EMI और लोन",
+     "emi|loan"
+    ],
+    [
+     "क्रेडिट कार्ड",
+     "credit"
+    ],
+    [
+     "बजट और महँगाई",
+     "budget|inflation"
+    ],
+    [
+     "क़र्ज़",
+     "debt"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "लोन और कार्ड",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "शिकायत",
+     [
+      [
+       "RBI — शिकायत दर्ज करें",
+       "https://cms.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "योजनाएँ",
+     [
+      [
+       "myScheme — योजना खोजें",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "biz",
+   "slug": "business-and-self-employed",
+   "name": "बिज़नेस और प्रोफ़ेशनल",
+   "icon": "ic-biz.svg",
+   "scope": "local",
+   "desc": "छोटे कारोबार, प्रोफ़ेशनल और माल वाहन मालिकों के लिए प्रिज़म्प्टिव (अनुमानित) आय और टैक्स।",
+   "about": "दुकानदार, फ़्रीलांसर, डॉक्टर-वकील जैसे प्रोफ़ेशनल और ट्रक या माल वाहन चलाने वालों के लिए: प्रिज़म्प्टिव टैक्स योजना में आय कितनी मानी जाएगी।",
+   "ex": "प्रिज़म्प्टिव टैक्स",
+   "subcats": [],
+   "examples": [],
+   "folds": [
+    [
+     "टैक्स",
+     [
+      [
+       "आयकर विभाग",
+       "https://www.incometaxindia.gov.in/"
+      ],
+      [
+       "GST पोर्टल",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "ई-फ़ाइलिंग",
+     [
+      [
+       "आयकर ई-फ़ाइलिंग",
+       "https://www.incometax.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "बैंक",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "car",
+   "slug": "cars-and-fuel",
+   "name": "कार और पेट्रोल",
+   "icon": "ic-car.svg",
+   "scope": "local",
+   "desc": "कार की ऑन-रोड क़ीमत, कार लोन की EMI, पेट्रोल-डीज़ल का ख़र्च और माइलेज।",
+   "about": "एक्स-शोरूम क़ीमत से ऑन-रोड क़ीमत, कार लोन की किस्त, सफ़र में पेट्रोल-डीज़ल का ख़र्च और गाड़ी का असली माइलेज निकालें।",
+   "ex": "माइलेज, पेट्रोल",
+   "subcats": [
+    [
+     "ऑन-रोड क़ीमत",
+     "on-road"
+    ],
+    [
+     "कार लोन",
+     "car-loan"
+    ],
+    [
+     "पेट्रोल और माइलेज",
+     "fuel|mpg"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "गाड़ी",
+     [
+      [
+       "परिवहन सेवा",
+       "https://parivahan.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "लोन",
+     [
+      [
+       "भारतीय रिज़र्व बैंक (RBI)",
+       "https://www.rbi.org.in/"
+      ]
+     ]
+    ],
+    [
+     "GST",
+     [
+      [
+       "GST पोर्टल",
+       "https://www.gst.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "tools",
+   "slug": "everyday-tools",
+   "name": "रोज़मर्रा के टूल",
+   "icon": "ic-tools.svg",
+   "scope": "local",
+   "desc": "उम्र, सोने के गहनों की क़ीमत, बिजली का ख़र्च, डिस्काउंट, मुद्रा, तारीख़ और रसोई के हिसाब।",
+   "about": "रोज़ काम आने वाले टूल: जन्मतिथि से उम्र, मेकिंग चार्ज के साथ गहनों की क़ीमत, बिजली का ख़र्च, डिस्काउंट, डॉलर-रुपया, दो तारीख़ों के बीच के दिन, बिल बाँटना और रसोई की नाप।",
+   "ex": "उम्र, सोना",
+   "subcats": [
+    [
+     "तारीख़ और समय",
+     "age-calc|date|days|time|stopwatch|countdown|hours"
+    ],
+    [
+     "ख़रीदारी",
+     "discount|gold|split|price|subscription|currency"
+    ],
+    [
+     "बिजली",
+     "electricity"
+    ],
+    [
+     "रसोई",
+     "cook|recipe|rice|egg|cake|coffee|pizza|turkey"
+    ],
+    [
+     "पढ़ना-लिखना",
+     "word|speaking|reading"
+    ],
+    [
+     "पालतू जानवर",
+     "dog|cat-age"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "exam",
+   "slug": "exams-and-results",
+   "name": "परीक्षा और एडमिशन",
+   "icon": "ic-exam.svg",
+   "scope": "local",
+   "desc": "NIT की 75% शर्त, JEE Main के अंक, NTA पर्सेंटाइल, बोर्ड प्रतिशत और ग्रेड।",
+   "about": "NIT-IIIT एडमिशन के लिए 12वीं में 75% की शर्त पूरी होती है या नहीं, JEE Main में सही-ग़लत जवाबों से कितने अंक बनेंगे, NTA पर्सेंटाइल कैसे निकलता है और पास होने के लिए फ़ाइनल में कितने अंक चाहिए।",
+   "ex": "JEE, NIT 75%",
+   "subcats": [
+    [
+     "JEE और NIT",
+     "jee|nit-"
+    ],
+    [
+     "पर्सेंटाइल",
+     "percentile"
+    ],
+    [
+     "ग्रेड",
+     "grade"
+    ]
+   ],
+   "examples": [],
+   "exam": true,
+   "folds": [
+    [
+     "परीक्षा एजेंसी",
+     [
+      [
+       "NTA",
+       "https://nta.ac.in/"
+      ]
+     ]
+    ],
+    [
+     "स्कूल बोर्ड",
+     [
+      [
+       "CBSE",
+       "https://www.cbse.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "योजनाएँ",
+     [
+      [
+       "myScheme — योजना खोजें",
+       "https://www.myscheme.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "stock",
+   "slug": "mutual-funds-and-sip",
+   "name": "म्यूचुअल फ़ंड और SIP",
+   "icon": "ic-stock.svg",
+   "scope": "common",
+   "desc": "SIP, स्टेप-अप SIP, लम्पसम, SWP, CAGR और ROI — निवेश कितना बन सकता है, देखें।",
+   "about": "हर महीने की SIP, एकमुश्त निवेश, हर महीने पैसे निकालने (SWP) और सालाना रिटर्न (CAGR) का हिसाब। म्यूचुअल फ़ंड निवेश बाज़ार के जोखिम के अधीन है; पिछला रिटर्न आगे की गारंटी नहीं है।",
+   "ex": "SIP, लम्पसम, SWP",
+   "subcats": [
+    [
+     "SIP",
+     "sip"
+    ],
+    [
+     "लम्पसम",
+     "lumpsum|what-if"
+    ],
+    [
+     "SWP",
+     "swp"
+    ],
+    [
+     "रिटर्न",
+     "cagr|roi|return|dividend"
+    ]
+   ],
+   "examples": [],
+   "folds": [
+    [
+     "म्यूचुअल फ़ंड",
+     [
+      [
+       "AMFI",
+       "https://www.amfiindia.com/"
+      ]
+     ]
+    ],
+    [
+     "शेयर बाज़ार",
+     [
+      [
+       "SEBI",
+       "https://www.sebi.gov.in/"
+      ]
+     ]
+    ],
+    [
+     "मुनाफ़े पर टैक्स",
+     [
+      [
+       "आयकर विभाग",
+       "https://www.incometaxindia.gov.in/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "health",
+   "slug": "health-and-fitness",
+   "name": "सेहत और फ़िटनेस",
+   "icon": "ic-health.svg",
+   "scope": "common",
+   "desc": "BMI, कैलोरी, आदर्श वज़न, ब्लड प्रेशर, नींद, दौड़ और वज़न घटाने के टूल।",
+   "about": "BMI, रोज़ की कैलोरी, प्रोटीन, पानी, नींद, हार्ट रेट, दौड़ने की गति और वज़न घटाने का हिसाब। नतीजे सिर्फ़ जानकारी के लिए हैं और डॉक्टर की सलाह की जगह नहीं लेते।",
+   "ex": "BMI, कैलोरी, नींद",
+   "subcats": [
+    [
+     "वज़न और BMI",
+     "bmi|weight|body|waist|lean"
+    ],
+    [
+     "कैलोरी और खाना",
+     "calorie|macro|protein|carbs|tdee|bmr|water|caffeine"
+    ],
+    [
+     "दौड़ और जिम",
+     "run|pace|race|rep|heart|steps|treadmill|hiking"
+    ],
+    [
+     "नींद",
+     "sleep"
+    ],
+    [
+     "धूम्रपान और शराब",
+     "smok|cigar|alcohol|bac-|sobriety"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "baby",
+   "slug": "pregnancy-and-kids",
+   "name": "गर्भावस्था और बच्चे",
+   "icon": "ic-baby.svg",
+   "scope": "common",
+   "desc": "ड्यू डेट, ओव्यूलेशन, पीरियड, मातृत्व लाभ और बच्चे की ग्रोथ।",
+   "about": "डिलीवरी की संभावित तारीख़, ओव्यूलेशन और अगला पीरियड, टेस्ट कब करें, मातृत्व अवकाश का पैसा, और बच्चे की लंबाई-वज़न व दूध की मात्रा।",
+   "ex": "ड्यू डेट, पीरियड",
+   "subcats": [
+    [
+     "गर्भावस्था",
+     "pregnan|due-date|conception|implant"
+    ],
+    [
+     "पीरियड और ओव्यूलेशन",
+     "period|ovulation|luteal|birth-control"
+    ],
+    [
+     "बच्चा",
+     "baby|child|adjusted|blood"
+    ],
+    [
+     "मातृत्व लाभ",
+     "maternity"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "math",
+   "slug": "math-and-statistics",
+   "name": "गणित और सांख्यिकी",
+   "icon": "ic-math.svg",
+   "scope": "common",
+   "desc": "प्रतिशत, भिन्न, औसत, क्षेत्रफल, आयतन, समीकरण और त्रिकोणमिति — स्टेप के साथ।",
+   "about": "स्कूल और रोज़ के काम का गणित: प्रतिशत, भिन्न, HCF-LCM, औसत, क्षेत्रफल, आयतन, समीकरण, त्रिकोणमिति, प्रायिकता और सांख्यिकी।",
+   "ex": "प्रतिशत, भिन्न",
+   "subcats": [
+    [
+     "प्रतिशत और अनुपात",
+     "percent|ratio|proportion"
+    ],
+    [
+     "ज्यामिति",
+     "area|circle|triangle|cone|cylinder|sphere|volume|perimeter|rectangle|trapezoid|surface"
+    ],
+    [
+     "बीजगणित",
+     "equation|matrix|logarithm|exponent|absolute|slope"
+    ],
+    [
+     "संख्याएँ",
+     "fraction|gcd|prime|factor|roman|round|number|modulo|decimal"
+    ],
+    [
+     "सांख्यिकी",
+     "average|deviation|statistic|z-score|regression|probab|permutation|odds"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "sci",
+   "slug": "science-and-engineering",
+   "name": "विज्ञान और इंजीनियरिंग",
+   "icon": "ic-sci.svg",
+   "scope": "common",
+   "desc": "ओम का नियम, घनत्व, बल, गतिज ऊर्जा, मोलरता और आदर्श गैस समीकरण।",
+   "about": "भौतिकी और रसायन के सूत्र: अपने मान डालें और हल देखें।",
+   "ex": "ओम का नियम",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "tech",
+   "slug": "it-and-development",
+   "name": "IT और डेवलपमेंट",
+   "icon": "ic-tech.svg",
+   "scope": "common",
+   "desc": "KB-MB-GB बदलना और मज़बूत पासवर्ड बनाना।",
+   "about": "डेटा साइज़ बदलने और सुरक्षित पासवर्ड बनाने के टूल। पासवर्ड आपके ब्राउज़र में ही बनता है।",
+   "ex": "MB से GB, पासवर्ड",
+   "subcats": [],
+   "examples": []
+  },
+  {
+   "id": "conv",
+   "slug": "unit-converters",
+   "name": "यूनिट कन्वर्टर",
+   "icon": "ic-conv.svg",
+   "scope": "common",
+   "desc": "लंबाई, वज़न, तापमान, क्षेत्रफल, जूते-कपड़ों के साइज़ और टाइम ज़ोन बदलें।",
+   "about": "cm से फ़ीट-इंच, kg से पाउंड, लीटर से गैलन, जूते और कपड़ों के देश-विदेश के साइज़, और दुनिया के शहरों का समय।",
+   "ex": "cm, फ़ीट, kg",
+   "subcats": [
+    [
+     "लंबाई और क्षेत्रफल",
+     "length|height|inch|area"
+    ],
+    [
+     "वज़न और आयतन",
+     "weight|pound|volume|gallon|cooking|mg-to"
+    ],
+    [
+     "कपड़े-जूते",
+     "cloth|shoe|ring|hat|bra|waist"
+    ],
+    [
+     "समय",
+     "time|day-of|leap"
+    ],
+    [
+     "स्क्रीन और काग़ज़",
+     "paper|screen|tv|aspect|photo"
+    ],
+    [
+     "ऊर्जा और दबाव",
+     "energy|power|pressure|horse|speed"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "games",
+   "slug": "tests-and-fun",
+   "name": "टेस्ट और मनोरंजन",
+   "icon": "ic-games.svg",
+   "scope": "common",
+   "desc": "16 पर्सनैलिटी टेस्ट, IQ टेस्ट, आपका कोरियाई नाम, कोरियाई साजू और सिक्का-पासा।",
+   "about": "मनोरंजन के लिए टेस्ट और टूल: 16 पर्सनैलिटी टाइप, IQ के सवाल, MBTI कम्पैटिबिलिटी, कोरियाई नाम और साजू। नतीजे मनोरंजन के लिए हैं, किसी विशेषज्ञ की जाँच नहीं।",
+   "ex": "पर्सनैलिटी, IQ",
+   "subcats": [
+    [
+     "टेस्ट",
+     "personality|iq|mbti"
+    ],
+    [
+     "कोरियाई",
+     "korean|kpop"
+    ],
+    [
+     "सिक्का और पासा",
+     "coin|dice"
+    ]
+   ],
+   "examples": []
+  },
+  {
+   "id": "ai",
+   "slug": "ai-and-business",
+   "name": "AI और कंपनी",
+   "icon": "ic-ai.svg",
+   "scope": "common",
+   "desc": "AI के ख़र्च और कंपनियों के हिसाब से जुड़े टूल।",
+   "about": "AI API के ख़र्च और कंपनियों के हिसाब के टूल अभी अंग्रेज़ी में हैं।",
+   "ex": "AI ख़र्च",
+   "subcats": [],
+   "examples": []
+  }
+ ],
+ "seasons": [
+  {
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "title": "साल का आख़िरी टैक्स और JEE का समय",
+   "sd": "31 मार्च से पहले काम आने वाले हिसाब",
+   "items": [
+    "/hi/presumptive-tax-calculator.html",
+    "/hi/nit-75-percent-eligibility-calculator.html",
+    "/hi/gratuity-calculator.html",
+    "/hi/benefits/"
+   ]
+  },
+  {
+   "months": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "title": "नया वित्त वर्ष और कॉलेज एडमिशन",
+   "sd": "अप्रैल से जुलाई के बीच काम आने वाले हिसाब",
+   "items": [
+    "/hi/nit-75-percent-eligibility-calculator.html",
+    "/hi/presumptive-tax-calculator.html",
+    "/hi/benefits/",
+    "/hi/scientific-calculator.html"
+   ]
+  },
+  {
+   "months": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": "त्योहार और छुट्टियों का समय",
+   "sd": "त्योहार, सफ़र और बोनस के महीनों के हिसाब",
+   "items": [
+    "/hi/currency-converter.html",
+    "/hi/gratuity-calculator.html",
+    "/hi/personality-test.html",
+    "/hi/benefits/"
+   ]
+  }
+ ],
+ "pick": {
+  "title": "क्या आप NIT की 75% शर्त पूरी करते हैं?",
+  "text": "अपने 12वीं के अंक डालें और तुरंत देखें कि NIT, IIIT में एडमिशन की 75% वाली शर्त पूरी होती है या नहीं।",
+  "href": "/hi/nit-75-percent-eligibility-calculator.html",
+  "sec": "इस हफ़्ते का टूल",
+  "sd": "JEE की तैयारी करने वालों के लिए",
+  "omr_title": "OMR शीट"
+ },
+ "topics": [
+  {
+   "name": "सैलरी और टैक्स",
+   "icon": "ic-gw.svg",
+   "items": [
+    "/hi/gratuity-calculator.html",
+    "/hi/presumptive-tax-calculator.html",
+    "/hi/salary-in-hand-calculator.html",
+    "/hi/income-tax-calculator.html"
+   ]
+  },
+  {
+   "name": "बचत और योजनाएँ",
+   "icon": "ic-save.svg",
+   "items": [
+    "/hi/benefits/",
+    "/hi/ppf-calculator.html",
+    "/hi/sip-calculator.html",
+    "/hi/sukanya-samriddhi-calculator.html"
+   ]
+  },
+  {
+   "name": "लोन और EMI",
+   "icon": "ic-money.svg",
+   "items": [
+    "/hi/emi-calculator.html",
+    "/hi/home-loan-eligibility-calculator.html",
+    "/hi/car-loan-calculator.html",
+    "/hi/gold-loan-calculator.html"
+   ]
+  },
+  {
+   "name": "पढ़ाई",
+   "icon": "ic-exam.svg",
+   "items": [
+    "/hi/nit-75-percent-eligibility-calculator.html",
+    "/hi/scientific-calculator.html",
+    "/hi/jee-main-marks-calculator.html",
+    "/hi/percentage-calculator.html"
+   ]
+  },
+  {
+   "name": "माँ और बच्चा",
+   "icon": "ic-baby.svg",
+   "items": [
+    "/hi/pregnancy-due-date-calculator.html",
+    "/hi/ovulation-calculator.html",
+    "/hi/maternity-benefit-calculator.html",
+    "/hi/health/baby-percentile-calculator.html"
+   ]
+  },
+  {
+   "name": "टेस्ट",
+   "icon": "ic-games.svg",
+   "items": [
+    "/hi/personality-test.html",
+    "/hi/iq-test.html",
+    "/hi/mbti-compatibility.html",
+    "/hi/korean-name-generator.html"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "title": "नौकरी छोड़ने पर",
+   "items": [
+    "/hi/gratuity-calculator.html",
+    "/hi/leave-encashment-calculator.html",
+    "/hi/salary-hike-calculator.html"
+   ]
+  },
+  {
+   "title": "सैलरी और टैक्स",
+   "items": [
+    "/hi/salary-in-hand-calculator.html",
+    "/hi/income-tax-calculator.html",
+    "/hi/hra-exemption-calculator.html",
+    "/hi/section-80c-calculator.html"
+   ]
+  },
+  {
+   "title": "कारोबार का टैक्स",
+   "items": [
+    "/hi/presumptive-tax-calculator.html",
+    "/hi/goods-carriage-presumptive-income-calculator.html",
+    "/hi/advance-tax-calculator.html",
+    "/hi/gst-calculator.html"
+   ]
+  },
+  {
+   "title": "घर ख़रीदना",
+   "items": [
+    "/hi/home-loan-eligibility-calculator.html",
+    "/hi/emi-calculator.html",
+    "/hi/home-loan-prepayment-calculator.html",
+    "/hi/tds-on-property-calculator.html"
+   ]
+  },
+  {
+   "title": "निवेश",
+   "items": [
+    "/hi/sip-calculator.html",
+    "/hi/step-up-sip-calculator.html",
+    "/hi/lumpsum-calculator.html",
+    "/hi/swp-calculator.html"
+   ]
+  },
+  {
+   "title": "कार ख़रीदना",
+   "items": [
+    "/hi/car-on-road-price-calculator.html",
+    "/hi/car-loan-calculator.html",
+    "/hi/fuel-cost-calculator.html"
+   ]
+  },
+  {
+   "title": "JEE और NIT",
+   "items": [
+    "/hi/nit-75-percent-eligibility-calculator.html",
+    "/hi/jee-main-marks-calculator.html",
+    "/hi/nta-percentile-calculator.html",
+    "/hi/board-percentage-jee-rank-calculator.html"
+   ]
+  },
+  {
+   "title": "माँ बनने की तैयारी",
+   "items": [
+    "/hi/ovulation-calculator.html",
+    "/hi/pregnancy-due-date-calculator.html",
+    "/hi/maternity-benefit-calculator.html"
+   ]
+  },
+  {
+   "title": "बेटी के लिए बचत",
+   "items": [
+    "/hi/sukanya-samriddhi-calculator.html",
+    "/hi/ppf-calculator.html",
+    "/hi/fd-calculator.html"
+   ]
+  },
+  {
+   "title": "रिटायरमेंट",
+   "items": [
+    "/hi/retirement-corpus-calculator.html",
+    "/hi/scss-calculator.html",
+    "/hi/post-office-mis-calculator.html"
+   ]
+  }
+ ],
+ "s": {
+  "all": "सभी",
+  "all_title": "सभी श्रेणियाँ",
+  "more": "और",
+  "close": "बंद करें",
+  "home": "होम",
+  "search_ph": "खोजें: EMI, SIP, GST",
+  "search_main_ph": "जैसे: EMI, ग्रेच्युटी, SIP",
+  "search_cat_ph": "खोजें: {ex}",
+  "search_btn": "खोजें",
+  "see_subcats": "प्रकार देखें",
+  "no_result": "अभी यहाँ कुछ नहीं मिला।",
+  "main_h1_html": "मुफ़्त <em>ऑनलाइन कैलकुलेटर</em>",
+  "main_lead": "सैलरी, टैक्स, EMI, SIP, PPF से लेकर सेहत और पढ़ाई तक — हिन्दी में, मुफ़्त और बिना साइन-अप के।",
+  "cnt_calcs": "कैलकुलेटर",
+  "cnt_exams": "आंसर-की",
+  "cnt_year": "नई दरें आते ही बदलेंगी",
+  "mo_aria": "कैसे इस्तेमाल करें",
+  "mo_steps": [
+   "स्टेप 1",
+   "स्टेप 2",
+   "स्टेप 3"
+  ],
+  "mo_t1": "अपने आँकड़े डालें।",
+  "mo_f1a": "महीने की सैलरी (₹)",
+  "mo_f1a_v": 75000,
+  "mo_f1b": "साल",
+  "mo_t2": "नतीजा तुरंत देखें।",
+  "mo_f2": "पूरा हिसाब लाइन-दर-लाइन",
+  "mo_t3": "सेव करें, तुलना करें, ऐप लगाएँ।",
+  "mo_f3a": "⤓ श्रेणी का ऐप",
+  "mo_f3a_v": "बिना इंटरनेट भी",
+  "mo_f3b": "☆ सेव किए",
+  "mo_f3b_v": "इसी फ़ोन में",
+  "sec_new": "हाल में अपडेट किए",
+  "sec_new_sd": "जिन्हें हमने सबसे हाल में जाँचा",
+  "sec_top": "ज़्यादा काम आने वाले",
+  "sec_top_sd": "मुफ़्त, बिना साइन-अप।",
+  "sec_topic": "विषय से चुनें",
+  "sec_topic_sd": "आपको क्या पता करना है?",
+  "sec_cat": "श्रेणी से खोजें",
+  "sec_cat_sd": "हिन्दी में उपलब्ध सभी श्रेणियाँ",
+  "sec_about": "Hong Life कैलकुलेटर के बारे में",
+  "about": "भारत के कैलकुलेटर आधिकारिक नियमों और दरों पर बने हैं — आयकर विभाग, EPFO, इंडिया पोस्ट और वित्त मंत्रालय की अधिसूचनाएँ। टैक्स, सैलरी और बचत वाले पेजों पर स्रोत लिखा है। सारा हिसाब आपके अपने फ़ोन या कंप्यूटर में होता है और साइन-अप की ज़रूरत नहीं।",
+  "sec_share": "सेव और शेयर करें",
+  "share_lead": "अपनी सूची में सेव करें या किसी को भेजें, ताकि बाद में आसानी से मिल जाए।",
+  "pick_tag": "चुनिंदा",
+  "pick_btn": "अभी देखें →",
+  "use_now": "खोलें →",
+  "use_now_btn": "अभी इस्तेमाल करें",
+  "app_btn": "⤓ ऐप लगाएँ",
+  "fav_btn": "☆ सेव करें",
+  "fav_on": "★ सेव हो गया",
+  "share_btn": "↗ शेयर करें",
+  "copied": "लिंक कॉपी हो गया",
+  "insta_tip": "लिंक कॉपी हो गया — Instagram की स्टोरी या बायो में पेस्ट करें।",
+  "share_names": {
+   "whatsapp": "WhatsApp",
+   "facebook": "Facebook",
+   "telegram": "Telegram",
+   "x": "X",
+   "instagram": "Instagram",
+   "fav": "☆ सेव करें",
+   "copy": "लिंक कॉपी करें",
+   "sms": "SMS",
+   "email": "ईमेल"
+  },
+  "chips_card": [
+   "मुफ़्त",
+   "बिना साइन-अप"
+  ],
+  "chip_top": "चुनिंदा",
+  "uses_default": [
+   "फ़ोन पर झटपट हिसाब",
+   "सेव करके बाद में तुलना करें"
+  ],
+  "sub_default": "अपने आँकड़े डालें और नतीजा तुरंत देखें।",
+  "cat_n": "कैलकुलेटर",
+  "cat_title_n": "ऑनलाइन टूल",
+  "cat_year": "नई दरें आते ही बदलेंगी",
+  "cat_zero": "साइन-अप",
+  "cat_steps": [
+   "अपने आँकड़े डालें",
+   "नतीजा तुरंत देखें",
+   "श्रेणी का ऐप लगाएँ, बिना इंटरनेट भी चलेगा"
+  ],
+  "sub_type": "प्रकार",
+  "sub_ex": "उदाहरण",
+  "tab_all": "सभी",
+  "tab_calc": "कैलकुलेटर",
+  "tab_ex": "तालिका और गाइड",
+  "sort_top": "ज़रूरी पहले",
+  "sort_new": "नए पहले",
+  "sort_az": "नाम से (अ–ह)",
+  "saved_h": "⭐ मेरे सेव किए कैलकुलेटर",
+  "saved_empty": "किसी भी कैलकुलेटर पर ☆ सेव करें दबाएँ, वह यहाँ दिखेगा।",
+  "saved_note": "सिर्फ़ इसी डिवाइस में रहता है।",
+  "other_cats": "दूसरी श्रेणियाँ",
+  "about_cat": "इस श्रेणी के बारे में",
+  "en_more": "इस विषय के और टूल अंग्रेज़ी में देखें →",
+  "en_only": "इस विषय के टूल अभी अंग्रेज़ी में हैं:",
+  "crumb_cat": "श्रेणी",
+  "meta_cat": "श्रेणी",
+  "meta_where": "कहाँ चलेगा",
+  "meta_where_v": "वेब · Android · iPhone · PC",
+  "meta_price": "क़ीमत",
+  "meta_price_v": "मुफ़्त · बिना साइन-अप",
+  "chip_updated": "{y} में अपडेट",
+  "chip_offline": "बिना इंटरनेट भी",
+  "how_h": "कैसे इस्तेमाल करें · 3 स्टेप",
+  "step_lbl": "स्टेप {n}",
+  "step1": "ये भरें: {fields}",
+  "step1_default": "अपने आँकड़े डालें",
+  "step2": "नतीजा तुरंत, लाइन-दर-लाइन देखें",
+  "step3": "सेव करें या शेयर करें",
+  "step_sep": ", ",
+  "flow_now": "(आप यहाँ हैं)",
+  "flow_h": "आगे क्या देखें",
+  "inst_h": "ऐप की तरह लगाएँ",
+  "inst_tabs": [
+   "Android",
+   "iPhone",
+   "PC"
+  ],
+  "inst_android": [
+   "⤓ ऐप लगाएँ दबाएँ (या Chrome के ⋮ मेन्यू में “ऐप इंस्टॉल करें”)",
+   "“इंस्टॉल करें” दबाकर पक्का करें",
+   "होम स्क्रीन पर “{cat}” का आइकन आ जाएगा"
+  ],
+  "inst_iphone": [
+   "यह पेज Safari में खोलें",
+   "शेयर बटन (□↑) दबाएँ",
+   "“होम स्क्रीन में जोड़ें” चुनें"
+  ],
+  "inst_pc": [
+   "Chrome या Edge में एड्रेस बार का इंस्टॉल आइकन दबाएँ",
+   "या मेन्यू में “ऐप इंस्टॉल करें” चुनें",
+   "इसे स्टार्ट मेन्यू या Dock से खोलें"
+  ],
+  "app_note": "इस ऐप में “{cat}” के सभी कैलकुलेटर एक साथ मिलते हैं और एक बार खोलने के बाद बिना इंटरनेट भी चलते हैं।",
+  "similar_h": "मिलते-जुलते कैलकुलेटर",
+  "vis": [
+   "अभी",
+   "आज",
+   "कल"
+  ],
+  "pop_tab": "काम के",
+  "new_tab": "नए",
+  "news_tabs": {
+   "news": "समाचार",
+   "dates": "परीक्षा की तारीख़ें",
+   "notices": "अपडेट"
+  },
+  "g12_notice": "अपडेट",
+  "g12_notice_s": "नया क्या है",
+  "g12_faq": "सवाल-जवाब",
+  "g12_faq_s": "मदद",
+  "g12_req": "कैलकुलेटर माँगें",
+  "g12_req_s": "सुझाव दें",
+  "see_all": "सभी देखें →",
+  "en_lbl": "अंग्रेज़ी",
+  "page_n": "पेज {n}",
+  "notices_h1": "अपडेट",
+  "notices_lead": "इस साइट के वे पेज जिन्हें हमने सबसे हाल में जाँचा, तारीख़ के साथ।",
+  "faq_h1": "अक्सर पूछे जाने वाले सवाल",
+  "faq_lead": "कैलकुलेटर कैसे काम करते हैं — छोटे जवाब।",
+  "faq": [
+   [
+    "क्या ये कैलकुलेटर मुफ़्त हैं?",
+    "हाँ। सभी कैलकुलेटर मुफ़्त हैं और साइन-अप की ज़रूरत नहीं।"
+   ],
+   [
+    "क्या मेरे डाले हुए आँकड़े कहीं भेजे जाते हैं?",
+    "नहीं। हिसाब आपके अपने ब्राउज़र में होता है।"
+   ],
+   [
+    "नियम और दरें कहाँ से ली जाती हैं?",
+    "भारत के नियमों वाले पेजों पर लिखे आधिकारिक स्रोतों से — जैसे आयकर विभाग, EPFO, इंडिया पोस्ट और छोटी बचत योजनाओं की दरों पर वित्त मंत्रालय की अधिसूचनाएँ।"
+   ],
+   [
+    "क्या नतीजे को पक्का आँकड़ा माना जा सकता है?",
+    "नहीं। नतीजे अनुमान हैं, टैक्स, क़ानून या निवेश की सलाह नहीं। अंतिम रक़म संबंधित विभाग, बैंक, अपने नियोक्ता या CA से पक्की करें।"
+   ],
+   [
+    "कैलकुलेटर सेव कैसे करें?",
+    "☆ सेव करें दबाएँ। वह इसी डिवाइस पर “मेरे सेव किए कैलकुलेटर” में दिखेगा।"
+   ],
+   [
+    "ग़लती दिखे तो क्या करें?",
+    "हर पेज के नीचे “त्रुटि की रिपोर्ट करें” लिंक है। वहाँ लिख दें, हम जाँचकर ठीक करेंगे।"
+   ]
+  ],
+  "req_url": "/report-error.html",
+  "share_text": "यह कैलकुलेटर देखिए:"
+ },
+ "exam": {
+  "solve_slug": "solve.html",
+  "essay_slug": "write.html",
+  "home_h1_html": "परीक्षा और एडमिशन: <b>JEE, NIT, पर्सेंटाइल</b>",
+  "home_lead": "JEE Main के अंक, NTA पर्सेंटाइल, NIT की 75% शर्त और बोर्ड प्रतिशत — अपने अंक डालें और तुरंत देखें।",
+  "search_ph": "परीक्षा खोजें: JEE, NEET",
+  "rows": [
+   [
+    "अंक और पात्रता",
+    "links"
+   ]
+  ],
+  "subjects": [],
+  "links": [
+   [
+    "NIT 75% पात्रता",
+    "/hi/nit-75-percent-eligibility-calculator.html"
+   ],
+   [
+    "JEE Main के अंक",
+    "/hi/jee-main-marks-calculator.html"
+   ],
+   [
+    "NTA पर्सेंटाइल",
+    "/hi/nta-percentile-calculator.html"
+   ],
+   [
+    "बोर्ड % और JEE रैंक",
+    "/hi/board-percentage-jee-rank-calculator.html"
+   ],
+   [
+    "NEET (UG) आंसर-की (अंग्रेज़ी)",
+    "/in/exams/neet-ug/"
+   ],
+   [
+    "CLAT आंसर-की (अंग्रेज़ी)",
+    "/in/exams/clat/"
+   ]
+  ],
+  "result_link": "/hi/category/exams-and-results.html",
+  "groups": {
+   "vestibular": "प्रवेश परीक्षा",
+   "outro": "बोर्ड परीक्षा",
+   "licenca": "सरकारी नौकरी",
+   "servidor": "सरकारी नौकरी",
+   "policia": "सरकारी नौकरी",
+   "militar": "सरकारी नौकरी",
+   "professor": "सरकारी नौकरी"
+  },
+  "tabs": [],
+  "ban_new": "नया: {exam} {year} की फ़ाइनल आंसर-की",
+  "ban_sub": "{n} बुकलेट की आधिकारिक आंसर-की",
+  "solve_h": "हिन्दी में आंसर-की",
+  "solve_sd": "NEET (UG) और CLAT की आंसर-की ऊपर दिए लिंक से अंग्रेज़ी में खुलती है।",
+  "latest_h": "हाल में जोड़ी गई परीक्षाएँ",
+  "most_h": "ज़्यादा दी गई",
+  "most_empty": "जब लोग यहाँ परीक्षा जाँचेंगे, सबसे ज़्यादा दी गई परीक्षाएँ दिखेंगी।",
+  "about_h": "इस हिस्से के बारे में",
+  "about": "यहाँ JEE Main, NTA पर्सेंटाइल और NIT की 75% शर्त का हिसाब हिन्दी में है। NEET (UG) और CLAT की आधिकारिक आंसर-की से जवाब जाँचने वाला पेज अभी अंग्रेज़ी में है।",
+  "prep": "तैयारी में",
+  "resolve": "जवाब जाँचें",
+  "write": "✎ लिखें",
+  "year_col": "साल",
+  "files_col": "आंसर-की",
+  "tab_all": "सभी",
+  "essay_tab": "निबंध",
+  "list_h1": "{exam} <b>आंसर-की</b> {y0}–{y1}",
+  "list_title": "{exam} आंसर-की {y0}–{y1}: अपने जवाब ऑनलाइन जाँचें",
+  "list_desc": "{exam} की आधिकारिक फ़ाइनल आंसर-की ({org})। ऑनलाइन OMR शीट पर अपने जवाब भरें और देखें कितने सही हुए।",
+  "chips_org": "{org} · आधिकारिक",
+  "chips_q": "{n} सवाल",
+  "chips_opt": "{n} विकल्प",
+  "chips_days": "मुख्य और दोबारा परीक्षा",
+  "chips_essay": "निबंध",
+  "saved_h": "⭐ मेरी सेव की परीक्षाएँ",
+  "saved_empty": "किसी परीक्षा पर ☆ दबाएँ, वह यहाँ रहेगी। सिर्फ़ इसी डिवाइस में।",
+  "save": "☆ परीक्षा सेव करें",
+  "saved": "★ परीक्षा सेव है",
+  "round_title": "{exam} {year}: पेपर और आंसर-की",
+  "round_desc": "{exam} {year} — {org} की आधिकारिक आंसर-की के साथ।",
+  "round_h1": "{exam} {year} <b>आंसर-की और OMR जाँच</b>",
+  "round_lead": "{exam} {year} की फ़ाइनल आंसर-की ({org})। ▶ दबाने पर आपकी बुकलेट की OMR शीट खुलती है और पूरा करते ही अंक दिखते हैं।",
+  "applied": "परीक्षा {d}",
+  "pick_part": "नीचे अपनी बुकलेट का कोड या सेट चुनें। विषय के आगे ▶ दबाकर OMR शीट भरें; भरते ही जाँच हो जाएगी।",
+  "file_prova": "प्रश्न-पत्र",
+  "file_gab": "आधिकारिक आंसर-की",
+  "file_essay": "निबंध — विषय प्रश्न-पुस्तिका में",
+  "official": "आधिकारिक फ़ाइल",
+  "whole": "▶ पूरा पेपर · {n} सवाल{t}",
+  "map_h": "जवाबों की सूची",
+  "map_hint": "नंबर दबाएँ, जवाब दिखेगा",
+  "map_info": "नंबर दबाकर आधिकारिक जवाब देखें और हल का वीडियो खोजें।",
+  "annulled": "रद्द",
+  "open_item": "हटाया गया",
+  "gab": "जवाब",
+  "vote_h": "पेपर कितना कठिन था?",
+  "vote_note": "आपका वोट इसी डिवाइस में रहता है।",
+  "votes": [
+   "बहुत कठिन",
+   "कठिन",
+   "ठीक-ठाक",
+   "आसान",
+   "बहुत आसान"
+  ],
+  "how_h": "{exam} {year} के बारे में",
+  "how_resolver_h": "“जवाब जाँचें” कैसे काम करता है",
+  "how_resolver": "विषय के आगे ▶ दबाएँ। नई विंडो में OMR शीट और असली समय वाली घड़ी खुलेगी। अपने जवाब भरें; पूरा होने या समय ख़त्म होने पर आधिकारिक आंसर-की से जाँच होगी।",
+  "tri_h": "सिर्फ़ सही जवाब गिनना काफ़ी क्यों नहीं",
+  "tri": "जिन परीक्षाओं में स्कोर स्केल होता है, वहाँ हर सवाल की कठिनाई गिनी जाती है। इसलिए हम विषय के हिसाब से सही जवाब दिखाते हैं।",
+  "faq": [
+   [
+    "आंसर-की कहाँ से ली गई है?",
+    "आधिकारिक फ़ाइनल आंसर-की ({org}) से। रद्द सवाल सभी के लिए सही माने जाते हैं; हटाए गए सवाल नहीं गिने जाते।"
+   ],
+   [
+    "क्या सिर्फ़ एक विषय जाँच सकते हैं?",
+    "हाँ। हर विषय का अपना ▶ बटन है।"
+   ],
+   [
+    "क्या प्रश्न-पत्र यहाँ मिलेगा?",
+    "नहीं। हम आधिकारिक फ़ाइलों ({org}) का लिंक देते हैं। अपनी प्रश्न-पुस्तिका पास रखें।"
+   ]
+  ],
+  "other_years": "{exam} — दूसरे साल",
+  "see_also": "यह भी देखें",
+  "src": "स्रोत: {org} — आधिकारिक फ़ाइनल आंसर-की। फ़ाइलें आधिकारिक वेबसाइट से खुलती हैं।",
+  "lang_choice": "भाषा का हिस्सा",
+  "lang_opts": {},
+  "r_title": "{exam} {year} · {part}",
+  "r_pause": "रोकें",
+  "r_resume": "जारी रखें",
+  "r_side": "⧉ साथ-साथ",
+  "r_newtab": "नए टैब में खोलें",
+  "r_close": "✕ बंद करें",
+  "r_finish": "पूरा करें",
+  "r_card": "OMR शीट",
+  "r_card_hint": "अपनी पुस्तिका वाले जवाब भरें। हटाने के लिए दोबारा दबाएँ। समय ख़त्म होते ही जाँच हो जाएगी।",
+  "r_done": "सभी सवालों के जवाब हो गए!",
+  "r_done_s": "अभी जाँचें या लौटकर देख लें।",
+  "r_done_go": "अभी जाँचें",
+  "r_done_no": "दोबारा देखें",
+  "r_tools": {
+   "view": "देखें",
+   "tx": "T लिखें",
+   "pen": "✎ पेन",
+   "pen2": "लाल पेन",
+   "ul": "रेखा",
+   "hl": "हाइलाइटर",
+   "er": "रबर",
+   "undo": "↶",
+   "redo": "↷",
+   "clear": "साफ़ करें"
+  },
+  "r_page": "पेज",
+  "r_iframe_note": "आंसर-की आधिकारिक वेबसाइट से खुलती है। यहाँ न दिखे तो “नए टैब में खोलें” या “साथ-साथ” दबाएँ।",
+  "r_res_h": "आपका नतीजा",
+  "r_ok": "सही",
+  "r_wrong": "ग़लत",
+  "r_blank": "ख़ाली",
+  "r_by_area": "विषय के हिसाब से",
+  "r_wrong_list": "ग़लत सवाल",
+  "r_redo": "ग़लत वाले दोबारा करें",
+  "r_again": "फिर से शुरू करें",
+  "r_video": "▶ हल का वीडियो",
+  "r_video_q": "{exam} {year} प्रश्न {q} हल",
+  "r_sisu": "अंक के और टूल",
+  "r_whole": "पूरा पेपर",
+  "r_hist_h": "पिछले नतीजे",
+  "r_hist_empty": "आपके जाँचे हुए पेपर यहाँ दिखेंगे।",
+  "r_autosave_h": "अपने-आप सेव",
+  "r_autosave": [
+   "जवाब और बचा समय सेव रहता है — लौटने पर “जारी रखें” दिखेगा।",
+   "पेन और हाइलाइटर के निशान हर परीक्षा के लिए रहते हैं।",
+   "हर जाँच पिछले नतीजों में जाती है।"
+  ],
+  "r_continue": "एक पेपर अधूरा है। वहीं से जारी रखें?",
+  "r_continue_yes": "जारी रखें",
+  "r_continue_no": "फिर से शुरू करें",
+  "r_other_years": "यही परीक्षा, दूसरे साल",
+  "r_timeup": "समय ख़त्म। आपका पेपर जाँच लिया गया।",
+  "r_annulled_note": "रद्द सवाल सभी के लिए सही माने जाते हैं।",
+  "r_score": "अंक",
+  "r_attempt_note": "सेक्शन B: हर विषय में सिर्फ़ पहले {n} किए गए सवाल गिने जाते हैं।",
+  "r_nopdf": "प्रश्न-पत्र यहाँ नहीं है। अपनी पुस्तिका पास रखें और OMR शीट पर जवाब भरें।",
+  "e_title": "{exam} {year} · निबंध",
+  "e_start": "शुरू करें",
+  "e_theme": "विषय",
+  "e_theme_note": "विषय आधिकारिक प्रश्न-पुस्तिका में है। पढ़ने के लिए पुस्तिका खोलें।",
+  "e_open_pdf": "आधिकारिक पुस्तिका खोलें",
+  "e_open_rubric": "आधिकारिक अंकन नियम",
+  "e_sheet": "उत्तर-पुस्तिका",
+  "e_lines": "{n} पंक्तियाँ",
+  "e_modes": [
+   "पंक्तियाँ",
+   "✎ पेन",
+   "⌨ कीबोर्ड"
+  ],
+  "e_ph": "यहाँ लिखें…",
+  "e_count": "{l} पंक्तियाँ · {w} शब्द",
+  "e_limit": "{lim}",
+  "e_send": "जमा करें और जाँचें",
+  "e_self_h": "आधिकारिक नियम से ख़ुद जाँचें",
+  "e_self_note": "हर हिस्से के लिए वह स्तर चुनें जो आपके लेख से मिलता है।",
+  "e_total": "अनुमानित अंक",
+  "e_tips_h": "जमा करने से पहले",
+  "e_video": "▶ निबंध के वीडियो",
+  "e_video_q": "{exam} {year} निबंध",
+  "e_clear": "साफ़ करें",
+  "e_saved": "ड्राफ़्ट इसी डिवाइस में सेव है",
+  "side_upcoming": "📅 आने वाली परीक्षाएँ",
+  "side_upcoming_sm": "· आधिकारिक तारीख़ें",
+  "side_solve": "⭐ अभी जाँचें",
+  "side_saved": "⭐ मेरी सेव की परीक्षाएँ",
+  "upcoming": [],
+  "t_and": ", ",
+  "t_title_0": "{ex} {y} आंसर-की{secs}: अपने जवाब ऑनलाइन जाँचें",
+  "t_title_1": "{ex} {y} आंसर-की ({a}): अपने जवाब ऑनलाइन जाँचें",
+  "t_title_n": "{ex} {y} आंसर-की ({a}, {b}): अपने जवाब ऑनलाइन जाँचें",
+  "t_desc": "{ex} {y} — {what}। आधिकारिक फ़ाइनल आंसर-की ({org}){cads}: OMR शीट पर जवाब भरें और विषय के हिसाब से नतीजा देखें।",
+  "t_desc_cads": " ({c})",
+  "t_nq": "{n} सवाल",
+  "t_q": "सवाल",
+  "t_cad_h": " — आंसर-की और OMR जाँच",
+  "t_file_label_only": true,
+  "t_card_only": "OMR शीट",
+  "t_card_only_note": "प्रश्न-पत्र यहाँ नहीं है — अपनी पुस्तिका पास रखें और जवाब भरें।",
+  "t_nopt": "{n} विकल्प ({a}–{b})",
+  "t_faq_tri_q": "{ex} {y} में कितने सही चाहिए?",
+  "t_faq_tri_a": "कोई तय संख्या नहीं है: {tri}",
+  "t_faq_score_q": "{ex} में अंक कैसे मिलते हैं?",
+  "t_secs": "{s}: सवाल {a}–{b}",
+  "t_years_q": "{ex} के कौन से साल उपलब्ध हैं?",
+  "t_years_a": "जिन सालों की आंसर-की हमने आधिकारिक स्रोत से मिला ली है, उनमें ▶ बटन है। बाक़ी में “{prep}” लिखा है।",
+  "t_about_ex": "{ex} के बारे में",
+  "t_ncad": "{n} बुकलेट",
+  "t_home_title": "JEE Main अंक, NIT 75% और NTA पर्सेंटाइल | {site}",
+  "t_cad_faq_q": "{ex} {y} में {cad} के जवाब कैसे जाँचें?",
+  "t_cad_faq_a": "इस पेज पर “{cad}” वाला हिस्सा खोलें और विषय के आगे ▶ दबाएँ। OMR शीट में {cad} की आधिकारिक आंसर-की पहले से है{ann}।",
+  "t_cad_faq_ann": " — रद्द सवाल ({q}) सभी के लिए सही माने जाते हैं",
+  "abbr": {},
+  "names": {},
+  "full": {},
+  "full_fmt": " — {full}",
+  "full_round": false,
+  "orgs": {},
+  "notes": {},
+  "part_sub": [],
+  "cad_rx": "^$",
+  "cad_lower": false,
+  "map_video_q": "{exam} {year} प्रश्न {q} हल"
+ },
+ "cards": {
+  "/hi/korean-saju-calculator.html": {
+   "sub": "जन्म की तारीख़ और समय से कोरियाई साजू — पाँच तत्व और भाग्य के चार स्तंभ देखें।",
+   "desc": "जन्म की तारीख़ और समय से कोरियाई साजू — पाँच तत्व और भाग्य के चार स्तंभ देखें।"
+  }
+ },
+ "label_names": {}
+}
