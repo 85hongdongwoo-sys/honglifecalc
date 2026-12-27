@@ -10,6 +10,82 @@ import html, pathlib, re, sys
 SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 
 T = {
+    # 2026-12-27 batch (25): no-impression pages only — en/health parent & everyday (how much formula/breast milk, how long caffeine, how heavy weighted blanket, when can I refill), en/money (actual cash value, earnest money, basis points to percent, formula for coupon/ARV/cash on cash/after-tax cost of debt); no 'Calculator' kept
+    'en/health/baby-formula-calculator.html': (
+        'Baby Formula Chart: How Much per Feed and per Day',
+        "Enter your baby's weight, age (0–6 months) and feeds per day to see a typical formula range per feed and per day, using the AAP and UK guides."),
+    'en/health/babys-milk-intake-calculator.html': (
+        'How Much Breast Milk per Day? Per Bottle by Age and Weight',
+        "Enter your baby's weight, age group and feeds per day to see a typical breast milk intake per day and per bottle for an exclusively breastfed baby."),
+    'en/health/coffee-kick-calculator.html': (
+        'How Long Does Caffeine Stay in Your System? Track Your Cups',
+        'Add your body weight, mg per cup, number of cups and hours between them to see how much caffeine is left now and at bedtime, with a half-life you can change.'),
+    'en/health/drug-half-life-calculator.html': (
+        'Drug Half-Life: How Much Is Left After Each Hour',
+        "Enter a medicine's elimination half-life and the hours since it was taken to see how much of a single dose is still in the body, as a share or in your own unit."),
+    'en/health/adjusted-age-calculator.html': (
+        'How to Calculate Corrected Age for a Premature Baby',
+        "Enter the birth date and weeks of pregnancy at birth to see your baby's corrected and actual age, weeks born early, original due date and postmenstrual age."),
+    'en/health/breastfeeding-calorie-calculator.html': (
+        'How Many Calories While Breastfeeding? Your Daily Need',
+        "Enter your age, height, weight, activity level and baby's age to estimate your daily calorie need while breastfeeding, using the 2023 Dietary Reference Intakes."),
+    'en/health/weighted-blanket-calculator.html': (
+        'How Heavy Should a Weighted Blanket Be? By Body Weight',
+        "Enter body weight and whether it's for an adult or child to see a suggested blanket weight, about 10% by default, and the nearest common size in pounds."),
+    'en/health/treadmill-calorie-calculator.html': (
+        'How Many Calories on a Treadmill? By Speed and Incline',
+        'Enter your weight, speed, incline and minutes, walking or running, to estimate calories burned and METs with the ACSM metabolic equations.'),
+    'en/health/noise-exposure-time-calculator.html': (
+        'Noise Exposure Limits: How Long Is OK at Each dBA?',
+        'Enter a noise level in dBA to see how many hours a day you can be exposed before the limit, and your daily noise dose, under NIOSH and OSHA limits.'),
+    'en/health/prescription-refill-calculator.html': (
+        'When Can I Refill My Prescription? Earliest Refill Date',
+        "Enter the fill date, days' supply and the share your plan requires used to see when you run out, the likely earliest refill date and when to reorder."),
+    'en/health/weight-loss-percentage-calculator.html': (
+        'How to Calculate Weight Loss Percentage and Weekly Rate',
+        'Enter your starting and current weight to see the share of weight you have lost, your average weekly rate and how far along you are toward a goal weight.'),
+    'en/health/healthy-coffee-calculator.html': (
+        'How Many Calories in Coffee With Milk and Sugar?',
+        'Choose the milk type and amount, cream, sugar and syrup to add up the calories and added sugar in your coffee, per cup and per day.'),
+    'en/money/actual-cash-value-calculator.html': (
+        'Actual Cash Value: How Much Might Insurance Pay?',
+        "Enter the replacement cost, the item's age and useful life, any depreciation cap and your deductible to estimate the actual cash value an insurer may pay."),
+    'en/money/appliance-depreciation-calculator.html': (
+        'Appliance Depreciation: How Much Is It Worth Now?',
+        "Enter the purchase price, purchase date, useful life and salvage value to see an appliance's current value with straight-line depreciation."),
+    'en/money/basis-point-calculator.html': (
+        'Basis Points to Percent: What a Rate Move Costs You',
+        'Convert basis points to percentage points and back, and see how a rate change affects yearly interest and loan payments on your own amount.'),
+    'en/money/earnest-money-calculator.html': (
+        'How Much Earnest Money? Deposit and Cash Due at Closing',
+        'Enter the purchase price and the earnest money, down payment and closing cost percentages to see the deposit and how much cash is still due at closing.'),
+    'en/money/finance-charge-calculator.html': (
+        'How to Calculate Finance Charge on a Loan, With APR',
+        'Enter the loan amount, rate, term and prepaid fees to see the finance charge, the total dollar cost of credit under US Truth in Lending rules, and the APR.'),
+    'en/money/discretionary-income-calculator.html': (
+        'How to Calculate Discretionary Income for Student Loans',
+        'Enter your AGI, family size, state and repayment plan to see your discretionary income and the monthly IBR, PAYE or ICR payment on US federal loans.'),
+    'en/money/income-replacement-ratio-calculator.html': (
+        'How Much Do I Need to Retire? Income Replacement Ratio',
+        'Enter your pre-retirement income, a target ratio and expected Social Security to see your yearly retirement income goal and the savings needed for the gap.'),
+    'en/money/coupon-payment-calculator.html': (
+        'Coupon Payment Formula: Bond Interest per Period and Year',
+        'Enter face value, coupon rate, coupons per year, bonds held and years left to see the coupon per period and per year and the total coupons until maturity.'),
+    'en/money/bitcoin-etf-calculator.html': (
+        'Bitcoin ETF Returns: What Fees Cost You Over Time',
+        'Enter the amount invested, buy price, a bitcoin price to test, the expense ratio and years held to see what your spot bitcoin ETF could be worth after fees.'),
+    'en/money/gift-of-equity-calculator.html': (
+        'How Does a Gift of Equity Work? Buying From Family',
+        "Enter the appraised value, the price your relative asks, your own cash and your loan's required equity to see the gift, the loan, LTV and any extra cash needed."),
+    'en/money/arv-calculator.html': (
+        'After Repair Value (ARV) Formula and the 70% Rule',
+        "Enter sale prices and floor areas of renovated comps, your property's size and repair cost to estimate ARV and a maximum purchase price under the rule you pick."),
+    'en/money/cash-on-cash-return-calculator.html': (
+        'Cash on Cash Return Formula for Rental Property',
+        'Enter purchase price, down payment, mortgage, rent, vacancy and monthly costs to see your yearly pre-tax cash flow as a return on the cash you put in.'),
+    'en/money/after-tax-cost-of-debt-calculator.html': (
+        'After-Tax Cost of Debt Formula: What a Loan Really Costs',
+        'Enter the pre-tax rate, or yearly interest and total debt, plus your marginal tax rate to see how deductible interest lowers the true cost of borrowing.'),
     # 2026-12-26 batch (25): no-impression pages only — en/money investing terms ('formula' beats 'calculator' for Sharpe, Sortino, drawdown, EV/EBITDA), uk/au/ca running costs, car loan, fuel, mortgage, overtime; 'Calculator' kept for zero coupon bond, DTI, YTM, Kelly, Monte Carlo, DCF, Canada mortgage, time and a half
     'en/money/dupont-roe-calculator.html': (
         'DuPont Analysis: Split ROE Into Margin, Turnover, Leverage',
