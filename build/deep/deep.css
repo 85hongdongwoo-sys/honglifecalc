@@ -101,3 +101,9 @@ html body.rd .x #x-svg{min-height:120px}
 html:not(#rd0) body.rd .x .x-room p,html:not(#rd0) body.rd .x .x-room h2{color:#fff!important}
 @media(max-width:700px){html:not(#rd0) body.rd .x ul,html:not(#rd0) body.rd .x ol{padding-left:20px}}
 html body.rd .x .x-big b{overflow-wrap:anywhere}html body.rd .x .x-kv dd{overflow-wrap:anywhere}
+html body.rd .x .x-seg4{display:grid;grid-template-columns:repeat(4,1fr)}html body.rd .x .x-seg4 button{font-size:14px;line-height:1.25;padding:6px 4px}
+html body.rd .x .x-more{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}html body.rd .x .x-more summary{cursor:pointer;font-size:14px;color:#3f38a8;padding:4px 0}
+html body.rd .x .x-scr{max-height:462px;overflow:auto}html body.rd .x .x-scr th{position:sticky;top:0;background:#f6f7ff}
+@media(max-width:700px){html body.rd .x .x-seg4{grid-template-columns:1fr 1fr}}
+html body.rd .x .x-num td{white-space:nowrap}@media(max-width:700px){html body.rd .x .x-num td,html body.rd .x .x-num th{font-size:13px;padding-left:3px;padding-right:3px}}html body.rd .x [hidden]{display:none!important}
+html body.rd .x .x-scr{overflow:auto}html body.rd .x .x-scr td{white-space:nowrap}

@@ -51,5 +51,20 @@
   "title": "Paint Calculator: How Much Paint Do I Need?",
   "desc": "Work out gallons or litres for walls and ceiling, minus doors and windows. Mix can sizes, add several rooms, use paint you already have and see the cost.",
   "img": "/assets/og/en-percentage-calculator.png"
+ },
+ {
+  "kind": "static",
+  "lang": "en",
+  "url": "/en/compound-interest-calculator.html",
+  "shell": "/en/loan-calculator.html",
+  "body": "compound_en.html",
+  "js": "compound.js",
+  "app": "FinanceApplication",
+  "date": "2026-12-27",
+  "img": "/assets/og/en-compound-interest-calculator.png",
+  "h1": "Compound Interest Calculator: How Much Will You Earn?",
+  "sub": "Daily, monthly or yearly interest, with deposits or withdrawals. Work back from a goal too.",
+  "title": "Compound Interest: How Much Will I Earn, Daily or Monthly?",
+  "desc": "See what savings or investments grow to with daily, monthly or yearly interest. Add deposits, take money out, set a goal, and allow for inflation, tax and fees."
  }
 ]

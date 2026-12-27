@@ -14,9 +14,9 @@ export function mount(kind, box, o) {
   if (kind === 'sleep') return sleep(init, box, o);
   if (kind === 'decay' || kind === 'pension') return flow(init, kind, box, o);
   const t = o.t, still = matchMedia('(prefers-reduced-motion: reduce)').matches, big = kind === 'grow', nf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 0 }), cf = new Intl.NumberFormat(o.loc, { notation: 'compact', maximumFractionDigits: 1 }), pf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 1 });
-  const mon = (x) => o.cur[0] + nf.format(Math.round(x)) + o.cur[1], sm = (x) => (/^\s/.test(o.cur[1]) || !o.cur[1] ? o.cur[0].trim() : '') + cf.format(x), yr = (k, n) => (n === 1 && t[k + '1'] ? t[k + '1'] : t[k].replace('{n}', pf.format(n)));
-  box.innerHTML = '<div class="mv-top"><p class="mv-big"></p><span class="mv-ctl"><button type="button" data-k aria-expanded="false">' + esc(t.color) + '</button><button type="button" data-p>' + esc(t.again) + '</button></span></div><div class="mv-ch" role="img"></div><div class="mv-bar"><div class="mv-pal" hidden></div><label class="mv-sl"><span>' + esc(t.year) + '</span><input type="range" min="0" step="1"><output></output></label><div class="mv-rd"></div></div>';
-  const q = (s) => box.querySelector(s), hd = q('.mv-big'), rg = q('input[type=range]'), ot = q('output'), rd = q('.mv-rd'), el = q('.mv-ch'), ch = init(el); let d = null, at = 0, raf = 0;
+  const mon = (x) => window.HLMON ? window.HLMON(x) : o.cur[0] + nf.format(Math.round(x)) + o.cur[1], sm = (x) => (/^\s/.test(o.cur[1]) || !o.cur[1] ? o.cur[0].trim() : '') + cf.format(x), yr = (k, n) => (n === 1 && t[k + '1'] ? t[k + '1'] : t[k].replace('{n}', pf.format(n)));
+  box.innerHTML = '<div class="mv-top"><p class="mv-big"></p><span class="mv-ctl"><button type="button" data-k aria-expanded="false">' + esc(t.color) + '</button><button type="button" data-p>' + esc(t.again) + '</button></span></div><div class="mv-ch" role="img"></div><div class="mv-bar"><div class="mv-pal" hidden></div><label class="mv-sl"><span>' + esc(t.year) + '</span><input type="range" min="0" step="1"><span class="mv-val"></span></label><div class="mv-rd"></div></div>';
+  const q = (s) => box.querySelector(s), hd = q('.mv-big'), rg = q('input[type=range]'), ot = q('.mv-val'), rd = q('.mv-rd'), el = q('.mv-ch'), ch = init(el); let d = null, at = 0, raf = 0;
   const look = () => { const bg = col.b || '#000000', lt = lum(bg) > 140, main = col.o || (big ? '#7cc7f2' : '#9a8cf0'); box.style.background = bg; box.style.color = lt ? '#17161c' : '#fff'; const near = Math.abs(lum(bg) - lum(main)) < 60; return { bg, edge: near ? { borderColor: lt ? '#17161c' : '#fff', borderWidth: 1 } : {}, ink: lt ? '#17161c' : '#fff', grid: lt ? '#dddbe4' : '#2e2d35', a: main, b: lum(main) > 225 ? (lt ? '#8f8ca3' : '#8f8ca3') : lt ? mix(main, -0.45) : mix(main, 0.55) }; };
   function draw(x) {
     at = x; const c = look(); hd.style.setProperty('color', c.ink, 'important'); if (!d) { ch.clear(); hd.textContent = t.bad; rd.textContent = ''; ot.textContent = ''; return; }
@@ -35,7 +35,7 @@ export function mount(kind, box, o) {
     rd.innerHTML = R.map(([a, b]) => '<span>' + esc(a) + ' <b>' + esc(b) + '</b></span>').join(''); el.setAttribute('aria-label', hd.textContent + ', ' + R.map((r) => r.join(' ')).join(', '));
   }
   const stop = () => cancelAnimationFrame(raf), play = () => { stop(); if (!d || still) { draw(d ? d.n : 0); return; } const t0 = performance.now(), T = Math.min(7000, 2500 + d.n * 150), f = (now) => { const u = Math.max(0, Math.min(1, (now - t0) / T)); draw(u * d.n); if (u < 1) raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); };
-  const load = () => { d = (big ? grow : loan)(o.read()); if (d) rg.max = d.n; rg.disabled = !d; };
+  const load = () => { d = window.HLGROW && big ? window.HLGROW() : (big ? grow : loan)(o.read()); if (d) rg.max = d.n; rg.disabled = !d; };
   rg.addEventListener('input', () => { stop(); draw(+rg.value); }); q('[data-p]').addEventListener('click', play);
   palette(q('.mv-pal'), q('[data-k]'), t, big ? '#7cc7f2' : '#9a8cf0', () => draw(at));
   const ro = new ResizeObserver(() => { ch.resize(); if (!raf || at) draw(at); }); ro.observe(el); load(); draw(0); play(); let tm = 0;

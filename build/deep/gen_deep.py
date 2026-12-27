@@ -3,7 +3,7 @@
 사용: python3 build/deep/gen_deep.py _site"""
 import html, json, os, re, sys
 S = sys.argv[1] if len(sys.argv) > 1 else '_site'
-HERE = os.path.dirname(os.path.abspath(__file__)); B = 'https://honglifecalc.com'; V = '1227a'
+HERE = os.path.dirname(os.path.abspath(__file__)); B = 'https://honglifecalc.com'; V = '1227b'
 E = lambda s: html.escape(str(s), quote=True)
 rd = lambda f: open(f, encoding='utf-8').read()
 P = json.load(open(os.path.join(HERE, 'pages.json'), encoding='utf-8'))

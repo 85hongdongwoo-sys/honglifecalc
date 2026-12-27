@@ -104,11 +104,11 @@ def main():
         s = open(f, encoding='utf-8').read()
         if 'money-btn.js' in s:
             c += 1; continue
-        o = 'penOut' if PENSION.get(page) == 'gw' else 'out'
+        o = 'x-graph' if 'id="x-graph"' in s else 'penOut' if PENSION.get(page) == 'gw' else 'out'
         if 'id="%s"' % o not in s and 'id=%s' % o not in s or '</body>' not in s:
             print('money: skipped', page); continue
         i = s.rfind('</body>')
-        s = s[:i] + '<script src="/assets/quake3d/money-btn.js?v=%s" data-mv="%s"%s defer></script>' % (v, kind, (' data-cc="%s"' % PENSION[page] if page in PENSION else '') + (' data-out="penOut"' if o != 'out' else '')) + s[i:]
+        s = s[:i] + '<script src="/assets/quake3d/money-btn.js?v=%s" data-mv="%s"%s defer></script>' % (v, kind, (' data-cc="%s"' % PENSION[page] if page in PENSION else '') + (' data-out="%s"' % o if o != 'out' else '')) + s[i:]
         open(f, 'w', encoding='utf-8').write(s); c += 1
     print('money: %d chart pages' % c)
     # 잠 주기 쪽: 결과에 영어 단위(h, d)가 남아 있던 7개 언어

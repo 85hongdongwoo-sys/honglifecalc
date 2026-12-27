@@ -43,7 +43,7 @@ EXTRA = {
     'en/loan-calculator': 'loan', 'ko/loan-calculator': 'loan', 'ru/loan-calculator': 'loan',
     'zh/loan-calculator': 'loan', 'ar/loan-calculator': 'loan', 'tw/mortgage-calculator': 'loan',
 }
-MIN_PAGES = 50      # 이보다 적으면 쪽 모양이 바뀐 것이므로 멈춤
+MIN_PAGES = 44      # 이보다 적으면 쪽 모양이 바뀐 것이므로 멈춤
 
 T = {
  'monty': {
@@ -273,6 +273,8 @@ def main():
         if 'class="hl-mv"' in s:
             out.append((page, vid)); continue
         if 'http-equiv="refresh"' in s[:3000]:
+            continue
+        if 'id="x-root"' in s:  # 통째로 새로 만든 쪽은 색을 고를 수 있는 그래프가 따로 있음 (2026-12-27)
             continue
         hl = re.search(r'<html[^>]*\blang="([^"]+)"', s)
         i = place(s)
