@@ -6,10 +6,12 @@ import { CanvasRenderer } from 'echarts/renderers';
 import { grow, loan } from './money-math.js';
 import { rgb, lum, esc, col, palette } from './pal.js';
 import { flow } from './flow.js';
+import { sleep } from './sleep.js';
 use([LineChart, BarChart, MarkLineComponent, MarkPointComponent, GridComponent, LegendComponent, TooltipComponent, CanvasRenderer]);
 const mix = (h, k) => 'rgb(' + rgb(h).map((x) => Math.round(x + ((k > 0 ? 255 : 0) - x) * Math.abs(k))).join(',') + ')';
 
 export function mount(kind, box, o) {
+  if (kind === 'sleep') return sleep(init, box, o);
   if (kind === 'decay' || kind === 'pension') return flow(init, kind, box, o);
   const t = o.t, still = matchMedia('(prefers-reduced-motion: reduce)').matches, big = kind === 'grow', nf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 0 }), cf = new Intl.NumberFormat(o.loc, { notation: 'compact', maximumFractionDigits: 1 }), pf = new Intl.NumberFormat(o.loc, { maximumFractionDigits: 1 });
   const mon = (x) => o.cur[0] + nf.format(Math.round(x)) + o.cur[1], sm = (x) => (/^\s/.test(o.cur[1]) || !o.cur[1] ? o.cur[0].trim() : '') + cf.format(x), yr = (k, n) => (n === 1 && t[k + '1'] ? t[k + '1'] : t[k].replace('{n}', pf.format(n)));

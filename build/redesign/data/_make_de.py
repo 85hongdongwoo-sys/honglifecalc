@@ -311,7 +311,7 @@ D = {
         "/de/haushaltsbudget-rechner.html": "money", "/de/kreditrechner-2.html": "money", "/de/schuldenabbau-rechner.html": "money",
         "/de/vermoegen-berechnen.html": "money",
         "/de/rendite-rechner-cagr.html": "stock", "/de/etf-sparplan-rechner.html": "stock",
-        "/de/was-aendert-sich-2027.html": "benefits", "/de/mindestlohn-2027.html": "gw",
+        "/de/was-aendert-sich-2027.html": "benefits", "/de/pflegegeld-2027.html": "benefits", "/de/mindestlohn-2027.html": "gw",
         "/de/16-persoenlichkeiten-test.html": "health", "/de/bmi-rechner.html": "health", "/de/eisprung-berechnen.html": "health",
         "/de/iq-test-kostenlos.html": "health", "/de/koreanisches-horoskop-2027.html": "health", "/de/kpop-kompatibilitaetstest.html": "health",
         "/de/lebenserwartung-berechnen.html": "health", "/de/mbti-kompatibilitaet.html": "health", "/de/mounjaro-dosis-rechner.html": "health",
@@ -353,7 +353,7 @@ D = {
     "legal_note": "Geschätzte Werte ohne Gewähr – keine Steuer- oder Rechtsberatung. Bitte im Zweifel bei der zuständigen Stelle prüfen.",
     "seasons": [
         {"months": [11, 12, 1], "title": "Jahresende · Weihnachtsgeld und neue Werte 2027", "sd": "Was jetzt am häufigsten gesucht wird",
-         "items": ["/de/weihnachtsgeld-netto-rechner.html", "/de/mindestlohn-2027.html", "/de/was-aendert-sich-2027.html", "/de/tage-bis-weihnachten.html"]},
+         "items": ["/de/pflegegeld-2027.html", "/de/mindestlohn-2027.html", "/de/was-aendert-sich-2027.html", "/de/tage-bis-weihnachten.html"]},
         {"months": [2, 3, 4, 5], "title": "Steuererklärung und Jahresbeginn", "sd": "Was jetzt am häufigsten gesucht wird",
          "items": ["/de/einkommensteuer-rechner.html", "/de/einkommensteuer/steuererstattung-berechnen.html", "/de/pendlerpauschale-rechner.html", "/de/kirchensteuer-rechner.html"]},
         {"months": [6, 7, 8, 9, 10], "title": "Sommer · Urlaub und Abitur", "sd": "Was jetzt am häufigsten gesucht wird",
@@ -366,7 +366,7 @@ D = {
         "sec": "Neu diese Woche", "sd": "Was wir zuerst vorstellen", "omr_title": "Antwortbogen",
     },
     "topics": [
-        {"name": "Jahresende", "icon": "ic-gw.svg", "items": ["/de/weihnachtsgeld-netto-rechner.html", "/de/mindestlohn-2027.html", "/de/was-aendert-sich-2027.html", "/de/tage-bis-weihnachten.html"]},
+        {"name": "Jahresende", "icon": "ic-gw.svg", "items": ["/de/pflegegeld-2027.html", "/de/mindestlohn-2027.html", "/de/was-aendert-sich-2027.html", "/de/tage-bis-weihnachten.html"]},
         {"name": "Job & Kündigung", "icon": "ic-benefit.svg", "items": ["/de/abfindungsrechner.html", "/de/arbeitslosengeld-rechner.html", "/de/urlaubsanspruch-rechner.html", "/de/brutto-netto-rechner.html"]},
         {"name": "Eigenheim", "icon": "ic-estate.svg", "items": ["/de/baufinanzierung-rechner.html", "/de/grunderwerbsteuer-rechner.html", "/de/money/eigenkapital-hauskauf-berechnen.html", "/de/mieten-oder-kaufen-rechner.html"]},
         {"name": "Geld anlegen", "icon": "ic-save.svg", "items": ["/de/etf-sparplan-rechner.html", "/de/festgeld-rechner.html", "/de/zinseszins-rechner.html", "/de/abgeltungsteuer-rechner.html"]},

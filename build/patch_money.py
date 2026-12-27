@@ -39,6 +39,9 @@ CHART = {'ko/compound-interest-calculator': 'grow', 'en/compound-interest-calcul
 
 # 카페인(공용, 언어별 한 쪽)과 연금(나라별) — 결과와 표 아래에 하나 더 (2026-12-27)
 CHART.update({l + '/health/caffeine-dose-calculator': 'decay' for l in ('ko', 'en', 'jp', 'tw', 'zh', 'ru', 'hi', 'ar')})
+# 잠 주기 (공용, 언어별 한 쪽) 2026-12-27
+CHART.update({l + '/health/sleep-calculator': 'sleep' for l in ('ko', 'en', 'jp', 'tw', 'zh', 'ru', 'hi', 'ar')})
+CHART['de/health/schlafrechner'] = 'sleep'
 PENSION = {'us/social-security-calculator': 'us', 'ca/cpp-oas-calculator': 'ca', 'jp/nenkin-kurisage': 'jp', 'uk/state-pension-calculator': 'uk', 'de/rentenpunkte-rechner': 'de', 'ko/gw-pension': 'gw'}
 CHART.update({p: 'pension' for p in PENSION})
 
@@ -108,6 +111,12 @@ def main():
         s = s[:i] + '<script src="/assets/quake3d/money-btn.js?v=%s" data-mv="%s"%s defer></script>' % (v, kind, (' data-cc="%s"' % PENSION[page] if page in PENSION else '') + (' data-out="penOut"' if o != 'out' else '')) + s[i:]
         open(f, 'w', encoding='utf-8').write(s); c += 1
     print('money: %d chart pages' % c)
+    # 잠 주기 쪽: 결과에 영어 단위(h, d)가 남아 있던 7개 언어
+    for l, (h, d) in {'jp': ('時間', '（{n}日）'), 'tw': ('小時', '（{n} 天）'), 'zh': ('小时', '（{n} 天）'), 'ru': (' ч ', ' ({n} дн.)'), 'hi': (' घं ', ' ({n} दिन)'), 'ar': (' س ', ' ({n} يوم)'), 'de': (' h ', ' ({n} Tag)')}.items():
+        f = os.path.join(ROOT, l, 'health', ('schlafrechner' if l == 'de' else 'sleep-calculator') + '.html')
+        if os.path.exists(f):
+            s = open(f, encoding='utf-8').read()
+            open(f, 'w', encoding='utf-8').write(re.sub(r'("plus": ?)" \(\{n\} d\)"', lambda m: m.group(1) + json.dumps(d, ensure_ascii=False), re.sub(r'("h": ?)" h "', lambda m: m.group(1) + json.dumps(h, ensure_ascii=False), re.sub(r'("min": ?)" (分钟?)"', r'\1"\2"', s) if l in ('jp', 'tw', 'zh') else s)))
     # 다시 온 사람 브라우저에 옛 g.js 가 남아 있어 한 번은 'undefined' 가 보인다 → 주소에 버전을 붙인다
     if os.path.exists(p):
         g = hashlib.sha256(open(p, 'rb').read()).hexdigest()[:10]; k = 0

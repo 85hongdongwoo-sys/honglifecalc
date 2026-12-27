@@ -411,5 +411,11 @@
 {"url": "/pe/recibo-por-honorarios.html", "hub": "/pe/index.html", "after": "", "label": "Recibo por honorarios 2026"},
 {"url": "/pe/uit.html", "hub": "/pe/index.html", "after": "", "label": "UIT 2026 en soles"},
 {"url": "/pe/afp-u-onp.html", "hub": "/pe/index.html", "after": "", "label": "AFP u ONP"},
-{"url": "/pe/feriados-2027.html", "hub": "/pe/index.html", "after": "", "label": "Feriados 2027"}
+{"url": "/pe/feriados-2027.html", "hub": "/pe/index.html", "after": "", "label": "Feriados 2027"},
+{
+"url": "/de/pflegegeld-2027.html",
+"hub": "/de/index.html",
+"after": "/de/kindergeld-rechner.html",
+"label": "Pflegegeld 2027: Tabelle Pflegegrad 2 bis 5"
+}
 ]

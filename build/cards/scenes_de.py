@@ -168,6 +168,9 @@ SCENES = [
     ("/de/mutterschaftsgeld-rechner.html", "de-mutterschaftsgeld", u("de-mutterschaftsgeld", [
         shadow(320, G, 100), p(heart(60, C["pink"]), 300, 260), p(flower(30, C["lilac"]), 230, 170), p(envelope(140, 90), 480, 320, 1, -6),
         p(calendar(100, 100, mark=(1, 2)), 630, 250, 1, 8)], bg=5)),
+    ("/de/pflegegeld-2027.html", "de-pflegegeld-2027", u("de-pflegegeld-2027", [
+        shadow(300, G, 100), p(heart(70, C["pink"]), 290, 270), p(coin(30), 400, 330), p(coin(22), 440, 300),
+        p(calendar(130, 130, mark=(0, 0)), 560, 280, 1, 5), shadow(560, G, 60)], bg=1)),
     # Schule
     ("/de/notendurchschnitt-rechner.html", "de-notendurchschnitt", u("de-notendurchschnitt", [
         shadow(280, G, 100), p(lined_paper(170, 210), 280, 270, 1, -5), p(pencil(150), 330, 330, 1, -35),
