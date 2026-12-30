@@ -276,6 +276,8 @@ jobs:
         run: python3 build/patch_ads_noindex.py _site
       - name: 영어 사주·2027 쪽 보완 (2027 정미년 섹션·연관 검색어 질문답·내부 링크, build/pages/saju_en_2027.py)
         run: python3 build/pages/saju_en_2027.py _site
+      - name: 나라별 사주·2027 쪽 보완 (build/pages/saju_2027/<나라>.json, 연관 검색어 블록)
+        run: python3 build/pages/saju_2027_local.py _site
       - name: 사이트맵 마지막 정리 (noindex·이동·없는 페이지 빼기)
         run: python3 build/patch_sitemap_clean.py _site
       - name: 세계 시간·시차 쪽 16개에 낮밤 지구본 단추 (build/quake3d, 누를 때만 불러옴)
