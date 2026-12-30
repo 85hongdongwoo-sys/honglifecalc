@@ -1,33 +1,33 @@
 {
  "_note": "공개 가능한 시험 목록 (build/exams/REVIEW_1223.md 5장 기준, 2026-12-23). rehost = 시험지까지 우리 서버(파일이 overlay/provas-pdf/ 에 있을 때), link = 공식 주소 연결 + 채점만. 여기 없는 시험은 '준비 중'으로만 보인다. 검토 후 이 파일에 추가하면 생성기가 공개한다.",
  "au": {
-  "qce-biology": "rehost",
-  "qce-general-mathematics": "rehost",
-  "qce-specialist-mathematics": "rehost",
-  "qce-chemistry": "rehost",
-  "qce-physics": "rehost",
-  "qce-mathematical-methods": "rehost"
+  "qce-biology": "link",
+  "qce-general-mathematics": "link",
+  "qce-specialist-mathematics": "link",
+  "qce-chemistry": "link",
+  "qce-physics": "link",
+  "qce-mathematical-methods": "link"
  },
  "br": {
-  "enamed": "rehost",
-  "enem": "rehost",
-  "encceja": "rehost",
-  "revalida": "rehost",
+  "enamed": "link",
+  "enem": "link",
+  "encceja": "link",
+  "revalida": "link",
   "oab-1-fase": "link",
   "cnu": "link",
   "cfc-exame-suficiencia": "link"
  },
  "jp": {
-  "ishi-kokushi": "rehost",
-  "kihon-joho": "rehost",
+  "ishi-kokushi": "link",
+  "kihon-joho": "link",
   "takken": "link",
-  "kangoshi-kokushi": "rehost",
+  "kangoshi-kokushi": "link",
   "yakuzaishi-kokushi": "link",
-  "rigaku-ryohoshi-kokushi": "rehost",
-  "sagyo-ryohoshi-kokushi": "rehost"
+  "rigaku-ryohoshi-kokushi": "link",
+  "sagyo-ryohoshi-kokushi": "link"
  },
  "us": {
-  "customs-broker-license-exam": "rehost",
+  "customs-broker-license-exam": "link",
   "texas-staar-algebra-1": "link",
   "ny-regents-algebra-1": "link",
   "ny-regents-english-language-arts": "link",

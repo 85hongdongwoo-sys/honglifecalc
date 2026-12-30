@@ -36,6 +36,11 @@
    ],
    "files": [
     {
+     "kind": "prova",
+     "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_biology_25_ea_p1_mc_question.pdf",
+     "label_local": "Multiple choice question book — QCAA"
+    },
+    {
      "kind": "gabarito",
      "url": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_biology_25_ea_mark_guide_pub.pdf",
      "label_local": "Marking guide — QCAA"
@@ -66,7 +71,7 @@
    "key_variants": null,
    "annulled": [],
    "key_src": "https://www.qcaa.qld.edu.au/downloads/senior-qce/sciences/snr_biology_25_ea_mark_guide_pub.pdf",
-   "key_checked": "2026-12-23",
+   "key_checked": "2026-12-30: QCAA Biology 2025 marking guide (MC 1-20) 20/20 일치",
    "essay_parts": [
     {
      "name_local": "Paper 1: short response",
